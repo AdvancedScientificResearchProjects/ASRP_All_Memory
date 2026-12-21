@@ -13,21 +13,21 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP Ecosystem map (self-portrait repository)</b> (15)</summary>
 
-- 12 components are in development by the project's own label (not shipped products). (caveat) <sub>asrp-ecosystem-map.components-active-development-12</sub>
-- 4 ASRP services are live online (the project's own list). (caveat) <sub>asrp-ecosystem-map.components-live-4</sub>
-- 3 components are planned. (caveat) <sub>asrp-ecosystem-map.components-planned-3</sub>
-- The data flow from school and bot into forecasts is a design, not a documented working pipeline. (caveat) <sub>asrp-ecosystem-map.designed-data-flow</sub>
-- GMS is the umbrella concept that ties five projects together on paper. (caveat) <sub>asrp-ecosystem-map.gms-meta-cluster</sub>
-- Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built. (caveat) <sub>asrp-ecosystem-map.inspira-in-daat-stack</sub>
-- A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M). (caveat) <sub>asrp-ecosystem-map.model-asset-core-1-28m</sub> <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
-- The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal. (caveat) <sub>asrp-ecosystem-map.model-base-scenario-4-6m</sub> <!-- vis:ok asrp-ecosystem-map.model-base-scenario-4-6m -->
-- A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value). (caveat) <sub>asrp-ecosystem-map.model-repo-portfolio-1-81m</sub> <!-- vis:ok asrp-ecosystem-map.model-repo-portfolio-1-81m -->
-- An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast. (caveat) <sub>asrp-ecosystem-map.model-upside-scenario-10-22m</sub> <!-- vis:ok asrp-ecosystem-map.model-upside-scenario-10-22m -->
-- An estimate puts the four websites at about $141k (content measurement and analogies). (caveat) <sub>asrp-ecosystem-map.model-web-properties-140-7k</sub> <!-- vis:ok asrp-ecosystem-map.model-web-properties-140-7k -->
-- ASRP describes itself as six clusters. (caveat) <sub>asrp-ecosystem-map.six-clusters</sub>
-- The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified). (caveat) <sub>asrp-ecosystem-map.stated-chocolate-60-bars</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
-- The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. (caveat) <sub>asrp-ecosystem-map.stated-product-revenue-38240</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
-- The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private. (caveat) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
+- 12 components are in development by the project's own label (not shipped products). (caveat) <sub>[asrp-ecosystem-map.components-active-development-12](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12)</sub>
+- 4 ASRP services are live online (the project's own list). (caveat) <sub>[asrp-ecosystem-map.components-live-4](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4)</sub>
+- 3 components are planned. (caveat) <sub>[asrp-ecosystem-map.components-planned-3](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-planned-3)</sub>
+- The data flow from school and bot into forecasts is a design, not a documented working pipeline. (caveat) <sub>[asrp-ecosystem-map.designed-data-flow](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.designed-data-flow)</sub>
+- GMS is the umbrella concept that ties five projects together on paper. (caveat) <sub>[asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster)</sub>
+- Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built. (caveat) <sub>[asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack)</sub>
+- A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M). (caveat) <sub>[asrp-ecosystem-map.model-asset-core-1-28m](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-asset-core-1-28m)</sub> <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
+- The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal. (caveat) <sub>[asrp-ecosystem-map.model-base-scenario-4-6m](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-base-scenario-4-6m)</sub> <!-- vis:ok asrp-ecosystem-map.model-base-scenario-4-6m -->
+- A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value). (caveat) <sub>[asrp-ecosystem-map.model-repo-portfolio-1-81m](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m)</sub> <!-- vis:ok asrp-ecosystem-map.model-repo-portfolio-1-81m -->
+- An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast. (caveat) <sub>[asrp-ecosystem-map.model-upside-scenario-10-22m](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-upside-scenario-10-22m)</sub> <!-- vis:ok asrp-ecosystem-map.model-upside-scenario-10-22m -->
+- An estimate puts the four websites at about $141k (content measurement and analogies). (caveat) <sub>[asrp-ecosystem-map.model-web-properties-140-7k](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-web-properties-140-7k)</sub> <!-- vis:ok asrp-ecosystem-map.model-web-properties-140-7k -->
+- ASRP describes itself as six clusters. (caveat) <sub>[asrp-ecosystem-map.six-clusters](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters)</sub>
+- The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified). (caveat) <sub>[asrp-ecosystem-map.stated-chocolate-60-bars](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-chocolate-60-bars)</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
+- The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. (caveat) <sub>[asrp-ecosystem-map.stated-product-revenue-38240](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-product-revenue-38240)</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
+- The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private. (caveat) <sub>[asrp-ecosystem-map.studies-seven-stated](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.studies-seven-stated)</sub>
 
 </details>
 
@@ -36,14 +36,14 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Body Food System</b> (2)</summary>
 
-- Body Food System dates from 2018 and was publicly described in 2021. (caveat) <sub>body-food-system.first-appearance</sub>
-- Body Food System is an ASRP nutrition concept from 2018, separate from GFS. (caveat) <sub>body-food-system.origin-answers-open-question</sub>
+- Body Food System dates from 2018 and was publicly described in 2021. (caveat) <sub>[body-food-system.first-appearance](../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
+- Body Food System is an ASRP nutrition concept from 2018, separate from GFS. (caveat) <sub>[body-food-system.origin-answers-open-question](../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
 
 </details>
 
 <details><summary><b>Kapusta.money</b> (1)</summary>
 
-- Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. (caveat) <sub>kapusta-money.definition</sub>
+- Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. (caveat) <sub>[kapusta-money.definition](../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
 
 </details>
 
@@ -52,351 +52,351 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
-- Always give the Aspy figure together with the alarm condition. (caveat) <sub>ref-aspy-2020-ildis.asrp-use</sub>
-- In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group. (caveat) <sub>ref-aspy-2020-ildis.finding</sub>
-- External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746. (caveat) <sub>ref-aspy-2020-ildis.record</sub>
+- Always give the Aspy figure together with the alarm condition. (caveat) <sub>[ref-aspy-2020-ildis.asrp-use](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
+- In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group. (caveat) <sub>[ref-aspy-2020-ildis.finding](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
+- External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746. (caveat) <sub>[ref-aspy-2020-ildis.record](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.record)</sub>
 
 </details>
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
-- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
-- Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
-- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
+- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>[asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
+- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
 </details>
 
 <details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (8)</summary>
 
-- On the site DAAT Crystal appears only as a study. (caveat) <sub>portfolio.daat-product-not-a-row</sub>
-- ASRP.dance is a concept with no published study. (caveat) <sub>portfolio.dance-no-study</sub>
-- ASRP.fashion is a product idea; no prototype is documented. (caveat) <sub>portfolio.fashion-listing-only</sub>
-- The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>portfolio.site-gfs-described-as-energy-flows</sub>
-- The asrp.tech projects page lists 18 projects. <sub>portfolio.site-lists-18-projects</sub>
-- Nine of the 18 projects have no status label on the site. (caveat) <sub>portfolio.site-no-label-nine</sub>
-- The site lists 13 products or platforms first and then five research studies. <sub>portfolio.site-order-products-then-studies</sub>
-- The site marks seven programmes 'Active' and two 'Development'. (caveat) <sub>portfolio.site-status-labels-nine</sub>
+- On the site DAAT Crystal appears only as a study. (caveat) <sub>[portfolio.daat-product-not-a-row](../../docs/facts/portfolio.md#portfolio.daat-product-not-a-row)</sub>
+- ASRP.dance is a concept with no published study. (caveat) <sub>[portfolio.dance-no-study](../../docs/facts/portfolio.md#portfolio.dance-no-study)</sub>
+- ASRP.fashion is a product idea; no prototype is documented. (caveat) <sub>[portfolio.fashion-listing-only](../../docs/facts/portfolio.md#portfolio.fashion-listing-only)</sub>
+- The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>[portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows)</sub>
+- The asrp.tech projects page lists 18 projects. <sub>[portfolio.site-lists-18-projects](../../docs/facts/portfolio.md#portfolio.site-lists-18-projects)</sub>
+- Nine of the 18 projects have no status label on the site. (caveat) <sub>[portfolio.site-no-label-nine](../../docs/facts/portfolio.md#portfolio.site-no-label-nine)</sub>
+- The site lists 13 products or platforms first and then five research studies. <sub>[portfolio.site-order-products-then-studies](../../docs/facts/portfolio.md#portfolio.site-order-products-then-studies)</sub>
+- The site marks seven programmes 'Active' and two 'Development'. (caveat) <sub>[portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine)</sub>
 
 </details>
 
 <details><summary><b>ASRP research hub (studies + reports)</b> (4)</summary>
 
-- The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>research-hub.registry-10-dois</sub>
-- The ASRP Research Hub lists 14 studies. (caveat) <sub>research-hub.registry-14-studies</sub>
-- 5 of the 14 studies have public repositories (as of 2026-12-19). (caveat) <sub>research-hub.registry-5-public-studies</sub>
-- The studies fall into 8 study families. (caveat) <sub>research-hub.registry-8-families</sub>
+- The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>[research-hub.registry-10-dois](../../docs/facts/research-hub.md#research-hub.registry-10-dois)</sub>
+- The ASRP Research Hub lists 14 studies. (caveat) <sub>[research-hub.registry-14-studies](../../docs/facts/research-hub.md#research-hub.registry-14-studies)</sub>
+- 5 of the 14 studies have public repositories (as of 2026-12-19). (caveat) <sub>[research-hub.registry-5-public-studies](../../docs/facts/research-hub.md#research-hub.registry-5-public-studies)</sub>
+- The studies fall into 8 study families. (caveat) <sub>[research-hub.registry-8-families](../../docs/facts/research-hub.md#research-hub.registry-8-families)</sub>
 
 </details>
 
 <details><summary><b>Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024</b> (3)</summary>
 
-- A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals. (caveat) <sub>ref-babcock-2024-superradiance.finding</sub>
-- Babcock et al. 2024 is about collective optics in tryptophan networks, not about consciousness. (caveat) <sub>ref-babcock-2024-superradiance.reading</sub>
-- External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035. (caveat) <sub>ref-babcock-2024-superradiance.record</sub>
+- A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals. (caveat) <sub>[ref-babcock-2024-superradiance.finding](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.finding)</sub>
+- Babcock et al. 2024 is about collective optics in tryptophan networks, not about consciousness. (caveat) <sub>[ref-babcock-2024-superradiance.reading](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.reading)</sub>
+- External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035. (caveat) <sub>[ref-babcock-2024-superradiance.record](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.record)</sub>
 
 </details>
 
 <details><summary><b>Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)</b> (12)</summary>
 
-- DOI 10.33140/IIMJ.02.01.06. <sub>pub-dream-synchronisation.doi</sub>
-- Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams. (caveat) <sub>pub-dream-synchronisation.emotion-reporting-fell</sub>
-- The paper states that it received no funding and that its main limit is the small number of participants. (caveat) <sub>pub-dream-synchronisation.funding-coi-limitation</sub>
-- The 2024 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>pub-dream-synchronisation.licence-cc-by</sub>
-- Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly. (caveat) <sub>pub-dream-synchronisation.lucid-dreams-did-not-rise</sub>
-- The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure. (caveat) <sub>pub-dream-synchronisation.model-limits-stated</sub>
-- The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group. (caveat) <sub>pub-dream-synchronisation.own-alternative-explanation</sub>
-- The dream-synchronisation article was published in 2024. (caveat) <sub>pub-dream-synchronisation.published-2024</sub>
-- The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024. (caveat) <sub>pub-dream-synchronisation.submit-accept-publish-2024</sub>
-- After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4. (caveat) <sub>pub-dream-synchronisation.tag-meme-table</sub>
-- One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before. (caveat) <sub>pub-dream-synchronisation.train-example</sub>
-- Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF. (caveat) <sub>pub-dream-synchronisation.venue-status-2026-11-20</sub>
+- DOI 10.33140/IIMJ.02.01.06. <sub>[pub-dream-synchronisation.doi](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
+- Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams. (caveat) <sub>[pub-dream-synchronisation.emotion-reporting-fell](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.emotion-reporting-fell)</sub>
+- The paper states that it received no funding and that its main limit is the small number of participants. (caveat) <sub>[pub-dream-synchronisation.funding-coi-limitation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.funding-coi-limitation)</sub>
+- The 2024 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>[pub-dream-synchronisation.licence-cc-by](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.licence-cc-by)</sub>
+- Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly. (caveat) <sub>[pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise)</sub>
+- The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure. (caveat) <sub>[pub-dream-synchronisation.model-limits-stated](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.model-limits-stated)</sub>
+- The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group. (caveat) <sub>[pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation)</sub>
+- The dream-synchronisation article was published in 2024. (caveat) <sub>[pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024)</sub>
+- The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024. (caveat) <sub>[pub-dream-synchronisation.submit-accept-publish-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024)</sub>
+- After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4. (caveat) <sub>[pub-dream-synchronisation.tag-meme-table](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table)</sub>
+- One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before. (caveat) <sub>[pub-dream-synchronisation.train-example](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example)</sub>
+- Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF. (caveat) <sub>[pub-dream-synchronisation.venue-status-2026-11-20](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>Banchenko-Market — Funding for Fundamental Science via Blockchain</b> (8)</summary>
 
-- The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over USD 1,000. (caveat) <sub>pub-banchenko-market.device-comparison-table</sub> <!-- vis:ok pub-banchenko-market.device-comparison-table -->
-- DOI 10.55186/2413046X_2023_8_8_414. <sub>pub-banchenko-market.doi</sub>
-- The 2023 Moscow Economic Journal article is a 27-page text with 48 references. (caveat) <sub>pub-banchenko-market.full-text-located</sub>
-- A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average. (caveat) <sub>pub-banchenko-market.grant-time-statistic</sub>
-- In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times. (caveat) <sub>pub-banchenko-market.induction-result-as-restated</sub>
-- Banchenko-Market was published in the Moscow Economic Journal in August 2023. (caveat) <sub>pub-banchenko-market.published-2023-08</sub>
-- Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index. (caveat) <sub>pub-banchenko-market.venue-status-2026-11-20</sub>
-- A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result. (caveat) <sub>pub-banchenko-market.what-it-is</sub>
+- The 2023 article lists thirteen consumer devices sold for lucid-dream induction, priced from about USD 95 to over USD 1,000. (caveat) <sub>[pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table)</sub> <!-- vis:ok pub-banchenko-market.device-comparison-table -->
+- DOI 10.55186/2413046X_2023_8_8_414. <sub>[pub-banchenko-market.doi](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.doi)</sub>
+- The 2023 Moscow Economic Journal article is a 27-page text with 48 references. (caveat) <sub>[pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located)</sub>
+- A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average. (caveat) <sub>[pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic)</sub>
+- In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times. (caveat) <sub>[pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated)</sub>
+- Banchenko-Market was published in the Moscow Economic Journal in August 2023. (caveat) <sub>[pub-banchenko-market.published-2023-08](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.published-2023-08)</sub>
+- Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index. (caveat) <sub>[pub-banchenko-market.venue-status-2026-11-20](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20)</sub>
+- A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result. (caveat) <sub>[pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>BCI Systems and Neural Interfaces — ASRP Research Group Technical Review</b> (3)</summary>
 
-- The BCI neural review is dated October 2025. (caveat) <sub>pub-bci-neural-review.dated-2025-10</sub>
-- A technical report without a DOI. (caveat) <sub>pub-bci-neural-review.no-doi</sub>
-- A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies. (caveat) <sub>pub-bci-neural-review.what-it-is</sub>
+- The BCI neural review is dated October 2025. (caveat) <sub>[pub-bci-neural-review.dated-2025-10](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.dated-2025-10)</sub>
+- A technical report without a DOI. (caveat) <sub>[pub-bci-neural-review.no-doi](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.no-doi)</sub>
+- A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies. (caveat) <sub>[pub-bci-neural-review.what-it-is](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric. (caveat) <sub>ref-beevers-lipson-1934-cuso4.reading</sub>
-- External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. (caveat) <sub>ref-beevers-lipson-1934-cuso4.record</sub>
+- Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.record](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
 
 <details><summary><b>Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013</b> (2)</summary>
 
-- Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a larger blinded test. (caveat) <sub>ref-button-2013-power-failure.reading</sub>
-- External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365. (caveat) <sub>ref-button-2013-power-failure.record</sub>
+- Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a larger blinded test. (caveat) <sub>[ref-button-2013-power-failure.reading](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
+- External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365. (caveat) <sub>[ref-button-2013-power-failure.record](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.record)</sub>
 
 </details>
 
 <details><summary><b>Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022</b> (2)</summary>
 
-- An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model "highly implausible" (Derakhshani et al., 2022); other versions remain untested. (caveat) <sub>ref-derakhshani-2022-orch-or-bounds.finding</sub>
-- External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8. (caveat) <sub>ref-derakhshani-2022-orch-or-bounds.record</sub>
+- An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model "highly implausible" (Derakhshani et al., 2022); other versions remain untested. (caveat) <sub>[ref-derakhshani-2022-orch-or-bounds.finding](../../docs/facts/ref-derakhshani-2022-orch-or-bounds.md#ref-derakhshani-2022-orch-or-bounds.finding)</sub>
+- External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8. (caveat) <sub>[ref-derakhshani-2022-orch-or-bounds.record](../../docs/facts/ref-derakhshani-2022-orch-or-bounds.md#ref-derakhshani-2022-orch-or-bounds.record)</sub>
 
 </details>
 
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
-- In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). (caveat) <sub>ref-erlacher-stumbrys-2020-wbtb-mild.finding</sub>
-- Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat. (caveat) <sub>ref-erlacher-stumbrys-2020-wbtb-mild.reading</sub>
-- External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>ref-erlacher-stumbrys-2020-wbtb-mild.record</sub>
+- In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
+- Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (3)</summary>
 
-- In a 14-day randomised study of 138 adults, people who believed in crystals felt less anxious whether they held rose quartz or a look-alike placebo; non-believers did not improve (Escolà-Gascón et al., 2025). (caveat) <sub>ref-escola-gascon-2025-crystal-placebo.finding</sub>
-- A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake stones alike. (caveat) <sub>ref-escola-gascon-2025-crystal-placebo.not-described-blinded</sub>
-- External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515. (caveat) <sub>ref-escola-gascon-2025-crystal-placebo.record</sub>
+- In a 14-day randomised study of 138 adults, people who believed in crystals felt less anxious whether they held rose quartz or a look-alike placebo; non-believers did not improve (Escolà-Gascón et al., 2025). (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.finding](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.finding)</sub>
+- A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake stones alike. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.not-described-blinded](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.not-described-blinded)</sub>
+- External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.record](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.record)</sub>
 
 </details>
 
 <details><summary><b>Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology</b> (9)</summary>
 
-- The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023. (caveat) <sub>pub-forecasting-banchenko-technology.cites-own-media-and-school</sub>
-- The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system. (caveat) <sub>pub-forecasting-banchenko-technology.data-pipeline-as-stated</sub>
-- DOI 10.33425/2690-8077.1119. (caveat) <sub>pub-forecasting-banchenko-technology.doi</sub>
-- The 2024 forecasting paper is open access under CC BY 4.0. (caveat) <sub>pub-forecasting-banchenko-technology.licence-cc-by-4</sub>
-- The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09). (caveat) <sub>pub-forecasting-banchenko-technology.psi-meta-analyses-cited</sub>
-- The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). (caveat) <sub>pub-forecasting-banchenko-technology.published-2024</sub>
-- The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111). (caveat) <sub>pub-forecasting-banchenko-technology.regression-tables-values</sub>
-- The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024. (caveat) <sub>pub-forecasting-banchenko-technology.submit-accept-publish-2024</sub>
-- Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ. (caveat) <sub>pub-forecasting-banchenko-technology.venue-status-2026-11-20</sub>
+- The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023. (caveat) <sub>[pub-forecasting-banchenko-technology.cites-own-media-and-school](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.cites-own-media-and-school)</sub>
+- The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system. (caveat) <sub>[pub-forecasting-banchenko-technology.data-pipeline-as-stated](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated)</sub>
+- DOI 10.33425/2690-8077.1119. (caveat) <sub>[pub-forecasting-banchenko-technology.doi](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.doi)</sub>
+- The 2024 forecasting paper is open access under CC BY 4.0. (caveat) <sub>[pub-forecasting-banchenko-technology.licence-cc-by-4](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.licence-cc-by-4)</sub>
+- The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09). (caveat) <sub>[pub-forecasting-banchenko-technology.psi-meta-analyses-cited](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.psi-meta-analyses-cited)</sub>
+- The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119). (caveat) <sub>[pub-forecasting-banchenko-technology.published-2024](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.published-2024)</sub>
+- The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111). (caveat) <sub>[pub-forecasting-banchenko-technology.regression-tables-values](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values)</sub>
+- The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024. (caveat) <sub>[pub-forecasting-banchenko-technology.submit-accept-publish-2024](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.submit-accept-publish-2024)</sub>
+- Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ. (caveat) <sub>[pub-forecasting-banchenko-technology.venue-status-2026-11-20](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.venue-status-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (2)</summary>
 
-- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>ref-french-2001-crystal-power.finding</sub>
-- French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper. (caveat) <sub>ref-french-2001-crystal-power.record</sub>
+- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper. (caveat) <sub>[ref-french-2001-crystal-power.record](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.record)</sub>
 
 </details>
 
 <details><summary><b>Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015</b> (2)</summary>
 
-- A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy. (caveat) <sub>ref-garfinkel-2015-interoception.reading</sub>
-- External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65. (caveat) <sub>ref-garfinkel-2015-interoception.record</sub>
+- A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy. (caveat) <sub>[ref-garfinkel-2015-interoception.reading](../../docs/facts/ref-garfinkel-2015-interoception.md#ref-garfinkel-2015-interoception.reading)</sub>
+- External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65. (caveat) <sub>[ref-garfinkel-2015-interoception.record](../../docs/facts/ref-garfinkel-2015-interoception.md#ref-garfinkel-2015-interoception.record)</sub>
 
 </details>
 
 <details><summary><b>Grivtsova stress diagnostics & management</b> (4)</summary>
 
-- Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. (caveat) <sub>pub-grivtsova-stress.dates-and-pages</sub>
-- Journal DOI 10.58372/2835-6276.1206. (caveat) <sub>pub-grivtsova-stress.doi</sub>
-- The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). (caveat) <sub>pub-grivtsova-stress.published-2024</sub>
-- Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ. (caveat) <sub>pub-grivtsova-stress.venue-status-2026-11-20</sub>
+- Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. (caveat) <sub>[pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
+- Journal DOI 10.58372/2835-6276.1206. (caveat) <sub>[pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
+- The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206). (caveat) <sub>[pub-grivtsova-stress.published-2024](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
+- Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ. (caveat) <sub>[pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…</b> (2)</summary>
 
-- Orch OR is a published but contested theory of consciousness; several physics papers argue against it. (caveat) <sub>ref-hameroff-penrose-2014-orch-or.criticism</sub>
-- External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. <sub>ref-hameroff-penrose-2014-orch-or.doi</sub>
+- Orch OR is a published but contested theory of consciousness; several physics papers argue against it. (caveat) <sub>[ref-hameroff-penrose-2014-orch-or.criticism](../../docs/facts/ref-hameroff-penrose-2014-orch-or.md#ref-hameroff-penrose-2014-orch-or.criticism)</sub>
+- External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. <sub>[ref-hameroff-penrose-2014-orch-or.doi](../../docs/facts/ref-hameroff-penrose-2014-orch-or.md#ref-hameroff-penrose-2014-orch-or.doi)</sub>
 
 </details>
 
 <details><summary><b>How I found my way home (article series)</b> (9)</summary>
 
-- Photos in the series are credited to Denis Y. Banchenko. (caveat) <sub>way-home-series.author-byline</sub>
-- The series is public material; copyright stays with its author. (caveat) <sub>way-home-series.license</sub>
-- Part ten II collects background on UFO research groups and disclosure lawsuits. <sub>way-home-series.part10ii-background</sub>
-- Part two gives the history of earlier attempts to signal other worlds. (caveat) <sub>way-home-series.part2-messaging-history</sub>
-- Part four cites government UFO/UAP records from the UK and the US. (caveat) <sub>way-home-series.part4-official-records</sub>
-- Parts six and seven cover Area 51 and the Bob Lazar story. <sub>way-home-series.part6-7-area51</sub>
-- The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations. <sub>way-home-series.parts-overview</sub>
-- The article series 'How I found my way home' was published in June 2021 in 11 installments. <sub>way-home-series.publication</sub>
-- The series was left open-ended after part ten. <sub>way-home-series.unfinished</sub>
+- Photos in the series are credited to Denis Y. Banchenko. (caveat) <sub>[way-home-series.author-byline](../../docs/facts/way-home-series.md#way-home-series.author-byline)</sub>
+- The series is public material; copyright stays with its author. (caveat) <sub>[way-home-series.license](../../docs/facts/way-home-series.md#way-home-series.license)</sub>
+- Part ten II collects background on UFO research groups and disclosure lawsuits. <sub>[way-home-series.part10ii-background](../../docs/facts/way-home-series.md#way-home-series.part10ii-background)</sub>
+- Part two gives the history of earlier attempts to signal other worlds. (caveat) <sub>[way-home-series.part2-messaging-history](../../docs/facts/way-home-series.md#way-home-series.part2-messaging-history)</sub>
+- Part four cites government UFO/UAP records from the UK and the US. (caveat) <sub>[way-home-series.part4-official-records](../../docs/facts/way-home-series.md#way-home-series.part4-official-records)</sub>
+- Parts six and seven cover Area 51 and the Bob Lazar story. <sub>[way-home-series.part6-7-area51](../../docs/facts/way-home-series.md#way-home-series.part6-7-area51)</sub>
+- The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations. <sub>[way-home-series.parts-overview](../../docs/facts/way-home-series.md#way-home-series.parts-overview)</sub>
+- The article series 'How I found my way home' was published in June 2021 in 11 installments. <sub>[way-home-series.publication](../../docs/facts/way-home-series.md#way-home-series.publication)</sub>
+- The series was left open-ended after part ten. <sub>[way-home-series.unfinished](../../docs/facts/way-home-series.md#way-home-series.unfinished)</sub>
 
 </details>
 
 <details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (7)</summary>
 
-- The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. <sub>pub-inspira-x-validation.c18-design</sub>
-- Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>pub-inspira-x-validation.c18-percent</sub>
-- Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. (caveat) <sub>pub-inspira-x-validation.doi</sub>
-- The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026. (caveat) <sub>pub-inspira-x-validation.journal-record-2026-04-11</sub>
-- The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments. (caveat) <sub>pub-inspira-x-validation.no-device-signal-in-article</sub>
-- ResearchGate id 404163473. (caveat) <sub>pub-inspira-x-validation.rg-id</sub>
-- The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after. (caveat) <sub>pub-inspira-x-validation.training-protocol</sub>
+- The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+- Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. (caveat) <sub>[pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
+- The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026. (caveat) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>
+- The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments. (caveat) <sub>[pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article)</sub>
+- ResearchGate id 404163473. (caveat) <sub>[pub-inspira-x-validation.rg-id](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.rg-id)</sub>
+- The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after. (caveat) <sub>[pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol)</sub>
 
 </details>
 
 <details><summary><b>Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010</b> (2)</summary>
 
-- The Jain and Mills review is about practitioner therapies, not crystals or devices. (caveat) <sub>ref-jain-mills-2010-biofield.reading</sub>
-- External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1. (caveat) <sub>ref-jain-mills-2010-biofield.record</sub>
+- The Jain and Mills review is about practitioner therapies, not crystals or devices. (caveat) <sub>[ref-jain-mills-2010-biofield.reading](../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.reading)</sub>
+- External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1. (caveat) <sub>[ref-jain-mills-2010-biofield.record](../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)</sub>
 
 </details>
 
 <details><summary><b>Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004</b> (2)</summary>
 
-- That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question. (caveat) <sub>ref-jorgensen-tyers-2004-growth-division.asrp-use</sub>
-- External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014. (caveat) <sub>ref-jorgensen-tyers-2004-growth-division.record</sub>
+- That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question. (caveat) <sub>[ref-jorgensen-tyers-2004-growth-division.asrp-use](../../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use)</sub>
+- External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014. (caveat) <sub>[ref-jorgensen-tyers-2004-growth-division.record](../../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.record)</sub>
 
 </details>
 
 <details><summary><b>Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010</b> (3)</summary>
 
-- In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010). (caveat) <sub>ref-kaptchuk-2010-open-label-placebo.finding</sub>
-- Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises. (caveat) <sub>ref-kaptchuk-2010-open-label-placebo.reading</sub>
-- External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. (caveat) <sub>ref-kaptchuk-2010-open-label-placebo.record</sub>
+- In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010). (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
+- Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.reading](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.reading)</sub>
+- External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.record](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.record)</sub>
 
 </details>
 
 <details><summary><b>Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021</b> (3)</summary>
 
-- It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact. (caveat) <sub>ref-konkoly-2021-dream-dialogue.asrp-use</sub>
-- Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants). (caveat) <sub>ref-konkoly-2021-dream-dialogue.finding</sub>
-- External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026. (caveat) <sub>ref-konkoly-2021-dream-dialogue.record</sub>
+- It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.asrp-use](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.asrp-use)</sub>
+- Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants). (caveat) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
+- External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.record](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.record)</sub>
 
 </details>
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>ref-laberge-2000-lucid-dreaming.doi</sub>
-- LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981. (caveat) <sub>ref-laberge-2000-lucid-dreaming.what-it-is</sub>
+- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981</b> (2)</summary>
 
-- For "verified in the laboratory", cite LaBerge et al. 1981. (caveat) <sub>ref-laberge-1981-volitional-communication.asrp-use</sub>
-- External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727. (caveat) <sub>ref-laberge-1981-volitional-communication.record</sub>
+- For "verified in the laboratory", cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-1981-volitional-communication.asrp-use](../../docs/facts/ref-laberge-1981-volitional-communication.md#ref-laberge-1981-volitional-communication.asrp-use)</sub>
+- External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727. (caveat) <sub>[ref-laberge-1981-volitional-communication.record](../../docs/facts/ref-laberge-1981-volitional-communication.md#ref-laberge-1981-volitional-communication.record)</sub>
 
 </details>
 
 <details><summary><b>Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147</b> (1)</summary>
 
-- External reference: Lai et al. 2012, IEEE ICSAI conference paper. (caveat) <sub>ref-lai-2012-crystal-eeg.record</sub>
+- External reference: Lai et al. 2012, IEEE ICSAI conference paper. (caveat) <sub>[ref-lai-2012-crystal-eeg.record](../../docs/facts/ref-lai-2012-crystal-eeg.md#ref-lai-2012-crystal-eeg.record)</sub>
 
 </details>
 
 <details><summary><b>Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017</b> (2)</summary>
 
-- Equivalence tests (Lakens, 2017) let a null result be stated as a finding. (caveat) <sub>ref-lakens-2017-equivalence-tests.reading</sub>
-- External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355. (caveat) <sub>ref-lakens-2017-equivalence-tests.record</sub>
+- Equivalence tests (Lakens, 2017) let a null result be stated as a finding. (caveat) <sub>[ref-lakens-2017-equivalence-tests.reading](../../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.reading)</sub>
+- External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355. (caveat) <sub>[ref-lakens-2017-equivalence-tests.record](../../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.record)</sub>
 
 </details>
 
 <details><summary><b>Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009</b> (1)</summary>
 
-- External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81. (caveat) <sub>ref-montagnier-2009-dna-em.record</sub>
+- External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81. (caveat) <sub>[ref-montagnier-2009-dna-em.record](../../docs/facts/ref-montagnier-2009-dna-em.md#ref-montagnier-2009-dna-em.record)</sub>
 
 </details>
 
 <details><summary><b>Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125</b> (3)</summary>
 
-- The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it. (caveat) <sub>ref-pavlov-2020-vacuum-diode.finding</sub>
-- Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field. (caveat) <sub>ref-pavlov-2020-vacuum-diode.reading</sub>
-- External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125. (caveat) <sub>ref-pavlov-2020-vacuum-diode.record</sub>
+- The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
+- Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.reading](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.reading)</sub>
+- External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.record](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.record)</sub>
 
 </details>
 
 <details><summary><b>Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006</b> (2)</summary>
 
-- The Radin 2006 water-crystal pilot is not evidence for water or crystal claims. (caveat) <sub>ref-radin-2006-water-crystals.reading</sub>
-- External reference: Radin et al. 2006, Explore 2:408. (caveat) <sub>ref-radin-2006-water-crystals.record</sub>
+- The Radin 2006 water-crystal pilot is not evidence for water or crystal claims. (caveat) <sub>[ref-radin-2006-water-crystals.reading](../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.reading)</sub>
+- External reference: Radin et al. 2006, Explore 2:408. (caveat) <sub>[ref-radin-2006-water-crystals.record](../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.record)</sub>
 
 </details>
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (9)</summary>
 
-- The study had no real control group; the paper calls the people who dropped out its control group. (caveat) <sub>pub-lucid-dreaming-induction.control-group-is-dropouts</sub>
-- DOI 10.15761/JBN.1000134. <sub>pub-lucid-dreaming-induction.doi</sub>
-- The 2023 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>pub-lucid-dreaming-induction.licence-cc-by</sub>
-- The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended. (caveat) <sub>pub-lucid-dreaming-induction.lucid-dream-counts-table2</sub>
-- Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective. (caveat) <sub>pub-lucid-dreaming-induction.no-eeg-self-report</sub>
-- The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks. (caveat) <sub>pub-lucid-dreaming-induction.routine-components</sub>
-- A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it. (caveat) <sub>pub-lucid-dreaming-induction.sample-and-dropout</sub>
-- The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. (caveat) <sub>pub-lucid-dreaming-induction.submit-accept-publish-2023</sub>
-- Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ. (caveat) <sub>pub-lucid-dreaming-induction.venue-status-2026-11-20</sub>
+- The study had no real control group; the paper calls the people who dropped out its control group. (caveat) <sub>[pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts)</sub>
+- DOI 10.15761/JBN.1000134. <sub>[pub-lucid-dreaming-induction.doi](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.doi)</sub>
+- The 2023 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>[pub-lucid-dreaming-induction.licence-cc-by](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.licence-cc-by)</sub>
+- The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended. (caveat) <sub>[pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2)</sub>
+- Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective. (caveat) <sub>[pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report)</sub>
+- The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks. (caveat) <sub>[pub-lucid-dreaming-induction.routine-components](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)</sub>
+- A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it. (caveat) <sub>[pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout)</sub>
+- The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. (caveat) <sub>[pub-lucid-dreaming-induction.submit-accept-publish-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023)</sub>
+- Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ. (caveat) <sub>[pub-lucid-dreaming-induction.venue-status-2026-11-20](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998</b> (3)</summary>
 
-- In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998). (caveat) <sub>ref-rosa-1998-therapeutic-touch.finding</sub>
-- Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance. (caveat) <sub>ref-rosa-1998-therapeutic-touch.reading</sub>
-- External reference: Rosa et al. 1998, JAMA 279:1005. (caveat) <sub>ref-rosa-1998-therapeutic-touch.record</sub>
+- In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998). (caveat) <sub>[ref-rosa-1998-therapeutic-touch.finding](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.finding)</sub>
+- Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance. (caveat) <sub>[ref-rosa-1998-therapeutic-touch.reading](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.reading)</sub>
+- External reference: Rosa et al. 1998, JAMA 279:1005. (caveat) <sub>[ref-rosa-1998-therapeutic-touch.record](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.record)</sub>
 
 </details>
 
 <details><summary><b>Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016</b> (3)</summary>
 
-- About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or more (Saunders et al., 2016, a meta-analysis of 50 years of surveys). (caveat) <sub>ref-saunders-2016-incidence.finding</sub>
-- About half of those surveyed report at least one lucid dream (Saunders et al., 2016). (caveat) <sub>ref-saunders-2016-incidence.reading</sub>
-- External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002. (caveat) <sub>ref-saunders-2016-incidence.record</sub>
+- About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or more (Saunders et al., 2016, a meta-analysis of 50 years of surveys). (caveat) <sub>[ref-saunders-2016-incidence.finding](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
+- About half of those surveyed report at least one lucid dream (Saunders et al., 2016). (caveat) <sub>[ref-saunders-2016-incidence.reading](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.reading)</sub>
+- External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002. (caveat) <sub>[ref-saunders-2016-incidence.record](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.record)</sub>
 
 </details>
 
 <details><summary><b>Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012</b> (3)</summary>
 
-- Say "a 2012 review" and keep "although some looked promising". (caveat) <sub>ref-stumbrys-2012-induction-review.asrp-use</sub>
-- A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012). (caveat) <sub>ref-stumbrys-2012-induction-review.finding</sub>
-- External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003. (caveat) <sub>ref-stumbrys-2012-induction-review.record</sub>
+- Say "a 2012 review" and keep "although some looked promising". (caveat) <sub>[ref-stumbrys-2012-induction-review.asrp-use](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.asrp-use)</sub>
+- A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012). (caveat) <sub>[ref-stumbrys-2012-induction-review.finding](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.finding)</sub>
+- External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003. (caveat) <sub>[ref-stumbrys-2012-induction-review.record](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.record)</sub>
 
 </details>
 
 <details><summary><b>Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996</b> (2)</summary>
 
-- The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect. (caveat) <sub>ref-task-force-1996-hrv.reading</sub>
-- External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability. (caveat) <sub>ref-task-force-1996-hrv.record</sub>
+- The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect. (caveat) <sub>[ref-task-force-1996-hrv.reading](../../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.reading)</sub>
+- External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability. (caveat) <sub>[ref-task-force-1996-hrv.record](../../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.record)</sub>
 
 </details>
 
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
-- Journal DOI 10.33140/JIBF.03.01.03. (caveat) <sub>pub-gms-gfs-whitepaper.doi</sub>
-- The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>pub-gms-gfs-whitepaper.published-2025-01</sub>
-- The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>pub-gms-gfs-whitepaper.submit-accept-2024-12</sub>
+- Journal DOI 10.33140/JIBF.03.01.03. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
+- The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
 </details>
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (3)</summary>
 
-- A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. (caveat) <sub>ref-tegmark-2000-decoherence.finding</sub>
-- Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied. (caveat) <sub>ref-tegmark-2000-decoherence.reading</sub>
-- External reference: Tegmark 2000, Phys. Rev. E 61:4194. (caveat) <sub>ref-tegmark-2000-decoherence.record</sub>
+- A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied. (caveat) <sub>[ref-tegmark-2000-decoherence.reading](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.reading)</sub>
+- External reference: Tegmark 2000, Phys. Rev. E 61:4194. (caveat) <sub>[ref-tegmark-2000-decoherence.record](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.record)</sub>
 
 </details>
 
 <details><summary><b>Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…</b> (2)</summary>
 
-- External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. <sub>ref-tononi-2008-iit.doi</sub>
-- Integrated information theory (Tononi, 2008) is a theory, and a disputed one. (caveat) <sub>ref-tononi-2008-iit.record-2026-11-20</sub>
+- External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. <sub>[ref-tononi-2008-iit.doi](../../docs/facts/ref-tononi-2008-iit.md#ref-tononi-2008-iit.doi)</sub>
+- Integrated information theory (Tononi, 2008) is a theory, and a disputed one. (caveat) <sub>[ref-tononi-2008-iit.record-2026-11-20](../../docs/facts/ref-tononi-2008-iit.md#ref-tononi-2008-iit.record-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009</b> (1)</summary>
 
-- External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. <sub>ref-voss-2009-lucid-dreaming.doi</sub>
+- External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. <sub>[ref-voss-2009-lucid-dreaming.doi](../../docs/facts/ref-voss-2009-lucid-dreaming.md#ref-voss-2009-lucid-dreaming.doi)</sub>
 
 </details>
 
 <details><summary><b>Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015</b> (2)</summary>
 
-- Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it. (caveat) <sub>ref-wager-atlas-2015-placebo.reading</sub>
-- External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403. (caveat) <sub>ref-wager-atlas-2015-placebo.record</sub>
+- Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it. (caveat) <sub>[ref-wager-atlas-2015-placebo.reading](../../docs/facts/ref-wager-atlas-2015-placebo.md#ref-wager-atlas-2015-placebo.reading)</sub>
+- External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403. (caveat) <sub>[ref-wager-atlas-2015-placebo.record](../../docs/facts/ref-wager-atlas-2015-placebo.md#ref-wager-atlas-2015-placebo.record)</sub>
 
 </details>
 
@@ -405,33 +405,33 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP.art</b> (1)</summary>
 
-- ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>asrp-art.printed-mention-2024</sub>
+- ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>[asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 
 </details>
 
 <details><summary><b>DAAT Crystal</b> (1)</summary>
 
-- DAAT Crystal is a product concept announced on the website; it is not a verified product. (caveat) <sub>daat-crystal.definition</sub>
+- DAAT Crystal is a product concept announced on the website; it is not a verified product. (caveat) <sub>[daat-crystal.definition](../../docs/facts/daat-crystal.md#daat-crystal.definition)</sub>
 
 </details>
 
 <details><summary><b>Global Mental System (GMS)</b> (1)</summary>
 
-- GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. (caveat) <sub>gms.definition</sub>
+- GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. (caveat) <sub>[gms.definition](../../docs/facts/gms.md#gms.definition)</sub>
 
 </details>
 
 <details><summary><b>Mental Object</b> (3)</summary>
 
-- Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. (caveat) <sub>mental-object.definition</sub>
-- The Mental Object idea is first met in a December 2024 interview about ASRP.art. (caveat) <sub>mental-object.first-appearance</sub>
-- Mental Object is a 2025 whitepaper concept. (caveat) <sub>mental-object.first-in-papers</sub>
+- Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented. (caveat) <sub>[mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition)</sub>
+- The Mental Object idea is first met in a December 2024 interview about ASRP.art. (caveat) <sub>[mental-object.first-appearance](../../docs/facts/mental-object.md#mental-object.first-appearance)</sub>
+- Mental Object is a 2025 whitepaper concept. (caveat) <sub>[mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers)</sub>
 
 </details>
 
 <details><summary><b>SPR — Sensing Platform of Reactions</b> (1)</summary>
 
-- SPR is the website's name for the ASRP.art method. (caveat) <sub>spr-sensing-platform.definition</sub>
+- SPR is the website's name for the ASRP.art method. (caveat) <sub>[spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)</sub>
 
 </details>
 
@@ -440,145 +440,145 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>"Lucid dreams and VR: training the Swiss Olympic team in their sleep", tproger.ru, 2024-12-09 (ASRP CTO)</b> (1)</summary>
 
-- A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream training. (caveat) <sub>press-2024-12-09-tproger-vr-lucid-athletes.what</sub>
+- A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream training. (caveat) <sub>[press-2024-12-09-tproger-vr-lucid-athletes.what](../../docs/facts/press-2024-12-09-tproger-vr-lucid-athletes.md#press-2024-12-09-tproger-vr-lucid-athletes.what)</sub>
 
 </details>
 
 <details><summary><b>"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin", Habr, 2025-09-17 (ASRP CTO)</b> (1)</summary>
 
-- ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation, not a win). (caveat) <sub>press-2025-09-17-habr-gfs-hackathon.what</sub>
+- ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation, not a win). (caveat) <sub>[press-2025-09-17-habr-gfs-hackathon.what](../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)</sub>
 
 </details>
 
 <details><summary><b>"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…</b> (3)</summary>
 
-- By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed it in August 2023. (caveat) <sub>press-2024-06-10-economy-of-dreams.four-countries</sub>
-- The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5 of 18 participants in one brand test). (caveat) <sub>press-2024-06-10-economy-of-dreams.tdi-advertising</sub>
-- AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026. (caveat) <sub>press-2024-06-10-economy-of-dreams.what</sub>
+- By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed it in August 2023. (caveat) <sub>[press-2024-06-10-economy-of-dreams.four-countries](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.four-countries)</sub>
+- The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5 of 18 participants in one brand test). (caveat) <sub>[press-2024-06-10-economy-of-dreams.tdi-advertising](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)</sub>
+- AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026. (caveat) <sub>[press-2024-06-10-economy-of-dreams.what](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06)</b> (3)</summary>
 
-- The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled, repeatable data and could be gamed by learning. (caveat) <sub>asrp-media-you-have-match-interview-2024.outside-voice-limits</sub>
-- Bernadotte, in an ASRP.media conversation: science does not restrict what you test, it requires that the experiment be repeatable and properly described. Reuse needs her permission. (caveat) <sub>asrp-media-you-have-match-interview-2024.science-repeatable-quote</sub>
-- In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams. (caveat) <sub>asrp-media-you-have-match-interview-2024.what</sub>
+- The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled, repeatable data and could be gamed by learning. (caveat) <sub>[asrp-media-you-have-match-interview-2024.outside-voice-limits](../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.outside-voice-limits)</sub>
+- Bernadotte, in an ASRP.media conversation: science does not restrict what you test, it requires that the experiment be repeatable and properly described. Reuse needs her permission. (caveat) <sub>[asrp-media-you-have-match-interview-2024.science-repeatable-quote](../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.science-repeatable-quote)</sub>
+- In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams. (caveat) <sub>[asrp-media-you-have-match-interview-2024.what](../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with anthropologist Alexis Karkotis, "Anthropology of Dreams" (Ngöbe, Panama; 2023-03-27)</b> (6)</summary>
 
-- In 2023 ASRP also styled itself "Advanced Scientific Research Projects & Association of Sleep Research Projects". (caveat) <sub>asrp-media-interview-2023-karkotis.asrp-self-name</sub>
-- Karkotis: among the Ngöbe a bad dream changes the next day's work, for example a woman will not weave her bag (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-karkotis.bad-dream-no-weaving</sub>
-- Anthropologist Alexis Karkotis told ASRP.media that the Ngöbe greet each other in the morning with "What did you dream last night?". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-karkotis.morning-greeting</sub>
-- Population and area figures for the Ngöbe-Buglé comarca in this interview are the interviewee's and are not checked against a census. (caveat) <sub>asrp-media-interview-2023-karkotis.population-numbers</sub>
-- Karkotis describes segmented sleep among the Ngöbe: 6-8 hours a day in several pieces (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-karkotis.segmented-sleep</sub>
-- In March 2023 ASRP.media published an interview with anthropologist Alexis Karkotis on dreams among the Ngöbe of Panama. (caveat) <sub>asrp-media-interview-2023-karkotis.what</sub>
+- In 2023 ASRP also styled itself "Advanced Scientific Research Projects & Association of Sleep Research Projects". (caveat) <sub>[asrp-media-interview-2023-karkotis.asrp-self-name](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.asrp-self-name)</sub>
+- Karkotis: among the Ngöbe a bad dream changes the next day's work, for example a woman will not weave her bag (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-karkotis.bad-dream-no-weaving](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.bad-dream-no-weaving)</sub>
+- Anthropologist Alexis Karkotis told ASRP.media that the Ngöbe greet each other in the morning with "What did you dream last night?". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-karkotis.morning-greeting](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.morning-greeting)</sub>
+- Population and area figures for the Ngöbe-Buglé comarca in this interview are the interviewee's and are not checked against a census. (caveat) <sub>[asrp-media-interview-2023-karkotis.population-numbers](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.population-numbers)</sub>
+- Karkotis describes segmented sleep among the Ngöbe: 6-8 hours a day in several pieces (his field account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-karkotis.segmented-sleep](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.segmented-sleep)</sub>
+- In March 2023 ASRP.media published an interview with anthropologist Alexis Karkotis on dreams among the Ngöbe of Panama. (caveat) <sub>[asrp-media-interview-2023-karkotis.what](../../docs/facts/asrp-media-interview-2023-karkotis.md#asrp-media-interview-2023-karkotis.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Ilya Blokhin, "This is augmented reality" (2023-04-26)</b> (7)</summary>
 
-- Blokhin describes a simple dream afterimage observation and retells Augustine's 415 AD account of Gennadius, an early written lucid dream. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-blokhin.afterimage-experiment</sub>
-- Blokhin told ASRP.media that electromagnetic signalling between cells is too weak to leave the body, so it cannot carry "telepathy". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-blokhin.no-em-telepathy</sub>
-- Blokhin told ASRP.media that lucid dreaming is more likely not a dual-use technology. (caveat) <sub>asrp-media-interview-2023-blokhin.not-dual-use</sub>
-- Blokhin says lucid-dream publications grow more than 5% a year (his figure). The interview dates the Hearne-Worsley eye-signal experiment to 1972; the usual date is 1975. (caveat) <sub>asrp-media-interview-2023-blokhin.publication-growth</sub>
-- The interview cites Raduga et al. 2021 on UFO-encounter experiences reproduced in REM sleep; Blokhin frames such topics as questions for research, not established facts. (caveat) <sub>asrp-media-interview-2023-blokhin.raduga-ufo-rem</sub>
-- Blokhin himself calls his dreaming-cell idea a hypothetical working model that cannot yet be tested, and says dream reports are not scientific data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-blokhin.reports-not-data</sub>
-- In April 2023 ASRP.media published an interview with Ilya Blokhin about dream research and his sleep device. (caveat) <sub>asrp-media-interview-2023-blokhin.what</sub>
+- Blokhin describes a simple dream afterimage observation and retells Augustine's 415 AD account of Gennadius, an early written lucid dream. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-blokhin.afterimage-experiment](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.afterimage-experiment)</sub>
+- Blokhin told ASRP.media that electromagnetic signalling between cells is too weak to leave the body, so it cannot carry "telepathy". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-blokhin.no-em-telepathy](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.no-em-telepathy)</sub>
+- Blokhin told ASRP.media that lucid dreaming is more likely not a dual-use technology. (caveat) <sub>[asrp-media-interview-2023-blokhin.not-dual-use](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.not-dual-use)</sub>
+- Blokhin says lucid-dream publications grow more than 5% a year (his figure). The interview dates the Hearne-Worsley eye-signal experiment to 1972; the usual date is 1975. (caveat) <sub>[asrp-media-interview-2023-blokhin.publication-growth](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.publication-growth)</sub>
+- The interview cites Raduga et al. 2021 on UFO-encounter experiences reproduced in REM sleep; Blokhin frames such topics as questions for research, not established facts. (caveat) <sub>[asrp-media-interview-2023-blokhin.raduga-ufo-rem](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.raduga-ufo-rem)</sub>
+- Blokhin himself calls his dreaming-cell idea a hypothetical working model that cannot yet be tested, and says dream reports are not scientific data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-blokhin.reports-not-data](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.reports-not-data)</sub>
+- In April 2023 ASRP.media published an interview with Ilya Blokhin about dream research and his sleep device. (caveat) <sub>[asrp-media-interview-2023-blokhin.what](../../docs/facts/asrp-media-interview-2023-blokhin.md#asrp-media-interview-2023-blokhin.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Irina Grivtsova, "Stress kills: how to bring the brain back to normal life" (2024-12-26)</b> (2)</summary>
 
-- In the extended induction programme a stress-relief stage comes first, on the reasoning that tension makes awareness in sleep harder (author's rationale). (caveat) <sub>asrp-media-grivtsova-stress-interview-2024.link-to-induction</sub>
-- In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside the lucid-dream induction programme. (caveat) <sub>asrp-media-grivtsova-stress-interview-2024.what</sub>
+- In the extended induction programme a stress-relief stage comes first, on the reasoning that tension makes awareness in sleep harder (author's rationale). (caveat) <sub>[asrp-media-grivtsova-stress-interview-2024.link-to-induction](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.link-to-induction)</sub>
+- In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside the lucid-dream induction programme. (caveat) <sub>[asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Michael Raduga, "Connect the world of dreams and reality" (2023-03-10)</b> (4)</summary>
 
-- Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-raduga.alternative-reality-quote</sub>
-- Raduga told ASRP.media that lucid dreaming stays a niche market until an easy induction device exists. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-raduga.niche-until-device</sub>
-- Raduga, in an ASRP.media interview, says up to 88% of people have met lucid dreams or related states at least once (his figure, source not given in the interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-raduga.prevalence-88</sub>
-- ASRP.media published a short interview with Michael Raduga in March 2023. (caveat) <sub>asrp-media-interview-2023-raduga.what</sub>
+- Raduga calls lucid dreaming a full alternative reality with all sensations, unlike VR (his words in an ASRP.media interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-raduga.alternative-reality-quote](../../docs/facts/asrp-media-interview-2023-raduga.md#asrp-media-interview-2023-raduga.alternative-reality-quote)</sub>
+- Raduga told ASRP.media that lucid dreaming stays a niche market until an easy induction device exists. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-raduga.niche-until-device](../../docs/facts/asrp-media-interview-2023-raduga.md#asrp-media-interview-2023-raduga.niche-until-device)</sub>
+- Raduga, in an ASRP.media interview, says up to 88% of people have met lucid dreams or related states at least once (his figure, source not given in the interview). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-raduga.prevalence-88](../../docs/facts/asrp-media-interview-2023-raduga.md#asrp-media-interview-2023-raduga.prevalence-88)</sub>
+- ASRP.media published a short interview with Michael Raduga in March 2023. (caveat) <sub>[asrp-media-interview-2023-raduga.what](../../docs/facts/asrp-media-interview-2023-raduga.md#asrp-media-interview-2023-raduga.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Prof. Dr. Daniel Erlacher, "Training athletes in their sleep" (2023-11-06)</b> (7)</summary>
 
-- Erlacher: talking about dreams, for example at breakfast, is common ground for everyone, "because everyone has dreams". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.dreams-common-ground</sub>
-- Erlacher: in a lucid dream one could at most rehearse material already learned while awake; he speaks as a sport scientist. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.learning-languages</sub>
-- Erlacher told ASRP.media that his studies showed practice in lucid dreams can improve simple movements such as finger tapping. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.motor-learning</sub>
-- Erlacher told ASRP.media that no cue device guarantees a lucid dream and that there is still no easy way in; it takes practice. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.no-perfect-device</sub>
-- Erlacher: lucid-dream frequency rises with daily practice and falls when practice stops (his own experience). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.practice-drops</sub>
-- Erlacher: lucid dreamers mostly use the state for fun (about 80% in his survey); skill training comes fourth or fifth. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-erlacher.uses-80-fun</sub>
-- In November 2023 ASRP.media published an interview with sport scientist Daniel Erlacher on practising motor skills in lucid dreams. (caveat) <sub>asrp-media-interview-2023-erlacher.what</sub>
+- Erlacher: talking about dreams, for example at breakfast, is common ground for everyone, "because everyone has dreams". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.dreams-common-ground](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.dreams-common-ground)</sub>
+- Erlacher: in a lucid dream one could at most rehearse material already learned while awake; he speaks as a sport scientist. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.learning-languages](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.learning-languages)</sub>
+- Erlacher told ASRP.media that his studies showed practice in lucid dreams can improve simple movements such as finger tapping. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.motor-learning](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.motor-learning)</sub>
+- Erlacher told ASRP.media that no cue device guarantees a lucid dream and that there is still no easy way in; it takes practice. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.no-perfect-device](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.no-perfect-device)</sub>
+- Erlacher: lucid-dream frequency rises with daily practice and falls when practice stops (his own experience). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.practice-drops](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.practice-drops)</sub>
+- Erlacher: lucid dreamers mostly use the state for fun (about 80% in his survey); skill training comes fourth or fifth. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-erlacher.uses-80-fun](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.uses-80-fun)</sub>
+- In November 2023 ASRP.media published an interview with sport scientist Daniel Erlacher on practising motor skills in lucid dreams. (caveat) <sub>[asrp-media-interview-2023-erlacher.what](../../docs/facts/asrp-media-interview-2023-erlacher.md#asrp-media-interview-2023-erlacher.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Prof. Michael Schredl, "This is a real experience" (2023-03-10)</b> (4)</summary>
 
-- Schredl, in an ASRP.media interview: a dream is a subjective experience during sleep, not a separate reality, yet a real experience for the dreamer. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-schredl.dream-is-real-experience</sub>
-- Schredl told ASRP.media that evidence on substances and foods for lucid dreaming is inconclusive and he gives no recommendations. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-schredl.no-food-substance-advice</sub>
-- In the interview Schredl points to the 2021 real-time dialogue study (Konkoly et al., Current Biology) and to his own 2021 one-session imagery-rehearsal study for nightmares. (caveat) <sub>asrp-media-interview-2023-schredl.two-key-works</sub>
-- ASRP.media published a short interview with dream researcher Michael Schredl in March 2023. (caveat) <sub>asrp-media-interview-2023-schredl.what</sub>
+- Schredl, in an ASRP.media interview: a dream is a subjective experience during sleep, not a separate reality, yet a real experience for the dreamer. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-schredl.dream-is-real-experience](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.dream-is-real-experience)</sub>
+- Schredl told ASRP.media that evidence on substances and foods for lucid dreaming is inconclusive and he gives no recommendations. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-schredl.no-food-substance-advice](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.no-food-substance-advice)</sub>
+- In the interview Schredl points to the 2021 real-time dialogue study (Konkoly et al., Current Biology) and to his own 2021 one-session imagery-rehearsal study for nightmares. (caveat) <sub>[asrp-media-interview-2023-schredl.two-key-works](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.two-key-works)</sub>
+- ASRP.media published a short interview with dream researcher Michael Schredl in March 2023. (caveat) <sub>[asrp-media-interview-2023-schredl.what](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Prof. Samuil Gorelik, "Cybernetics, space and microflora" (2023-05-25)</b> (4)</summary>
 
-- Gorelik told ASRP.media that astrology should not be revived, while rhythm research may give better-grounded forecasting. (caveat) <sub>asrp-media-interview-2023-gorelik.astrology-no</sub>
-- Gorelik separates established circadian findings from his own unconfirmed hypotheses in the interview. (caveat) <sub>asrp-media-interview-2023-gorelik.rhythms-accepted</sub>
-- ASRP.media printed an outside scientist's caution on shared dreams: an academic vote is not proof, and the hypothesis must first be stated and tested (Gorelik, 2023). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-gorelik.skeptic-on-shared-dream</sub>
-- In May 2023 ASRP.media published an interview with Samuil Gorelik on sleep physiology and mathematical models. (caveat) <sub>asrp-media-interview-2023-gorelik.what</sub>
+- Gorelik told ASRP.media that astrology should not be revived, while rhythm research may give better-grounded forecasting. (caveat) <sub>[asrp-media-interview-2023-gorelik.astrology-no](../../docs/facts/asrp-media-interview-2023-gorelik.md#asrp-media-interview-2023-gorelik.astrology-no)</sub>
+- Gorelik separates established circadian findings from his own unconfirmed hypotheses in the interview. (caveat) <sub>[asrp-media-interview-2023-gorelik.rhythms-accepted](../../docs/facts/asrp-media-interview-2023-gorelik.md#asrp-media-interview-2023-gorelik.rhythms-accepted)</sub>
+- ASRP.media printed an outside scientist's caution on shared dreams: an academic vote is not proof, and the hypothesis must first be stated and tested (Gorelik, 2023). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-gorelik.skeptic-on-shared-dream](../../docs/facts/asrp-media-interview-2023-gorelik.md#asrp-media-interview-2023-gorelik.skeptic-on-shared-dream)</sub>
+- In May 2023 ASRP.media published an interview with Samuil Gorelik on sleep physiology and mathematical models. (caveat) <sub>[asrp-media-interview-2023-gorelik.what](../../docs/facts/asrp-media-interview-2023-gorelik.md#asrp-media-interview-2023-gorelik.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Prof. Vladimir Dorokhov, "A chance shared dream led to a unique study of lucid dreaming" (2023-04-18)</b> (6)</summary>
 
-- Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-dorokhov.academic-council</sub>
-- Dorokhov, in an ASRP.media interview: dialogue with a dreamer is a way to study dreams objectively rather than from reports after waking. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-dorokhov.dialogue-objective-tool</sub>
-- Dorokhov says his laboratory's dialogue-with-a-sleeper results (one experienced dreamer) appeared in a Russian journal and were dropped from the international joint paper (his account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-dorokhov.dialogue-study-dropped</sub>
-- Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-dorokhov.keys-2021-comment</sub>
-- Dorokhov told ASRP.media a personal anecdote of two sleeping co-workers talking to each other about their shared work; it is an anecdote, and the dreams themselves were not verified. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>asrp-media-interview-2023-dorokhov.sleep-talk-anecdote</sub>
-- In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous Activity and Neurophysiology, RAS). (caveat) <sub>asrp-media-interview-2023-dorokhov.what</sub>
+- Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.academic-council](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council)</sub>
+- Dorokhov, in an ASRP.media interview: dialogue with a dreamer is a way to study dreams objectively rather than from reports after waking. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.dialogue-objective-tool](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-objective-tool)</sub>
+- Dorokhov says his laboratory's dialogue-with-a-sleeper results (one experienced dreamer) appeared in a Russian journal and were dropped from the international joint paper (his account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.dialogue-study-dropped](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-study-dropped)</sub>
+- Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.keys-2021-comment](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment)</sub>
+- Dorokhov told ASRP.media a personal anecdote of two sleeping co-workers talking to each other about their shared work; it is an anecdote, and the dreams themselves were not verified. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.sleep-talk-anecdote](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.sleep-talk-anecdote)</sub>
+- In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous Activity and Neurophysiology, RAS). (caveat) <sub>[asrp-media-interview-2023-dorokhov.what](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.what)</sub>
 
 </details>
 
 <details><summary><b>Banchenko, "What motivates the wealthy and influential to fund research on lucid…</b> (2)</summary>
 
-- The essay leans on van Eeden 1913, Hervey de Saint-Denys 1867, LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers). (caveat) <sub>press-2022-01-25-fund-lucid-dream-research.history-refs</sub>
-- In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru. (caveat) <sub>press-2022-01-25-fund-lucid-dream-research.what</sub>
+- The essay leans on van Eeden 1913, Hervey de Saint-Denys 1867, LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers). (caveat) <sub>[press-2022-01-25-fund-lucid-dream-research.history-refs](../../docs/facts/press-2022-01-25-fund-lucid-dream-research.md#press-2022-01-25-fund-lucid-dream-research.history-refs)</sub>
+- In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru. (caveat) <sub>[press-2022-01-25-fund-lucid-dream-research.what](../../docs/facts/press-2022-01-25-fund-lucid-dream-research.md#press-2022-01-25-fund-lucid-dream-research.what)</sub>
 
 </details>
 
 <details><summary><b>Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21</b> (3)</summary>
 
-- General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment. (caveat) <sub>press-2022-12-21-mospravda-insomnia.daylight-advice</sub>
-- A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party figure). (caveat) <sub>press-2022-12-21-mospravda-insomnia.sber-figures</sub>
-- In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia. (caveat) <sub>press-2022-12-21-mospravda-insomnia.what</sub>
+- General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment. (caveat) <sub>[press-2022-12-21-mospravda-insomnia.daylight-advice](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice)</sub>
+- A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party figure). (caveat) <sub>[press-2022-12-21-mospravda-insomnia.sber-figures](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.sber-figures)</sub>
+- In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia. (caveat) <sub>[press-2022-12-21-mospravda-insomnia.what](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.what)</sub>
 
 </details>
 
 <details><summary><b>Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16</b> (2)</summary>
 
-- The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices. (caveat) <sub>press-2023-06-16-tproger-ai-lucid-dreams.architecture</sub>
-- In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports. (caveat) <sub>press-2023-06-16-tproger-ai-lucid-dreams.what</sub>
+- The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language model, built as TypeScript microservices. (caveat) <sub>[press-2023-06-16-tproger-ai-lucid-dreams.architecture](../../docs/facts/press-2023-06-16-tproger-ai-lucid-dreams.md#press-2023-06-16-tproger-ai-lucid-dreams.architecture)</sub>
+- In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports. (caveat) <sub>[press-2023-06-16-tproger-ai-lucid-dreams.what](../../docs/facts/press-2023-06-16-tproger-ai-lucid-dreams.md#press-2023-06-16-tproger-ai-lucid-dreams.what)</sub>
 
 </details>
 
 <details><summary><b>Kutsina, "Keys to the Subconscious. What are Lucid Dreams and What Are They For?", AiF Samara, 2021-11-17</b> (3)</summary>
 
-- The article retells the Dalí spoon-and-basin nap anecdote as an example of dreams feeding art. (caveat) <sub>press-2021-11-17-aif-keys-to-subconscious.dali-pushkin</sub>
-- An independent psychotherapist and sleep specialist quoted beside ASRP in 2021 warned that deliberate lucid dreaming is not fully studied and may be unsuitable for people with unstable mental health. (caveat) <sub>press-2021-11-17-aif-keys-to-subconscious.polyakov-caution</sub>
-- In November 2021 AiF Samara published an article on lucid dreams with Denis Banchenko and two independent sleep specialists. (caveat) <sub>press-2021-11-17-aif-keys-to-subconscious.what</sub>
+- The article retells the Dalí spoon-and-basin nap anecdote as an example of dreams feeding art. (caveat) <sub>[press-2021-11-17-aif-keys-to-subconscious.dali-pushkin](../../docs/facts/press-2021-11-17-aif-keys-to-subconscious.md#press-2021-11-17-aif-keys-to-subconscious.dali-pushkin)</sub>
+- An independent psychotherapist and sleep specialist quoted beside ASRP in 2021 warned that deliberate lucid dreaming is not fully studied and may be unsuitable for people with unstable mental health. (caveat) <sub>[press-2021-11-17-aif-keys-to-subconscious.polyakov-caution](../../docs/facts/press-2021-11-17-aif-keys-to-subconscious.md#press-2021-11-17-aif-keys-to-subconscious.polyakov-caution)</sub>
+- In November 2021 AiF Samara published an article on lucid dreams with Denis Banchenko and two independent sleep specialists. (caveat) <sub>[press-2021-11-17-aif-keys-to-subconscious.what](../../docs/facts/press-2021-11-17-aif-keys-to-subconscious.md#press-2021-11-17-aif-keys-to-subconscious.what)</sub>
 
 </details>
 
 <details><summary><b>Kutsina, Blokhina, Banchenko, "The future belongs to dreams", AiF Samara, 2022-02-22</b> (1)</summary>
 
-- AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko. (caveat) <sub>press-2022-02-22-future-belongs-to-dreams.what</sub>
+- AiF Samara ran an article on lucid-dream research in February 2022, co-bylined by Denis Banchenko. (caveat) <sub>[press-2022-02-22-future-belongs-to-dreams.what](../../docs/facts/press-2022-02-22-future-belongs-to-dreams.md#press-2022-02-22-future-belongs-to-dreams.what)</sub>
 
 </details>
 
@@ -587,172 +587,172 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site. (caveat) <sub>ai-agents.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site. (caveat) <sub>[ai-agents.public-catalog-entry-2026-12-21](../../docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Arcanum12th.education</b> (15)</summary>
 
-- The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>arcanum12th-education.about-page-self-description</sub>
-- The platform catalogue has 14 courses. <sub>arcanum12th-education.catalogue-14-courses</sub>
-- On the live platform two courses (lucid dreams, tarot) carry most of the lessons. (caveat) <sub>arcanum12th-education.catalogue-lessons-62-of-14</sub>
-- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>arcanum12th-education.courses-catalog-15-courses-2026-12-21</sub>
-- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>arcanum12th-education.courses-catalog-editorial-rules</sub>
-- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice. (caveat) <sub>arcanum12th-education.courses-catalog-frames</sub>
-- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>arcanum12th-education.courses-catalog-from-courses-hub</sub>
-- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>arcanum12th-education.courses-catalog-groups</sub>
-- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>arcanum12th-education.courses-catalog-licence</sub>
-- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>arcanum12th-education.courses-catalog-repo-public</sub>
-- The school's public article archive holds 68 articles. (caveat) <sub>arcanum12th-education.hub-article-counts-disagree</sub>
-- The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>arcanum12th-education.hub-layers</sub>
-- The school landing promotes ASRP.media. <sub>arcanum12th-education.landing-cross-promotes-media</sub>
-- Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction. (caveat) <sub>arcanum12th-education.lessons-zero-8-of-14</sub>
-- The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course. (caveat) <sub>arcanum12th-education.site-course-cards-dream-tarot-artifacts</sub>
+- The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
+- The platform catalogue has 14 courses. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
+- On the live platform two courses (lucid dreams, tarot) carry most of the lessons. (caveat) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
+- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
+- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
+- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice. (caveat) <sub>[arcanum12th-education.courses-catalog-frames](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
+- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
+- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>[arcanum12th-education.courses-catalog-groups](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
+- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
+- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- The school's public article archive holds 68 articles. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
+- The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
+- The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
+- Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
+- The school site lists a 33-lesson lucid-dreaming course and a 25-lesson tarot course. (caveat) <sub>[arcanum12th-education.site-course-cards-dream-tarot-artifacts](../../docs/facts/arcanum12th-education.md#arcanum12th-education.site-course-cards-dream-tarot-artifacts)</sub>
 
 </details>
 
 <details><summary><b>Arcanum12th BOT</b> (2)</summary>
 
-- ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>arcanum12th-bot.media-chain</sub>
-- The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>arcanum12th-bot.origin-2023-media</sub>
+- ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
+- The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
 </details>
 
 <details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (10)</summary>
 
-- In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>artifacts.artifact-definition-2020</sub>
-- In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy. (caveat) <sub>artifacts.assembly-point-fixed-by-artifacts</sub>
-- The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>artifacts.channels-as-data-lines</sub>
-- The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>artifacts.course-shape</sub>
-- A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>artifacts.daat-ver-2-origin-story</sub>
-- The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>artifacts.hub-lessons</sub>
-- In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>artifacts.link-object-to-person-ar-analogy</sub>
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>artifacts.public-catalog-entry-2026-12-21</sub>
-- The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>artifacts.seven-base-courses</sub>
-- The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. (caveat) <sub>artifacts.tarot-as-tuning-glyphs</sub>
+- In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
+- In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
+- The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
+- The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
+- A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
+- The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
+- In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>[artifacts.link-object-to-person-ar-analogy](../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
+- The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>[artifacts.seven-base-courses](../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
+- The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
 </details>
 
 <details><summary><b>Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)</b> (6)</summary>
 
-- A 2020 school text compares chakras to ports on a computer. (caveat) <sub>sixth-channel-tarot-spread-article-2020.chakras-as-ports</sub>
-- The school teaches attraction (6th arcanum) and bond (15th arcanum) as two different stages. (caveat) <sub>sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel</sub>
-- In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the 15th is for bonds already formed. (caveat) <sub>sixth-channel-tarot-spread-article-2020.spread-purpose</sub>
-- The spread is laid out after the picture on the Lovers card: one side of the table for each person. (caveat) <sub>sixth-channel-tarot-spread-article-2020.spread-rule</sub>
-- In the school's map the dream state has its own place on the Tree, in the column of the future. (caveat) <sub>sixth-channel-tarot-spread-article-2020.tree-time-columns</sub>
-- The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020. (caveat) <sub>sixth-channel-tarot-spread-article-2020.what-it-is</sub>
+- A 2020 school text compares chakras to ports on a computer. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.chakras-as-ports](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.chakras-as-ports)</sub>
+- The school teaches attraction (6th arcanum) and bond (15th arcanum) as two different stages. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel)</sub>
+- In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the 15th is for bonds already formed. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.spread-purpose](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-purpose)</sub>
+- The spread is laid out after the picture on the Lovers card: one side of the table for each person. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.spread-rule](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-rule)</sub>
+- In the school's map the dream state has its own place on the Tree, in the column of the future. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.tree-time-columns](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.tree-time-columns)</sub>
+- The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.what-it-is](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)</b> (6)</summary>
 
-- The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope. (caveat) <sub>school-essays-magic-worldview-2020-2023.does-magic-exist-2023</sub>
-- The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>school-essays-magic-worldview-2020-2023.memoir-pieces</sub>
-- The school taught that a dream diary is not only a record: rereading it brings back the state of the dream. (caveat) <sub>school-essays-magic-worldview-2020-2023.secret-spell-dream-diary</sub>
-- In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. (caveat) <sub>school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact</sub>
-- In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. (caveat) <sub>school-essays-magic-worldview-2020-2023.totem-2021</sub>
-- About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>school-essays-magic-worldview-2020-2023.what-it-is</sub>
+- The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope. (caveat) <sub>[school-essays-magic-worldview-2020-2023.does-magic-exist-2023](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.does-magic-exist-2023)</sub>
+- The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
+- The school taught that a dream diary is not only a record: rereading it brings back the state of the dream. (caveat) <sub>[school-essays-magic-worldview-2020-2023.secret-spell-dream-diary](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)</sub>
+- In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. (caveat) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
+- In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
+- About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>body-building.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[body-building.public-catalog-entry-2026-12-21](../../docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Breathing practices (course repo breathing-practices-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>breathing-practices.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>[breathing-practices.public-catalog-entry-2026-12-21](../../docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>communication-protocols.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[communication-protocols.public-catalog-entry-2026-12-21](../../docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (12)</summary>
 
-- The lecture treats everyday changes of viewpoint and altered states as one scale of "shift". (caveat) <sub>art-of-dreaming-first-gates-2020.assembly-point-degrees</sub>
-- The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to be written at once. (caveat) <sub>art-of-dreaming-first-gates-2020.assembly-point-fragmentarity</sub>
-- The lecture uses optics and extra-dimension physics as analogies for perception. (caveat) <sub>art-of-dreaming-first-gates-2020.assembly-point-physics-analogy</sub>
-- The school's lecture explains the "assembly point" with a camera obscura: we see only the part of the world our viewpoint lets through. (caveat) <sub>art-of-dreaming-first-gates-2020.assembly-point-thesis</sub>
-- The dreaming course shares its model of the person with the school's tarot course. (caveat) <sub>art-of-dreaming-first-gates-2020.cocoon-seven-bodies</sub>
-- In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>art-of-dreaming-first-gates-2020.cocoon-thesis</sub>
-- The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response in volunteers. (caveat) <sub>art-of-dreaming-first-gates-2020.consciousness-ans-lecture</sub>
-- The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. (caveat) <sub>art-of-dreaming-first-gates-2020.course-shape</sub>
-- In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether any trace of that can be measured. (caveat) <sub>art-of-dreaming-first-gates-2020.dreams-lecture-network-claim</sub>
-- The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark. (caveat) <sub>art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology</sub>
-- A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper it cites is about connectivity, not about extra dimensions of space. (caveat) <sub>art-of-dreaming-first-gates-2020.eleven-dimensions-thesis</sub>
-- Six lecture fragments of the 2020 dreaming course are published on the school site. (caveat) <sub>art-of-dreaming-first-gates-2020.fragments-on-hub</sub>
+- The lecture treats everyday changes of viewpoint and altered states as one scale of "shift". (caveat) <sub>[art-of-dreaming-first-gates-2020.assembly-point-degrees](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-degrees)</sub>
+- The 2020 lecture already says dream memory is lost unless memory is trained - the reason a dream journal has to be written at once. (caveat) <sub>[art-of-dreaming-first-gates-2020.assembly-point-fragmentarity](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-fragmentarity)</sub>
+- The lecture uses optics and extra-dimension physics as analogies for perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.assembly-point-physics-analogy](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-physics-analogy)</sub>
+- The school's lecture explains the "assembly point" with a camera obscura: we see only the part of the world our viewpoint lets through. (caveat) <sub>[art-of-dreaming-first-gates-2020.assembly-point-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis)</sub>
+- The dreaming course shares its model of the person with the school's tarot course. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies)</sub>
+- In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
+- The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response in volunteers. (caveat) <sub>[art-of-dreaming-first-gates-2020.consciousness-ans-lecture](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.consciousness-ans-lecture)</sub>
+- The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- In 2020 the school's founder taught that sleeping minds may form one network; ASRP's dream studies test whether any trace of that can be measured. (caveat) <sub>[art-of-dreaming-first-gates-2020.dreams-lecture-network-claim](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim)</sub>
+- The lecture teaches that light at night interrupts melatonin - the plain physiology behind keeping the bedroom dark. (caveat) <sub>[art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology)</sub>
+- A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper it cites is about connectivity, not about extra dimensions of space. (caveat) <sub>[art-of-dreaming-first-gates-2020.eleven-dimensions-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-thesis)</sub>
+- Six lecture fragments of the 2020 dreaming course are published on the school site. (caveat) <sub>[art-of-dreaming-first-gates-2020.fragments-on-hub](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.fragments-on-hub)</sub>
 
 </details>
 
 <details><summary><b>Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site. (caveat) <sub>embedded-systems.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site. (caveat) <sub>[embedded-systems.public-catalog-entry-2026-12-21](../../docs/facts/embedded-systems.md#embedded-systems.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Finsler geometry (course repo finsler-geometry-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules); details and purchase on the school site. (caveat) <sub>finsler-geometry.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules); details and purchase on the school site. (caveat) <sub>[finsler-geometry.public-catalog-entry-2026-12-21](../../docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>microelectronics.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[microelectronics.public-catalog-entry-2026-12-21](../../docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP Arcanum12th Extrasensory Course)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>extrasensory.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Robotics: systems design of robots (course repo robotics-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>robotics.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[robotics.public-catalog-entry-2026-12-21](../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>rtos-embedded-os.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[rtos-embedded-os.public-catalog-entry-2026-12-21](../../docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Security, SSH and debugging (course repo security-ssh-debugging-course, draft)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>security-ssh-debugging.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[security-ssh-debugging.public-catalog-entry-2026-12-21](../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Tarot course (12th Arcanum school; platform course and repo tarot-course)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>tarot.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[tarot.public-catalog-entry-2026-12-21](../../docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (7)</summary>
 
-- ASRP tested LLM agents inside its own school platform. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.adk-agent-course</sub>
-- ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.docling-asrp-science</sub>
-- The school has beginner lessons on digital electronics in Russian. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.electronics-lessons</sub>
-- ASRP's engineering articles name dream analysis among its research fields. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams</sub>
-- ASRP's CTO publishes practical engineering articles on the school site. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.kapustin-authored</sub>
-- A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review</sub>
-- Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.what-it-is</sub>
+- ASRP tested LLM agents inside its own school platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
+- ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
+- The school has beginner lessons on digital electronics in Russian. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
+- ASRP's engineering articles name dream analysis among its research fields. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
+- ASRP's CTO publishes practical engineering articles on the school site. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
+- A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
+- Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.what-it-is](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>lucid-dreams.public-catalog-entry-2026-12-21</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -761,32 +761,32 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (12)</summary>
 
-- The article proposes four mechanisms and presents them as things to test, not as findings. (caveat) <sub>crystals-chakras-article-2025.four-testable-pathways</sub>
-- The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework. (caveat) <sub>crystals-chakras-article-2025.hammerschlag-2015-verified</sub>
-- ASRP's own 2025 article says hyperbolic fields have no stable experimental support yet and must be called hypothetical. (caveat) <sub>crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical</sub>
-- The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow and alpha activity; no control condition is described. (caveat) <sub>crystals-chakras-article-2025.lai-2012-eeg-as-reported</sub>
-- The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product. (caveat) <sub>crystals-chakras-article-2025.no-conclusion-no-product</sub>
-- The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study. (caveat) <sub>crystals-chakras-article-2025.outside-sources</sub>
-- The article says in its own words that the evidence is small-sample and does not allow firm conclusions. (caveat) <sub>crystals-chakras-article-2025.own-limits-statement</sub>
-- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>crystals-chakras-article-2025.pmc8981232-identified</sub>
-- The article maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis. (caveat) <sub>crystals-chakras-article-2025.seven-centres-table</sub>
-- The article proposes reading "energy centres" as nerve-and-gland nodes and asks whether a crystal's ordered lattice could couple to them through known physics; it is a hypothesis, not a result. (caveat) <sub>crystals-chakras-article-2025.thesis</sub>
-- Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the sharp resonance used in quartz microbalance sensors. (caveat) <sub>crystals-chakras-article-2025.two-verifiable-crystal-properties</sub>
-- ASRP's school published an article on crystals and the body's "energy centres" in September 2025. (caveat) <sub>crystals-chakras-article-2025.what-it-is</sub>
+- The article proposes four mechanisms and presents them as things to test, not as findings. (caveat) <sub>[crystals-chakras-article-2025.four-testable-pathways](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.four-testable-pathways)</sub>
+- The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework. (caveat) <sub>[crystals-chakras-article-2025.hammerschlag-2015-verified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.hammerschlag-2015-verified)</sub>
+- ASRP's own 2025 article says hyperbolic fields have no stable experimental support yet and must be called hypothetical. (caveat) <sub>[crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical)</sub>
+- The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow and alpha activity; no control condition is described. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-eeg-as-reported](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-eeg-as-reported)</sub>
+- The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product. (caveat) <sub>[crystals-chakras-article-2025.no-conclusion-no-product](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.no-conclusion-no-product)</sub>
+- The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study. (caveat) <sub>[crystals-chakras-article-2025.outside-sources](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.outside-sources)</sub>
+- The article says in its own words that the evidence is small-sample and does not allow firm conclusions. (caveat) <sub>[crystals-chakras-article-2025.own-limits-statement](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.own-limits-statement)</sub>
+- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
+- The article maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis. (caveat) <sub>[crystals-chakras-article-2025.seven-centres-table](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.seven-centres-table)</sub>
+- The article proposes reading "energy centres" as nerve-and-gland nodes and asks whether a crystal's ordered lattice could couple to them through known physics; it is a hypothesis, not a result. (caveat) <sub>[crystals-chakras-article-2025.thesis](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.thesis)</sub>
+- Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the sharp resonance used in quartz microbalance sensors. (caveat) <sub>[crystals-chakras-article-2025.two-verifiable-crystal-properties](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.two-verifiable-crystal-properties)</sub>
+- ASRP's school published an article on crystals and the body's "energy centres" in September 2025. (caveat) <sub>[crystals-chakras-article-2025.what-it-is](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.what-it-is)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (2)</summary>
 
-- The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. (caveat) <sub>hyperbolic-daat-crystal.first-appearance-crystal-chakras</sub>
-- A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). (caveat) <sub>hyperbolic-daat-crystal.osf-m9h6g</sub>
+- The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. (caveat) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
+- A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
 <details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (2)</summary>
 
-- Only the plant study's blind image test includes a flip control for position bias. <sub>study-toolchain.blind-photo-protocol</sub>
-- The image-scoring code of the yeast study was modelled on the plasma study's code. <sub>study-toolchain.provider-layer-lineage</sub>
+- Only the plant study's blind image test includes a flip control for position bias. <sub>[study-toolchain.blind-photo-protocol](../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol)</sub>
+- The image-scoring code of the yeast study was modelled on the plasma study's code. <sub>[study-toolchain.provider-layer-lineage](../../docs/facts/study-toolchain.md#study-toolchain.provider-layer-lineage)</sub>
 
 </details>
 
@@ -795,51 +795,51 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP.media</b> (35)</summary>
 
-- Describe the block as third-party mentions archived in the press repo, not as a count of outlets. (caveat) <sub>asrp-media.about-us-seven-topics-stated</sub>
-- ASRP's outside media activity peaked in 2023 and has been almost silent since 2025. (caveat) <sub>asrp-media.activity-by-year-2026-11-21</sub>
-- Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024. (caveat) <sub>asrp-media.articles-2023-cluster</sub>
-- Interview-stage statements; the study is documented separately. (caveat) <sub>asrp-media.asrpart-2024-12-18</sub>
-- "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024) (caveat) <sub>asrp-media.asrpart-forgetting-quote</sub>
-- The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. (caveat) <sub>asrp-media.asrpart-method-plan</sub>
-- The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators. (caveat) <sub>asrp-media.asrpart-outside-artists</sub>
-- ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas. (caveat) <sub>asrp-media.asrpart-three-paintings</sub>
-- ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024. (caveat) <sub>asrp-media.asrpart-what</sub>
-- The media archive also covers the 2025 BlockJam event. (caveat) <sub>asrp-media.blockjam-2025-09-10</sub>
-- Media articles lead readers to the dream-diary bot. <sub>asrp-media.bot-cta-in-articles</sub>
-- Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others. (caveat) <sub>asrp-media.coverage-gaps-2026-11-21</sub>
-- Latest dated media item in the mirror is 2025-12. (caveat) <sub>asrp-media.dubna-2025-12-09</sub>
-- ASRP.media began on 10 March 2023; its early articles are cited in later papers. (caveat) <sub>asrp-media.first-articles-2023-03-10</sub>
-- Describe the ladder as ASRP's own plan for how channels should work together. (caveat) <sub>asrp-media.frequency-ladder</sub>
-- Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know" and said prophetic dreams would need experiments. Reuse of his words needs his permission. (caveat) <sub>asrp-media.giza-brain-sand-declined</sub>
-- The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission. (caveat) <sub>asrp-media.giza-theory-unfinished</sub>
-- The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation. (caveat) <sub>asrp-media.giza-ufo-skeptic</sub>
-- In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time. (caveat) <sub>asrp-media.giza-what</sub>
-- The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies. (caveat) <sub>asrp-media.hyperbolic-fields-2025-03-12</sub>
-- Some ASRP papers cite ASRP.media interviews as sources. (caveat) <sub>asrp-media.journal-cites-media</sub>
-- The journal is ASRP's own self-published venue. (caveat) <sub>asrp-media.journal-creator-line</sub>
-- Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>asrp-media.journal-listed-as-channel</sub>
-- The asrp.media site itself does not carry the 100+ articles / 13 languages counter. (caveat) <sub>asrp-media.landing-shell-no-100-articles-claim</sub>
-- We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered by". (caveat) <sub>asrp-media.no-independent-coverage-2026-11-21</sub>
-- UAP appears in media in 2025-08 as an interview. (caveat) <sub>asrp-media.ot-temnoj-2025-08-10</sub>
-- ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru. (caveat) <sub>asrp-media.outlets-tally-2026-11-21</sub>
-- ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods. (caveat) <sub>asrp-media.outside-voices-register</sub>
-- Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. (caveat) <sub>asrp-media.press-archive-24-live-5-not-found</sub>
-- The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications. (caveat) <sub>asrp-media.press-archive-61-entries-2026-12-14</sub>
-- Much of ASRP's outside media is its own material re-told in new outlets. (caveat) <sub>asrp-media.repetition-pattern-2026-11-21</sub>
-- ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>asrp-media.site-about-scope</sub>
-- ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>asrp-media.site-live-2026-11-21</sub>
-- ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>asrp-media.tone-2026-11-21</sub>
-- An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025). (caveat) <sub>asrp-media.you-have-match-2024-10-06</sub>
+- Describe the block as third-party mentions archived in the press repo, not as a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
+- ASRP's outside media activity peaked in 2023 and has been almost silent since 2025. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
+- Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024. (caveat) <sub>[asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)</sub>
+- Interview-stage statements; the study is documented separately. (caveat) <sub>[asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18)</sub>
+- "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024) (caveat) <sub>[asrp-media.asrpart-forgetting-quote](../../docs/facts/asrp-media.md#asrp-media.asrpart-forgetting-quote)</sub>
+- The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. (caveat) <sub>[asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)</sub>
+- The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators. (caveat) <sub>[asrp-media.asrpart-outside-artists](../../docs/facts/asrp-media.md#asrp-media.asrpart-outside-artists)</sub>
+- ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas. (caveat) <sub>[asrp-media.asrpart-three-paintings](../../docs/facts/asrp-media.md#asrp-media.asrpart-three-paintings)</sub>
+- ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024. (caveat) <sub>[asrp-media.asrpart-what](../../docs/facts/asrp-media.md#asrp-media.asrpart-what)</sub>
+- The media archive also covers the 2025 BlockJam event. (caveat) <sub>[asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
+- Media articles lead readers to the dream-diary bot. <sub>[asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
+- Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others. (caveat) <sub>[asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
+- Latest dated media item in the mirror is 2025-12. (caveat) <sub>[asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
+- ASRP.media began on 10 March 2023; its early articles are cited in later papers. (caveat) <sub>[asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
+- Describe the ladder as ASRP's own plan for how channels should work together. (caveat) <sub>[asrp-media.frequency-ladder](../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
+- Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know" and said prophetic dreams would need experiments. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-brain-sand-declined](../../docs/facts/asrp-media.md#asrp-media.giza-brain-sand-declined)</sub>
+- The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission. (caveat) <sub>[asrp-media.giza-theory-unfinished](../../docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished)</sub>
+- The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation. (caveat) <sub>[asrp-media.giza-ufo-skeptic](../../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)</sub>
+- In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time. (caveat) <sub>[asrp-media.giza-what](../../docs/facts/asrp-media.md#asrp-media.giza-what)</sub>
+- The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies. (caveat) <sub>[asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)</sub>
+- Some ASRP papers cite ASRP.media interviews as sources. (caveat) <sub>[asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media)</sub>
+- The journal is ASRP's own self-published venue. (caveat) <sub>[asrp-media.journal-creator-line](../../docs/facts/asrp-media.md#asrp-media.journal-creator-line)</sub>
+- Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>[asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
+- The asrp.media site itself does not carry the 100+ articles / 13 languages counter. (caveat) <sub>[asrp-media.landing-shell-no-100-articles-claim](../../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)</sub>
+- We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered by". (caveat) <sub>[asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)</sub>
+- UAP appears in media in 2025-08 as an interview. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
+- ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru. (caveat) <sub>[asrp-media.outlets-tally-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
+- ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods. (caveat) <sub>[asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
+- Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
+- The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
+- Much of ASRP's outside media is its own material re-told in new outlets. (caveat) <sub>[asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
+- ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
+- ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
+- ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>[asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
+- An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025). (caveat) <sub>[asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06)</sub>
 
 </details>
 
 <details><summary><b>asrp.tech</b> (5)</summary>
 
-- The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>asrp-tech.about-podcast-embed-2026-11-21</sub>
-- GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. <sub>asrp-tech.events-page-gfs-hackathon-demonstration</sub>
-- ASRP lists nine public partners on its collaborations page. <sub>asrp-tech.public-partner-count</sub>
-- ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>asrp-tech.site-about-scope</sub>
-- ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. (caveat) <sub>asrp-tech.site-events-2025-2026</sub>
+- The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
+- GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
+- ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
+- ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
 
 </details>
 
@@ -848,225 +848,225 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07)</b> (2)</summary>
 
-- ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's own project or result. (caveat) <sub>asrp-media-blockjam-interviews-2025.five-days-incubator</sub>
-- ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025. (caveat) <sub>asrp-media-blockjam-interviews-2025.what</sub>
+- ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's own project or result. (caveat) <sub>[asrp-media-blockjam-interviews-2025.five-days-incubator](../../docs/facts/asrp-media-blockjam-interviews-2025.md#asrp-media-blockjam-interviews-2025.five-days-incubator)</sub>
+- ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025. (caveat) <sub>[asrp-media-blockjam-interviews-2025.what](../../docs/facts/asrp-media-blockjam-interviews-2025.md#asrp-media-blockjam-interviews-2025.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09)</b> (4)</summary>
 
-- The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second. (caveat) <sub>asrp-media-dubna-interview-2025.no-practical-use</sub>
-- A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium atoms in 40 days in its first run (his figure). (caveat) <sub>asrp-media-dubna-interview-2025.physics-content</sub>
-- Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains. (caveat) <sub>asrp-media-dubna-interview-2025.seventy-atoms-figure</sub>
-- In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements. (caveat) <sub>asrp-media-dubna-interview-2025.what</sub>
+- The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second. (caveat) <sub>[asrp-media-dubna-interview-2025.no-practical-use](../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.no-practical-use)</sub>
+- A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium atoms in 40 days in its first run (his figure). (caveat) <sub>[asrp-media-dubna-interview-2025.physics-content](../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.physics-content)</sub>
+- Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains. (caveat) <sub>[asrp-media-dubna-interview-2025.seventy-atoms-figure](../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.seventy-atoms-figure)</sub>
+- In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements. (caveat) <sub>[asrp-media-dubna-interview-2025.what](../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media interview with Denis Banchenko, "From the dark side of the Force to the light of knowledge of a new time" (2025-08-10)</b> (6)</summary>
 
-- Founder's line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed." (caveat) <sub>asrp-media-banchenko-uap-interview-2025.art-civilisation-quote</sub>
-- Safe physics anchor: frame dragging by the rotating Earth was measured by Gravity Probe B. "Hidden by official science" is not accurate: gravitoelectromagnetism is textbook general relativity. (caveat) <sub>asrp-media-banchenko-uap-interview-2025.gem-physics</sub>
-- In the shared-dream study the group gave participants its own jokes, short phrases and little-known artworks to share during the day (founder's description, 2025). (caveat) <sub>asrp-media-banchenko-uap-interview-2025.own-memes-method</sub>
-- Safe anchors for a UAP archive page: the 26 July 2023 congressional hearing (Grusch testimony under oath) and the Galileo Project (2021, privately funded). The Silurian hypothesis paper is a thought experiment, not confirmation. (caveat) <sub>asrp-media-banchenko-uap-interview-2025.public-events-cited</sub>
-- In August 2025 ASRP.media published a long programmatic interview with ASRP's founder on attention, UAP and art. (caveat) <sub>asrp-media-banchenko-uap-interview-2025.what</sub>
-- ASRP says it built its own media outlet to give independent researchers a voice. (caveat) <sub>asrp-media-banchenko-uap-interview-2025.why-own-media</sub>
+- Founder's line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed." (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.art-civilisation-quote](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.art-civilisation-quote)</sub>
+- Safe physics anchor: frame dragging by the rotating Earth was measured by Gravity Probe B. "Hidden by official science" is not accurate: gravitoelectromagnetism is textbook general relativity. (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.gem-physics](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.gem-physics)</sub>
+- In the shared-dream study the group gave participants its own jokes, short phrases and little-known artworks to share during the day (founder's description, 2025). (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.own-memes-method](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.own-memes-method)</sub>
+- Safe anchors for a UAP archive page: the 26 July 2023 congressional hearing (Grusch testimony under oath) and the Galileo Project (2021, privately funded). The Silurian hypothesis paper is a thought experiment, not confirmation. (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.public-events-cited](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.public-events-cited)</sub>
+- In August 2025 ASRP.media published a long programmatic interview with ASRP's founder on attention, UAP and art. (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.what](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.what)</sub>
+- ASRP says it built its own media outlet to give independent researchers a voice. (caveat) <sub>[asrp-media-banchenko-uap-interview-2025.why-own-media](../../docs/facts/asrp-media-banchenko-uap-interview-2025.md#asrp-media-banchenko-uap-interview-2025.why-own-media)</sub>
 
 </details>
 
 <details><summary><b>Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants</b> (14)</summary>
 
-- The authors are affiliated with the patent applicants; independent replication is not possible. (caveat) <sub>pub-chrono-regulatory.caveat-affiliation-proprietary</sub>
-- No ethical approval or donor consent is documented. (caveat) <sub>pub-chrono-regulatory.caveat-no-ethics</sub>
-- The plasma result is exploratory and not corrected for multiple comparisons. (caveat) <sub>pub-chrono-regulatory.caveat-p-0.027-multiplicity</sub>
-- The plant experiment has not been carried out. (caveat) <sub>pub-chrono-regulatory.caveat-plants-rct-empty</sub>
-- The yeast effect appears in two of three cycles; the first cycle reverses it. (caveat) <sub>pub-chrono-regulatory.caveat-yeast-ch17</sub>
-- Self-published report (DOI 10.66082/asrp-2026-003); no peer review. (caveat) <sub>pub-chrono-regulatory.doi-first-hyperbolic-pub</sub>
-- The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed. (caveat) <sub>pub-chrono-regulatory.nine-limitations</sub>
-- In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which. (caveat) <sub>pub-chrono-regulatory.plasma-method-as-stated</sub>
-- When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts. (caveat) <sub>pub-chrono-regulatory.priming-finding</sub>
-- ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published journal. (caveat) <sub>pub-chrono-regulatory.published-2026-07-19</sub>
-- The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case. (caveat) <sub>pub-chrono-regulatory.rejects-water-memory-morphic</sub>
-- The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution. (caveat) <sub>pub-chrono-regulatory.scale-gap-radical-pair</sub>
-- The authors themselves call the result 'a signal, not proof'. (caveat) <sub>pub-chrono-regulatory.self-verdict-not-proof</sub>
-- In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed. (caveat) <sub>pub-chrono-regulatory.yeast-numbers-and-negative</sub>
+- The authors are affiliated with the patent applicants; independent replication is not possible. (caveat) <sub>[pub-chrono-regulatory.caveat-affiliation-proprietary](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-affiliation-proprietary)</sub>
+- No ethical approval or donor consent is documented. (caveat) <sub>[pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)</sub>
+- The plasma result is exploratory and not corrected for multiple comparisons. (caveat) <sub>[pub-chrono-regulatory.caveat-p-0.027-multiplicity](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)</sub>
+- The plant experiment has not been carried out. (caveat) <sub>[pub-chrono-regulatory.caveat-plants-rct-empty](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty)</sub>
+- The yeast effect appears in two of three cycles; the first cycle reverses it. (caveat) <sub>[pub-chrono-regulatory.caveat-yeast-ch17](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17)</sub>
+- Self-published report (DOI 10.66082/asrp-2026-003); no peer review. (caveat) <sub>[pub-chrono-regulatory.doi-first-hyperbolic-pub](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub)</sub>
+- The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed. (caveat) <sub>[pub-chrono-regulatory.nine-limitations](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.nine-limitations)</sub>
+- In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which. (caveat) <sub>[pub-chrono-regulatory.plasma-method-as-stated](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.plasma-method-as-stated)</sub>
+- When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts. (caveat) <sub>[pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding)</sub>
+- ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published journal. (caveat) <sub>[pub-chrono-regulatory.published-2026-07-19](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19)</sub>
+- The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case. (caveat) <sub>[pub-chrono-regulatory.rejects-water-memory-morphic](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.rejects-water-memory-morphic)</sub>
+- The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution. (caveat) <sub>[pub-chrono-regulatory.scale-gap-radical-pair](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair)</sub>
+- The authors themselves call the result 'a signal, not proof'. (caveat) <sub>[pub-chrono-regulatory.self-verdict-not-proof](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof)</sub>
+- In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed. (caveat) <sub>[pub-chrono-regulatory.yeast-numbers-and-negative](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.yeast-numbers-and-negative)</sub>
 
 </details>
 
 <details><summary><b>GFS — Global Forecasting System</b> (5)</summary>
 
-- GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. (caveat) <sub>gfs.definition</sub>
-- The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result. (caveat) <sub>gfs.idea-first-text-2024-10-06</sub>
-- The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. (caveat) <sub>gfs.paper-2024-dream-count-breakdown</sub>
-- The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. (caveat) <sub>gfs.paper-2024-self-critique</sub>
-- Each later ASRP paper in the forecasting line cites the earlier ones. <sub>gfs.publication-chain-cites</sub>
+- GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. (caveat) <sub>[gfs.definition](../../docs/facts/gfs.md#gfs.definition)</sub>
+- The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result. (caveat) <sub>[gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06)</sub>
+- The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. (caveat) <sub>[gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown)</sub>
+- The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. (caveat) <sub>[gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique)</sub>
+- Each later ASRP paper in the forecasting line cites the earlier ones. <sub>[gfs.publication-chain-cites](../../docs/facts/gfs.md#gfs.publication-chain-cites)</sub>
 
 </details>
 
 <details><summary><b>Grivtsova stress diagnosis and correction method</b> (1)</summary>
 
-- A stress diagnosis and management method by I. Grivtsova (publication #4). (caveat) <sub>grivtsova-method.definition</sub>
+- A stress diagnosis and management method by I. Grivtsova (publication #4). (caveat) <sub>[grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic field (H-field) theory</b> (2)</summary>
 
-- The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. (caveat) <sub>hyperbolic-field-theory.definition</sub>
-- ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. (caveat) <sub>hyperbolic-field-theory.first-appearance-asrp-text</sub>
+- The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated. (caveat) <sub>[hyperbolic-field-theory.definition](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition)</sub>
+- ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper. (caveat) <sub>[hyperbolic-field-theory.first-appearance-asrp-text](../../docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.first-appearance-asrp-text)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study</b> (2)</summary>
 
-- The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>hyperbolic-fish-caviar.osf-prereg-jgt3h</sub>
+- The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
+- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Plants Study</b> (2)</summary>
 
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>hyperbolic-plants.osf-prereg-jgt3h</sub>
-- The only plant data so far belong to the agricultural study's pilot. (caveat) <sub>hyperbolic-plants.pilot-data-lives-in-agricultural</sub>
+- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- The only plant data so far belong to the agricultural study's pilot. (caveat) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (18)</summary>
 
-- The agricultural study has no quantitative results and makes no separate IP claim. <sub>hyperbolic-agricultural.c21-no-results</sub>
-- Agricultural pilot reports are not proof of a treatment effect. <sub>hyperbolic-agricultural.c21-pilot</sub>
-- Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded. (caveat) <sub>hyperbolic-agricultural.exp29-design</sub>
-- A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>hyperbolic-agricultural.incoming-batch-2026-07-08</sub>
-- The agricultural study repository is public on GitHub. (caveat) <sub>hyperbolic-agricultural.live-repo-2026-11-20</sub>
-- A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. (caveat) <sub>hyperbolic-agricultural.llm-blind-panel-2026-06-16</sub>
-- Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says this may be a difference between samples, not a treatment effect. (caveat) <sub>hyperbolic-agricultural.microscopy-07-03-details</sub>
-- A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. (caveat) <sub>hyperbolic-agricultural.pattern-embedding-2026-07-03</sub>
-- Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy. (caveat) <sub>hyperbolic-agricultural.photo-set-labelled-pair</sub>
-- The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>hyperbolic-agricultural.photo-window-2026</sub>
-- One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference. (caveat) <sub>hyperbolic-agricultural.radish-frame-design</sub>
-- The agricultural study has no quantitative RCT results; the stated target ranges are plans. (caveat) <sub>hyperbolic-agricultural.s-agr-1</sub>
-- A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by pixel metrics. <sub>hyperbolic-agricultural.s-agr-2</sub>
-- Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. <sub>hyperbolic-agricultural.s-agr-3</sub>
-- The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. (caveat) <sub>hyperbolic-agricultural.s-agr-4</sub>
-- Channel 14, regolith survival and a crystal arm are claimed without any data. (caveat) <sub>hyperbolic-agricultural.s-agr-5</sub>
-- Percipient impressions on plant trays have no evidential value by the repo's own assessment. (caveat) <sub>hyperbolic-agricultural.s-agr-6</sub>
-- The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet. (caveat) <sub>hyperbolic-agricultural.substrate-matrix</sub>
+- The agricultural study has no quantitative results and makes no separate IP claim. <sub>[hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
+- Agricultural pilot reports are not proof of a treatment effect. <sub>[hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
+- Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded. (caveat) <sub>[hyperbolic-agricultural.exp29-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.exp29-design)</sub>
+- A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
+- The agricultural study repository is public on GitHub. (caveat) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
+- A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it. (caveat) <sub>[hyperbolic-agricultural.llm-blind-panel-2026-06-16](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.llm-blind-panel-2026-06-16)</sub>
+- Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says this may be a difference between samples, not a treatment effect. (caveat) <sub>[hyperbolic-agricultural.microscopy-07-03-details](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.microscopy-07-03-details)</sub>
+- A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. (caveat) <sub>[hyperbolic-agricultural.pattern-embedding-2026-07-03](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.pattern-embedding-2026-07-03)</sub>
+- Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy. (caveat) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
+- The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>[hyperbolic-agricultural.photo-window-2026](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
+- One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference. (caveat) <sub>[hyperbolic-agricultural.radish-frame-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- The agricultural study has no quantitative RCT results; the stated target ranges are plans. (caveat) <sub>[hyperbolic-agricultural.s-agr-1](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-1)</sub>
+- A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by pixel metrics. <sub>[hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2)</sub>
+- Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. <sub>[hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)</sub>
+- The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. (caveat) <sub>[hyperbolic-agricultural.s-agr-4](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-4)</sub>
+- Channel 14, regolith survival and a crystal arm are claimed without any data. (caveat) <sub>[hyperbolic-agricultural.s-agr-5](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-5)</sub>
+- Percipient impressions on plant trays have no evidential value by the repo's own assessment. (caveat) <sub>[hyperbolic-agricultural.s-agr-6](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6)</sub>
+- The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet. (caveat) <sub>[hyperbolic-agricultural.substrate-matrix](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.substrate-matrix)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (20)</summary>
 
-- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>hyperbolic-blood-plasma.c19-data</sub>
-- The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. (caveat) <sub>hyperbolic-blood-plasma.c19-data-unlocated</sub>
-- The -37%/-42% figures come from a detector with over 95% false positives. <sub>hyperbolic-blood-plasma.c19-detector</sub>
-- The authors state the result does not survive multiplicity correction. <sub>hyperbolic-blood-plasma.c19-multiplicity</sub>
-- The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. <sub>hyperbolic-blood-plasma.c19-pvalue</sub>
-- Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory. (caveat) <sub>hyperbolic-blood-plasma.comparative-llm-2026-03-12</sub>
-- The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024. (caveat) <sub>hyperbolic-blood-plasma.comparative-llm-p-exact</sub>
-- The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>hyperbolic-blood-plasma.data-collection-2026-01-24</sub>
-- Donor-level files of the plasma study are under review; use aggregates only. (caveat) <sub>hyperbolic-blood-plasma.donor-files-under-review</sub>
-- The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>hyperbolic-blood-plasma.file-inventory-2026-11-19</sub>
-- The plasma study repository is public on GitHub. (caveat) <sub>hyperbolic-blood-plasma.live-repo-2026-11-20</sub>
-- A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable. <sub>hyperbolic-blood-plasma.llm-report-2026-02-26</sub>
-- The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). (caveat) <sub>hyperbolic-blood-plasma.osf-prereg-8q42f</sub>
-- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>hyperbolic-blood-plasma.s-blp-1</sub>
-- The 11-of-19 result is one model run and cannot be separated from position preference. <sub>hyperbolic-blood-plasma.s-blp-2</sub>
-- Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict. <sub>hyperbolic-blood-plasma.s-blp-3</sub>
-- The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. <sub>hyperbolic-blood-plasma.s-blp-4</sub>
-- The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42% have no test. (caveat) <sub>hyperbolic-blood-plasma.s-blp-5</sub>
-- No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier donor log. (caveat) <sub>hyperbolic-blood-plasma.s-blp-6</sub>
-- No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application. (caveat) <sub>hyperbolic-blood-plasma.s-blp-7</sub>
+- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
+- The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. (caveat) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
+- The -37%/-42% figures come from a detector with over 95% false positives. <sub>[hyperbolic-blood-plasma.c19-detector](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-detector)</sub>
+- The authors state the result does not survive multiplicity correction. <sub>[hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity)</sub>
+- The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
+- Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12)</sub>
+- The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
+- The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
+- Donor-level files of the plasma study are under review; use aggregates only. (caveat) <sub>[hyperbolic-blood-plasma.donor-files-under-review](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.donor-files-under-review)</sub>
+- The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
+- The plasma study repository is public on GitHub. (caveat) <sub>[hyperbolic-blood-plasma.live-repo-2026-11-20](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.live-repo-2026-11-20)</sub>
+- A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable. <sub>[hyperbolic-blood-plasma.llm-report-2026-02-26](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.llm-report-2026-02-26)</sub>
+- The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). (caveat) <sub>[hyperbolic-blood-plasma.osf-prereg-8q42f](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)</sub>
+- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-1](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
+- The 11-of-19 result is one model run and cannot be separated from position preference. <sub>[hyperbolic-blood-plasma.s-blp-2](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2)</sub>
+- Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict. <sub>[hyperbolic-blood-plasma.s-blp-3](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3)</sub>
+- The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. <sub>[hyperbolic-blood-plasma.s-blp-4](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
+- The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42% have no test. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-5](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5)</sub>
+- No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier donor log. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-6](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-6)</sub>
+- No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-7](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (30)</summary>
 
-- The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>hyperbolic-saccharomyces.asset-inventory-2026-11-20</sub>
-- One of three yeast cycles contradicts the result. <sub>hyperbolic-saccharomyces.c20-flip</sub>
-- The yeast +83% rests on two cycles only. <sub>hyperbolic-saccharomyces.c20-n2</sub>
-- The yeast preregistration file was committed after the data, so it is not a prospective preregistration. <sub>hyperbolic-saccharomyces.c20-prereg</sub>
-- In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128. (caveat) <sub>hyperbolic-saccharomyces.counts-per-cycle</sub>
-- In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3. (caveat) <sub>hyperbolic-saccharomyces.cycle1-occupancy-recomputed</sub>
-- A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures. (caveat) <sub>hyperbolic-saccharomyces.density-analysis-2026-06-09</sub>
-- The pilot had 48 dishes: four per condition in each of three cycles. (caveat) <sub>hyperbolic-saccharomyces.dishes-48</sub>
-- Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>hyperbolic-saccharomyces.field-counts-by-measure</sub>
-- The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. (caveat) <sub>hyperbolic-saccharomyces.group2-correction</sub>
-- Yeast imaging took place 19-22 April 2026. <sub>hyperbolic-saccharomyces.imaging-2026-04-19</sub>
-- The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>hyperbolic-saccharomyces.literature-base-40</sub>
-- The yeast study repository is public on GitHub. (caveat) <sub>hyperbolic-saccharomyces.live-repo-2026-11-20</sub>
-- A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>hyperbolic-saccharomyces.llm-median-crosscheck</sub>
-- Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel. (caveat) <sub>hyperbolic-saccharomyces.morphometry-area</sub>
-- The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration. (caveat) <sub>hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10</sub>
-- The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection. (caveat) <sub>hyperbolic-saccharomyces.osf-registration-2026-04-04</sub>
-- A yeast OSF registration exists but is not public. (caveat) <sub>hyperbolic-saccharomyces.osf-vxkum</sub>
-- The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result. (caveat) <sub>hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e</sub>
-- The protocol describes the emitter as six nodes drawing 60 W on average; the per-minute sensor logs it mentions are not in the repository. (caveat) <sub>hyperbolic-saccharomyces.protocol-emitter-observable</sub>
-- Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood. (caveat) <sub>hyperbolic-saccharomyces.protocol-exposure-conditions</sub>
-- The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are not written down. (caveat) <sub>hyperbolic-saccharomyces.protocol-organism-batch</sub>
-- Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point. (caveat) <sub>hyperbolic-saccharomyces.protocol-schedule-vs-data</sub>
-- Yeast cell density at 100x in cycles 2-3 was +83 % for CH17; this is preliminary. <sub>hyperbolic-saccharomyces.s-sac-1</sub>
-- Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>hyperbolic-saccharomyces.s-sac-2</sub>
-- Fermentation kinetics were not measured; the study contains only cell-density data. (caveat) <sub>hyperbolic-saccharomyces.s-sac-3</sub>
-- The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed. (caveat) <sub>hyperbolic-saccharomyces.s-sac-4</sub>
-- The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration. (caveat) <sub>hyperbolic-saccharomyces.s-sac-5</sub>
-- The analysed yeast batch was unstained, so the data measure density not viability. (caveat) <sub>hyperbolic-saccharomyces.s-sac-6</sub>
-- The yeast image set has 990 files of which only 198 are dated. <sub>hyperbolic-saccharomyces.s-sac-7</sub>
+- The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
+- One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- The yeast +83% rests on two cycles only. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
+- The yeast preregistration file was committed after the data, so it is not a prospective preregistration. <sub>[hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
+- In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
+- In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3. (caveat) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
+- A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures. (caveat) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
+- The pilot had 48 dishes: four per condition in each of three cycles. (caveat) <sub>[hyperbolic-saccharomyces.dishes-48](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
+- Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
+- The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
+- Yeast imaging took place 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
+- The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
+- The yeast study repository is public on GitHub. (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+- A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
+- Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel. (caveat) <sub>[hyperbolic-saccharomyces.morphometry-area](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area)</sub>
+- The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration. (caveat) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
+- The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection. (caveat) <sub>[hyperbolic-saccharomyces.osf-registration-2026-04-04](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-registration-2026-04-04)</sub>
+- A yeast OSF registration exists but is not public. (caveat) <sub>[hyperbolic-saccharomyces.osf-vxkum](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-vxkum)</sub>
+- The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result. (caveat) <sub>[hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e)</sub>
+- The protocol describes the emitter as six nodes drawing 60 W on average; the per-minute sensor logs it mentions are not in the repository. (caveat) <sub>[hyperbolic-saccharomyces.protocol-emitter-observable](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-emitter-observable)</sub>
+- Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood. (caveat) <sub>[hyperbolic-saccharomyces.protocol-exposure-conditions](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-exposure-conditions)</sub>
+- The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are not written down. (caveat) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
+- Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point. (caveat) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
+- Yeast cell density at 100x in cycles 2-3 was +83 % for CH17; this is preliminary. <sub>[hyperbolic-saccharomyces.s-sac-1](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
+- Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
+- Fermentation kinetics were not measured; the study contains only cell-density data. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-3](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
+- The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-4](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)</sub>
+- The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
+- The analysed yeast batch was unstained, so the data measure density not viability. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-6](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-6)</sub>
+- The yeast image set has 990 files of which only 198 are dated. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 
 </details>
 
 <details><summary><b>Inspira-X</b> (1)</summary>
 
-- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
 
 <details><summary><b>Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10</b> (4)</summary>
 
-- The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea. (caveat) <sub>press-2021-08-10-aif-neurorevolution.laser-lightcraft</sub>
-- The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body. (caveat) <sub>press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs</sub>
-- The phrase "progressive aerospace transport" appears in press as early as August 2021. (caveat) <sub>press-2021-08-10-aif-neurorevolution.uap-pat-term</sub>
-- The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces. (caveat) <sub>press-2021-08-10-aif-neurorevolution.what</sub>
+- The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea. (caveat) <sub>[press-2021-08-10-aif-neurorevolution.laser-lightcraft](../../docs/facts/press-2021-08-10-aif-neurorevolution.md#press-2021-08-10-aif-neurorevolution.laser-lightcraft)</sub>
+- The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body. (caveat) <sub>[press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs](../../docs/facts/press-2021-08-10-aif-neurorevolution.md#press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs)</sub>
+- The phrase "progressive aerospace transport" appears in press as early as August 2021. (caveat) <sub>[press-2021-08-10-aif-neurorevolution.uap-pat-term](../../docs/facts/press-2021-08-10-aif-neurorevolution.md#press-2021-08-10-aif-neurorevolution.uap-pat-term)</sub>
+- The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces. (caveat) <sub>[press-2021-08-10-aif-neurorevolution.what](../../docs/facts/press-2021-08-10-aif-neurorevolution.md#press-2021-08-10-aif-neurorevolution.what)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (8)</summary>
 
-- QTDSA exists only as a specification; it is not tied to any ASRP patent filing. <sub>qtdsa.c24-readme-only</sub>
-- QTDSA is a specification for a time-deviation sensor array, not a biological sensor. (caveat) <sub>qtdsa.definition</sub>
-- QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. (caveat) <sub>qtdsa.design-components</sub>
-- QTDSA is a concept document only: no hardware, firmware, data or patent application. (caveat) <sub>qtdsa.s-qtd-1</sub>
-- QTDSA specifications are design targets with no hardware or measurements. (caveat) <sub>qtdsa.s-qtd-2</sub>
-- 'Quantum-Grade' in the QTDSA name is not defined in the document. (caveat) <sub>qtdsa.s-qtd-3</sub>
-- The QTDSA design describes a detector of oscillator instability, not a clock. (caveat) <sub>qtdsa.self-stated-limits</sub>
-- The public QTDSA repository contains documentation only. (caveat) <sub>qtdsa.showcase-files-2026-11</sub>
+- QTDSA exists only as a specification; it is not tied to any ASRP patent filing. <sub>[qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only)</sub>
+- QTDSA is a specification for a time-deviation sensor array, not a biological sensor. (caveat) <sub>[qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition)</sub>
+- QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. (caveat) <sub>[qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components)</sub>
+- QTDSA is a concept document only: no hardware, firmware, data or patent application. (caveat) <sub>[qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1)</sub>
+- QTDSA specifications are design targets with no hardware or measurements. (caveat) <sub>[qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2)</sub>
+- 'Quantum-Grade' in the QTDSA name is not defined in the document. (caveat) <sub>[qtdsa.s-qtd-3](../../docs/facts/qtdsa.md#qtdsa.s-qtd-3)</sub>
+- The QTDSA design describes a detector of oscillator instability, not a clock. (caveat) <sub>[qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits)</sub>
+- The public QTDSA repository contains documentation only. (caveat) <sub>[qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11)</sub>
 
 </details>
 
 <details><summary><b>Three-Dimensional Time framework</b> (3)</summary>
 
-- Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. (caveat) <sub>three-dimensional-time.definition</sub>
-- External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045. <sub>three-dimensional-time.kletetschka-doi</sub>
-- External reference: Kletetschka 2025, Rep. Adv. Phys. Sci. 9:2550004. (caveat) <sub>three-dimensional-time.kletetschka-record-2026-11-20</sub>
+- Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result. (caveat) <sub>[three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition)</sub>
+- External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045. <sub>[three-dimensional-time.kletetschka-doi](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-doi)</sub>
+- External reference: Kletetschka 2025, Rep. Adv. Phys. Sci. 9:2550004. (caveat) <sub>[three-dimensional-time.kletetschka-record-2026-11-20](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20)</sub>
 
 </details>
 
 <details><summary><b>UAP Reverse Engineering Study</b> (17)</summary>
 
-- An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>uap-reverse-engineering.ai-control-2026-04-09</sub>
-- In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>uap-reverse-engineering.control-test-numbers</sub>
-- The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026). (caveat) <sub>uap-reverse-engineering.course-in-development-2026-12-21</sub>
-- ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>uap-reverse-engineering.own-experiment-inventory</sub>
-- The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>uap-reverse-engineering.patrons-and-course-loop</sub>
-- The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>uap-reverse-engineering.pursue-disk-counts</sub>
-- Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source. (caveat) <sub>uap-reverse-engineering.pursue-r01-163-files-161-records</sub>
-- Release 2 adds 64 records, mostly video, with three agencies not present in Release 1. (caveat) <sub>uap-reverse-engineering.pursue-r02-composition</sub>
-- The archive draws on records of seven US agencies across two releases (225 records). (caveat) <sub>uap-reverse-engineering.pursue-seven-agencies</sub>
-- The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. <sub>uap-reverse-engineering.s-uap-1</sub>
-- The AI control test neither confirms nor excludes an anomalous origin of the artifact. <sub>uap-reverse-engineering.s-uap-2</sub>
-- The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>uap-reverse-engineering.s-uap-3</sub>
-- The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement. (caveat) <sub>uap-reverse-engineering.s-uap-4</sub>
-- UAP outreach and funding-target claims are graph nodes only; no correspondence is documented. (caveat) <sub>uap-reverse-engineering.s-uap-5</sub>
-- The graph's patent anchor and course-licence loop are not supported: no patent covers the UAP study and the course is not launched. (caveat) <sub>uap-reverse-engineering.s-uap-6</sub>
-- The ASRP site lists the UAP study as an active research framework. (caveat) <sub>uap-reverse-engineering.site-listing</sub>
-- The UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material. (caveat) <sub>uap-reverse-engineering.tracks-eleven</sub>
+- An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
+- In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>[uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
+- The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026). (caveat) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
+- ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>[uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
+- The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
+- The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>[uap-reverse-engineering.pursue-disk-counts](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>
+- Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source. (caveat) <sub>[uap-reverse-engineering.pursue-r01-163-files-161-records](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records)</sub>
+- Release 2 adds 64 records, mostly video, with three agencies not present in Release 1. (caveat) <sub>[uap-reverse-engineering.pursue-r02-composition](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition)</sub>
+- The archive draws on records of seven US agencies across two releases (225 records). (caveat) <sub>[uap-reverse-engineering.pursue-seven-agencies](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies)</sub>
+- The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. <sub>[uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
+- The AI control test neither confirms nor excludes an anomalous origin of the artifact. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
+- The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>[uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
+- The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement. (caveat) <sub>[uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
+- UAP outreach and funding-target claims are graph nodes only; no correspondence is documented. (caveat) <sub>[uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>
+- The graph's patent anchor and course-licence loop are not supported: no patent covers the UAP study and the course is not launched. (caveat) <sub>[uap-reverse-engineering.s-uap-6](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-6)</sub>
+- The ASRP site lists the UAP study as an active research framework. (caveat) <sub>[uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing)</sub>
+- The UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material. (caveat) <sub>[uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven)</sub>
 
 </details>
 
@@ -1075,34 +1075,34 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>"Neurointerfaces in HR: how technology changes recruitment", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author)</b> (1)</summary>
 
-- A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment. (caveat) <sub>press-2024-12-05-tproger-hr-neurointerfaces.what</sub>
+- A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment. (caveat) <sub>[press-2024-12-05-tproger-hr-neurointerfaces.what](../../docs/facts/press-2024-12-05-tproger-hr-neurointerfaces.md#press-2024-12-05-tproger-hr-neurointerfaces.what)</sub>
 
 </details>
 
 <details><summary><b>ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)</b> (6)</summary>
 
-- The 2023 articles carry named author bylines and a named translator-editor. (caveat) <sub>asrp-media-2023-lucid-wave.bylines</sub>
-- In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers, and ten short explainers. (caveat) <sub>asrp-media-2023-lucid-wave.composition</sub>
-- In 2023 ASRP released a Telegram dream-diary bot that stores dreams, keeps statistics and finds matches between users' dreams. (caveat) <sub>asrp-media-2023-lucid-wave.dream-dictionary-bot</sub>
-- Two Chinese researchers told ASRP.media in 2023 that the main obstacle in lucid-dream research is how hard lucidity is to induce and keep, which keeps samples small. The headline about dreams as medicine is not their statement. (caveat) <sub>asrp-media-2023-lucid-wave.fan-tan-interview</sub>
-- ASRP.media has short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham; only the LaBerge and Freud pieces are safe to reuse without re-checking. (caveat) <sub>asrp-media-2023-lucid-wave.history-explainers</sub>
-- A 2023 economics-journal paper by the group describes a "lucid-dream market" and proposes NFTs as a way to fund research. (caveat) <sub>asrp-media-2023-lucid-wave.market-explainer</sub>
+- The 2023 articles carry named author bylines and a named translator-editor. (caveat) <sub>[asrp-media-2023-lucid-wave.bylines](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.bylines)</sub>
+- In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers, and ten short explainers. (caveat) <sub>[asrp-media-2023-lucid-wave.composition](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.composition)</sub>
+- In 2023 ASRP released a Telegram dream-diary bot that stores dreams, keeps statistics and finds matches between users' dreams. (caveat) <sub>[asrp-media-2023-lucid-wave.dream-dictionary-bot](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.dream-dictionary-bot)</sub>
+- Two Chinese researchers told ASRP.media in 2023 that the main obstacle in lucid-dream research is how hard lucidity is to induce and keep, which keeps samples small. The headline about dreams as medicine is not their statement. (caveat) <sub>[asrp-media-2023-lucid-wave.fan-tan-interview](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.fan-tan-interview)</sub>
+- ASRP.media has short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham; only the LaBerge and Freud pieces are safe to reuse without re-checking. (caveat) <sub>[asrp-media-2023-lucid-wave.history-explainers](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.history-explainers)</sub>
+- A 2023 economics-journal paper by the group describes a "lucid-dream market" and proposes NFTs as a way to fund research. (caveat) <sub>[asrp-media-2023-lucid-wave.market-explainer](../../docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.market-explainer)</sub>
 
 </details>
 
 <details><summary><b>Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item)</b> (11)</summary>
 
-- Quoted as an expert by AiF Samara on the lunar programme (September 2021). (caveat) <sub>press-mentions-archive-2021-2024.2021-09-21-aif-yenisei</sub>
-- Authored a piece on "Havana syndrome" for digital-report.ru (October 2021). (caveat) <sub>press-mentions-archive-2021-2024.2021-10-02-digital-report-havana</sub>
-- A 2022 interview text (original not found online) gives standard beginner advice from a RAS-laboratory specialist: dream journal, reality checks, a dream plan, and sleep interruption only rarely. (caveat) <sub>press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld</sub>
-- Quoted as a technology expert by RZD-Partner on biometric payment (March 2022). (caveat) <sub>press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay</sub>
-- Quoted by AiF Samara as an AI researcher (February 2023). (caveat) <sub>press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god</sub>
-- SeverPost quoted him in April 2023 on sleeping during the polar day (red evening light). (caveat) <sub>press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day</sub>
-- Quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general explainer on exchanges. (caveat) <sub>press-mentions-archive-2021-2024.2023-07-18-prime-exchange</sub>
-- Quoted by the PRIME business agency in July 2023 in a general explainer on investing ("no guarantee of profit"). (caveat) <sub>press-mentions-archive-2021-2024.2023-07-31-prime-investor</sub>
-- An outside digest of the shared-dream preprint: daytime topics showed up in dreams and dreams featuring group members rose 2.5 times; lucid dreams did not increase; not peer reviewed. (caveat) <sub>press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest</sub>
-- About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page. (caveat) <sub>press-mentions-archive-2021-2024.live-count-by-reading</sub>
-- ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by". (caveat) <sub>press-mentions-archive-2021-2024.typology</sub>
+- Quoted as an expert by AiF Samara on the lunar programme (September 2021). (caveat) <sub>[press-mentions-archive-2021-2024.2021-09-21-aif-yenisei](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2021-09-21-aif-yenisei)</sub>
+- Authored a piece on "Havana syndrome" for digital-report.ru (October 2021). (caveat) <sub>[press-mentions-archive-2021-2024.2021-10-02-digital-report-havana](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2021-10-02-digital-report-havana)</sub>
+- A 2022 interview text (original not found online) gives standard beginner advice from a RAS-laboratory specialist: dream journal, reality checks, a dream plan, and sleep interruption only rarely. (caveat) <sub>[press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld)</sub>
+- Quoted as a technology expert by RZD-Partner on biometric payment (March 2022). (caveat) <sub>[press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay)</sub>
+- Quoted by AiF Samara as an AI researcher (February 2023). (caveat) <sub>[press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god)</sub>
+- SeverPost quoted him in April 2023 on sleeping during the polar day (red evening light). (caveat) <sub>[press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day)</sub>
+- Quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general explainer on exchanges. (caveat) <sub>[press-mentions-archive-2021-2024.2023-07-18-prime-exchange](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-07-18-prime-exchange)</sub>
+- Quoted by the PRIME business agency in July 2023 in a general explainer on investing ("no guarantee of profit"). (caveat) <sub>[press-mentions-archive-2021-2024.2023-07-31-prime-investor](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-07-31-prime-investor)</sub>
+- An outside digest of the shared-dream preprint: daytime topics showed up in dreams and dreams featuring group members rose 2.5 times; lucid dreams did not increase; not peer reviewed. (caveat) <sub>[press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest)</sub>
+- About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page. (caveat) <sub>[press-mentions-archive-2021-2024.live-count-by-reading](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading)</sub>
+- ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by". (caveat) <sub>[press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology)</sub>
 
 </details>
 
@@ -1111,65 +1111,65 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP.science</b> (10)</summary>
 
-- The yeast data were collected by a school-affiliated group; no external lab. (caveat) <sub>asrp-science.003-uses-school-cohort</sub>
-- ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>asrp-science.crossref-records-typed-dataset</sub>
-- ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. (caveat) <sub>asrp-science.external-venues-summary-2026-11-20</sub>
-- The article header carries the date 13 Sept 2025; the journal record was created in April 2026. (caveat) <sub>asrp-science.header-date-2025-09-13</sub>
-- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>asrp-science.s-jrn-3</sub>
-- Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. (caveat) <sub>asrp-science.s-jrn-4</sub>
-- Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative. (caveat) <sub>asrp-science.s-jrn-5</sub>
-- ASRP's journal is self-published; do not call it peer-reviewed. <sub>asrp-science.self-published-journal</sub>
-- The journal site shows no editorial board or issue archive. (caveat) <sub>asrp-science.site-no-editorial-pages</sub>
-- The journal has three articles with DOIs under ASRP's own prefix. (caveat) <sub>asrp-science.three-doi-articles</sub>
+- The yeast data were collected by a school-affiliated group; no external lab. (caveat) <sub>[asrp-science.003-uses-school-cohort](../../docs/facts/asrp-science.md#asrp-science.003-uses-school-cohort)</sub>
+- ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. (caveat) <sub>[asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
+- The article header carries the date 13 Sept 2025; the journal record was created in April 2026. (caveat) <sub>[asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
+- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. (caveat) <sub>[asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
+- Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative. (caveat) <sub>[asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5)</sub>
+- ASRP's journal is self-published; do not call it peer-reviewed. <sub>[asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal)</sub>
+- The journal site shows no editorial board or issue archive. (caveat) <sub>[asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages)</sub>
+- The journal has three articles with DOIs under ASRP's own prefix. (caveat) <sub>[asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles)</sub>
 
 </details>
 
 <details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
-- The Banchenko Algorithm was published in March 2023. (caveat) <sub>banchenko-algorithm.first-appearance</sub>
+- The Banchenko Algorithm was published in March 2023. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 
 <details><summary><b>Banchenko Business Model (NFT-funding)</b> (3)</summary>
 
-- The Banchenko Business Model text is an OSF preprint, not a journal article. (caveat) <sub>pub-banchenko-business-model.osf-2024</sub>
-- An OSF preprint (10.31219/osf.io/3k7tn). (caveat) <sub>pub-banchenko-business-model.osf-doi</sub>
-- A 2024 preprint on OSF; it has not been through peer review. (caveat) <sub>pub-banchenko-business-model.osf-preprint-registered-2024-06-27</sub>
+- The Banchenko Business Model text is an OSF preprint, not a journal article. (caveat) <sub>[pub-banchenko-business-model.osf-2024](../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-2024)</sub>
+- An OSF preprint (10.31219/osf.io/3k7tn). (caveat) <sub>[pub-banchenko-business-model.osf-doi](../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-doi)</sub>
+- A 2024 preprint on OSF; it has not been through peer review. (caveat) <sub>[pub-banchenko-business-model.osf-preprint-registered-2024-06-27](../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-preprint-registered-2024-06-27)</sub>
 
 </details>
 
 <details><summary><b>Banchenko Dream Research Study</b> (7)</summary>
 
-- A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>banchenko-dream-research.dream-sync-experiment-2023</sub>
-- The 2023 induction paper states that all participants consented to data processing and publication of results. (caveat) <sub>banchenko-dream-research.induction-paper-consent-line</sub>
-- Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. <sub>banchenko-dream-research.s-drm-1</sub>
-- Track 1 is a small self-report group (18 started, 7 completed). <sub>banchenko-dream-research.s-drm-2</sub>
-- The 2023 pilot linked participants in six countries across time zones. (caveat) <sub>banchenko-dream-research.sync-map-figure</sub>
-- In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>banchenko-dream-research.sync-pilot-adherence</sub>
-- The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. (caveat) <sub>banchenko-dream-research.sync-viewing-dates-2023</sub>
+- A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
+- The 2023 induction paper states that all participants consented to data processing and publication of results. (caveat) <sub>[banchenko-dream-research.induction-paper-consent-line](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
+- Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. <sub>[banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
+- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- The 2023 pilot linked participants in six countries across time zones. (caveat) <sub>[banchenko-dream-research.sync-map-figure](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
+- In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
+- The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. (caveat) <sub>[banchenko-dream-research.sync-viewing-dates-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)</sub>
 
 </details>
 
 <details><summary><b>Blokhin's Dreaming Cell Concept</b> (1)</summary>
 
-- The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina. (caveat) <sub>blokhin-dreaming-cell.definition</sub>
+- The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina. (caveat) <sub>[blokhin-dreaming-cell.definition](../../docs/facts/blokhin-dreaming-cell.md#blokhin-dreaming-cell.definition)</sub>
 
 </details>
 
 <details><summary><b>Mnemonic Dream Synchronization Method (Banchenko)</b> (1)</summary>
 
-- A mnemonic method for synchronising dreams between participants, described in publication #6. (caveat) <sub>mnemonic-dream-synchronization.definition</sub>
+- A mnemonic method for synchronising dreams between participants, described in publication #6. (caveat) <sub>[mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition)</sub>
 
 </details>
 
 <details><summary><b>Reincarnation as an Object of Interdisciplinary Research</b> (6)</summary>
 
-- The 2026 theory article builds on ASRP's three earlier dream papers. (caveat) <sub>pub-reincarnation.cites-own-papers</sub>
-- Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002). (caveat) <sub>pub-reincarnation.doi</sub>
-- A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently peer-reviewed). (caveat) <sub>pub-reincarnation.published-2026-05-17</sub>
-- The article marks its metaphysical model as speculative and says it has no experimental verification. (caveat) <sub>pub-reincarnation.speculative-disclaimer</sub>
-- A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it contains no experiment. (caveat) <sub>pub-reincarnation.structure-five-aspects</sub>
-- In its 2026 theory article ASRP treats tarot as a symbolic system for thinking, and states that it makes no claim of predictive power. (caveat) <sub>pub-reincarnation.tarot-section-no-predictive-claim</sub>
+- The 2026 theory article builds on ASRP's three earlier dream papers. (caveat) <sub>[pub-reincarnation.cites-own-papers](../../docs/facts/pub-reincarnation.md#pub-reincarnation.cites-own-papers)</sub>
+- Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002). (caveat) <sub>[pub-reincarnation.doi](../../docs/facts/pub-reincarnation.md#pub-reincarnation.doi)</sub>
+- A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, not independently peer-reviewed). (caveat) <sub>[pub-reincarnation.published-2026-05-17](../../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17)</sub>
+- The article marks its metaphysical model as speculative and says it has no experimental verification. (caveat) <sub>[pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer)</sub>
+- A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it contains no experiment. (caveat) <sub>[pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects)</sub>
+- In its 2026 theory article ASRP treats tarot as a symbolic system for thinking, and states that it makes no claim of predictive power. (caveat) <sub>[pub-reincarnation.tarot-section-no-predictive-claim](../../docs/facts/pub-reincarnation.md#pub-reincarnation.tarot-section-no-predictive-claim)</sub>
 
 </details>
 
@@ -1178,10 +1178,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (4)</summary>
 
-- Every known isotope of element 115 decays in under about one second; no stable isotope has been observed. (caveat) <sub>uap-literature-base.moscovium-half-lives</sub>
-- NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). (caveat) <sub>uap-literature-base.nasa-2023-no-et-source</sub>
-- US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane. (caveat) <sub>uap-literature-base.odni-report-counts</sub>
-- The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. (caveat) <sub>uap-literature-base.ubatuba-precedent</sub>
+- Every known isotope of element 115 decays in under about one second; no stable isotope has been observed. (caveat) <sub>[uap-literature-base.moscovium-half-lives](../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
+- NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). (caveat) <sub>[uap-literature-base.nasa-2023-no-et-source](../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source)</sub>
+- US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane. (caveat) <sub>[uap-literature-base.odni-report-counts](../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
+- The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. (caveat) <sub>[uap-literature-base.ubatuba-precedent](../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)</sub>
 
 </details>
 

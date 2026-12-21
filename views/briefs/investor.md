@@ -13,9 +13,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>US copyright registrations</b> (3)</summary>
 
-- Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>us-copyrights.four-registrations</sub>
-- 3 related US copyright registrations - records of works, not patents. (caveat) <sub>us-copyrights.hub-three-related</sub>
-- TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>us-copyrights.not-a-patent</sub>
+- Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>[us-copyrights.four-registrations](../../docs/facts/us-copyrights.md#us-copyrights.four-registrations)</sub>
+- 3 related US copyright registrations - records of works, not patents. (caveat) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
+- TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>[us-copyrights.not-a-patent](../../docs/facts/us-copyrights.md#us-copyrights.not-a-patent)</sub>
 
 </details>
 
@@ -24,20 +24,20 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP trademark KZ certificate No. 94456</b> (1)</summary>
 
-- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>asrp-trademark-kz-94456.logo-mark</sub>
+- Kazakhstan trademark 94456 protects the ASRP logo, not a product. <sub>[asrp-trademark-kz-94456.logo-mark](../../docs/facts/asrp-trademark-kz-94456.md#asrp-trademark-kz-94456.logo-mark)</sub>
 
 </details>
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (caveat) <sub>direct-sales-daat.stated-10-units-prepaid</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
-- The patron figure is the sum of the public list on the company site. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>
 
@@ -46,52 +46,52 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
-- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
-- Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
-- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
+- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>[asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
+- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
 </details>
 
 <details><summary><b>ASRP LLC (Florida)</b> (1)</summary>
 
-- DOIs under prefix 10.66082 are ASRP self-published. (caveat) <sub>asrp-llc-florida.crossref-prefix</sub>
+- DOIs under prefix 10.66082 are ASRP self-published. (caveat) <sub>[asrp-llc-florida.crossref-prefix](../../docs/facts/asrp-llc-florida.md#asrp-llc-florida.crossref-prefix)</sub>
 
 </details>
 
 <details><summary><b>NeuroSputnik</b> (1)</summary>
 
-- NeuroSputnik is listed as a collaboration partner on the ASRP site. (caveat) <sub>neurosputnik.partner-collaborations-page</sub>
+- NeuroSputnik is listed as a collaboration partner on the ASRP site. (caveat) <sub>[neurosputnik.partner-collaborations-page](../../docs/facts/neurosputnik.md#neurosputnik.partner-collaborations-page)</sub>
 
 </details>
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. (caveat) <sub>tesla-business-program.accreditation</sub>
-- ASRP reports accreditation in the Tesla Business Program in August 2025. (caveat) <sub>tesla-business-program.accredited-2025-08-22</sub>
+- ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. (caveat) <sub>[tesla-business-program.accreditation](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP reports accreditation in the Tesla Business Program in August 2025. (caveat) <sub>[tesla-business-program.accredited-2025-08-22](../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>
 
 <details><summary><b>US Copyright TXu002114560 - Global Foresight System</b> (1)</summary>
 
-- 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent. (caveat) <sub>copyright-txu002114560.registration</sub>
+- 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent. (caveat) <sub>[copyright-txu002114560.registration](../../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration)</sub>
 
 </details>
 
 <details><summary><b>US Copyright TXu002116250 - Body Food System</b> (1)</summary>
 
-- Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. (caveat) <sub>copyright-txu002116250.public-record</sub>
+- Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent. (caveat) <sub>[copyright-txu002116250.public-record](../../docs/facts/copyright-txu002116250.md#copyright-txu002116250.public-record)</sub>
 
 </details>
 
 <details><summary><b>US Copyright VAu001586295 - Bearer of Souls (painting)</b> (1)</summary>
 
-- The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04). (caveat) <sub>copyright-vau001586295.registration</sub>
+- The painting 'Bearer of Souls' is registered with the US Copyright Office (VAu001586295, 2026-01-04). (caveat) <sub>[copyright-vau001586295.registration](../../docs/facts/copyright-vau001586295.md#copyright-vau001586295.registration)</sub>
 
 </details>
 
 <details><summary><b>Waverox</b> (1)</summary>
 
-- Waverox is listed as a collaboration partner on the ASRP site. (caveat) <sub>waverox.partner-collaborations-page</sub>
+- Waverox is listed as a collaboration partner on the ASRP site. (caveat) <sub>[waverox.partner-collaborations-page](../../docs/facts/waverox.md#waverox.partner-collaborations-page)</sub>
 
 </details>
 
@@ -100,13 +100,13 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Banchenko tarot book/course copyright TXu 2-122-428</b> (1)</summary>
 
-- A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. (caveat) <sub>banchenko-tarot-copyright.registration</sub>
+- A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent. (caveat) <sub>[banchenko-tarot-copyright.registration](../../docs/facts/banchenko-tarot-copyright.md#banchenko-tarot-copyright.registration)</sub>
 
 </details>
 
 <details><summary><b>Woolf University</b> (1)</summary>
 
-- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>woolf-university.partner-collaborations-page</sub>
+- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
 
 </details>
 
@@ -115,13 +115,13 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Medical Center / Stress Relief Center «Strategy»</b> (1)</summary>
 
-- Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>strategy-medical-center.partner-collaborations-page</sub>
+- Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>[strategy-medical-center.partner-collaborations-page](../../docs/facts/strategy-medical-center.md#strategy-medical-center.partner-collaborations-page)</sub>
 
 </details>
 
 <details><summary><b>Rebis</b> (1)</summary>
 
-- Rebis is listed as a collaboration partner on the ASRP site. (caveat) <sub>rebis.partner-collaborations-page</sub>
+- Rebis is listed as a collaboration partner on the ASRP site. (caveat) <sub>[rebis.partner-collaborations-page](../../docs/facts/rebis.md#rebis.partner-collaborations-page)</sub>
 
 </details>
 
@@ -130,25 +130,25 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (7)</summary>
 
-- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). (caveat) <sub>public-claims.chrono-reproducible-signal-2026</sub>
-- Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>public-claims.dream-matching-stack-2023</sub>
-- Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>public-claims.first-media-interviews-2023</sub>
-- Supported: presentation, not a win. (caveat) <sub>public-claims.gfs-presented-hackathon-2025</sub>
-- Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>public-claims.induction-paper-doi</sub>
-- Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>public-claims.press-third-party-mentions</sub>
-- Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. (caveat) <sub>public-claims.seven-person-sync-2024</sub>
+- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>[public-claims.dream-matching-stack-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
+- Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
+- Supported: presentation, not a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
+- Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
+- Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
 
 <details><summary><b>Flow: one account across media, school and journal (claim)</b> (1)</summary>
 
-- Describe these as ASRP's own picture of how the parts should connect. (caveat) <sub>media-to-school-to-journal.reinforce-claim</sub>
+- Describe these as ASRP's own picture of how the parts should connect. (caveat) <sub>[media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)</sub>
 
 </details>
 
 <details><summary><b>Flow: school to research participants and data</b> (1)</summary>
 
-- The only documented school-to-study flow is one small April 2026 yeast cohort. (caveat) <sub>school-to-research-participants.yeast-cohort-at-school</sub>
+- The only documented school-to-study flow is one small April 2026 yeast cohort. (caveat) <sub>[school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
 
 </details>
 
@@ -157,16 +157,16 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>kazpatent.hub-7-applications-6-families</sub>
-- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>kazpatent.no-grant-documented</sub>
-- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+- The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. (caveat) <sub>osf.prereg-jgt3h-2026-04-22</sub>
+- osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
