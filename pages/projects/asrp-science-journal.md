@@ -37,11 +37,10 @@ The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../
 ## Honest status
 - **Proven:** self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal); the July crawl found no editorial
   pages [f:asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages).
-- **Stated:** "peer-reviewed" on the ASRP site [f:asrp-tech.site-journal-called-peer-reviewed](../../docs/facts/asrp-tech.md#asrp-tech.site-journal-called-peer-reviewed); no review records are documented [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
+- **Stated:** "peer-reviewed" on asrp.tech [f:asrp-tech.site-journal-called-peer-reviewed](../../docs/facts/asrp-tech.md#asrp-tech.site-journal-called-peer-reviewed); no review records are documented [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 - **Proven (Crossref, 2026-11-20):** the three DOIs are typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset); the six ASRP papers in outside journals are in no DOAJ or NLM Catalog listing, only the Moscow Economic Journal has a national listing [f:asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20).
 - **Open:** review records, ISSN, raw data; table errors in 001 [f:asrp-science.oq-jrn-1](../../docs/facts/asrp-science.md#asrp-science.oq-jrn-1);
   003 holder wording [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording).
 
 ## How to say it outside
-"ASRP.science is ASRP's own self-published journal; articles carry DOIs under ASRP's prefix and have not been
-independently peer-reviewed" [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Say "preliminary", never "proven".
+"ASRP publishes ASRP.science. No records of independent peer review are provided" [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Say "preliminary", never "proven".
