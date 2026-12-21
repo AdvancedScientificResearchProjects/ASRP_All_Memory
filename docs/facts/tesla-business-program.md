@@ -10,8 +10,8 @@ ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla 
 
 - **Status:** stated · **as of** 2025-08-22 · checked 2026-11-20 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract.
-- **Говорить (RU):** ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт.
+- **Say (EN):** ASRP reports accreditation in Tesla’s business partner programme as of 22 August 2025. This does not establish a commercial contract.
+- **Говорить (RU):** ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора.
 
 <a id="tesla-business-program.accredited-2025-08-22"></a>
 
