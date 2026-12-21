@@ -16,7 +16,7 @@ briefs/<role> — external-safe facts only (external ok|caveat) grouped by direc
 from __future__ import annotations
 
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 import yaml
 
@@ -111,6 +111,26 @@ def claim_row(x, entity, ru=False):
             f"{esc(correction)} | `{esc(x.get('source'))}` |{vis(x)}")
 
 
+def claim_rows(facts, ents, out, ru=False):
+    """Disambiguate identical visible rows without using a disputed claim as link text."""
+    items = []
+    for x in sorted(facts, key=lambda x: (x.get("status") != "refuted", x["_e"])):
+        if x.get("status") in ("stated", "refuted"):
+            entity = link(ents.get(x["_e"], {"id": x["_e"]}), ru)
+            items.append((x, entity, claim_row(x, entity, ru)))
+    counts = Counter(row for _, _, row in items)
+    dates = Counter((row, str(x.get("as_of") or "").strip()) for x, _, row in items)
+    for x, entity, row in items:
+        if counts[row] > 1 and (x["_e"], x["id"]) in PUBLIC:
+            date = str(x.get("as_of") or "").strip()
+            label = ("Дата факта" if ru else "As of") + " " + date if date else ""
+            if not date or dates[row, date] > 1:
+                label = (label + " · " if label else "") + x["id"]
+            entity += " · " + card(x, out, label)
+            row = claim_row(x, entity, ru)
+        yield row
+
+
 def vis(x):
     """ADR-0009 V4: a line carrying a public amount names its fact."""
     return f" <!-- vis:ok {x['id']} -->" if x.get("amount_public") else ""
@@ -184,10 +204,7 @@ def render(*, check_export=False):
                  T("What is said about ASRP and what documents show. Use the honest wording column outside.",
                    "Что говорится об ASRP и что показывают документы. Наружу — только колонка «как говорить честно»."),
                  f"\n| {T('neuron', 'нейрон')} | {T('claim', 'утверждение')} | {T('status', 'статус')} | {T('outside', 'наружу')} | {T('honest wording', 'как говорить честно')} | {T('source', 'источник')} |\n|---|---|---|---|---|---|"]
-        for x in sorted(facts, key=lambda x: (x.get("status") != "refuted", x["_e"])):
-            if x.get("status") in ("stated", "refuted"):
-                e = ents.get(x["_e"], {"id": x["_e"]})
-                lines.append(claim_row(x, link(e, ru), ru))
+        lines.extend(claim_rows(facts, ents, out, ru))
         write(out / "claims.md", "\n".join(lines) + "\n")
         # open questions
         lines = [f"# {T('Open questions', 'Открытые вопросы')}\n"]
