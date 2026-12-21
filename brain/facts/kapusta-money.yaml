@@ -5,11 +5,11 @@ facts:
   claim: 'Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); ''rating
     substrate on QRL'' is [design], not implemented.'
   status: stated
-  source: v1:materials/glossary.md:71
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
   say_en: Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
   say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
   supersedes: null
-  origin: v1:materials/glossary.md:71
+  origin: closed ASRP materials

@@ -11,18 +11,18 @@ facts:
   say_en: A technical report without a DOI.
   say_ru: Технический отчёт без DOI.
   supersedes: null
-  origin: v1:materials/identifiers.md:77
+  origin: closed ASRP materials
 - id: pub-bci-neural-review.dated-2025-10
   claim: BCI report is dated 2025-10 (see maps/publication-lineage.md).
   status: stated
-  source: v1:materials/chronology.md:95
+  source: closed ASRP materials
   as_of: 2025-10
   checked: '2026-11-19'
   external: caveat
   say_en: The BCI neural review is dated October 2025.
   say_ru: Обзор по BCI датирован октябрём 2025 г.
   supersedes: null
-  origin: v1:materials/chronology.md:95
+  origin: closed ASRP materials
 - id: pub-bci-neural-review.what-it-is
   claim: 'The document is a 184-page Russian-language slide report titled ''Technological review of BCI systems and neural
     interfaces'', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces

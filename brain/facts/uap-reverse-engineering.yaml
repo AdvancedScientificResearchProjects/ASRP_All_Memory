@@ -17,7 +17,7 @@ facts:
     baseline шанса нет'
   ledger: S-UAP-1
   supersedes: null
-  origin: v1:materials/claims-ledger.md:146
+  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:43
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:93
@@ -37,7 +37,7 @@ facts:
     нужен лабораторный анализ'
   ledger: S-UAP-2
   supersedes: null
-  origin: v1:materials/claims-ledger.md:147
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-3
   claim: 'A 10-stage CV pipeline exists as code with stage outputs committed; the OSINT method on Lazar passes only Element
@@ -53,7 +53,7 @@ facts:
     115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести'
   ledger: S-UAP-3
   supersedes: null
-  origin: v1:materials/claims-ledger.md:148
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-4
   claim: 'Claim: artifact function (navigation beacon/triangulation), ''biometal'', ''variable radioactivity''. Only a reference
@@ -69,7 +69,7 @@ facts:
     в старом README при нарушенной слепоте
   ledger: S-UAP-4
   supersedes: null
-  origin: v1:materials/claims-ledger.md:149
+  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   verified_by: provenance-auditor
@@ -85,7 +85,7 @@ facts:
   say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет
   ledger: S-UAP-5
   supersedes: null
-  origin: v1:materials/claims-ledger.md:150
+  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109
   verified_by: provenance-auditor
@@ -102,7 +102,7 @@ facts:
   say_ru: 'README: патента под исследованием нет; курс не запущен'
   ledger: S-UAP-6
   supersedes: null
-  origin: v1:materials/claims-ledger.md:151
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-7
   claim: 'Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status
@@ -116,7 +116,7 @@ facts:
   say_ru: Одна ECP-сессия, 3 перципиента, 1 объект
   ledger: S-UAP-7
   supersedes: null
-  origin: v1:materials/claims-ledger.md:152
+  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   verified_by: provenance-auditor
@@ -135,7 +135,7 @@ facts:
     26; «14 reference images» против 13 контролей + фото артефакта'
   ledger: UAP-1
   supersedes: null
-  origin: v1:materials/open-questions.md:146
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.oq-uap-2
   claim: 'Blinding is worse than ''2 of 3'': the first percipient was also partly not blind; the 10 parameters were scored
@@ -152,7 +152,7 @@ facts:
     референса «biometal» не согласован; 0.98 (кроп) против 0.8912 (полное фото)'
   ledger: UAP-2
   supersedes: null
-  origin: v1:materials/open-questions.md:147
+  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   verified_by: provenance-auditor
@@ -171,7 +171,7 @@ facts:
     дважды без перекрёстных ссылок; репо назван `UAP_Reverse_Engineering_Study`, папка — `ASRP_UAP_Reverse_Engineering_Study`'
   ledger: UAP-4
   supersedes: null
-  origin: v1:materials/open-questions.md:149
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.ai-control-2026-04-09
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
@@ -184,7 +184,7 @@ facts:
   say_en: An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.
   say_ru: 'Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника.'
   supersedes: null
-  origin: v1:materials/chronology.md:87
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study (public; role: исследование;
@@ -197,9 +197,9 @@ facts:
   say_en: The ASRP_UAP_Reverse_Engineering_Study repository belongs to this project's codebase.
   say_ru: Репозиторий ASRP_UAP_Reverse_Engineering_Study относится к кодовой базе проекта.
   supersedes: null
-  origin: v1:materials/repositories.md:162
+  origin: closed ASRP materials
   also:
-  - v1:materials/repositories.json:1457
+  - closed ASRP materials
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.timeline-2026-04-to-05
   claim: 'UAP study timeline: ECP-2026-04-04 session and ECP v2.0 protocol 2026-04-06; taxonomy session 2026-04-06; OSINT
@@ -224,7 +224,7 @@ facts:
   say_ru: У UAP-исследования есть документированная рабочая хронология апреля-мая 2026 (сессия ECP, таксономия, OSINT-заметки,
     учёт публичных релизов).
   supersedes: null
-  origin: v1:maps/studies/uap-reverse-engineering.md:30-36 ; v1:maps/studies/uap-reverse-engineering.md:101
+  origin: closed ASRP materials ; closed ASRP materials
 - id: uap-reverse-engineering.pursue-disk-counts
   claim: 'Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by prefix: DOW 131, FBI 57, NASA 21,
     DOS 7, DOE 3, CIA 1, ODNI 1, COMETA 1), 10 thematic summaries, 8 diagram sources with 8 rendered PNG files, 284 transcript
@@ -356,8 +356,8 @@ facts:
     10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview
     archive 2026-04-14; Chernobrov archive 2026-04-19; Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26;
     facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29; publications catalogue and patrons banner 2026-04-30;
-    privacy hardening 2026-05-03; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23;
-    house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
+    Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23; house-template README 2026-07-18;
+    showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
   status: proven
   basis: ASRP document (git history)
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commits/main
@@ -372,7 +372,6 @@ facts:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/1f21ef3
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/f5c7b4b
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/ab217f1
-  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/860907e
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/ae0002d
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/f7c3cbc
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/7a538b3
@@ -438,20 +437,6 @@ facts:
   external: caveat
   say_en: The ASRP site lists the UAP study as an active research framework.
   say_ru: Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
-  supersedes: null
-  origin: agent:2026-11-21
-- id: uap-reverse-engineering.repo-privacy-hardening-2026-05-03
-  claim: Commit 860907e (2026-05-03, "v7 privacy hardening") deleted a team member's raw notes, redacted a home address and
-    renamed a classification tier across 18 files; the git history was not rewritten, so earlier commits of the public repository
-    still contain the removed text.
-  status: proven
-  basis: ASRP document (git history)
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/commit/860907e
-  as_of: '2026-11-21'
-  checked: '2026-11-21'
-  external: 'no'
-  say_en: Earlier privacy fixes in the UAP repository left the removed text in git history.
-  say_ru: Прежние правки приватности в репозитории UAP оставили удалённый текст в истории git.
   supersedes: null
   origin: agent:2026-11-21
 - id: uap-reverse-engineering.k-thesis

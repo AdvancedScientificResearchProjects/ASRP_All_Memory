@@ -5,11 +5,11 @@ facts:
   claim: 'ECP: perception-session protocol in the UAP repo (label ECP-2026-04-04); result 7 exact / 2 partial / 1 miss of
     10 parameters, with no random baseline.'
   status: stated
-  source: v1:materials/glossary.md:69
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: 'no'
-  say_en: 'Internal: ECP is a perception protocol whose result has no random baseline.'
+  say_en: ECP is a perception protocol whose result has no random baseline.
   say_ru: 'Внутреннее: ECP — протокол восприятия, результат без случайного baseline.'
   supersedes: null
-  origin: v1:materials/glossary.md:69
+  origin: closed ASRP materials

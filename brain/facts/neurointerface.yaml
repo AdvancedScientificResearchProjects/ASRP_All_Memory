@@ -4,7 +4,7 @@ facts:
 - id: neurointerface.definition
   claim: 'Neurointerface (deliberately NOT ''BCI''): transfer of states of consciousness between biological subjects.'
   status: stated
-  source: v1:materials/glossary.md:29
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
@@ -12,4 +12,4 @@ facts:
     a product.
   say_ru: В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.
   supersedes: null
-  origin: v1:materials/glossary.md:29
+  origin: closed ASRP materials

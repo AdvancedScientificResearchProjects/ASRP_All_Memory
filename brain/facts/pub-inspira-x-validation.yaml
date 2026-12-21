@@ -15,7 +15,7 @@ facts:
   say_en: Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation.
   say_ru: Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.
   supersedes: null
-  origin: v1:materials/identifiers.md:76
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
@@ -29,7 +29,7 @@ facts:
   say_en: ResearchGate id 404163473.
   say_ru: ResearchGate id 404163473.
   supersedes: null
-  origin: v1:materials/identifiers.md:76
+  origin: closed ASRP materials
 - id: pub-inspira-x-validation.c18-validated
   claim: 'Claim: ''Inspira-X is clinically validated''; the article validates the respiratory biosensor of the DAAT stack.'
   status: refuted
@@ -43,7 +43,7 @@ facts:
   say_ru: Статья - неконтролируемое пилотное наблюдение, а не клиническая валидация.
   ledger: C18
   supersedes: null
-  origin: v1:materials/claims-ledger.md:60
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -62,7 +62,7 @@ facts:
   say_ru: Статья об Inspira-X - неконтролируемый пилот до/после на 77 людях без описанного статистического теста.
   ledger: C18
   supersedes: null
-  origin: v1:materials/claims-ledger.md:60
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -80,7 +80,7 @@ facts:
   say_ru: Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.
   ledger: C18
   supersedes: null
-  origin: v1:materials/claims-ledger.md:60
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -183,5 +183,5 @@ facts:
   say_en: The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026.
   say_ru: Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.
   supersedes: null
-  origin: v1:materials/chronology.md:89
+  origin: closed ASRP materials
   verified_by: provenance-auditor

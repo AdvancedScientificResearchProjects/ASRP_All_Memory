@@ -42,7 +42,7 @@ facts:
   say_ru: Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература,
     не публикация ASRP.
   supersedes: null
-  origin: v1:materials/identifiers.md:111
+  origin: closed ASRP materials
 - id: hyperbolic-field.osf-jgt3h-live-2026-11-20
   claim: 'Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the
     yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose

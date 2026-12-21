@@ -1174,7 +1174,7 @@
    "neuron": "asrp-art",
    "say_en": "ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).",
    "say_ru": "Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.",
-   "source": "v1:materials/chronology.md:47",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -4114,7 +4114,7 @@
    "neuron": "blokhin-dreaming-cell",
    "say_en": "The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina.",
    "say_ru": "Концепция сети снов Блохина — модель Ильи С. Блохина; не путать с Татьяной Блохиной.",
-   "source": "v1:materials/glossary.md:78",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -4486,7 +4486,7 @@
    "neuron": "daat-crystal",
    "say_en": "DAAT Crystal is a product concept announced on the website; it is not a verified product.",
    "say_ru": "DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.",
-   "source": "v1:materials/glossary.md:67",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -4664,7 +4664,7 @@
    "external": "no",
    "id": "ecp-2026-04-04-session.definition",
    "neuron": "ecp-2026-04-04-session",
-   "say_en": "Internal: the label is used inconsistently.",
+   "say_en": "The label is used inconsistently.",
    "say_ru": "Внутреннее: метка используется непоследовательно.",
    "source": "https://doi.org/10.66082/asrp-2026-003",
    "status": "stated"
@@ -4676,9 +4676,9 @@
    "external": "no",
    "id": "ecp-2026-04-04-session.session-2026-04-04",
    "neuron": "ecp-2026-04-04-session",
-   "say_en": "Internal: the ECP-2026-04-04 label is used inconsistently across sources.",
+   "say_en": "The ECP-2026-04-04 label is used inconsistently across sources.",
    "say_ru": "Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.",
-   "source": "v1:materials/chronology.md:85",
+   "source": "closed ASRP materials",
    "status": "open"
   },
   {
@@ -4688,9 +4688,9 @@
    "external": "no",
    "id": "ecp-protocol.definition",
    "neuron": "ecp-protocol",
-   "say_en": "Internal: ECP is a perception protocol whose result has no random baseline.",
+   "say_en": "ECP is a perception protocol whose result has no random baseline.",
    "say_ru": "Внутреннее: ECP — протокол восприятия, результат без случайного baseline.",
-   "source": "v1:materials/glossary.md:69",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -4954,7 +4954,7 @@
    "neuron": "gfs",
    "say_en": "GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product.",
    "say_ru": "GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.",
-   "source": "v1:materials/glossary.md:32",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -5050,7 +5050,7 @@
    "neuron": "gms",
    "say_en": "GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.",
    "say_ru": "GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.",
-   "source": "v1:materials/glossary.md:30",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -5974,7 +5974,7 @@
    "neuron": "hyperbolic-field-theory",
    "say_en": "The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.",
    "say_ru": "«Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.",
-   "source": "v1:materials/glossary.md:65",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -6766,7 +6766,7 @@
    "neuron": "kapusta-money",
    "say_en": "Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.",
    "say_ru": "Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.",
-   "source": "v1:materials/glossary.md:71",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -6778,7 +6778,7 @@
    "neuron": "kapustin-dream-match-search",
    "say_en": "An AI model for matching dreams, authored by M. Kapustin.",
    "say_ru": "AI-модель сопоставления снов, автор М. Капустин.",
-   "source": "v1:materials/glossary.md:81",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -7234,7 +7234,7 @@
    "neuron": "mental-object",
    "say_en": "Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.",
    "say_ru": "Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.",
-   "source": "v1:materials/glossary.md:27",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -7306,7 +7306,7 @@
    "neuron": "mykhailo-kapustin",
    "say_en": "Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.",
    "say_ru": "Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.",
-   "source": "v1:materials/relations-ledger.md:1362",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -7330,7 +7330,7 @@
    "neuron": "neurointerface",
    "say_en": "In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product.",
    "say_ru": "В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.",
-   "source": "v1:materials/glossary.md:29",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -8470,7 +8470,7 @@
    "neuron": "pub-bci-neural-review",
    "say_en": "The BCI neural review is dated October 2025.",
    "say_ru": "Обзор по BCI датирован октябрём 2025 г.",
-   "source": "v1:materials/chronology.md:95",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -10258,7 +10258,7 @@
    "neuron": "qtdsa",
    "say_en": "QTDSA is a specification for a time-deviation sensor array, not a biological sensor.",
    "say_ru": "QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор.",
-   "source": "v1:materials/glossary.md:57",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -12070,7 +12070,7 @@
    "neuron": "spr-sensing-platform",
    "say_en": "SPR is the website's name for the ASRP.art method.",
    "say_ru": "SPR — название метода ASRP.art на сайте.",
-   "source": "v1:materials/glossary.md:53",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -12226,7 +12226,7 @@
    "neuron": "tesla-business-program",
    "say_en": "ASRP reports accreditation in the Tesla Business Program in August 2025.",
    "say_ru": "ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г.",
-   "source": "v1:materials/chronology.md:58",
+   "source": "closed ASRP materials",
    "status": "stated"
   },
   {
@@ -12238,7 +12238,7 @@
    "neuron": "theta-hackathon-berlin",
    "say_en": "GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.",
    "say_ru": "По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.",
-   "source": "v1:materials/claims-ledger.md:54",
+   "source": "closed ASRP materials",
    "status": "refuted"
   },
   {
@@ -14980,7 +14980,7 @@
   {
    "from": "asrp-science",
    "note": null,
-   "source": "v1:materials/identifiers.md:84",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "pub-reincarnation",
    "type": "produces"
@@ -14996,7 +14996,7 @@
   {
    "from": "pub-banchenko-business-model",
    "note": null,
-   "source": "v1:materials/identifiers.md:85",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "osf",
    "type": "published_in"
@@ -15004,7 +15004,7 @@
   {
    "from": "pub-grivtsova-stress",
    "note": null,
-   "source": "v1:materials/partnerships-registry.md:26",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "irina-grivtsova",
    "type": "authored_by"
@@ -15012,7 +15012,7 @@
   {
    "from": "pub-grivtsova-stress",
    "note": "registry: stitched to the Strategy partnership",
-   "source": "v1:materials/partnerships-registry.md:26",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "strategy-medical-center",
    "type": "describes"
@@ -15020,7 +15020,7 @@
   {
    "from": "irina-grivtsova",
    "note": "partner contact; also team member and co-author",
-   "source": "v1:materials/partnerships-registry.md:26",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "strategy-medical-center",
    "type": "role"
@@ -15028,7 +15028,7 @@
   {
    "from": "pub-lucid-dreaming-induction",
    "note": null,
-   "source": "v1:materials/identifiers.md:83",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-algorithm",
    "type": "describes"
@@ -15036,7 +15036,7 @@
   {
    "from": "pub-forecasting-banchenko-technology",
    "note": "cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX",
-   "source": "v1:materials/relations-ledger.md:1321",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "pub-dream-synchronisation",
    "type": "cites"
@@ -15044,7 +15044,7 @@
   {
    "from": "asrp-journal-first-record-2026-04",
    "note": null,
-   "source": "v1:materials/chronology.md:89",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "era-2026-studies",
    "type": "during"
@@ -15052,7 +15052,7 @@
   {
    "from": "theta-hackathon-berlin",
    "note": null,
-   "source": "v1:materials/chronology.md:59",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "era-2025-patents",
    "type": "during"
@@ -15060,7 +15060,7 @@
   {
    "from": "ecp-2026-04-04-session",
    "note": null,
-   "source": "v1:materials/chronology.md:85",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "era-2026-studies",
    "type": "during"
@@ -15068,7 +15068,7 @@
   {
    "from": "global-forecasting-system",
    "note": "study repo of the GFS project",
-   "source": "v1:materials/chronology.md:109",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gfs",
    "type": "part_of"
@@ -15076,7 +15076,7 @@
   {
    "from": "banchenko-dream-research",
    "note": null,
-   "source": "v1:materials/chronology.md:36",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "pub-dream-synchronisation",
    "type": "produces"
@@ -15084,7 +15084,7 @@
   {
    "from": "pub-banchenko-market",
    "note": null,
-   "source": "v1:materials/glossary.md:25",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-market",
    "type": "describes"
@@ -15092,7 +15092,7 @@
   {
    "from": "kapusta-money",
    "note": "design only; no source states Kapusta.money runs on QRL (C25)",
-   "source": "v1:materials/glossary.md:49",
+   "source": "closed ASRP materials",
    "status": "open",
    "to": "quantum-resistant-ledger",
    "type": "built_on"
@@ -15100,7 +15100,7 @@
   {
    "from": "asrp-exchange",
    "note": "design only, not implemented (C14)",
-   "source": "v1:materials/glossary.md:27",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "mental-object",
    "type": "built_on"
@@ -15108,7 +15108,7 @@
   {
    "from": "gfs-patent",
    "note": null,
-   "source": "v1:materials/glossary.md:32",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gfs",
    "type": "protects"
@@ -15324,7 +15324,7 @@
   {
    "from": "gms",
    "note": null,
-   "source": "v1:materials/glossary.md:30",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "consciousness-dreams",
    "type": "part_of"
@@ -15332,7 +15332,7 @@
   {
    "from": "gfs",
    "note": null,
-   "source": "v1:materials/glossary.md:32",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "consciousness-dreams",
    "type": "part_of"
@@ -15340,7 +15340,7 @@
   {
    "from": "asrp-drift",
    "note": null,
-   "source": "v1:materials/glossary.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "consciousness-dreams",
    "type": "part_of"
@@ -15348,7 +15348,7 @@
   {
    "from": "gms",
    "note": null,
-   "source": "v1:materials/glossary.md:27",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "mental-object",
    "type": "built_on"
@@ -15356,7 +15356,7 @@
   {
    "from": "mnemonic-dream-synchronization",
    "note": null,
-   "source": "v1:materials/glossary.md:76",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-dream-research",
    "type": "part_of"
@@ -15372,7 +15372,7 @@
   {
    "from": "global-forecasting-system",
    "note": "study vs project neuron",
-   "source": "v1:materials/chronology.md:109",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gfs",
    "type": "same_as"
@@ -16108,7 +16108,7 @@
   {
    "from": "facebook-asrp-tech",
    "note": "channel of",
-   "source": "v1:maps/entities/facebook-asrp-tech.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-tech",
    "type": "promotes"
@@ -16116,7 +16116,7 @@
   {
    "from": "instagram-asrp-media",
    "note": "channel of",
-   "source": "v1:maps/entities/instagram-asrp-media.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-media",
    "type": "promotes"
@@ -16124,7 +16124,7 @@
   {
    "from": "linkedin-asrp-llc",
    "note": "channel of",
-   "source": "v1:maps/entities/linkedin-asrp-llc.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-llc-florida",
    "type": "promotes"
@@ -16132,7 +16132,7 @@
   {
    "from": "linkedin-group-asrp-art",
    "note": "channel of",
-   "source": "v1:maps/entities/linkedin-group-asrp-art.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-art",
    "type": "promotes"
@@ -16140,7 +16140,7 @@
   {
    "from": "linkedin-group-asrp-science",
    "note": "channel of",
-   "source": "v1:maps/entities/linkedin-group-asrp-science.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-science",
    "type": "promotes"
@@ -16148,7 +16148,7 @@
   {
    "from": "medium-lorddenisbanchenko",
    "note": "channel of",
-   "source": "v1:materials/channels.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "denis-banchenko",
    "type": "part_of"
@@ -16156,7 +16156,7 @@
   {
    "from": "telegram-asrpmedia",
    "note": "channel of",
-   "source": "v1:materials/channels.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-media",
    "type": "promotes"
@@ -16164,7 +16164,7 @@
   {
    "from": "telegram-asrptech",
    "note": "channel of",
-   "source": "v1:maps/entities/telegram-asrptech.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-tech",
    "type": "promotes"
@@ -16172,7 +16172,7 @@
   {
    "from": "tiktok-arcanum12th",
    "note": "channel of",
-   "source": "v1:maps/entities/tiktok-arcanum12th.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "arcanum12th-education",
    "type": "promotes"
@@ -16180,7 +16180,7 @@
   {
    "from": "tiktok-asrp-art",
    "note": "channel of",
-   "source": "v1:maps/entities/tiktok-asrp-art.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-art",
    "type": "promotes"
@@ -16188,7 +16188,7 @@
   {
    "from": "tiktok-asrp-media",
    "note": "channel of",
-   "source": "v1:maps/entities/tiktok-asrp-media.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-media",
    "type": "promotes"
@@ -16196,7 +16196,7 @@
   {
    "from": "tiktok-asrp-science",
    "note": "channel of",
-   "source": "v1:maps/entities/tiktok-asrp-science.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-science",
    "type": "promotes"
@@ -16204,7 +16204,7 @@
   {
    "from": "tiktok-asrp-tech",
    "note": "channel of",
-   "source": "v1:maps/entities/tiktok-asrp-tech.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-tech",
    "type": "promotes"
@@ -16212,7 +16212,7 @@
   {
    "from": "udemy-denis-banchenko",
    "note": "channel of",
-   "source": "v1:materials/channels.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "denis-banchenko",
    "type": "part_of"
@@ -16220,7 +16220,7 @@
   {
    "from": "x-asrptech",
    "note": "channel of",
-   "source": "v1:maps/entities/x-asrptech.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-tech",
    "type": "promotes"
@@ -16228,7 +16228,7 @@
   {
    "from": "youtube-arcanum12th",
    "note": "channel of",
-   "source": "v1:maps/entities/youtube-arcanum12th.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "arcanum12th-education",
    "type": "promotes"
@@ -16236,7 +16236,7 @@
   {
    "from": "youtube-asrpart",
    "note": "channel of",
-   "source": "v1:maps/entities/youtube-asrpart.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-art",
    "type": "promotes"
@@ -16244,7 +16244,7 @@
   {
    "from": "youtube-asrpmedia",
    "note": "channel of",
-   "source": "v1:maps/entities/youtube-asrpmedia.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-media",
    "type": "promotes"
@@ -16252,7 +16252,7 @@
   {
    "from": "youtube-asrptech",
    "note": "channel of",
-   "source": "v1:maps/entities/youtube-asrptech.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-tech",
    "type": "promotes"
@@ -16276,7 +16276,7 @@
   {
    "from": "asrp",
    "note": "stated income stream; amounts not documented",
-   "source": "v1:maps/entities/direct-sales-daat.md",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "direct-sales-daat",
    "type": "funded_by"
@@ -16292,7 +16292,7 @@
   {
    "from": "channel-19-21-taxonomy",
    "note": "channel N = Major Arcanum N; one numbering scheme (owner)",
-   "source": "owner:2026-11-20 (log.md)",
+   "source": "owner:2026-11-20",
    "status": "stated",
    "to": "era-2020-school",
    "type": "grew_out_of"
@@ -16300,7 +16300,7 @@
   {
    "from": "hyperbolic-daat-crystal",
    "note": "the 2020 \"Daat or Artificial Sephira\" artifact and the 2026 crystal are one line (owner)",
-   "source": "owner:2026-11-20 (log.md)",
+   "source": "owner:2026-11-20",
    "status": "stated",
    "to": "era-2020-school",
    "type": "grew_out_of"

@@ -11,7 +11,7 @@ facts:
   say_en: A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication.
   say_ru: На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация.
   supersedes: null
-  origin: v1:materials/identifiers.md:93
+  origin: closed ASRP materials
 - id: hyperbolic-fish-caviar.hub-readme-declared
   claim: The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned
     for 2026-04-22; its status is not recorded here'.

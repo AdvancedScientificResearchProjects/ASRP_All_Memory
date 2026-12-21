@@ -14,7 +14,7 @@ facts:
   say_en: ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).
   say_ru: Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).
   supersedes: null
-  origin: v1:materials/channels.md:38
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: tiktok-asrp-tech.same-brand-as-asrptech
   claim: 'Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under different handles is ONE entity (identity
@@ -22,12 +22,12 @@ facts:
   status: proven
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:152
   also:
-  - v1:materials/channels.md:22
+  - closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-12-21'
   external: ok
   say_en: The same brand uses different handles on different platforms.
   say_ru: Один бренд использует разные хэндлы на разных платформах.
   supersedes: null
-  origin: v1:materials/channels.md:24
+  origin: closed ASRP materials
   verified_by: provenance-auditor

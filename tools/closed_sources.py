@@ -4,7 +4,7 @@
 
 A reference is closed when it is a `sources/...` path outside rules/public-sources.yaml, an `ext/<repo>/...` path or a
 github.com/AdvancedScientificResearchProjects/<repo> link to a repository not in rules/public-repos.yaml, or a
-`private/...` path. Public records carry `closed ASRP materials` instead; the exact reference is kept in
+`private/...` path, or a `v1:` reference (memory v1 lives only in closed history). Public records carry `closed ASRP materials` instead; the exact reference is kept in
 private/brain/closed-sources.yaml (tools/mask_closed_sources.py).
 """
 import fnmatch
@@ -20,6 +20,7 @@ ORG = "AdvancedScientificResearchProjects"
 
 SRC_RE = re.compile(r"(?<![\w/.-])(?:sources|private)/[^\s'\"`)\]>|,;]+")
 EXT_RE = re.compile(r"(?<![\w/.-])ext/([A-Za-z0-9._-]+)/[^\s'\"`)\]>|,;]*")
+V1_RE = re.compile(r"(?<![\w/.-])v1:[^\s'\"`)\]>|,;]+")   # memory v1: old history only (not public)
 GH_RE = re.compile(r"https?://github\.com/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
 
 
@@ -57,6 +58,7 @@ class Closed:
         s = str(text or "")
         out = [m.group(0) for m in SRC_RE.finditer(s) if not self.path_is_public(m.group(0))]
         out += [m.group(0) for m in EXT_RE.finditer(s) if m.group(1).lower() not in self.repos]
+        out += [m.group(0) for m in V1_RE.finditer(s)]
         out += [m.group(0) for m in GH_RE.finditer(s) if re.sub(r"\.git$", "", m.group(1)).lower() not in self.repos]
         return out
 

@@ -14,7 +14,7 @@ facts:
   say_en: Theoretical article, self-published by ASRP (DOI 10.66082/asrp-2026-002).
   say_ru: Теоретическая статья, опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-002).
   supersedes: null
-  origin: v1:materials/identifiers.md:84
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
@@ -30,7 +30,7 @@ facts:
   say_ru: Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого
     рецензирования).
   supersedes: null
-  origin: v1:materials/chronology.md:91
+  origin: closed ASRP materials
 - id: pub-reincarnation.structure-five-aspects
   claim: The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is
     a review essay in five 'aspects' (archetypal narratives; biophysical carriers with the tukdam literature; network model;

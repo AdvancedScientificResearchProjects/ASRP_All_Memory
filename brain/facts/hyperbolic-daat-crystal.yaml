@@ -11,7 +11,7 @@ facts:
   say_en: A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g).
   say_ru: Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g).
   supersedes: null
-  origin: v1:materials/identifiers.md:99
+  origin: closed ASRP materials
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
   claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
     the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT

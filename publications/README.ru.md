@@ -33,8 +33,8 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 
 | | Заявка |
 |:-:|---|
-| ▲ | GFS — Global Forecasting System · `KZ 2025/1096.1`<br>заявка; стадия публично не задокументирована; после 2026-12-20 не подтверждено · фактов: 0 |
-| ▲ | Досье патентной заявки · номер не публичен<br>заявка; стадия публично не задокументирована; после 2026-12-20 не подтверждено · фактов: 0 |
+| ▲ | GFS — Global Forecasting System · `KZ 2025/1096.1`<br>заявка; стадия публично не задокументирована; после 2026-12-21 не подтверждено · фактов: 0 |
+| ▲ | Досье патентной заявки · номер не публичен<br>заявка; стадия публично не задокументирована; после 2026-12-21 не подтверждено · фактов: 0 |
 
 ## Цитируемые работы с DOI
 
@@ -77,6 +77,6 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-20**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-21**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

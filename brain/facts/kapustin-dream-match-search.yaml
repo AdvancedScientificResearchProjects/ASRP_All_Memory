@@ -4,14 +4,14 @@ facts:
 - id: kapustin-dream-match-search.definition
   claim: 'Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).'
   status: stated
-  source: v1:materials/glossary.md:81
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
   external: caveat
   say_en: An AI model for matching dreams, authored by M. Kapustin.
   say_ru: AI-модель сопоставления снов, автор М. Капустин.
   supersedes: null
-  origin: v1:materials/glossary.md:81
+  origin: closed ASRP materials
 - id: kapustin-dream-match-search.stage4-in-2024-paper
   claim: 'In the study''s summary of the 2024 forecasting paper the Kapustin Markers Algorithm is stage 4 of the method: it
     matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index

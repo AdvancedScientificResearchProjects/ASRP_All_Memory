@@ -13,7 +13,7 @@ facts:
   say_en: DOI 10.55186/2413046X_2023_8_8_414.
   say_ru: DOI 10.55186/2413046X_2023_8_8_414.
   supersedes: null
-  origin: v1:materials/identifiers.md:82
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
@@ -27,7 +27,7 @@ facts:
   say_en: Banchenko-Market was published in the Moscow Economic Journal in August 2023.
   say_ru: Banchenko-Market опубликован в Moscow Economic Journal в августе 2023 г.
   supersedes: null
-  origin: v1:materials/chronology.md:37
+  origin: closed ASRP materials
 - id: pub-banchenko-market.venue-status-2026-11-20
   claim: 'Web check 2026-11-20: the DOI is registered in Crossref by ''Electronic Science'' (Moscow Economic Journal, ISSN
     2413-046X), issued 2023-08-21, with 48 deposited references, cited-by 0. The journal''s site (qje.su) lists it in the

@@ -190,7 +190,7 @@
   status: unknown
   since: '2026-04-11'
   desc: Key company event; dated facts live on asrp-science-journal.
-  origin: v1:materials/chronology.md:89
+  origin: closed ASRP materials
   visibility: public
 - id: asrp-llc-florida
   name: ASRP LLC (Florida)
@@ -482,7 +482,7 @@
   status: unknown
   ids: {}
   since: null
-  origin: v1:materials/channels.md:56
+  origin: closed ASRP materials
   visibility: public
 - id: assembly-point-lecture-2020
   name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
@@ -541,7 +541,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:25
+  origin: closed ASRP materials
   visibility: public
 - id: banchenko-tarot-book-2018
   name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN…
@@ -618,8 +618,6 @@
   aliases:
   - BFS
   - Body Food System
-  - Kazpatent_Body_Food_System_Patent
-  - Patent dossier — Body Food System (BFS) / Система Питания Человеческого Тела
   - TXu002116250
   - US Copyright TXu002116250 — Body Food System
   - alimentation based on genetic code
@@ -710,7 +708,7 @@
   ids:
     us_copyright: TXu002114560
   since: '2018-08-27'
-  origin: v1:materials/identifiers.md:41
+  origin: closed ASRP materials
   visibility: public
 - id: copyright-txu002116250
   name: US Copyright TXu002116250 - Body Food System
@@ -720,7 +718,7 @@
   ids:
     us_copyright: TXu002116250
   since: '2018-09-08'
-  origin: v1:materials/identifiers.md:42
+  origin: closed ASRP materials
   visibility: public
 - id: copyright-vau001586295
   name: US Copyright VAu001586295 - Bearer of Souls (painting)
@@ -730,7 +728,7 @@
   ids:
     us_copyright: VAu001586295
   since: '2026-01-04'
-  origin: v1:materials/identifiers.md:44
+  origin: closed ASRP materials
   visibility: public
 - id: creative-awakening-article-2024
   name: 'Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024)'
@@ -816,9 +814,6 @@
 - id: drift-patent
   name: ASRP.drift patent application (Kazakhstan)
   aliases:
-  - Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
-  - Patent dossier — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ РЕЗОНАНСНОЙ ИНТЕГРАТИВНОЙ ФУНКЦИОНАЛЬНОЙ ТРАНСКОМУНИКАЦИИ
-    (ПНИРдрифт)
   - drift
   kind: patent-application
   v1_type: patent
@@ -847,7 +842,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:69
+  origin: closed ASRP materials
   visibility: public
 - id: embedded-systems
   name: Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)
@@ -867,7 +862,7 @@
   since: '2017'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
-  origin: v1:materials/chronology.md:23
+  origin: closed ASRP materials
   visibility: public
 - id: era-2020-school
   name: 'Era 2020-2022: Banchenko''s courses on dreaming and artifacts; first press columns'
@@ -891,7 +886,7 @@
   since: '2023'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
-  origin: v1:materials/chronology.md:35
+  origin: closed ASRP materials
   visibility: public
 - id: era-2024-kz
   name: 'Era 2024: Kazakhstan entity, media licence, first patent filings'
@@ -901,7 +896,7 @@
   since: '2024'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
-  origin: v1:materials/chronology.md:40
+  origin: closed ASRP materials
   visibility: public
 - id: era-2025-patents
   name: 'Era 2025: patent filings, accreditations, LLC reinstatement'
@@ -911,7 +906,7 @@
   since: '2025'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
-  origin: v1:materials/chronology.md:51
+  origin: closed ASRP materials
   visibility: public
 - id: era-2026-studies
   name: 'Era 2026: hyperbolic-field studies, self-published journal'
@@ -921,7 +916,7 @@
   since: '2026'
   desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
     does not show a school milestone).
-  origin: v1:materials/chronology.md:76
+  origin: closed ASRP materials
   visibility: public
 - id: extrasensory
   name: 'Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)'
@@ -1000,8 +995,6 @@
   name: GFS — Global Forecasting System (Kazpatent)
   aliases:
   - 2025/1096.1
-  - KZ 412106
-  - Kazpatent_Global_Forecasting_System_Patent
   kind: patent-application
   v1_type: patent
   direction: rnd
@@ -1104,7 +1097,6 @@
   name_ru: Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла
   aliases:
   - DAAT Crystal Study
-  - Hyperbolic_Field_DAAT_Crystal_Study
   kind: project
   v1_type: project
   direction: hyperbolic-field
@@ -1181,7 +1173,6 @@
   - Hyperbolic Field Platform
   - Hyperbolic Field Platform Study
   - Hyperbolic Field Platform Study (FBHFS umbrella)
-  - Hyperbolic_Field_Platform_Study
   - hyperbolic-field-platform
   folded:
   - hyperbolic-field-platform
@@ -1334,7 +1325,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:81
+  origin: closed ASRP materials
   visibility: public
 - id: kazpatent
   name: Kazpatent
@@ -1466,7 +1457,7 @@
   status: active
   ids: {}
   since: null
-  origin: v1:materials/channels.md:45
+  origin: closed ASRP materials
   visibility: public
 - id: medium-lorddenisbanchenko
   name: Medium @lorddenisbanchenko
@@ -1475,7 +1466,7 @@
   status: dormant
   ids: {}
   since: null
-  origin: v1:materials/channels.md:45
+  origin: closed ASRP materials
   visibility: public
 - id: medium-planned
   name: Medium (planned per-project)
@@ -1547,7 +1538,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:29
+  origin: closed ASRP materials
   visibility: public
 - id: neurosputnik
   name: NeuroSputnik
@@ -1556,7 +1547,7 @@
   status: unknown
   ids: {}
   since: null
-  origin: v1:materials/partnerships-registry.md:33
+  origin: closed ASRP materials
   note: Neurotechnology laboratory; cluster Rebis/NeuroSputnik/Strategy.
   visibility: public
 - id: nswc-ihd-outreach
@@ -2108,7 +2099,7 @@
   ids:
     doi: 10.1016/j.plrev.2013.08.002
   since: null
-  origin: v1:materials/identifiers.md:108
+  origin: closed ASRP materials
   visibility: public
 - id: ref-jain-mills-2010-biofield
   name: 'Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16,
@@ -2193,7 +2184,7 @@
   ids:
     doi: 10.1017/S0140525X00574020
   since: null
-  origin: v1:materials/identifiers.md:106
+  origin: closed ASRP materials
   visibility: public
 - id: ref-lai-2012-crystal-eeg
   name: Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147
@@ -2332,7 +2323,7 @@
   ids:
     doi: 10.2307/25470707
   since: null
-  origin: v1:materials/identifiers.md:109
+  origin: closed ASRP materials
   visibility: public
 - id: ref-voss-2009-lucid-dreaming
   name: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009'
@@ -2342,7 +2333,7 @@
   ids:
     doi: 10.1093/sleep/32.9.1191
   since: null
-  origin: v1:materials/identifiers.md:107
+  origin: closed ASRP materials
   visibility: public
 - id: ref-wager-atlas-2015-placebo
   name: 'Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci.
@@ -2543,7 +2534,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:94
+  origin: closed ASRP materials
   visibility: public
 - id: study-repo
   name: study repo (memory term)
@@ -2551,7 +2542,7 @@
   kind: concept
   status: unknown
   since: null
-  origin: v1:materials/glossary.md:91
+  origin: closed ASRP materials
   visibility: public
 - id: study-toolchain
   name: Shared study toolchain (providers, figure kit, blind protocol, agent roster)
@@ -2603,7 +2594,7 @@
   status: active
   ids: {}
   since: 2023-04
-  origin: v1:materials/channels.md:40
+  origin: closed ASRP materials
   visibility: public
 - id: telegram-asrptech
   name: Telegram @ASRPtech
@@ -2814,7 +2805,7 @@
   status: active
   ids: {}
   since: null
-  origin: v1:materials/channels.md:46
+  origin: closed ASRP materials
   visibility: public
 - id: us-copyrights
   name: US copyright registrations
@@ -2878,7 +2869,7 @@
   status: unknown
   ids: {}
   since: null
-  origin: v1:materials/partnerships-registry.md:32
+  origin: closed ASRP materials
   note: Neuro-interface / cognitive analytics; co-mentioned with another neurointerface maker on the collaborations page;
     ingested 2026-07-14.
   visibility: public

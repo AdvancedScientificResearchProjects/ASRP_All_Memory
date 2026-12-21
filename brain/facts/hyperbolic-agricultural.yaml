@@ -13,7 +13,7 @@ facts:
   say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
   ledger: C21
   supersedes: null
-  origin: v1:materials/claims-ledger.md:63
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.c21-no-results
   claim: 'Repo: ''no quantitative results exist yet''; status ''Protocol Complete, Equipment Setup Pending''; the terms ''field
     trial'', ''Day 4'', ''double-blind'' do not occur; HFAS is not mentioned and the study ''asserts no separate IP claim''.'
@@ -30,7 +30,7 @@ facts:
   say_ru: В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
   ledger: C21
   supersedes: null
-  origin: v1:materials/claims-ledger.md:63
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.c21-pilot
   claim: 'Pilot reports are proxies, not an RCT: the 03.07 report is a ''Preliminary signal - non-confirmatory'' (:8) in which
     control/treated frames are distinguishable at frame level (:91) and the plausibility argument is ''not proof'' (:82);
@@ -49,7 +49,7 @@ facts:
   say_ru: Пилотные отчёты по агро не доказывают эффекта обработки.
   ledger: C21
   supersedes: null
-  origin: v1:materials/claims-ledger.md:63
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-1
   claim: No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo
     is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
@@ -63,7 +63,7 @@ facts:
     в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото
   ledger: S-AGR-1
   supersedes: null
-  origin: v1:materials/claims-ledger.md:108
+  origin: closed ASRP materials
   note: absence in corpus
 - id: hyperbolic-agricultural.s-agr-2
   claim: 'Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did not confirm. One model series on
@@ -79,7 +79,7 @@ facts:
     ряд на одном кадре, прогоны не независимы; p — только описательный'
   ledger: S-AGR-2
   supersedes: null
-  origin: v1:materials/claims-ledger.md:109
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-3
   claim: 'Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM
     panel 51 % (chance). Frame-level with leakage (admitted); report verdict ''distinguishable but not proof of effect'' (pseudoreplication);
@@ -95,7 +95,7 @@ facts:
     (pseudoreplication); greenness 02.07 не воспроизвелась (g_chroma 0.514 vs 0.517)'
   ledger: S-AGR-3
   supersedes: null
-  origin: v1:materials/claims-ledger.md:110
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-4
   claim: 'Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol text
     is not in the repo; 15,600 is a design number, not an executed experiment.'
@@ -108,7 +108,7 @@ facts:
   say_ru: Текста протокола v8.3 в репо нет; 15 600 — расчётное число дизайна, не исполненный эксперимент
   ledger: S-AGR-4
   supersedes: null
-  origin: v1:materials/claims-ledger.md:111
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-5
   claim: 'Claim: channel 14 (new cultivars), >80 % survival in Mars/Moon regolith, crystal-mediated arm. No data at all; which
     crystal is not stated.'
@@ -121,7 +121,7 @@ facts:
   say_ru: Ни одного данного; какой именно кристалл — не сказано
   ledger: S-AGR-5
   supersedes: null
-  origin: v1:materials/claims-ledger.md:112
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-6
   claim: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions. Subjective, post-hoc codes, not blind,
     ''zero evidential value''.'
@@ -134,7 +134,7 @@ facts:
   say_ru: Субъективно, пост-хок коды; не слепые, «zero evidential value»
   ledger: S-AGR-6
   supersedes: null
-  origin: v1:materials/claims-ledger.md:113
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.s-agr-7
   claim: 'Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.'
   status: open
@@ -146,7 +146,7 @@ facts:
   say_ru: Ожидается; результата нет; issues открыты
   ledger: S-AGR-7
   supersedes: null
-  origin: v1:materials/claims-ledger.md:114
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.oq-agr-1
   claim: The protocol v8.3 text is absent from the repo; the 15,600-seed goals and design cannot be traced to it; which crystal
     is in arm G7 (DAAT or other) and further folder security-level placements are unresolved.
@@ -160,7 +160,7 @@ facts:
     G7 (DAAT или иной); дальнейшие размещения security-уровней папок
   ledger: AGR-1
   supersedes: null
-  origin: v1:materials/open-questions.md:66
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.oq-agr-2
   claim: 'README status header lags the work: July 2026 README says ''Protocol Complete, Equipment Setup Pending'' though
     exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence
@@ -176,7 +176,7 @@ facts:
     эксперимента; hot-linked диаграммы старого имени репо'
   ledger: AGR-2
   supersedes: null
-  origin: v1:materials/open-questions.md:67
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.oq-agr-3
   claim: 'README ''no quantitative results'' vs three reports with numbers (pilot proxies, not RCT); microscopy frames 07-02:
     report says 8 (3/5), blind_key.tsv has 9 rows (3/6); a radish frame is not in the 23-photo manifest; exp29 mixes in an
@@ -192,7 +192,7 @@ facts:
     17» без протокола и три системы кодов групп'
   ledger: AGR-3
   supersedes: null
-  origin: v1:materials/open-questions.md:68
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   claim: '2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.'
   status: proven
@@ -204,7 +204,7 @@ facts:
   say_en: A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
   say_ru: Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
   supersedes: null
-  origin: v1:materials/chronology.md:99
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.pattern-embedding-2026-07-03
   claim: 2026-07-03 pattern-embedding analysis (DINOv2 balanced accuracy 0.921, p=0.001 at frame level; the report calls the
     estimate inflated).
@@ -221,7 +221,7 @@ facts:
   say_ru: Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку
     завышенной.
   supersedes: null
-  origin: v1:materials/chronology.md:101
+  origin: closed ASRP materials
 - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование;
     language Python; last push 2026-07-18) belongs to this entity.'
@@ -233,9 +233,9 @@ facts:
   say_en: The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase.
   say_ru: Репозиторий ASRP_Hyperbolic_Field_Agricultural_Study относится к кодовой базе проекта.
   supersedes: null
-  origin: v1:materials/repositories.md:139
+  origin: closed ASRP materials
   also:
-  - v1:materials/repositories.json:1277
+  - closed ASRP materials
 - id: hyperbolic-agricultural.photo-window-2026
   claim: Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on 'censor' sessions before a blind plant
     protocol; 2026-07-08 batch 'earlier samples' (frames 29.06-02.07) received.
@@ -252,7 +252,7 @@ facts:
   say_ru: Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля
     2026.
   supersedes: null
-  origin: v1:maps/studies/hyperbolic-agricultural.md:36 ; v1:maps/studies/hyperbolic-agricultural.md:42-43
+  origin: closed ASRP materials ; closed ASRP materials
 - id: hyperbolic-agricultural.photo-set-labelled-pair
   claim: The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgreen trays with no measurements; only
     one in-frame labelled irradiated-versus-control pair exists (2026-06-04, single replicate, channel unspecified), and in

@@ -13,7 +13,7 @@ facts:
   say_en: 'External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020.'
   say_ru: 'Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020.'
   supersedes: null
-  origin: v1:materials/identifiers.md:106
+  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: ref-laberge-2000-lucid-dreaming.what-it-is
   claim: Crossref rechecked on 2026-11-20. The item is a short commentary in Behavioral and Brain Sciences 23(6), not an experiment.

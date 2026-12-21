@@ -13,7 +13,7 @@ facts:
   say_ru: Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено.
   ledger: C4
   supersedes: null
-  origin: v1:materials/claims-ledger.md:46
+  origin: closed ASRP materials
   also:
   - sources/ecosystem-map/docs/FUNDING.md:76
   - closed ASRP materials

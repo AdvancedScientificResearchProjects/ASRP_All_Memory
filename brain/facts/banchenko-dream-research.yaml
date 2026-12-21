@@ -17,7 +17,7 @@ facts:
     синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было'
   ledger: S-DRM-1
   supersedes: null
-  origin: v1:materials/claims-ledger.md:153
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: banchenko-dream-research.s-drm-2
@@ -35,7 +35,7 @@ facts:
     1
   ledger: S-DRM-2
   supersedes: null
-  origin: v1:materials/claims-ledger.md:154
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: banchenko-dream-research.dream-sync-experiment-2023
@@ -52,7 +52,7 @@ facts:
   say_en: A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
   say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
   supersedes: null
-  origin: v1:materials/chronology.md:36
+  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: banchenko-dream-research.sync-viewing-dates-2023
@@ -69,7 +69,7 @@ facts:
     dates.
   say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
   supersedes: null
-  origin: v1:maps/studies/banchenko-dream-research.md:33 ; v1:maps/studies/banchenko-dream-research.md:109
+  origin: closed ASRP materials ; closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: banchenko-dream-research.sync-pilot-adherence

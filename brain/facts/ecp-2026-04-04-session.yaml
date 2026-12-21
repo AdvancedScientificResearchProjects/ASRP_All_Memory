@@ -5,14 +5,14 @@ facts:
   claim: 'ECP-2026-04-04: per the UAP repo a completed ECP session on artefact UAP-FRAG-001; publication #11 uses the same
     label for a plasma dataset collected Jan-Feb - discrepancy (claims-ledger C28).'
   status: open
-  source: v1:materials/chronology.md:85
+  source: closed ASRP materials
   as_of: '2026-04-04'
   checked: '2026-11-19'
   external: 'no'
-  say_en: 'Internal: the ECP-2026-04-04 label is used inconsistently across sources.'
+  say_en: The ECP-2026-04-04 label is used inconsistently across sources.
   say_ru: 'Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.'
   supersedes: null
-  origin: v1:materials/chronology.md:85
+  origin: closed ASRP materials
 - id: ecp-2026-04-04-session.definition
   claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
     10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
@@ -21,7 +21,7 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-12-20'
   external: 'no'
-  say_en: 'Internal: the label is used inconsistently.'
+  say_en: The label is used inconsistently.
   say_ru: 'Внутреннее: метка используется непоследовательно.'
   supersedes: null
-  origin: v1:materials/glossary.md:55
+  origin: closed ASRP materials

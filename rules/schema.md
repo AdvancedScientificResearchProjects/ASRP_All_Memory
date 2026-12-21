@@ -46,8 +46,8 @@ facts:
     claim: "Applicants are individuals; the KZ LLP is only correspondence address and fee payer."
     status: proven                       # proven (document shows it) | stated (someone says so) |
                                          # open (unclear/contested) | refuted (documents contradict)
-    source: sources/legal/patents-hub/patents/kazpatent/cabinet-status-2026-07-14.md:41
-    also: [ext/Kazpatent_Global_Forecasting_System_Patent/README.md:57]
+    source: sources/<submodule>/<file>.md:41
+    also: [ext/<repo>/README.md:57]
     as_of: 2026-06-06                    # date the claim is true for
     checked: 2026-11-19                  # last check against the source
     external: caveat                     # ok | caveat | no   — may it be said outside

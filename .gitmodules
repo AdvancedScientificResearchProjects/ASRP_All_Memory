@@ -55,7 +55,7 @@
 	update = none
 [submodule "sources/legal/patents-hub"]
 	path = sources/legal/patents-hub
-	url = ../asrp.patents-hub.git
+	url = ../ASRP_Patents_Hub.git
 	update = none
 [submodule "private"]
 	path = private

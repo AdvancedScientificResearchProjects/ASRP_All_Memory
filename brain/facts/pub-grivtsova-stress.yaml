@@ -14,7 +14,7 @@ facts:
   say_en: Journal DOI 10.58372/2835-6276.1206.
   say_ru: DOI журнала 10.58372/2835-6276.1206.
   supersedes: null
-  origin: v1:materials/identifiers.md:79
+  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
@@ -30,7 +30,7 @@ facts:
   say_en: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
   say_ru: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
   supersedes: null
-  origin: v1:materials/identifiers.md:79
+  origin: closed ASRP materials
   note: no primary source found
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
@@ -42,7 +42,7 @@ facts:
   say_en: The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
   say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
   supersedes: null
-  origin: v1:materials/chronology.md:42
+  origin: closed ASRP materials
 - id: pub-grivtsova-stress.no-group-statistics
   claim: The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the
     availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an

@@ -13,7 +13,7 @@ facts:
   say_en: ASRP lists nine public partners on its collaborations page.
   say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
   supersedes: null
-  origin: v1:materials/partnerships-registry.md:18
+  origin: closed ASRP materials
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
   claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
     the Hackathon') with six participants and no award listed.

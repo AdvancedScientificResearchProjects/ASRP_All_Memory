@@ -33,7 +33,7 @@
   why: The 2020 school used the Arcanum12th name; the 2025-26 platform arcanum12th.education reuses it and its catalog maps
     old course names (dreaming, artifacts, tarot) to new dossiers.
   evidence:
-  - v1:maps/articles/school.md:306
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/README.md:7
   found_by: fill:G1
   found_at: '2026-11-20'
@@ -354,7 +354,6 @@
     (forecasting versus diagnostics).'
   evidence:
   - closed ASRP materials
-  - v1:materials/identifiers.md:79
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -367,8 +366,7 @@
     the GFS reply that unified the title name. One article already confuses the ECP label with a plasma dataset. Probably
     coincidence; listed because labels are being mixed.'
   evidence:
-  - v1:materials/chronology.md:85
-  - v1:materials/chronology.md:86
+  - closed ASRP materials
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -518,7 +516,6 @@
     Market, two years before the Inspira-X patent filing.
   evidence:
   - closed ASRP materials
-  - https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
