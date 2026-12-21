@@ -483,7 +483,7 @@
 <details><summary><b>ASRP.science — журнал (self-published; peer review не задокументирован)</b> (2)</summary>
 
 - ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
-- У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
 </details>
 

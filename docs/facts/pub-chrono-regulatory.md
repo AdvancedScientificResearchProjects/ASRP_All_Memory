@@ -20,7 +20,7 @@ Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is pro
 
 ### `pub-chrono-regulatory.caveat-no-ethics`
 
-The published article 003 reports no ethical approval and no informed consent of donors.
+Article 003 does not state whether ethical approval or informed consent from donors was obtained.
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
@@ -28,8 +28,8 @@ The published article 003 reports no ethical approval and no informed consent of
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** No ethical approval or donor consent is documented.
-- **Говорить (RU):** Этическое одобрение и согласие доноров не задокументированы.
+- **Say (EN):** Article 003 does not state whether ethical approval or informed consent from donors was obtained.
+- **Говорить (RU):** В статье 003 не указано, получены ли этическое одобрение и информированное согласие доноров.
 
 <a id="f-pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
 <a id="pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>

@@ -67,8 +67,8 @@ facts:
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: ok
-  say_en: The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described.
-  say_ru: Статья об Inspira-X - неконтролируемый пилот до/после на 77 людях без описанного статистического теста.
+  say_en: The Inspira-X article reports a before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test.
+  say_ru: В статье об Inspira-X приведены результаты до и после для 77 участников пилотного исследования. Группа сравнения и статистический тест не описаны.
   ledger: C18
   supersedes: null
   origin: closed ASRP materials

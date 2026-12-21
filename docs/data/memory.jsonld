@@ -21969,7 +21969,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-science.md#asrp-science.s-jrn-3"
    },
    "identifier": "asrp-science.s-jrn-3",
-   "text": "Claim: article 001 (Inspira-X): statistically significant positive effect; 'practically unattainable by other methods'; SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not recompute from their own before/after.",
+   "text": "Claim: article 001 (Inspira-X): statistically significant positive effect; 'practically unattainable by other methods'; SpO2 94.2 to 98.0, N=77. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data; 5 of 12 percentages do not recompute from their own before/after.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },
@@ -21995,7 +21995,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-science.md#asrp-science.s-jrn-4"
    },
    "identifier": "asrp-science.s-jrn-4",
-   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; no ethics or donor consent records; the patent is an application not granted; OSF yeast unavailable (HTTP 401).",
+   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; the article does not state whether ethical approval or informed consent from donors was obtained; the patent is an application not granted; OSF yeast unavailable (HTTP 401).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },
@@ -33123,7 +33123,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics"
    },
    "identifier": "pub-chrono-regulatory.caveat-no-ethics",
-   "text": "The published article 003 reports no ethical approval and no informed consent of donors.",
+   "text": "Article 003 does not state whether ethical approval or informed consent from donors was obtained.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-chrono-regulatory"
    },
@@ -36191,7 +36191,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026"
    },
    "identifier": "public-claims.inspira-x-clinical-validation-2026",
-   "text": "Refuted: Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say \"pilot observational study\".",
+   "text": "Refuted: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },

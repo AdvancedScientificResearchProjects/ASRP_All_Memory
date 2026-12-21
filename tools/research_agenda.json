@@ -324,14 +324,14 @@
       "title": "Inspira-X · comparative change",
       "prediction": "Relative RR decrease exceeds control by ≥5 pp.",
       "test": "Compare published group changes over equal periods.",
-      "record": "Uncontrolled before/after pilot, N = 77. No direct recording reported in the article.",
+      "record": "Before-and-after pilot, N = 77. The article does not describe a comparison group. No direct recording reported in the article.",
       "method": "Per independent cohort pair, subtract the control percentage decrease from the index decrease, each 100 × (1 − after/before) for mean respiratory rate over 4 weeks. Require positive baselines, common definitions, concurrent control and complete totals. Time trends remain possible. No clinical interpretation."
     },
     "ru": {
       "title": "Inspira-X · сравнительное изменение",
       "prediction": "Относительное снижение RR превышает контроль на ≥5 п. п.",
       "test": "Сравнить опубликованные изменения групп за равные периоды.",
-      "record": "Пилот до/после без контроля, N = 77. Прямой записи в статье нет.",
+      "record": "Пилот до/после, N = 77. Группа сравнения в статье не описана. Прямой записи в статье нет.",
       "method": "Для независимой пары когорт из процентного снижения средней частоты дыхания вычесть снижение в параллельном контроле. Для каждой группы 100 × (1 − после/до) за 4 недели. Нужны положительные базы, единые определения и полные итоги. Возможны временные тренды. Клиническая интерпретация исключена."
     }
   },

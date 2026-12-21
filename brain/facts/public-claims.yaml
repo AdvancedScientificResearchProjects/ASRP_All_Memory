@@ -267,10 +267,10 @@ facts:
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted by the article''s own methods: a pilot observational before/after study outside clinical settings,
-    no control, and no output of the device itself. Say "pilot observational study".'
-  say_ru: 'Опровергнуто собственными методами статьи: пилотное наблюдение до/после вне клиники, без контроля и без данных
-    самого прибора.'
+  say_en: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison
+    group or report readings from the device itself.
+  say_ru: Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены
+    показания самого устройства.
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (full text)
