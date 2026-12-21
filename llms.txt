@@ -32,10 +32,10 @@
 - What does a direction state, and how far up the evidence ladder is it? → [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md) · [Evidence map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evidence-map.md)
 - How was one study done: design, sample, registration, raw data, repeats? → [Projects and studies](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/README.md)
 - What does published research outside ASRP report on the topic? → [Research context](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/context/README.md)
-- When did it happen, and how did a statement change? → [Chronology](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/chronology.md) · [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md)
+- When did it happen, and what is the documentary record of a statement? → [Chronology](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/chronology.md) · [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md)
 - What is planned, and what result would count? → [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md)
-- What is open, contested or refuted? → [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md) · [Claims](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/claims.md)
-- Every number, date and status on these pages carries a fact link `[f:<id>]`. It opens the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. Quote the fact, not the page.
+- What is open or refuted? → [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md) · [Claims vs documents](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/claims.md)
+- Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Optional
 - [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.5 MB, raw file)
@@ -55,8 +55,8 @@
 - [Chronology](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/chronology.md): dated events with the fact behind each; date conflicts listed
 - [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md): proposed thresholds, aggregate checks, registration drafts
 - [Evidence map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evidence-map.md): which facts rest on which evidence
-- [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md): how individual statements changed over time
-- [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md): open and refuted facts
+- [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md): documentary events (documented, reviewed, corrections) for selected statements and per research project
+- [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md): open facts; refuted claims are in views/claims.md
 
 ## Standard
 - [Schema](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/schema.md): neurons, facts, links, pages, visibility

@@ -91,11 +91,11 @@ One route: question → page → fact.
 | What does a direction state, and how far up the evidence ladder is it? | [Directions](pages/directions/README.md) · [Evidence map](views/evidence-map.md) |
 | How was one study done: design, sample, registration, raw data, repeats? | [Projects and studies](pages/projects/README.md) |
 | What does published research outside ASRP report on the topic? | [Research context](pages/context/README.md) |
-| When did it happen, and how did a statement change? | [Chronology](pages/chronology.md) · [Evidence history](views/evolution.md) |
+| When did it happen, and what is the documentary record of a statement? | [Chronology](pages/chronology.md) · [Evidence history](views/evolution.md) |
 | What is planned, and what result would count? | [Research agenda](pages/research-agenda.md) |
-| What is open, contested or refuted? | [Open questions](views/open-questions.md) · [Claims](views/claims.md) |
+| What is open or refuted? | [Open questions](views/open-questions.md) · [Claims vs documents](views/claims.md) |
 
-Every number, date and status on these pages carries a fact link `[f:<id>]`. It opens the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. Quote the fact, not the page.
+Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Directions
 

@@ -138,30 +138,32 @@ ROUTE = [
       ("Glossary", "Глоссарий (EN+RU)", "pages/glossary.md", "pages/glossary.md")]),
     ("What does a direction state, and how far up the evidence ladder is it?", "Что заявляет направление и до какой ступени доказательств дошло?",
      [("Directions", "Направления", "pages/directions/README.md", "pages/directions/README.ru.md"),
-      ("Evidence map", "Карта свидетельств", "views/evidence-map.md", "views/ru/evidence-map.md")]),
+      ("Evidence map", "Карта доказательств", "views/evidence-map.md", "views/ru/evidence-map.md")]),
     ("How was one study done: design, sample, registration, raw data, repeats?", "Как устроено одно исследование: схема, выборка, регистрация, сырые данные, повторы?",
      [("Projects and studies", "Проекты и исследования", "pages/projects/README.md", "pages/projects/README.ru.md")]),
     ("What does published research outside ASRP report on the topic?", "Что по теме сообщают опубликованные исследования вне ASRP?",
      [("Research context", "Научный контекст", "pages/context/README.md", "pages/context/README.ru.md")]),
-    ("When did it happen, and how did a statement change?", "Когда это произошло и как менялось утверждение?",
+    ("When did it happen, and what is the documentary record of a statement?", "Когда это произошло и какова документальная история утверждения?",
      [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
       ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
-    ("What is planned, and what result would count?", "Что запланировано и какой результат будет считаться?",
+    ("What is planned, and what result would count?", "Что запланировано и какой результат будет засчитан?",
      [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
-    ("What is open, contested or refuted?", "Что открыто, оспаривается или опровергнуто?",
+    ("What is open or refuted?", "Что открыто или опровергнуто?",
      [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
-      ("Claims", "Утверждения", "views/claims.md", "views/ru/claims.md")]),
+      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md")]),
 ]
-ROUTE_END = ("Every number, date and status on these pages carries a fact link `[f:<id>]`. It opens the fact card "
+ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card "
              "`docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. "
-             "The record itself is `brain/facts/<neuron>.yaml`. Quote the fact, not the page.",
-             "У каждого числа, даты и статуса на этих страницах есть ссылка на факт `[f:<id>]`. Она открывает карточку факта "
-             "`docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
-             "Сама запись — `brain/facts/<neuron>.yaml`. Цитируйте факт, а не страницу.")
+             "The record itself is `brain/facts/<neuron>.yaml`. \"Claims vs documents\" gives the source path:line instead of a fact link: "
+             "find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.",
+             "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые сводки дают ссылку на сам идентификатор факта. "
+             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
+             "Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: "
+             "факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.")
 
 
 def route_md(lang: str) -> list[str]:
-    """The route as a Markdown table with links relative to the repo root (README) — one source for README and llms.txt."""
+    """README table built from ROUTE; llms() renders the same ROUTE as a list."""
     i = 0 if lang == "en" else 1
     out = ["| Question | Open |" if lang == "en" else "| Вопрос | Открыть |", "|---|---|"]
     for row in ROUTE:
@@ -673,7 +675,7 @@ def readme(D: dict, lang: str) -> str:
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
-        f"Справочные страницы: [глоссарий (EN)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
+        f"Справочные страницы: [глоссарий (EN+RU)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
     # Directions
     out += [T("## Find an answer", "## Как найти ответ"), "",
             T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
@@ -1333,8 +1335,8 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/chronology.md", "Chronology", "dated events with the fact behind each; date conflicts listed"),
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
-                         ("views/evolution.md", "Evidence history", "how individual statements changed over time"),
-                         ("views/open-questions.md", "Open questions", "open and refuted facts")):
+                         ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))
     out += ["", "## Standard",
             b("rules/schema.md", "Schema", "neurons, facts, links, pages, visibility"),
