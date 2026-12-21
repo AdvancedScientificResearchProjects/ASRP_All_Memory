@@ -343,7 +343,7 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open.
-- **Говорить (RU):** Подтверждено как факт публикации; год открыт.
+- **Говорить (RU):** Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено.
 
 <a id="f-public-claims.inspira-x-clinical-validation-2026"></a>
 <a id="public-claims.inspira-x-clinical-validation-2026"></a>
@@ -408,7 +408,7 @@ Original claim refuted. Correction — the journal is self-published with no rev
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — журнал самоиздаваемый, записей рецензирования нет.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP издаёт журнал самостоятельно. Записей о рецензировании нет. На 2026-11-21 сам сайт asrp.science не заявлял о рецензировании.
 
 <a id="f-public-claims.led-lamps-melatonin-2022"></a>
 <a id="public-claims.led-lamps-melatonin-2022"></a>
@@ -601,7 +601,7 @@ Not for outside use (status: stated): Stated only: the paper is in Brain and Ner
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L1
 - **Say (EN):** Not for outside use (status: stated): Stated only: the paper is in Brain and Nerves (OAText, DOI 10.15761/JBN.1000134); "prestigious" is ASRP's own adjective.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText); «престижный» — оценка самой ASRP.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText, DOI 10.15761/JBN.1000134). «Престижный» — оценка самой ASRP.
 
 <a id="f-public-claims.programmers-led-induction-2023"></a>
 <a id="public-claims.programmers-led-induction-2023"></a>

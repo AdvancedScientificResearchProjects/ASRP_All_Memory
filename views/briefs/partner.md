@@ -319,7 +319,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - Fermentation kinetics were not measured; the study contains only cell-density data. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-3](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
 - The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-4](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)</sub>
-- The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
+- The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
 - The analysed yeast batch was unstained, so the data measure density not viability. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-6](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-6)</sub>
 - The yeast image set has 990 files of which only 198 are dated. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 

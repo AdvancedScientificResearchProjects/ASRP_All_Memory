@@ -431,7 +431,7 @@ facts:
   external: 'no'
   say_en: 'Stated only: the paper is in Brain and Nerves (OAText, DOI 10.15761/JBN.1000134); "prestigious" is ASRP''s own
     adjective.'
-  say_ru: 'Только заявлено: статья в журнале Brain and Nerves (OAText); «престижный» — оценка самой ASRP.'
+  say_ru: 'Только заявлено: статья в журнале Brain and Nerves (OAText, DOI 10.15761/JBN.1000134). «Престижный» — оценка самой ASRP.'
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media
@@ -598,7 +598,7 @@ facts:
   external: 'no'
   say_en: 'Contradicted: the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21)
     does not claim peer review.'
-  say_ru: 'Опровергнуто: журнал самоиздаваемый, записей рецензирования нет.'
+  say_ru: 'Опровергнуто: ASRP издаёт журнал самостоятельно. Записей о рецензировании нет. На 2026-11-21 сам сайт asrp.science не заявлял о рецензировании.'
   supersedes: null
   origin: agent:2026-11-21
   basis: web page vs ASRP document
@@ -967,7 +967,7 @@ facts:
   checked: '2026-11-21'
   external: caveat
   say_en: Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open.
-  say_ru: Подтверждено как факт публикации; год открыт.
+  say_ru: Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено.
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document + Crossref
