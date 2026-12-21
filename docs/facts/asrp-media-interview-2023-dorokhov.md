@@ -42,7 +42,7 @@ Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one hig
 In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he experienced lucid dreams in his youth; "70% of young people have lucid dreams, but they disappear with age"; travel to other places in such dreams "is not scientifically proven"; "The practice of lucid dreaming does no harm. But one shouldn't get carried away ... One cannot practice lucid dreams at the expense of regular sleep."
 
 - **Status:** stated · **as of** 2021-11-17 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L45
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L45
 - **Say (EN):** Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 

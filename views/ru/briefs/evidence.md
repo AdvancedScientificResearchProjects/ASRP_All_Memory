@@ -36,7 +36,7 @@
 | consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
-| hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
+| hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
@@ -218,19 +218,25 @@
 Фактов: 8; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (7)
+### заявлено (6)
 
-Фактов: 7; строки — на страницах нейронов и в справках по ролям.
+Фактов: 6; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
 
 
-### Опровергнутые утверждения - дана поправка (1)
+### Опровергнутые утверждения - дана поправка (2)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
 - Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -510,7 +516,7 @@
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Кристаллы медного купороса центросимметричны (Beevers, Lipson, 1934) и не могут быть пьезоэлектриками. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезо- и пироэффекта. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.record](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -532,7 +538,7 @@
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
 - В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020). (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
-- Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
@@ -599,8 +605,8 @@
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -717,7 +723,7 @@
 </details>
 
 
-Нейроны без направления: фактов 124, не оцениваются.
+Нейроны без направления: фактов 125, не оцениваются.
 
 ## Воспроизводится ли расчёт?
 
@@ -732,7 +738,7 @@
 - **[нет](../../../tools/reproductions/aggregate/results.tsv#L8)** · Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. [`hyperbolic-blood-plasma.reanalysis-tail`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [код](../../../tools/reproductions/aggregate/reproduce.py)
 - **[да](../../../tools/reproductions/yeast/dependence.tsv#L3)** · Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/yeast/results.tsv#L19)** · Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. [`hyperbolic-saccharomyces.reanalysis-count`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [код](../../../tools/reproductions/yeast/reproduce.py)
-- **[зависит от расчёта](../../../tools/reproductions/yeast/mix.tsv#L4)** · Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. [`hyperbolic-saccharomyces.reanalysis-mix`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [код](../../../tools/reproductions/yeast/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/yeast/mix.tsv#L4)** · Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. [`hyperbolic-saccharomyces.reanalysis-mix`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[недостаточно данных](../../../tools/reproductions/qtdsa/results.tsv#L20)** · В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно. [`qtdsa.reanalysis-readout`](../../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [код](../../../tools/reproductions/qtdsa/reproduce.py)
 - **[да](../../../tools/reproductions/aggregate/results.tsv#L34)** · По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение. [`uap-reverse-engineering.reanalysis-score`](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [код](../../../tools/reproductions/aggregate/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/aggregate/results.tsv#L39)** · Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения. [`uap-reverse-engineering.reanalysis-sd`](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [код](../../../tools/reproductions/aggregate/reproduce.py)

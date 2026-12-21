@@ -119,12 +119,13 @@ ASRP_Courses_Catalog records four open gaps against the ASRP repository standard
 
 ### `arcanum12th-education.courses-catalog-repo-public`
 
-The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.1 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.
+The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.2 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L11
 - **Say (EN):** ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.
 - **Говорить (RU):** ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.
+- **Replaces:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
 
 <a id="arcanum12th-education.hub-article-counts-disagree"></a>
 

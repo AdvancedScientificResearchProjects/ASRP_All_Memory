@@ -28,12 +28,13 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 
 ### `uap-reverse-engineering.course-in-development-2026-12-21`
 
-ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).
+ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published; the catalog says claims about UAP propulsion, materials and origin are hypotheses, not established facts, and that the course does not confirm that any such technology exists (frame: research).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L6
-- **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).
-- **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
+- **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026); the catalog treats UAP technology claims as hypotheses, not established facts.
+- **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами.
+- **Replaces:** `uap-reverse-engineering.course-in-development-2026-12-21@2026-12-21`
 
 <a id="uap-reverse-engineering.frag-photo-provenance-open"></a>
 
@@ -87,8 +88,8 @@ The single ECP session shows 7 of 10 reference parameters matching exactly, but 
 
 Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L1
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L3-L27661
 - **Say (EN):** Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
 - **Говорить (RU):** Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 12.
 
@@ -110,8 +111,8 @@ The study results are descriptive, not validation: no preregistration, no patent
 
 Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/sources.yaml#L1
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L4711-L24248
 - **Say (EN):** Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
 - **Говорить (RU):** Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text 19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown 1.
 
@@ -289,10 +290,11 @@ The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 
 
 AI control: the artifact lies visually inside the range of echinoid fossils (n=5) and above negative controls; the classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin; lab analysis needed.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L20
-- **Say (EN):** The AI control test neither confirms nor excludes an anomalous origin of the artifact.
-- **Говорить (RU):** ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L234-L241
+- **Say (EN):** AI control test: by the report, the artifact's score falls within the range of five echinoid fossils and above the negative controls; an image cannot establish composition or origin, so the test neither confirms nor excludes an anomalous origin; laboratory analysis is needed.
+- **Говорить (RU):** ИИ-контроль: по отчёту оценка артефакта попала в диапазон пяти ископаемых эхиноидов и превысила отрицательные контроли; по изображению нельзя определить состав и происхождение, поэтому тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ.
+- **Replaces:** `uap-reverse-engineering.s-uap-2@2026-11-20`
 
 <a id="uap-reverse-engineering.s-uap-3"></a>
 

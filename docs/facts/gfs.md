@@ -32,7 +32,7 @@ The earliest GFS-precursor text in ASRP media is the interview "You have - match
 The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states" and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match" (2024-10-06) that the memory counts as the first predict-from-dreams statement.
 
 - **Status:** stated · **as of** 2024-06-10 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L5
 - **Say (EN):** A June 2024 interview already tied dreams to global markets.
 - **Говорить (RU):** Интервью июня 2024 года уже связывало сны с мировыми рынками.
 
@@ -43,7 +43,7 @@ The press interview "The Economy of Dreams" (2024-06-10) describes a "market of 
 MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
 
 - **Status:** refuted · **as of** 2026-07-14 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/graph/MONEY_FLOW.md#L67
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/graph/MONEY_FLOW.md#L67
 - **Say (EN):** The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
 - **Говорить (RU):** Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
 
@@ -54,7 +54,7 @@ MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright t
 The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent past and 16 to the supposed near future; the three groups sum to 136, and the paper does not classify the other 22. The dream-activity observations it describes run over three years from late 2017.
 
 - **Status:** proven · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
 - **Говорить (RU):** В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
 
@@ -65,7 +65,7 @@ The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 rel
 The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences 'are most likely the result of extremely unlikely coincidences' that 'attract attention mainly because many other predictions do not come true and are simply forgotten'; its Discussion (p. 10) nevertheless says correlations 'have been demonstrated', while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.
 
 - **Status:** proven · **as of** 2024-07-04 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.
 - **Говорить (RU):** Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает.
 
@@ -76,6 +76,6 @@ The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-
 The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Each later ASRP paper in the forecasting line cites the earlier ones.
 - **Говорить (RU):** Каждая следующая статья линии прогнозирования цитирует предыдущие.

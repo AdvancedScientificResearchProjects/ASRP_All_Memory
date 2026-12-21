@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.
 
-## Опровергнутые утверждения - дана поправка (8)
+## Опровергнутые утверждения - дана поправка (9)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -35,6 +35,12 @@
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- Как на самом деле: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Как на самом деле: osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
@@ -50,7 +56,13 @@
 </details>
 
 
-## открыто (12)
+## открыто (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
+
+- Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 

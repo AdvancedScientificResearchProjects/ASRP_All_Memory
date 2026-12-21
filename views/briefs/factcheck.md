@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (8)
+## Refuted claims - correction shown (9)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -35,6 +35,12 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- Correct version: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Correct version: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
@@ -50,7 +56,13 @@ These records are marked external ok or caveat. Keep corrections, open questions
 </details>
 
 
-## open (12)
+## open (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
+
+- Claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Open: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update. (caveat) <sub>[asrp.ror-location-review](../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
