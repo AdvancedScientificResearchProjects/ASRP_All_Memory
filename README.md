@@ -66,7 +66,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 252 ne
 ## Overview
 
 - **Neurons** (252): things the memory knows — the company, projects, works, people in public roles, ideas, events — one row each in [`brain/entities.yaml`](brain/entities.yaml); 179 of them have public facts.
-- **Facts** (1086): checkable statements, one home each in [`brain/facts/`](brain/facts), with `status`, `source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. 7 inventory records of private repositories (name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).
+- **Facts** (1086): checkable statements, one home each in [`brain/facts/`](brain/facts), with `status`, `source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. 7 repository inventory records (name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).
 - **Curated links** (438): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).
 - **Hypotheses** (229): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.
 - **Story pages** (17): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`.
@@ -99,7 +99,7 @@ Full list: [Projects](pages/projects/README.md).
 
 ## Publications
 
-10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 2 patent applications (applications, not granted patents). List: [Publications](publications/README.md).
+10 ASRP works with a DOI: 3 in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), 6 with an external journal DOI, 1 preprint; plus 32 cited works with a DOI and 2 patent applications in this map (applications, not granted patents; filed by researchers as individuals). List: [Publications](publications/README.md); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## People in public roles
 

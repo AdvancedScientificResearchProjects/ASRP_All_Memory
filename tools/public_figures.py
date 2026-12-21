@@ -239,8 +239,8 @@ def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_
              ("weak", t["hyp"](n["weak"]), C["planned"])]
     na = len(D["patents"])  # the one source (build_public: kind patent-application)
     if na:
-        items.append(("patent", (f"{na} application{'' if na == 1 else 's'}, not granted" if lang == "en"
-                                 else f"заявок: {na}, патенты не выданы"), C["accent2"]))
+        items.append(("patent", (f"{na} application{'' if na == 1 else 's'} in this map, not granted" if lang == "en"
+                                 else f"заявок в карте: {na}, не выданы"), C["accent2"]))
     x = x0
     for k, label, col in items:
         wc = est(label, 14, True) * 1.06 + 44
