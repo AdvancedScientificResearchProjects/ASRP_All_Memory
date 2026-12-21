@@ -262,12 +262,22 @@
     else if (ev.key === 'Escape') { cy.nodes().removeClass('kbd'); ki = -1; focus(null); }
   });
   cyEl.addEventListener('blur', () => cy.nodes().removeClass('kbd'));
-  function bestHit(q) {  // exact name first, then the best-linked neuron whose name contains the query
-    q = q.trim().toLowerCase();
-    if (!q) return null;
-    const txt = n => (n.id + ' ' + n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase();
-    const ex = deg.find(n => [n.name, n.name_ru, n.label_en, n.label_ru].some(x => x && x.toLowerCase() === q));
-    const n = ex || deg.find(n => txt(n).includes(q));
+  function searchHits(query) {
+    const q = query.trim().toLowerCase();
+    if (!q) return deg;
+    // Keep degree order for ties. A literal ID must win even when another name contains it.
+    const rank = n => {
+      if (n.id.toLowerCase() === q) return 0;
+      const local = lang === 'ru' ? [n.label_ru, n.name_ru] : [n.label_en, n.name];
+      if (local.some(x => x && x.toLowerCase() === q)) return 1;
+      if ([n.name, n.name_ru, n.label_en, n.label_ru].some(x => x && x.toLowerCase() === q)) return 2;
+      return 3;
+    };
+    return deg.filter(n => qtxt(n).includes(q)).sort((a, b) => rank(a) - rank(b));
+  }
+  function bestHit(q) {
+    if (!q.trim()) return null;
+    const n = searchHits(q)[0];
     return n ? cy.getElementById(n.id) : null;
   }
   // phone mode (<= 600 px): a list of neurons, best-linked first, filtered by the search; a tap opens the panel
@@ -277,7 +287,7 @@
     if (!phone.matches) { ul.hidden = true; if (cyEl.hidden) { cyEl.hidden = false; cy.resize(); cy.fit(undefined, 30); } return; }
     cyEl.hidden = true; ul.hidden = false;
     const q = document.getElementById('q').value.trim().toLowerCase();
-    const rows = deg.filter(n => !q || (n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase().includes(q)).slice(0, 60);
+    const rows = searchHits(q).slice(0, 60);
     ul.innerHTML = rows.map(n => '<li><button type="button" class="nb" data-id="' + esc(n.id) + '">' + esc(short(n)) + '</button> <span class="note">· ' +
       (n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted) + ' ' + esc(S[lang].facts) + '</span></li>').join('');
     ul.querySelectorAll('.nb').forEach(a => a.onclick = () => { cy.$(':selected').unselect(); const o = cy.getElementById(a.dataset.id); o.select(); focus(o.id());

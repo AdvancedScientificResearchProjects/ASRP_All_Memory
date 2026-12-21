@@ -48,3 +48,31 @@ for (lang of ['en', 'ru']) {
             self.assertNotIn("href=", empty)
             self.assertIn(f'href="../facts/example.md">{label}</a>', populated)
             self.assertIn('href="../../brain/facts/example.yaml"', populated)
+
+    @unittest.skipUnless(shutil.which("node"), "Node required for offline search")
+    def test_search_uses_ids_and_localized_labels_before_substrings(self):
+        source = VIEWER.read_text()
+        fields = source[source.index("  const qtxt ="):source.index("  function declutter()")]
+        search = source[source.index("  function searchHits("):source.index("  // phone mode")]
+        self.assertIn("const rows = searchHits(q).slice(0, 60);", source)
+        harness = """
+const assert = require("node:assert/strict");
+const cy = {getElementById: id => id};
+const deg = [
+  {id: "long-example", name: "Mixed", label_en: "Multi", label_ru: "Разное"},
+  {id: "example", name: "Entry", label_en: "One", label_ru: "Mixed"},
+];
+let lang = "en";
+assert.equal(bestHit(" EXAMPLE "), "example");
+assert.equal(searchHits("EXAMPLE")[0].id, "example");
+assert.equal(bestHit("mixed"), "long-example");
+assert.equal(bestHit("on"), "long-example");
+assert.equal(bestHit("  "), null);
+assert.equal(bestHit("missing"), null);
+assert.deepEqual(searchHits(""), deg);
+lang = "ru";
+assert.equal(bestHit("mixed"), "example");
+assert.equal(searchHits("mixed")[0].id, "example");
+assert.equal(bestHit("РАЗНОЕ"), "long-example");
+"""
+        subprocess.run(["node", "-"], input=fields + search + harness, text=True, check=True)
