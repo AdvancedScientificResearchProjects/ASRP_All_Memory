@@ -13,6 +13,8 @@ Dates refer to the named documentary events. This chronology does not assess eff
 
 ## asrp-art
 
+[Study history](study-asrp-art.md)
+
 Project card · [`asrp-art`](../../pages/projects/asrp-art.md)
 
 | Date | Documentary event | Source |
@@ -21,11 +23,28 @@ Project card · [`asrp-art`](../../pages/projects/asrp-art.md)
 
 ## asrp-drift
 
+[Study history](study-asrp-drift.md)
+
 Project card · [`asrp-drift`](../../pages/projects/asrp-drift.md)
 
 No eligible event with a full date in the checked sources.
 
+## banchenko-dream-research
+
+[Study history](study-banchenko-dream-research.md)
+
+Project card · [`banchenko-dream-research`](../../pages/projects/banchenko-dream-research.md)
+
+| Date | Documentary event | Source |
+|---|---|---|
+| 2023-03-24 | Lucid dream induction paper published | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2024-01-29 | Dream synchronisation paper published | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
+
+Related claim history · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
+
 ## global-forecasting-system
+
+[Study history](study-global-forecasting-system.md)
 
 Project card · [`global-forecasting-system`](../../pages/projects/global-forecasting-system.md)
 
@@ -42,6 +61,8 @@ Related claim history · [`gfs.paper-2024-self-critique`](gfs.paper-2024-self-cr
 
 ## gms
 
+[Study history](study-gms.md)
+
 Project card · [`gms`](../../pages/projects/gms.md)
 
 | Date | Documentary event | Source |
@@ -50,6 +71,8 @@ Project card · [`gms`](../../pages/projects/gms.md)
 | 2025-01-13 | Whitepaper acceptance reported | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 
 ## hyperbolic-agricultural
+
+[Study history](study-hyperbolic-agricultural.md)
 
 Project card · [`hyperbolic-agricultural`](../../pages/projects/hyperbolic-agricultural.md)
 
@@ -60,7 +83,21 @@ Project card · [`hyperbolic-agricultural`](../../pages/projects/hyperbolic-agri
 
 Related claim history · [`hyperbolic-agricultural.c21-pilot`](hyperbolic-agricultural.c21-pilot.md)
 
+## hyperbolic-blood-plasma
+
+[Study history](study-hyperbolic-blood-plasma.md)
+
+Project card · [`hyperbolic-blood-plasma`](../../pages/projects/hyperbolic-blood-plasma.md)
+
+| Date | Documentary event | Source |
+|---|---|---|
+| 2026-01-25 | OSF record dated after the reported start of data collection | [`pages/projects/hyperbolic-blood-plasma.md:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/hyperbolic-blood-plasma.md#L48) |
+
+Related claim history · [`hyperbolic-blood-plasma.c19-data-unlocated`](hyperbolic-blood-plasma.c19-data-unlocated.md)
+
 ## hyperbolic-daat-crystal
+
+[Study history](study-hyperbolic-daat-crystal.md)
 
 Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat-crystal.md)
 
@@ -72,6 +109,8 @@ Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat
 
 ## hyperbolic-fish-caviar
 
+[Study history](study-hyperbolic-fish-caviar.md)
+
 Project card · [`hyperbolic-fish-caviar`](../../pages/projects/hyperbolic-fish-caviar.md)
 
 | Date | Documentary event | Source |
@@ -81,6 +120,8 @@ Project card · [`hyperbolic-fish-caviar`](../../pages/projects/hyperbolic-fish-
 
 ## hyperbolic-plants
 
+[Study history](study-hyperbolic-plants.md)
+
 Project card · [`hyperbolic-plants`](../../pages/projects/hyperbolic-plants.md)
 
 | Date | Documentary event | Source |
@@ -88,15 +129,19 @@ Project card · [`hyperbolic-plants`](../../pages/projects/hyperbolic-plants.md)
 | 2026-04-22 | Target date in the stated OSF preregistration plan; status unrecorded | [`docs/families/hyperbolic-field.md:42`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L42) |
 | 2026-12-21 | OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed. | [`pages/projects/hyperbolic-plants.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-plants.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
-Related project · [`hyperbolic-agricultural`](#hyperbolic-agricultural)
+Related project · [`hyperbolic-agricultural`](study-hyperbolic-agricultural.md)
 
 ## hyperbolic-platform
+
+[Study history](study-hyperbolic-platform.md)
 
 Project card · [`hyperbolic-platform`](../../pages/projects/hyperbolic-platform.md)
 
 No eligible event with a full date in the checked sources.
 
 ## hyperbolic-saccharomyces
+
+[Study history](study-hyperbolic-saccharomyces.md)
 
 Project card · [`hyperbolic-saccharomyces`](../../pages/projects/hyperbolic-saccharomyces.md)
 
@@ -109,6 +154,8 @@ Related claim history · [`hyperbolic-saccharomyces.c20-flip`](hyperbolic-saccha
 
 ## inspira-x
 
+[Study history](study-inspira-x.md)
+
 Project card · [`inspira-x`](../../pages/projects/inspira-x.md)
 
 | Date | Documentary event | Source |
@@ -116,6 +163,8 @@ Project card · [`inspira-x`](../../pages/projects/inspira-x.md)
 | 2025-09-13 | Date in the article header | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
 ## qtdsa
+
+[Study history](study-qtdsa.md)
 
 Project card · [`qtdsa`](../../pages/projects/qtdsa.md)
 
@@ -127,6 +176,8 @@ Related claim history · [`qtdsa.c24-readme-only`](qtdsa.c24-readme-only.md)
 
 ## uap-reverse-engineering
 
+[Study history](study-uap-reverse-engineering.md)
+
 Project card · [`uap-reverse-engineering`](../../pages/projects/uap-reverse-engineering.md)
 
 | Date | Documentary event | Source |
@@ -134,3 +185,13 @@ Project card · [`uap-reverse-engineering`](../../pages/projects/uap-reverse-eng
 | 2026-05-22 | Dated release of an external archive | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 Related claim history · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
+
+## hyperbolic-emitter-programs
+
+[Study history](study-hyperbolic-emitter-programs.md)
+
+[Public registry entry](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
+
+There is no separate project card in this memory.
+
+No eligible event with a full date in the checked sources.

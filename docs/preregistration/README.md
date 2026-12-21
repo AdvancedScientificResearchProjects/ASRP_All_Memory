@@ -36,37 +36,37 @@ The below and above columns give win counts. Between them the result is inconclu
 
 ## Field claims and published tables
 
-- [Hyperbolic field · replication](field.md) · full table audit · LEVEL_U
-- [Yeast · density](density.md) · full table audit · LEVEL_D
-- [Yeast · composition of the pooled table](composition.md) · full table audit · LEVEL_F
-- [Yeast · specificity](morphology.md) · full table audit · LEVEL_D
-- [Plasma · model choice](plasma.md) · full table audit · LEVEL_D
-- [Plasma · measurement error](detector.md) · full table audit · LEVEL_D
-- [Plasma · label sensitivity](priming.md) · full table audit · LEVEL_D
-- [Radish · agreement](radish.md) · full table audit · LEVEL_F
-- [Plants · classification](frames.md) · full table audit · LEVEL_U
-- [Plants · planned comparison](plants.md) · full table audit · LEVEL_U
-- [Fish eggs · evidence availability](fish.md) · full table audit · LEVEL_U
+- [Hyperbolic field · replication](field.md) · full table audit · LEVEL_U · [History](../../views/evolution/agenda-field.md)
+- [Yeast · density](density.md) · full table audit · LEVEL_D · [History](../../views/evolution/agenda-density.md)
+- [Yeast · composition of the pooled table](composition.md) · full table audit · LEVEL_F · [History](../../views/evolution/agenda-composition.md)
+- [Yeast · specificity](morphology.md) · full table audit · LEVEL_D · [History](../../views/evolution/agenda-morphology.md)
+- [Plasma · model choice](plasma.md) · full table audit · LEVEL_D · [History](../../views/evolution/agenda-plasma.md)
+- [Plasma · measurement error](detector.md) · full table audit · LEVEL_D · [History](../../views/evolution/agenda-detector.md)
+- [Plasma · label sensitivity](priming.md) · full table audit · LEVEL_D · [History](../../views/evolution/agenda-priming.md)
+- [Radish · agreement](radish.md) · full table audit · LEVEL_F · [History](../../views/evolution/agenda-radish.md)
+- [Plants · classification](frames.md) · full table audit · LEVEL_U · [History](../../views/evolution/agenda-frames.md)
+- [Plants · planned comparison](plants.md) · full table audit · LEVEL_U · [History](../../views/evolution/agenda-plants.md)
+- [Fish eggs · evidence availability](fish.md) · full table audit · LEVEL_U · [History](../../views/evolution/agenda-fish.md)
 
 ## Reported experiences and group outcomes
 
-- [DAAT · recognition](daat.md) · 333 independent blocks · LEVEL_U
-- [Dream reports · motifs](motifs.md) · full table audit · LEVEL_C
-- [Dreams · synchrony](synchrony.md) · 333 independent blocks · LEVEL_U
-- [Shared viewing · lucidity](lucidity.md) · full table audit · LEVEL_C
-- [Lucid dreaming · induction](induction.md) · 333 independent blocks · LEVEL_C
-- [Inspira-X · arithmetic](percentages.md) · full table audit · LEVEL_C
-- [Inspira-X · comparative change](inspira.md) · 333 independent blocks · LEVEL_C
+- [DAAT · recognition](daat.md) · 333 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-daat.md)
+- [Dream reports · motifs](motifs.md) · full table audit · LEVEL_C · [History](../../views/evolution/agenda-motifs.md)
+- [Dreams · synchrony](synchrony.md) · 333 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-synchrony.md)
+- [Shared viewing · lucidity](lucidity.md) · full table audit · LEVEL_C · [History](../../views/evolution/agenda-lucidity.md)
+- [Lucid dreaming · induction](induction.md) · 333 independent blocks · LEVEL_C · [History](../../views/evolution/agenda-induction.md)
+- [Inspira-X · arithmetic](percentages.md) · full table audit · LEVEL_C · [History](../../views/evolution/agenda-percentages.md)
+- [Inspira-X · comparative change](inspira.md) · 333 independent blocks · LEVEL_C · [History](../../views/evolution/agenda-inspira.md)
 
 ## Prediction, classification and transfer
 
-- [GFS · prediction](gfs.md) · 333 independent blocks · LEVEL_C
-- [GMS · reproducible categories](gms.md) · 318 independent blocks · LEVEL_U
-- [Art · recognizability](art.md) · 318 independent blocks · LEVEL_U
-- [Neurointegration · transfer](neuro.md) · 318 independent blocks · LEVEL_U
+- [GFS · prediction](gfs.md) · 333 independent blocks · LEVEL_C · [History](../../views/evolution/agenda-gfs.md)
+- [GMS · reproducible categories](gms.md) · 318 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-gms.md)
+- [Art · recognizability](art.md) · 318 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-art.md)
+- [Neurointegration · transfer](neuro.md) · 318 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-neuro.md)
 
 ## UAP and timing claims
 
-- [UAP · ECP agreement](ecp.md) · 333 independent blocks · LEVEL_U
-- [UAP · visual separation](artifact.md) · full table audit · LEVEL_U
-- [QTDSA · instability](qtdsa.md) · 318 independent blocks · LEVEL_U
+- [UAP · ECP agreement](ecp.md) · 333 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-ecp.md)
+- [UAP · visual separation](artifact.md) · full table audit · LEVEL_U · [History](../../views/evolution/agenda-artifact.md)
+- [QTDSA · instability](qtdsa.md) · 318 independent blocks · LEVEL_U · [History](../../views/evolution/agenda-qtdsa.md)

@@ -554,6 +554,9 @@ def schema():
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                       "-p", "test_history_routes.py"], cwd=ROOT).returncode:
+        err.append("study and hypothesis history checks failed")
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
