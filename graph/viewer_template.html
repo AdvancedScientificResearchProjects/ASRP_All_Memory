@@ -167,6 +167,9 @@
     return '<svg viewBox="0 0 14 14" width="12" height="12"><rect x="2" y="2" width="10" height="10" rx="1" style="' + m[s] + '"/></svg>';
   }
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function visibleEdges(node) {
+    return node.connectedEdges().filter(edge => edge.style('display') !== 'none');
+  }
   function show(id) {
     const t = S[lang];
     if (!id) { document.getElementById('panel').innerHTML = '<p class="note">' + t.none + '</p>'; return; }
@@ -183,7 +186,7 @@
     }
     if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';
     const seen = new Map();  // one entry per neighbour; a curated link wins over a hypothesis to the same neuron
-    node.connectedEdges().forEach(e => { const o = e.source().id() === id ? e.target() : e.source();
+    visibleEdges(node).forEach(e => { const o = e.source().id() === id ? e.target() : e.source();
       if (!seen.has(o.id()) || !e.data('weak')) seen.set(o.id(), [e.data('weak'), o]); });
     const nbs = [...seen.values()];
     h += '<p class="note">' + t.nb + ' (' + nbs.length + '):</p><ul>';
@@ -192,15 +195,18 @@
     document.getElementById('panel').innerHTML = h;
     document.querySelectorAll('.nb').forEach(a => a.onclick = () => { cy.$(':selected').unselect(); const o = cy.getElementById(a.dataset.id); o.select(); focus(o.id()); const b = document.querySelector('#panel .nb'); if (b) b.focus(); });
   }
-  function focus(id) {
+  function focus(id, scrollPanel = true) {
     cy.elements().removeClass('dim hl');
     if (!id) { declutter(); return show(null); }
     const nd = cy.getElementById(id);
-    cy.elements().addClass('dim'); nd.closedNeighborhood().removeClass('dim').addClass('hl');
+    const edges = visibleEdges(nd);
+    const nearby = nd.union(edges).union(edges.connectedNodes());
+    cy.elements().addClass('dim'); nearby.removeClass('dim').addClass('hl');
     show(id);
+    declutter();
     // the camera goes to the chosen neuron and its neighbours; on a phone the panel itself is brought into view
-    if (!cyEl.hidden) { if (reduce) cy.fit(nd.closedNeighborhood(), 60); else cy.animate({ fit: { eles: nd.closedNeighborhood(), padding: 60 } }, { duration: 300 }); }
-    if (window.matchMedia('(max-width: 760px)').matches) document.getElementById('panel').scrollIntoView({ block: 'start' });
+    if (!cyEl.hidden) { if (reduce) cy.fit(nearby, 60); else cy.animate({ fit: { eles: nearby, padding: 60 } }, { duration: 300 }); }
+    if (scrollPanel && window.matchMedia('(max-width: 760px)').matches) document.getElementById('panel').scrollIntoView({ block: 'start' });
   }
   function relabel() {
     const t = S[lang];
@@ -230,6 +236,8 @@
     this.setAttribute('aria-pressed', on ? 'true' : 'false'); this.classList.toggle('on', on);
     this.textContent = S[lang].weak + ': ' + (on ? S[lang].on : S[lang].off);
     cy.edges('[weak = 1]').style('display', on ? 'element' : 'none');
+    const selected = cy.$('node:selected');
+    if (selected.length) focus(selected[0].id(), false);
   };
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.getElementById('q').oninput = function () {
