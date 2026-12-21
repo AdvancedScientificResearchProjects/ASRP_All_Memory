@@ -41,16 +41,21 @@ facts:
   status: stated
   source: sources/research-hub/knowledge/argument.yaml:87
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (9 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 0 выводов).
+  say_en: The Research Hub attributes to the programme claims about changes in dream content through synchronisation, induction
+    of lucid dreams, forecasting from dreams, the feasibility of exchanging states of consciousness and the use of EEG-derived
+    audio to modify stress states.
+  say_ru: Научный хаб приводит тезисы программы об изменении содержания снов при синхронизации, индукции осознанных сновидений,
+    прогнозировании по снам, осуществимости обмена состояниями сознания и коррекции стрессовых состояний с помощью аудио на
+    основе ЭЭГ.
   note: 'Global id research-hub:pr-programme-claims; supports: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content,
     research-hub:f-p1-dream-sync-nft-banchenko-algorithm-effective, research-hub:f-p2-lucid-stress-lucid-universal-effectiveness-claim,
     research-hub:f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld, research-hub:f-p2-lucid-stress-griv-alternative-to-medication-claim,
     research-hub:f-p3-forecasting-gfs-dominance, research-hub:f-p3-forecasting-reg-claim-direct-impact, research-hub:f-p4-gms-gfs-feasibility-demonstrated,
-    research-hub:f-p4-gms-gfs-results-possibility-demonstrated'
-  supersedes: null
+    research-hub:f-p4-gms-gfs-results-possibility-demonstrated. New version 2026-12-21 (round 3 verify): say_en/say_ru state
+    the verdict instead of the "Critical premise" template.'
+  supersedes: research-hub.k-pr-programme-claims@2026-12-07
   origin: corner:research-hub:pr-programme-claims
 - id: research-hub.k-pr-self-published
   claim: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with the
@@ -58,13 +63,16 @@ facts:
   status: stated
   source: sources/research-hub/knowledge/argument.yaml:127
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  say_en: The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and reliance
+    on earlier ASRP work. The Hub does not count them as independent validation.
+  say_ru: Научный хаб описывает отчёты как собственные публикации ASRP с общими с программой авторами и опорой на предыдущие
+    работы ASRP. Хаб не считает их независимой валидацией.
   note: 'Global id research-hub:pr-self-published; supports: research-hub:f-p3-forecasting-asrp-self-citation-16-of-57, research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis,
-    research-hub:f-p5-bci-review-self-independent-group, research-hub:f-p4-gms-gfs-existing-dream-exchanges, research-hub:f-p2-lucid-stress-griv-algorithm-validated-claim'
-  supersedes: null
+    research-hub:f-p5-bci-review-self-independent-group, research-hub:f-p4-gms-gfs-existing-dream-exchanges, research-hub:f-p2-lucid-stress-griv-algorithm-validated-claim.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: research-hub.k-pr-self-published@2026-12-07
   origin: corner:research-hub:pr-self-published
 - id: research-hub.k-pr-literature-adjacent
   claim: The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories, psi
@@ -73,16 +81,21 @@ facts:
   status: stated
   source: sources/research-hub/knowledge/argument.yaml:155
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (10 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 10, подрывают 0 выводов).
+  say_en: The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does
+    not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence
+    in dreams.
+  say_ru: По оценке научного хаба, большинство цитируемых работ посвящено смежным темам, а прямых проверок тезисов программы
+    в этой литературе нет. В одной статье сообщается, что авторы не нашли более раннего исследования поставленного ими вопроса
+    о совместном присутствии в сновидениях.
   note: 'Global id research-hub:pr-literature-adjacent; supports: research-hub:f-p1-dream-sync-nft-literature-gap-co-presence,
     research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony, research-hub:f-p1-dream-sync-nft-literature-teacher-student,
     research-hub:f-p1-dream-sync-nft-duane-first-eeg, research-hub:f-p1-dream-sync-nft-voss-gamma-stimulation, research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune,
     research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital, research-hub:f-p3-forecasting-cardena-report, research-hub:f-p3-forecasting-mossbridge-report,
-    research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct'
-  supersedes: null
+    research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct. New version 2026-12-21 (round 3 verify): say_en/say_ru state the
+    verdict instead of the "Critical premise" template.'
+  supersedes: research-hub.k-pr-literature-adjacent@2026-12-07
   origin: corner:research-hub:pr-literature-adjacent
 - id: research-hub.k-pr-no-data-above-e1
   claim: 'No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting
@@ -91,17 +104,21 @@ facts:
   status: stated
   source: sources/research-hub/knowledge/argument.yaml:211
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (17 supporting, 8 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 17, подрывают 8 выводов).
+  say_en: The Research Hub's assessment places the evidence for the programme's dream synchronisation, lucid-dream induction
+    and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or verification.
+  say_ru: По оценке научного хаба, уровень доказательной опоры тезисов программы о синхронизации снов, индукции осознанных сновидений
+    и прогнозировании не превышает E1. Хаб указывает на малые выборки или отсутствие контроля, нулевые результаты и пробелы
+    в измерениях или проверке.
   note: 'Global id research-hub:pr-no-data-above-e1; supports: research-hub:f-p1-dream-sync-nft-no-field-measurement, research-hub:f-p1-dream-sync-nft-limitation-subjects,
     research-hub:f-p1-dream-sync-nft-caveat-recall-training, research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract,
     research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell, research-hub:f-p2-lucid-stress-lucid-no-eeg-limitation,
     research-hub:f-p2-lucid-stress-lucid-pwb-questionnaire-unreported, research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18,
     research-hub:f-p2-lucid-stress-lucid-blood-tests-did-not-reflect-results, research-hub:f-p3-forecasting-reg1-null, research-hub:f-p3-forecasting-reg2-null,
-    research-hub:f-p3-forecasting-table1-n10 …'
-  supersedes: null
+    research-hub:f-p3-forecasting-table1-n10 …. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead
+    of the "Critical premise" template.'
+  supersedes: research-hub.k-pr-no-data-above-e1@2026-12-07
   origin: corner:research-hub:pr-no-data-above-e1
 - id: research-hub.k-sources
   claim: 'Core of research-hub rests on 10 sources, 6 of them ASRP''s own; appraised 10 (read: abstract 2, full-text 7, metadata

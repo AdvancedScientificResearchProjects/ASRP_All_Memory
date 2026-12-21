@@ -30,10 +30,11 @@ Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 
 
 The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories, psi reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier study examined the co-presence question it asks.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L155
-- **Say (EN):** Critical premise; strongest support E1 (10 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 10, подрывают 0 выводов).
+- **Say (EN):** The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence in dreams.
+- **Говорить (RU):** По оценке научного хаба, большинство цитируемых работ посвящено смежным темам, а прямых проверок тезисов программы в этой литературе нет. В одной статье сообщается, что авторы не нашли более раннего исследования поставленного ими вопроса о совместном присутствии в сновидениях.
+- **Replaces:** `research-hub.k-pr-literature-adjacent@2026-12-07`
 
 <a id="research-hub.k-pr-no-data-above-e1"></a>
 
@@ -41,10 +42,11 @@ The literature the reports cite is mostly adjacent (hyperscanning, dream neurosc
 
 No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement, questionnaire or verification.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L211
-- **Say (EN):** Critical premise; strongest support E1 (17 supporting, 8 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 17, подрывают 8 выводов).
+- **Say (EN):** The Research Hub's assessment places the evidence for the programme's dream synchronisation, lucid-dream induction and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or verification.
+- **Говорить (RU):** По оценке научного хаба, уровень доказательной опоры тезисов программы о синхронизации снов, индукции осознанных сновидений и прогнозировании не превышает E1. Хаб указывает на малые выборки или отсутствие контроля, нулевые результаты и пробелы в измерениях или проверке.
+- **Replaces:** `research-hub.k-pr-no-data-above-e1@2026-12-07`
 
 <a id="research-hub.k-pr-programme-claims"></a>
 
@@ -52,10 +54,11 @@ No report shows data that lift a programme claim above E1: the dream-synchronisa
 
 The hub's reports state the Banchenko programme's own claims: dream synchronisation changes dream content, the Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture is feasible, and EEG-derived audio corrects stress states.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L87
-- **Say (EN):** Critical premise; strongest support E1 (9 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 0 выводов).
+- **Say (EN):** The Research Hub attributes to the programme claims about changes in dream content through synchronisation, induction of lucid dreams, forecasting from dreams, the feasibility of exchanging states of consciousness and the use of EEG-derived audio to modify stress states.
+- **Говорить (RU):** Научный хаб приводит тезисы программы об изменении содержания снов при синхронизации, индукции осознанных сновидений, прогнозировании по снам, осуществимости обмена состояниями сознания и коррекции стрессовых состояний с помощью аудио на основе ЭЭГ.
+- **Replaces:** `research-hub.k-pr-programme-claims@2026-12-07`
 
 <a id="research-hub.k-pr-self-published"></a>
 
@@ -63,10 +66,11 @@ The hub's reports state the Banchenko programme's own claims: dream synchronisat
 
 The reports are ASRP's own publications: the study states that they are produced by ASRP, share authors with the programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L127
-- **Say (EN):** Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+- **Say (EN):** The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and reliance on earlier ASRP work. The Hub does not count them as independent validation.
+- **Говорить (RU):** Научный хаб описывает отчёты как собственные публикации ASRP с общими с программой авторами и опорой на предыдущие работы ASRP. Хаб не считает их независимой валидацией.
+- **Replaces:** `research-hub.k-pr-self-published@2026-12-07`
 
 <a id="research-hub.k-sources"></a>
 
