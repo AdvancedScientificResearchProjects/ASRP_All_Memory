@@ -215,6 +215,7 @@ def schema():
             err.append(f"rules/id-aliases.yaml: {old} is not in `folded` of {canon}")
     fids = set()
     fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
+    fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         eid = d.get("entity", f.stem)
@@ -226,6 +227,7 @@ def schema():
                 err.append(f"{f.name}: duplicate fact id {fid}")
             fids.add(fid)
             fent[fid] = eid
+            fext[fid] = x.get("external")
             if x.get("status") not in STATUS:
                 err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
             if x.get("external") not in EXTERNAL:
@@ -273,12 +275,23 @@ def schema():
             if name == "weak" and not l.get("why"):
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     pages = 0
-    for d in ("pages/company.md", "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
+    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md",
+              "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
             t = f.read_text(); rel = f.relative_to(ROOT)
-            if re.match(r"---\n(?:.*\n)*?type:\s*index\s*\n(?:.*\n)*?---\n", t):
-                # generated index page (tools/build_public.py, ADR-0011): no neuron of its own; its fact refs must exist
+            if re.match(r"---\n(?:.*\n)*?type:\s*(?:index|reference)\s*\n(?:.*\n)*?---\n", t):
+                # index page (generated, ADR-0011) or reference page (glossary, chronology, definitions): no neuron of its
+                # own; its fact refs must exist, and a reference page may cite only facts allowed outside (ok | caveat)
+                if re.match(r"---\n(?:.*\n)*?type:\s*reference\s*\n", t):
+                    for r in sorted(set(re.findall(r"\[f:([^\]\s]+)\]", t))):
+                        if r in fext and fext[r] not in ("ok", "caveat"):
+                            err.append(f"{rel}: reference page cites [f:{r}] with external: {fext[r]}")
+                    for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
+                        if r not in ids:
+                            err.append(f"{rel}: [[{r}]] is not a neuron")
+                    if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
+                        err.append(f"{rel}: placeholder text")
                 for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
                     if r not in fids and r != "private":
                         err.append(f"{rel}: fact ref [f:{r}] does not exist")
