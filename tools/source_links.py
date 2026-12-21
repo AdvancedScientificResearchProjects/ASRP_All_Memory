@@ -1,0 +1,128 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
+"""Public GitHub links for `sources/...` and `ext/<repo>/...` citations of public facts.
+
+A citation becomes a link only when (1) the path is public (rules/public-sources.yaml, same logic as check_visibility V7,
+tools/closed_sources.py) or the ext repo is public (rules/public-repos.yaml), (2) the commit is fixed: the gitlink of the
+submodule at HEAD, or the pin of an ext repo (rules/public-ext-pins.yaml), and (3) the file and line were verified at that
+commit in the committed cache rules/public-source-lines.yaml (built by tools/refresh_source_lines.py, the only code that
+touches the network). The generator itself reads files and `git ls-tree HEAD` only, so it is deterministic.
+Anything not verified yields None and the caller keeps the closed label.
+"""
+import re
+import subprocess
+from pathlib import Path
+
+import yaml
+
+from closed_sources import Closed, ORG
+
+ROOT = Path(__file__).resolve().parent.parent
+LINES = "rules/public-source-lines.yaml"
+PINS = "rules/public-ext-pins.yaml"
+LINE_RE = re.compile(r"^(?P<path>[^:]+?)(?::(?:p\d+|(?P<a>\d+)(?:-(?P<b>\d+))?(?::\d+)?))?$")
+
+
+def _ld(p):
+    return yaml.safe_load(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def parse(src: str):
+    """`path`, `path:12`, `path:12-15`, `path:p14` -> (path, first, last); first/last None without a line."""
+    m = LINE_RE.match(str(src or "").strip())
+    if not m:
+        return None
+    a, b = m.group("a"), m.group("b")
+    return m.group("path"), (int(a) if a else None), (int(b) if b else (int(a) if a else None))
+
+
+def gitlinks(root: Path, paths) -> dict:
+    """{submodule path: sha} from the tree of HEAD (no checkout, no network)."""
+    if not paths:
+        return {}
+    try:
+        out = subprocess.run(["git", "ls-tree", "HEAD", "--", *paths], cwd=root, capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+    res = {}
+    for ln in out.splitlines():
+        meta, p = ln.split("\t", 1)
+        mode, typ, sha = meta.split()
+        if mode == "160000":
+            res[p] = sha
+    return res
+
+
+class Links:
+    def __init__(self, root=ROOT):
+        self.root = Path(root)
+        self.closed = Closed(self.root)
+        gm = self.root / ".gitmodules"
+        self.mods = {}   # submodule path -> repo name
+        if gm.exists():
+            cur = {}
+            for ln in gm.read_text(encoding="utf-8").splitlines() + ["[x]"]:
+                ln = ln.strip()
+                if ln.startswith("["):
+                    m = re.match(r"\.\./([\w.-]+?)(?:\.git)?$", cur.get("url", ""))
+                    if cur.get("path") and m:
+                        self.mods[cur["path"]] = m.group(1)
+                    cur = {}
+                elif "=" in ln:
+                    k, v = ln.split("=", 1)
+                    cur[k.strip()] = v.strip()
+        canon = {r.lower(): r for r in self.closed_repos()}
+        self.mods = {p: canon.get(r.lower(), r) for p, r in self.mods.items()}
+        self.sha = gitlinks(self.root, list(self.mods))
+        lock = _ld(self.root / LINES) or {}
+        self.modules = lock.get("modules") or {}      # nested public gitlinks: path -> {repo, sha}
+        self.files = lock.get("files") or {}          # "<repo>@<sha>" -> {path: line count | null}
+        self.pins = (_ld(self.root / PINS) or {}).get("pins") or {}
+
+    def closed_repos(self):
+        return (_ld(self.root / "rules/public-repos.yaml") or {}).get("public") or []
+
+    def resolve(self, path: str):
+        """(repo, sha, path inside repo) for a public path, else None."""
+        public = {r.lower(): r for r in self.closed_repos()}
+        if path.startswith("sources/"):
+            if not self.closed.path_is_public(path):
+                return None
+            for p, v in sorted(self.modules.items(), key=lambda kv: -len(kv[0])):
+                if path.startswith(p + "/"):
+                    return v["repo"], v["sha"], path[len(p) + 1:]
+            for p in sorted(self.mods, key=len, reverse=True):
+                if path.startswith(p + "/") and p in self.sha:
+                    repo = self.mods[p]
+                    return (repo, self.sha[p], path[len(p) + 1:]) if repo.lower() in public else None
+            return None
+        m = re.match(r"ext/([A-Za-z0-9._-]+)/(.+)$", path)
+        if m and m.group(1).lower() in public and m.group(1) in self.pins:
+            return public[m.group(1).lower()], self.pins[m.group(1)], m.group(2)
+        return None
+
+    def check(self, src):
+        """(url | None, reason). reason: '' when the link is verified, else why not."""
+        pr = parse(src)
+        if not pr or not str(src).startswith(("sources/", "ext/")):
+            return None, "not a source path"
+        path, a, b = pr
+        r = self.resolve(path)
+        if not r:
+            return None, "not public or no pinned commit"
+        repo, sha, rel = r
+        files = self.files.get(f"{repo}@{sha}") or {}
+        if rel not in files:
+            return None, "not in line cache"
+        n = files[rel]
+        if n is None:
+            return None, "file missing at commit"
+        if a is not None and not (1 <= a <= b <= n):
+            return None, f"line beyond EOF ({b} > {n})" if b > n else "bad line range"
+        url = f"https://github.com/{ORG}/{repo}/blob/{sha}/{rel}"
+        if a is not None:
+            url += f"#L{a}" + (f"-L{b}" if b != a else "")
+        return url, ""
+
+    def url(self, src):
+        return self.check(src)[0]

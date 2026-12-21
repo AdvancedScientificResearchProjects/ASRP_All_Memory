@@ -20,7 +20,7 @@ Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medici
 Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear 10 to 4, surprise 10 to 6) while anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions' and notes that negative dreams rose for two participants, 'which might be related to personal experiences'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams.
 - **Говорить (RU):** Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше негативных снов.
 
@@ -31,7 +31,7 @@ Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear
 End matter of the paper: 'Limitations: There is a limitation of the study due to the number of subjects. Funding: No funding was received for this research.' The authors declare no conflict of interest. No ethics or consent statement is printed.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The paper states that it received no funding and that its main limit is the small number of participants.
 - **Говорить (RU):** В статье указано, что финансирования не было и что главное ограничение — малое число участников.
 
@@ -42,7 +42,7 @@ End matter of the paper: 'Limitations: There is a limitation of the study due to
 The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18), so its text, table and five charts may be reused with credit. The stimulus was the Netflix series 'The OA' (reference 2), a third-party work: it can be named, its images cannot be used.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The 2024 paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
 
@@ -53,7 +53,7 @@ The article is open access under the Creative Commons Attribution License, copyr
 The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams 0.378 to 0.238, and the sentence 'Synchronization does not increase the number of lucid dreams' is printed three times; the abstract says the frequency 'remained stable'. Lucid dreams among the dreams featuring the group fell from 20 of 21 to 10 of 55.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.
 - **Говорить (RU):** Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.
 
@@ -64,7 +64,7 @@ The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 
 The paper recorded no EEG or other physiology. Its mechanism sections (electromagnetic fields between brains, DNA luminescence, the seven-member 'dreaming cell' of the Cubbit theory, Schumann resonance, dark matter, qubits) are literature and hypothesis; the paper says of the cell 'this hypothesis requires further research' and of the signal 'the mechanism of signal encoding remains presently uncertain'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
 - **Говорить (RU):** В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
 
@@ -75,7 +75,7 @@ The paper recorded no EEG or other physiology. Its mechanism sections (electroma
 On the matching model the paper concludes that it 'demonstrated high efficacy in detecting and tallying physical objects within dreams' while 'tasks involving the qualitative and quantitative assessment of emotions and actions are better handled by humans'; all model output was manually verified. No accuracy figure, test set or code is given.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure.
 - **Говорить (RU):** Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье нет.
 
@@ -86,7 +86,7 @@ On the matching model the paper concludes that it 'demonstrated high efficacy in
 The Results section names the alternative itself: 'the potential impact of dream recall training and an increase in discipline towards dream journaling over time should not be ruled out', and the abstract says 'The systematic keeping of dream journals may influence the content of dreams'. There was no comparison group that journaled without the shared viewing.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group.
 - **Говорить (RU):** Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было.
 
@@ -119,7 +119,7 @@ Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; Interna
 Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows 9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4.
 - **Говорить (RU):** После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в 10 снах вместо 5, деревья в 8 вместо 4.
 
@@ -130,7 +130,7 @@ Table 1 of the paper counts dream elements before / after the shared viewing as 
 The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before.
 - **Говорить (RU):** Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего семь снов против одного раньше.
 
@@ -152,6 +152,6 @@ Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('Int
 Page 5 reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text, and cites them as [23] (Kox et al. 2014) although Voss et al. is reference 22. ASRP ran no stimulation experiment.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
 - **Say (EN):** The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
 - **Говорить (RU):** Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.

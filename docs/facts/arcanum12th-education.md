@@ -43,7 +43,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 15 courses
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L20
 - **Say (EN):** As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
 - **Говорить (RU):** На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
 
@@ -54,7 +54,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
 The catalog's rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains or related, never as support, and a research link does not confirm a course's claims; lessons, exercises, homework and lecture text are never quoted or linked; generated pages are tested to contain neither the spelling "Arcanum 12th" nor the honorific "Lord".
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/AGENTS.md#L35
 - **Say (EN):** Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims.
 - **Говорить (RU):** В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений курса.
 
@@ -65,7 +65,7 @@ The catalog's rules: no prices, currency, student counts, reviews, ratings or in
 Every catalog card carries a frame under its title: esoteric = practice, tradition and the school's author's approach, not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes it, the catalog does not certify skills or outcomes.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L77
 - **Say (EN):** Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice.
 - **Говорить (RU):** Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация.
 
@@ -76,7 +76,7 @@ Every catalog card carries a frame under its title: esoteric = practice, traditi
 Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public course catalog; the course repositories, internal documents and tooling moved to a closed module private/ that a public clone does not fetch. The repository became public on 2026-12-21 (release 1.1.0).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/CHANGELOG.md#L36
 - **Say (EN):** The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed.
 - **Говорить (RU):** Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.
 
@@ -88,7 +88,7 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 6 groups
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L91
 - **Say (EN):** The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.
 - **Говорить (RU):** Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP.
 
@@ -99,7 +99,7 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are a commercial product of the Arcanum12th school and are not licensed by the repository.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/NOTICE#L8
 - **Say (EN):** The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed.
 - **Говорить (RU):** Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают.
 
@@ -111,7 +111,7 @@ ASRP_Courses_Catalog records four open gaps against the ASRP repository standard
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Value:** 4 gaps
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L24
 - **Say (EN):** Internal: the catalog's checks are run by hand; no CI.
 - **Говорить (RU):** Внутреннее: проверки каталога запускаются вручную; CI нет.
 
@@ -122,7 +122,7 @@ ASRP_Courses_Catalog records four open gaps against the ASRP repository standard
 The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.1 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/metadata.yaml#L11
 - **Say (EN):** ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.
 - **Говорить (RU):** ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.
 
@@ -133,7 +133,7 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 The documents hub counts its articles three ways: metadata.yaml says 65 active articles (44 EN+RU, 20 RU only, 1 EN only), documents/README.md says 67 (46 EN+RU, 20 RU only), and the documents folder holds 68 article directories with metadata on 2026-11-20. Counted on disk: 47 folders hold both language files (in one of them, "The society of magi", the EN file has 50 lines against 116 RU lines), 20 Russian only, 1 English only.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L30
 - **Say (EN):** The school's public article archive holds 68 articles.
 - **Говорить (RU):** Публичный архив статей школы содержит 68 статей.
 
@@ -144,7 +144,7 @@ The documents hub counts its articles three ways: metadata.yaml says 65 active a
 By content the 68 hub articles fall into five layers: course lessons and fragments of the 2020-2021 school (about 14: dreaming 6, artifacts 4 incl. the 2025 crystals article, tarot 1, totem and others), worldview, caste, service and memoir essays of 2020-2023 (about 20), the 11-part "way home" series (June 2021), 2 parts of the 2026 crystal hypothesis, and technical and research articles of 2025-2026 (about 21). The split between lessons and essays is a reading judgement. The hub's own topic index groups 65 of them into 7 topics.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/topics/README.md#L7
 - **Say (EN):** The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles.
 - **Говорить (RU):** Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи.
 

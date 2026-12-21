@@ -20,6 +20,6 @@ The public catalogue card 'Programming of Embedded Systems' (C/C++ for Arduino, 
 ASRP_Courses_Catalog lists the course "Programming of Embedded Systems" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (15 modules, 52 lessons).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/embedded-systems.yaml#L6
 - **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы.

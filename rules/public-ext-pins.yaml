@@ -1,0 +1,9 @@
+# Fixed commit for public `ext/<repo>/...` citations (tools/source_links.py). Chosen: head of the default branch
+# when the repo was first cited; move one with `python3 tools/refresh_source_lines.py --repin <repo>`.
+pins:
+  ASRP_Courses_Catalog: c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d
+  ASRP_Hyperbolic_Field_Agricultural_Study: 739c269cbdd5aeaa1014d0cd55db9d33f5e16b08
+  ASRP_Hyperbolic_Field_BloodPlasma_Study: ded36517f8a183cbd6ae678f7f79256fb402de7b
+  ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study: ed9d059569a8ead0122d44e25c430f5781bfa598
+  ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA: df2be4b88955a92d80228e1badf597e897c7d40c
+  ASRP_UAP_Reverse_Engineering_Study: 14a742395cf05788f942ffc6d973f85edfda8610

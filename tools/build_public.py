@@ -35,6 +35,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
+import source_links  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1118,6 +1119,7 @@ def memory_jsonld(D: dict) -> dict:
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
 CLOSED = "source held in a closed ASRP repository"
+LINKS = source_links.Links(ROOT)   # public sources/ext paths -> link at a pinned commit (tools/source_links.py)
 
 
 def open_text(s):
@@ -1136,10 +1138,12 @@ def public_cite(src) -> str:
     s = str(src or "")
     if re.match(r"https?://", s):
         return s if open_text(s) == s else CLOSED
+    if s.startswith(("sources/", "ext/")):
+        return LINKS.url(s) or CLOSED
     path = s.split(":")[0]
     if path and not path.startswith(("sources/", "ext/", "v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
         return BLOB + s.replace(":", "#L", 1) if ":" in s else BLOB + s
-    return "source held in a closed ASRP repository"
+    return CLOSED
 
 
 def llms(D: dict) -> str:

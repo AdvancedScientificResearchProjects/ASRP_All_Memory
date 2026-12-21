@@ -20,6 +20,6 @@ The public catalogue of arcanum12th.education showed a card "AI Agents — From 
 ASRP_Courses_Catalog lists the course "AI Agents — From Theory to Living Systems" as on sale on the Arcanum12th school website as of 2026-12-21 (group: artificial intelligence; frame: technical); per the school page it is a multi-module programme (7 modules, 26 lessons). The course pages show and list 7 modules, while the Russian description embedded in them says "8 modules, 26 lessons"; the catalog lists 7 (checked 2026-12-21).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/ai-agents.yaml#L6
 - **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей); подробности и покупка — на сайте школы.

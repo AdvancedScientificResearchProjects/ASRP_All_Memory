@@ -20,7 +20,7 @@ The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI
 References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, LaBerge, Erlacher); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.
 - **Говорить (RU):** Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в 2023 году.
 
@@ -31,7 +31,7 @@ References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkoti
 After Table 3 the paper writes that 'the change in the stock price according to the dream is positively influenced by the inflation rate, Black Swans; the negative impact is the key rate and political events', reading the signs of non-significant coefficients (p 0.23 to 0.93) as effects.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The paper's sentence about inflation and 'black swans' influencing dream forecasts is not supported by its own table.
 - **Говорить (RU):** Фраза статьи о влиянии инфляции и «чёрных лебедей» на прогнозы по снам не подтверждается её собственной таблицей.
 
@@ -42,7 +42,7 @@ After Table 3 the paper writes that 'the change in the stock price according to 
 Methods, as stated: a multilingual 'Dream Diary' web application; a contract with a news portal for direct news transfer; daily stock-price requests; an 'Event Diary' kept by participants; then marker extraction and a similarity index by the matching model, with a notification asking the user to confirm a match. Users can attach a news link to 'prove the prophetic nature' of a dream and receive bonuses. No counts of users, dreams matched or confirmations are given for this pipeline.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system.
 - **Говорить (RU):** Статья 2024 года описывает устройство системы, сопоставляющей дневники снов с новостями и ценами; результатов работы системы в ней нет.
 
@@ -64,7 +64,7 @@ Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal
 The paper describes observations of 'ordinary dreams' in a group of 15 from October 2017 to 2020 (Figures 1-3), with 'bursts' such as 13 January 2018 when 5 of 15 had a dream, and states that the bursts 'cannot be explained in any way from the point of view of probability theory' and that 'presumably the signal is external'. No test against chance is printed. The 'beacons of time' (about 30 and 70-80 years back) come from the same series.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** An earlier three-year diary series from a group of 15 is described in the paper; the claim that its peaks cannot be chance is not tested there.
 - **Говорить (RU):** В статье описана более ранняя трёхлетняя серия дневников группы из 15 человек; утверждение, что её пики не случайны, там не проверено.
 
@@ -86,7 +86,7 @@ The Figure 7 caption gives R2 = 0.111 for the regression of the actual price cha
 The paper offers four mechanism hypotheses, none tested: the planet as a superorganism (Gaia, Lovelock 1989); the brain as an H-field antenna with 'brain sand' as a hyperbolic lens (Pavlov, Kokarev et al. 2012); simulation theory (Vopson 2023) and 'consciousness strings'; and multidimensional consciousness. It says of them 'this concept requires further research and verification'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The paper proposes four untested ideas about how dreams could carry information about the future.
 - **Говорить (RU):** Статья предлагает четыре непроверенные идеи о том, как сны могли бы нести информацию о будущем.
 
@@ -97,7 +97,7 @@ The paper offers four mechanism hypotheses, none tested: the planet as a superor
 The article is open access under Creative Commons Attribution 4.0 International, copyright 2024 the authors; it lists 14 authors.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 forecasting paper is open access under CC BY 4.0.
 - **Говорить (RU):** Статья 2024 года о прогнозировании опубликована в открытом доступе по лицензии CC BY 4.0.
 
@@ -108,7 +108,7 @@ The article is open access under Creative Commons Attribution 4.0 International,
 The paper contains investment and dominance wording: investors in a lucid-dream study 'can count on an increase in the price of an NFT token by the end of the research' (p. 4); 'after the publication of the first economic article, the prices of cocoa companies and cocoa futures rose' (p. 5); practitioners 'acquiring species superiority' and 'instruments of power' (p. 4); GFS 'has the potential to dominate BlackRock's Aladdin platform' (p. 13); a planned reward currency for dreamers (p. 5). None is supported by data in the paper.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Never quote the paper's passages on token prices, market effects or beating BlackRock's Aladdin.
 - **Говорить (RU):** Не цитировать фрагменты статьи о цене токена, влиянии на рынки и превосходстве над BlackRock Aladdin.
 
@@ -119,7 +119,7 @@ The paper contains investment and dominance wording: investors in a lucid-dream 
 For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers are shifted by one against the reference list (the Bem passage is marked [36] correctly, the Mossbridge passage is marked [35]).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09).
 - **Говорить (RU):** Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень малым суммарным эффектом (g = 0,09).
 
@@ -141,7 +141,7 @@ Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119
 The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept p = 0.097, 'price at the moment' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation rate p = 0.230, key rate p = 0.339, political events p = 0.906, 'Black Swans' p = 0.928. Figure 7 gives R2 = 0.111. No coefficient is significant at 0.05 and every 95 % interval includes zero.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111).
 - **Говорить (RU):** Единственная статистика статьи, регрессия на десяти случаях, не показала значимой связи снов с ценами акций (R² = 0,111).
 
