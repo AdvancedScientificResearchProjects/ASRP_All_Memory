@@ -57,7 +57,7 @@ facts:
     say_en: "Patent applications are filed by the inventors as individuals."
     say_ru: "Заявки поданы изобретателями как физическими лицами."
     supersedes: null                     # id@date of the replaced version (history kept)
-    origin: v1:materials/identifiers.md  # where the fact came from (migration audit)
+    origin: document review             # where the fact came from
     value: 2                             # optional (ADR-0012): headline number of the claim
     unit: applications                   # optional (ADR-0012): unit of value (USD, count, families, …)
 ```
