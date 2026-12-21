@@ -474,6 +474,7 @@ def schema():
     err.extend(source_links.export_errors(ROOT, citations))
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
+    hub_lines = source_links.Links(ROOT)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             for k in ("from", "to"):
@@ -487,6 +488,10 @@ def schema():
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
+            m = re.match(re.escape(source_links.HUB_CLAIMS) + r":(\d+)", str(l.get("source", "")))
+            if m and hub_lines.check(f"{source_links.HUB_CLAIMS}:{m.group(1)}")[1].startswith("line beyond EOF"):
+                err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites {l.get('source')}, past the end of the public "
+                           f"claims.yaml at the pin: a claim only in the closed registry takes `{MASK}` + a private/brain/closed-sources.yaml entry")
             if name == "weak" and not l.get("why"):
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     import check_osf_pages

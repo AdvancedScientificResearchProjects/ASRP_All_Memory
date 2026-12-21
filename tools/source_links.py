@@ -147,6 +147,25 @@ class Links:
         return self.check(src)[0]
 
 
+HUB_CLAIMS = "sources/research-hub/knowledge/claims.yaml"
+
+
+def hub_claim_public(cid, line, root=ROOT, text=None):
+    """Is hub claim `cid` at `line` of the PUBLIC knowledge/claims.yaml (the pinned research-hub)? A claim that lives only
+    in the closed registry (ASRP_Research_Hub_Sensitive) must not be cited with this public path (ADR-0009 D9).
+    `text` is the public file when the caller has it; else the checked-out submodule file; else only the line cache
+    (rules/public-source-lines.yaml) is used: public iff the line is inside the file (None cache entry = unknown = public)."""
+    root = Path(root)
+    if text is None:
+        f = root / HUB_CLAIMS
+        text = f.read_text(encoding="utf-8") if f.exists() else None
+    if text is not None:
+        ls = text.splitlines()
+        return 1 <= line <= len(ls) and bool(re.search(r"\bid:\s*['\"]?" + re.escape(cid) + r"['\"]?\s*$", ls[line - 1]))
+    why = Links(root).check(f"{HUB_CLAIMS}:{line}")[1]
+    return not why.startswith("line beyond EOF")
+
+
 def export_errors(root, citations):
     """Check pinned public citations against committed exports before CI regenerates views.
 

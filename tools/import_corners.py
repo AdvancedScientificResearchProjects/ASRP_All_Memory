@@ -34,6 +34,8 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -145,13 +147,37 @@ LINK_MARK = "# --- knowledge-claims import (tools/import_corners.py, ADR-0007 D3
 AGREE, DISAGREE = ("same", "supports"), ("undermines",)
 
 
-def claims_import(hub: Path, ent_of: dict[str, str]) -> tuple[list[dict], list[dict]]:
+def closed_locator(hub: Path, cp: Path, cid: str) -> str | None:
+    """Permalink to claim `cid` in the checkout `hub` (its origin + HEAD), as `…/blob/<sha>/knowledge/claims.yaml#La-Lb`;
+    None when the checkout is not a git clone of a github.com repository."""
+    import subprocess
+    git = lambda *a: subprocess.run(["git", "-C", str(hub), *a], capture_output=True, text=True).stdout.strip()
+    m = re.match(r"(?:https?://github\.com/|git@github\.com:)([\w.-]+/[\w.-]+?)(?:\.git)?$", git("remote", "get-url", "origin"))
+    sha = git("rev-parse", "HEAD")
+    if not m or not re.fullmatch(r"[0-9a-f]{40}", sha):
+        return None
+    ls = cp.read_text(encoding="utf-8").splitlines()
+    a = line_of(cp, cid)
+    b = next((i for i in range(a, len(ls)) if re.match(r"\s*-\s+id:", ls[i])), len(ls))   # 0-based index of the next record
+    while b > a and not ls[b - 1].strip():
+        b -= 1
+    return f"https://github.com/{m.group(1)}/blob/{sha}/knowledge/claims.yaml#L{a}" + (f"-L{b}" if b > a else "")
+
+
+def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_text: str | None = None,
+                  closed: dict | None = None) -> tuple[list[dict], list[dict]]:
     """Hub claim registry → facts on `research-hub` + strong links between study neurons.
 
     A claim joins findings of several corners. Two corners AGREE on a claim when both have members with relation
     same/supports; they DISAGREE when one supports it and the other undermines it. One link per corner pair and
     relation (`supports` for agreement, `contradicts` for disagreement), listing the claim ids in `note`.
-    Everything is stated: the registry is agent-made (ADR-0006 D8)."""
+    Everything is stated: the registry is agent-made (ADR-0006 D8).
+
+    A link whose first claim is not in the PUBLIC knowledge/claims.yaml at the pin (the line is past EOF or does not hold
+    the claim id; tools/source_links.hub_claim_public) cites closed material: its source is `closed ASRP materials` and
+    the closed permalink goes to `closed` as {`strong:<from>|<type>|<to>`: {source: url}} (ADR-0009 D9)."""
+    from closed_sources import MASK
+    from source_links import hub_claim_public
     cp = hub / "knowledge" / "claims.yaml"
     if not cp.exists():
         return [], []
@@ -188,7 +214,16 @@ def claims_import(hub: Path, ent_of: dict[str, str]) -> tuple[list[dict], list[d
                     pairs.setdefault((a, b, "contradicts"), []).append(cl["id"])
     links = []
     for (a, b, typ), ids in sorted(pairs.items()):
-        links.append({"from": ent_of[a], "type": typ, "to": ent_of[b], "source": src(ids[0]), "status": "stated",
+        source = src(ids[0])
+        if not hub_claim_public(ids[0], line_of(cp, ids[0]), root, public_text):
+            source = MASK
+            loc = closed_locator(hub, cp, ids[0])
+            if closed is not None and loc:
+                closed[f"strong:{ent_of[a]}|{typ}|{ent_of[b]}"] = {"source": loc}
+            else:
+                print(f"warning: hub claim {ids[0]} is not in the public registry; link {ent_of[a]} {typ} {ent_of[b]} masked"
+                      f"{'' if loc else ' (no closed locator: hub is not a github clone)'}, add its locator to private/brain/closed-sources.yaml")
+        links.append({"from": ent_of[a], "type": typ, "to": ent_of[b], "source": source, "status": "stated",
                       "origin": "hub-claims:" + TODAY,
                       "note": (f"{'agree' if typ == 'supports' else 'disagree'} on {len(ids)} hub claim(s): "
                                + ", ".join(ids[:8]) + (" …" if len(ids) > 8 else ""))})
@@ -582,7 +617,14 @@ def main() -> int:
             hub_facts = (fp, text, new)
         fp.write_text(text + MARK + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
         yaml.safe_load(fp.read_text(encoding="utf-8"))  # must still parse
-    cfacts, links = claims_import(hub, ent_of)
+    closed = {}
+    cfacts, links = claims_import(hub, ent_of, closed=closed)
+    if closed and (ROOT / "private/brain").is_dir():
+        from closed_sources import MAP, read_map, write_map
+        cmap = read_map(MAP)
+        cmap["links"].update(closed)
+        write_map(cmap, MAP)
+        print(f"closed locators recorded in private/brain/closed-sources.yaml: {len(closed)}")
     if hub_facts and cfacts:
         fp, text, new = hub_facts
         fp.write_text(text + MARK + yaml.safe_dump(new + cfacts, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
