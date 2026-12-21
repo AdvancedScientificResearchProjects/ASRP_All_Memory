@@ -589,98 +589,98 @@
 - from: ai-agents
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/ai-agents.md:14
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: artifacts
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/artifacts.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: body-building
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/body-building.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: breathing-practices
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/breathing-practices.md:16
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: communication-protocols
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/communication-protocols.md:14
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: embedded-systems
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/embedded-systems.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: extrasensory
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/extrasensory.md:17
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: finsler-geometry
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/finsler-geometry.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: lucid-dreams
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/lucid-dreams.md:18
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: microelectronics
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/microelectronics.md:14
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: robotics
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/robotics.md:14
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: rtos-embedded-os
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/rtos-embedded-os.md:14
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: security-ssh-debugging
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/security-ssh-debugging.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
 - from: tarot
   type: part_of
   to: arcanum12th-education
-  source: closed ASRP materials
+  source: ext/ASRP_Courses_Catalog/docs/courses/tarot.md:15
   status: proven
   origin: agent:2026-11-21
   note: course repository aggregated in the school course hub
