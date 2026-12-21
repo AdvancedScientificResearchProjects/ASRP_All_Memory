@@ -1049,6 +1049,24 @@ def page_section(path: str) -> tuple[str | None, str | None]:
             "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path == "pages/company.md" else (None, None))
 
 
+def fact_dates(D: dict, path: str, fm: dict) -> str:
+    """Show selected public fact dates at their original precision, independently of page edits."""
+    selected = fm.get("fact_dates") or {}
+    if not selected:
+        return ""
+    ru = path.endswith(".ru.md")
+    heading = ("Даты фактов (`as_of`). Поле `updated` относится к странице."
+               if ru else "Fact dates (`as_of`). The `updated` field dates the page.")
+    entries = []
+    for fid, label in selected.items():
+        fact = D["F"].get(fid)
+        if not fact or not fact.get("as_of"):
+            raise ValueError(f"{path}: no dated public fact for {fid}")
+        target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
+        entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
+    return f"> {heading} " + " · ".join(entries)
+
+
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
@@ -1063,6 +1081,9 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
+    dates = fact_dates(D, path, fm)
+    if dates:
+        lines.extend([dates, ""])
     lines.append(NAV_B)
     return "\n".join(lines) + "\n"
 
@@ -1567,13 +1588,14 @@ def validate(files: dict[Path, str]) -> list[str]:
             if t not in known and t not in dirs:
                 errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
+    refuted_prefix = quotations.verdict({"status": "refuted"})
     for n in json.loads(ld_text)["@graph"]:  # `text` must not state a refuted / not-for-outside thesis bare
         if n.get("@type") != "Claim":
             continue
         kw, t = n.get("keywords", []), str(n.get("text", ""))
-        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith("Refuted"):
+        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith(refuted_prefix):
             errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
-        elif "external use: no" in kw and not t.startswith(("Refuted", "Not for outside use")):
+        elif "external use: no" in kw and not t.startswith((refuted_prefix, "Not for outside use")):
             errs.append(f"JSON-LD external:no Claim {n['identifier']}: text states the thesis without the caveat")
     try:
         import rdflib  # noqa: F401

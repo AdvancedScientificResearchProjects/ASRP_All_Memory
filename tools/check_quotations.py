@@ -40,12 +40,17 @@ def unsafe(text):
 
 
 def say_text(fact, ru=False):
-    return fact.get("say_ru" if ru else "say_en")
+    text = fact.get("say_ru" if ru else "say_en")
+    if text and fact.get("status") == "refuted":
+        # A second bare verdict would negate the correction that follows it.
+        # Keep attributions such as "Contradicted by the article's own Table 1".
+        return text.removeprefix("Опровергнуто: " if ru else "Contradicted: ")
+    return text
 
 
 def verdict(fact, ru=False):
     if fact["status"] == "refuted":
-        return "Опровергнуто: " if ru else "Refuted: "
+        return "Исходное утверждение опровергнуто. Поправка — " if ru else "Original claim refuted. Correction — "
     if fact["external"] == "no":
         status = fact["status"]
         if ru:

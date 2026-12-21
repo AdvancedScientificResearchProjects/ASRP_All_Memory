@@ -39,13 +39,13 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 
 ### `pub-gms-gfs-whitepaper.p9khu-not-article-doi`
 
-Refuted: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://api.osf.io/v2/guids/p9khu/
-- **Say (EN):** Refuted: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
-- **Говорить (RU):** Опровергнуто: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+- **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
 - **Replaces:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19`
 
 <a id="f-pub-gms-gfs-whitepaper.published-2025-01"></a>

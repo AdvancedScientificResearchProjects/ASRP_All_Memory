@@ -4,6 +4,11 @@ kind: project
 title: "Hyperbolic field blood plasma study"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  hyperbolic-blood-plasma.data-collection-2026-01-24: Data collection
+  hyperbolic-blood-plasma.s-blp-2: Reported vote
+  hyperbolic-blood-plasma.c19-pvalue: Quoted p-value
+  hyperbolic-blood-plasma.reanalysis-tail: Recalculation
 visibility: public
 ---
 
@@ -13,6 +18,8 @@ visibility: public
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field blood plasma study**
 
 > Neuron `hyperbolic-blood-plasma` · kind `project` · 41 public facts (17 documented, 17 stated, 6 open, 1 refuted) in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Data collection](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24) 2026-01-24 · [Reported vote](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2) 2026-11-19 · [Quoted p-value](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) 2026-11-19 · [Recalculation](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) 2026-12-21
 
 <!-- /build_public:nav -->
 

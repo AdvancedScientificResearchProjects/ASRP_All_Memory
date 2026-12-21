@@ -53,13 +53,13 @@ Not for outside use (status: stated): A June 2024 interview already tied dreams 
 
 ### `gfs.mf59-title`
 
-Refuted: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
+Original claim refuted. Correction — The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
 
 - **Status:** refuted · **as of** 2026-07-14 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/graph/MONEY_FLOW.md#L67
-- **Say (EN):** Refuted: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
-- **Говорить (RU):** Опровергнуто: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
+- **Say (EN):** Original claim refuted. Correction — The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
 
 <a id="f-gfs.paper-2024-dream-count-breakdown"></a>
 <a id="gfs.paper-2024-dream-count-breakdown"></a>

@@ -49,13 +49,13 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Refuted: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Refuted: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-- **Говорить (RU):** Опровергнуто: При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+- **Say (EN):** Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 
 <a id="f-pub-grivtsova-stress.published-2024"></a>
