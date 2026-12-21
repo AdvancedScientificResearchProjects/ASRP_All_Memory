@@ -38,9 +38,13 @@ facts:
     outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a therapist
     first for chronic sleep problems.'
   status: stated
-  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:13-55
+  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:17
+  also:
+  - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:26
+  - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:43
+  - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:59
   as_of: '2022-12-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic
@@ -49,6 +53,7 @@ facts:
     — к врачу) можно повторять как общие, не как лечение.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:13-55 -> article.en.md:17"
 - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
   claim: 'The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis" and recommends red
     or incandescent lamps; a 2023 SeverPost item quotes: "The use of pharmaceutical melatonin will reduce the synthesis of
@@ -75,12 +80,13 @@ facts:
     2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases and
     even prevent them".
   status: stated
-  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:31
+  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   as_of: '2022-12-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
   say_ru: Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35"

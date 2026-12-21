@@ -18,29 +18,31 @@ facts:
   claim: '"The Art of Dreaming - the First Gates" is a six-week weekend course priced 0.685 XAU (about 999 GBP); "Artifacts
     | Amulets" is a four-week course priced 0.476 XAU; payment in gold-denominated units.'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
   also:
-  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:166
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:165
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The 2020 courses were short weekend courses priced in gold-equivalent units.
   say_ru: Курсы 2020 года - короткие курсы выходного дня с ценой в золотом эквиваленте.
   supersedes: null
   origin: fill:G1
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:162 -> content.en.md:161"
   verified_by: provenance-auditor
 - id: era-2020-school.daat-artifact-auction-2020
   claim: In 2020 an artifact called "Daat or Artificial Sephira" was auctioned on Banchenko personal Facebook profile; this
     is the earliest located use of the name DAAT, and the text does not identify it with the later DAAT Crystal product.
   status: stated
-  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The name DAAT first appears in 2020 school-era materials; no document ties that artifact to the later crystal study.
   say_ru: Название DAAT впервые встречается в материалах школы 2020 года; документов о связи с более поздним кристаллом нет.
   supersedes: null
   origin: fill:G1
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:134 -> content.en.md:133"
   verified_by: provenance-auditor
 - id: era-2020-school.covid-article-published-2020-10-09
   claim: The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in
@@ -72,17 +74,18 @@ facts:
   claim: A 2020-10-09 article says the auctioned artifact 'Daat or Artificial Sephira' contains the frequencies of the seventeenth
     and fifteenth channels of the 'Earth Genius'; the author later added practice on the fifteenth channel to the course 'Artifacts'.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:136
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:135
   also:
-  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: A 2020 school article already speaks of numbered channels and a Daat artifact.
   say_ru: Статья школы 2020 года уже говорит о нумерованных каналах и артефакте Даат.
   supersedes: null
   origin: sleep:B2
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:136 -> content.en.md:135"
 - id: era-2020-school.system-channels-are-arcana
   claim: 2020-era school articles describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum of
     the tarot (the 15th and 17th named explicitly); the publish date of these documents is a bulk import time, so only 'after

@@ -311,17 +311,20 @@ facts:
     pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware
     folder is empty; there is no laboratory measurement of the object.'
   status: proven
-  source: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:20
+  source: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:19
   also:
+  - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:13
+  - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:21
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
   say_ru: Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного
     лабораторного измерения.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): INVENTORY.md:20 -> INVENTORY.md:19"
 - id: uap-reverse-engineering.control-test-numbers
   claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the ''bio/organic'' prompt;
     the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment

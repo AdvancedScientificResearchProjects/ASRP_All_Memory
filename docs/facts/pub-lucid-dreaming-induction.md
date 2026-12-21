@@ -129,8 +129,8 @@ A well-being questionnaire (34 + 16 + 18 items) was filled in over two months; F
 
 The paper says 18 volunteers started and 11 dropped out before the midpoint, then says 'Of the remaining 11 participants, 7 completed the project'. 18 minus 11 leaves 7, so 'remaining 11' is a misprint; the paper's other numbers (11 out, 7 completed) agree with each other.
 
-- **Status:** proven · **as of** 2023-03-24 · checked 2026-12-12 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2023-03-24 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 - **Говорить (RU):** В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
 

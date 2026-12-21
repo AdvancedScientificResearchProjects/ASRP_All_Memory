@@ -19,8 +19,8 @@ The first lecture defines an artifact as "a super-high-technology device made by
 
 The market lecture says "the necessary condition for the development of wizards are artifacts or items of power, as well as magical machines, allowing to fix the assembly point at a higher position".
 
-- **Status:** proven · **as of** 2020-10-21 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85
 - **Say (EN):** In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy.
 - **Говорить (RU):** В учении школы 2020 года артефакт - инструмент удержания состояния внимания, а не лекарство.
 
@@ -85,8 +85,8 @@ The basic course "Artifacts | Amulets" is described as four weeks of weekend gro
 
 The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0"; a photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level". Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".
 
-- **Status:** proven · **as of** 2020-10-21 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75
 - **Say (EN):** A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine".
 - **Говорить (RU):** Выращенный кристалл под названием DAAT Ver. 2.0 описан уже в лекции школы в октябре 2020 года: затравочные кристаллы куплены в Маунт-Шасте и выращены в устройстве, которое автор называл «магической машиной».
 
@@ -140,8 +140,8 @@ The lecture states that "magic is an advanced science of a higher order studying
 
 The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses", "complete regeneration" healing "diseases of any severity", "complete invulnerability" against nuclear weapons, tablets reviving the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of the market; people and organs as payment units; wars fought for access to the market.
 
-- **Status:** proven · **as of** 2020-10-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245
 - **Say (EN):** The 2020 market lecture is not quotable outside except for the DAAT origin line.
 - **Говорить (RU):** Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
 
@@ -151,8 +151,8 @@ The market lecture contains claims that must never be repeated outside: thought-
 
 The lecture "Closed market of artifacts" describes a "market of magic" with three levels and price bands: first level 9-999 GBP (public esoteric shops, amulets made to order), second level 999-99,000 GBP (closed, for "healer magi and alchemist magi"), third level from 99,000 GBP with no upper limit, said to be trade with "extraterrestrial or higher civilizations". Price bands are the lecture's statements, not records of sales.
 
-- **Status:** stated · **as of** 2020-10-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Status:** stated · **as of** 2020-10-21 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L89
 - **Say (EN):** The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
 - **Говорить (RU):** Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
 
@@ -195,7 +195,7 @@ The fragment "The society of magi" says that above the 17th channel lies a "magi
 
 Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and 20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing the left and right hemispheres".
 
-- **Status:** proven · **as of** 2020-10-21 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
 - **Say (EN):** The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel.
 - **Говорить (RU):** Школа читает каждый Старший аркан как рисунок-инструкцию для настройки внимания на один нумерованный канал.
