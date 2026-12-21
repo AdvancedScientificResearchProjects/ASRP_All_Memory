@@ -4,9 +4,9 @@ facts:
 - id: portfolio.site-lists-18-projects
   claim: The asrp.tech /projects page lists 18 projects as one numbered list titled 'Projects List' (items 1-18).
   status: proven
-  source: sources/website-content/tech/pages/projects/content.en.md:7
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/projects/content.en.md:24
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: ok
@@ -18,10 +18,9 @@ facts:
   claim: 'The projects list has no group headings: items 1-13 are products, platforms and channels (GFS ... Inspira-X) and
     items 14-18 are the five studies whose names end in ''Study''; the grouping is by order and name only.'
   status: proven
-  source: sources/website-content/tech/pages/projects/content.en.md:20
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/projects/content.en.md:19
-  - sources/website-content/tech/pages/projects/content.en.md:24
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: ok
@@ -34,11 +33,9 @@ facts:
     Plasma, Saccharomyces, Agriculture, UAP, GFS and ASRP.art (seven); Development for ASRP.drift (PlayOne) and Global Mental
     System (two).'
   status: proven
-  source: sources/website-content/tech/pages/researches/content.en.md:7
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/researches/content.en.md:12
-  - sources/website-content/tech/pages/researches/content.en.md:14
-  - sources/website-content/tech/pages/researches/content.en.md:15
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -50,9 +47,9 @@ facts:
   claim: 'Nine of the 18 listed projects carry no status label on the research page: ASRP.media, ASRP.exchange, ASRP.fashion,
     ASRP.dance, Arcanum12th, Kapusta.money, ASRP.science, Body Food System and Inspira-X.'
   status: proven
-  source: sources/website-content/tech/pages/researches/content.en.md:15
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/projects/content.en.md:9
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -66,9 +63,9 @@ facts:
   claim: The site describes the Global Foresight (Forecasting) System as 'monitoring and optimization of energy flows for
     sustainable development', not as forecasting from dreams.
   status: proven
-  source: sources/website-content/tech/pages/projects/content.en.md:7
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/researches/content.en.md:13
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -82,7 +79,7 @@ facts:
   status: proven
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:99
   also:
-  - sources/website-content/tech/pages/projects/content.en.md:20
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -122,38 +119,3 @@ facts:
   origin: agent:2026-11-20
   note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
     for asrp.fashion (platform family docs and the map only)
-- id: portfolio.exchange-private-repos-only
-  claim: For ASRP.exchange no study or document shows a working exchange; the reconciliation study, which surveyed the organisation's
-    repositories, found no code implementing the Mental-Object/QRL/Kapusta-token design.
-  status: stated
-  source: sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/MASTER_reconciliation.md:49
-  also:
-  - sources/research-hub/studies/global-forecasting-system/metadata.yaml:108
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: caveat
-  say_en: ASRP.exchange is a design; no working exchange is documented.
-  say_ru: ASRP.exchange — проект-замысел; работающая биржа не задокументирована.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: 'stated by the reconciliation study; repo listing from asrp-exchange.repo-* facts Verifier 2026-11-21: "a sweep of
-    220 manifests" corrected to "a survey of 220 repositories" (study metadata.yaml:108, README badge); MASTER_reconciliation.md:49
-    confirms "nothing" implemented for Mental Object.'
-- id: portfolio.honest-status-summary
-  claim: 'Memory''s reading of the 18 listed projects: none has independent validation; five are research studies with preliminary
-    self-published or protocol-only results; six are specifications or concepts with no working code (GMS, ASRP.drift, ASRP.art,
-    ASRP.exchange, ASRP.dance, ASRP.fashion); the other seven (GFS, ASRP.media, Arcanum12th, Kapusta.money, ASRP.science,
-    Body Food System, Inspira-X) are channels, courses, a journal, a copyright record or code bases with limited function.'
-  status: stated
-  source: sources/website-content/tech/pages/researches/content.en.md:7
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: ASRP's projects are mostly early-stage; none is independently validated.
-  say_ru: Проекты ASRP в основном ранней стадии; независимой валидации нет.
-  supersedes: null
-  origin: agent:2026-11-20
-  note: memory synthesis (agent 2026-11-20) over the per-project facts cited on pages/projects/portfolio.md; an interpretation,
-    not a source statement

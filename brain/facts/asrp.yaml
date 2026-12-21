@@ -7,7 +7,7 @@ facts:
     three-dimensional time, (3) dreams as a signal of the future (GFS/GMS); the GFS publication guide lists "the brain as
     an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.'
   status: stated
-  source: sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
+  source: closed ASRP materials
   also:
   - 'owner: 2026-11-19 overview review (overall picture confirmed)'
   as_of: '2026-11-19'
@@ -50,8 +50,8 @@ facts:
   origin: fill:G1
   verified_by: provenance-auditor
 - id: asrp.ror-id
-  claim: 'The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier
-    https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.'
+  claim: The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier https://ror.org/03v7hjb52;
+    the ASRP Research Hub uses the same id as its Organization @id.
   status: stated
   source: https://ror.org/03v7hjb52
   also:

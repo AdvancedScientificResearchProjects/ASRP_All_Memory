@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.1038/nrn3976
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:234
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -28,4 +28,4 @@ facts:
   say_ru: Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.
   supersedes: null
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in private/.
+  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials

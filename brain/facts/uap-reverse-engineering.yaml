@@ -430,9 +430,9 @@ facts:
     for analysis and theoretical reconstruction of UAP technologies", with a GitHub link under the old repository name UAP_Reverse_Engineering_Study.
   status: proven
   basis: ASRP document (website)
-  source: sources/website-content/tech/pages/researches/content.en.md:11
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/projects/content.en.md:24
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat

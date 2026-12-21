@@ -166,7 +166,7 @@ def _src_kind(s: str) -> str:
         return "v1"
     if s.startswith("ext/"):
         return "ext"
-    if s.startswith("[source held"):
+    if s.startswith(("[source held", "closed ASRP materials")):
         return "closed"
     if s.startswith("owner:"):
         return "owner"

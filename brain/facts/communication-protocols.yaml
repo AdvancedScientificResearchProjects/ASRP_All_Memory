@@ -5,10 +5,9 @@ facts:
   claim: The public catalogue of arcanum12th.education showed a card "Communication Protocols and Telemetry" for this course
     on 2026-07-09 with 0 lessons and 0 students visible through the public API.
   status: proven
-  source: sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/metadata.yaml:12
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/metadata.yaml:13
-  - sources/website-content/arcanum12th/catalog/communication-protocols-telemetry/card.en.md:1
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
@@ -17,5 +16,4 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
-    student number is not traction.
+  note: Student counters are platform-reported and unverified, so the student number is not traction.

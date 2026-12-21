@@ -4,7 +4,7 @@ facts:
 - id: arcanum12th-education.catalogue-14-courses
   claim: The live catalogue of arcanum12th.education returned exactly 14 courses at the 2026-07-09 extraction.
   status: proven
-  source: sources/website-content/arcanum12th/migration-skipped.md:86
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: ok
@@ -16,7 +16,7 @@ facts:
 - id: arcanum12th-education.lessons-zero-8-of-14
   claim: 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons and 5 to 127 students each.
   status: proven
-  source: sources/website-content/arcanum12th/migration-skipped.md:88-92
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: caveat
@@ -28,7 +28,7 @@ facts:
 - id: arcanum12th-education.landing-cross-promotes-media
   claim: The school landing links to ASRP.media ('experts worldwide', 'read in 13 languages').
   status: proven
-  source: sources/website-content/arcanum12th/pages/landing/content.en.md:99
+  source: closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: ok
@@ -87,13 +87,9 @@ facts:
     in exploring consciousness through archetypes"; the artifacts card says "amulets, talismans, and magical machines". Student
     counters shown beside them are site-reported and unverified.
   status: proven
-  source: sources/website-content/arcanum12th/catalog/lucid-dreams/metadata.yaml:12
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/tarot/metadata.yaml:12
-  - sources/website-content/arcanum12th/catalog/artifacts/metadata.yaml:12
-  - sources/website-content/arcanum12th/catalog/lucid-dreams/card.en.md:1
-  - sources/website-content/arcanum12th/catalog/tarot/card.en.md:1
-  - sources/website-content/arcanum12th/catalog/artifacts/card.en.md:1
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -107,9 +103,9 @@ facts:
     considered mystical, presenting them in the light of modern scientific data"; the landing page calls it "combining cutting-edge
     scientific achievements and ancient mystical practices".
   status: proven
-  source: sources/website-content/arcanum12th/pages/about/content.en.md:13
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/pages/landing/content.en.md:13
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -122,11 +118,9 @@ facts:
   claim: 'The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: lucid-dreams 33, tarot 25, and 1 each
     for artifacts, breathing-practices, extrasensory and microelectronics; the other 8 showed 0. The UAP course has no card.'
   status: proven
-  source: sources/website-content/arcanum12th/migration-skipped.md:88
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/lucid-dreams/metadata.yaml:12
-  - sources/website-content/arcanum12th/catalog/tarot/metadata.yaml:12
-  - sources/website-content/arcanum12th/migration-skipped.md:109
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat
