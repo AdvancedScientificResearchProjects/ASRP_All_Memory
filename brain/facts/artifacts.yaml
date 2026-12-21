@@ -262,11 +262,11 @@ facts:
     of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation
     and use of potions; Magical technologies and machines.'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:290
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:289
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:116
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts.

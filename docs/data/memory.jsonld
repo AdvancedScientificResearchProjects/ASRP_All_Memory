@@ -34,7 +34,7 @@
     "ASRP"
    ],
    "isAccessibleForFree": true,
-   "temporalCoverage": "2017/2026-12-20",
+   "temporalCoverage": "2017/2026-12-21",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
    "inLanguage": [
     "en",
@@ -47,7 +47,7 @@
     "@id": "https://ror.org/03v7hjb52"
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "version": "2026.12",
    "distribution": [
     {
@@ -593,7 +593,7 @@
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",
    "alternateName": "Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…",
-   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-20."
+   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-21."
   },
   {
    "@type": "Thing",
@@ -726,7 +726,7 @@
    ],
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-20."
+   "description": "Patent application, not a granted patent; stage not documented publicly; not confirmed after 2026-12-21."
   },
   {
    "@type": "Thing",
@@ -3081,13 +3081,13 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.society-of-magi-en-truncated",
    "identifier": "arcanum12th-documents.society-of-magi-en-truncated",
-   "text": "The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 50 lines against 116 in the Russian file and ends with the sentence 'The content provided does not match the required format.', a machine-translation refusal, not part of the text.",
+   "text": "The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 49 lines against 116 in the Russian file; it ends with a note that the English machine translation is incomplete and points to the Russian original (content.ru.md).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -4018,7 +4018,7 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2020-10-21",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -4759,7 +4759,7 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-12-12",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11783,13 +11783,13 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-fish-caviar.hub-readme-declared",
    "identifier": "hyperbolic-fish-caviar.hub-readme-declared",
-   "text": "The research-hub README lists the fish-caviar study with 'pre-registration on OSF declared for 2026-04-22' and nothing else.",
+   "text": "The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned for 2026-04-22; its status is not recorded here'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-fish-caviar"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -22923,7 +22923,7 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2021-06-30",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
