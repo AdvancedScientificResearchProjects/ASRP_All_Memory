@@ -10,8 +10,8 @@ The only paper said to validate the device is ASRP's own self-published article 
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The only paper cited as validation is ASRP’s own article. Its uniqueness is not proven.
-- **Говорить (RU):** В обоснование приведена только собственная статья ASRP. Её уникальность не доказана.
+- **Say (EN):** The cited evidence is ASRP's self-published article (DOI 10.66082/asrp-2026-001). The sources do not establish that this is the only such article. Strongest support: E1 (3 supporting, 0 undermining findings in ASRP's record). The article does not establish clinical validity.
+- **Говорить (RU):** В обоснование приведена самопубликация ASRP (DOI 10.66082/asrp-2026-001). Источники не подтверждают, что это единственная такая статья. Наивысший уровень поддержки E1 (3 поддерживающих, 0 подрывающих вывода в учёте ASRP). Статья не устанавливает клиническую валидность.
 
 <a id="inspira-x.k-3"></a>
 

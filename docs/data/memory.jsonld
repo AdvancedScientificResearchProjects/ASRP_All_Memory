@@ -12854,7 +12854,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-daat-crystal.osf-m9h6g",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g",
    "identifier": "hyperbolic-daat-crystal.osf-m9h6g",
-   "text": "DAAT material cites osf.io/m9h6g for a protocol. The identifier resolves to a user account.",
+   "text": "The OSF identifier m9h6g identifies a user account. It provides no DAAT Crystal protocol registration.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal"
    },
@@ -14034,7 +14034,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-inspira-x.k-2",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.k-2",
    "identifier": "inspira-x.k-2",
-   "text": "Not for outside use (status: stated): The only paper cited as validation is ASRP’s own article. Its uniqueness is not proven.",
+   "text": "Not for outside use (status: stated): The cited evidence is ASRP's self-published article (DOI 10.66082/asrp-2026-001). The sources do not establish that this is the only such article. Strongest support: E1 (3 supporting, 0 undermining findings in ASRP's record). The article does not establish clinical validity.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
@@ -21194,7 +21194,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-jain-mills-2010-biofield.finding",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.finding",
    "identifier": "ref-jain-mills-2010-biofield.finding",
-   "text": "Not for outside use (status: documented): No approved public wording. See the linked record.",
+   "text": "Not for outside use (status: documented): See the correction in the linked record.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-jain-mills-2010-biofield"
    },
@@ -21654,7 +21654,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-radin-2006-water-crystals.finding",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.finding",
    "identifier": "ref-radin-2006-water-crystals.finding",
-   "text": "Not for outside use (status: documented): No approved public wording. See the linked record.",
+   "text": "Not for outside use (status: documented): See the correction in the linked record.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-radin-2006-water-crystals"
    },
