@@ -20,7 +20,7 @@ class FactMetadataTests(unittest.TestCase):
     def test_status_deadline(self):
         fact = {"id": "demo.stage", "checked": date(2025, 1, 1)}
         self.assertEqual(review_metadata(dict(fact, id="demo.milestone"), {"kind":"project"}, date(2025, 7, 1))["review_status"], "overdue")
-        for label, state in (("The project is in pilot.", "overdue"), ("Currently cited twice.", "unverifiable")):
+        for label, state in (("The project has entered the pilot phase.", "overdue"), ("The project is in pilot.", "overdue"), ("Currently cited twice.", "unverifiable")):
             self.assertEqual(review_metadata(dict(fact, id="demo.rollout", claim=label),
                              {"kind": "project"}, date(2025, 7, 1))["review_status"], state)
         for day, expected in [(29, "current"), (30, "due")]:
