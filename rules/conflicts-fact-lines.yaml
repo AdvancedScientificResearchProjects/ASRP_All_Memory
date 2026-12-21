@@ -81,6 +81,7 @@ links:
     file_visibility: public
   9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/asrp-media.yaml#L691-L704:
     facts:
+      asrp-media.press-archive-24-live-5-not-found: caveat
       asrp-media.press-archive-61-entries-2026-12-14: caveat
     file_visibility: public
   9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/asrp-science.yaml#L181-L200:
@@ -309,6 +310,8 @@ links:
     file_visibility: public
   9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/qtdsa.yaml#L204-L218:
     facts:
+      qtdsa.c24-readme-only: ok
+      qtdsa.s-qtd-1: caveat
       qtdsa.showcase-files-2026-11: caveat
     file_visibility: public
   9fb1bf2d1f937d101474aaf0b32522366ac9acfe:brain/facts/tesla-business-program.yaml#L17-L27:
@@ -1462,6 +1465,7 @@ links:
     file_visibility: public
   a68bb91fd70083051438c4302cca1ed0b17a4e1b:brain/facts/us-copyrights.yaml#L36-L39:
     facts:
+      us-copyrights.four-registrations: caveat
       us-copyrights.hub-three-related: caveat
     file_visibility: public
   a68bb91fd70083051438c4302cca1ed0b17a4e1b:brain/facts/way-home-series.yaml#L70:

@@ -21,7 +21,11 @@ ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "rules/conflicts-fact-lines.yaml"
 ORG = "AdvancedScientificResearchProjects"
 # anything that looks like a link to GitHub (any scheme, host spelling, query or anchor)
-URL_ANY = re.compile(r"(?i)(?:\b[a-z][a-z0-9+.\-]*://|\b(?:www\.)?(?:raw\.)?github(?:usercontent)?\.com\b)[^\s;,)>\]'\"`]*")
+# start of anything link-like: a scheme, a GitHub-family host (github.com/.dev, raw.githubusercontent.com, jsdelivr) or a path through ASRP_All_Memory;
+# the token then runs to white space or `<` as in GFM autolinks (so text after `'`, `,`, `;` or `]` stays part of the token)
+URL_ANY = re.compile(r"(?i)(?:\b[a-z][a-z0-9+.\-]*://|\b(?:www\.)?(?:raw\.)?github(?:usercontent)?\.(?:com|dev)\b|\bcdn\.jsdelivr\.net\b|\bASRP_All_Memory[@/])[^\s<]*")
+HOST_OF = re.compile(r"(?i)\b[a-z][a-z0-9+.\-]*://([^/?#\s<]*)")
+DOTS = {0x3002: ".", 0xFF61: ".", 0xFF0E: "."}
 CANON = re.compile(rf"^https://github\.com/{ORG}/([^/?#\s]+)/(blob|tree)/([0-9a-f]{{40}})/([^?#\s]+?)/?(?:#(L\d+(?:-L\d+)?))?$")
 MEM_FACTS = re.compile(r"^brain/facts/[\w.\-]+\.yaml$")
 
@@ -38,13 +42,46 @@ def walk(o):
         yield o
 
 
-def urls(s):
-    """Every link-like token of a string (as written, NFKC-normalised, and percent-decoded), trailing sentence punctuation removed."""
+def _clean(t):
+    """NFKC text with ideographic full stops mapped to '.' and invisible format characters (category Cf, soft hyphen) removed."""
+    t = unicodedata.normalize("NFKC", t).translate(DOTS)
+    return "".join(c for c in t if unicodedata.category(c) != "Cf")
+
+
+def _views(s):
     n = unicodedata.normalize("NFKC", s)
+    return [n, unquote(n), unquote(unquote(n))]
+
+
+def _trim(u):
+    """GFM-style trailing punctuation: . , : ; ! ? * _ ~ ' \" ` > ] and an unbalanced )."""
+    while True:
+        v = u.rstrip(".,:;!?*_~'\"`>]")
+        while v.endswith(")") and v.count(")") > v.count("("):
+            v = v[:-1]
+        if v == u:
+            return v
+        u = v
+
+
+def urls(s):
+    """Every link-like token of a string, read as written, NFKC-normalised and percent-decoded (twice), with invisible characters removed."""
     out = []
-    for t in (n, unquote(n)):
-        out += [u.rstrip(".:!?") for u in URL_ANY.findall(t)]
+    for t in _views(s):
+        t = _clean(t).replace("](", " (")  # markdown `[text](url)`: the url is a token of its own
+        out += [_trim(u) for u in URL_ANY.findall(t)]
     return sorted(set(out), key=out.index)
+
+
+def odd_hosts(s):
+    """Hosts that are plain-looking GitHub-family hosts only after cleaning (non-ASCII, `%`, invisible characters in the host)."""
+    bad = []
+    for t in _views(s):
+        for m in HOST_OF.finditer(t):
+            h = m.group(1)
+            if (not h.isascii() or "%" in h) and re.search(r"(?i)github|jsdelivr", _clean(h)):
+                bad.append(h)
+    return bad
 
 
 def canonical(u):
@@ -113,6 +150,7 @@ def _facts_at(sha, path, anchor, kind, cache):
         vis = d.get("visibility") or "public"
         starts = [(n, re.match(r"- id: (\S+)", l).group(1)) for n, l in enumerate(lines, 1) if re.match(r"- id: \S+", l)]
         ids = {i for j, (n, i) in enumerate(starts) if n <= hi and (starts[j + 1][0] - 1 if j + 1 < len(starts) else len(lines)) >= lo}
+        ids |= {m for l in lines[lo - 1:hi] for m in FACT_REF.findall(l) if m in ext}  # fact ids written anywhere on the cited lines
         if not ids:
             sys.exit(f"conflicts_index: {sha}:{path}#{anchor} covers no fact")
     else:
