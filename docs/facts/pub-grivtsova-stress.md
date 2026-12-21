@@ -41,10 +41,11 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
 
-- **Status:** refuted · **as of** 2026-07-14 · checked 2026-12-20 · external: no
+- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
 - **Say (EN):** Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
 - **Говорить (RU):** Опровергнуто: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
+- **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 
 <a id="pub-grivtsova-stress.published-2024"></a>
 

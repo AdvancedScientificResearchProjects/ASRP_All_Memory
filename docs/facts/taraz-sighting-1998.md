@@ -41,7 +41,7 @@ Not for outside use (status: stated): He describes a fast bubble-shaped object t
 
 Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 
-- **Status:** stated · **as of** 2021-06-22 · checked 2026-11-20 · external: no
+- **Status:** stated · **as of** 2021-06-22 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
 - **Say (EN):** Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор передаёт чужой рассказ, который связывает с рассказом Лазара.

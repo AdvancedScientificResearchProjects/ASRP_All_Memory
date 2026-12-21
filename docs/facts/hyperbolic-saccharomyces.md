@@ -19,8 +19,8 @@ Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JP
 
 Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
 
-- **Status:** refuted · **as of** 2026-11-19 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L237
+- **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388
 - **Say (EN):** Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
 - **Говорить (RU):** Опровергнуто: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
 
@@ -74,8 +74,8 @@ Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94
 
 Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupancy_full.csv and the journal mapping: CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21 values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L1
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183
 - **Say (EN):** In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
 - **Говорить (RU):** В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
 
@@ -252,12 +252,13 @@ The yeast study's literature base (references/sources.json, 2026-11-20) has 40 s
 
 ### `hyperbolic-saccharomyces.live-repo-2026-11-20`
 
-On 2026-11-20 the live GitHub repository is public and its main branch is 2 commits ahead of the memory snapshot (8230757): pull request 3 changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed.
+At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead of the memory snapshot (8230757): the pull request changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed. The visibility of the repository on that date is not established; it is public on GitHub as of 2026-12-21.
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/tools/waivers.json#L1
-- **Say (EN):** The yeast study repository is public on GitHub.
-- **Говорить (RU):** Репозиторий исследования дрожжей открыт на GitHub.
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/compare/8230757...58bd4cdf8bb6ac91b9c4fe3e48047f996884e85b
+- **Say (EN):** The yeast study repository is public on GitHub (as of 2026-12-21).
+- **Говорить (RU):** Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026).
+- **Replaces:** `hyperbolic-saccharomyces.live-repo-2026-11-20@2026-11-21`
 
 <a id="hyperbolic-saccharomyces.llm-median-crosscheck"></a>
 
@@ -274,12 +275,13 @@ Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 
 
 ### `hyperbolic-saccharomyces.medium-split-recomputed`
 
-Not for outside use (status: stated): Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is close to control (agent recomputation, not in the study report).
+Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L1
-- **Say (EN):** Not for outside use (status: stated): Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is close to control (agent recomputation, not in the study report).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): При разбивке по средам превышение у канала 17 видно только в нейтральной среде; в питательной канал 17 близок к контролю (пересчёт агента, в отчёте исследования этого нет).
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
+- **Say (EN):** Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
+- **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21`
 
 <a id="hyperbolic-saccharomyces.morphometry-area"></a>
 

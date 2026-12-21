@@ -30,8 +30,8 @@ Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream
 
 Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
 
-- **Status:** stated · **as of** 2022-01-25 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17
+- **Status:** stated · **as of** 2022-01-25 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21
 - **Say (EN):** Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи.
 

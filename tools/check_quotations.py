@@ -7,8 +7,11 @@ OSF_ASSERTION = re.compile(r"regist|pre[- ]?reg|регистр|пререг|пр
 # Remove the locally qualified phrases only. A project or account label elsewhere
 # in the quote cannot cancel a separate assertion about registration.
 OSF_QUALIFIER = re.compile(
-    r"\b(?:not (?:an? )?|no |does not (?:establish|confirm|identify) (?:an? )?)"
+    r"\bdoes not confirm a registration, version or date of the protocol\b"
+    r"|\b(?:not (?:an? )?|no |does not (?:establish|confirm|identify) (?:an? )?)"
     r"(?:(?:pre[- ]?)?regist(?:ration|ered)\b|(?:daat crystal )?protocol\b(?: registration\b)?)"
+    r"|\bdoes not confirm a registration, version or date of the protocol\b"
+    r"|\bне подтверждает регистрацию, версию или дату протокола\b"
     r"|\bno registration identifier for the (?:fish-caviar|plants) study is documented\b"
     r"|\b0 registrations attached\b"
     r"|\bnone of the three identifiers shows a publicly readable registration\b"

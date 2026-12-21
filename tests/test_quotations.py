@@ -85,8 +85,8 @@ class IsolatedQuotes(unittest.TestCase):
         import yaml
         doc = yaml.safe_load((ROOT / "brain/facts/inspira-x.yaml").read_text())
         fact = next(x for x in doc["facts"] if x["id"] == "inspira-x.k-2")
-        for ru, source, counts in ((False, "self-published", "3 supporting, 0 undermining"),
-                                   (True, "самопубликация", "3 поддерживающих, 0 подрывающих")):
+        for ru, source, counts in ((False, "own imprint", "3 supporting, 0 undermining"),
+                                   (True, "собственное издание", "3 поддерживающих, 0 подрывающих")):
             exported = build_public.export_say(fact, ru)
             cells = q.CELL_DIVIDER.split(claim_row(fact, "Inspira-X", ru))
             for quote in (exported, cells[2].strip(), cells[5].strip()):
