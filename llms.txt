@@ -175,7 +175,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | arcanum12th-education.courses-catalog-licence | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-open-gaps | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-repo-public | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| arcanum12th-education.hub-article-counts-disagree | 2026-11-20 | 2026-11-21 | — | unverifiable |
+| arcanum12th-education.hub-article-counts-disagree | 2026-12-19 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.hub-layers | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | arcanum12th-education.landing-cross-promotes-media | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | arcanum12th-education.lessons-zero-8-of-14 | 2026-07-09 | 2026-11-20 | — | unverifiable |
