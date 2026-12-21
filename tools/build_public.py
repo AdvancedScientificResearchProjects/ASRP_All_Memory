@@ -1123,7 +1123,7 @@ def also_line(path: str, i: str) -> str:
         out.append(f"[chronology]({rel(path, 'pages/chronology.md')}) ({n} dated event{'s' if n != 1 else ''})")
     if x["ctx"].get(i):
         out.append("research context: " + ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
-    elif re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
+    elif (ROOT / path).exists() and re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
         out.append("[research context](#research-context)")  # the page has its own hand-written section
     return "> Also: " + " · ".join(out) if out else ""
 
