@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Reincarnation: case literature and memory research"
+title: "Reincarnation: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,7 +13,7 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Reincarnation: case literature and memory research
+# Reincarnation: published research context
 
 ## What ASRP states
 - An ASRP article is a theoretical review of how different disciplines discuss reincarnation. Its full text exists as a 34-page Russian PDF. It is organised in five "aspects" (archetypal narratives; biophysical carriers with the tukdam literature; a network model; UAP and near-death literature; a multidimensional ontology), plus a section on legal and social implications. It reports no experiment or data of ASRP's own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
@@ -25,8 +25,8 @@ visibility: public
 | Statement | Kind of source | Reference | What it found |
 |---|---|---|---|
 | The neural basis of memory is engram-based storage in the individual's brain | review | Science 2020;367(6473):eaaw4325, [10.1126/science.aaw4325](https://doi.org/10.1126/science.aaw4325) | The engram is described as the "basic unit of memory"; the review covers evidence for the existence, plasticity and lifetime of engrams |
-| Memory is error-prone and reconstructive | review | American Psychologist 1999;54(3):182-203, [10.1037/0003-066x.54.3.182](https://doi.org/10.1037/0003-066x.54.3.182) | Title: "seven sins of memory" (transience, misattribution, suggestibility, bias and others); contents not read (metadata only) |
-| Case literature: children's past-life reports and identified deceased persons | review | Explore 2008;4(4):244-248, [10.1016/j.explore.2008.04.001](https://doi.org/10.1016/j.explore.2008.04.001) | Children usually describe a recent ordinary life; many gave details that allowed one deceased person to be identified; cases are reported worldwide and are easiest to find in cultures with belief in reincarnation |
+| Memory errors are classified in a review (title: "seven sins of memory"; contents not read) | review | American Psychologist 1999;54(3):182-203, [10.1037/0003-066x.54.3.182](https://doi.org/10.1037/0003-066x.54.3.182) | Title: "seven sins of memory" (transience, misattribution, suggestibility, bias and others); contents not read (metadata only) |
+| Case literature: children's past-life reports and identified deceased persons | review | Explore 2008;4(4):244-248, [10.1016/j.explore.2008.04.001](https://doi.org/10.1016/j.explore.2008.04.001) | The author, who works in the field, reports that children usually describe a recent ordinary life and that in many cases details allowed one deceased person to be identified; cases are reported worldwide, most often in cultures with belief in reincarnation |
 | Systematic review of birthmark and past-life cases | systematic review | Explore 2023;19(5):663-668, [10.1016/j.explore.2023.02.002](https://doi.org/10.1016/j.explore.2023.02.002) | 6 studies, 19 head/neck cases; 9 had some verified official report; "literature lacks new cases with high strength of evidence"; calls for primary studies |
 | Comparison of journal cases with the monograph cases | primary analysis | Explore 2024;20(3):306-312, [10.1016/j.explore.2023.10.011](https://doi.org/10.1016/j.explore.2023.10.011) | Monograph: 75 head/neck cases vs 19 in the review; monograph reports average 9 pages per case vs 2.1; journal cases not representative; a trustworthiness scale is proposed |
 | Follow-up of American cases | primary study | Frontiers in Psychology 2024;15:1473340, [10.3389/fpsyg.2024.1473340](https://doi.org/10.3389/fpsyg.2024.1473340) | N=23 adults; normal functioning; dissociation and fantasy proneness slightly elevated, not pathological; 65% endorsed some impact; no verification of past-life content |
@@ -35,24 +35,24 @@ visibility: public
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
-| Field case collection (monograph corpus) | case series; 75 head/neck cases in one monograph | detailed reports; identified deceased persons | independent replication of the corpus: not attempted in the sources opened; a journal-based systematic review found 19 cases with low strength of evidence | [10.1016/j.explore.2023.10.011](https://doi.org/10.1016/j.explore.2023.10.011); [10.1016/j.explore.2023.02.002](https://doi.org/10.1016/j.explore.2023.02.002) |
+| Field case collection (monograph corpus) | case series; 75 head/neck cases in one monograph | detailed reports; identifications of deceased persons as reported by the case investigators | no independent replication of the corpus was found in the sources opened; a journal-based systematic review found 19 cases with low strength of evidence | [10.1016/j.explore.2023.10.011](https://doi.org/10.1016/j.explore.2023.10.011); [10.1016/j.explore.2023.02.002](https://doi.org/10.1016/j.explore.2023.02.002) |
 | American cases, adult follow-up | N=23 | well-being normal | not attempted | [10.3389/fpsyg.2024.1473340](https://doi.org/10.3389/fpsyg.2024.1473340) |
 | Earlier American cases | case series; title only, contents not read | not read | not attempted | Journal of Nervous and Mental Disease 1983;171(12):742-748, [10.1097/00005053-198312000-00006](https://doi.org/10.1097/00005053-198312000-00006) |
 | Controlled test of post-mortem photon emission in tukdam | no such study was found in the sources opened | none found | not attempted | none found |
-| Critiques of the case method (memory contamination, case selection) | not found in the verified sources | the 2024 paper proposes a trustworthiness scale for case samples | the framing comes from the review's own field | [10.1016/j.explore.2023.10.011](https://doi.org/10.1016/j.explore.2023.10.011) |
+| Critiques of the case method (memory contamination, case selection) | not found in the sources opened | the 2024 paper proposes a trustworthiness scale for case samples | the framing comes from the review's own field | [10.1016/j.explore.2023.10.011](https://doi.org/10.1016/j.explore.2023.10.011) |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Memory is described as held in engrams of one brain; no transfer mechanism is described in the review | Biophysical carriers, a network model and a multidimensional ontology, the last marked speculative [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer) | Any measured carrier; the article states that it makes no scientific-correlate claim |
+| Memory is described as held in engrams of one brain; no transfer mechanism is described in the review | Biophysical carriers, a network model and a multidimensional ontology, the last marked speculative [f:pub-reincarnation.speculative-disclaimer](../../docs/facts/pub-reincarnation.md#pub-reincarnation.speculative-disclaimer) | Any measured carrier; the article states that it asserts no scientific correlates for the terms of its fifth (speculative) aspect |
 | Case literature: low strength of evidence in journal-based review | The article reports no data of its own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) | Prospective cases recorded before verification, written records, blinded matching, preregistration |
 | Tukdam physiology: contents of the cited paper not read | A section on biophysical carriers with the tukdam literature [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) | A preregistered protocol with ethics approval and pre-specified outcomes |
-| Memory source errors are described in the memory literature | Archetypal narratives as the first aspect [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) | Case-by-case source-monitoring analysis |
+| A review titled "seven sins of memory" lists misattribution and suggestibility (title only) | Archetypal narratives as the first aspect [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects) | Case-by-case source-monitoring analysis |
 
 ## In one sentence
-Published neuroscience places memory in an individual's brain; a systematic review of children's past-life cases with birthmarks (19 cases) found that the literature lacks new cases with high strength of evidence; the 2026 ASRP article is a theoretical essay without data [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
+Published neuroscience places memory in an individual's brain; a systematic review of children's past-life cases with birthmarks (19 cases) found that the literature lacks new cases with high strength of evidence; the 2026 ASRP article is a theoretical review that reports no data of its own [f:pub-reincarnation.structure-five-aspects](../../docs/facts/pub-reincarnation.md#pub-reincarnation.structure-five-aspects).
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
-- No controlled test of post-mortem photon emission in tukdam was found in the sources opened. Critiques of the case method were not found in the verified sources.
+- No controlled test of post-mortem photon emission in tukdam was found in the sources opened. Critiques of the case method were not found in the sources opened.
 - Not medical advice.

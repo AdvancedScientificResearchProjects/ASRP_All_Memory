@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Taraz sighting (1998) and UAP archive tracks"
+title: "Taraz sky observation (1998) and UAP archives: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,10 +13,10 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Taraz sighting (1998) and UAP archive tracks
+# Taraz sky observation (1998) and UAP archives: published research context
 
 ## What ASRP states
-- The author of the memoir series reports that on 21-22 April 1998 he and a friend saw an unusual object in the sky near the main building of a university in Taraz, Kazakhstan [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place). This is the author's account.
+- The author of an ASRP memoir series ([series page](../projects/arcanum12th-documents.md)) reports that on 21-22 April 1998 he and a friend saw an unusual object in the sky near the main building of a university in Taraz, Kazakhstan [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place). This is the author's account.
 - The author reports that the next day he, the friend and an acquaintance calculated the object's parameters from the observations [f:taraz-sighting-1998.calculation-next-day](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.calculation-next-day). ASRP has published no calculation values or measurements for this event.
 - ASRP's UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven).
 - Counted on disk, not as an assessment of the content: 222 per-document files, 10 thematic summaries and 284 transcript files in one archive [f:uap-reverse-engineering.pursue-disk-counts](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts); Release 01 is 163 source files for 161 records [f:uap-reverse-engineering.pursue-r01-163-files-161-records](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records); Release 02 is 64 records [f:uap-reverse-engineering.pursue-r02-composition](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition).
@@ -31,7 +31,6 @@ visibility: public
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
 | Eyewitness literature | many identification studies | accuracy conditional on procedure | not assessed (review articles only) | [10.1146/annurev.psych.54.101601.145028](https://doi.org/10.1146/annurev.psych.54.101601.145028) |
-| Taraz account | 1 event, 2-3 persons, recalled later | no data | not attempted | [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place) |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
@@ -39,10 +38,10 @@ visibility: public
 | Accuracy of eyewitness identification depends on procedure; confidence is a strong indicator only under pristine conditions (identification tasks) | the author's account, with parameters calculated the next day [f:taraz-sighting-1998.calculation-next-day](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.calculation-next-day) | A contemporaneous record (date-stamped notes), independent witnesses interviewed separately before discussion, the calculation worksheet, and a check against astronomical, aircraft and balloon candidates for the date and place |
 
 ## In one sentence
-Reviews of eyewitness research report that identification accuracy depends on witness, event, testimony and procedure factors (2003) and that confidence indicates accuracy strongly only under pristine conditions in identification tasks (2017); ASRP gives the April 1998 Taraz sighting as the author's account [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place); independent corroboration: none found.
+Reviews of eyewitness research report that identification accuracy depends on witness, event, testimony and procedure factors (2003) and that confidence indicates accuracy strongly only under pristine conditions in identification tasks (2017); ASRP gives the April 1998 Taraz sighting as the author's account [f:taraz-sighting-1998.date-place](../../docs/facts/taraz-sighting-1998.md#taraz-sighting-1998.date-place); independent corroboration: not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
 - The two reviews concern identification tasks, not reports of aerial objects.
 - Government and panel reviews of UAP reports are not peer-reviewed articles and are not listed.
-- Not found in sources opened: any independent record of the Taraz event.
+- Not found in the sources opened: any independent record of the Taraz event.

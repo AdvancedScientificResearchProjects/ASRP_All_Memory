@@ -165,12 +165,12 @@ Rule: documented = a document exists that supports the claim as worded.
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
 - [Lucid dream induction](../context/lucid-dream-induction.md) · [RU](../context/lucid-dream-induction.ru.md)
 - [Dream synchronisation](../context/dream-synchronisation.md) · [RU](../context/dream-synchronisation.ru.md)
-- [Dream-based forecasting and precognition research](../context/dream-forecasting-precognition.md) · [RU](../context/dream-forecasting-precognition.ru.md)
+- [Dream-based forecasting and precognition](../context/dream-forecasting-precognition.md) · [RU](../context/dream-forecasting-precognition.ru.md)
 - [Global Mental System and Mental Object concepts](../context/global-mind-mental-object.md) · [RU](../context/global-mind-mental-object.ru.md)
-- [Reincarnation: case literature and memory research](../context/reincarnation-cases.md) · [RU](../context/reincarnation-cases.ru.md)
-- [Brain-computer and brain-to-brain interfaces: published context](../context/bci-neurointerface-drift.md) · [RU](../context/bci-neurointerface-drift.ru.md)
-- [Biosignals and reactions to art: published context](../context/axionetic-art-biosensing.md) · [RU](../context/axionetic-art-biosensing.ru.md)
-- [Binaural beats, EEG and stress: published context](../context/grivtsova-stress-method.md) · [RU](../context/grivtsova-stress-method.ru.md)
+- [Reincarnation](../context/reincarnation-cases.md) · [RU](../context/reincarnation-cases.ru.md)
+- [Brain-computer and brain-to-brain interfaces](../context/bci-neurointerface-drift.md) · [RU](../context/bci-neurointerface-drift.ru.md)
+- [Biosignals and reactions to art](../context/axionetic-art-biosensing.md) · [RU](../context/axionetic-art-biosensing.ru.md)
+- [Binaural beats, EEG and stress](../context/grivtsova-stress-method.md) · [RU](../context/grivtsova-stress-method.ru.md)
 
 ## Built on
 - [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (a points balance earned by posting dreams; hypothesis lineage to [[arcanum12th-bot]]).

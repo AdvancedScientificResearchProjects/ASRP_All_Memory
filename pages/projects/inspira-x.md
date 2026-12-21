@@ -68,7 +68,7 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 
 ## Research context
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
-- [Inspira-X and breathing training: published context](../context/inspira-x-breathing-training.md) · [RU](../context/inspira-x-breathing-training.ru.md)
+- [Inspira-X and breathing training](../context/inspira-x-breathing-training.md) · [RU](../context/inspira-x-breathing-training.ru.md)
 
 ## Built on
 - [[study-toolchain]]

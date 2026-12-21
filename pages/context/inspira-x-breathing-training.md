@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Inspira-X and breathing training: published context"
+title: "Inspira-X and breathing training: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,21 +13,21 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Inspira-X and breathing training: published context
+# Inspira-X and breathing training: published research context
 
 ## What ASRP states
-- ASRP published an article titled "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback", DOI 10.66082/asrp-2026-001. It was self-published by ASRP; ASRP's memory records it as not an independent clinical validation. [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)
-- A document says: the article describes an observational before/after pilot, N=77, 4 weeks, recruitment outside a clinic; a control group, randomisation, blinding and statistical tests are not described; ethics and conflict-of-interest sections are absent. [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)
-- A document says: the pilot protocol was 4 weeks, 6-7 sessions per week of 10-20 minutes, in three breathing modes, with SpO2, respiratory rate, heart rate, FEV1, FVC, the mMRC dyspnoea scale and a 0-100 quality-of-life score assessed before and after. [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol)
-- A document says: the article reports no output of the Inspira-X device itself; its outcomes come from other instruments that are not named. [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article)
-- A document says: 5 of 12 percentages in the article's tables do not recompute from their own before/after values. [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)
+- ASRP published an article titled "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback", DOI 10.66082/asrp-2026-001. It was self-published by ASRP under ASRP's own DOI prefix. [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)
+- ASRP's record of the article notes: the article describes an observational before/after pilot, N=77, 4 weeks, recruitment outside a clinic; a control group, randomisation, blinding and statistical tests are not described; the article does not describe ethics review or conflicts of interest. [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)
+- ASRP's record of the article notes: the pilot used a 4-week breathing-training protocol in three modes, with SpO2, respiratory rate, heart rate, FEV1, FVC, the mMRC dyspnoea scale and a 0-100 quality-of-life score assessed before and after. [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol)
+- ASRP's record of the article notes: the article reports no output of the Inspira-X device itself; its outcomes come from other instruments that are not named. [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article)
+- ASRP's record of the article notes: 5 of 12 percentages in the article's tables do not recompute from their own before/after values. [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)
 - Inspira-X has a Kazakh patent application, KZ 2025/0914.1, filed 2025-09-20; formal examination was passed on 2025-12-11. It is an application, not a granted patent; later stages are not confirmed. [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)
 
 ## What published research reports
 | Statement | Kind of source | Reference | What it found |
 |---|---|---|---|
 | Voluntary slow breathing raises vagally mediated HRV during, right after, and after multi-session training | meta-analysis | Neurosci Biobehav Rev 2022;138:104711, [10.1016/j.neubiorev.2022.104711](https://doi.org/10.1016/j.neubiorev.2022.104711) | 223 studies (172 during, 16 immediately after, 49 after intervention) from 1842 abstracts; vmHRV increased in all three |
-| Slow breathing (<=10/min, >=4 weeks, RCTs, hypertensive/prehypertensive) lowers blood pressure modestly | meta-analysis | Complement Ther Med 2019;45:179-184, [10.1016/j.ctim.2019.03.005](https://doi.org/10.1016/j.ctim.2019.03.005) | 17 studies (RCTs or first phase of crossover RCTs); SBP -5.62 mmHg (-7.86 to -3.38), DBP -2.97 (-4.28 to -1.66); heterogeneity high |
+| RCTs of slow-breathing training (at least 4 weeks) in adults with hypertension or prehypertension: modest pooled blood-pressure reduction | meta-analysis | Complement Ther Med 2019;45:179-184, [10.1016/j.ctim.2019.03.005](https://doi.org/10.1016/j.ctim.2019.03.005) | 17 studies (RCTs or first phase of crossover RCTs); SBP -5.62 mmHg (-7.86 to -3.38), DBP -2.97 (-4.28 to -1.66); heterogeneity high |
 | HRV biofeedback: small-to-moderate effect across outcomes | systematic review and meta-analysis | Appl Psychophysiol Biofeedback 2020;45:109-129, [10.1007/s10484-020-09466-z](https://doi.org/10.1007/s10484-020-09466-z) | 58 RCTs from 1868 papers; small-to-moderate effect, similar to other effective treatments; larger against inactive than active controls |
 | HRV biofeedback reduces self-reported stress and anxiety | meta-analysis | Psychol Med 2017;47:2578-2586, [10.1017/s0033291717001003](https://doi.org/10.1017/s0033291717001003) | 24 studies, 484 participants; within-group g=0.81, between-group g=0.83; the authors call for more well-controlled studies |
 | Inspiratory muscle training (IMT) in COPD: added to rehabilitation, no improvement reaching the minimal clinically important difference (MCID) in dyspnoea or quality of life, while maximal inspiratory pressure (PImax) rises; stand-alone IMT versus control or sham shows larger changes in several outcomes (mostly low or very low certainty) | Cochrane systematic review | Cochrane Database Syst Rev 2023;1:CD013778, [10.1002/14651858.CD013778.pub2](https://doi.org/10.1002/14651858.CD013778.pub2) | 55 RCTs, 8 at low risk of bias. Rehabilitation + IMT vs rehabilitation (22 trials, 1446): Borg MD 0.19 (-0.42 to 0.79; 2 RCTs, 202); SGRQ MD 0.13 (-0.93 to 1.20; 7 RCTs, 908); PImax +11.46 cmH2O (7.42 to 15.50; 17 RCTs, 1329), below MCID 17.2. IMT vs control/sham (37 RCTs, 1021): 6MWD MD 35.71 m (25.68 to 45.74; 16 RCTs, 501); PImax 14.57 cmH2O, below MCID |
@@ -42,19 +42,21 @@ visibility: public
 | Slow-breathing blood-pressure trials | 17 RCTs | SBP -5.62 mmHg, high heterogeneity | pooled across trials | [10.1016/j.ctim.2019.03.005](https://doi.org/10.1016/j.ctim.2019.03.005) |
 | HRV biofeedback RCTs | 58 RCTs | small-to-moderate benefit, small number of trials per outcome | pooled; the authors request further confirmation | [10.1007/s10484-020-09466-z](https://doi.org/10.1007/s10484-020-09466-z) |
 | IMT in COPD | 55 RCTs | PImax up; patient-centred outcomes below MCID | pooled for PImax; symptom outcomes not settled | [10.1002/14651858.CD013778.pub2](https://doi.org/10.1002/14651858.CD013778.pub2) |
-| Independent data on the Inspira-X device | none found in the sources opened | none | not attempted in the sources opened | none |
+| Independent data on the Inspira-X device | not found in the sources opened | none | not found in the sources opened | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
 | Breathing-training effects are reported in RCTs with control arms, defined populations and pre-specified outcomes | an observational before/after pilot, N=77, with no control group, randomisation or blinding described [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) | a randomised or controlled design, pre-registered outcomes, reported statistics |
 | Pulse-oximeter SpO2 carries bias and imprecision (Arms about 3-5%), larger for wearables | SpO2 was assessed before and after on instruments the article does not name [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article) | a named, calibrated reference instrument; error smaller than the change reported; blinded assessment |
-| Effect sizes for slow breathing are small to moderate, with confidence intervals | several percentages do not match the article's own tables [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) | effect sizes with confidence intervals against a control; recomputed percentages |
+| HRV biofeedback effects are small to moderate (58 RCTs); slow breathing lowered systolic pressure by 5.62 mmHg (17 RCTs); both with confidence intervals | several percentages do not match the article's own tables [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) | effect sizes with confidence intervals against a control; recomputed percentages |
 
 ## In one sentence
-Published meta-analyses report small-to-moderate effects of slow breathing and HRV biofeedback in controlled trials [10.1007/s10484-020-09466-z](https://doi.org/10.1007/s10484-020-09466-z); an ASRP article titled "Clinical Validation" of Inspira-X is a self-published, uncontrolled before/after pilot of 77 people [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design); independent data on the device were not found in the sources opened.
+Published meta-analyses report small-to-moderate effects of HRV biofeedback in controlled trials [10.1007/s10484-020-09466-z](https://doi.org/10.1007/s10484-020-09466-z) and a modest blood-pressure fall with slow breathing [10.1016/j.ctim.2019.03.005](https://doi.org/10.1016/j.ctim.2019.03.005); ASRP's self-published Inspira-X article (DOI 10.66082/asrp-2026-001) describes a before/after pilot of 77 people without a control group [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design); independent data on the device were not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
 - Regulatory definitions of clinical evaluation were not included because no peer-reviewed source with a DOI was used for them.
 - Not medical advice.
+- This page reports no medical-device registration or regulatory clearance for Inspira-X; a patent application is not a clearance.
+- This page makes no claim that Inspira-X diagnoses, treats, corrects or prevents any condition; the article title is quoted as published.

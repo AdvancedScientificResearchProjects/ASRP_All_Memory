@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Material analysis of an alleged UAP fragment"
+title: "Fragment UAP-FRAG-001: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,12 +13,12 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Material analysis of an alleged UAP fragment
+# Fragment UAP-FRAG-001: published research context
 
 ## What ASRP states
 - ASRP states that the artifact function (navigation beacon, triangulation) and the properties "biometal" and "variable radioactivity" are claims; no SEM, XRF or gamma measurement supports them, and the 0.98 score in an earlier README is a crop (0.89 on the full photo) [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - In the control test of 2026-04-09 the full picture of the fragment (object UAP-FRAG-001) scored 0.8912 on a "bio/organic" prompt of an image classifier; five comparable echinoid fossils scored 0.4441-0.9870 (mean 0.7320, SD 0.1738; fragment z=0.916); the best negative control scored 0.2093 and rusty metal 0.0001 [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers).
-- ASRP records that this test neither confirms nor excludes an anomalous origin and that laboratory analysis is needed [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2).
+- ASRP states that this test neither confirms nor excludes an anomalous origin and that laboratory analysis is needed [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2).
 - ASRP has no laboratory measurement of the object; its own experiment material includes 14 images (13 controls and the fragment picture) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The source photo is absent, so the pipeline cannot be reproduced from a clone [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3).
 
 ## What published research reports
@@ -30,7 +30,6 @@ visibility: public
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
 | Ubatuba magnesium fragment, 2 commercial laboratories | HR-ICPMS 2017-2018, 1 fragment | Magnesium terrestrial; trace isotopes inconclusive; the authors state that the laboratories were not expert in the measured isotopes and the sample is not conclusively tied to a UFO event [f:uap-literature-base.ubatuba-precedent](../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent) | not attempted independently | [10.31275/20222415](https://doi.org/10.31275/20222415) |
-| ASRP classifier test | 1 photo, 5 fossils, 13 controls | fragment inside the fossil range | not attempted | [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers) |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
@@ -40,7 +39,7 @@ visibility: public
 | The 2022 analysis measured the material itself | the classifier score places the picture inside the echinoid-fossil range; the test neither confirms nor excludes an anomalous origin [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2) | A classifier score is not a material measurement; n=5 fossils; a physical sample is needed |
 
 ## In one sentence
-A published laboratory analysis of an alleged UAP fragment (2022) found magnesium isotope ratios within terrestrial limits and inconclusive trace-element results; ASRP states material hypotheses for UAP-FRAG-001 [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4) and measured only an image-classifier score [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers); comparable independent data on this object: none found.
+A published laboratory analysis of an alleged UAP fragment (2022) found magnesium isotope ratios within terrestrial limits and inconclusive trace-element results; ASRP states the function and material properties of UAP-FRAG-001 as claims without measurement [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4) and reports only an image-classifier score [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers); comparable independent data on this object: not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.

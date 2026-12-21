@@ -63,9 +63,9 @@ Rule: documented = a document exists that supports the claim as worded.
 
 ## Research context
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
-- [ECP percipient session and comparable research](../context/uap-ecp-percipient-protocol.md) · [RU](../context/uap-ecp-percipient-protocol.ru.md)
-- [Material analysis of an alleged UAP fragment](../context/uap-fragment-material-analysis.md) · [RU](../context/uap-fragment-material-analysis.ru.md)
-- [Taraz sighting (1998) and UAP archive tracks](../context/taraz-sighting-and-archives.md) · [RU](../context/taraz-sighting-and-archives.ru.md)
+- [ECP session with percipients](../context/uap-ecp-percipient-protocol.md) · [RU](../context/uap-ecp-percipient-protocol.ru.md)
+- [Fragment UAP-FRAG-001](../context/uap-fragment-material-analysis.md) · [RU](../context/uap-fragment-material-analysis.ru.md)
+- [Taraz sky observation (1998) and UAP archives](../context/taraz-sighting-and-archives.md) · [RU](../context/taraz-sighting-and-archives.ru.md)
 
 ## Built on
 - [[uap-reverse-engineering]], [[uap-proof-of-concept-berlin-2026]], [[uap-media-to-study]], [[asrp-media-dubna-interview-2025]], [[asrp-media-banchenko-uap-interview-2025]], [[way-home-series]].

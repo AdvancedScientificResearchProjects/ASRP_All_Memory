@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "ECP percipient session and comparable research"
+title: "ECP session with percipients: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,11 +13,11 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# ECP percipient session and comparable research
+# ECP session with percipients: published research context
 
 ## What ASRP states
-- ASRP reports one ECP session with 3 percipients and one object: 7 exact matches, 2 partial and 1 miss out of 10 parameters, described as descriptive only; the report rejects independent convergence [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
-- The same record states that blinding was broken for 2 of the 3 percipients, that the first percipient had seen the object earlier, and that there was no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
+- ASRP reports one ECP session (a perception-session protocol in ASRP's UAP study) with 3 percipients and one object: 7 exact matches, 2 partial and 1 miss out of 10 parameters, described as descriptive only; the report does not treat the matches as independent convergence [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
+- The same ASRP report states that blinding was broken for 2 of the 3 percipients, that the first percipient had seen the object earlier, and that there was no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 - ASRP's own UAP experiment consists of one group session, one image-classifier control test and no laboratory measurement [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
 - A repeat session with individual blinding, a chance baseline and a registration on the Open Science Framework are recorded as not done [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 
@@ -32,9 +32,8 @@ visibility: public
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
-| Retroactive-recall precognition experiments | 3 preregistered attempts, combined n=150 | combined p=.83 one-tailed; no effect | failed replication | PLoS ONE 2012;7:e33423, [10.1371/journal.pone.0033423](https://doi.org/10.1371/journal.pone.0033423) |
-| Transparent Psi Project | registered multi-laboratory study, 37,836 trials | 49.89% against 50% chance | failed replication | R Soc Open Sci 2023;10:191375, [10.1098/rsos.191375](https://doi.org/10.1098/rsos.191375) |
-| ASRP ECP session | 1 session, 3 percipients, no chance baseline | 7 exact / 2 partial / 1 miss of 10 parameters | not attempted | [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) |
+| Retroactive-recall precognition experiments | 3 preregistered attempts, combined n=150 | combined p=.83 one-tailed; no effect | not replicated (combined p=.83) | PLoS ONE 2012;7:e33423, [10.1371/journal.pone.0033423](https://doi.org/10.1371/journal.pone.0033423) |
+| Transparent Psi Project | registered multi-laboratory study, 37,836 trials | 49.89% against 50% chance | not replicated (49.89% vs 50%) | R Soc Open Sci 2023;10:191375, [10.1098/rsos.191375](https://doi.org/10.1098/rsos.191375) |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
@@ -44,7 +43,7 @@ visibility: public
 | The 2023 study was preregistered and multi-laboratory | one session; registration and repeat session not done [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7) | A repeat with individual blinding and preregistration |
 
 ## In one sentence
-Published research includes a 1999 ganzfeld meta-analysis that did not confirm the original main effect, a 2010 meta-analysis reporting a positive mean effect size, and preregistered replications of two precognition tasks that found no effect (2012, 2023); ASRP states that one partly unblinded session matched 7 of 10 parameters [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1); comparable independent data on this object: none found.
+Published research includes a 1999 ganzfeld meta-analysis that did not confirm the original main effect, a 2010 meta-analysis reporting a positive mean effect size, and preregistered replications of two precognition tasks that found no effect (2012, 2023); ASRP states that one partly unblinded session matched 7 of 10 parameters [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1); comparable independent data on this object: not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review. The trial count of the 2023 study was checked in the full text.

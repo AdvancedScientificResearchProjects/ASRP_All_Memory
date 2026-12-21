@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Biosignals and reactions to art: published context"
+title: "Biosignals and reactions to art: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,7 +13,7 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Biosignals and reactions to art: published context
+# Biosignals and reactions to art: published research context
 
 ## What ASRP states
 - ASRP states that "SPR" (Sensing Platform of Reactions) is the website's name for the ASRP.art method; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
@@ -35,14 +35,14 @@ visibility: public
 |---|---|---|---|---|
 | Neuroimaging of art appreciation | 47 and 49 fMRI studies | distributed, content-dependent; no common "beauty" region | consistent across 2 meta-analyses | [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009); [10.3758/s13415-020-00827-z](https://doi.org/10.3758/s13415-020-00827-z) |
 | Autonomic signatures of emotion | 202 studies | categories not separable | contested (classical vs constructed-emotion view) | [10.1037/bul0000128](https://doi.org/10.1037/bul0000128) |
-| Gallery vs laboratory physiology | n=50 | gallery: larger cortisol and IL-6 drop | single study; replication not attempted in the sources opened | [10.1016/j.bbi.2026.106789](https://doi.org/10.1016/j.bbi.2026.106789) |
-| Sensing reactions to art as a platform | none found in the sources opened | none | not attempted in the sources opened | none |
+| Gallery vs laboratory physiology | n=50 | gallery: larger cortisol and IL-6 drop | single study; replication not found in the sources opened | [10.1016/j.bbi.2026.106789](https://doi.org/10.1016/j.bbi.2026.106789) |
+| Sensing reactions to art as a platform | not found in the sources opened | none | not found in the sources opened | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
 | Group-level correlates of art viewing exist; in the reviews read, autonomic and facial signals did not give category-level emotion separation (contested) | a "Sensing Reactions Platform in Art" as an application title; ASRP has published no measurement [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition) | a defined reaction construct, sensor list, n, within-person test-retest, validation against self-report, held-out prediction accuracy |
-| Studies use controls (original vs reproduction, habituation) | ASRP has published no measurement on this | a preregistered stimulus set and control condition |
+| Studies use controls (original vs reproduction) | ASRP has published no measurement on this | a preregistered stimulus set and control condition |
 
 ## In one sentence
 Published work reports that responses to art recruit distributed, content-dependent networks [10.1016/j.neubiorev.2015.09.009](https://doi.org/10.1016/j.neubiorev.2015.09.009) and that autonomic effects did not clearly separate emotion categories in a 202-study meta-analysis, a position that is contested [10.1037/bul0000128](https://doi.org/10.1037/bul0000128); ASRP names a "Sensing Reactions Platform" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); comparable independent data were not found in the sources opened, and no measurement by ASRP is published.

@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Blinded vision-model scoring of images in ASRP experiments"
+title: "Vision-model image scoring in ASRP experiments: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,10 +13,10 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Blinded vision-model scoring of images in ASRP experiments
+# Vision-model image scoring in ASRP experiments: published research context
 
 ## What ASRP states
-- ASRP's field-effect pilots use a blinded vision-language model that picks the treated image as an outcome measure: plasma triplets, yeast fields and a radish tray.
+- ASRP's field-effect pilots use a blinded vision-language model that picks the treated image as an outcome measure: plasma triplets, yeast fields and a radish tray [f:study-toolchain.blind-photo-protocol](../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol).
 - Plasma: one model run chose channel 19 in 11 of 19 triplets; labels were in fixed order (A control, B channel 19, C channel 21) with no shuffle, so the result cannot be separated from position preference [f:hyperbolic-blood-plasma.s-blp-2](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2). The p=0.027 rests on one run of one model; the exact one-sided binomial test gives 0.024; other models were at chance (batch 15 of 30) [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue). Most blind runs were at or below chance (23.6 % and 33.3 % for two other models) [f:hyperbolic-blood-plasma.s-blp-7](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7). The study's own computer-vision clot detector was rejected (false positives above 95 %) [f:hyperbolic-blood-plasma.s-blp-4](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4).
 - Radish: a blind model picked the treated side in 10 of 10 runs; pixel metrics did not confirm; one model series, one frame, runs not independent [f:hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2). The frame was one top-down photograph with treated and control trays side by side; one model family was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100 [f:hyperbolic-agricultural.radish-frame-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design).
 - Plant pilot: a blind model panel scored 51 % (chance) on 52 frames, while pattern analysis gave balanced accuracy 0.921 at frame level with admitted leakage [f:hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3).
@@ -36,9 +36,8 @@ visibility: public
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
 | Blinded versus non-blinded assessors | 66 trials | Non-blinded assessment gave larger effects (ratio of odds ratios 0.71) | An earlier synthesis reached the same direction | J Clin Epidemiol 2025;183:111787; BMJ 2008;336:601-605 |
-| ASRP blind model panels | see above | Single above-chance runs; most runs at chance; label-order and orientation confounds | Not replicated independently | 10.66082/asrp-2026-003 [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication) |
 
-No peer-reviewed study of model-based scoring of the kind ASRP uses, with the sources opened, was retained on this page.
+A peer-reviewed study of vision-model scoring of the kind ASRP uses was not found in the sources opened.
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
@@ -49,9 +48,10 @@ No peer-reviewed study of model-based scoring of the kind ASRP uses, with the so
 | Verdicts can depend on what the assessor is told | Unblinded prompts changed the verdicts [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding) | Freeze prompt and model version before unblinding; archive raw outputs |
 
 ## In one sentence
-Published meta-epidemiological studies report larger estimated effects under non-blinded assessment [10.1016/j.jclinepi.2025.111787]; ASRP uses blinded vision-model picks as an outcome and itself reports label-order and priming effects [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding); no validation of the scorer against a physical measurement has been published.
+Published meta-epidemiological studies report larger estimated effects under non-blinded assessment [10.1016/j.jclinepi.2025.111787](https://doi.org/10.1016/j.jclinepi.2025.111787); ASRP uses blinded vision-model picks as an outcome and itself reports label-order and priming effects [f:pub-chrono-regulatory.priming-finding](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding); no validation of the scorer against a physical measurement has been published.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
 - Studies of order and position bias in language-model judges exist mainly as preprints; they are not listed here because this page keeps peer-reviewed articles with a DOI.
 - One review row (Lancet 2002) was recorded by title only.
+- Not medical advice.

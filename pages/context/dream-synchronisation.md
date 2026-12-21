@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Dream synchronisation"
+title: "Dream synchronisation: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,7 +13,7 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Dream synchronisation
+# Dream synchronisation: published research context
 
 ## What ASRP states
 - ASRP describes a mnemonic method for synchronising dreams between participants [f:mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition).
@@ -47,7 +47,7 @@ visibility: public
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
 | Stimulus incorporation measured against a control night or group, linked to a cue | Series images more frequent after viewing, before/after design, no comparison group [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation) | A control group journaling without the shared stimulus; preregistered coding of target elements by blinded raters; powered n |
-| Shared content is also expected from a common stimulus and shared conversation | Synchronisation between dreamers [f:mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition) | Isolated sleepers with no contact, randomised target assignment, blind judging (Maimonides-style) |
+| Shared content is also expected from a common pre-sleep stimulus (incubation studies above) | Synchronisation between dreamers [f:mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition) | Isolated sleepers with no contact, randomised target assignment, blind judging (Maimonides-style) |
 | Laboratory dream-ESP meta-analysis: ES .20, declining over time | 8 participants, 366 dreams, no randomised target [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) | Randomly assigned targets and blind judging |
 
 ## In one sentence
@@ -57,3 +57,4 @@ Published work shows that pre-sleep stimuli can enter dream reports in single sl
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
 - No controlled study of a shared stimulus with dream reports from several people, and no measurement of brain-to-brain field coupling carrying dream content, was found in the sources opened.
 - The Schumann-resonance and neuron-field rows describe published work on proposed mechanisms; they are listed for context and are not matched to an ASRP measurement.
+- Not medical advice.

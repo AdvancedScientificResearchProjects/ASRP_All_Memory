@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Global Mental System and Mental Object concepts"
+title: "Global Mental System and Mental Object concepts: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,12 +13,12 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Global Mental System and Mental Object concepts
+# Global Mental System and Mental Object concepts: published research context
 
 ## What ASRP states
 - ASRP states that the Global Mental System (GMS) is the synchronisation of cognitive processes, an analytical meta-cluster of the consciousness economy [f:gms.definition](../../docs/facts/gms.md#gms.definition).
-- ASRP states that a Mental Object is a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised; memory records it as a design concept that is not implemented [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
-- The term "Mental Object" first appears in a 2025 whitepaper [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers); its journal DOI is 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi).
+- ASRP states that a Mental Object is a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised; ASRP's fact record notes it as a design concept that is not implemented [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
+- The term "Mental Object" first appears in a 2025 white paper [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers); its journal DOI is 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi).
 - ASRP has published no measurement on either concept.
 
 ## What published research reports
@@ -36,14 +36,13 @@ visibility: public
 | Global Consciousness Project | RNG network, about 500 event tests | cumulative about 7 SD | contested: the reanalysis attributes it to a goal-oriented effect, not to a global field; no further peer-reviewed critiques with a DOI could be retrieved | [10.1016/j.explore.2016.12.003](https://doi.org/10.1016/j.explore.2016.12.003); [10.1016/j.explore.2011.08.003](https://doi.org/10.1016/j.explore.2011.08.003) |
 | Collective intelligence factor | 699 people, 2 studies | c factor | follow-up literature exists (for example Intelligence 2017;60:46-56, [10.1016/j.intell.2016.11.004](https://doi.org/10.1016/j.intell.2016.11.004), metadata only) | [10.1126/science.1193147](https://doi.org/10.1126/science.1193147) |
 | Extraction or tokenisation of neural patterns as transferable objects | no such method was found in the sources opened | none found | not attempted | none found |
-| Synchronised cognition across people as defined by ASRP | no data | none | not attempted | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
 | Collective intelligence is measured as group performance on tasks (behavioural) | GMS is the synchronisation of cognitive processes [f:gms.definition](../../docs/facts/gms.md#gms.definition) | An operational definition, a behavioural or neural synchrony measure, defined groups, controls |
-| A global-field claim (Global Consciousness Project) is contested; the reanalysis favours a goal-oriented effect | GMS as the "synchronisation of cognitive processes" [f:gms.definition](../../docs/facts/gms.md#gms.definition) | A preregistered event list, a fixed analysis, independent reanalysis |
-| Neural patterns are described as brain-bound; no extraction method was found | A Mental Object is an extractable "stable neural pattern" [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition) | A recording method, decoding accuracy on held-out data, test-retest stability; none is described in memory |
+| A global-field claim (Global Consciousness Project) is contested; the reanalysis favours a goal-oriented effect | ASRP does not cite this project; GMS is defined as the "synchronisation of cognitive processes" [f:gms.definition](../../docs/facts/gms.md#gms.definition) | A preregistered event list, a fixed analysis, independent reanalysis |
+| The engram review describes memory traces in individual brains and does not describe extraction or transfer; no extraction method was found in the sources opened | A Mental Object is an extractable "stable neural pattern" [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition) | A recording method, decoding accuracy on held-out data, test-retest stability; none is described in ASRP's fact record |
 
 ## In one sentence
 Published research measures collective intelligence as group task performance (c factor, 699 people) and holds memory patterns in individual brains; the Global Consciousness Project's 7 SD result is contested; ASRP describes Mental Objects and a Global Mental System as design, without measurement [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).
@@ -52,3 +51,4 @@ Published research measures collective intelligence as group task performance (c
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
 - No published method for extracting or tokenising neural patterns was found in the sources opened.
 - The Global Consciousness Project rows are listed as context for the term "global"; ASRP has not stated that its concepts rest on that project.
+- Not investment advice; the tokenisation described is a design concept that is not implemented [f:mental-object.definition](../../docs/facts/mental-object.md#mental-object.definition).

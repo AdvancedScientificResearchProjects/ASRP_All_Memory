@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "SPR: Sensing Platform of Reactions and surface plasmon resonance"
+title: "SPR (Sensing Platform of Reactions) and surface plasmon resonance: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,7 +13,7 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# SPR: Sensing Platform of Reactions and surface plasmon resonance
+# SPR (Sensing Platform of Reactions) and surface plasmon resonance: published research context
 
 ## What ASRP states
 - ASRP states that "SPR" means "Sensing Platform of Reactions", the website's and ecosystem map's wording for the ASRP.art method; the application title is expanded as "Axionetic Sensing Reactions Platform in Art". [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
@@ -34,7 +34,7 @@ Numeric detection limits are not stated in the abstracts read and are not given 
 | Work | Design, n | Result | Replication status | Reference |
 |---|---|---|---|---|
 | SPR for biomolecular detection | many studies | label-free detection of analytes at a functionalised surface | established method | [10.1007/s00216-003-2101-0](https://doi.org/10.1007/s00216-003-2101-0) |
-| ASRP "Sensing Platform of Reactions" (reactions to art; name only) | none | none | not attempted in the sources opened | no comparable data found |
+| Independent data on a platform named "Sensing Platform of Reactions" | not found in the sources opened | none | not found in the sources opened | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |

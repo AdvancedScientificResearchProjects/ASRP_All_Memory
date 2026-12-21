@@ -66,7 +66,7 @@ Rule: documented = a document exists that supports the claim as worded.
 
 ## Research context
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
-- [Esoteric school materials: claims and published research](../context/esoteric-school-claims.md) · [RU](../context/esoteric-school-claims.ru.md)
+- [Arcanum12th school course materials](../context/esoteric-school-claims.md) · [RU](../context/esoteric-school-claims.ru.md)
 
 ## Built on
 - [[hyperbolic-field]], [[media-to-journal]], [[media-to-school-to-journal]], [[research-to-journal]], [[school-to-research-participants]], [[uap-media-to-study]], [[public-claims]].

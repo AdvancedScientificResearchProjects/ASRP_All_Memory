@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "Binaural beats, EEG and stress: published context"
+title: "Binaural beats, EEG and stress: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,21 +13,21 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# Binaural beats, EEG and stress: published context
+# Binaural beats, EEG and stress: published research context
 
 ## What ASRP states
-- ASRP lists a stress diagnosis and management method as its publication #4, DOI 10.58372/2835-6276.1206. [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition)
-- A document says: the paper was published in 2024 in the "American Journal of Medical and Clinical Research & Reviews", an open-access journal; as of a web check on 2026-11-20 the journal was not in DOAJ and had no NLM Catalog record (not PubMed/MEDLINE-indexed). [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
+- ASRP lists a method that the publication describes as stress diagnosis and management as its publication #4, DOI 10.58372/2835-6276.1206. [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition)
+- The paper was published in 2024 in the "American Journal of Medical and Clinical Research & Reviews", an open-access journal; as of a web check on 2026-11-20 the journal was not in DOAJ and had no NLM Catalog record (not PubMed/MEDLINE-indexed). [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)
 - ASRP has published no group statistics or control-group comparison for this method in the sources opened on this page.
 
 ## What published research reports
 | Statement | Kind of source | Reference | What it found |
 |---|---|---|---|
-| Binaural beats: medium pooled effect across memory, attention, anxiety and pain outcomes (not anxiety alone) | meta-analysis | Psychol Res 2019;83:357-372, [10.1007/s00426-018-1066-8](https://doi.org/10.1007/s00426-018-1066-8) | 22 studies, 35 effect sizes, overall g=0.45 across all outcomes; no need to mask the beats; longer exposure better |
+| Binaural beats: medium pooled effect across memory, attention, anxiety and pain outcomes (not anxiety alone) | meta-analysis | Psychol Res 2019;83:357-372, [10.1007/s00426-018-1066-8](https://doi.org/10.1007/s00426-018-1066-8) | 22 studies, 35 effect sizes, overall g=0.45 across all outcomes; in moderator analyses, effects were larger with longer exposure and did not depend on masking |
 | Binaural beats, perioperative anxiety | meta-analysis | Complement Ther Med 2025;95:103299, [10.1016/j.ctim.2025.103299](https://doi.org/10.1016/j.ctim.2025.103299) | 15 RCTs; anxiety, 14 trials, n=1047, SMD -1.38 (-1.89 to -0.87), I2=91.6%; pain SMD -0.61 (5 trials, n=433) vs blank-audio controls; vs non-binaural audio: anxiety SMD -1.01 (-1.99 to -0.03; 8 trials, n=598, I2=95.4%); the authors describe heterogeneity as substantial |
 | EEG entrainment by binaural beats is inconsistent | systematic review | PLoS One 2023;18:e0286023, [10.1371/journal.pone.0286023](https://doi.org/10.1371/journal.pone.0286023) | 14 studies: 5 consistent with entrainment, 8 contradictory, 1 mixed; heterogeneous methods |
-| EEG neurofeedback in ADHD: no significant effect on probably-blinded ratings (a different method; shows a blinded-outcome design) | meta-analysis | JAMA Psychiatry 2025;82:118-129, [10.1001/jamapsychiatry.2024.3702](https://doi.org/10.1001/jamapsychiatry.2024.3702) | probably-blinded SMD 0.04 (-0.10 to 0.18; k=20) |
-| HRV biofeedback reduces stress and anxiety | meta-analysis | Psychol Med 2017;47:2578-2586, [10.1017/s0033291717001003](https://doi.org/10.1017/s0033291717001003) | 24 studies, 484 participants, g=0.83 vs control |
+| EEG neurofeedback in ADHD (participants of any age with an ADHD diagnosis): no significant effect on probably-blinded ratings (a different method; shows a blinded-outcome design) | meta-analysis | JAMA Psychiatry 2025;82:118-129, [10.1001/jamapsychiatry.2024.3702](https://doi.org/10.1001/jamapsychiatry.2024.3702) | probably-blinded SMD 0.04 (-0.10 to 0.18; k=20) |
+| HRV biofeedback and self-reported stress and anxiety | meta-analysis | Psychol Med 2017;47:2578-2586, [10.1017/s0033291717001003](https://doi.org/10.1017/s0033291717001003) | 24 studies, 484 participants, g=0.83 vs control |
 
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
@@ -35,16 +35,16 @@ visibility: public
 | Binaural beats, mixed outcomes (memory, attention, anxiety, pain) | 22 studies | g=0.45 pooled | pooled; an anxiety-only effect is not separated in the abstract | [10.1007/s00426-018-1066-8](https://doi.org/10.1007/s00426-018-1066-8) |
 | Perioperative binaural beats vs blank audio | 14 trials, n=1047 | SMD -1.38; I2=91.6% | pooled; heterogeneity high | [10.1016/j.ctim.2025.103299](https://doi.org/10.1016/j.ctim.2025.103299) |
 | Brainwave entrainment (EEG outcome) | 14 studies | 5 consistent, 8 contradictory | not settled | [10.1371/journal.pone.0286023](https://doi.org/10.1371/journal.pone.0286023) |
-| EEG-individualised binaural tracks for stress | none found in the sources opened | none | not attempted in the sources opened | none |
+| EEG-individualised binaural tracks for stress | not found in the sources opened | none | not found in the sources opened | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Binaural beats: medium pooled effect across cognition, anxiety and pain outcomes; a large but highly heterogeneous effect on perioperative anxiety; EEG entrainment results inconsistent | a stress diagnosis and management method, publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition); ASRP has published no group statistics for it in the sources opened | a pre-specified stress or anxiety scale (for example a validated questionnaire), a control audio arm, n per arm, group statistics, preregistration |
+| Binaural beats: medium pooled effect across cognition, anxiety and pain outcomes; a large but highly heterogeneous effect on perioperative anxiety; EEG entrainment results inconsistent | a method that the publication describes as stress diagnosis and management, publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition); ASRP has published no group statistics for it in the sources opened | a pre-specified stress or anxiety scale (for example a validated questionnaire), a control audio arm, n per arm, group statistics, preregistration |
 | Individualisation by EEG was not tested against non-individual tracks in the sources read | no published comparison in the sources opened | a randomised comparison of individual and generic tracks with blinded outcome |
 
 ## In one sentence
-Published work reports a medium pooled effect of binaural beats (g=0.45, 22 studies, mixed outcomes) with inconsistent EEG entrainment [10.1007/s00426-018-1066-8](https://doi.org/10.1007/s00426-018-1066-8); [10.1371/journal.pone.0286023](https://doi.org/10.1371/journal.pone.0286023); ASRP lists a stress diagnosis and management method as publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition); comparable independent data were not found in the sources opened.
+Published work reports a medium pooled effect of binaural beats (g=0.45, 22 studies, mixed outcomes) with inconsistent EEG entrainment [10.1007/s00426-018-1066-8](https://doi.org/10.1007/s00426-018-1066-8); [10.1371/journal.pone.0286023](https://doi.org/10.1371/journal.pone.0286023); ASRP lists a method that the publication describes as stress diagnosis and management as publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition); comparable independent data were not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.

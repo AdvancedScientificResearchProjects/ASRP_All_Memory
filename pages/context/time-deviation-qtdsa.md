@@ -1,6 +1,6 @@
 ---
 type: reference
-title: "QTDSA oscillator-array concept and published time-and-frequency research"
+title: "QTDSA oscillator-array concept: published research context"
 status: draft
 updated: 2026-12-21
 visibility: public
@@ -13,27 +13,27 @@ visibility: public
 
 <!-- /build_public:nav -->
 
-# QTDSA oscillator-array concept and published time-and-frequency research
+# QTDSA oscillator-array concept: published research context
 
 ## What ASRP states
 - QTDSA exists only as a specification (one README of about 409 lines): no hardware, firmware, data, patent application, DOI or OSF record; it is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The document itself says hardware is not built, firmware not written, data not collected [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1).
 - The specification lists as design values: quartz resonators, TCXO, OCXO and MCU clocks as an auxiliary experimental channel; an FPGA with a time-to-digital converter; references (GPSDO, rubidium standard, OCXO fallback); output metrics delta-f/f, phase deviation over time and Allan deviation. None is built or measured [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components).
 - Stated targets: at least 8 channels (target 16-64) and resolution 10-50 ps; these are design targets without hardware or measurements, and the delay-model formula is not validated [f:qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2).
 - The specification states its own limits: "Quartz is not absolute time. MCU is not a precision time source. Wireless link is not precise measurement", and its principle "This system is not a clock - it is a detector of instability" [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits).
-- Three-dimensional time (T+/T0/T-) is described in ASRP memory as the temporal backbone of the platform; it is an external publication (DOI 10.1142/S2424942425500045), not ASRP work [f:three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition).
+- Three-dimensional time (T+/T0/T-) is described in ASRP's fact record as the temporal backbone of the platform; it is an external publication (DOI 10.1142/S2424942425500045), not ASRP work [f:three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition).
 - ASRP has published no measurement on QTDSA or on three-dimensional time.
 
 ## What published research reports
 | Statement | Kind of source | Reference | What it found |
 |---|---|---|---|
-| Frequency stability is characterised by Allan variance and related statistics | primary article | Proc IEEE 1966;54:221-230, [10.1109/proc.1966.4634](https://doi.org/10.1109/proc.1966.4634) | Title: "Statistics of atomic frequency standards". Contents not read. |
+| Statistics of atomic frequency standards (title only) | primary article | Proc IEEE 1966;54:221-230, [10.1109/proc.1966.4634](https://doi.org/10.1109/proc.1966.4634) | Title: "Statistics of atomic frequency standards". Contents not read. |
 | Phase and frequency instabilities in precision frequency sources | review article | Proc IEEE 1978;66:1048-1075, [10.1109/proc.1978.11080](https://doi.org/10.1109/proc.1978.11080) | Title: "Characterization of phase and frequency instabilities in precision frequency sources: fifteen years of progress". Contents not read. |
 | Instability of an individual oscillator among several can be estimated by pairwise comparison (three-cornered hat) | primary article | IEEE Trans Instrum Meas 1993;42:7-13, [10.1109/19.206671](https://doi.org/10.1109/19.206671) | Title: "A revisited three-cornered hat method ...". Contents not read. |
 | Optical clock network (Al+, Sr, Yb) frequency ratios | primary study | Nature 2021;591:564-569, [10.1038/s41586-021-03253-4](https://doi.org/10.1038/s41586-021-03253-4) | Frequency ratios with fractional uncertainties at or below 8e-18; improved constraints on the coupling of ultralight bosonic dark matter to standard-model fields. |
 | Local Lorentz invariance in clock comparisons | primary study | Nature 2019;567:204-208, [10.1038/s41586-019-0972-2](https://doi.org/10.1038/s41586-019-0972-2) | Two Yb+ single-ion clocks agreed at 1e-18 over 6 months; no periodic modulation at the 1e-19 level; limits of order 1e-21 on Lorentz-violation parameters for electrons, two orders better than earlier. |
 | Test of special relativity with a fibre network of optical clocks | primary study | Phys Rev Lett 2017;118:221102, [10.1103/physrevlett.118.221102](https://doi.org/10.1103/physrevlett.118.221102) | Title only. |
 | Compilations of Lorentz-violation constraints | review articles | Rev Mod Phys 2011;83:11-31, [10.1103/revmodphys.83.11](https://doi.org/10.1103/revmodphys.83.11); Living Rev Relativ 2005;8:5, [10.12942/lrr-2005-5](https://doi.org/10.12942/lrr-2005-5) | RMP: title only ("Data tables for Lorentz and CPT violation"). LRR abstract: summarises theory frameworks and "current constraints on Lorentz violating effects from both terrestrial experiments and astrophysical observations". |
-| Multiple time dimensions: theoretical proposals | primary articles (theory) | Rep Adv Phys Sci 2025;9:2550004, [10.1142/s2424942425500045](https://doi.org/10.1142/s2424942425500045); Class Quantum Grav 1997;14:L69-L75, [10.1088/0264-9381/14/4/002](https://doi.org/10.1088/0264-9381/14/4/002) | Titles: "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics" (single-author proposal); "On the dimensionality of spacetime". Contents not read. |
+| Multiple time dimensions: theoretical proposals | primary articles (theory) | Rep Adv Phys Sci 2025;9:2550004, [10.1142/s2424942425500045](https://doi.org/10.1142/s2424942425500045); Class Quantum Grav 1997;14:L69-L75, [10.1088/0264-9381/14/4/002](https://doi.org/10.1088/0264-9381/14/4/002) | Titles: "Three-Dimensional Time: A Mathematical Framework for Fundamental Physics"; "On the dimensionality of spacetime". Contents not read. |
 
 ## Comparable independent work
 | Work | Design, n | Result | Replication status | Reference |
@@ -41,18 +41,18 @@ visibility: public
 | Yb+ clock pair, Lorentz test | 2 clocks, 6 months | No modulation at 1e-19; limits of order 1e-21 | Improves earlier limits by two orders (abstract) | Nature 2019;567:204-208 |
 | Optical clock network | Al+, Sr, Yb ratios | Uncertainties at or below 8e-18 (abstract) | Not assessed here | Nature 2021;591:564-569 |
 | Fibre-network clock test of special relativity | network of optical clocks | Not read | Not read | Phys Rev Lett 2017;118:221102 |
-| Multi-time-dimension theory | single-author formalism | Theoretical; no experimental test in the sources opened | A web search on 2026-11-20 found no published rebuttal, replication or independent confirmation [f:three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception) | Rep Adv Phys Sci 2025;9:2550004 |
-| Oscillator-array "time deviation" detector (QTDSA) | none built [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only) | None | No independent study of QTDSA itself was found in the sources opened | none |
+| Multi-time-dimension theory | theoretical formalism | Theoretical; no experimental test in the sources opened | A web search on 2026-11-20 found no published rebuttal, replication or independent confirmation [f:three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception) | Rep Adv Phys Sci 2025;9:2550004 |
+| Oscillator-array "time deviation" detector (QTDSA) | none built [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only) | None | An independent study of QTDSA itself was not found in the sources opened | none |
 
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Measurable quantities are phase and frequency instability between clocks, described by Allan-type statistics | QTDSA infers "time deviation" from instability; output metrics delta-f/f, phase deviation, Allan deviation [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components) | A definition of "time deviation" through a standard statistic and of the physical cause to be detected; a built array with a reference, a noise floor, tests with injected known offsets |
-| Yb+ clock comparison: agreement at 1e-18, no modulation at 1e-19 [Nature 2019;567:204] | ASRP memory records no claim of such an anomaly; QTDSA design resolution is 10-50 ps [f:qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2) | If an anomaly is intended: state its expected magnitude and compare it with the 1e-19 bound |
+| Measurable quantities are phase and frequency instability between clocks, characterised by frequency-stability statistics (several sources title only) | QTDSA infers "time deviation" from instability; output metrics delta-f/f, phase deviation, Allan deviation [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components) | A definition of "time deviation" through a standard statistic and of the physical cause to be detected; a built array with a reference, a noise floor, tests with injected known offsets |
+| Yb+ clock comparison: agreement at 1e-18, no modulation at 1e-19 ([10.1038/s41586-019-0972-2](https://doi.org/10.1038/s41586-019-0972-2)) | ASRP's fact record notes no claim of such an anomaly; QTDSA design resolution is 10-50 ps [f:qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2) | If an anomaly is intended: state its expected magnitude and compare it with the 1e-19 bound |
 | Multiple time dimensions: theoretical proposals; no experimental test found | Three-dimensional time is an external paper; no ASRP experiment [f:three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition) | An explicit observable predicted by the theory for the platform and a pre-registered test |
 
 ## In one sentence
-Published time-and-frequency research compares clocks through Allan-type statistics and reports no modulation at 1e-19 and limits of order 1e-21 on Lorentz-violation parameters [Nature 2019;567:204]; ASRP describes QTDSA, an oscillator-array "time deviation" detector, as a specification only [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1); no independent comparable data were found.
+Published time-and-frequency research compares clocks by frequency ratios and frequency-stability statistics (several sources title only) and reports no modulation at 1e-19 and limits of order 1e-21 on Lorentz-violation parameters ([10.1038/s41586-019-0972-2](https://doi.org/10.1038/s41586-019-0972-2)); ASRP describes QTDSA, an oscillator-array "time deviation" detector, as a specification only [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1); independent comparable data were not found in the sources opened.
 
 ## Limits of this page
 - Sources were checked by metadata and abstract unless a row says full text; this page is a reading list with context, not a systematic review.
