@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp-science` · kind `project` · 14 public facts (5 documented, 6 stated, 3 open, 0 refuted) in [`brain/facts/asrp-science.yaml`](../../brain/facts/asrp-science.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpscience--asrp-science) · [chronology](../chronology.md) (2 dated events)
+
 <!-- /build_public:nav -->
 
 # ASRP.science journal

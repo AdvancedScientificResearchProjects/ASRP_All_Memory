@@ -24,6 +24,7 @@ import yaml
 
 from fact_metadata import SCHEMA_VERSION, fact_aliases, fact_errors
 from gen_views import has_card
+from source_links import parse as parse_citation
 
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
@@ -62,20 +63,16 @@ def ld(p):
     return yaml.safe_load(p.read_text()) if p.exists() else None
 
 
-def resolve(src):
+def resolve(path):
     """sources/... → submodule file (this checkout, else main checkout); ext/<repo>/... → local clone cache."""
-    m = re.match(r"(sources/[^:]+|ext/[^:]+)(?::(\d+))?", src)
-    if not m:
-        return None, None
-    path, line = m.group(1), m.group(2)
     if path.startswith("ext/"):
         cands = [Path.home() / ".cache/asrp-memory-v2" / path]
     else:   # this checkout first (pinned commit), then the main checkout (old and new repo name)
         cands = [ROOT / path] + [Path.home() / "Projects/asrp" / n / path for n in ("ASRP_All_Memory", "asrp.memory")]
     for c in cands:
         if c.exists():
-            return c, int(line) if line else None
-    return False, None
+            return c
+    return None
 
 
 _GITLINKS = {}
@@ -111,7 +108,7 @@ def pinned_lines(path: str):
             return None
     if commit is None:
         return None
-    r = subprocess.run(["git", "-C", str(repo), "cat-file", "-p", f"{commit}:{rel}"], capture_output=True)
+    r = subprocess.run(["git", "-C", str(repo), "cat-file", "blob", f"{commit}:{rel}"], capture_output=True)
     if r.returncode != 0:
         known = subprocess.run(["git", "-C", str(repo), "cat-file", "-e", f"{commit}^{{commit}}"], capture_output=True)
         return False if known.returncode == 0 else None
@@ -135,25 +132,29 @@ def cites():
                 o = cmap.get(x.get("id")) or {}
                 srcs = [s for s in srcs if s != MASK] + [o.get("source")] + list(o.get("also") or [])
             for src in srcs:
-                src = str(src or "")
-                m = re.match(r"(sources/[^:]+)(?::(\d+))?", src)
-                if m and not m.group(1).endswith(".pdf"):
-                    n = pinned_lines(m.group(1))
-                    if n is False:
-                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (not in the pinned commit)"); continue
-                    if n is not None:
-                        if m.group(2) and int(m.group(2)) > n:
-                            bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines at the pin)"); continue
-                        ok += 1; continue
-                c, line = resolve(src)
-                if c is None:
+                src = str(src or "").strip()
+                if not src.startswith(("sources/", "ext/")):
                     continue
-                if c is False:
-                    unk += 1; continue
-                if line and c.suffix not in (".pdf",) and c.is_file():
-                    n = sum(1 for _ in c.open(errors="ignore"))
-                    if line > n:
-                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
+                parsed = parse_citation(src)
+                if not parsed:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: malformed citation"); continue
+                path, first, last = parsed
+                if first is not None and not 1 <= first <= last:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: invalid line range"); continue
+                n = pinned_lines(path) if path.startswith("sources/") and not path.endswith(".pdf") else None
+                if n is False:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (not in the pinned commit)"); continue
+                if n is None:
+                    c = resolve(path)
+                    if c is None:
+                        unk += 1; continue
+                    if not c.is_file():
+                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: expected a file"); continue
+                    if last is not None and c.suffix != ".pdf":
+                        with c.open(errors="ignore") as stream:
+                            n = sum(1 for _ in stream)
+                if last is not None and n is not None and last > n:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
                 ok += 1
     print(f"cites: {ok} ok, {bad} line beyond file, {unk} not resolvable locally (submodule not checked out / repo not cloned)")
     return 1 if bad else 0
@@ -201,7 +202,7 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     ap = ROOT / "rules/id-aliases.yaml"
-    al = (ld(ap) or []) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
+    al = ld(ap) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
     if not isinstance(al, list):
         err.append("rules/id-aliases.yaml: top level must be a list")
         al = []
@@ -359,6 +360,8 @@ def schema():
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    import check_properties  # ADR-0017: typed properties of applications, courses, studies
+    err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")

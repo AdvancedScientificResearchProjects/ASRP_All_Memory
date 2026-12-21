@@ -7393,7 +7393,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-lucid-dreaming-induction.date-2023-vs-2022"
      },
-     "value": "2027-11-20"
+     "value": "2027-12-21"
     },
     {
      "@type": "PropertyValue",
@@ -20747,13 +20747,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found"
    },
    "identifier": "asrp-media.press-archive-24-live-5-not-found",
-   "text": "The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.",
+   "text": "The 2026-07-10 check of the original 29 press mentions (2021–2024) recorded 24 live links (18 with full text, 6 metadata-only) and 5 not found by web search. The archive states that outlet names and dates come from the original articles.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/README.md#L77-L82",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/README_pre-showcase_52b5a7a.md#L80-L88",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp-media.press-archive-24-live-5-not-found",
    "sameAs": [],
    "isPartOf": {
@@ -34891,13 +34891,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022"
    },
    "identifier": "pub-lucid-dreaming-induction.date-2023-vs-2022",
-   "text": "Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.",
+   "text": "For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction"
    },
    "citation": "https://doi.org/10.15761/JBN.1000134",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/pub-lucid-dreaming-induction.date-2023-vs-2022",
    "sameAs": [],
    "isPartOf": {
@@ -35099,7 +35099,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023"
    },
    "identifier": "pub-lucid-dreaming-induction.published-2023",
-   "text": "Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.",
+   "text": "Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction"
    },

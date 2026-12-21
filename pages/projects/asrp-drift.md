@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp-drift` · kind `project` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) in [`brain/facts/asrp-drift.yaml`](../../brain/facts/asrp-drift.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpdrift-playone--asrp-drift)
+
 <!-- /build_public:nav -->
 
 # ASRP.drift (PlayOne)

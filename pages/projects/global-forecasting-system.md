@@ -4,6 +4,8 @@ kind: project
 title: "Global Forecasting System study"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  global-forecasting-system.k-only-test-null: Stated claim (do not cite externally)
 visibility: public
 ---
 
@@ -13,6 +15,10 @@ visibility: public
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Global Forecasting System study**
 
 > Neuron `global-forecasting-system` · kind `study` · 1 public facts (0 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+
+> Also: [definition](../definitions.md#gfs-study--global-forecasting-system)
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Stated claim (do not cite externally)](../../docs/facts/global-forecasting-system.md#global-forecasting-system.k-only-test-null) 2026-12-07
 
 <!-- /build_public:nav -->
 
@@ -63,6 +69,10 @@ GFS is ASRP's system concept for forecasting from dream and biosensor data; the 
 - Counts of users, matches or confirmations in the pipeline.
 - Pre-registration, code, independent replication.
 - Reviewer records for either paper.
+
+## Citation limits
+
+Do not cite the following statement externally. [f:global-forecasting-system.k-only-test-null](../../docs/facts/global-forecasting-system.md#global-forecasting-system.k-only-test-null)
 
 ## Built on
 - [[gfs]], [[study-toolchain]]

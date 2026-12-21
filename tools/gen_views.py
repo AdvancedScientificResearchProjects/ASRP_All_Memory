@@ -370,7 +370,12 @@ def extra_views(ents, facts):
                    "from the same study. `doc:` and DOI identify documents. Press echoes include possible reprints and retellings. They add no series.",
                    "По ссылке на факт доступны источник, дата и оговорки. Метка `series:` объединяет наблюдения "
                    "одного исследования. Метка `doc:` и DOI обозначают документы. Эхо в прессе включает возможные перепечатки и пересказы. Они не добавляют серий.")
-        write(out / "evidence-map.md", "\n".join([f"# {title}", "", *summary, "", legend, *detail]) + "\n")
+        arithmetic = T(
+            "[Arithmetic checks](briefs/evidence.md#arithmetic-checks) compare published numbers. "
+            "A matching calculation does not count as an independent study.",
+            "[Сверка расчётов](briefs/evidence.md#arithmetic-checks) касается опубликованных чисел. "
+            "Совпадение результата не засчитывается как независимое исследование.")
+        write(out / "evidence-map.md", "\n".join([f"# {title}", "", *summary, "", legend, "", arithmetic, *detail]) + "\n")
         # ---- evidence: per direction, ladder claimed -> documented -> measured -> replicated
         groups = defaultdict(lambda: defaultdict(list))
         outside, nodir = [], 0

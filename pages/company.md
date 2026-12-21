@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp` · kind `company` · 6 public facts (0 documented, 5 stated, 1 open, 0 refuted) in [`brain/facts/asrp.yaml`](../brain/facts/asrp.yaml) · Russian views: [`views/ru/`](../views/ru/catalog.md)
 
+> Also: [definition](definitions.md#asrp--asrp)
+
 <!-- /build_public:nav -->
 
 # ASRP — the company as a whole

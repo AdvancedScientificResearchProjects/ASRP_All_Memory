@@ -4,6 +4,8 @@ kind: direction
 title: "School, media and journal"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  school-media-journal.flows-evidence: Open question (do not cite externally)
 visibility: public
 ---
 
@@ -13,6 +15,10 @@ visibility: public
 [ASRP memory map](../../README.md) › [Directions](README.md) › **School, media and journal**
 
 > Neuron `school-media-journal` · kind `direction` · 1 public facts (0 documented, 0 stated, 1 open, 0 refuted) in [`brain/facts/school-media-journal.yaml`](../../brain/facts/school-media-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+
+> Also: [definition](../definitions.md#school-media-and-journal-direction--school-media-journal) · [research context](#research-context)
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Open question (do not cite externally)](../../docs/facts/school-media-journal.md#school-media-journal.flows-evidence) 2026-11-20
 
 <!-- /build_public:nav -->
 
@@ -67,6 +73,10 @@ Rule: documented = a document exists that supports the claim as worded.
 ## Research context
 What published research with a DOI reports on these topics ([all topics](../context/README.md)):
 - [Arcanum12th school course materials](../context/esoteric-school-claims.md) · [RU](../context/esoteric-school-claims.ru.md)
+
+## Citation limits
+
+Do not cite the following open question externally. [f:school-media-journal.flows-evidence](../../docs/facts/school-media-journal.md#school-media-journal.flows-evidence)
 
 ## Built on
 - [[hyperbolic-field]], [[media-to-journal]], [[media-to-school-to-journal]], [[research-to-journal]], [[school-to-research-participants]], [[uap-media-to-study]], [[public-claims]].

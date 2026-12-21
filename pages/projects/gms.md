@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `gms` · kind `project` · 2 public facts (0 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#global-mental-system-gms--gms)
+
 <!-- /build_public:nav -->
 
 # Global Mental System (GMS)
