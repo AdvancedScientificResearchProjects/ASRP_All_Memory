@@ -2,15 +2,13 @@ diff --git a/.github/workflows/lint.yml b/.github/workflows/lint.yml
 index aa24448..a1f3df9 100644
 --- a/.github/workflows/lint.yml
 +++ b/.github/workflows/lint.yml
-@@ -20,6 +20,16 @@ jobs:
+@@ -20,6 +20,14 @@ jobs:
        - run: pip install pyyaml
        - name: Schema, page refs, PII
          run: python3 tools/check.py --schema
 +      - name: Visibility (ADR-0009) — selftest and public tree (enforced; a PR cannot switch it off)
 +        env:
 +          MEMORY_DENY_KEY: ${{ secrets.MEMORY_DENY_KEY }}
-+          # the key is required for every run in this repository (PRs from the same repo get secrets; forks do not)
-+          VIS_REQUIRE_KEY: ${{ (github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository) && '1' || '0' }}
 +        run: |
 +          python3 tools/check_visibility.py --selftest
 +          python3 tools/check_visibility.py --enforce

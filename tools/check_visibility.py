@@ -8,8 +8,8 @@
     python3 tools/check_visibility.py --build-deny # private/rules/deny-terms.yaml -> rules/deny.hmac (needs MEMORY_DENY_KEY)
 
 Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, ADR-0009 D7). Before that the
-check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning, except when
-VIS_REQUIRE_KEY=1 (set on main in CI), where a missing key is an error.
+check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
+exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
 import hashlib, hmac, json, os, re, sys, unicodedata
 from pathlib import Path
