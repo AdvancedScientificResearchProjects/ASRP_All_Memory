@@ -852,7 +852,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study</b> (2)</summary>
 
-- The fish-egg study is mentioned only as a declared future registration. (caveat) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
+- The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
 - A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>hyperbolic-fish-caviar.osf-prereg-jgt3h</sub>
 
 </details>

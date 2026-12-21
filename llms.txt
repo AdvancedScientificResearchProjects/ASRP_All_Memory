@@ -63,4 +63,4 @@
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 - No claim here is clinically validated; nothing is medical advice.
 - License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.
-- Last updated: 2026-12-20.
+- Last updated: 2026-12-21.

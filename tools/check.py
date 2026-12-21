@@ -17,7 +17,8 @@ private) and does not run --cites; it is a local gate before pushing source line
 Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
 neuron mentioned, its refuted/open facts whose wording overlaps the sentence (so the writer can verify).
 """
-import re, sys
+import re
+import subprocess, sys
 from pathlib import Path
 import yaml
 
@@ -74,9 +75,52 @@ def resolve(src):
     return False, None
 
 
+_GITLINKS = {}
+
+
+def _gitlinks(repo: Path, commit):
+    """{path: sha} of the submodules of `repo` at `commit` (None = the index of this checkout)."""
+    k = (str(repo), commit)
+    if k not in _GITLINKS:
+        cmd = ["git", "-C", str(repo)] + (["ls-files", "-s"] if commit is None else ["ls-tree", "-r", commit])
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        out = {}
+        for ln in r.stdout.splitlines():
+            meta, _, path = ln.partition("\t")
+            f = meta.split()
+            if f and f[0] == "160000":
+                out[path] = f[1] if commit is None else f[2]
+        _GITLINKS[k] = out
+    return _GITLINKS[k]
+
+
+def pinned_lines(path: str):
+    """Line count of `sources/...` at the commit this tree pins (nested submodules followed); None if the pinned
+    object is not in the local clone; False if the pinned commit does not hold the file."""
+    repo, commit, rel = ROOT, None, path
+    while True:
+        links = _gitlinks(repo, commit)
+        sub = max((g for g in links if rel.startswith(g + "/")), key=len, default=None)
+        if sub is None:
+            break
+        repo, commit, rel = repo / sub, links[sub], rel[len(sub) + 1:]
+        if not (repo / ".git").exists():
+            return None
+    if commit is None:
+        return None
+    r = subprocess.run(["git", "-C", str(repo), "cat-file", "-p", f"{commit}:{rel}"], capture_output=True)
+    if r.returncode != 0:
+        known = subprocess.run(["git", "-C", str(repo), "cat-file", "-e", f"{commit}^{{commit}}"], capture_output=True)
+        return False if known.returncode == 0 else None
+    if r.stdout.startswith(b"version https://git-lfs"):
+        return None   # LFS pointer: the text is not in git
+    return r.stdout.count(b"\n") + (0 if r.stdout.endswith(b"\n") or not r.stdout else 1)
+
+
 def cites():
     """--cites: every sources/ext path:line in facts exists and the line is inside the file (where checkable).
-    A `closed ASRP materials` source is checked through private/brain/closed-sources.yaml when the module is present."""
+    sources/ paths are read at the commit the tree pins (a stale local submodule checkout does not count); a
+    `closed ASRP materials` source is checked through private/brain/closed-sources.yaml when the module is present."""
     bad = ok = unk = 0
     cmap = ((ld(CLOSED_MAP) or {}).get("facts") or {})
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")) + sorted((ROOT / "private/brain/facts").glob("*.yaml")):
@@ -88,7 +132,17 @@ def cites():
                 o = cmap.get(x.get("id")) or {}
                 srcs = [s for s in srcs if s != MASK] + [o.get("source")] + list(o.get("also") or [])
             for src in srcs:
-                c, line = resolve(str(src or ""))
+                src = str(src or "")
+                m = re.match(r"(sources/[^:]+)(?::(\d+))?", src)
+                if m and not m.group(1).endswith(".pdf"):
+                    n = pinned_lines(m.group(1))
+                    if n is False:
+                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (not in the pinned commit)"); continue
+                    if n is not None:
+                        if m.group(2) and int(m.group(2)) > n:
+                            bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines at the pin)"); continue
+                        ok += 1; continue
+                c, line = resolve(src)
                 if c is None:
                     continue
                 if c is False:
