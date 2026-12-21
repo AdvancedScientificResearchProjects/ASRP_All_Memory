@@ -161,7 +161,7 @@ The series is 11 documents published from 2021-06-07 to 2021-06-30, according to
 
 ### GFS — [[gfs]]
 
-The US Copyright Office record TXu002114560 lists the work **Global Foresight System** on 2018-08-27. That date concerns copyright registration only. “Global Forecasting System” is the working name used for the project. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
+The US Copyright Office record TXu002114560 lists the work **Global Foresight System** on 2018-08-27. It is a copyright registration, not a patent, and the date concerns that registration only. “Global Forecasting System” is the working name used for the project. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 
 Type: project · State: ASRP states a system concept; the forecasting routes are not available in the product [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 

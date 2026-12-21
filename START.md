@@ -32,7 +32,10 @@ number or statement (`[f:<id>]` on pages, the linked fact id in generated views)
 | What is open or refuted? | [`views/open-questions.md`](views/open-questions.md) (open) · [`views/claims.md`](views/claims.md) (rows with status `refuted`) | open: the fact link in the row; refuted: the row gives source path:line — find the fact in `brain/facts/` |
 
 A fact link opens `docs/facts/<neuron>.md#<id>` (generated card: status, source, date, wording allowed outside); the record
-itself is `brain/facts/<neuron>.yaml`. If no page covers the question, use the three steps below.
+itself is `brain/facts/<neuron>.yaml`. For one audience there is a ready brief of facts marked for outside
+use (`external: ok|caveat`; keep the caveats): `views/briefs/<audience>.md`, for example media, partner, grant, patents, student,
+factcheck, data (the investor brief awaits legal review). The full list is the table under "Start here" in [`README.md`](README.md).
+If no page covers the question, use the three steps below.
 
 1. **Whole-company / "how does X relate to Y" / "what is built on what"** → read [`pages/company.md`](pages/company.md), then the
    direction page it points to (`pages/directions/`). Or run `python3 tools/recall.py "<question>"` — it ranks the neurons,

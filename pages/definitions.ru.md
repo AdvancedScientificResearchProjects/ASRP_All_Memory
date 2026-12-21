@@ -161,7 +161,7 @@ ASRP.science — собственный журнал ASRP с префиксом 
 
 ### GFS — [[gfs]]
 
-В записи Бюро авторского права США TXu002114560 от 2018-08-27 произведение называется **Global Foresight System**. Дата относится только к регистрации авторского права. «Global Forecasting System» — рабочее название проекта. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
+В записи Бюро авторского права США TXu002114560 от 2018-08-27 произведение называется **Global Foresight System**. Это регистрация авторского права, а не патент, и дата относится только к этой регистрации. «Global Forecasting System» — рабочее название проекта. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 
 Тип: проект · Состояние: ASRP заявляет концепцию системы; маршруты прогнозирования в продукте недоступны [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 
