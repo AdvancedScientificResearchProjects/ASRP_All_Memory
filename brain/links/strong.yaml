@@ -3,127 +3,107 @@
   to: denis-banchenko
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: drift-patent
   type: filed_by
   to: mykhailo-kapustin
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-reincarnation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-chrono-regulatory
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: pub-banchenko-business-model
   type: published_in
   to: osf
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: authored_by
   to: irina-grivtsova
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: describes
   to: strategy-medical-center
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: 'registry: stitched to the Strategy partnership'
 - from: irina-grivtsova
   type: role
   to: strategy-medical-center
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: partner contact; also team member and co-author
 - from: pub-lucid-dreaming-induction
   type: describes
   to: banchenko-algorithm
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-forecasting-banchenko-technology
   type: cites
   to: pub-dream-synchronisation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
 - from: asrp-journal-first-record-2026-04
   type: during
   to: era-2026-studies
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: theta-hackathon-berlin
   type: during
   to: era-2025-patents
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: ecp-2026-04-04-session
   type: during
   to: era-2026-studies
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: global-forecasting-system
   type: part_of
   to: gfs
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: study repo of the GFS project
 - from: banchenko-dream-research
   type: produces
   to: pub-dream-synchronisation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-banchenko-market
   type: describes
   to: banchenko-market
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: kapusta-money
   type: built_on
   to: quantum-resistant-ledger
   source: closed ASRP materials
   status: open
-  origin: closed ASRP materials
   note: design only; no source states Kapusta.money runs on QRL (C25)
 - from: asrp-exchange
   type: built_on
   to: mental-object
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: design only, not implemented (C14)
 - from: gfs-patent
   type: protects
   to: gfs
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: denis-banchenko
   type: role
   to: asrp
