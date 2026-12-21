@@ -578,15 +578,15 @@ def readme(D: dict, lang: str) -> str:
         f"- **Neurons** ({n['neurons']}): things the memory knows — the company, projects, works, people in public roles, "
         f"ideas, events — one row each in [`brain/entities.yaml`](brain/entities.yaml); {nf_with} of them have public facts.\n"
         f"- **Facts** ({n['facts']}): checkable statements, one home each in [`brain/facts/`](brain/facts), with `status`, "
-        f"`source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. {D['held']} inventory records of private "
-        f"repositories (name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).\n"
+        f"`source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. {D['held']} repository inventory records "
+        f"(name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).\n"
         f"- **Curated links** ({n['strong']}): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Hypotheses** ({n['weak']}): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.\n"
         f"- **Story pages** ({n['pages']}): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`.",
         f"- **Нейроны** ({n['neurons']}): то, о чём знает память, — компания, проекты, работы, люди в публичных ролях, "
         f"идеи, события; по строке в [`brain/entities.yaml`](brain/entities.yaml); у {nf_with} из них есть публичные факты.\n"
         f"- **Факты** ({n['facts']}): проверяемые утверждения, у каждого один дом в [`brain/facts/`](brain/facts), со "
-        f"`status`, `source` (путь:строка), `as_of` и честной формулировкой `say_en`/`say_ru`. Записи об устройстве закрытых "
+        f"`status`, `source` (путь:строка), `as_of` и честной формулировкой `say_en`/`say_ru`. Записи об устройстве "
         f"репозиториев ({D['held']}: имя, дата push, содержимое) остаются в `brain/facts/`, но не выгружаются, не рисуются и не считаются здесь (ADR-0009 D1).\n"
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
@@ -626,10 +626,10 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## Publications", "## Публикации"), "", T(
         f"{len(own) + len(jr) + len(pp)} ASRP works with a DOI: {len(own)} in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), "
         f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} cited works with a DOI and "
-        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} (applications, not granted patents). List: [Publications]({S('publications')}).",
+        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} in this map (applications, not granted patents; filed by researchers as individuals). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
         f"Работ ASRP с DOI: {len(own) + len(jr) + len(pp)}: в asrp.science (собственный импринт ASRP, DOI-префикс `10.66082`) — {len(own)}, "
         f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также цитируемых работ с DOI — {len(refs)} и патентных "
-        f"заявок — {len(D['patents'])} (заявки, патенты не выданы). Список: [Публикации]({S('publications')})."), ""]
+        f"заявок в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
     # People
     out += [T("## People in public roles", "## Люди в публичных ролях"), "", T("| Name | Public role |", "| Имя | Публичная роль |"), "|---|---|"]
     for p in D["people"]:
