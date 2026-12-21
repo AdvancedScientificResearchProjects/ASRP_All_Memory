@@ -985,7 +985,7 @@
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (2)</summary>
 
-- Исследование на рыбьей икре упомянуто только как заявленная будущая регистрация. (с оговоркой) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
+- Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан. (с оговоркой) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
 - На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. <sub>hyperbolic-fish-caviar.osf-prereg-jgt3h</sub>
 
 </details>

@@ -13,14 +13,18 @@ facts:
   supersedes: null
   origin: v1:materials/identifiers.md:93
 - id: hyperbolic-fish-caviar.hub-readme-declared
-  claim: The research-hub README lists the fish-caviar study with 'pre-registration on OSF declared for 2026-04-22' and nothing
-    else.
+  claim: The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned
+    for 2026-04-22; its status is not recorded here'.
   status: proven
-  source: sources/research-hub/README.md:259
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
+  source: sources/research-hub/docs/families/hyperbolic-field.md:43
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The fish-egg study is mentioned only as a declared future registration.
-  say_ru: Исследование на рыбьей икре упомянуто только как заявленная будущая регистрация.
-  supersedes: null
-  origin: agent:2026-11-20
+  say_en: The fish-egg study is mentioned only as a planned registration whose status is not recorded.
+  say_ru: Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
+  supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-11-19
+  origin: agent:2026-12-21
+  also:
+  - sources/research-hub/metadata.yaml:96
+  note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to the
+    family page (old: README listed ''pre-registration on OSF declared for 2026-04-22'').'

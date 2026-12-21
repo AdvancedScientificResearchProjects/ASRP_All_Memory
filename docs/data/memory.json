@@ -542,15 +542,15 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-12-12",
-   "checked": "2026-12-12",
-   "claim": "The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 50 lines against 116 in the Russian file and ends with the sentence 'The content provided does not match the required format.', a machine-translation refusal, not part of the text.",
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 49 lines against 116 in the Russian file; it ends with a note that the English machine translation is incomplete and points to the Russian original (content.ru.md).",
    "external": "no",
    "id": "arcanum12th-documents.society-of-magi-en-truncated",
    "neuron": "arcanum12th-documents",
-   "say_en": "The English version of this school text is cut short and ends with a translation-tool error line; use the Russian text.",
-   "say_ru": "Английская версия этого текста школы обрезана и заканчивается строкой-ошибкой переводчика; опираться на русский текст.",
-   "source": "sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:50",
+   "say_en": "The English version of 'The society of magi' is incomplete; the Russian original is the full text.",
+   "say_ru": "Английская версия «Общества магов» неполная; полный текст — русский оригинал.",
+   "source": "sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:49",
    "status": "proven"
   },
   {
@@ -1131,14 +1131,14 @@
   },
   {
    "as_of": "2020-10-21",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "Both the market lecture and \"The society of magi\" end with the same list of seven base courses of the school: Fundamentals of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation and use of potions; Magical technologies and machines.",
    "external": "caveat",
    "id": "artifacts.seven-base-courses",
    "neuron": "artifacts",
    "say_en": "The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts.",
    "say_ru": "В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты.",
-   "source": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:290",
+   "source": "sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:289",
    "status": "proven"
   },
   {
@@ -1599,14 +1599,14 @@
   },
   {
    "as_of": "2026-12-12",
-   "checked": "2026-12-12",
+   "checked": "2026-12-21",
    "claim": "The ecosystem roadmap ticks the Hyperbolic Field Blood Plasma study as published; the roadmap's own evidence list grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same list grades 'Agricultural field trials Day-4+: ongoing' NOT VERIFIED, with no evidence on the page.",
    "external": "no",
    "id": "asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status",
    "neuron": "asrp-ecosystem-map",
    "say_en": "The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.",
    "say_ru": "Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.",
-   "source": "sources/ecosystem-map/docs/ROADMAP.md:91",
+   "source": "sources/ecosystem-map/docs/ROADMAP.md:63",
    "status": "stated"
   },
   {
@@ -6038,15 +6038,15 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-19",
-   "checked": "2026-11-20",
-   "claim": "The research-hub README lists the fish-caviar study with 'pre-registration on OSF declared for 2026-04-22' and nothing else.",
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned for 2026-04-22; its status is not recorded here'.",
    "external": "caveat",
    "id": "hyperbolic-fish-caviar.hub-readme-declared",
    "neuron": "hyperbolic-fish-caviar",
-   "say_en": "The fish-egg study is mentioned only as a declared future registration.",
-   "say_ru": "Исследование на рыбьей икре упомянуто только как заявленная будущая регистрация.",
-   "source": "sources/research-hub/README.md:259",
+   "say_en": "The fish-egg study is mentioned only as a planned registration whose status is not recorded.",
+   "say_ru": "Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.",
+   "source": "sources/research-hub/docs/families/hyperbolic-field.md:43",
    "status": "proven"
   },
   {
@@ -13071,14 +13071,14 @@
   },
   {
    "as_of": "2021-06-30",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Part ten ends with the words 'To be continued...'; no later part exists in the document set.",
    "external": "ok",
    "id": "way-home-series.unfinished",
    "neuron": "way-home-series",
    "say_en": "The series was left open-ended after part ten.",
    "say_ru": "Серия осталась незавершённой после десятой части.",
-   "source": "sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:67",
+   "source": "sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:65",
    "status": "proven"
   },
   {
@@ -18459,7 +18459,7 @@
   }
  ],
  "meta": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "counts": {
    "facts": 1086,
    "neurons": 252,
@@ -18471,7 +18471,7 @@
    "strong": 438,
    "weak": 229
   },
-  "fingerprint": "93ac7529293c",
+  "fingerprint": "6d14b7380932",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
