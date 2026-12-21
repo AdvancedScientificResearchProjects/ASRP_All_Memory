@@ -19,7 +19,7 @@ visibility: public
 # UAP Reverse Engineering Study
 
 ## What it is
-The UAP Reverse Engineering Study is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment is one group session, one image-classifier control test and no laboratory measurement [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
+The UAP Reverse Engineering Study is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment in the repository is one ECP group session, one image-classifier control test and one percipient sketch; it holds no laboratory measurement of the object (the hardware folder is empty) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
 
 ## Recalculation of published numbers
 
@@ -69,7 +69,7 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 ## What it does not show
 - Independent convergence between percipients: the report rejects it [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 - An anomalous origin of the artefact: the control test neither confirms nor excludes it [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2).
-- Any laboratory measurement of the object: none exists [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
+- Any laboratory measurement of the object: none is in the repository [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
 
 ## Not documented
 - A single stated research question.

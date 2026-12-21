@@ -41,7 +41,7 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 | Code public | No instrument firmware or software [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11) |
 | Independent replication | Not documented in public facts |
 | Publication | None: no DOI [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). Peer-review record: not documented |
-| State | Concept and design stage; planned repository structure and team composition are not published [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4). No hardware, firmware, data or patent application [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1) |
+| State | Concept and design stage; the planned repository structure was not created and the team composition is not published [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4). No hardware, firmware, data or patent application [f:qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1) |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
@@ -56,7 +56,7 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 ## Known problems recorded in memory
 - "Quantum-Grade" in the name is not defined in the document [f:qtdsa.s-qtd-3](../../docs/facts/qtdsa.md#qtdsa.s-qtd-3).
 - The specification's formula is not validated and its numbers are design targets [f:qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2).
-- Planned repository structure and team composition are not published [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4).
+- The planned repository structure was not created and the team composition is not published [f:qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4).
 - The specification states its own limits: quartz is not absolute time, an MCU is not a precision time source, a wireless link is not precise measurement [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits).
 - QTDSA is not a biological sensor; the specification describes a metrological instability detector [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition).
 
