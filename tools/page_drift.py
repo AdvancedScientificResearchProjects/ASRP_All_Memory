@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """Pages that cite facts changed since a git ref — the list to re-read after fact edits.
 
   python3 tools/page_drift.py <git-ref>            # table: page · line · fact · changed fields
@@ -7,7 +9,8 @@
 
 A page cites a fact as `[f:<id>]`. A fact "changed" when one of claim, say_en, say_ru, status, external, value, unit
 differs between <git-ref> and the working tree. A page line counts as "untouched" when the same line text exists in the
-page at <git-ref>. Read-only: runs `git show` and `git ls-tree`, writes nothing, no network.
+page at <git-ref> (a moved line is untouched; a renamed page has no untouched lines). Read-only: runs `git show`,
+`git ls-tree` and `git rev-parse`, writes nothing, no network. Exit codes: 0 ok, 1 `--fail` found stale lines, 2 bad call.
 """
 import re
 import subprocess
@@ -25,14 +28,20 @@ NAV = re.compile(r"<!-- build_public:nav.*?<!-- /build_public:nav -->", re.S)
 def git(*a: str) -> str:
     r = subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True)
     if r.returncode:
-        raise SystemExit(f"page_drift: git {' '.join(a)}: {r.stderr.strip()}")
+        print(f"page_drift: git {' '.join(a)}: {r.stderr.strip()}", file=sys.stderr)
+        raise SystemExit(2)
     return r.stdout
 
 
 def facts_of(texts) -> dict:
     out = {}
     for t in texts:
-        for x in (yaml.safe_load(t) or {}).get("facts") or []:
+        try:
+            doc = yaml.safe_load(t) or {}
+        except yaml.YAMLError as e:
+            print(f"page_drift: YAML does not parse: {e}", file=sys.stderr)
+            raise SystemExit(2)
+        for x in doc.get("facts") or []:
             out[x["id"]] = x
     return out
 
@@ -64,13 +73,17 @@ def hits(pages: dict, old_pages: dict, chg: dict) -> list:
 
 
 def main(argv: list) -> int:
-    args = [a for a in argv if not a.startswith("--")]
-    if len(args) != 1:
+    args = [a for a in argv if a not in ("--detail", "--fail")]
+    if len(args) != 1 or args[0].startswith("-"):
         print(__doc__)
         return 2
     ref = args[0]
+    git("rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}")
     names = git("ls-tree", "-r", "--name-only", ref, "brain/facts/", "pages/").split("\n")
     old = facts_of(git("show", f"{ref}:{n}") for n in names if n.startswith("brain/facts/") and n.endswith(".yaml"))
+    if not old:
+        print(f"page_drift: no brain/facts/*.yaml at {ref}", file=sys.stderr)
+        return 2
     new = facts_of(f.read_text() for f in sorted((ROOT / "brain/facts").glob("*.yaml")))
     chg = changed(old, new)
     pages = {str(f.relative_to(ROOT)): f.read_text() for f in sorted((ROOT / "pages").rglob("*.md"))}
