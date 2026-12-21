@@ -19,7 +19,7 @@ Blokhin proposes a home observation: look at a light source inside a dream, wake
 
 Blokhin says cell-to-cell electromagnetic signalling could exist only in the far visible and ultraviolet range, is very weak and does not leave the body: "there is no need to talk about any kind of 'telepathic' processes, at least not with the help of electromagnetic processes".
 
-- **Status:** stated · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **as of** 2023-04-26 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
 - **Say (EN):** Blokhin told ASRP.media that electromagnetic signalling between cells is too weak to leave the body, so it cannot carry "telepathy". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Блохин сказал ASRP.media, что электромагнитные сигналы между клетками слишком слабы, чтобы выйти за пределы тела, и «телепатию» ими не объяснить. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.

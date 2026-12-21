@@ -2,16 +2,24 @@ entity: stanford-nolan
 visibility: public
 facts:
 - id: stanford-nolan.c22-admin-handoff
-  claim: 'Claim: Stanford/Nolan ''admin handoff''. Nolan appears only as an article author in the literature catalogue; no
-    correspondence is documented.'
+  claim: 'Claim: Stanford/Nolan ''admin handoff''. As of 2026-11-19 the study graph holds separate records for Nolan (external
+    person p-nolan) and Stanford (institution and outreach track); they do not confirm a contact or a handover of materials,
+    and no correspondence is documented.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:108-109
+  source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:107-109
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: No contact with Stanford/Nolan is documented beyond a literature citation.
-  say_ru: Контакт со Stanford/Nolan не задокументирован, есть лишь литературная ссылка.
+  say_en: The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover
+    of materials is documented (as of 2026-11-19).
+  say_ru: Граф исследования утверждает «передачу администрации» Stanford/Nolan (февраль 2026), но переписка и передача
+    материалов не задокументированы (на 19.11.2026).
   ledger: C22
-  supersedes: null
+  supersedes: stanford-nolan.c22-admin-handoff@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L257
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): removed ''only as an article author in the literature catalogue'':
+    on 2026-11-19 the graph holds separate records (institution, external person p-nolan, outreach tracks); they do not confirm
+    contact or a handover of materials. Evidence review 2026-12-21: say states that the graph itself asserts the handoff.'

@@ -2498,9 +2498,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/knowledge/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/de1618cec6e19305422cb91c6f409819d1aed429/knowledge/documents",
    "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -6140,7 +6140,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43",
    "dateCreated": "2023-04-26",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -8014,13 +8014,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.k-bridges",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.k-bridges",
    "identifier": "asrp-press.k-bridges",
-   "text": "Not for outside use (status: stated): Document records of press hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17",
+   "text": "Not for outside use (status: stated): Snapshot of press corner main at a170b65 (2026-12-14): document records of press hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml#L1",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/documents",
+   "dateCreated": "2026-12-14",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -8038,9 +8038,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents",
    "dateCreated": "2026-12-13",
-   "dateModified": "2026-12-13",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -8054,13 +8054,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.k-bridges-2026-12-19",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.k-bridges-2026-12-19",
    "identifier": "asrp-press.k-bridges-2026-12-19",
-   "text": "Not for outside use (status: stated): Document records of press hold no links to research (links_research is empty in all 55 records); document records verified: pass 38, pending 17",
+   "text": "Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-19), document records of press hold no links to research (links_research is empty in all 55 records); document records verified: pass 38, pending 17. Later the same day, at 1aa6154, document records hold research links again",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents",
    "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-19",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9454,13 +9454,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-market.definition",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-market.md#banchenko-market.definition",
    "identifier": "banchenko-market.definition",
-   "text": "Banchenko-Market: a global market for lucid dreaming and transcendental states of consciousness; see publication #7.",
+   "text": "Banchenko-Market: a concept of a market for lucid dreaming and other transcendental states of consciousness, proposed in the article (Moscow Economic Journal, 2023).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-market"
    },
    "citation": "https://doi.org/10.55186/2413046X_2023_8_8_414",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -10220,7 +10220,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L29",
    "dateCreated": "1996",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -10300,7 +10300,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L29",
    "dateCreated": "2021-06-22",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11278,9 +11278,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11418,9 +11418,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L3",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12038,9 +12038,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L253",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12358,9 +12358,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12438,9 +12438,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/sources.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/findings.yaml#L3",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12874,18 +12874,18 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-daat-crystal.osf-m9h6g",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g",
    "identifier": "hyperbolic-daat-crystal.osf-m9h6g",
-   "text": "osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.",
+   "text": "Refuted: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol (claim record: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal"
    },
-   "citation": "https://osf.io/m9h6g",
+   "citation": "https://api.osf.io/v2/guids/m9h6g/",
    "dateCreated": "2026-03",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: stated",
+    "status: refuted",
     "external use: caveat"
    ]
   },
@@ -12994,13 +12994,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-field.zafar-doi-not-asrp",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-field.md#hyperbolic-field.zafar-doi-not-asrp",
    "identifier": "hyperbolic-field.zafar-doi-not-asrp",
-   "text": "DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.",
+   "text": "DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref 2026-12-21: title and authors match, both authors are affiliated with Adam Mickiewicz University, Poznan.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field"
    },
    "citation": "https://doi.org/10.3390/bios13060595",
-   "dateCreated": "2026-07-14",
-   "dateModified": "2026-12-20",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13118,9 +13118,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L237",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13218,9 +13218,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13534,13 +13534,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.live-repo-2026-11-20",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20",
    "identifier": "hyperbolic-saccharomyces.live-repo-2026-11-20",
-   "text": "On 2026-11-20 the live GitHub repository is public and its main branch is 2 commits ahead of the memory snapshot (8230757): pull request 3 changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed.",
+   "text": "At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead of the memory snapshot (8230757): the pull request changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed. The visibility of the repository on that date is not established; it is public on GitHub as of 2026-12-21.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/tools/waivers.json#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/compare/8230757...58bd4cdf8bb6ac91b9c4fe3e48047f996884e85b",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13574,13 +13574,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.medium-split-recomputed",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.medium-split-recomputed",
    "identifier": "hyperbolic-saccharomyces.medium-split-recomputed",
-   "text": "Not for outside use (status: stated): Agent recomputation (2026-11-20) of the 100x counts split by medium, which the 2026-06-09 report does not show: in neutral medium CH0 124, CH17 279 (+125 %), CH19 137, CH21 114 (-9 %); in nutrient medium CH0 92, CH17 102 (+11 %), CH19 105, CH21 60 (-35 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. The CH17 excess sits in the four neutral-medium dishes; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document — Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is close to control (agent recomputation, not in the study report)",
+   "text": "Not for outside use (status: stated): Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium, which the 2026-06-09 report does not show; mean per field: in neutral medium CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %); in nutrient medium CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0 in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document — At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -14054,13 +14054,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-inspira-x.k-2",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.k-2",
    "identifier": "inspira-x.k-2",
-   "text": "Not for outside use (status: stated): The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001) — Critical premise; strongest support E1 (3 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001) — ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001), the only paper cited as validating the device. According to the Research Hub, it received no independent review",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -14240,7 +14240,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45",
    "dateCreated": "2021-06-18",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -15858,9 +15858,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-01-25-fund-lucid-dream-research"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21",
    "dateCreated": "2022-01-25",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -18374,13 +18374,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.osf-trbq5-dead",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead",
    "identifier": "pub-grivtsova-stress.osf-trbq5-dead",
-   "text": "Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5 (claim record: OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified 2026-07-14))",
+   "text": "Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5 (claim record: OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite on 2026-12-21))",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
    },
    "citation": "https://doi.org/10.31219/osf.io/trbq5",
-   "dateCreated": "2026-07-14",
-   "dateModified": "2026-12-20",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -18494,13 +18494,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-inspira-x-validation.c18-validated",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated",
    "identifier": "pub-inspira-x-validation.c18-validated",
-   "text": "Refuted: The article is an uncontrolled pilot observation, not a clinical validation (claim record: 'Inspira-X is clinically validated'; the article validates the respiratory biosensor of the DAAT stack)",
+   "text": "Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense (claim record: 'Inspira-X is clinically validated'; the article validates the respiratory biosensor of the DAAT stack)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-inspira-x-validation"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20194,13 +20194,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.c24-biochronal",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.c24-biochronal",
    "identifier": "qtdsa.c24-biochronal",
-   "text": "Refuted: QTDSA is a metrology concept, not a biochronal sensor line of the hyperbolic platform (claim record: QTDSA is the biochronal sensor line of the hyperbolic platform. The repo describes a metrology hardware concept, an instability detector for an oscillator array; the word 'biochronal' does not occur)",
+   "text": "Refuted: The archived QTDSA README describes a metrology concept, an instability detector for an oscillator array, and not a biochronal sensor line of the hyperbolic platform (claim record: QTDSA is the biochronal sensor line of the hyperbolic platform. The repo describes a metrology hardware concept, an instability detector for an oscillator array; the word 'biochronal' does not occur)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L333",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L5",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20358,9 +20358,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/findings.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/findings.yaml#L3-L2576",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20834,13 +20834,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-beevers-lipson-1934-cuso4.reading",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading",
    "identifier": "ref-beevers-lipson-1934-cuso4.reading",
-   "text": "The paper gives the first X-ray structure of copper sulphate pentahydrate (CuSO4·5H2O). The structure is triclinic and centrosymmetric, and a centrosymmetric crystal cannot be piezoelectric or pyroelectric; a 'piezo' effect of such crystals has no physical basis.",
+   "text": "The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuSO4·5H2O). The structure is triclinic and centrosymmetric (class -1); by symmetry such a crystal has no bulk linear piezoelectric effect and no pyroelectric effect.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-beevers-lipson-1934-cuso4"
    },
    "citation": "https://doi.org/10.1098/rspa.1934.0173",
    "dateCreated": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20974,13 +20974,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-erlacher-stumbrys-2020-wbtb-mild.reading",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading",
    "identifier": "ref-erlacher-stumbrys-2020-wbtb-mild.reading",
-   "text": "The experiment used small groups, one laboratory night per participant and a student sample; a quoted induction rate should carry these limits.",
+   "text": "The sample was mainly students. The three MILD groups (11, 15 and 14 participants) spent one laboratory night each; the control group (11 participants) spent two non-consecutive nights; a quoted induction rate should carry these limits.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-erlacher-stumbrys-2020-wbtb-mild"
    },
    "citation": "https://doi.org/10.3389/fpsyg.2020.01383",
    "dateCreated": "2026-12-20",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -21380,7 +21380,7 @@
    },
    "citation": "https://doi.org/10.1098/rsos.191375",
    "dateCreated": "2023",
-   "dateModified": "2026-12-12",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -21494,13 +21494,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-laberge-2000-lucid-dreaming.doi",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi",
    "identifier": "ref-laberge-2000-lucid-dreaming.doi",
-   "text": "LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000 has DOI 10.1017/S0140525X00574020 (Crossref-verified 2026-07-14: title, author and year match); an external classic cited in the axionetic-art reference DB, NOT an ASRP work.",
+   "text": "LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000, pp. 962-964, has DOI 10.1017/S0140525X00574020 (Crossref 2026-12-21: title, author, year, volume, issue and pages match); an external work, NOT an ASRP work.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-laberge-2000-lucid-dreaming"
    },
    "citation": "https://doi.org/10.1017/S0140525X00574020",
-   "dateCreated": "2026-07-14",
-   "dateModified": "2026-11-20",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -21514,13 +21514,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-laberge-2000-lucid-dreaming.what-it-is",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is",
    "identifier": "ref-laberge-2000-lucid-dreaming.what-it-is",
-   "text": "Crossref rechecked on 2026-11-20. The item is a short commentary in Behavioral and Brain Sciences 23(6), not an experiment. For the claim \"lucid dreaming was verified in the laboratory\" the primary experiment is LaBerge et al. 1981 (ref-laberge-1981-volitional-communication).",
+   "text": "The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6) as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-laberge-2000-lucid-dreaming"
    },
    "citation": "https://doi.org/10.1017/S0140525X00574020",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -22278,9 +22278,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/sources.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/sources.yaml#L4-L3553",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -23434,13 +23434,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-stanford-nolan.c22-admin-handoff",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/stanford-nolan.md#stanford-nolan.c22-admin-handoff",
    "identifier": "stanford-nolan.c22-admin-handoff",
-   "text": "Not for outside use (status: stated): Stanford/Nolan 'admin handoff'. Nolan appears only as an article author in the literature catalogue; no correspondence is documented — No contact with Stanford/Nolan is documented beyond a literature citation",
+   "text": "Not for outside use (status: stated): Stanford/Nolan 'admin handoff'. As of 2026-11-19 the study graph holds separate records for Nolan (external person p-nolan) and Stanford (institution and outreach track); they do not confirm a contact or a handover of materials, and no correspondence is documented — The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-stanford-nolan"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L108-L109",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L107-L109",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -23580,7 +23580,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33",
    "dateCreated": "2021-06-22",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24278,9 +24278,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L3-L27661",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24318,9 +24318,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/sources.yaml#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L4711-L24248",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24638,9 +24638,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L20",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L234-L241",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },

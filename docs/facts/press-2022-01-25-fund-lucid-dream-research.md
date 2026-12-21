@@ -30,8 +30,8 @@ The essay says a joint project of the Institute of Higher Nervous Activity and N
 
 The essay says buyers of the NFT tokens "become investors in the research" and "can expect that upon completion of the series of experiments and publication of scientific findings, the price of the token will increase significantly".
 
-- **Status:** stated · **as of** 2022-01-25 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17
+- **Status:** stated · **as of** 2022-01-25 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21
 - **Say (EN):** Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
 - **Говорить (RU):** Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи.
 

@@ -45,9 +45,9 @@ facts:
     9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
     verified: pending 17, pass 11.'
   status: stated
-  source: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents
   as_of: '2026-12-13'
-  checked: '2026-12-13'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies
     9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records
@@ -58,7 +58,9 @@ facts:
   note: 'New version: document records gained research links after the 2026-12-09 import (old: Document records of press hold
     33 links to research from 13 documents (relation same_topic...). Counted with tools/import_corners.py content_corner()
     over corner branch feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next
-    full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+    full re-import. Corner is agent-made and agent-verified (ADR-0006 D8). pointer fixed 2026-12-21 (round 4): sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
+    -> https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents.
+    Recount at a767ced on 2026-12-21: 28 records, 45 links from 17 documents, pass 11, pending 17; all breakdowns match.'
   supersedes: asrp-press.k-bridges@2026-12-09
   origin: agent:2026-12-13
 - id: asrp-press.k-checks-2026-12-13
@@ -118,23 +120,32 @@ facts:
   supersedes: asrp-press.k-evidence-2026-12-12@2026-12-12
   origin: agent:2026-12-19
 - id: asrp-press.k-bridges-2026-12-19
-  claim: 'Document records of press hold no links to research (links_research is empty in all 55 records); document records
-    verified: pass 38, pending 17.'
+  claim: 'At press corner snapshot 7bfc845 (2026-12-19), document records of press hold no links to research (links_research
+    is empty in all 55 records); document records verified: pass 38, pending 17. Later the same day, at 1aa6154, document
+    records hold research links again.'
   status: stated
-  source: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents
   as_of: '2026-12-19'
-  checked: '2026-12-19'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: 'Document records of press hold no links to research (links_research is empty in all 55 records); document records
-    verified: pass 38, pending 17.'
-  say_ru: 'Записи документов press не содержат связей с исследованиями (links_research пуст во всех 55 записях); проверка
-    записей документов: pass 38, pending 17.'
+  say_en: 'At press corner snapshot 7bfc845 (2026-12-19), document records of press hold no links to research (links_research
+    is empty in all 55 records); document records verified: pass 38, pending 17. Later the same day, at 1aa6154, document
+    records hold research links again.'
+  say_ru: 'На снимке уголка press 7bfc845 (19.12.2026) записи документов press не содержат связей с исследованиями (links_research
+    пуст во всех 55 записях); проверка записей документов: pass 38, pending 17. Позже в тот же день, на 1aa6154, связи с исследованиями
+    в записях снова есть.'
   note: 'New version: the earlier 45 research links (17 documents) are no longer in the document records of the corner main
     (old: relation same_topic 24, explains 9, qualifies 9, disputed_by 2, hypothesis_source 1). Why is not stated in the corner;
     ask the corner owner before relying on either count. Counted with tools/import_corners.py content_corner() over press
-    corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).'
+    corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8). New version
+    2026-12-21 (round 4 not_supported recheck): the claim is tied to snapshot 7bfc845 of 2026-12-19; main at 1aa6154 the same
+    day holds research links again (34 links in 24 documents, recounted by astra and dev over the 55 knowledge/documents YAML).
+    Pointer: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1 -> catalogue tree at
+    7bfc845 [also tree at 1aa6154].'
   supersedes: asrp-press.k-bridges-2026-12-13@2026-12-13
   origin: agent:2026-12-19
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents
 - id: asrp-press.k-checks-2026-12-19
   claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
     1.2 A11). Money and legal-entity statements of the repository are not recorded.'
@@ -187,24 +198,32 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: asrp-press.k-bridges
-  claim: 'Document records of press hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies
-    10, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 10; target corners research-hub 53); document records
-    verified: pass 38, pending 17.'
-  source: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
-  say_en: 'Document records of press hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies
-    10, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 10; target corners research-hub 53); document records
-    verified: pass 38, pending 17.'
-  say_ru: 'Записи документов press содержат связей с исследованиями 53 из 24 документов (отношение same_topic 30, explains
-    10, qualifies 10, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 10; уголки-цели research-hub 53); проверка
-    записей документов: pass 38, pending 17.'
-  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
-    these record-level links stay in the corner.
+  claim: 'Snapshot of press corner main at a170b65 (2026-12-14): document records of press hold 53 links to research from
+    24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic
+    43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot of
+    2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/documents
+  say_en: 'Snapshot of press corner main at a170b65 (2026-12-14): document records of press hold 53 links to research from
+    24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic
+    43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot of
+    2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
+  say_ru: 'Снимок уголка press (main, a170b65, 14.12.2026): записи документов press содержат связей с исследованиями 53 из
+    24 документов (отношение same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; сила thematic 43,
+    direct 10; уголки-цели research-hub 53); проверка записей документов: pass 38, pending 17. На более раннем снимке 09.12.2026
+    (4c0ae33) было 33 связи из 13 документов, pass 11, pending 12.'
+  note: 'Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner. New version 2026-12-21 (round 4 not_supported recheck): the 53 links belong
+    to the separate snapshot of 2026-12-14 (a170b65), not to 2026-12-09; the earlier snapshot 4c0ae33 had 33 links from 13
+    documents, pass 11, pending 12 (not replaced). Recounted 2026-12-21, all breakdowns match. Pointer: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
+    -> catalogue tree at a170b65.'
   status: stated
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  as_of: '2026-12-14'
+  checked: '2026-12-21'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/4c0ae33a28c6fa9d5fdf042672dd4c6d2a6223ad/knowledge/documents
 - id: asrp-press.k-checks
   claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
     1.2 A11). Money and legal-entity statements of the repository are not recorded.'

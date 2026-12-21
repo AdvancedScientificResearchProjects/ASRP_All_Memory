@@ -37,9 +37,9 @@ facts:
   claim: The essay says buyers of the NFT tokens "become investors in the research" and "can expect that upon completion of
     the series of experiments and publication of scientific findings, the price of the token will increase significantly".
   status: stated
-  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:21
   as_of: '2022-01-25'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: 'Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must
@@ -48,6 +48,9 @@ facts:
     не обещает финансовой отдачи.'
   supersedes: null
   origin: agent:2026-11-20
+  note: 'pointer fixed 2026-12-21 (round 4): sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
+    -> sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:21.
+    Both quotations are verbatim on line 21 at 1aa6154.'
 - id: press-2022-01-25-fund-lucid-dream-research.history-refs
   claim: 'Historical references in the essay: Hervey de Saint-Denys''s 1867 French book on dreams and how to direct them (title
     given in translation), Freud''s "Die Traumdeutung" (1900), Frederik van Eeden''s 1913 "A Study of Dreams" (term "lucid
