@@ -27,7 +27,6 @@ The mathematics comes from outside authors (the Kokarev-Pavlov book and related 
 - [[kokarev-pavlov-book]] (strong); the journal mirror and articles (strong, same source line).
 
 ## Leads to
-- [[hyperbolic-emitter-generator]]: the generator's hypotheses H1-H6 are computed inside the book's mathematics; applying them to the device is an extension.
 - [[hyperbolic-field-theory]] (strong, stated).
 - (hypothesis) [[finsler-geometry]] course: shared Finsler vocabulary only, no document links them.
 
