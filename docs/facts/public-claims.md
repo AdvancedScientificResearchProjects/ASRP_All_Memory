@@ -582,16 +582,17 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.press-third-party-mentions`
 
-Public claim (asrp.tech "They talk about us" carousel and press index): 29 third-party press mentions, 2021-2024.
+The archived press index describes the original set of 29 mentions from 2021–2024 as third-party coverage.
 
-- **Status:** stated · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **as of** 2026-07-10 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
-- **Say (EN):** Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by".
-- **Говорить (RU):** Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/README_pre-showcase_52b5a7a.md#L52
+- **Say (EN):** The original archive listed 29 press mentions from 2021–2024. Of the 28 reviewed, 8 were written or co-written by ASRP contributors. The review found no independent reporting on ASRP research in those 28 items. Use “published in” or “quoted by”.
+- **Говорить (RU):** В исходном архиве было 29 упоминаний в прессе за 2021–2024 годы. Из 28 изученных материалов 8 написаны авторами ASRP или при их участии. В этих 28 материалах проверяющие не нашли независимых репортажей об исследованиях ASRP. Говорите «опубликовано в» или «процитирован».
+- **Replaces:** `public-claims.press-third-party-mentions@2026-07-10`
 
 <a id="f-public-claims.prestigious-british-journal-2023"></a>
 <a id="public-claims.prestigious-british-journal-2023"></a>

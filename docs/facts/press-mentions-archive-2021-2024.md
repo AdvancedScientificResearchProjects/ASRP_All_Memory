@@ -329,6 +329,6 @@ Reading all 28 opened items of the press archive (the 29th was not opened): eigh
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
 - **Say (EN):** ASRP's press archive is mostly guest articles and expert comments in Russian-language outlets; say "published in" or "quoted by", not "covered by".
 - **Говорить (RU):** Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано в» или «процитирован», а не «о нас писали».

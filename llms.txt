@@ -1009,7 +1009,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.obe-room-accuracy-2022 | 2022-01-25 | 2026-11-21 | — | unverifiable |
 | public-claims.padova-conference-2024 | 2024-06-10 | 2026-12-21 | — | unverifiable |
 | public-claims.pineal-calcification-insomnia-2024 | 2024-01-10 | 2026-11-21 | — | unverifiable |
-| public-claims.press-third-party-mentions | 2026-07-10 | 2026-11-21 | — | unverifiable |
+| public-claims.press-third-party-mentions | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | public-claims.prestigious-british-journal-2023 | 2023-09-11 | 2026-11-21 | — | unverifiable |
 | public-claims.programmers-led-induction-2023 | 2023-09-02 | 2026-11-21 | — | unverifiable |
 | public-claims.psionic-medicine-2025 | 2025-08-10 | 2026-11-21 | — | unverifiable |

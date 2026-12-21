@@ -646,18 +646,23 @@ facts:
   refs:
   - asrp-media.site-live-2026-11-21
 - id: public-claims.press-third-party-mentions
-  claim: 'Public claim (asrp.tech "They talk about us" carousel and press index): 29 third-party press mentions, 2021-2024.'
+  claim: The archived press index describes the original set of 29 mentions from 2021–2024 as third-party coverage.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/README.md:5
+  source: sources/press/archive/README_pre-showcase_52b5a7a.md:52
+  also:
+  - sources/press/archive/README_pre-showcase_52b5a7a.md:87
+  - sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
-  say_en: 'Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent
-    reporting about ASRP''s research is absent. Say "published in" or "quoted by".'
-  say_ru: 'Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет.'
-  supersedes: null
-  origin: agent:2026-11-21
+  say_en: The original archive listed 29 press mentions from 2021–2024. Of the 28 reviewed, 8 were written or co-written
+    by ASRP contributors. The review found no independent reporting on ASRP research in those 28 items. Use “published in” or “quoted by”.
+  say_ru: В исходном архиве было 29 упоминаний в прессе за 2021–2024 годы. Из 28 изученных материалов 8 написаны авторами
+    ASRP или при их участии. В этих 28 материалах проверяющие не нашли независимых репортажей об исследованиях ASRP. Говорите «опубликовано в» или «процитирован».
+  supersedes: public-claims.press-third-party-mentions@2026-07-10
+  origin: agent:2026-12-21
+  note: The archived index documents the set. The 8 of 28 count comes from the linked typology review, not the index.
   basis: ASRP document (archive reading)
   support: stated only
   area: status
