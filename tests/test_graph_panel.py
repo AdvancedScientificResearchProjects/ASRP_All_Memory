@@ -25,7 +25,7 @@ class GraphPanelTests(unittest.TestCase):
     def test_links_in_both_languages(self):
         source = VIEWER.read_text()
         labels = source[source.index("  const S = {"):source.index("  let lang = 'en'")]
-        panel = source[source.index("  function stGlyph("):source.index("  function focus(id)")]
+        panel = source[source.index("  function stGlyph("):source.index("  function focus(")]
         harness = """
 const target = {};
 const document = {getElementById: () => target, querySelectorAll: () => []};
@@ -119,3 +119,44 @@ assert.equal(active,"search");
 assert.equal(opened,null);
 """
         subprocess.run(["node", "-"], input=setup + keyboard + actions, text=True, check=True)
+
+    @unittest.skipUnless(shutil.which("node"), "Node required for the bundled graph library")
+    def test_hypothesis_toggle_updates_panel_and_highlights(self):
+        source = VIEWER.read_text()
+        labels = source[source.index("  const S = {"):source.index("  let lang = 'en'")]
+        panel = source[source.index("  function stGlyph("):source.index("  function relabel()")]
+        toggle = source[source.index("  document.getElementById('weak').onclick"):source.index("  const reduce =")]
+        setup = """
+const assert = require('node:assert/strict');
+const cytoscape = require('./graph/libs/cytoscape.min.js');
+const nodes = ['center', 'mixed', 'weakOnly'].map(id => ({data: {id, n: {
+  id, facts: {proven: 0, stated: 0, open: 0, refuted: 0}
+}}}));
+const edges = [['center', 'weakOnly', 1], ['mixed', 'center', 1], ['center', 'mixed', 0]]
+  .map(([source, target, weak]) => ({data: {source, target, weak}}));
+const cy = cytoscape({headless: true, styleEnabled: true, elements: [...nodes, ...edges]});
+const cyEl = {hidden: false}, reduce = true;
+let cameraSize = 0;
+cy.fit = elements => { cameraSize = elements.nodes().length; };
+const output = {}, button = {pressed:'true', getAttribute(){return this.pressed},
+  setAttribute(key,value){this.pressed=value}, classList:{toggle(){}}};
+const document = {getElementById: id=>id==='weak'?button:output, querySelectorAll:()=>[]};
+const declutter=()=>{}, nm=n=>n.id, short=nm, lang='en';
+"""
+        steps = """
+try {
+  cy.getElementById('center').select();
+  focus('center', false);
+  for (const shown of [true, false, true]) {
+    assert.equal(cameraSize, shown ? 3 : 2);
+    assert.equal(output.innerHTML.includes('weakOnly'), shown);
+    assert.equal(cy.getElementById('weakOnly').hasClass('hl'), shown);
+    assert.equal(output.innerHTML.includes('hypothesis'), shown);
+    assert.equal(cy.getElementById('mixed').hasClass('hl'), true);
+    assert.equal(output.innerHTML.split('data-id="mixed"').length, 2);
+    button.onclick();
+  }
+} finally { cy.destroy(); }
+"""
+        subprocess.run(["node", "-"], cwd=ROOT, input=setup + labels + panel + toggle + steps,
+                       text=True, check=True, timeout=15)

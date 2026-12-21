@@ -397,7 +397,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.ot-temnoj-2025-08-10 | 2025-08-10 | 2026-11-20 | — | unverifiable |
 | asrp-media.outlets-tally-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.outside-voices-register | 2025-12-09 | 2026-11-21 | — | unverifiable |
-| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-11-20 | — | unverifiable |
+| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | asrp-media.press-archive-61-entries-2026-12-14 | 2026-12-14 | 2026-12-21 | — | unverifiable |
 | asrp-media.repetition-pattern-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.site-about-scope | 2026-07-09 | 2026-11-21 | — | unverifiable |
@@ -941,7 +941,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-inspira-x-validation.text-table-mismatches | 2025-09-13 | 2026-11-20 | 2027-11-20 | current |
 | pub-inspira-x-validation.training-protocol | 2025-09-13 | 2026-11-20 | 2027-11-20 | current |
 | pub-lucid-dreaming-induction.control-group-is-dropouts | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-lucid-dreaming-induction.date-2023-vs-2022 | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
+| pub-lucid-dreaming-induction.date-2023-vs-2022 | 2026-11-19 | 2026-12-21 | 2027-12-21 | current |
 | pub-lucid-dreaming-induction.doi | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
 | pub-lucid-dreaming-induction.health-claim-single-case | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-lucid-dreaming-induction.licence-cc-by | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |

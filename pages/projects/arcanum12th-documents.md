@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `arcanum12th-documents` · kind `work` · 36 public facts (1 documented, 35 stated, 0 open, 0 refuted) in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#arcanum12th-school-documents--arcanum12th-documents)
+
 <!-- /build_public:nav -->
 
 # Arcanum12th school documents (knowledge corner `arcanum12th-documents`)

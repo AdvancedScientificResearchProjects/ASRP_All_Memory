@@ -21,6 +21,8 @@ Selected public facts only. Series count distinct datasets, including indirect o
 
 Follow a fact link for its source, date and qualifications. `series:` groups observations from the same study. `doc:` and DOI identify documents. Press echoes include possible reprints and retellings. They add no series.
 
+[Arithmetic checks](briefs/evidence.md#arithmetic-checks) compare published numbers. A matching calculation does not count as an independent study.
+
 ## Hyperbolic field
 
 The combined report covers different outcomes. Each study series counts once across all analyses.

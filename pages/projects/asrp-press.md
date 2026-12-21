@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp-press` · kind `work` · 30 public facts (0 documented, 30 stated, 0 open, 0 refuted) in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#press-corpus-about-asrp--asrp-press)
+
 <!-- /build_public:nav -->
 
 # Press corpus about ASRP (knowledge corner `press`)

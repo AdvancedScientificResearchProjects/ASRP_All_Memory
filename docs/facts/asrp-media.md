@@ -535,16 +535,17 @@ Outside voices in the 29 media documents, by reading: sleep and dream researcher
 
 ### `asrp-media.press-archive-24-live-5-not-found`
 
-The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
+The 2026-07-10 check of the original 29 press mentions (2021–2024) recorded 24 live links (18 with full text, 6 metadata-only) and 5 not found by web search. The archive states that outlet names and dates come from the original articles.
 
-- **Status:** stated · **as of** 2026-07-10 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **as of** 2026-07-10 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/README.md#L77-L82
-- **Say (EN):** Of 29 archived press mentions, 24 were confirmed live and 5 could not be found.
-- **Говорить (RU):** Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/README_pre-showcase_52b5a7a.md#L80-L88
+- **Say (EN):** The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found.
+- **Говорить (RU):** По данным архива, при проверке 2026-07-10 из 29 исходных упоминаний в прессе за 2021–2024 годы 24 были доступны, а 5 найти не удалось.
+- **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-07-10`
 
 <a id="f-asrp-media.press-archive-61-entries-2026-12-14"></a>
 <a id="asrp-media.press-archive-61-entries-2026-12-14"></a>

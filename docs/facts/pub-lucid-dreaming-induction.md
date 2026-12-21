@@ -20,13 +20,14 @@ The paper's 'control group' is the participants who dropped out: 'those who comp
 
 ### `pub-lucid-dreaming-induction.date-2023-vs-2022`
 
-Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
+For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-11-20
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.15761/JBN.1000134
-- **Say (EN):** Publication year 2022 or 2023 is unresolved.
-- **Говорить (RU):** Год публикации (2022 или 2023) не сведён.
+- **Say (EN):** The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved.
+- **Говорить (RU):** Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.
+- **Replaces:** `pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19`
 
 <a id="f-pub-lucid-dreaming-induction.doi"></a>
 <a id="pub-lucid-dreaming-induction.doi"></a>
@@ -124,7 +125,7 @@ Not for outside use (status: documented): Do not reproduce Tables 1-3 of the pap
 
 ### `pub-lucid-dreaming-induction.published-2023`
 
-Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.
+Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.
 
 - **Status:** open · **as of** 2023-03-24 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-21
