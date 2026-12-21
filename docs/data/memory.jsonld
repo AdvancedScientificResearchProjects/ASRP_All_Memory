@@ -7734,7 +7734,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.no-journal-links",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.no-journal-links",
    "identifier": "asrp-media.no-journal-links",
-   "text": "Not for outside use (status: open): At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot — In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI",
+   "text": "Not for outside use (status: open): At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot — Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
@@ -11194,7 +11194,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-global-forecasting-system.k-only-test-null",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/global-forecasting-system.md#global-forecasting-system.k-only-test-null",
    "identifier": "global-forecasting-system.k-only-test-null",
-   "text": "Not for outside use (status: stated): The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in the 2024 paper, and it shows no significant predictor — The forecasting paper presents a ten-row dataset for a regression. None of the predictors with reported p-values in that model reaches the 5% significance threshold. The paper also presents another regression, and these analyses do not establish predictive ability",
+   "text": "Not for outside use (status: stated): The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified. Its reported predictor p-values do not reach the 5% significance threshold — The paper reports two regressions and a ten-row table. It does not give the sample size for the first regression. None of its reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-global-forecasting-system"
    },
