@@ -179,7 +179,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - He describes a decades-long personal interest in UAP. (caveat) <sub>denis-banchenko.long-term-uap-interest</sub>
 - ORCID iD: 0000-0002-1286-2981. <sub>denis-banchenko.orcid</sub>
 - The series includes a two-part podcast about higher civilizations. (caveat) <sub>denis-banchenko.podcast-higher-civilizations</sub>
-- Denis Banchenko is the founder and CEO of ASRP. (caveat) <sub>denis-banchenko.role-founder-ceo</sub>
+- Denis Banchenko is the Founder & CEO of ASRP. (caveat) <sub>denis-banchenko.role-founder-ceo</sub>
 - Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020. (caveat) <sub>denis-banchenko.school-author-2020</sub>
 - He says he spent about seven years close to wild nature and kept birds of prey. (caveat) <sub>denis-banchenko.wildlife-years</sub>
 - Banchenko wrote the 2021 series 'How I found my way home'. (caveat) <sub>denis-banchenko.wrote-way-home-series</sub>
