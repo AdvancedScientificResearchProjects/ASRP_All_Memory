@@ -32,7 +32,7 @@ Not for outside use (status: stated): A 2002 formation is read as an ASCII warni
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L15
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L13
 - **Say (EN):** Not for outside use (status: stated): A 2002 formation is read as an ASCII warning message.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Формация 2002 года прочитана как предупреждение в ASCII.
 
@@ -48,7 +48,7 @@ Not for outside use (status: stated): The author claims coverage of the reply is
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L7
 - **Say (EN):** Not for outside use (status: stated): The author claims coverage of the reply is being suppressed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор утверждает, что освещение ответа подавляется.
 
