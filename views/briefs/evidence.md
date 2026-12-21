@@ -9,6 +9,8 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
+Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).
+
 ## [Evidence map](../evidence-map.md)
 
 Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
