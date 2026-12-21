@@ -6876,8 +6876,12 @@
    "as_of": "2025-09-29",
    "checked": "2026-11-21",
    "claim": "The article says claims about \"gravitational\" interactions or \"hyperbolic fields\" not reducible to the electromagnetic/photon level have no stable experimental support at the present stage and must be marked \"hypothetical\" for the academic community; the same line links the asrp.media article on hyperbolic fields and the Giza pyramids. The line is damaged in the hub (an HTML title attribute with a PMC8981232 abstract leaked into the text).",
+   "derived_from": [
+    "doc:crystals"
+   ],
    "external": "caveat",
    "id": "crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical",
+   "independent_sources": 0,
    "neuron": "crystals-chakras-article-2025",
    "say_en": "ASRP's own 2025 article says hyperbolic fields have no stable experimental support yet and must be called hypothetical.",
    "say_ru": "Собственная статья ASRP 2025 года говорит, что у гиперболических полей пока нет устойчивой экспериментальной поддержки и их следует называть гипотетическими.",
@@ -6930,8 +6934,12 @@
    "as_of": "2025-09-29",
    "checked": "2026-11-21",
    "claim": "The article ends with the comparison of the two cited studies and has no conclusions section; it never names DAAT, a product, a growth method or any ASRP experiment of its own.",
+   "derived_from": [
+    "doc:crystals"
+   ],
    "external": "caveat",
    "id": "crystals-chakras-article-2025.no-conclusion-no-product",
+   "independent_sources": 0,
    "neuron": "crystals-chakras-article-2025",
    "say_en": "The 2025 article is a literature-based argument; it reports no ASRP experiment and names no product.",
    "say_ru": "Статья 2025 года - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт не назван.",
@@ -6966,8 +6974,12 @@
    "as_of": "2025-09-29",
    "checked": "2026-11-21",
    "claim": "The article itself states limits: measurements at chakra sites suffer from differing methods, small samples and calibration questions that \"prevent unambiguous conclusions\"; claims of complex information fields with quantum coherence \"remain disputed\".",
+   "derived_from": [
+    "doc:crystals"
+   ],
    "external": "caveat",
    "id": "crystals-chakras-article-2025.own-limits-statement",
+   "independent_sources": 0,
    "neuron": "crystals-chakras-article-2025",
    "say_en": "The article says in its own words that the evidence is small-sample and does not allow firm conclusions.",
    "say_ru": "Статья сама говорит, что данные получены на малых выборках и не позволяют делать однозначные выводы.",
@@ -7038,8 +7050,12 @@
    "as_of": "2025-09-29",
    "checked": "2026-11-21",
    "claim": "The article says chakras should be read not as mystical vortices but as neuro-endocrine nodes (nerve plexuses plus endocrine glands), \"energy\" as measurable quantities (local electromagnetic fields, ultra-weak photon emission, resonant modes of tissue), and crystals as a physical model of resonant structures that could couple to tissue through piezoelectricity, electromagnetic resonance and possibly quantum coherence.",
+   "derived_from": [
+    "doc:crystals"
+   ],
    "external": "caveat",
    "id": "crystals-chakras-article-2025.thesis",
+   "independent_sources": 0,
    "neuron": "crystals-chakras-article-2025",
    "say_en": "The article proposes reading \"energy centres\" as nerve-and-gland nodes and asks whether a crystal's ordered lattice could couple to them through known physics; it is a hypothesis, not a result.",
    "say_ru": "Статья предлагает понимать «энергетические центры» как нервно-эндокринные узлы и спрашивает, может ли упорядоченная решётка кристалла взаимодействовать с ними через известную физику; это гипотеза, не результат.",
@@ -7992,8 +8008,12 @@
    "as_of": "2024-07-04",
    "checked": "2026-11-20",
    "claim": "The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences 'are most likely the result of extremely unlikely coincidences' that 'attract attention mainly because many other predictions do not come true and are simply forgotten'; its Discussion (p. 10) nevertheless says correlations 'have been demonstrated', while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.",
+   "derived_from": [
+    "pub-forecasting-banchenko-technology.regression-tables-values"
+   ],
    "external": "caveat",
    "id": "gfs.paper-2024-self-critique",
+   "independent_sources": 1,
    "neuron": "gfs",
    "say_en": "The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.",
    "say_ru": "Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает.",
@@ -8010,8 +8030,14 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-20",
    "claim": "The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.",
+   "derived_from": [
+    "pub-forecasting-banchenko-technology.doi",
+    "pub-dream-synchronisation.doi",
+    "pub-gms-gfs-whitepaper.doi"
+   ],
    "external": "ok",
    "id": "gfs.publication-chain-cites",
+   "independent_sources": 0,
    "neuron": "gfs",
    "say_en": "Each later ASRP paper in the forecasting line cites the earlier ones.",
    "say_ru": "Каждая следующая статья линии прогнозирования цитирует предыдущие.",
@@ -8136,8 +8162,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Pilot reports are proxies, not an RCT: the 03.07 report is a 'Preliminary signal - non-confirmatory' (:8) in which control/treated frames are distinguishable at frame level (:91) and the plausibility argument is 'not proof' (:82); blind LLM panel 51 %; RCT v8.3 is a design (all 13 cells empty in article #11); the v8.3 protocol text is not in the repo; 15,600 seeds is a computed design number.",
+   "derived_from": [
+    "series:plants"
+   ],
    "external": "ok",
    "id": "hyperbolic-agricultural.c21-pilot",
+   "independent_sources": 1,
    "neuron": "hyperbolic-agricultural",
    "say_en": "Agricultural pilot reports are not proof of a treatment effect.",
    "say_ru": "Пилотные отчёты по агро не доказывают эффекта обработки.",
@@ -8334,8 +8364,12 @@
    "as_of": "2026-06-16",
    "checked": "2026-11-20",
    "claim": "2026-06-16 blind LLM panel on one radish frame: 10/10 runs picked the treated side; pixel metrics did not confirm.",
+   "derived_from": [
+    "series:plants"
+   ],
    "external": "caveat",
    "id": "hyperbolic-agricultural.llm-blind-panel-2026-06-16",
+   "independent_sources": 1,
    "neuron": "hyperbolic-agricultural",
    "say_en": "A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.",
    "say_ru": "Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.",
@@ -8352,8 +8386,12 @@
    "as_of": "2026-07-03",
    "checked": "2026-11-20",
    "claim": "In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146 against 0.094 for control (34 frames), and a negative-control classifier on brightness, zoom and colour alone scored 0.418 (p=0.79). The treated set is labelled 'channels 17+19 + transferred fractal'; the incoming-batch manifest records the researcher's correction that the frames captioned 17+19+fractal were channel 17 only.",
+   "derived_from": [
+    "series:plants"
+   ],
    "external": "caveat",
    "id": "hyperbolic-agricultural.microscopy-07-03-details",
+   "independent_sources": 1,
    "neuron": "hyperbolic-agricultural",
    "say_en": "Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says this may be a difference between samples, not a treatment effect.",
    "say_ru": "Кадры обработанных и контрольных листьев брокколи классификатор различает, но отчёт говорит, что это может быть разница между образцами, а не эффект воздействия.",
@@ -8460,8 +8498,12 @@
    "as_of": "2026-07-03",
    "checked": "2026-11-20",
    "claim": "2026-07-03 pattern-embedding analysis (DINOv2 balanced accuracy 0.921, p=0.001 at frame level; the report calls the estimate inflated).",
+   "derived_from": [
+    "series:plants"
+   ],
    "external": "caveat",
    "id": "hyperbolic-agricultural.pattern-embedding-2026-07-03",
+   "independent_sources": 1,
    "neuron": "hyperbolic-agricultural",
    "say_en": "A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated.",
    "say_ru": "Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку завышенной.",
@@ -8748,8 +8790,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "The -37 %/-42 % figures come from an automatic detector with a '95 %+ false positive rate'.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "ok",
    "id": "hyperbolic-blood-plasma.c19-detector",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "The -37%/-42% figures come from a detector with over 95% false positives.",
    "say_ru": "Цифры -37%/-42% получены детектором с долей ложных срабатываний свыше 95%.",
@@ -8766,8 +8812,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "In the article the authors themselves state that significance does not survive correction for multiplicity.",
+   "derived_from": [
+    "pub-chrono-regulatory.caveat-p-0.027-multiplicity"
+   ],
    "external": "ok",
    "id": "hyperbolic-blood-plasma.c19-multiplicity",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "The authors state the result does not survive multiplicity correction.",
    "say_ru": "Авторы сами пишут, что значимость не выдерживает поправки на множественность.",
@@ -8784,8 +8834,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-19",
    "claim": "p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15/30 = 50 %; the exact one-sided binomial for 11/19 at 1/3 is 0.024; the method for 0.027 is not given and no stats script exists; blinding labels are fixed order (A control / B ch19 / C ch21), no shuffle.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "ok",
    "id": "hyperbolic-blood-plasma.c19-pvalue",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.",
    "say_ru": "p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.",
@@ -8802,8 +8856,12 @@
    "as_of": "2026-03-12",
    "checked": "2026-11-20",
    "claim": "2026-03-12/14 comparative blind LLM analysis: Gemini 11 of 19 triplets chose channel 19 (57.9%); the CV/ML report states no CV model reaches p<0.05.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "caveat",
    "id": "hyperbolic-blood-plasma.comparative-llm-2026-03-12",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory.",
    "say_ru": "Слепое LLM-сравнение (март 2026 г.): 11 из 19 триплетов выбрали канал 19; ни одна CV/ML-модель не достигла p<0,05. Разведочный результат.",
@@ -8820,8 +8878,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-20",
    "claim": "The exact one-sided binomial for 11 of 19 at 1/3 is 0.024; the 0.027 quoted in reports has no stated method and no statistics script exists.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "caveat",
    "id": "hyperbolic-blood-plasma.comparative-llm-p-exact",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024.",
    "say_ru": "Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.",
@@ -9108,8 +9170,12 @@
    "as_of": "2026-02-26",
    "checked": "2026-11-20",
    "claim": "2026-02-26 LLM photo-analysis report; the repo itself rejects the CV clot detector (95%+ false positives).",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "ok",
    "id": "hyperbolic-blood-plasma.llm-report-2026-02-26",
+   "independent_sources": 1,
    "neuron": "hyperbolic-blood-plasma",
    "say_en": "A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable.",
    "say_ru": "26 февраля 2026 г. выполнен LLM-анализ фото плазмы; само исследование отвергает CV-детектор сгустков как ненадёжный.",
@@ -9594,8 +9660,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "All plant material found in the memory on 2026-11-20 (tray photos, the radish frame, experiment 29, broccoli microscopy) sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names mean one study is recorded as open elsewhere in the memory.",
+   "derived_from": [
+    "hyperbolic-agricultural.c21-pilot"
+   ],
    "external": "caveat",
    "id": "hyperbolic-plants.pilot-data-lives-in-agricultural",
+   "independent_sources": 1,
    "neuron": "hyperbolic-plants",
    "say_en": "The only plant data so far belong to the agricultural study's pilot.",
    "say_ru": "Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.",
@@ -9648,8 +9718,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Cycle 1 flips the order (CH21 densest, +74 %): '2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)'.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "ok",
    "id": "hyperbolic-saccharomyces.c20-flip",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "One of three yeast cycles contradicts the result.",
    "say_ru": "Один из трёх циклов по дрожжам противоречит результату.",
@@ -9666,8 +9740,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "+83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3: 'the count effect is N=2 cycles'; CH21 -21 %; the CH19 hypothesis is not confirmed.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "ok",
    "id": "hyperbolic-saccharomyces.c20-n2",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "The yeast +83% rests on two cycles only.",
    "say_ru": "+83% по дрожжам основано всего на двух циклах.",
@@ -9702,8 +9780,12 @@
    "as_of": "2026-06-09",
    "checked": "2026-11-20",
    "claim": "Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94, CH21 64; cycle 3 CH0 128, CH17 191, CH19 137, CH21 109 (cycle 1 has no 100x fields). Recomputed on 2026-11-20 from results/cv_analysis/white_counts.csv joined to data/photos/journal-mapping.csv: 94.7/225.6/94.3/64.4 and 127.9/191.1/137.0/109.5.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.counts-per-cycle",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128.",
    "say_ru": "Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128.",
@@ -9720,8 +9802,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupancy_full.csv and the journal mapping: CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21 values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.cycle1-occupancy-recomputed",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.",
    "say_ru": "В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.",
@@ -9738,8 +9824,12 @@
    "as_of": "2026-06-09",
    "checked": "2026-11-20",
    "claim": "2026-06-09 density-analysis report (CH17 +83%, CH21 -21% for cycles 2-3 - agent recalculation).",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.density-analysis-2026-06-09",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures.",
    "say_ru": "Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом цифры.",
@@ -10026,8 +10116,12 @@
    "as_of": "2026-06-09",
    "checked": "2026-11-20",
    "claim": "Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 %), CH19 290 (n=250), CH21 200 (n=221, -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.llm-median-crosscheck",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "A blind AI scoring gave the same order as the cell counter, but both looked at the same photos.",
    "say_ru": "Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки.",
@@ -10062,8 +10156,12 @@
    "as_of": "2026-06-09",
    "checked": "2026-11-20",
    "claim": "Per-cell morphometry at 100x: mean cell area is smaller than control in every exposed channel (CH17 -12.7 %, CH19 -7.6 %, CH21 -6.1 %), so the area change is not specific to CH19; the report says the CH19 'faster division, thinner cells' prediction is not supported on this endpoint batch and names an OD600 growth curve as the minimum proper test.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "hyperbolic-saccharomyces.morphometry-area",
+   "independent_sources": 1,
    "neuron": "hyperbolic-saccharomyces",
    "say_en": "Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel.",
    "say_ru": "Клетки во всех трёх облучённых группах были чуть меньше контрольных, поэтому размер клеток не выделяет ни один канал.",
@@ -12276,8 +12374,12 @@
    "as_of": "2026-07-10",
    "checked": "2026-12-21",
    "claim": "Article \"How AI Helps to Study Lucid Dreaming\", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage.",
+   "derived_from": [
+    "doc:model"
+   ],
    "external": "caveat",
    "id": "press-2023-06-16-tproger-ai-lucid-dreams.what",
+   "independent_sources": 0,
    "neuron": "press-2023-06-16-tproger-ai-lucid-dreams",
    "say_en": "In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports.",
    "say_ru": "В июне 2023 года технический директор ASRP опубликовал на tproger.ru статью об ИИ-модели для поиска и сравнения описаний снов.",
@@ -12510,8 +12612,12 @@
    "as_of": "2025-09-17",
    "checked": "2026-11-21",
    "claim": "Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency), 2025-09-17, Russian: the ASRP team presented the Global Forecasting System at the Theta EuroCon hackathon in Berlin, 7-11 September 2025; claims no win or prize; headline calls GFS \"the first competitor of BlackRock's Aladdin\"; says \"more than twenty teams\" took part and the team was the only one recording TikTok videos daily; describes inputs as dreams plus news, stock quotes, animal behaviour and DEFCON level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-11-21. The only ASRP-topic article among the author's ten Habr publications (the rest are engineering how-tos).",
+   "derived_from": [
+    "doc:column"
+   ],
    "external": "caveat",
    "id": "press-2025-09-17-habr-gfs-hackathon.what",
+   "independent_sources": 0,
    "neuron": "press-2025-09-17-habr-gfs-hackathon",
    "say_en": "ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation, not a win).",
    "say_ru": "CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не победа).",
@@ -13392,8 +13498,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call the result exploratory; self-assessment: 'preliminary cross-system signal, not proof'.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.caveat-p-0.027-multiplicity",
+   "independent_sources": 1,
    "neuron": "pub-chrono-regulatory",
    "say_en": "The plasma result is exploratory and not corrected for multiple comparisons.",
    "say_ru": "Результат по плазме — предварительный, без поправки на множественные сравнения.",
@@ -13410,8 +13520,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "The planned plant RCT was not run — all 13 cells are empty.",
+   "derived_from": [
+    "doi:10.66082/asrp-2026-003"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.caveat-plants-rct-empty",
+   "independent_sources": 0,
    "neuron": "pub-chrono-regulatory",
    "say_en": "The plant experiment has not been carried out.",
    "say_ru": "Эксперимент на растениях не проведён.",
@@ -13428,8 +13542,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.caveat-yeast-ch17",
+   "independent_sources": 1,
    "neuron": "pub-chrono-regulatory",
    "say_en": "The yeast effect appears in two of three cycles; the first cycle reverses it.",
    "say_ru": "Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.",
@@ -13446,8 +13564,12 @@
    "as_of": "2026-07-19",
    "checked": "2026-11-20",
    "claim": "'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003; on the website since 2026-07-19, Crossref deposit date 2026-07-18.",
+   "derived_from": [
+    "doi:10.66082/asrp-2026-003"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.doi-first-hyperbolic-pub",
+   "independent_sources": 0,
    "neuron": "pub-chrono-regulatory",
    "say_en": "Self-published report (DOI 10.66082/asrp-2026-003); no peer review.",
    "say_ru": "Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.",
@@ -13536,8 +13658,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "The article reports label priming as a finding of its own: one model 'never selected the control (0/15)' and gave '53% CH19' on identical photos in the blinded batch run 'versus 0% in the unblinded mode'; 'unblinded prompts invert the verdicts'. It concludes 'Blinding here is not a formality but a necessary condition'.",
+   "derived_from": [
+    "series:plasma"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.priming-finding",
+   "independent_sources": 1,
    "neuron": "pub-chrono-regulatory",
    "say_en": "When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts.",
    "say_ru": "Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.",
@@ -13608,8 +13734,14 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "The article's own verdict, in the abstract and again in the conclusion: 'This is a reproducible but preliminary cross-system signal, not proof' and 'This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design'.",
+   "derived_from": [
+    "series:plasma",
+    "series:yeast",
+    "series:plants"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.self-verdict-not-proof",
+   "independent_sources": 3,
    "neuron": "pub-chrono-regulatory",
    "say_en": "The authors themselves call the result 'a signal, not proof'.",
    "say_ru": "Сами авторы называют результат «сигналом, а не доказательством».",
@@ -13626,8 +13758,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "Yeast arm as stated: 972 microscopy fields over three cycles, counted by three methods (Cellpose cyto2 at 100x on 398 fields, segmentation-free occupancy, blind language-model scoring of 920 fields; agreement Spearman 0.81-0.89). Cycles 2-3: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted elongation of CH19 cells was not found ('The direct morphological test, however, did not confirm the prediction'), and cycle 1 inverts the order (CH21 densest, +74 %). The article asks for 'at least five cycles under a unified imaging protocol'.",
+   "derived_from": [
+    "series:yeast"
+   ],
    "external": "caveat",
    "id": "pub-chrono-regulatory.yeast-numbers-and-negative",
+   "independent_sources": 1,
    "neuron": "pub-chrono-regulatory",
    "say_en": "In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed.",
    "say_ru": "В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось.",
@@ -13644,8 +13780,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn; ResearchGate 378492219.",
+   "derived_from": [
+    "doi:10.33140/iimj.02.01.06"
+   ],
    "external": "ok",
    "id": "pub-dream-synchronisation.doi",
+   "independent_sources": 0,
    "neuron": "pub-dream-synchronisation",
    "say_en": "DOI 10.33140/IIMJ.02.01.06.",
    "say_ru": "DOI 10.33140/IIMJ.02.01.06.",
@@ -13662,8 +13802,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear 10 to 4, surprise 10 to 6) while anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions' and notes that negative dreams rose for two participants, 'which might be related to personal experiences'.",
+   "derived_from": [
+    "series:dreams"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.emotion-reporting-fell",
+   "independent_sources": 1,
    "neuron": "pub-dream-synchronisation",
    "say_en": "Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams.",
    "say_ru": "Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше негативных снов.",
@@ -13716,8 +13860,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams 0.378 to 0.238, and the sentence 'Synchronization does not increase the number of lucid dreams' is printed three times; the abstract says the frequency 'remained stable'. Lucid dreams among the dreams featuring the group fell from 20 of 21 to 10 of 55.",
+   "derived_from": [
+    "series:dreams"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.lucid-dreams-did-not-rise",
+   "independent_sources": 1,
    "neuron": "pub-dream-synchronisation",
    "say_en": "Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.",
    "say_ru": "Совместный просмотр не дал больше осознанных сновидений: 62 до и 48 после. Статья говорит это прямо.",
@@ -13752,8 +13900,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "On the matching model the paper concludes that it 'demonstrated high efficacy in detecting and tallying physical objects within dreams' while 'tasks involving the qualitative and quantitative assessment of emotions and actions are better handled by humans'; all model output was manually verified. No accuracy figure, test set or code is given.",
+   "derived_from": [
+    "series:dreams"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.model-limits-stated",
+   "independent_sources": 1,
    "neuron": "pub-dream-synchronisation",
    "say_en": "The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure.",
    "say_ru": "Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье нет.",
@@ -13770,8 +13922,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "The Results section names the alternative itself: 'the potential impact of dream recall training and an increase in discipline towards dream journaling over time should not be ruled out', and the abstract says 'The systematic keeping of dream journals may influence the content of dreams'. There was no comparison group that journaled without the shared viewing.",
+   "derived_from": [
+    "series:dreams"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.own-alternative-explanation",
+   "independent_sources": 1,
    "neuron": "pub-dream-synchronisation",
    "say_en": "The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group.",
    "say_ru": "Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было.",
@@ -13788,8 +13944,12 @@
    "as_of": "2024",
    "checked": "2026-12-20",
    "claim": "Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.",
+   "derived_from": [
+    "pub-dream-synchronisation.doi"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.published-2024",
+   "independent_sources": 0,
    "neuron": "pub-dream-synchronisation",
    "say_en": "The dream-synchronisation article was published in 2024.",
    "say_ru": "Статья о синхронизации снов опубликована в 2024 г.",
@@ -13824,8 +13984,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows 9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6).",
+   "derived_from": [
+    "series:dreams"
+   ],
    "external": "caveat",
    "id": "pub-dream-synchronisation.tag-meme-table",
+   "independent_sources": 1,
    "neuron": "pub-dream-synchronisation",
    "say_en": "After sixteen evenings of watching the same series, images from it turned up in more of the group's dreams: doors in 10 dreams instead of 5, trees in 8 instead of 4.",
    "say_ru": "После шестнадцати вечеров совместного просмотра образы из сериала стали чаще появляться в снах группы: двери в 10 снах вместо 5, деревья в 8 вместо 4.",
@@ -13914,8 +14078,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, LaBerge, Erlacher); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.",
+   "derived_from": [
+    "pub-forecasting-banchenko-technology.doi"
+   ],
    "external": "caveat",
    "id": "pub-forecasting-banchenko-technology.cites-own-media-and-school",
+   "independent_sources": 0,
    "neuron": "pub-forecasting-banchenko-technology",
    "say_en": "The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.",
    "say_ru": "Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в 2023 году.",
@@ -13968,8 +14136,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-12-21",
    "claim": "Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.",
+   "derived_from": [
+    "doi:10.33425/2690-8077.1119"
+   ],
    "external": "caveat",
    "id": "pub-forecasting-banchenko-technology.doi",
+   "independent_sources": 0,
    "neuron": "pub-forecasting-banchenko-technology",
    "say_en": "DOI 10.33425/2690-8077.1119.",
    "say_ru": "DOI 10.33425/2690-8077.1119.",
@@ -14112,8 +14284,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-21",
    "claim": "The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept p = 0.097, 'price at the moment' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation rate p = 0.230, key rate p = 0.339, political events p = 0.906, 'Black Swans' p = 0.928. Figure 7 gives R2 = 0.111. No coefficient is significant at 0.05 and every 95 % interval includes zero.",
+   "derived_from": [
+    "series:events"
+   ],
    "external": "caveat",
    "id": "pub-forecasting-banchenko-technology.regression-tables-values",
+   "independent_sources": 1,
    "neuron": "pub-forecasting-banchenko-technology",
    "say_en": "The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices (R² = 0.111).",
    "say_ru": "Единственная статистика статьи, регрессия на десяти случаях, не показала значимой связи снов с ценами акций (R² = 0,111).",
@@ -14166,8 +14342,12 @@
    "as_of": "2026-07-14",
    "checked": "2026-11-20",
    "claim": "GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/osf.io/yq5wt; ResearchGate 388438082.",
+   "derived_from": [
+    "doi:10.33140/jibf.03.01.03"
+   ],
    "external": "caveat",
    "id": "pub-gms-gfs-whitepaper.doi",
+   "independent_sources": 0,
    "neuron": "pub-gms-gfs-whitepaper",
    "say_en": "Journal DOI 10.33140/JIBF.03.01.03.",
    "say_ru": "DOI журнала 10.33140/JIBF.03.01.03.",
@@ -14220,8 +14400,12 @@
    "as_of": "2025-01",
    "checked": "2026-12-20",
    "claim": "Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.",
+   "derived_from": [
+    "pub-gms-gfs-whitepaper.doi"
+   ],
    "external": "caveat",
    "id": "pub-gms-gfs-whitepaper.published-2025-01",
+   "independent_sources": 0,
    "neuron": "pub-gms-gfs-whitepaper",
    "say_en": "The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).",
    "say_ru": "Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).",
@@ -14382,8 +14566,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks, recruitment outside a clinic; control, randomisation, blinding and statistical tests are not described; 'statistically significant' with no p-value; no ethics or conflict-of-interest sections; self-published under ASRP's own prefix.",
+   "derived_from": [
+    "series:before-after"
+   ],
    "external": "ok",
    "id": "pub-inspira-x-validation.c18-design",
+   "independent_sources": 1,
    "neuron": "pub-inspira-x-validation",
    "say_en": "The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described.",
    "say_ru": "Статья об Inspira-X - неконтролируемый пилот до/после на 77 людях без описанного статистического теста.",
@@ -14400,8 +14588,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the Inspira-X row of table 4 differs from tables 1-2.",
+   "derived_from": [
+    "pub-inspira-x-validation.c18-design"
+   ],
    "external": "caveat",
    "id": "pub-inspira-x-validation.c18-percent",
+   "independent_sources": 1,
    "neuron": "pub-inspira-x-validation",
    "say_en": "Several percentages in the Inspira-X article do not match its own tables.",
    "say_ru": "Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.",
@@ -14436,8 +14628,12 @@
    "as_of": "2026-04-11",
    "checked": "2026-11-20",
    "claim": "'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback' has self-published DOI 10.66082/asrp-2026-001 (article header 'Sept. 13, 2025', journal DB record 2026-04-11; title checked against Crossref).",
+   "derived_from": [
+    "doi:10.66082/asrp-2026-001"
+   ],
    "external": "caveat",
    "id": "pub-inspira-x-validation.doi",
+   "independent_sources": 0,
    "neuron": "pub-inspira-x-validation",
    "say_en": "Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation.",
    "say_ru": "Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.",
@@ -14454,8 +14650,12 @@
    "as_of": "2026-04-11",
    "checked": "2026-12-20",
    "claim": "The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the year 2026.",
+   "derived_from": [
+    "pub-inspira-x-validation.doi"
+   ],
    "external": "caveat",
    "id": "pub-inspira-x-validation.journal-record-2026-04-11",
+   "independent_sources": 0,
    "neuron": "pub-inspira-x-validation",
    "say_en": "The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026.",
    "say_ru": "Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.",
@@ -14472,8 +14672,12 @@
    "as_of": "2025-09-13",
    "checked": "2026-11-20",
    "claim": "The article reports no output of the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments, and the article does not name those instruments or who measured.",
+   "derived_from": [
+    "pub-inspira-x-validation.c18-design"
+   ],
    "external": "caveat",
    "id": "pub-inspira-x-validation.no-device-signal-in-article",
+   "independent_sources": 1,
    "neuron": "pub-inspira-x-validation",
    "say_en": "The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments.",
    "say_ru": "В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.",
@@ -19476,8 +19680,12 @@
    "as_of": "2026-04-09",
    "checked": "2026-11-20",
    "claim": "2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological double.",
+   "derived_from": [
+    "uap-reverse-engineering.s-uap-2"
+   ],
    "external": "ok",
    "id": "uap-reverse-engineering.ai-control-2026-04-09",
+   "independent_sources": 1,
    "neuron": "uap-reverse-engineering",
    "say_en": "An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.",
    "say_ru": "Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника.",
@@ -19494,8 +19702,12 @@
    "as_of": "2026-04-09",
    "checked": "2026-11-20",
    "claim": "Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the 'bio/organic' prompt; the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped image.",
+   "derived_from": [
+    "uap-reverse-engineering.s-uap-2"
+   ],
    "external": "caveat",
    "id": "uap-reverse-engineering.control-test-numbers",
+   "independent_sources": 1,
    "neuron": "uap-reverse-engineering",
    "say_en": "In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).",
    "say_ru": "В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99).",
@@ -19800,8 +20012,12 @@
    "as_of": "2026-11-20",
    "checked": "2026-11-20",
    "claim": "Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by prefix: DOW 131, FBI 57, NASA 21, DOS 7, DOE 3, CIA 1, ODNI 1, COMETA 1), 10 thematic summaries, 8 diagram sources with 8 rendered PNG files, 284 transcript files (184 text extracts and 100 metadata files) and a master synthesis of 9306 lines. The archive README still gives the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and '6 new cards' for Release 02.",
+   "derived_from": [
+    "doc:archive"
+   ],
    "external": "caveat",
    "id": "uap-reverse-engineering.pursue-disk-counts",
+   "independent_sources": 0,
    "neuron": "uap-reverse-engineering",
    "say_en": "The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk.",
    "say_ru": "В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску.",
@@ -19872,8 +20088,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 parameters; the report itself rejects independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object earlier; no chance baseline.",
+   "derived_from": [
+    "series:object"
+   ],
    "external": "ok",
    "id": "uap-reverse-engineering.s-uap-1",
+   "independent_sources": 1,
    "neuron": "uap-reverse-engineering",
    "say_en": "The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken.",
    "say_ru": "ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет",
@@ -19890,8 +20110,12 @@
    "as_of": "2026-11-19",
    "checked": "2026-11-20",
    "claim": "AI control: the artifact lies visually inside the range of echinoid fossils (n=5) and above negative controls; the classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin; lab analysis needed.",
+   "derived_from": [
+    "series:object"
+   ],
    "external": "ok",
    "id": "uap-reverse-engineering.s-uap-2",
+   "independent_sources": 1,
    "neuron": "uap-reverse-engineering",
    "say_en": "The AI control test neither confirms nor excludes an anomalous origin of the artifact.",
    "say_ru": "ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ",
@@ -25862,8 +26086,10 @@
    "as_of": "date the claim is true for",
    "checked": "last check against the source",
    "claim": "the checkable statement (EN)",
+   "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
    "external": "ok | caveat | no — may it be said outside, and how",
    "id": "stable fact id <neuron>.<slug>; a new version keeps the id and names the old one in `supersedes` (id@as_of)",
+   "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
    "neuron": "id of the neuron the fact is about",
    "say_en": "honest public wording",
    "say_ru": "the same in Russian",

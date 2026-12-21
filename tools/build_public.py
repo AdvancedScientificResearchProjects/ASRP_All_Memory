@@ -411,7 +411,7 @@ def view_head(path: str, ru: bool) -> str:
     ru_p = path if ru else path.replace("views/", "views/ru/", 1)
     other = ROOT / (en_p if ru else ru_p)
     sw = ((f"**[English]({rel(path, en_p)}) | Русский**" if ru else f"**English | [Русский]({rel(path, ru_p)})**")
-          if other.exists() else ("**Русский**" if ru else "**English** (no Russian view yet)"))
+          if other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
     return sw + "\n\n" + nav(path, "ru" if ru else "en", "views")
 
 
@@ -1020,6 +1020,11 @@ def memory_json(D: dict) -> dict:
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
+    # The same annotations are validated by gen_views.render() before any file is written.
+    for fact in facts:
+        original = D["F"][fact["id"]]
+        if "derived_from" in original and original.get("external") in gen_views.CLEARED:
+            fact.update({k: original[k] for k in gen_views.evidence_map.FIELDS})
     return {"meta": {"name": "ASRP memory map", "as_of": D["as_of"], "version": version(D), "generator": "tools/build_public.py",
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
@@ -1040,6 +1045,8 @@ FACT_FIELDS = {
     "external": "ok | caveat | no — may it be said outside, and how", "say_en": "honest public wording", "say_ru": "the same in Russian",
     "value": "headline number of the claim, if any (number)", "unit": "unit of `value` (USD, count, families, …)",
     "amount_public": "true when a money amount may be shown", "supersedes": "fact version this one replaces, id@as_of",
+    "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
+    "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
 
 

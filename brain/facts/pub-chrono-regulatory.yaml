@@ -6,6 +6,8 @@ facts:
     experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
     on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
   status: stated
+  derived_from: [doi:10.66082/asrp-2026-003]
+  independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -42,6 +44,8 @@ facts:
   claim: 'The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call
     the result exploratory; self-assessment: ''preliminary cross-system signal, not proof''.'
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -58,6 +62,8 @@ facts:
 - id: pub-chrono-regulatory.caveat-yeast-ch17
   claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -74,6 +80,8 @@ facts:
 - id: pub-chrono-regulatory.caveat-plants-rct-empty
   claim: The planned plant RCT was not run — all 13 cells are empty.
   status: proven
+  derived_from: [doi:10.66082/asrp-2026-003]
+  independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -105,6 +113,8 @@ facts:
     cross-system signal, not proof'' and ''This is not proof but a signal requiring an expanded sample, unified imaging protocols,
     an independent reference, and a fully populated RCT design''.'
   status: proven
+  derived_from: [series:plasma, series:yeast, series:plants]
+  independent_sources: 3
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -145,6 +155,8 @@ facts:
     ''53% CH19'' on identical photos in the blinded batch run ''versus 0% in the unblinded mode''; ''unblinded prompts invert
     the verdicts''. It concludes ''Blinding here is not a formality but a necessary condition''.'
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -166,6 +178,8 @@ facts:
     of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction''), and cycle 1
     inverts the order (CH21 densest, +74 %). The article asks for ''at least five cycles under a unified imaging protocol''.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603

@@ -26,6 +26,8 @@ facts:
     sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names mean
     one study is recorded as open elsewhere in the memory.
   status: stated
+  derived_from: [hyperbolic-agricultural.c21-pilot]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:17
   as_of: '2026-11-20'
   checked: '2026-11-21'
