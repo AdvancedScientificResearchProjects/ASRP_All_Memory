@@ -10,6 +10,22 @@
 - [AGENTS](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/AGENTS.md): the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws
 - [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
 
+## By audience
+- Journalist: [Media brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/media.md)
+- Researcher: [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md)
+- AI agent, in a browser: [llms.txt](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- AI agent, with a terminal: [START.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/START.md)
+- Newcomer: [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md)
+- Partner: [Partner brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/partner.md)
+- Investor / patron: [Investor brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/investor.md)
+- Grant maker / institute: [Grant brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/grant.md)
+- Sceptical scientist: [Evidence brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/evidence.md)
+- Fact-checker: [Fact-check brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/factcheck.md)
+- Student / course buyer: [Student brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/student.md)
+- Patent specialist: [Patent brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/patents.md)
+- Data user / developer: [Data brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/data.md)
+- ASRP contributor: [Publishing rules](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/agents/PUBLISHING.md)
+
 ## Optional
 - [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~1.9 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.6 MB, raw file)
