@@ -4,7 +4,7 @@ facts:
 - id: global-forecasting-system.k-only-test-null
   claim: "The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified. Its reported predictor p-values do not reach the 5% significance threshold."
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553

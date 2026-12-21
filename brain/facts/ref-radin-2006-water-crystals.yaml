@@ -32,7 +32,7 @@ facts:
   claim: The study is a single pilot with subjective aesthetic ratings, run by a group that includes M. Emoto; it does not
     support water or crystal claims.
   status: stated
-  provenance: {"author": "Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu", "publisher": "Elsevier BV", "archive": "unknown"}
   source: https://doi.org/10.1016/j.explore.2006.06.004
   as_of: '2026-12-20'
   checked: '2026-12-20'

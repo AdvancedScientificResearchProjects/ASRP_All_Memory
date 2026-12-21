@@ -28,7 +28,7 @@ Not for outside use (status: stated): The GMS/GFS white paper proposes assigning
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.

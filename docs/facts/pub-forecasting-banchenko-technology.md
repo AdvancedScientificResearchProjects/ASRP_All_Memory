@@ -12,7 +12,7 @@ Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
@@ -70,7 +70,7 @@ Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** DOI 10.33425/2690-8077.1119.
@@ -99,7 +99,7 @@ Not for outside use (status: stated): The paper's R2 of 0.111 cannot be rebuilt 
 - **Status:** stated · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** current · next 2027-12-12
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Not for outside use (status: stated): The paper's R2 of 0.111 cannot be rebuilt from its printed table (0.187 from the ten rows); either way the link is not significant.
@@ -167,7 +167,7 @@ Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119
 - **Status:** stated · **as of** 2024 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119).
@@ -196,7 +196,7 @@ Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, pub
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024.

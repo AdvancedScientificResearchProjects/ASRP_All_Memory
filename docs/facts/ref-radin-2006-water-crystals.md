@@ -23,7 +23,7 @@ The study is a single pilot with subjective aesthetic ratings, run by a group th
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu
-- **Publisher:** unknown
+- **Publisher:** Elsevier BV
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1016/j.explore.2006.06.004
 - **Say (EN):** The Radin 2006 water-crystal pilot is not evidence for water or crystal claims.

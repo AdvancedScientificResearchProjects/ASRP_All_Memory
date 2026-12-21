@@ -12,7 +12,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF preprint 1
 - **Status:** stated · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt.
@@ -58,7 +58,7 @@ Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.
 - **Status:** stated · **as of** 2025-01 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
@@ -74,7 +74,7 @@ Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-0
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
