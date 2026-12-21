@@ -10,7 +10,6 @@ OSF_QUALIFIER = re.compile(
     r"\bdoes not confirm a registration, version or date of the protocol\b"
     r"|\b(?:not (?:an? )?|no |does not (?:establish|confirm|identify) (?:an? )?)"
     r"(?:(?:pre[- ]?)?regist(?:ration|ered)\b|(?:daat crystal )?protocol\b(?: registration\b)?)"
-    r"|\bdoes not confirm a registration, version or date of the protocol\b"
     r"|\bне подтверждает регистрацию, версию или дату протокола\b"
     r"|\bno registration identifier for the (?:fish-caviar|plants) study is documented\b"
     r"|\b0 registrations attached\b"
@@ -110,6 +109,14 @@ def check(root):
                            (say and text != " ".join(say.split()))):
             errors.append(f"{fid}: verdict or wording lost on export")
     paths = [root / name for name in ("llms.txt", "views/claims.md", "views/ru/claims.md")]
+    for name in ("views/identifiers.md", "views/timeline.md", "views/ru/timeline.md"):
+        path = root / name
+        if path.is_file():
+            for number, line in enumerate(path.read_text().splitlines(), 1):
+                # Keep obsolete identifiers in links, check the standalone visible statement.
+                statement = re.sub(r"\]\([^)]*\)", "]", line)
+                if line.startswith("- ") and unsafe(statement):
+                    errors.append(f"{name}:{number}: unsafe index quotation")
     for folder in ("views/briefs", "views/ru/briefs"):
         paths.extend(sorted((root / folder).glob("*.md")))
     fact_ids = {x["id"] for x in facts}

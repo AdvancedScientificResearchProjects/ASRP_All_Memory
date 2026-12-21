@@ -8,10 +8,23 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_quotations as q
 import build_public
-from gen_views import claim_row
+from gen_views import claim_row, index_text, index_card
 
 
 class IsolatedQuotes(unittest.TestCase):
+    def test_index_label(self):
+        fact = {"id": "osf.prereg-jgt3h", "_e": "fixture"}
+        self.assertEqual(index_card(fact, ROOT), "Fact record")
+        self.assertEqual(index_card(fact, ROOT, True), "Карточка факта")
+
+    def test_index_verdict(self):
+        x = dict(claim="OSF pre-registration osf.io/JGT3H", status="refuted",
+                 external="no", say_en="JGT3H is a project (10.17605/OSF.IO/JGT3H).",
+                 say_ru="JGT3H — проект OSF.")
+        self.assertEqual(index_text(x), "Refuted: " + x["say_en"])
+        self.assertEqual(index_text(x, True), "Опровергнуто: " + x["say_ru"])
+        self.assertEqual(index_text(dict(x, claim="Unrelated")), "Unrelated")
+
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())
         self.assertEqual(len(cases), 52)
