@@ -9,7 +9,7 @@
 
 Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.
 
-Номера, стадии и даты ниже — только из фактов с источником в ASRP Patents Hub (`sources/legal/patents-hub`).
+Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).
 
 - **Права компании не задокументированы; заявители — физические лица.** <sub>kazpatent.filed-by-individuals-no-assignment</sub>
 - **Патентов не выдано.** <sub>kazpatent.no-grant-documented</sub>

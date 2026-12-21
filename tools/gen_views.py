@@ -333,8 +333,8 @@ def extra_views(ents, facts):
         fixed = {x["id"]: x for _, x, _ in its}
         stats["patents"] = len(its)
         lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
-                 "\n" + T("Numbers, stages and dates below come only from facts sourced to the ASRP Patents Hub (`sources/legal/patents-hub`).",
-                           "Номера, стадии и даты ниже — только из фактов с источником в ASRP Patents Hub (`sources/legal/patents-hub`).") + "\n"]
+                 "\n" + T("Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).",
+                           "Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).") + "\n"]
         for fid, en, r in (("kazpatent.filed-by-individuals-no-assignment", "No company rights are documented; applicants are individuals.", "Права компании не задокументированы; заявители — физические лица."),
                            ("kazpatent.no-grant-documented", "No patents granted.", "Патентов не выдано.")):
             if fid in fixed:

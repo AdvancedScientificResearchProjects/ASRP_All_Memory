@@ -9,7 +9,7 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-Numbers, stages and dates below come only from facts sourced to the ASRP Patents Hub (`sources/legal/patents-hub`).
+Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).
 
 - **No company rights are documented; applicants are individuals.** <sub>kazpatent.filed-by-individuals-no-assignment</sub>
 - **No patents granted.** <sub>kazpatent.no-grant-documented</sub>
