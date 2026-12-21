@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1133 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1146 facts
 > with source (path:line) and status, 441 curated links and 229 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
@@ -20,6 +20,7 @@
 - Investor / patron: [Investor brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/investor.md)
 - Grant maker / institute: [Grant brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/grant.md)
 - Sceptical scientist: [Evidence brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/evidence.md)
+- Research reviewer: [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md)
 - Fact-checker: [Fact-check brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/factcheck.md)
 - Student / course buyer: [Student brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/student.md)
 - Patent specialist: [Patent brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/patents.md)
@@ -58,6 +59,7 @@
 - [ADR-0012](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0012-facts-cited-by-other-repos.md): Facts cited by other repositories: stable anchors, value and unit (accepted; in Russian)
 - [ADR-0013](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0013-owner-hub-of-a-property.md): Owner hub of a property: dates and stages come from the profile hub (accepted; in Russian)
 - [ADR-0014](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0014-facts-v-next.md): Reversible fact projection v-next (unknown; in Russian)
+- [ADR-0015](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0015-evidence-provenance.md): Evidence provenance in the public map (proposed; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications

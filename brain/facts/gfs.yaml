@@ -73,6 +73,8 @@ facts:
     paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract
     calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.
   status: proven
+  derived_from: [pub-forecasting-banchenko-technology.doi, pub-dream-synchronisation.doi, pub-gms-gfs-whitepaper.doi]
+  independent_sources: 0
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   also:
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
@@ -108,6 +110,8 @@ facts:
     come true and are simply forgotten''; its Discussion (p. 10) nevertheless says correlations ''have been demonstrated'',
     while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.'
   status: proven
+  derived_from: [pub-forecasting-banchenko-technology.regression-tables-values]
+  independent_sources: 1
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10

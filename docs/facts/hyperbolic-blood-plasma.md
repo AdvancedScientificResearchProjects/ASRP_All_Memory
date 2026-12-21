@@ -348,6 +348,30 @@ Since the README rewrite of 2026-11-19 the study front page says there is no clo
 - **Say (EN):** The plasma study itself says clotting was never measured and that it only generates hypotheses.
 - **Говорить (RU):** Исследование плазмы само пишет, что свёртываемость не измерялась и что оно только порождает гипотезы.
 
+<a id="hyperbolic-blood-plasma.reanalysis-selection"></a>
+
+### `hyperbolic-blood-plasma.reanalysis-selection`
+
+For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/diagnostics.tsv#L2)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
+- **Say (EN):** For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
+- **Говорить (RU):** Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен.
+
+<a id="hyperbolic-blood-plasma.reanalysis-tail"></a>
+
+### `hyperbolic-blood-plasma.reanalysis-tail`
+
+The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** no · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L8)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
+- **Say (EN):** The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
+- **Говорить (RU):** Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
+
 <a id="hyperbolic-blood-plasma.s-blp-1"></a>
 
 ### `hyperbolic-blood-plasma.s-blp-1`
