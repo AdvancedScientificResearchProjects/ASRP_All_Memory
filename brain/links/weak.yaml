@@ -1319,6 +1319,7 @@
   - sources/research-hub/metadata.yaml:176
   found_by: script:weave
   found_at: '2026-11-20'
+  note: 'sources/research-hub/CLAUDE.md:20 is past end of file at 353b63e; supporting line not found'
 - from: ai-agents
   to: communication-protocols
   kind: co-mention
