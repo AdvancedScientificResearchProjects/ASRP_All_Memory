@@ -7,7 +7,7 @@
 
 # Patent specialist brief
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+These records are marked external ok or caveat. Keep the caveats when quoting them.
 
 Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).
 
