@@ -18,7 +18,7 @@ visibility: public
 ## Что заявляет ASRP
 - ASRP сообщает об одной сессии ECP (протоколе сессий восприятия в исследовании UAP ASRP) с 3 перципиентами и одним объектом: 7 точных совпадений, 2 частичных и 1 промах из 10 параметров; результат описан как только описательный, отчёт не считает совпадения независимым схождением [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 - В том же отчёте ASRP указано, что ослепление было нарушено у 2 из 3 перципиентов, что первый перципиент видел объект раньше и что базовой линии случайности не было [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
-- Собственный эксперимент ASRP по UAP состоит из одной групповой сессии, одного контрольного теста классификатора изображений и не включает лабораторных измерений [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
+- В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
 - Повторная сессия с индивидуальным ослеплением, базовая линия случайности и регистрация в Open Science Framework отмечены как невыполненные [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 
 ## Что сообщают опубликованные исследования
