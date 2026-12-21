@@ -83,14 +83,18 @@ facts:
     team composition not published (the README''s own status lines).'
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:41
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:44
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: QTDSA is at concept stage; planned repo structure and team composition are not published.
   say_ru: Собственные статус-строки README
   ledger: S-QTD-4
   supersedes: null
   origin: closed ASRP materials
+  note: "pointer fixed 2026-12-21 (round 3 verify): source unchanged; also (none) -> README_2026-11-19_pre-showcase.md:41, :44"
   verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-1
   claim: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?); resolution

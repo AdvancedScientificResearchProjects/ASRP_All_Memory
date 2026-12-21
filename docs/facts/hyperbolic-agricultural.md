@@ -423,7 +423,7 @@ Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issu
 
 The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil, Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has been run.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L41
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L17
 - **Say (EN):** The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
 - **Говорить (RU):** В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.

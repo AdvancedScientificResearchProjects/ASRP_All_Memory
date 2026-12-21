@@ -41,9 +41,9 @@ facts:
   claim: 'Public claim (Moskovskaya Pravda interview, 2022-12-21, ASRP founder): LED and mercury lamps "cause serious damage
     in terms of melatonin synthesis"; red or incandescent lamps recommended. Not supported by clinical evidence.'
   status: open
-  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
+  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   as_of: '2022-12-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND in ASRP
     evidence; ASRP ran no light study. Do not repeat.
@@ -51,6 +51,7 @@ facts:
     ASRP; исследований света ASRP не проводила.
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:21 -> article.en.md:25-26"
   basis: press
   support: NOT FOUND
   area: medical
@@ -103,11 +104,12 @@ facts:
     people overcome fears and problems identified in their dreams"; dream analysis "facilitates the healing process". Not
     supported by clinical evidence.'
   status: open
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   also:
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
   - https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej
   as_of: '2023-06-16'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no therapeutic
     test of the model exists. Page still live 2026-11-21.'
@@ -115,6 +117,7 @@ facts:
     проверки модели нет.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49"
   basis: press
   support: NOT FOUND
   area: medical
@@ -189,9 +192,9 @@ facts:
   claim: 'Public claim (Moskovskaya Pravda, 2022-12-21, ASRP founder): the team reported at SPCN 2022 that monitoring body
     rhythms "allows ... to predict the appearance of many diseases and even prevent them". Not supported by clinical evidence.'
   status: open
-  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:31
+  source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   as_of: '2022-12-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: neither
     the conference report nor any disease-prediction data is in memory.'
@@ -199,6 +202,7 @@ facts:
     ни данных о прогнозе болезней в памяти нет.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35"
   basis: press
   support: NOT FOUND
   area: medical
@@ -337,17 +341,18 @@ facts:
   claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ...
     We managed to combine dream elements in a group of seven people."'
   status: stated
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:109
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   as_of: '2024-06-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
   say_en: 'Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control
     group and its own alternative explanation.'
   say_ru: 'Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:109 -> article.en.md:113"
   basis: press vs ASRP paper (full text)
   support: stated only
   area: science
@@ -421,14 +426,17 @@ facts:
     largest chocolate manufacturers and cocoa importers rose by almost 90%"; the group "managed to obtain confirmation of
     our hypothesis about the influence of cacao on the induction of lucid dreaming".'
   status: open
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:33-65
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:39
+  also:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
   as_of: '2024-06-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'NOT FOUND: no data, no cocoa study in memory. Never repeat.'
   say_ru: 'НЕ НАЙДЕНО: ни данных, ни исследования какао в памяти нет.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:33-65 -> article.en.md:39"
   basis: press
   support: NOT FOUND
   area: money
@@ -671,14 +679,15 @@ facts:
   claim: 'Public claim (AiF Samara, 2024-06-10): "a large conference with our colleagues from University of Padova"; both
     sides are "looking for ways to combine our research".'
   status: open
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   as_of: '2024-06-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'NOT FOUND: stated by one side only; no agreement or joint output in memory.'
   say_ru: 'НЕ НАЙДЕНО: заявлено одной стороной; соглашения нет.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:115 -> article.en.md:119"
   basis: press
   support: NOT FOUND
   area: partners
@@ -879,14 +888,18 @@ facts:
 - id: public-claims.dream-matching-database-2023
   claim: 'Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database".'
   status: open
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:17
+  also:
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:26
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:55
   as_of: '2023-06-16'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
   say_en: 'NOT FOUND: the size of the database is never stated.'
   say_ru: 'НЕ НАЙДЕНО: размер базы не указан.'
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:17"
   basis: press
   support: NOT FOUND
   area: product
