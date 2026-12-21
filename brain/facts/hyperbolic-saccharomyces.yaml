@@ -25,8 +25,8 @@ facts:
   checked: 2026-11-20
   verified_by: provenance-auditor
   external: caveat
-  say_en: The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
-  say_ru: Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
+  say_en: The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
+  say_ru: Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
   supersedes: null
   origin: closed ASRP materials
 - id: hyperbolic-saccharomyces.c20-claim
@@ -53,8 +53,8 @@ facts:
   checked: 2026-11-20
   verified_by: provenance-auditor
   external: ok
-  say_en: The yeast +83% rests on two cycles only.
-  say_ru: +83% по дрожжам основано всего на двух циклах.
+  say_en: The reported +83% is a two-cycle image count contrast sensitive to label matching.
+  say_ru: Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.
   ledger: C20
   supersedes: null
   origin: closed ASRP materials
@@ -721,3 +721,60 @@ facts:
   note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
+- id: hyperbolic-saccharomyces.reanalysis-mix
+  claim: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
+    common class weights. Both use the same observations. The direction depends on composition.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
+    common class weights. Both use the same observations. The direction depends on composition.
+  say_ru: Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300
+    против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: depends_on_choice
+    code: tools/reproductions/yeast/reproduce.py
+    result: mix.tsv:4
+    metric: ABC/19
+- id: hyperbolic-saccharomyces.reanalysis-count
+  claim: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
+    assignments give +82.81%. This is not a rate measurement.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
+    assignments give +82.81%. This is not a rate measurement.
+  say_ru: Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта
+    восстановления меток дают +82,81 %. Скорость не измерялась.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: depends_on_choice
+    code: tools/reproductions/yeast/reproduce.py
+    result: results.tsv:19
+    metric: W.pct/17
+- id: hyperbolic-saccharomyces.reanalysis-correlation
+  claim: The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all
+    398 rows, so their agreement is not independent confirmation.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all
+    398 rows, so their agreement is not independent confirmation.
+  say_ru: Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений.
+    Совпадение не даёт независимого подтверждения.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: reproduces
+    code: tools/reproductions/yeast/reproduce.py
+    result: dependence.tsv:3
+    metric: WO/all

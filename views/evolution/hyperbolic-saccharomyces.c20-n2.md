@@ -9,7 +9,7 @@
 
 [Evidence history](../evolution.md)
 
-The yeast +83% rests on two cycles only.
+The reported +83% is a two-cycle image count contrast sensitive to label matching.
 
 Recorded through 2026-12-21 · E1 · supports · ok · normal
 

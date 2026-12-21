@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field yeast study**
 
-> Neuron `hyperbolic-saccharomyces` · kind `project` · 45 public facts (21 documented, 19 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-saccharomyces.yaml`](../../brain/facts/hyperbolic-saccharomyces.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-saccharomyces` · kind `project` · 48 public facts (21 documented, 22 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-saccharomyces.yaml`](../../brain/facts/hyperbolic-saccharomyces.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -20,6 +20,14 @@ visibility: public
 
 ## What it is
 The yeast study exposes Saccharomyces cerevisiae to ASRP hyperbolic-field channels and compares cell density in microscope photographs. On the one analysed batch, the result is a preliminary CH17 +83 % cell-count effect in cycles 2-3 [f:hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction). The +83 % rests on two cycles only [f:hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2), one of three cycles contradicts it [f:hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip), and the report says it is not yet a reproducible effect [f:hyperbolic-saccharomyces.s-sac-4](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4).
+
+## Recalculation of published numbers
+
+Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+
+- **Depends on the analysis.** The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition. [f:hyperbolic-saccharomyces.reanalysis-mix](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **Depends on the analysis.** The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement. [f:hyperbolic-saccharomyces.reanalysis-count](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **Yes.** The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation. [f:hyperbolic-saccharomyces.reanalysis-correlation](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [code](../../tools/reproductions/yeast/reproduce.py)
 
 ## Study card
 | Field | Value |

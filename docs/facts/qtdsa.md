@@ -194,6 +194,18 @@ Planned files (metadata.yaml, three docs/) are not created and no creation date 
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Планируемые файлы (`metadata.yaml`, три `docs/`) не созданы, дата создания не указана; «Last Updated» июль 2026. OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
 
+<a id="qtdsa.reanalysis-readout"></a>
+
+### `qtdsa.reanalysis-readout`
+
+The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** insufficient data · [code](../../tools/reproductions/qtdsa/reproduce.py) · [result](../../tools/reproductions/qtdsa/results.tsv#L20)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
+- **Say (EN):** The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.
+- **Говорить (RU):** В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно.
+
 <a id="qtdsa.s-qtd-1"></a>
 
 ### `qtdsa.s-qtd-1`
