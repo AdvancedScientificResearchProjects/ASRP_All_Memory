@@ -2,19 +2,21 @@ entity: pub-gms-gfs-whitepaper
 visibility: public
 facts:
 - id: pub-gms-gfs-whitepaper.doi
-  claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/osf.io/yq5wt; ResearchGate 388438082.
+  claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF preprint 10.31219/osf.io/yq5wt; ResearchGate 388438082.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   derived_from: [doi:10.33140/jibf.03.01.03]
   independent_sources: 0
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
+  - https://api.crossref.org/works/10.31219/osf.io/yq5wt
+  - https://api.osf.io/v2/preprints/yq5wt/
   - sources/research-hub/metadata.yaml:506
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: caveat
-  say_en: Journal DOI 10.33140/JIBF.03.01.03.
-  say_ru: DOI журнала 10.33140/JIBF.03.01.03.
+  say_en: GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt.
+  say_ru: DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
@@ -22,20 +24,19 @@ facts:
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  claim: 'Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project
-    DOI, not a Crossref article.'
+  claim: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect. OSF identifies P9KHU as a registration.
   status: refuted
-  source: closed ASRP materials
+  source: https://api.osf.io/v2/guids/p9khu/
   also:
-  - closed ASRP materials
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
+  - https://api.datacite.org/dois/10.17605/osf.io/p9khu
+  - https://api.crossref.org/works/10.33140/JIBF.03.01.03
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: The article DOI is 10.33140/JIBF.03.01.03.
-  say_ru: DOI статьи — 10.33140/JIBF.03.01.03.
-  supersedes: null
+  say_en: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+  say_ru: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+  supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
   origin: closed ASRP materials
-  verified_by: provenance-auditor
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated

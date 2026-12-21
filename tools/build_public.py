@@ -497,6 +497,25 @@ def picture(frm: str, name: str, lang: str, alt: str, D: dict, extra: str = "") 
             f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D) + extra)}\n\n</details>')
 
 
+def osf_version(fact, lang):
+    """Link only OSF objects with an explicit API locator and a matching DOI in the fact."""
+    if not fact or fact.get("status") not in ("proven", "stated") or fact.get("external") not in ("ok", "caveat"):
+        return ""
+    for url in fact.get("also") or []:
+        obj = re.fullmatch(r"https://api\.osf\.io/v2/(preprints|registrations)/([a-z0-9]{5})/", url)
+        if not obj:
+            continue
+        kind, guid = obj.groups()
+        doi = re.search(r"\b10\.\d{4,5}/osf\.io/" + guid + r"\b", fact["claim"], re.I)
+        if doi:
+            if kind == "preprints":
+                label = "OSF preprint" if lang == "en" else "Препринт OSF"
+            else:
+                label = "OSF registration" if lang == "en" else "Регистрация OSF"
+            return f"<br>{label} · [{doi[0]}](https://doi.org/{doi[0]})"
+    return ""
+
+
 def doi_t(doi: str) -> str:
     """DOI as link text that may wrap on a phone (after the prefix and after dots of a long suffix)."""
     return doi.replace("/", "/<wbr>", 1)
@@ -965,6 +984,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
             meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
+            meta += osf_version(p['dfact'], lang)
             out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
