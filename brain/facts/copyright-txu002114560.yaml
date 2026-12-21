@@ -4,6 +4,7 @@ facts:
 - id: copyright-txu002114560.registration
   claim: US Copyright Office public record TXu002114560 registers 'Global Foresight System.', dated 2018-08-27.
   status: stated
+  provenance: {"author": "unknown", "publisher": "publicrecords.copyright.gov", "archive": "unknown"}
   source: https://publicrecords.copyright.gov/detailed-record/30414706
   as_of: '2026-12-20'
   checked: '2026-12-20'

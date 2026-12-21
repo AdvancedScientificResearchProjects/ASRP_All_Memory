@@ -7,6 +7,11 @@ import sys
 
 import yaml
 
+if __package__:
+    from .verify_freshness import verified_at
+else:
+    from verify_freshness import verified_at
+
 ROOT = Path(__file__).resolve().parents[1]
 SCHOOL = "arcanum12th-education."
 TOTAL = SCHOOL + "courses-catalog-15-courses-2026-12-21"
@@ -58,7 +63,8 @@ def check(facts, rules):
     for key, f in facts.items():
         # Partial dates constrain the earliest possible day, not the end of the period.
         observed = str(f["as_of"])
-        if day(observed + {4: "-01-01", 7: "-01"}.get(len(observed), "")) > day(f["checked"]):
+        verified = verified_at(f)
+        if verified and day(observed + {4: "-01-01", 7: "-01"}.get(len(observed), "")) > verified:
             errors.append(key + ": as_of after checked")
         # A grant can be compared only within the same application record.
         for start, end in (("filed", "granted"), ("founded", "event"),

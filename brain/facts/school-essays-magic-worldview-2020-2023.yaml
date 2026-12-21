@@ -9,6 +9,7 @@ facts:
     and "You have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates run 2020-09-18
     to 2023-06-30.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
   also:
   - sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/metadata.yaml:8
@@ -30,6 +31,7 @@ facts:
     Castaneda''s four enemies (fear, clarity, strength, old age), and say magic lacks people able to build "magical machines",
     artifacts and devices - "how will you study bacteria without a microscope".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:130
   also:
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:26
@@ -52,6 +54,7 @@ facts:
     consultant, and repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological
     communication systems into a single network... this is the dream space", "used for training psychokinetic skills".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
   also:
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15
@@ -93,6 +96,7 @@ facts:
     "of a specific material" as an "access terminal" to it. It includes personal stories (a teacher with shamanic roots, an
     owl the author raised, an earthquake in childhood).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:109
   also:
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:13
@@ -125,6 +129,7 @@ facts:
     of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in the
     hands of others, whose aim, it says, is to suppress and control people; it also presents I.V. Smirnov''s "psychoecology".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:19
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:71
@@ -155,6 +160,7 @@ facts:
     brain structure; a higher-caste person is said to "lose energy" when communicating with a lower one. A paid "Know your
     caste" service is described, done extrasensorily or with a tarot spread.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67
   also:
   - sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:11
@@ -214,6 +220,7 @@ facts:
     Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side of
     the world once the assembly point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58

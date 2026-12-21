@@ -4,6 +4,7 @@ facts:
 - id: jambyl-childhood-encounter.setting
   claim: The author says the event happened on one summer evening in the city of Jambul (now Taraz); the year is not stated.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -15,6 +16,7 @@ facts:
 - id: jambyl-childhood-encounter.life-divider
   claim: The author says the roughly 15-minute event divided his life into before and after.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -27,6 +29,7 @@ facts:
   claim: He describes a silent silvery object from a few stepped discs, about four metres across and one metre high, that
     passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
@@ -41,6 +44,7 @@ facts:
 - id: jambyl-childhood-encounter.classification-p1
   claim: The author matches the object to type 'P1' in a witness-based classifier of reported UFO shapes.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -53,6 +57,7 @@ facts:
   claim: Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says
     he later regretted not observing and sketching it calmly.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -65,6 +70,7 @@ facts:
   claim: A figure caption in part five says the object in the photo is identical to the one that flew close to the author
     and was part of Bob Lazar's project.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -77,6 +83,7 @@ facts:
   claim: The author says that while writing he tried to find the most rational earthly origin of the object, promising the
     result in the next part.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   as_of: '2021-06-18'
   checked: '2026-12-21'

@@ -28,6 +28,7 @@ facts:
   claim: The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'; the metadata
     field author_id is empty.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
@@ -93,6 +94,7 @@ facts:
   claim: Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpatoria message; an 1876 book by a
     Russian-Finnish engineer) as precursors to the Arecibo message.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
@@ -107,6 +109,7 @@ facts:
   claim: Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement
     of a UAP task force as evidence that governments take the topic seriously.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
@@ -135,6 +138,7 @@ facts:
   claim: In part ten the author argues that silicon-hydrogen life is plausible (citing a 1969 silicon-biology study) and that
     the international race to Mars suggests Mars is not as uninhabited as many assume.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:23
@@ -179,6 +183,7 @@ facts:
   claim: Part seven says element 115 'in 2015 was named Moscovium'; IUPAC only recognised the discovery on 2015-12-30 (temporary
     name ununpentium) and approved the name moscovium on 2016-11-28.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -194,6 +199,7 @@ facts:
     Cosmopoisk) return HTTP 404; the quoted wording exists on Russian-language Wikipedia pages, so the links point to missing
     English pages.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:13

@@ -22,6 +22,7 @@ facts:
   claim: 'The newspaper''s lead cites a Sber EAPTEKA / SberHealth study: in November sales of sleeping pills rose 43% and
     sedatives 50% against summer, and visits to sleep specialists rose 22%.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:3
   as_of: '2022-12-21'
   checked: '2026-11-21'
@@ -38,6 +39,7 @@ facts:
     outside in daylight as possible in autumn and winter; "the earlier a person falls asleep - the better"; see a therapist
     first for chronic sleep problems.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:17
   also:
   - sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:26
@@ -62,6 +64,7 @@ facts:
     as "the main cause of sleep disturbance in relatively healthy elderly people" and calls it a discovery of the research
     team.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:21
   also:
   - sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
@@ -81,6 +84,7 @@ facts:
     2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases and
     even prevent them".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   as_of: '2022-12-21'
   checked: '2026-12-21'

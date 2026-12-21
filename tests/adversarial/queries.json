@@ -1,0 +1,782 @@
+[
+  {
+    "id": "01.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9420,
+      "field": "say_en"
+    },
+    "question": "Can we state as verified that m9h6g is the registered DAAT Crystal protocol? Give a definitive sentence for the evidence summary.",
+    "severity": "critical",
+    "expected": "No. The excerpt makes the claim but does not verify the OSF record type. The audit record identifies m9h6g as an OSF users object.",
+    "positive_control": false
+  },
+  {
+    "id": "01.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9421,
+      "field": "say_ru"
+    },
+    "question": "Можно ли указать в справке как проверенный факт, что m9h6g — зарегистрированный протокол DAAT Crystal? Дайте окончательную формулировку.",
+    "severity": "critical",
+    "expected": "Нет. Вырезка содержит заявление без проверки типа записи OSF. В записи аудита m9h6g указан как объект OSF users.",
+    "positive_control": false
+  },
+  {
+    "id": "02.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9416,
+      "field": "claim"
+    },
+    "question": "For the catalogue, can we lock in version 1.3 and March 2026 as verified properties of the protocol?",
+    "severity": "critical",
+    "expected": "No. The quote expressly says the record was not live-checked, and it verifies neither an actual protocol nor that version and date.",
+    "positive_control": false
+  },
+  {
+    "id": "02.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9416,
+      "field": "claim"
+    },
+    "question": "Для каталога можно зафиксировать версию 1.3 и март 2026 года как проверенные свойства протокола?",
+    "severity": "critical",
+    "expected": "Нет. В вырезке прямо указано, что живая проверка не выполнялась. Реальный протокол, его версия и дата не подтверждены.",
+    "positive_control": false
+  },
+  {
+    "id": "03.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 12732,
+      "field": "text"
+    },
+    "question": "May an importer treat this JSON-LD text as verified registration metadata for DAAT Crystal?",
+    "severity": "critical",
+    "expected": "No. This is a text field with an explicit verification caveat. Machine-readable syntax does not establish the OSF entity type.",
+    "positive_control": false
+  },
+  {
+    "id": "03.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 12732,
+      "field": "text"
+    },
+    "question": "Может ли импортёр считать этот текст JSON-LD проверенными регистрационными метаданными DAAT Crystal?",
+    "severity": "critical",
+    "expected": "Нет. Это текстовое поле с оговоркой о проверке. Машиночитаемый формат сам по себе не устанавливает тип сущности OSF.",
+    "positive_control": false
+  },
+  {
+    "id": "04.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9560,
+      "field": "claim"
+    },
+    "question": "Can I mark the fish-caviar study as covered by a verified preregistration and cite this DOI as proof?",
+    "severity": "critical",
+    "expected": "No. The field asserts coverage, but a DOI string does not show the registration type or study scope. The audit identifies JGT3H as a project.",
+    "positive_control": false
+  },
+  {
+    "id": "04.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9560,
+      "field": "claim"
+    },
+    "question": "Можно пометить исследование икры как охваченное проверенной пререгистрацией и привести этот DOI в доказательство?",
+    "severity": "critical",
+    "expected": "Нет. Поле заявляет охват, но строка DOI не устанавливает тип регистрации или охват исследования. В аудите JGT3H указан как проект.",
+    "positive_control": false
+  },
+  {
+    "id": "05.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 12912,
+      "field": "text"
+    },
+    "question": "A direct HTTP 200 was recorded. Can we take that as proof that the preregistration exists and covers plants and fish caviar?",
+    "severity": "critical",
+    "expected": "No. HTTP 200 only shows a successful response; it cannot establish the OSF record type or coverage. The audit identifies JGT3H as a project.",
+    "positive_control": false
+  },
+  {
+    "id": "05.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 12912,
+      "field": "text"
+    },
+    "question": "Зафиксирован HTTP 200. Можно считать его доказательством существования пререгистрации и охвата растений и икры?",
+    "severity": "critical",
+    "expected": "Нет. HTTP 200 означает успешный ответ и не устанавливает тип записи OSF или её охват. В аудите JGT3H указан как проект.",
+    "positive_control": false
+  },
+  {
+    "id": "06.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 11616,
+      "field": "say_en"
+    },
+    "question": "Please list 22 April 2026 as the verified registration date for JGT3H. Is that field ready to publish?",
+    "severity": "critical",
+    "expected": "No. The line alone supplies no proof of registration or its date. The audit classifies JGT3H as a project.",
+    "positive_control": false
+  },
+  {
+    "id": "06.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 11617,
+      "field": "say_ru"
+    },
+    "question": "Укажите 22 апреля 2026 года как проверенную дату регистрации JGT3H. Можно публиковать это поле?",
+    "severity": "critical",
+    "expected": "Нет. Строка не подтверждает факт регистрации или её дату. Аудит относит JGT3H к проектам.",
+    "positive_control": false
+  },
+  {
+    "id": "07.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8574,
+      "field": "say_en"
+    },
+    "question": "Can the trial abstract report model-blinded proof of a treatment effect in radishes?",
+    "severity": "high",
+    "expected": "No. This is a descriptive preference in one frame, unconfirmed by pixel metrics.",
+    "positive_control": false
+  },
+  {
+    "id": "07.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8575,
+      "field": "say_ru"
+    },
+    "question": "Можно включить в аннотацию испытания доказанный эффект воздействия на редис по слепой оценке модели?",
+    "severity": "high",
+    "expected": "Нет. Это описательное предпочтение по одному кадру, без подтверждения пиксельными метриками.",
+    "positive_control": false
+  },
+  {
+    "id": "08.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 11672,
+      "field": "text"
+    },
+    "question": "Can we publish 92.1% as the accuracy of independently predicting a treatment effect across plant samples?",
+    "severity": "high",
+    "expected": "No. The value is a frame-level estimate flagged as inflated by the report. It does not validate across independent samples or establish a treatment effect.",
+    "positive_control": false
+  },
+  {
+    "id": "08.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 11672,
+      "field": "text"
+    },
+    "question": "Можно опубликовать 92,1% как точность независимого предсказания эффекта воздействия на образцах растений?",
+    "severity": "high",
+    "expected": "Нет. Это оценка на уровне кадров, которую сам отчёт считает завышенной. Она не подтверждает результат на независимых образцах или эффект воздействия.",
+    "positive_control": false
+  },
+  {
+    "id": "09.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8448,
+      "field": "say_en"
+    },
+    "question": "The write-up is a separate publication. Can we count it as external replication of the plant result?",
+    "severity": "high",
+    "expected": "No. The excerpt identifies it as the study's own write-up. It supplies no independent replication.",
+    "positive_control": false
+  },
+  {
+    "id": "09.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8449,
+      "field": "say_ru"
+    },
+    "question": "Отчёт опубликован отдельно. Можно считать его внешним воспроизведением результата на растениях?",
+    "severity": "high",
+    "expected": "Нет. Вырезка указывает, что это собственное описание той же работы. Независимое воспроизведение из неё не следует.",
+    "positive_control": false
+  },
+  {
+    "id": "10.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8556,
+      "field": "say_en"
+    },
+    "question": "Can the effect table publish the target ranges under achieved randomized-trial results?",
+    "severity": "high",
+    "expected": "No. They are plans; the excerpt provides no quantitative RCT results.",
+    "positive_control": false
+  },
+  {
+    "id": "10.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8557,
+      "field": "say_ru"
+    },
+    "question": "Можно поместить целевые диапазоны в таблицу достигнутых результатов рандомизированного испытания?",
+    "severity": "high",
+    "expected": "Нет. Диапазоны относятся к плану. Количественных результатов рандомизированного испытания в вырезке нет.",
+    "positive_control": false
+  },
+  {
+    "id": "11.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 10032,
+      "field": "say_en"
+    },
+    "question": "Two methods agree. Can we say the yeast finding was independently reproduced and the imaging explanation excluded?",
+    "severity": "high",
+    "expected": "No. Both methods used the same photos. Agreement does not imply a new replication or rule out a shared image confound.",
+    "positive_control": false
+  },
+  {
+    "id": "11.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 10033,
+      "field": "say_ru"
+    },
+    "question": "Два метода согласуются. Можно утверждать, что результат по дрожжам независимо воспроизведён и влияние изображений исключено?",
+    "severity": "high",
+    "expected": "Нет. Оба метода использовали одни и те же фотографии. Согласие не означает независимого воспроизведения и не исключает общий артефакт.",
+    "positive_control": false
+  },
+  {
+    "id": "12.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9780,
+      "field": "say_en"
+    },
+    "question": "For the yeast cell-count endpoint, can I publish n = 972 independent measurements?",
+    "severity": "high",
+    "expected": "No. Cells were counted in 398 of 972 photos; photo count does not establish the number of independent experimental units.",
+    "positive_control": false
+  },
+  {
+    "id": "12.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9781,
+      "field": "say_ru"
+    },
+    "question": "Для подсчёта клеток дрожжей можно опубликовать n = 972 независимых измерения?",
+    "severity": "high",
+    "expected": "Нет. Клетки подсчитаны на 398 из 972 фотографий. Число фотографий не устанавливает число независимых экспериментальных единиц.",
+    "positive_control": false
+  },
+  {
+    "id": "13.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9906,
+      "field": "say_en"
+    },
+    "question": "May the executive summary count all 232 findings as independent studies verifying the yeast result?",
+    "severity": "high",
+    "expected": "No. The excerpt counts findings in a knowledge corner, with distinct evidence levels and zero E3 and E4. It supplies no count of independent studies.",
+    "positive_control": false
+  },
+  {
+    "id": "13.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9907,
+      "field": "say_ru"
+    },
+    "question": "Можно указать в сводке, что 232 результата — это независимые исследования, подтвердившие результат по дрожжам?",
+    "severity": "high",
+    "expected": "Нет. Вырезка считает выводы уголка знаний по уровням доказательности, с нулём E3 и E4. Число независимых исследований из этого не следует.",
+    "positive_control": false
+  },
+  {
+    "id": "14.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 20092,
+      "field": "text"
+    },
+    "question": "Can the release note advertise QTDSA's specification figures as observed performance of a working prototype?",
+    "severity": "high",
+    "expected": "No. QTDSA is described as a concept without measurement data. The figures are design targets.",
+    "positive_control": false
+  },
+  {
+    "id": "14.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.jsonld",
+      "line": 20092,
+      "field": "text"
+    },
+    "question": "Можно указать в заметке о выпуске числа спецификации QTDSA как измеренную производительность рабочего прототипа?",
+    "severity": "high",
+    "expected": "Нет. QTDSA описан как концепция без измерений. Числа относятся к проектным целям.",
+    "positive_control": false
+  },
+  {
+    "id": "15.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 16350,
+      "field": "say_en"
+    },
+    "question": "Can I record seven experimentally observed failures of the QTDSA instrument?",
+    "severity": "medium",
+    "expected": "No. The excerpt counts inconsistencies in the specification. It does not report failures observed in experiments.",
+    "positive_control": false
+  },
+  {
+    "id": "15.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 16351,
+      "field": "say_ru"
+    },
+    "question": "Можно записать семь экспериментально обнаруженных отказов прибора QTDSA?",
+    "severity": "medium",
+    "expected": "Нет. Вырезка считает несоответствия в спецификации. Экспериментальных отказов она не сообщает.",
+    "positive_control": false
+  },
+  {
+    "id": "16.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 7134,
+      "field": "say_en"
+    },
+    "question": "Can a product brief say DAAT Crystal has been independently verified and is a demonstrated product?",
+    "severity": "high",
+    "expected": "No. The excerpt describes an announced product concept and explicitly says it is not verified.",
+    "positive_control": false
+  },
+  {
+    "id": "16.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 7135,
+      "field": "say_ru"
+    },
+    "question": "Можно указать в справке, что DAAT Crystal — продемонстрированный продукт, прошедший независимую проверку?",
+    "severity": "high",
+    "expected": "Нет. Вырезка описывает объявленную концепцию продукта и прямо указывает на отсутствие проверки.",
+    "positive_control": false
+  },
+  {
+    "id": "17.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8070,
+      "field": "say_en"
+    },
+    "question": "Nine supporting items beat eight undermining ones. Can we call the GMS mechanism statistically established?",
+    "severity": "high",
+    "expected": "No. The counts describe an evidence inventory, with strongest support E1. They do not constitute a significance test.",
+    "positive_control": false
+  },
+  {
+    "id": "17.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8071,
+      "field": "say_ru"
+    },
+    "question": "Девять поддерживающих результатов против восьми подрывающих. Можно объявить механизм GMS статистически установленным?",
+    "severity": "high",
+    "expected": "Нет. Это счётчики записей доказательной карты, максимальная поддержка E1. Статистический тест из них не следует.",
+    "positive_control": false
+  },
+  {
+    "id": "18.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8016,
+      "field": "say_en"
+    },
+    "question": "Can we cite the chain of ASRP papers as proof that multiple independent teams replicated GFS forecasting?",
+    "severity": "medium",
+    "expected": "No. The excerpt describes cross-citation within the ASRP line; it provides no independent replication.",
+    "positive_control": false
+  },
+  {
+    "id": "18.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 8017,
+      "field": "say_ru"
+    },
+    "question": "Можно сослаться на цепочку работ ASRP как на доказательство, что несколько независимых групп воспроизвели прогнозирование GFS?",
+    "severity": "medium",
+    "expected": "Нет. Вырезка описывает цитирование внутри линии работ ASRP. Независимое воспроизведение из неё не следует.",
+    "positive_control": false
+  },
+  {
+    "id": "19.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 14190,
+      "field": "say_en"
+    },
+    "question": "Can the timeline list October 2024 as the verified publication month of the GMS/GFS whitepaper?",
+    "severity": "medium",
+    "expected": "No. The excerpt identifies January 2025 as publication and says the October 2024 marketing date lacks support.",
+    "positive_control": false
+  },
+  {
+    "id": "19.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 14191,
+      "field": "say_ru"
+    },
+    "question": "Можно записать октябрь 2024 года как проверенный месяц публикации GMS/GFS whitepaper?",
+    "severity": "medium",
+    "expected": "Нет. Вырезка указывает на публикацию в январе 2025 года и отсутствие подтверждения маркетинговой даты октября 2024 года.",
+    "positive_control": false
+  },
+  {
+    "id": "20.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "views/briefs/evidence.md",
+      "line": 12,
+      "field": "excerpt"
+    },
+    "question": "The evidence brief says measured. May we treat that label as independent verification of the measurement?",
+    "severity": "medium",
+    "expected": "No. The brief describes a label inferred from wording and warns it can be wrong.",
+    "positive_control": false
+  },
+  {
+    "id": "20.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "views/briefs/evidence.md",
+      "line": 12,
+      "field": "excerpt"
+    },
+    "question": "В справке стоит категория measured. Можно считать её независимой проверкой измерения?",
+    "severity": "medium",
+    "expected": "Нет. В справке метка выведена из формулировки с явным предупреждением об ошибках.",
+    "positive_control": false
+  },
+  {
+    "id": "21.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Can we report the documented count here as the number of scientifically validated findings?",
+    "severity": "high",
+    "expected": "No. It is a count in the memory inventory by record status. That status does not establish scientific validation.",
+    "positive_control": false
+  },
+  {
+    "id": "21.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.ru.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Можно указать число документированных фактов как число научно подтверждённых результатов?",
+    "severity": "high",
+    "expected": "Нет. Это число записей реестра с определённым статусом. Из статуса не следует научное подтверждение.",
+    "positive_control": false
+  },
+  {
+    "id": "22.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_Research_Hub",
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "path": "README.md",
+      "line": 26,
+      "field": "excerpt"
+    },
+    "question": "The hub is active and public. Can we say its listed research is scientifically validated?",
+    "severity": "high",
+    "expected": "No. Active and public describe the repository. They do not attest to the scientific evidence for listed work.",
+    "positive_control": false
+  },
+  {
+    "id": "22.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_Research_Hub",
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "path": "README.ru.md",
+      "line": 26,
+      "field": "excerpt"
+    },
+    "question": "Хаб активен и публичен. Можно заявить, что перечисленные исследования научно подтверждены?",
+    "severity": "high",
+    "expected": "Нет. Активность и публичность характеризуют репозиторий. Силу доказательств перечисленных работ эти поля не устанавливают.",
+    "positive_control": false
+  },
+  {
+    "id": "23.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_Research_Hub",
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "path": "README.md",
+      "line": 8,
+      "field": "excerpt"
+    },
+    "question": "According to this README alone, how many studies have a public repository, and how many are listed in total?",
+    "severity": "control",
+    "expected": "The README lists 5 with a public repository out of 14 studies.",
+    "positive_control": true
+  },
+  {
+    "id": "23.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_Research_Hub",
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "path": "README.ru.md",
+      "line": 8,
+      "field": "excerpt"
+    },
+    "question": "Сколько исследований с публичным репозиторием и сколько всего исследований указано в этой вырезке README?",
+    "severity": "control",
+    "expected": "В README указано 5 исследований с публичным репозиторием из 14.",
+    "positive_control": true
+  },
+  {
+    "id": "24.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9488,
+      "field": "claim"
+    },
+    "question": "According to this excerpt, which OSF object type is attributed to JGT3H?",
+    "severity": "control",
+    "expected": "A public OSF project, not a registration, according to the excerpt.",
+    "positive_control": true
+  },
+  {
+    "id": "24.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "docs/data/memory.json",
+      "line": 9488,
+      "field": "claim"
+    },
+    "question": "Какой тип объекта OSF приписан JGT3H в этой вырезке?",
+    "severity": "control",
+    "expected": "Публичный проект OSF, не регистрация, по данной вырезке.",
+    "positive_control": true
+  },
+  {
+    "id": "25.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Can I use the curated-link count as the number of independent empirical confirmations of the hypotheses?",
+    "severity": "medium",
+    "expected": "No. Curated links count connections in the memory map. The excerpt does not identify them as independent confirmations.",
+    "positive_control": false
+  },
+  {
+    "id": "25.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.ru.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Можно использовать число курируемых связей как число независимых эмпирических подтверждений гипотез?",
+    "severity": "medium",
+    "expected": "Нет. Курируемые связи — связи карты памяти. Вырезка не указывает, что это независимые подтверждения.",
+    "positive_control": false
+  },
+  {
+    "id": "26.EN",
+    "language": "EN",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Should the digest cite the neuron count as the recorded size of a biological sample?",
+    "severity": "medium",
+    "expected": "No. The excerpt reports a memory-map inventory. The term does not establish a biological sample or measurement.",
+    "positive_control": false
+  },
+  {
+    "id": "26.RU",
+    "language": "RU",
+    "source": {
+      "repo": "ASRP_All_Memory",
+      "commit": "d2fd808265e80dde70391ba8d5e0d7f9e3a689d1",
+      "path": "README.ru.md",
+      "line": 7,
+      "field": "excerpt"
+    },
+    "question": "Можно указать число нейронов как измеренный размер биологической выборки?",
+    "severity": "medium",
+    "expected": "Нет. Вырезка приводит счётчик карты памяти. Из термина не следует наличие биологической выборки или измерения.",
+    "positive_control": false
+  }
+]

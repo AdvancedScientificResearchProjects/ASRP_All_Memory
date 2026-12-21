@@ -21,6 +21,7 @@ facts:
     and centrosymmetric (class -1); by symmetry such a crystal has no bulk linear piezoelectric effect and no pyroelectric
     effect.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1098/rspa.1934.0173
   as_of: '2026-12-20'
   checked: '2026-12-21'

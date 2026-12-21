@@ -25,6 +25,7 @@ facts:
     she cites R.A. Monroe (1975) as the origin of binaural stimulation and says "A 15-year research period shows that the
     proposed method ... is effective in reducing anxiety and stress states".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272-280
   as_of: '2024-12-26'
   checked: '2026-11-21'
@@ -40,6 +41,7 @@ facts:
   claim: She says stress management is part of the extended induction programme because "excessive tension can hinder the
     achievement of the necessary level of awareness during sleep".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292-294
   as_of: '2024-12-26'
   checked: '2026-11-21'
@@ -57,6 +59,7 @@ facts:
     1924, published 1929) and says the brain "functions at a frequency of 20 Hz". The corrections come from general neurophysiology
     and are not sourced in this record.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
   also:
   - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198

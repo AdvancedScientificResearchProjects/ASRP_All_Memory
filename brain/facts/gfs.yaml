@@ -22,6 +22,7 @@ facts:
   claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate
     Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   also:
   - closed ASRP materials
@@ -60,6 +61,7 @@ facts:
     and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"
     (2024-10-06) that the memory counts as the first predict-from-dreams statement.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
   as_of: '2024-06-10'
   checked: '2026-11-20'

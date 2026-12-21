@@ -17,6 +17,7 @@ facts:
 - id: school-to-research-participants.user-funnel-claim
   claim: PATHS_TO_MONEY_RESEARCH states that the bot and the courses collect dream and biosensor data that GFS ingests.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:112
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -30,6 +31,7 @@ facts:
   claim: Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026
     cohort).
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603

@@ -88,6 +88,7 @@ facts:
     the Utah array is said to record stably for 1-2 years with channels declining, and the article proposes biohybrid interfaces
     based on autologous neural organoids as a future direction. It reports no ASRP experiment.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
   also:
   - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:3
@@ -110,6 +111,7 @@ facts:
     uses, says "our pilot tests are striking", and also says the concept is hypothetical, "early-stage research requires verification
     in controlled trials", and that it draws on Kozyrev and on a "purely speculative" idea of Chernobrov. No data are given.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
   also:
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:21
@@ -150,6 +152,7 @@ facts:
     started by IBM Research Zurich and does not mention linguists, and its documents link items to parents and children (a
     tree), with no statement that any node can link to any other.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:11
   also:
   - sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:55
@@ -167,6 +170,7 @@ facts:
     'Gemini 2-27B (NVIDIA blog)'; the NVIDIA blog it cites shows 8.2 tokens/s at 90% GPU offload and 39 tokens/s at 100% for
     Gemma 2 27B (2.1 tokens/s is the CPU-only value), with no '8-12' range.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:372
   as_of: '2026-12-12'
   checked: '2026-12-12'

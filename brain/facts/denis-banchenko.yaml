@@ -16,6 +16,7 @@ facts:
   claim: Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO
     and founder. Valeria Ovseannicova is the Founder of ASRP and its CBE (owner ruling 2026-12-21).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: owner:2026-12-21
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -54,6 +55,7 @@ facts:
 - id: denis-banchenko.wrote-way-home-series
   claim: Banchenko is named as the author of the 'How I found my way home' series (June 2021).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
@@ -67,6 +69,7 @@ facts:
 - id: denis-banchenko.byline-lord
   claim: 'In the series the author''s name appears with the title ''Lord'' (as ''Lord Denis Banchenko'' / #LordDenisBanchenko).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
@@ -81,6 +84,7 @@ facts:
 - id: denis-banchenko.childhood-jambyl
   claim: The author says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
@@ -95,6 +99,7 @@ facts:
   claim: The author says he read Soviet popular-science magazines as a child and was fascinated by brochures of the Znanie
     publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
@@ -109,6 +114,7 @@ facts:
 - id: denis-banchenko.wildlife-years
   claim: The author says he later lived for about seven years close to wild nature, keeping his own owl, falcon and hawk.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
   as_of: '2021-06-18'
   checked: '2026-11-20'
@@ -121,6 +127,7 @@ facts:
   claim: The author says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional and Renewable
     Energy Sources'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '1996'
   checked: '2026-12-21'
@@ -136,6 +143,7 @@ facts:
 - id: denis-banchenko.kozyrev-introduction
   claim: The author says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '2021-06-22'
   checked: '2026-12-21'
@@ -150,6 +158,7 @@ facts:
   claim: The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Denis Banchenko') interview with a psychologist
     about higher and extraterrestrial civilizations.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:66
@@ -164,6 +173,7 @@ facts:
   claim: The author says that after the childhood event he 'immersed himself in the topic completely', and that years later
     he studied the Arecibo-reply issue 'as part of a serious scientific study'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5

@@ -21,6 +21,7 @@ facts:
     from his own funds", and that the launch "will be accompanied by the release of" an NFT token; the archive links it to
     the same AiF URL only as a PROBABLE match needing manual check.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13
   also:
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
