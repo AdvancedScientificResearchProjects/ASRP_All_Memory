@@ -64,7 +64,7 @@ Not for outside use (status: stated): press checks the repository's own statemen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): press checks the repository's own statements against outside sources in 16 findings: consistent 8, partly 8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, partly 8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
 
@@ -80,7 +80,7 @@ Not for outside use (status: stated): press checks the repository's own statemen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): press checks the repository's own statements against outside sources in 16 findings: consistent 8, unconfirmed 8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, unconfirmed 8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
 
@@ -96,7 +96,7 @@ Not for outside use (status: stated): press checks the repository's own statemen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): press checks the repository's own statements against outside sources in 16 findings: consistent 8, partly 8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, partly 8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
 - **Replaces:** `asrp-press.k-checks-2026-12-13@2026-12-13`
@@ -113,7 +113,7 @@ Not for outside use (status: stated): Hub claim registry of press: 48 claims; 29
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Hub claim registry of press: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open; memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Реестр утверждений хаба press: утверждений 48; смысловую проверку вторым агентом прошли 29, не прошли 19 (остаются open); в памяти фактами — 17, владельцу — 12 (коммерция, деньги, ИС, юридическое, люди).
 
@@ -129,7 +129,7 @@ Not for outside use (status: stated): Knowledge corner press (standard 1.2, cont
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 22 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 55, выводов 875 (ядро 161, сырьё 714; статус записи proven 411, stated 287, open 177; основа own-text 549, study-text 326), источников 188 (опознано 84, вероятно 31, не опознано 73; до слияния дублей 194), записей прогонов 22.
 
@@ -145,7 +145,7 @@ Not for outside use (status: stated): Knowledge corner press (standard 1.2, cont
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved 88; 190 before merging duplicates), 20 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 28, выводов 822 (ядро 161, сырьё 661; статус записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 76, вероятно 20, не опознано 88; до слияния дублей 190), записей прогонов 20.
 - **Replaces:** `asrp-press.k-corpus@2026-12-09`
@@ -162,7 +162,7 @@ Not for outside use (status: stated): Knowledge corner press (standard 1.2, cont
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/manifest.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 23 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 55, выводов 875 (ядро 161, сырьё 714; статус записи proven 411, stated 287, open 177; основа own-text 549, study-text 326), источников 188 (опознано 84, вероятно 31, не опознано 73; до слияния дублей 194), записей прогонов 23.
 - **Replaces:** `asrp-press.k-corpus-2026-12-12@2026-12-12`
@@ -179,7 +179,7 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 68
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of press by evidence level: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы press по уровню опоры: E0 681, E1 194; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text 68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
 
@@ -195,7 +195,7 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 63
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы press по уровню опоры: E0 630, E1 192; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text 68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
 - **Replaces:** `asrp-press.k-evidence@2026-12-09`
@@ -212,7 +212,7 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 68
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/README.md#L1
 - **Say (EN):** Not for outside use (status: stated): Findings of press by evidence level: E0 684, E1 191; core 161 by level E0 123, E1 38, by basis own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы press по уровню опоры: E0 684, E1 191; ядро 161 по уровню E0 123, E1 38, по основе own-text 93, study-text 68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
 - **Replaces:** `asrp-press.k-evidence-2026-12-12@2026-12-12`
@@ -229,7 +229,7 @@ Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm st
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1245
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1245
 - **Say (EN):** Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm study, is the corpus's most-used source (4 documents) and is cited for different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах, 11 из которых выбыли, с самоотчётом.
 
@@ -245,7 +245,7 @@ Not for outside use (status: stated): ASRP press texts call the AI dream-matchin
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1115
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1115
 - **Say (EN):** Not for outside use (status: stated): ASRP press texts call the AI dream-matching model accurate (2023-2024) but give no figure; its code, data and hold-out check are not published.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пресс-тексты ASRP называют модель ИИ для сопоставления снов точной (2023-2024), но не дают цифр; её код, данные и проверка на отложенной выборке не опубликованы.
 
@@ -261,7 +261,7 @@ Not for outside use (status: stated): On lucid dreams the retellings diverge: th
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1051
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1051
 - **Say (EN):** Not for outside use (status: stated): On lucid dreams the retellings diverge: the 2023 column says dreams synchronised 'including lucid dreams', while the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements can both hold, so this is a divergence of emphasis, not a contradiction.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные», а новость 2024 года — что число осознанных снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.
 
@@ -277,7 +277,7 @@ Not for outside use (status: stated): A recurring idea is that dreams carry info
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L565
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L565
 - **Say (EN):** Not for outside use (status: stated): A recurring idea is that dreams carry information that can be decoded: all dreams are prophetic and only decoding algorithms are lacking (2021), an AI model trained on a dream database reveals hidden patterns (2023), and a new generation of highly accurate dream books will come from the group's work (2024). The 2021 statement predates the ASRP forecasting papers.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Повторяющаяся идея: сны несут информацию, которую можно расшифровать: все сны вещие, не хватает лишь алгоритмов расшифровки (2021); модель ИИ, обученная на базе снов, выявляет скрытые закономерности (2023); из работы группы появится новое поколение сонников с очень высокой точностью (2024). Утверждение 2021 года предшествует статьям ASRP о прогнозировании.
 
@@ -293,7 +293,7 @@ Not for outside use (status: stated): Finland is the corpus's recurring diet evi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L967
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L967
 - **Say (EN):** Not for outside use (status: stated): Finland is the corpus's recurring diet evidence and is never referenced: one piece cites studies 'in many countries, for example Finland' linking food quality to chronic disease, the other retells a Finnish regional diet intervention that raised life expectancy; two separate source records, no study named.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Финляндия — повторяющийся довод корпуса о питании, и ссылки на неё нет: один материал ссылается на исследования «во многих странах, например в Финляндии», связывающие качество еды с хроническими болезнями, другой пересказывает финскую региональную диетическую программу, увеличившую продолжительность жизни; две отдельные записи источника, исследование не названо.
 
@@ -309,7 +309,7 @@ Not for outside use (status: stated): 'Scientists say' is the corpus's most comm
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1897
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1897
 - **Say (EN):** Not for outside use (status: stated): 'Scientists say' is the corpus's most common basis beyond the texts' own voice: 75 findings in 18 of 23 documents rest only on implicit sources (unnamed 'latest scientific data', 'research shows', 'American scientists'), 22 of them core.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские учёные»), 22 из них — core.
 
@@ -325,7 +325,7 @@ Not for outside use (status: stated): The statement that the tungsten incandesce
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L135
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L135
 - **Say (EN):** Not for outside use (status: stated): The statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are not named in either.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение, что лампа накаливания с вольфрамовой нитью — единственный искусственный свет с ровным, близким к солнечному спектром, в 2022 году подано как общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования не названы ни там, ни там.
 
@@ -341,7 +341,7 @@ Not for outside use (status: stated): Banchenko's 2021 interview gives lucid dre
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L478
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L478
 - **Say (EN):** Not for outside use (status: stated): Banchenko's 2021 interview gives lucid dreams powers over body and health — a control interface to autonomic processes, rejuvenation, restored memory, learning languages and martial arts — and his 2024 interview expects treatment without drugs through sleep correction and lucid dreams; none of this names a source.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью Банченко 2021 года приписывает осознанным снам власть над телом и здоровьем — интерфейс управления вегетативными процессами, омоложение, восстановление памяти, обучение языкам и единоборствам, — а интервью 2024 года ожидает лечения без лекарств через коррекцию сна и осознанные сны; источник не назван нигде.
 
@@ -357,7 +357,7 @@ Not for outside use (status: stated): The corpus defines a lucid dream in differ
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L439
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L439
 - **Say (EN):** Not for outside use (status: stated): The corpus defines a lucid dream in different registers that do not conflict: as personal consciousness waking during subconscious activity with all but motor areas available (2022), as the prefrontal cortex waking (editor, 2022), as levels of awareness and control (2022), and as knowing one sleeps, steering the plot and remembering oneself, registered by polysomnography (2024).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Корпус определяет осознанный сон в разных регистрах, которые не противоречат друг другу: как пробуждение личного сознания при активной работе подсознания, когда доступны все зоны, кроме моторных (2022); как пробуждение префронтальной коры (редакция, 2022); как уровни осознания и контроля (2022); и как знание, что спишь, управление сюжетом и память о себе, регистрируемые полисомнографией (2024).
 
@@ -373,7 +373,7 @@ Not for outside use (status: stated): On the safety of lucid-dream practice the 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L520
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L520
 - **Say (EN):** Not for outside use (status: stated): On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints two experts who disagree (no harm vs possible mental disorders), Banchenko calls the field serious and dangerous beyond a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with drugs and herbs.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): О безопасности практики осознанных снов в корпусе разные позиции, а не противоречие: один материал печатает двух экспертов, которые расходятся (вреда нет — возможны психические расстройства), Банченко называет область серьёзной и опасной за определённым порогом, сотрудница лаборатории ограничивает технику пробуждения, а обзор рынка предостерегает от самоэкспериментов с препаратами и травами.
 
@@ -389,7 +389,7 @@ Not for outside use (status: stated): Lucid dreaming is taught as a learnable sk
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L393
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L393
 - **Say (EN):** Not for outside use (status: stated): Lucid dreaming is taught as a learnable skill with techniques: dream diary, reality checks, a dream plan, self-suggestion and waking after about 4.5 hours (an RAS laboratory employee); Banchenko's 'several effective methods' are said to stand beside MILD and WILD. No piece shows a success rate.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Осознанные сновидения преподносятся как навык, которому можно научиться техниками: дневник снов, проверки реальности, план сна, самовнушение и пробуждение примерно через 4,5 часа (сотрудница лаборатории РАН); «несколько эффективных методик» Банченко названы рядом с MILD и WILD. Доли успеха не приводит ни один материал.
 
@@ -405,7 +405,7 @@ Not for outside use (status: stated): When Banchenko supports a sleep or dream s
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L348
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L348
 - **Say (EN):** Not for outside use (status: stated): When Banchenko supports a sleep or dream statement with his team's work, the work is not identifiable: an unnamed recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint study with Grivtsova.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать: неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая» гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.
 
@@ -421,7 +421,7 @@ Not for outside use (status: stated): Red lamps are the corpus's recurring pract
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L93
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L93
 - **Say (EN):** Not for outside use (status: stated): Red lamps are the corpus's recurring practical sleep advice: they imitate sunset, help one sleep and recover, and stand in when daylight is short; the speaker's own team is said to use them, and one piece limits them (useless without enough daylight). No piece names a study or data.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Красные лампы — повторяющийся практический совет корпуса о сне: они имитируют закат, помогают спать и восстанавливаться и заменяют недостающий дневной свет; сказано, что ими пользуется команда спикера, и в одном материале их действие ограничено (бесполезны без достаточного дневного света). Исследование или данные не названы ни разу.
 
@@ -437,7 +437,7 @@ Not for outside use (status: stated): The corpus repeats one light-to-melatonin 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L49
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L49
 - **Say (EN):** Not for outside use (status: stated): The corpus repeats one light-to-melatonin mechanism: special retinal areas react to near-infrared and near-ultraviolet light and drive serotonin and then melatonin synthesis; a 2023 news item shortens it to 'near-infrared light starts melatonin synthesis'. No piece names a source.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Корпус повторяет один механизм «свет — мелатонин»: особые зоны сетчатки реагируют на ближний инфракрасный и ультрафиолет и запускают синтез серотонина, а затем мелатонина; новость 2023 года сокращает его до «ближний инфракрасный свет запускает синтез мелатонина». Источник не назван ни в одном материале.
 
@@ -453,7 +453,7 @@ Not for outside use (status: stated): Sleep is presented as a lever of general h
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L306
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L306
 - **Say (EN):** Not for outside use (status: stated): Sleep is presented as a lever of general health and thinking: deficit impairs memory, attention and immunity and raises disease risk, good sleep improves cognition and creativity, and tracking body rhythms is said to predict disease.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Сон подаётся как рычаг общего здоровья и мышления: недосып ухудшает память, внимание и иммунитет и повышает риск болезней, хороший сон улучшает познание и творчество, а отслеживание ритмов тела, как сказано, позволяет предсказывать болезни.
 
@@ -469,7 +469,7 @@ Not for outside use (status: stated): Banchenko's psi and neurointerface stateme
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L1744
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L1744
 - **Say (EN):** Not for outside use (status: stated): Banchenko's psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works: rabbit 'telepathy' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of 'metacontact' with no details.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях, зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.
 
@@ -485,6 +485,6 @@ Not for outside use (status: stated): Where the field is led differs by topic, w
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/claims.yaml#L683
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/knowledge/claims.yaml#L683
 - **Say (EN):** Not for outside use (status: stated): Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then the USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds primacy (2021).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Кто лидирует, зависит от темы, и противоречия здесь нет: Банченко говорит, что в России нет крупных официальных исследований снов в отличие от США (2021) и что лидируют Япония, США и Европа (2021); в 2024 году — что лидировали французы, затем США, а другие догоняют; но в беспроводных нейроинтерфейсах и биологической связи, по его словам, первенство у России (2021).

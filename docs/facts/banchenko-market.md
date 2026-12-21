@@ -28,6 +28,6 @@ The earliest dated text in the archive on the funding-of-lucid-dream-research th
 
 - **Status:** proven · **as of** 2022-01-25 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5
 - **Say (EN):** The market idea has a printed trail from January 2022.
 - **Говорить (RU):** У идеи рынка есть печатный след с января 2022 года.

@@ -334,7 +334,7 @@ facts:
 - id: research-hub.registry-14-studies
   claim: The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
   status: proven
-  source: sources/research-hub/metadata.yaml:180
+  source: sources/research-hub/metadata.yaml:192
   as_of: '2026-12-19'
   checked: '2026-12-21'
   external: caveat
@@ -344,11 +344,12 @@ facts:
   say_ru: В научном хабе ASRP перечислено 14 исследований.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:180 -> 192'
 - id: research-hub.registry-8-families
   claim: The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art
     and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).
   status: proven
-  source: sources/research-hub/metadata.yaml:84
+  source: sources/research-hub/metadata.yaml:96
   as_of: '2026-12-19'
   checked: '2026-12-21'
   external: caveat
@@ -358,11 +359,12 @@ facts:
   say_ru: Исследования сгруппированы в 8 семейств.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:84 -> 96'
 - id: research-hub.registry-5-public-studies
   claim: Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (agricultural, blood plasma, yeast,
     UAP reverse engineering, QTDSA) and 9 private.
   status: proven
-  source: sources/research-hub/metadata.yaml:180
+  source: sources/research-hub/metadata.yaml:192
   as_of: '2026-12-19'
   checked: '2026-12-21'
   external: caveat
@@ -372,12 +374,13 @@ facts:
   say_ru: У 5 из 14 исследований публичные репозитории (на 2026-12-19).
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:180 -> 192'
 - id: research-hub.registry-10-dois
   claim: The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI - 3 under ASRP's own prefix 10.66082
     (ASRP Science, Crossref type dataset), 1 OSF preprint and 6 with outside publishers (4 typed journal-article, 2 typed
     proposal); the BCI technical review has no DOI.
   status: proven
-  source: sources/research-hub/metadata.yaml:472
+  source: sources/research-hub/metadata.yaml:484
   as_of: '2026-12-19'
   checked: '2026-12-21'
   external: caveat
@@ -387,3 +390,4 @@ facts:
   say_ru: В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'

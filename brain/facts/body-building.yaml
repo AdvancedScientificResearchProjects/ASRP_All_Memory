@@ -28,7 +28,7 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:51
   - ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:54
   - ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:29
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -38,3 +38,4 @@ facts:
     материал, не медицинская рекомендация.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

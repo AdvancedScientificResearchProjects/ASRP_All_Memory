@@ -11,7 +11,7 @@ Not for outside use (status: open): NOT FOUND: the 2023 article says the model c
 
 - **Status:** open · **as of** 2023-06-16 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the 2023 article says the model can be useful in therapy; no clinical evidence and no therapeutic test of the model is in memory, and it is not medical advice. The page was still live on 2026-11-21.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в статье 2023 года сказано, что модель может быть полезна в терапии; ни клинических доказательств, ни терапевтической проверки модели в памяти нет; это не медицинская рекомендация. Страница ещё была доступна 2026-11-21.
 - **Replaces:** `public-claims.ai-model-therapy-2023@2026-11-21`
@@ -41,7 +41,7 @@ Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record
 
 - **Status:** open · **as of** 2021-11-17 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L37
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L37
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record; the 2024 forecasting paper has ten rows and no significant coefficient.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: у ASRP нет истории проверенных прогнозов.
 
@@ -67,7 +67,7 @@ Not for outside use (status: open): NOT FOUND.
 
 - **Status:** open · **as of** 2021-08-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
 - **Say (EN):** Not for outside use (status: open): NOT FOUND.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО.
 
@@ -96,7 +96,7 @@ Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share
 
 - **Status:** open · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and "confirmation" of a cacao hypothesis; no data and no cocoa study is in memory. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в интервью 2024 года заявлен рост акций почти на 90% после статьи ASRP и «подтверждение» гипотезы о какао; ни данных, ни исследования какао в памяти нет. Не повторять.
 - **Replaces:** `public-claims.cocoa-shares-90-2024@2026-11-21`
@@ -126,7 +126,7 @@ Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensi
 
 - **Status:** open · **as of** 2023-06-16 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L17
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L17
 - **Say (EN):** NOT FOUND: the 2023 tproger article calls the dream database "extensive" but never states its size.
 - **Говорить (RU):** НЕ НАЙДЕНО: в статье tproger 2023 года база снов названа «обширной», но её размер нигде не указан.
 - **Replaces:** `public-claims.dream-matching-database-2023@2026-11-21`
@@ -143,7 +143,7 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L21-L23
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L21-L23
 - **Say (EN):** Stated only: architecture described by its author; code not re-read for this register.
 - **Говорить (RU):** Только заявлено автором; код не перечитывался.
 
@@ -156,7 +156,7 @@ Refuted: Contradicted by ASRP's own paper: lucid dreams did not increase and the
 
 - **Status:** refuted · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
 - **Say (EN):** Refuted: Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 - **Говорить (RU):** Опровергнуто: Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
 
@@ -169,7 +169,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 - **Status:** open · **as of** 2024-06-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: forecast with no study behind it.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: прогноз без исследования.
 
@@ -419,7 +419,7 @@ Not for outside use (status: open): NOT FOUND: the founder said this in a 2022 i
 
 - **Status:** open · **as of** 2022-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L25-L26
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L25-L26
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the founder said this in a 2022 interview; no clinical evidence and no ASRP light study is in memory, and it is not medical advice. Do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: основатель сказал это в интервью 2022 года; ни клинических доказательств, ни исследования света ASRP в памяти нет; это не медицинская рекомендация. Не повторять.
 - **Replaces:** `public-claims.led-lamps-melatonin-2022@2026-11-21`
@@ -446,7 +446,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 - **Status:** open · **as of** 2021-11-17 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L13
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L13
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measured rejuvenation or memory recovery; the two independent experts in the same article are cautious. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни одно исследование ASRP не измеряло омоложение или восстановление памяти. Не повторять.
 
@@ -485,7 +485,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 - **Status:** open · **as of** 2023-04-27 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L11
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L11
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: источника нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.
 
@@ -527,7 +527,7 @@ Not for outside use (status: stated): Stated only: a promise of financial return
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L17
 - **Say (EN):** Not for outside use (status: stated): Stated only: a promise of financial return; no token price history in memory. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: обещание финансового дохода. Не повторять.
 
@@ -540,7 +540,7 @@ Not for outside use (status: open): NOT FOUND: no reference given.
 
 - **Status:** open · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no reference given.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: ссылки нет.
 
@@ -553,7 +553,7 @@ Not for outside use (status: open): NOT FOUND: the Padova conference and the pla
 
 - **Status:** open · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L119
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L119
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: конференция в Падуе и план объединить исследования заявлены только стороной ASRP; ни соглашения, ни программы, ни совместного результата в памяти нет.
 - **Replaces:** `public-claims.padova-conference-2024@2026-11-21`
@@ -567,7 +567,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 - **Status:** open · **as of** 2024-01-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L27
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L27
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory; the 153-volunteer cold study quoted is a third-party study.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет.
 
@@ -583,7 +583,7 @@ Public claim (asrp.tech "They talk about us" carousel and press index): 29 third
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/README.md#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
 - **Say (EN):** Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by".
 - **Говорить (RU):** Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет.
 
@@ -612,7 +612,7 @@ Not for outside use (status: open): NOT FOUND: no breakdown by profession has be
 
 - **Status:** open · **as of** 2023-09-02 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no breakdown by profession has been located in the paper.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: разбивки по профессиям в статье не найдено.
 
@@ -638,7 +638,7 @@ Not for outside use (status: open): NOT FOUND: no later document shows the joint
 
 - **Status:** open · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L3-L17
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L3-L17
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no later document shows the joint experiment completed or published.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: завершение совместного эксперимента не документировано.
 
@@ -651,7 +651,7 @@ Not for outside use (status: open): NOT FOUND: the founder says in a 2022 interv
 
 - **Status:** open · **as of** 2022-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the founder says in a 2022 interview that his team reported this at SPCN 2022; neither the report nor any disease-prediction data is in memory, so it is unverified and not medical advice.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: основатель говорит в интервью 2022 года, что его команда доложила это на SPCN 2022; ни доклада, ни данных о прогнозе болезней в памяти нет, поэтому это не проверено и не является медицинской рекомендацией.
 - **Replaces:** `public-claims.rhythms-predict-disease-2022@2026-11-21`
@@ -668,7 +668,7 @@ Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113
 - **Say (EN):** Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain the rise in recorded dreams.
 - **Говорить (RU):** Только заявлено (преувеличено): в интервью названы семь человек; в статье 2024 года о синхронизации указаны 8 участников и подсчёты общих элементов снов, контрольной группы нет, а сама статья допускает, что рост числа записанных снов могло объяснить более долгое ведение дневника.
 - **Replaces:** `public-claims.seven-person-sync-2024@2026-11-21`
@@ -685,6 +685,6 @@ Not for outside use (status: stated): Stated only (overstated): the published pa
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
 - **Say (EN):** Not for outside use (status: stated): Stated only (overstated): the published paper notes, without numbers, that some clients' dreams turned negative and then neutral.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено (преувеличено): статья без чисел отмечает, что сны некоторых клиентов стали негативными, затем нейтральными.

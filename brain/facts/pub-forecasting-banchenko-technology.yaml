@@ -9,7 +9,7 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541-542
+  - sources/research-hub/metadata.yaml:553-554
   as_of: '2026-11-19'
   checked: '2026-12-21'
   external: caveat
@@ -18,7 +18,10 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: "DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14); pointer fixed 2026-12-21 (round 3 verify): source unchanged; also metadata.yaml:541 -> metadata.yaml:541-542"
+  note: 'DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
+    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14); pointer fixed 2026-12-21 (round 3 verify): source unchanged; also metadata.yaml:541 -> metadata.yaml:541-542
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541-542 -> 553-554'
 - id: pub-forecasting-banchenko-technology.bkfhx-citation-error
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).
@@ -26,7 +29,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:553
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: 'no'
@@ -34,9 +37,10 @@ facts:
   say_ru: DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.
   supersedes: null
   origin: closed ASRP materials
-  note: STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting article
-    itself does so is not confirmed by a primary source. Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-    the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting article
+    itself does so is not confirmed by a primary source. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the
+    study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541
+    -> 553'
   verified_by: provenance-auditor
 - id: pub-forecasting-banchenko-technology.published-2024
   claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
@@ -56,7 +60,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:553
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -64,8 +68,8 @@ facts:
   say_ru: Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
 - id: pub-forecasting-banchenko-technology.regression-tables-values
   claim: 'The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept
     p = 0.097, ''price at the moment'' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation
@@ -264,7 +268,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:553
   as_of: '2026-12-12'
   checked: '2026-12-12'
   external: 'no'
@@ -272,8 +276,9 @@ facts:
     is not significant.
   say_ru: R2 = 0,111 из статьи не воспроизводится по напечатанной таблице (по десяти строкам 0,187); в любом случае связь
     незначима.
-  note: Recomputed by the deep-study statistician and again by this writer (Pearson over potential vs percent change of the
+  note: 'Recomputed by the deep-study statistician and again by this writer (Pearson over potential vs percent change of the
     ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
-    to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+    to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
+    moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
   supersedes: null
   origin: agent:2026-12-12

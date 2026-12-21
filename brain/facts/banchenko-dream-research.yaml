@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: ok
@@ -20,7 +20,7 @@ facts:
   origin: closed ASRP materials
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (extra dates and percentages
-    stay in the claim).'
+    stay in the claim). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.s-drm-2
   claim: 'Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining
     11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated
@@ -31,7 +31,7 @@ facts:
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p7
   - https://doi.org/10.15761/JBN.1000134
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: ok
@@ -42,15 +42,16 @@ facts:
   ledger: S-DRM-2
   supersedes: banchenko-dream-research.s-drm-2@2026-11-19
   origin: closed ASRP materials
-  note: 'New version 2026-12-21 (round 3 verify, top-5 #1): old claim "11 remained, 7 completed" and "shares of this small
-    group" are not what the PDF shows; re-sourced to the public PDF in the research hub (pp. 4, 5, 7).'
+  note: 'New version 2026-12-21 (round 3 verify, top-5 #1): old claim "11 remained, 7 completed" and "shares of this small group"
+    are not what the PDF shows; re-sourced to the public PDF in the research hub (pp. 4, 5, 7). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:577 -> 589'
 - id: banchenko-dream-research.dream-sync-experiment-2023
   claim: 'Dream-synchronisation experiment May-July 2023: 8 participants, 366 dreams (before/after 164/202); published in
     2024 as #6.'
   status: proven
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: 2023-05
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -59,15 +60,15 @@ facts:
   say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.sync-viewing-dates-2023
   claim: 'Track 2: synchronised viewing 2023-06-04..2023-06-24 (21 calendar days; the text says ''16 days''); dream collection
     2023-05-05..2023-07-30.'
   status: proven
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -76,15 +77,15 @@ facts:
   say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
   supersedes: null
   origin: closed ASRP materials ; closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.sync-pilot-adherence
   claim: In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly and 5 of 8 attended the
     shared viewings regularly; dreams featuring the group rose from 21 before to 55 after.
   status: proven
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2024-01-29'
   checked: '2026-11-20'
   external: caveat
@@ -94,8 +95,8 @@ facts:
     с 21 до 55.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.induction-paper-consent-line
   claim: The 2023 induction paper states (p. 4) that all experimental procedures complied with human research standards and
     all subjects consented to processing of their data and publication of the results; the 2024 synchronisation paper has
@@ -103,7 +104,7 @@ facts:
   status: proven
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: '2023-03-24'
   checked: '2026-11-20'
   external: caveat
@@ -111,15 +112,16 @@ facts:
   say_ru: В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов.
   supersedes: null
   origin: agent:2026-11-20
-  note: pypdf text search 2026-11-20 (consent, ethic, Helsinki). Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-    the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'pypdf text search 2026-11-20 (consent, ethic, Helsinki). Re-sourced 2026-12-19 to the public record (DOI / hub registry);
+    the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577
+    -> 589'
 - id: banchenko-dream-research.sync-map-figure
   claim: Figure 2 of the synchronisation paper (rendered copy in the study) is a world map with pins and local-time clocks
     for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
   status: proven
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2024-01-29'
   checked: '2026-11-20'
   external: caveat
@@ -127,8 +129,9 @@ facts:
   say_ru: Пилот 2023 года связал участников из шести стран в разных часовых поясах.
   supersedes: null
   origin: agent:2026-11-20
-  note: Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public
-    record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public record
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.k-content-change
   claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21
     to 55 and total dreams from 164 to 202.'
@@ -136,7 +139,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -149,7 +152,8 @@ facts:
   note: 'Global id banchenko-dream-research:p-content-change; supports: banchenko-dream-research:f-p1-dream-sync-result-group-dreams,
     banchenko-dream-research:f-p1-dream-sync-result-dream-count, banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
-    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
   supersedes: banchenko-dream-research.k-content-change@2026-12-07
   origin: corner:banchenko-dream-research:p-content-change
 - id: banchenko-dream-research.k-lucid-not-raised
@@ -159,7 +163,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -173,7 +177,8 @@ facts:
   note: 'Global id banchenko-dream-research:p-lucid-not-raised; supports: banchenko-dream-research:f-p1-dream-sync-result-ld-count,
     banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased, banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
-    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
   supersedes: banchenko-dream-research.k-lucid-not-raised@2026-12-07
   origin: corner:banchenko-dream-research:p-lucid-not-raised
 - id: banchenko-dream-research.k-pilot-small-uncontrolled
@@ -183,7 +188,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -196,6 +201,7 @@ facts:
     banchenko-dream-research:f-p1-dream-sync-limitation-subjects, banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit,
     banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown Re-sourced 2026-12-19 to the public record (DOI / hub registry);
     the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
-    state the verdict instead of the "Critical premise" template.'
+    state the verdict instead of the "Critical premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553
+    -> 565'
   supersedes: banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07
   origin: corner:banchenko-dream-research:p-pilot-small-uncontrolled
