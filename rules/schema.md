@@ -150,6 +150,10 @@ Every page has a `## Built on` and `## Leads to` section (strong links, plus wea
 Flows also have `## Evidence status`: `file` (a document shows the flow) / `self-report` / `claim only`.
 No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
 
+Reference pages — `pages/glossary.md`, `pages/chronology.md`, `pages/definitions.md` (+ `definitions.ru.md`): front matter
+`type: reference`, no neuron id. They cite only facts with `external: ok | caveat` (check.py enforces), every row or
+sentence carries its `[f:<id>]`, `[[id]]` must be a neuron. They are not counted as story pages.
+
 ## 7. Speech rules — `rules/speech.yaml`
 `{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
 decks before publishing). New rule = new row + source.
