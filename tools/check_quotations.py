@@ -2,18 +2,67 @@
 import json
 import re
 
+OSF_ID = re.compile(r"\b(?:jgt3h|m9h6g)\b")
+OSF_ASSERTION = re.compile(r"regist(?:er|ration)|регистр|protocol|протокол")
+# Remove the locally qualified phrases only. A project or account label elsewhere
+# in the quote cannot cancel a separate assertion about registration.
+OSF_QUALIFIER = re.compile(
+    r"\b(?:not (?:an? )?|no |does not (?:establish|confirm|identify) (?:an? )?)"
+    r"(?:(?:pre[- ]?)?regist(?:ration|ered)\b|(?:daat crystal )?protocol\b(?: registration\b)?)"
+    r"|\bno registration identifier for the (?:fish-caviar|plants) study is documented\b"
+    r"|\b0 registrations attached\b"
+    r"|\bnone of the three identifiers shows a publicly readable registration\b"
+    r"|\bvxkum is a registration identifier whose record is not publicly readable\b"
+    r"|\bcited as the daat protocol\b"
+    r"|\bwhich hyperbolic-field studies have a publicly readable osf registration is not confirmed\b"
+    r"|\b(?:а )?не (?:является )?(?:(?:пред|пре)?регистраци\w*|протокол\w*)"
+    r"|\bне подтверждает регистрацию протокола\b"
+    r"|\bне (?:был[аио]? )?зарегистрирован\w*\b"
+    r"|\bидентификатор регистрации для исследования (?:икры|растений) не задокументирован\b"
+    r"|\bкакие исследования гиперболического поля имеют публично читаемую регистрацию osf, не подтверждено\b"
+)
+UNQUALIFIED_CLINICAL = re.compile(r"\bclinically validated\b|клинически валидирован\w*")
+CLINICAL_DENIAL = re.compile(
+    r"\b(?:no claim here is |(?:is|are) not )clinically validated\b|не клинически валидирован\w*"
+)
+CELL_DIVIDER = re.compile(r"(?<!\\)(?:\\\\)*\|")
+
 
 def unsafe(text):
-    t = str(text or "").casefold()
+    t = " ".join(str(text or "").casefold().split())
     if re.search(r"critical premise\s*;|критичн\w* посылка\s*;|\(claim record:", t):
         return True
-    if "jgt3h" in t and re.search("registr|регистр", t):
-        if not re.search("project|проект", t):
-            return True
-    if "m9h6g" in t and re.search("registr|регистр|protocol|протокол", t):
-        if not re.search("user account|users|уч[её]тн|аккаунт|пользовател", t):
-            return True
-    return False
+    if UNQUALIFIED_CLINICAL.search(CLINICAL_DENIAL.sub("", t)):
+        return True
+    return bool(OSF_ID.search(t) and OSF_ASSERTION.search(OSF_QUALIFIER.sub("", t)))
+
+
+def say_text(fact, ru=False):
+    return fact.get("say_ru" if ru else "say_en")
+
+
+def verdict(fact, ru=False):
+    if fact["status"] == "refuted":
+        return "Опровергнуто: " if ru else "Refuted: "
+    if fact["external"] == "no":
+        status = fact["status"]
+        if ru:
+            status = {"proven": "задокументировано", "open": "открыто", "stated": "заявлено"}[status]
+            return f"Не для внешнего использования (статус: {status}): "
+        return f"Not for outside use (status: {'documented' if status == 'proven' else status}): "
+    return ""
+
+
+def quotation_errors(path, text):
+    for line_no, line in enumerate(text.splitlines(), 1):
+        line = line.lstrip()
+        if line.startswith("|"):
+            # Ignore the empty leading segment, preserve empty cells for numbering.
+            for column, cell in enumerate(CELL_DIVIDER.split(line)[1:], 1):
+                if unsafe(cell):
+                    yield f"{path}:{line_no}: cell {column}: unsafe quotation"
+        elif unsafe(line.partition("<sub>")[0] if "/briefs/" in str(path) else line):
+            yield f"{path}:{line_no}: unsafe quotation"
 
 
 def check(root):
@@ -25,19 +74,20 @@ def check(root):
     for x in facts:
         fid = x["id"]
         for key in ("say_en", "say_ru", "claim"):
-            if unsafe(x.get(key)):
-                errors.append(f"{fid}.{key}: missing standalone correction")
+            value = x.get(key)
+            prefix = verdict(x, ru=key == "say_ru")
+            if unsafe(value) or (value and prefix and not value.startswith(prefix)):
+                errors.append(f"{fid}.{key}: missing standalone correction or verdict")
         text = texts.get(fid)
         if not text or unsafe(text):
             errors.append(f"{fid}: missing or unsafe JSON-LD text")
-        prefix = ("Refuted: " if x["status"] == "refuted" else
-                  "Not for outside use (" if x["external"] == "no" else None)
-        if prefix and (not str(text).startswith(prefix) or text != x["claim"] or
-                       (x.get("say_en") and " ".join(x["say_en"].split()) not in text)):
+        say = x.get("say_en")
+        if verdict(x) and (text != x["claim"] or
+                           (say and text != " ".join(say.split()))):
             errors.append(f"{fid}: verdict or wording lost on export")
+    paths = [root / name for name in ("llms.txt", "views/claims.md", "views/ru/claims.md")]
     for folder in ("views/briefs", "views/ru/briefs"):
-        for path in (root / folder).glob("*.md"):
-            for i, line in enumerate(path.read_text().splitlines(), 1):
-                if unsafe(line.partition("<sub>")[0]):
-                    errors.append(f"{folder}/{path.name}:{i}: unsafe quotation")
+        paths.extend(sorted((root / folder).glob("*.md")))
+    for path in paths:
+        errors.extend(quotation_errors(path.relative_to(root), path.read_text()))
     return errors

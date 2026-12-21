@@ -33,6 +33,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
@@ -1016,7 +1017,7 @@ def memory_json(D: dict) -> dict:
     facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
               "source": open_text(x.get("source")),
               "as_of": str(x.get("as_of")), "checked": str(x.get("checked")), "external": x.get("external"),
-              "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
+              "say_en": export_say(x), "say_ru": export_say(x, ru=True),
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
@@ -1159,14 +1160,17 @@ def memory_jsonld(D: dict) -> dict:
 
 def claim_text(x: dict):
     """A machine-readable quotation must stand alone. Keep the disputed wording in YAML."""
-    refuted = x.get("status") == "refuted"
-    if not refuted and x.get("external") != "no":
-        return open_text(x.get("claim"))
-    say = re.sub(r"\s+", " ", str(open_text(x.get("say_en")) or "")).strip()
-    if refuted:
-        return "Refuted: " + (say or "See the correction in the linked record.")
-    return f"Not for outside use (status: {SW('en', x.get('status'))}): " + (
-        say or "No approved public wording. See the linked record.")
+    claim = open_text(x.get("claim"))
+    prefix = quotations.verdict(x)
+    if not prefix and not quotations.unsafe(claim):
+        return claim
+    say = export_say(x)
+    return " ".join(say.split()) if say else prefix + "See the correction in the linked record."
+
+
+def export_say(x, ru=False):
+    say = open_text(quotations.say_text(x, ru=ru))
+    return quotations.verdict(x, ru=ru) + say if say else say
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])

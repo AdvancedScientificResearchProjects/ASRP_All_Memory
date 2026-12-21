@@ -21,8 +21,9 @@ from pathlib import Path
 import yaml
 
 if __package__:
-    from . import evidence_map
+    from . import check_quotations as quotations, evidence_map
 else:
+    import check_quotations as quotations
     import evidence_map
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,6 +84,18 @@ def card(x, out, text=None):
 
 def esc(s):
     return str(s or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def claim_row(x, entity, ru=False):
+    say = quotations.say_text(x, ru=ru)
+    prefix = quotations.verdict(x, ru=ru)
+    correction = prefix + say if say else ""
+    claim = x.get("claim")
+    if prefix or quotations.unsafe(claim):
+        fallback = "См. источник записи." if ru else "See the linked record."
+        claim = correction or prefix + fallback
+    return (f"| {esc(entity)} | {esc(claim)} | {x['status']} | {x['external']} | "
+            f"{esc(correction)} | `{esc(x.get('source'))}` |{vis(x)}")
 
 
 def vis(x):
@@ -161,8 +174,7 @@ def render(*, check_export=False):
         for x in sorted(facts, key=lambda x: (x.get("status") != "refuted", x["_e"])):
             if x.get("status") in ("stated", "refuted"):
                 e = ents.get(x["_e"], {"id": x["_e"]})
-                say = x.get("say_ru") if ru else x.get("say_en")
-                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |{vis(x)}")
+                lines.append(claim_row(x, link(e, ru), ru))
         write(out / "claims.md", "\n".join(lines) + "\n")
         # open questions
         lines = [f"# {T('Open questions', 'Открытые вопросы')}\n"]
