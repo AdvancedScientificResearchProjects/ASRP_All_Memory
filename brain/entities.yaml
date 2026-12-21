@@ -107,8 +107,6 @@
   since: 2017
   home: pages/company.md
   visibility: public
-  folded:
-  - linkedin-asrp-second-company
 - id: asrp-art
   name: ASRP.art
   name_ru: ASRP.art — нейрофизиологическая оценка искусства
@@ -1358,6 +1356,8 @@
   v1: maps/entities/linkedin-asrp-llc.md
   v1_status: verified
   visibility: public
+  folded:
+  - linkedin-asrp-second-company
 - id: lucid-dreams
   name: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
   name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'

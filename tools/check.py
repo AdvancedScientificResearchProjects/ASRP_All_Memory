@@ -194,8 +194,19 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     ap = ROOT / "rules/id-aliases.yaml"
-    for a in (ld(ap) or []) if ap.exists() else []:  # retired ids (ADR-0010 D3): never reused, always resolvable
-        old, canon = a.get("id"), a.get("folded_into")
+    al = (ld(ap) or []) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
+    if not isinstance(al, list):
+        err.append("rules/id-aliases.yaml: top level must be a list")
+        al = []
+    retired = set()
+    for n, a in enumerate(al, 1):
+        old, canon = (a.get("id"), a.get("folded_into")) if isinstance(a, dict) else (None, None)
+        if not (isinstance(old, str) and old and isinstance(canon, str) and canon):
+            err.append(f"rules/id-aliases.yaml: row {n} needs string `id` and `folded_into`")
+            continue
+        if old in retired:
+            err.append(f"rules/id-aliases.yaml: duplicate retired id {old}")
+        retired.add(old)
         if old in ids:
             err.append(f"rules/id-aliases.yaml: retired id {old} is a live neuron again")
         if canon not in ids:
