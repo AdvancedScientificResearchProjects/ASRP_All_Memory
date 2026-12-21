@@ -54,5 +54,18 @@ class RouteTest(unittest.TestCase):
             self.assertTrue((b.ROOT / to).exists(), to)
 
 
+class CitedOnTest(unittest.TestCase):
+    def test_story_pages_cite_at_least_two_facts_of_the_neuron(self):
+        b._XREF = None
+        story = b.cross_refs()["story"]
+        self.assertTrue(story)
+        for i, rows in story.items():
+            for neg, _title, to in rows:
+                text = (b.ROOT / to).read_text(encoding="utf-8")
+                refs = {r for r in re.findall(r"\[f:([^\]\s]+)\]", text) if r.split(".", 1)[0] == i}
+                self.assertEqual(len(refs), -neg, (i, to))
+                self.assertGreaterEqual(len(refs), 2, (i, to))
+
+
 if __name__ == "__main__":
     unittest.main()
