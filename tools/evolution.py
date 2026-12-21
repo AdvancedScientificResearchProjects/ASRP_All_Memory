@@ -169,7 +169,11 @@ def replay(events, at, disclosure="unknown"):
         level = "E2f"
     if ("preregistered" in types and "data_published" in types and "reproduced_by_memory" in types
             and min(e["date"] for e in active if e["event"] == "preregistered")
-            < min(e["date"] for e in active if e["event"] == "data_published")
+            < min(e["date"] for e in rows if e["event"] in {
+                "data_published", "reproduced_by_memory", "reproduction_failed",
+                "replication_failed", "independent_replication"})
+            and min(e["date"] for e in active if e["event"] == "data_published")
+            <= min(e["date"] for e in active if e["event"] == "reproduced_by_memory")
             and "reproduction_failed" not in types):
         level = "E3"
     if "independent_replication" in types and not types & {"replication_failed", "reproduction_failed"}:

@@ -82,3 +82,12 @@ class HistoryTest(unittest.TestCase):
     def test_new_revision_needs_transition(self):
         with self.assertRaisesRegex(ValueError, "missing revision"):
             fold(row(), self.review, row(3, "refuted") | {"revision": "v2"})
+
+    def test_all_registration_permutations(self):
+        from itertools import permutations
+        order = ("preregistered", "data_published", "reproduced_by_memory")
+        for scenario in permutations(order):
+            with self.subTest(scenario=scenario):
+                events = [row(i, event, registered_before_data=True)
+                          for i, event in enumerate(scenario, start=1)]
+                self.assertEqual(fold(*events)["evidence"] == "E3", scenario == order)
