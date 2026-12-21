@@ -59,6 +59,26 @@ class FactMetadataTests(unittest.TestCase):
         self.assertTrue(fact_errors(dict(fact, checked="2025-03-01", last_verified_at="2025-03-02"),
                                     public=True, strict=True))
 
+    def test_fact_period_and_dated_predecessor(self):
+        def errors(**fields):
+            fact = {"id": "demo.stage", **fields}
+            current = fact_errors(fact, public=True, strict=True)
+            self.assertEqual(current, fact_errors(fact, public=True, strict=False))
+            return current
+
+        for period in (2024, "2024", "2024-02", "2024-02-29", date(2024, 2, 29)):
+            with self.subTest(period=period):
+                self.assertFalse(errors(as_of=period, supersedes=f"demo.stage@{period}"))
+        self.assertFalse(errors(as_of="2023", supersedes="demo.stage@2024-02"))
+        self.assertFalse(errors(supersedes=None))
+        self.assertFalse(errors(supersedes="demo.old"))
+        for bad in ("", "0000", "2026-00", "2026-13", "2025-02-29", "2024-1", "2026-04-31"):
+            with self.subTest(bad=bad):
+                self.assertTrue(errors(as_of=bad))
+                self.assertTrue(errors(supersedes="demo.stage@" + bad))
+        for bad in ([], {}, False, "@2024", "stage@2024", "demo.stage@2024@2025"):
+            self.assertTrue(errors(supersedes=bad))
+
     def test_alias_validation(self):
         facts = {"demo.stage": {"supersedes": "demo.old"}}
         alias = {"kind": "fact", "id": "demo.old", "superseded_by": "demo.stage"}
