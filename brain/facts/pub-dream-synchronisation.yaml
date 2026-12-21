@@ -5,6 +5,8 @@ facts:
   claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
     ResearchGate 378492219.
   status: proven
+  derived_from: [doi:10.33140/iimj.02.01.06]
+  independent_sources: 0
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:553
@@ -21,6 +23,8 @@ facts:
 - id: pub-dream-synchronisation.published-2024
   claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'
   status: stated
+  derived_from: [pub-dream-synchronisation.doi]
+  independent_sources: 0
   source: https://osf.io/mgpxn
   as_of: '2024'
   checked: '2026-12-20'
@@ -51,6 +55,8 @@ facts:
     train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen
     6 to 3, bed 12 to 6).'
   status: proven
+  derived_from: [series:dreams]
+  independent_sources: 1
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
@@ -87,6 +93,8 @@ facts:
     of dream journals may influence the content of dreams''. There was no comparison group that journaled without the shared
     viewing.'
   status: proven
+  derived_from: [series:dreams]
+  independent_sources: 1
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
@@ -105,6 +113,8 @@ facts:
     the abstract says the frequency ''remained stable''. Lucid dreams among the dreams featuring the group fell from 20 of
     21 to 10 of 55.'
   status: proven
+  derived_from: [series:dreams]
+  independent_sources: 1
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
@@ -121,6 +131,8 @@ facts:
     objects within dreams' while 'tasks involving the qualitative and quantitative assessment of emotions and actions are
     better handled by humans'; all model output was manually verified. No accuracy figure, test set or code is given.
   status: proven
+  derived_from: [series:dreams]
+  independent_sources: 1
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8
@@ -201,6 +213,8 @@ facts:
     anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions'
     and notes that negative dreams rose for two participants, 'which might be related to personal experiences'.
   status: proven
+  derived_from: [series:dreams]
+  independent_sources: 1
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12
   as_of: '2026-11-20'
   checked: '2026-11-21'
