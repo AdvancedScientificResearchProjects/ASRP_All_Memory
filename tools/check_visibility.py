@@ -197,8 +197,8 @@ def check(root, deny=None, key=None):
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
-            # docs/data and docs/graph are serialisations of public facts, whose amounts are gated at fact level (amount_public)
-            export = rel(p).startswith(("docs/data/", "docs/graph/"))
+            # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
+            export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
             texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
     for name in ("strong", "weak"):

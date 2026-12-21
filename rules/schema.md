@@ -55,6 +55,8 @@ facts:
     say_ru: "Заявки поданы изобретателями как физическими лицами."
     supersedes: null                     # id@date of the replaced version (history kept)
     origin: v1:materials/identifiers.md  # where the fact came from (migration audit)
+    value: 2                             # optional (ADR-0012): headline number of the claim
+    unit: applications                   # optional (ADR-0012): unit of value (USD, count, families, …)
 ```
 Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
@@ -162,6 +164,9 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 - A public record never names a closed source (ADR-0009 D9): a path or link outside `rules/public-sources.yaml` /
   `rules/public-repos.yaml` is written `closed ASRP materials`; the exact one is in `private/brain/closed-sources.yaml`
   (`tools/mask_closed_sources.py`). If the claim itself reveals closed material, the fact moves to `private/`.
+- Facts other repos cite (ADR-0012): each public fact has a stable page anchor
+  `docs/facts/<neuron>.md#<fact-id>` and the same record in `docs/data/memory.json` (fields in its `meta.fact_fields`).
+  The id never changes; a new version names the old one in `supersedes`.
 - A public amount needs `amount_public: true` on its fact; on a page, the line carries `<!-- vis:ok <fact-id> -->`.
 - Check: `python3 tools/check_visibility.py` (V1 field = public in the public tree · V2 page refs public · V3 link and
   usage ends public · V4 leak patterns: identifiers, IBAN, cards, phones, e-mails except `info@asrp.tech`, contract
