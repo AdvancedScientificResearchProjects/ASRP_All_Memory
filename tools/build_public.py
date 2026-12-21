@@ -1269,6 +1269,13 @@ def fact_pages(D: dict) -> dict:
              f"`#<fact-id>` across versions. Status `proven` means a document shows it, not that the claim is true. "
              "Cite **as of** for the claim. **Checked** is the source check date. **Review** tracks scheduling only. "
              "An `unverifiable` schedule can mean no review policy applies.", ""]
+        frm = f"docs/facts/{i}.md"
+        here = [f"[story page]({rel(frm, e['home'])})"] if e.get("home") and (ROOT / e["home"]).exists() else []
+        also = also_line(frm, i)  # the same neuron in the definitions, the chronology and the research context
+        here += [also[len("> Also: "):]] if also else []
+        here.append(f"[how to find an answer]({rel(frm, 'START.md')}#how-to-answer-a-question-do-this)")
+        L += ["Around these facts: " + " · ".join(here) + ". Facts with `external: no` (shown as \"Not for outside use\", or as the "
+              "correction of a refuted claim): read them, do not quote them outside.", ""]
         for x in fs:
             for alias in [x["id"], *D["aliases_by_fact"].get(x["id"], [])]:
                 L.append(f'<a id="f-{alias}"></a>')
