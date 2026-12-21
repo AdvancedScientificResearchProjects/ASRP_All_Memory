@@ -94,7 +94,7 @@ The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Den
 
 ### `denis-banchenko.role-founder-ceo`
 
-Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO and founder. Valeria Ovseannicova is also a founder (co-founders).
+Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO and founder. Valeria Ovseannicova is the Founder of ASRP and its CBE (owner ruling 2026-12-21).
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** owner ruling 2026-12-21

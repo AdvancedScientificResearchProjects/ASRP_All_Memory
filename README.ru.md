@@ -112,7 +112,7 @@
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) |
 | [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [f:mykhailo-kapustin.role-cto] |
 | Vadim Chernobrov | внешняя публичная фигура; роли в ASRP нет |
-| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) | Валерия Овсянникова — сооснователь ASRP и главный биомедицинский инженер (CBE) (заявлено) [f:valeria-ovseannicova.role-founder-cbe] |
+| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [f:valeria-ovseannicova.role-founder-cbe] |
 
 Только имена и роли: без контактов, без портретов, без частных лиц (ADR-0009).
 

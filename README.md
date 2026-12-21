@@ -112,7 +112,7 @@ Full list: [Projects](pages/projects/README.md).
 | Irina V. Grivtsova | team member and co-author (link-based; no role fact yet) |
 | [Mykhailo M. Kapustin](pages/people/mykhailo-kapustin.md) | Mykhailo Kapustin is co-founder and CTO of ASRP (stated) [f:mykhailo-kapustin.role-cto] |
 | Vadim Chernobrov | external public figure; no role at ASRP |
-| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) | Valeria Ovseannicova is a co-founder of ASRP and its Chief Biomedical Engineer (CBE) (stated) [f:valeria-ovseannicova.role-founder-cbe] |
+| [Valeria A. Ovseannicova](pages/people/valeria-ovseannicova.md) | Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE) (stated) [f:valeria-ovseannicova.role-founder-cbe] |
 
 Names and roles only: no contact details, no portraits, no private persons (ADR-0009).
 
