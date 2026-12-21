@@ -15,6 +15,5 @@ facts:
   say_en: These channels are planned and not yet launched.
   say_ru: Эти каналы запланированы, но ещё не запущены.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: self-description

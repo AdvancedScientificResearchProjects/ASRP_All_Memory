@@ -22,7 +22,6 @@ facts:
   say_ru: DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан
     с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
@@ -40,7 +39,6 @@ facts:
   say_en: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
   say_ru: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
   supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
-  origin: closed ASRP materials
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated
@@ -54,7 +52,6 @@ facts:
   say_en: The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
   say_ru: Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
   supersedes: null
-  origin: closed ASRP materials
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
   claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
   status: stated
@@ -68,7 +65,6 @@ facts:
   say_en: The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
   say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
   supersedes: null
-  origin: closed ASRP materials
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.marketing-date-oct-2024
