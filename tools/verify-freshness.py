@@ -54,8 +54,12 @@ def classify_non_doi(kind: str):
     }[kind]
 
 def classify_doi(val: str):
-    """OSF-DOI → DataCite; ASRP-собственный префикс → crossref_selfpub; иначе Crossref."""
+    """The OSF host in a DOI suffix does not identify its registration agency."""
     low = val.lower()
+    if low.startswith("10.31219/"):
+        # Includes OSF preprints indexed by Crossref as well as a dead identifier.
+        # Report the resolver we actually check, without asserting a registration.
+        return "doi.org"
     if "osf.io/" in low or low.startswith("10.17605/"):
         return "datacite"
     if val.startswith("10.66082"):
@@ -84,7 +88,7 @@ def _q(val: str) -> str:
 
 def check(registry: str, val: str):
     """Вернуть (state, note). state ∈ ALIVE/DEAD/ERROR (ERROR = сеть/таймаут, НЕ мёртвый)."""
-    if registry in ("crossref", "crossref_selfpub", "datacite"):
+    if registry in ("crossref", "crossref_selfpub", "datacite", "doi.org"):
         # doi.org — УНИВЕРСАЛЬНЫЙ резолвер (Crossref+DataCite+OSF). Без -L: зарегистрированный
         # DOI → 3xx redirect, незарегистрированный → 404. DataCite JSON-API давал false-dead на
         # OSF-preprint-DOI (10.31219/*) — резолвер авторитетнее (verify 2026-07-14).
@@ -131,9 +135,13 @@ def main():
         for m in rx.finditer(text):
             registry, tier = classify_non_doi(kind)
             add(registry, tier, m.group(1), m.start())
+    seen_dois = set()
     for m in DOI_RX.finditer(text):
         val = m.group(1).rstrip(".,;:)]}`*")   # срезать хвостовую пунктуацию/markdown
-        add(classify_doi(val), "auto", val, m.start())
+        # Match variant casing once and retain the original spelling and line number.
+        if val.lower() not in seen_dois:
+            seen_dois.add(val.lower())
+            add(classify_doi(val), "auto", val, m.start())
 
     auto = sorted((k for k in found if k[1] == "auto"), key=lambda k: found[k])
     inter = sorted((k for k in found if k[1] == "interactive"), key=lambda k: found[k])
@@ -149,7 +157,7 @@ def main():
         for registry, _tier, val in auto:
             state, note = check(registry, val)
             line = found[(registry, "auto", val)]
-            if state == "DEAD" and val in KNOWN_DEAD:
+            if state == "DEAD" and val.lower() in KNOWN_DEAD:
                 print(f"  🟡 KNOWN-DEAD [{registry:18}] {val}  — {note} (задокументирован в каноне)  (line {line})")
                 continue
             mark = {"ALIVE": "✅", "DEAD": "🔴", "ERROR": "⚠️"}.get(state, "?")
