@@ -62,3 +62,23 @@ class HistoryTest(unittest.TestCase):
         for bad in [[row(), row()], [row(2), row()], [row() | {"rank": "preferred"}]]:
             with self.assertRaises(ValueError):
                 validate(bad)
+
+    def test_prior_restriction_is_binding(self):
+        self.assertIsNone(fold(row() | {"external": "no"}, self.review)["rank"])
+
+    def test_latest_assessment_wins(self):
+        for patch in [{"availability": "unavailable"}, {"availability": "pointer_off"},
+                      {"preferred": False}]:
+            latest = self.review | row(3, "reviewed") | patch
+            self.assertNotEqual(fold(row(), self.review, latest)["rank"], "preferred")
+
+    def test_registration_order(self):
+        for first, second, expected in [("preregistered", "data_published", "E3"),
+                                        ("data_published", "preregistered", "E2r")]:
+            state = fold(row(1, first, registered_before_data=True),
+                         row(2, second, registered_before_data=True), row(3, "reproduced_by_memory"))
+            self.assertEqual(state["evidence"], expected)
+
+    def test_new_revision_needs_transition(self):
+        with self.assertRaisesRegex(ValueError, "missing revision"):
+            fold(row(), self.review, row(3, "refuted") | {"revision": "v2"})

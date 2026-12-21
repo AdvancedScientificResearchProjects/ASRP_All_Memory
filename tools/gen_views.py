@@ -466,7 +466,12 @@ def main():
     if HEADER is None:  # standalone run (CI "Views are regenerated"): same headers as tools/build_public.py writes
         import build_public
         HEADER = build_public.view_head
-    for path, text in render().items():
+    generated = render()
+    for directory in (V / "evolution", V / "ru/evolution"):
+        for old in directory.glob("*.md"):
+            if old not in generated:
+                old.unlink()
+    for path, text in generated.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text)
     print("views written:", sorted(str(p.relative_to(ROOT)) for p in V.rglob("*.md"))[:20])

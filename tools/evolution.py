@@ -37,6 +37,8 @@ def day(value):
 
 def validate(events):
     seen = {}
+    revisions = {}
+    starts = {}
     previous = date.min
     for e in events:
         require(set(e) <= FIELDS, "unknown event field or stored axis")
@@ -71,6 +73,15 @@ def validate(events):
             require(e.get("registered_before_data") is True, "prospective registration evidence missing")
         if e["event"] in {"retracted", "corrected"}:
             require(not any(a.get("target") == e["target"] for a in seen.values()), "inactive target")
+        key, rev = e["claim"], e["revision"]
+        if e["event"] == "revised":
+            require(revisions.get(key) == old["revision"] and (key, rev) not in starts,
+                    "revision must replace current version")
+            revisions[key] = rev
+            starts[key, rev] = e["date"]
+        else:
+            require(revisions.setdefault(key, rev) == rev, "missing revision event")
+            require(starts.setdefault((key, rev), "0001-01-01") <= e["date"], "event before revision")
         seen[e["id"]] = e
 
 
@@ -99,18 +110,28 @@ def replay(events, at, disclosure="unknown"):
     rows = [e for e in history if e["revision"] == version]
     removed = {e["target"] for e in rows if e["event"] in {"corrected", "retracted"}}
     active = [e for e in rows if e["id"] not in removed]
-    edges = [e for e in active if "support" in e]
+    # A later review of one locator invalidates its previous editorial decision.
+    latest_edges = {}
+    for e in active:
+        if "support" in e or "availability" in e or e["event"] == "reviewed":
+            latest_edges[e["source"]] = e
+    edges = list(latest_edges.values())
     def latest(field, default="unknown"):
         return next((e[field] for e in reversed(active) if field in e), default)
     types = {e["event"] for e in active}
     kinds = latest("kinds", ["unknown"])
     access = latest("external")
-    if disclosure not in {"ok", "caveat"}:
+    blocked = next((e.get("external", "unknown") for e in history
+                    if e.get("external") not in {"ok", "caveat"}), None)
+    if blocked:
+        access = blocked
+    elif disclosure not in {"ok", "caveat"}:
         access = disclosure
-    elif access == "ok" and disclosure == "caveat":
+    elif disclosure == "caveat" or any(e.get("external") == "caveat" for e in history):
         access = "caveat"
     # A broken locator is not counterevidence. Never infer verification from access.
-    values = {e["support"] for e in edges if e.get("availability") == "available"}
+    values = {e.get("support", "unknown") if e.get("availability") == "available"
+              else "unknown" for e in edges}
     support = "unknown"
     if values == {"not_applicable"}:
         support = "not_applicable"
@@ -147,7 +168,8 @@ def replay(events, at, disclosure="unknown"):
     if "reproduction_failed" in types:
         level = "E2f"
     if ("preregistered" in types and "data_published" in types and "reproduced_by_memory" in types
-            and any(e["event"] == "preregistered" and e.get("registered_before_data") for e in active)
+            and min(e["date"] for e in active if e["event"] == "preregistered")
+            < min(e["date"] for e in active if e["event"] == "data_published")
             and "reproduction_failed" not in types):
         level = "E3"
     if "independent_replication" in types and not types & {"replication_failed", "reproduction_failed"}:
@@ -163,10 +185,10 @@ def replay(events, at, disclosure="unknown"):
             rank = "deprecated"
         elif (support == "supports" and life == "current" and fresh == "fresh"
               and not types & {"replication_failed", "reproduction_failed", "disputed"}
-              and any(e.get("preferred") and e["event"] == "reviewed" and e["support"] == "supports"
+              and any(e.get("preferred") and e["event"] == "reviewed" and e.get("support") == "supports"
                       and e.get("availability") == "available" for e in edges)):
             rank = "preferred"
-    if "refuted" in types or "withdrawn" in types:
+    if "refuted" in types or "withdrawn" in types or "retracted" in types:
         level = "unknown"
     return dict(support=support, evidence=level, life=life, freshness=fresh, external=access,
                 rank=rank, kind="mixed" if len(kinds) > 1 else kinds[0], kinds=kinds,
