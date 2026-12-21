@@ -1156,13 +1156,13 @@ def llms(D: dict, sizes: dict) -> str:
            f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} hypotheses. documented means a",
            f"> document says so, not that the claim is true. Machine-readable data (raw JSON): {RAW}docs/data/memory.json", "",
            "## Read first",
-           b("START.md", "START", "small entry point: how to answer a question from this memory in 3–4 reads, before any full dump"),
+           f"- [START]({RAW}START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
-           "", "## Full data (large; read START first)",
-           f"- [Memory as JSON]({RAW}docs/data/memory.json): all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
-           f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
+           "", "## Optional",
+           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
+           f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
                  ("ideas", "ideas, concepts, methods"), ("people", "people in public roles (name and role only)"),
@@ -1403,11 +1403,15 @@ def validate(files: dict[Path, str]) -> list[str]:
             break
         ep[k] -= 1
     # llms.txt links resolve to files of this tree
-    for url in re.findall(r"\((https://(?:github\.com|raw\.githubusercontent\.com)/[^)]+)\)", files[ROOT / "llms.txt"]):
+    eco = {f"https://github.com/AdvancedScientificResearchProjects/{r}" for r, _, _ in ECOSYSTEM}
+    for url in re.findall(r"https://(?:github\.com|raw\.githubusercontent\.com)/[^\s)>\]]+", files[ROOT / "llms.txt"]):
+        url = url.rstrip(".,;:")
         if url.startswith((BLOB, RAW)):
             p = url[len(BLOB if url.startswith(BLOB) else RAW):].split("#")[0]
             if not (ROOT / p).exists() and ROOT / p not in files:
                 errs.append(f"llms.txt: {p} does not exist")
+        elif url not in eco:
+            errs.append(f"llms.txt: URL is neither blob/ nor raw of this repo nor an ecosystem repo: {url}")
     return errs
 
 
