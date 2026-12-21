@@ -2,9 +2,10 @@
 import re
 
 IDENTIFIER = re.compile(r"jgt3h|m9h6g", re.I)
-POSITIVE = re.compile(r"regist(?:er|ration)|регистр|пререгист", re.I)
+POSITIVE = re.compile(r"regist(?:er|ration)|регистр|пререгист|protocol|протокол", re.I)
 NEGATED = re.compile(
-    r"not (?:a )?(?:pre-?)?registration|не (?:является )?(?:пред|пре)?регистраци\w*"
+    r"not a protocol|does not identify a DAAT protocol|не указывает на протокол DAAT"
+    r"|not (?:a )?(?:pre-?)?registration|не (?:является )?(?:пред|пре)?регистраци\w*"
     r"|does not establish pre-registration|neither record establishes a registration", re.I)
 
 
