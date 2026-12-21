@@ -658,6 +658,7 @@ facts:
     verdict: does_not
     code: tools/reproductions/aggregate/reproduce.py
     result: results.tsv:8
+    metric: P07
 - id: hyperbolic-blood-plasma.reanalysis-selection
   claim: For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072.
     Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological
@@ -678,3 +679,4 @@ facts:
     verdict: depends_on_choice
     code: tools/reproductions/aggregate/reproduce.py
     result: diagnostics.tsv:2
+    metric: P.max

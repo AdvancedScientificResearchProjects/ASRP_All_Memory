@@ -544,6 +544,7 @@ facts:
     verdict: does_not
     code: tools/reproductions/agro/reproduce.py
     result: results.tsv:38
+    metric: coherence.p
 - id: hyperbolic-agricultural.reanalysis-area
   claim: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni
     and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
@@ -562,6 +563,7 @@ facts:
     verdict: depends_on_choice
     code: tools/reproductions/agro/reproduce.py
     result: sensitivity.tsv:2
+    metric: area
 - id: hyperbolic-agricultural.reanalysis-density
   claim: The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison
     does not establish a plant-level effect.
@@ -580,11 +582,12 @@ facts:
     verdict: reproduces
     code: tools/reproductions/agro/reproduce.py
     result: sensitivity.tsv:3
+    metric: density
 - id: hyperbolic-agricultural.reanalysis-panel
   claim: The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent
     pairs.
   status: stated
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -598,6 +601,7 @@ facts:
     verdict: reproduces
     code: tools/reproductions/agro/reproduce.py
     result: results.tsv:4
+    metric: radish.total
 - id: hyperbolic-agricultural.reanalysis-classifier
   claim: The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries
     alone.
@@ -615,3 +619,4 @@ facts:
     verdict: no_data
     code: tools/reproductions/agro/reproduce.py
     result: results.tsv:41
+    metric: logreg.BA

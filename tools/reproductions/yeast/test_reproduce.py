@@ -86,6 +86,7 @@ class Audit(unittest.TestCase):
         self.assertEqual([(q[0],q[1]) for q in rows if q[8]==0 or q[9]==0],
                          [("O.B","0"),("O.B","17")])
         self.assertEqual(sum(q[7] for q in rows if q[6]=="depends_on_choice"),8)
+        self.assertEqual([(q[0], q[1]) for q in rows if not q[10]], [("O.B", "0"), ("O.B", "17")])
         self.assertEqual(len(set(q[-1] for q in rows)),1)
 
 

@@ -137,7 +137,7 @@ def results(data):
     strict = direct(data)
     left, right = [summaries(assign(data, side)) for side in ("left","right")]
     yield ("metric","group","published","exact_keys","left","right","verdict",
-           "exact_match","left_match","right_match","data","citation","commit")
+           "exact_match","left_match","right_match","any_primary_match","data","citation","commit")
     for claim in read("claims.tsv"):
         k,g,s = (claim[t] for t in ("metric","group","published"))
         x = strict[k,g]
@@ -157,7 +157,9 @@ def results(data):
         cite = " | ".join(t["path"]+":"+claim["line"] for t in refs)
         yield (k,g,s,fmt(x),fmt(a) if conditional else "",fmt(b) if conditional else "",
                status,int(matches(x,s)),int(matches(a,s)) if conditional else "",
-               int(matches(b,s)) if conditional else ""," ".join(i+":"+RANGES[i] for i in ids),cite,refs[0]["commit"])
+               int(matches(b,s)) if conditional else "",
+               int(matches(x,s) or (conditional and (matches(a,s) or matches(b,s)))),
+               " ".join(i+":"+RANGES[i] for i in ids),cite,refs[0]["commit"])
 
 
 def dependence(data):

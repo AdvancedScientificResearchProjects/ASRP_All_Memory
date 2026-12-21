@@ -23,3 +23,12 @@ class Tables(unittest.TestCase):
                         self.assertEqual(path.read_bytes(), (directory / path.name).read_bytes(), path.name)
                 for test in directory.glob("test_*.py"):
                     subprocess.run([sys.executable, "-B", str(test)], check=True)
+
+    def test_wrong_row(self):
+        from tools.reproduction_links import checked
+        record = dict(code="tools/reproductions/agro/reproduce.py", result="results.tsv:38",
+                      metric="coherence.p", verdict="does_not")
+        checked(dict(id="control", reproduction=record))
+        for change in [dict(result="results.tsv:39"), dict(verdict="reproduces")]:
+            with self.assertRaisesRegex(ValueError, "Wrong result"):
+                checked(dict(id="control", reproduction=record | change))

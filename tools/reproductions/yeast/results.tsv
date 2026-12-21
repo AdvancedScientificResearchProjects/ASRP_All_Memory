@@ -1,165 +1,165 @@
-metric	group	published	exact_keys	left	right	verdict	exact_match	left_match	right_match	data	citation	commit
-L.rows	0	180	180			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:31 | reports/2026-06-09_density-analysis/report_en.md:31	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.n	0	82	76	82	82	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.mean	0	112	111.75	112.109756098	112.109756098	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.median	0	107	109	107	107	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.B	0	0.580	0.581709877	0.582438095	0.582438095	depends_on_choice	0	0	0	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:93 | reports/2026-06-09_density-analysis/report_en.md:93	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.A	0	0.321	0.321692105	0.320707317	0.320707317	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:93 | reports/2026-06-09_density-analysis/report_en.md:93	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.n	0	180	180			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:123 | reports/2026-06-09_density-analysis/report_en.md:123	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.median	0	310	310			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:123 | reports/2026-06-09_density-analysis/report_en.md:123	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block2	0	95	95.135135135	94.666666667	94.666666667	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block3	0	128	127.512820513	127.930232558	127.930232558	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
-WO.rho	-	0.88	0.883345194			reproduces	1			W:2-399 O:2-973	reports/2026-06-09_density-analysis/report_ru.md:138 | reports/2026-06-09_density-analysis/report_en.md:138	ed9d059569a8ead0122d44e25c430f5781bfa598
-WO.n	-	398	398			reproduces	1			W:2-399 O:2-973	reports/2026-06-09_density-analysis/report_ru.md:138 | reports/2026-06-09_density-analysis/report_en.md:138	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.order	-	17>19>0>21	17>19>0>21	17>19>0>21	17>19>0>21	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:173 | reports/2026-06-09_density-analysis/report_en.md:173	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.rows	17	268	268			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:32 | reports/2026-06-09_density-analysis/report_en.md:32	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.n	17	112	106	112	112	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.mean	17	205	205.660377358	204.946428571	204.946428571	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.median	17	196	209.5	195.5	195.5	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.pct	17	+83	84.036131864	82.808736461	82.808736461	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.B	17	0.608	0.606292308	0.602115455	0.602115455	depends_on_choice	0	0	0	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:94 | reports/2026-06-09_density-analysis/report_en.md:94	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.A	17	0.433	0.433671698	0.432935714	0.432935714	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:94 | reports/2026-06-09_density-analysis/report_en.md:94	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.n	17	268	268			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.median	17	500	500			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.pct	17	+61	61.290322581			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block2	17	226	222.930232558	225.555555556	225.555555556	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block3	17	191	193.873015873	191.104477612	191.104477612	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
-OL.A.rho	-	0.89	0.892464675			reproduces	1			O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:139 | reports/2026-06-09_density-analysis/report_en.md:139	ed9d059569a8ead0122d44e25c430f5781bfa598
-OL.A.n	-	376	376			reproduces	1			O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:139 | reports/2026-06-09_density-analysis/report_en.md:139	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.A.order	-	17>19>0>21	17>19>0>21	17>19>0>21	17>19>0>21	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:174 | reports/2026-06-09_density-analysis/report_en.md:174	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.rows	19	251	251			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:33 | reports/2026-06-09_density-analysis/report_en.md:33	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.n	19	110	105	110	110	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.mean	19	118	117.028571429	118	118	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.median	19	116	115	115.5	115.5	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.pct	19	+5	4.723553851	5.253997607	5.253997607	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.B	19	0.572	0.571242	0.571681481	0.572307477	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:95 | reports/2026-06-09_density-analysis/report_en.md:95	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.A	19	0.342	0.341129524	0.341508182	0.341508182	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:95 | reports/2026-06-09_density-analysis/report_en.md:95	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.n	19	250	250			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.median	19	290	290			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.pct	19	-6	-6.451612903			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block2	19	94	92.531914894	94.326530612	94.326530612	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block3	19	137	136.879310345	137.016393443	137.016393443	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
-WL.rho	-	0.81	0.812851656			reproduces	1			W:2-399 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:140 | reports/2026-06-09_density-analysis/report_en.md:140	ed9d059569a8ead0122d44e25c430f5781bfa598
-WL.n	-	376	376			reproduces	1			W:2-399 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:140 | reports/2026-06-09_density-analysis/report_en.md:140	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.B.order	-	17>0>19>21	17>0>19>21	17>0>19>21	17>0>19>21	depends_on_choice	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:175 | reports/2026-06-09_density-analysis/report_en.md:175	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.rows	21	221	221			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:34 | reports/2026-06-09_density-analysis/report_en.md:34	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.n	21	94	90	94	94	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.mean	21	88	89.888888889	88.382978723	88.382978723	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.median	21	78	79	78.5	78.5	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.pct	21	-21	-19.562515536	-21.163882788	-21.163882788	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.B	21	0.460	0.452624706	0.459985556	0.460476923	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:96 | reports/2026-06-09_density-analysis/report_en.md:96	ed9d059569a8ead0122d44e25c430f5781bfa598
-O.A	21	0.259	0.262825556	0.25905	0.25905	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:96 | reports/2026-06-09_density-analysis/report_en.md:96	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.n	21	221	221			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.median	21	200	200			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.pct	21	-35	-35.483870968			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block2	21	64	66	64.431818182	64.431818182	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
-W.block3	21	109	110.791666667	109.46	109.46	depends_on_choice	0	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
-OL.B.rho	-	0.62	0.62267582			reproduces	1			O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:141 | reports/2026-06-09_density-analysis/report_en.md:141	ed9d059569a8ead0122d44e25c430f5781bfa598
-OL.B.n	-	370	370			reproduces	1			O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:141 | reports/2026-06-09_density-analysis/report_en.md:141	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.order	-	17>0>19>21	17>0>19>21			reproduces	1			L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:176 | reports/2026-06-09_density-analysis/report_en.md:176	ed9d059569a8ead0122d44e25c430f5781bfa598
-L.rows	-	920	920			reproduces	1			L:11-10130	results/llm_full/llm_full.json:10131	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.n	0	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:362	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.mean	0	2844.5	2844.5			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:363	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.0	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:373	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.1	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:374	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.2	0	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:375	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.0	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:378	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.1	0	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:379	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.2	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:380	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.3	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:381	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.0	0	3	3			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:384	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.1	0	3	3			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:385	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.2	0	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:386	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.n	17	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:391	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.mean	17	3472.2	3472.166666667			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:392	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.0	17	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:402	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.1	17	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:403	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.2	17	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:404	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.0	17	2	2			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:407	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.1	17	3	3			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:408	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.2	17	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:409	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.3	17	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:410	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.0	17	4	4			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:413	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.1	17	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:414	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.2	17	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:415	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.n	19	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:420	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.mean	19	2772.3	2772.333333333			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:421	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.0	19	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:431	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.1	19	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:432	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.2	19	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:433	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.0	19	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:436	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.1	19	5	5			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:437	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.2	19	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:438	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.3	19	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:439	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.0	19	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:442	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.1	19	4	4			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:443	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.2	19	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:444	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.n	21	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:449	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.mean	21	2622.2	2622.166666667			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:450	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.0	21	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:460	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.1	21	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:461	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k1.2	21	6	6			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:462	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.0	21	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:465	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.1	21	5	5			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:466	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.2	21	1	1			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:467	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k2.3	21	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:468	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.0	21	4	4			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:471	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.1	21	2	2			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:472	ed9d059569a8ead0122d44e25c430f5781bfa598
-D1.k3.2	21	0	0			reproduces	1			D1:21-358	results/llm_blind/blind_run_1.json:473	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.n	0	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:333	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	0	2366.7	2366.666666667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:334	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.median	0	2416.5	2416.5			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:335	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.min	0	1200	1200			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:336	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.max	0	3500	3500			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:337	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.sd	0	737.8	737.849758871			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:338	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k1.2	0	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:340	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.1	0	5	5			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:343	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.0	0	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:344	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.1	0	5	5			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:347	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.0	0	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:348	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.n	17	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:370	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	17	2955.5	2955.5			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:371	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.median	17	3083.0	3083			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:372	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.min	17	1900	1900			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:373	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.max	17	3667	3667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:374	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.sd	17	731.0	730.966962318			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:375	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k1.2	17	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:377	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.1	17	4	4			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:380	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.0	17	2	2			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:381	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.1	17	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:384	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.0	17	4	4			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:385	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.2	17	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:386	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.n	19	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:408	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	19	2655.7	2655.666666667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:409	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.median	19	2667.0	2667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:410	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.min	19	2267	2267			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:411	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.max	19	3000	3000			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:412	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.sd	19	255.2	255.171837527			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:413	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k1.2	19	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:415	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.1	19	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:418	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.1	19	4	4			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:421	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.2	19	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:422	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.0	19	1	1			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:423	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.n	21	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:445	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	21	2216.7	2216.666666667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:446	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.median	21	2583.5	2583.5			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:447	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.min	21	1000	1000			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:448	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.max	21	3000	3000			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:449	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.sd	21	848.2	848.187636474			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:450	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k1.2	21	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:452	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.1	21	6	6			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:455	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.0	21	3	3			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:458	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.1	21	3	3			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:459	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.n	pool	18	18			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:480	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	pool	2609.3	2609.277777778			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:481	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.median	pool	2667.0	2667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:482	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k1.2	pool	18	18			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:493	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.1	pool	16	16			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:489	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k2.0	pool	2	2			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:490	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.1	pool	8	8			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:484	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.0	pool	8	8			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:485	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.k3.2	pool	2	2			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:486	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	0	2366.7	2366.666666667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:505	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	0	2366.7	2366.666666667			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:508	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.mean	pool	2609.3	2609.277777778			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:509	ed9d059569a8ead0122d44e25c430f5781bfa598
-D2.diff	pool	242.6	242.611111111			reproduces	1			D2:15-328	results/llm_blind/blind_run_2.json:510	ed9d059569a8ead0122d44e25c430f5781bfa598
+metric	group	published	exact_keys	left	right	verdict	exact_match	left_match	right_match	any_primary_match	data	citation	commit
+L.rows	0	180	180			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:31 | reports/2026-06-09_density-analysis/report_en.md:31	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.n	0	82	76	82	82	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.mean	0	112	111.75	112.109756098	112.109756098	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.median	0	107	109	107	107	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:78 | reports/2026-06-09_density-analysis/report_en.md:78	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.B	0	0.580	0.581709877	0.582438095	0.582438095	depends_on_choice	0	0	0	0	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:93 | reports/2026-06-09_density-analysis/report_en.md:93	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.A	0	0.321	0.321692105	0.320707317	0.320707317	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:93 | reports/2026-06-09_density-analysis/report_en.md:93	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.n	0	180	180			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:123 | reports/2026-06-09_density-analysis/report_en.md:123	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.median	0	310	310			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:123 | reports/2026-06-09_density-analysis/report_en.md:123	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block2	0	95	95.135135135	94.666666667	94.666666667	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block3	0	128	127.512820513	127.930232558	127.930232558	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
+WO.rho	-	0.88	0.883345194			reproduces	1			1	W:2-399 O:2-973	reports/2026-06-09_density-analysis/report_ru.md:138 | reports/2026-06-09_density-analysis/report_en.md:138	ed9d059569a8ead0122d44e25c430f5781bfa598
+WO.n	-	398	398			reproduces	1			1	W:2-399 O:2-973	reports/2026-06-09_density-analysis/report_ru.md:138 | reports/2026-06-09_density-analysis/report_en.md:138	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.order	-	17>19>0>21	17>19>0>21	17>19>0>21	17>19>0>21	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:173 | reports/2026-06-09_density-analysis/report_en.md:173	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.rows	17	268	268			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:32 | reports/2026-06-09_density-analysis/report_en.md:32	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.n	17	112	106	112	112	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.mean	17	205	205.660377358	204.946428571	204.946428571	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.median	17	196	209.5	195.5	195.5	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.pct	17	+83	84.036131864	82.808736461	82.808736461	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:79 | reports/2026-06-09_density-analysis/report_en.md:79	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.B	17	0.608	0.606292308	0.602115455	0.602115455	depends_on_choice	0	0	0	0	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:94 | reports/2026-06-09_density-analysis/report_en.md:94	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.A	17	0.433	0.433671698	0.432935714	0.432935714	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:94 | reports/2026-06-09_density-analysis/report_en.md:94	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.n	17	268	268			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.median	17	500	500			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.pct	17	+61	61.290322581			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:124 | reports/2026-06-09_density-analysis/report_en.md:124	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block2	17	226	222.930232558	225.555555556	225.555555556	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block3	17	191	193.873015873	191.104477612	191.104477612	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
+OL.A.rho	-	0.89	0.892464675			reproduces	1			1	O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:139 | reports/2026-06-09_density-analysis/report_en.md:139	ed9d059569a8ead0122d44e25c430f5781bfa598
+OL.A.n	-	376	376			reproduces	1			1	O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:139 | reports/2026-06-09_density-analysis/report_en.md:139	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.A.order	-	17>19>0>21	17>19>0>21	17>19>0>21	17>19>0>21	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:174 | reports/2026-06-09_density-analysis/report_en.md:174	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.rows	19	251	251			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:33 | reports/2026-06-09_density-analysis/report_en.md:33	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.n	19	110	105	110	110	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.mean	19	118	117.028571429	118	118	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.median	19	116	115	115.5	115.5	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.pct	19	+5	4.723553851	5.253997607	5.253997607	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:80 | reports/2026-06-09_density-analysis/report_en.md:80	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.B	19	0.572	0.571242	0.571681481	0.572307477	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:95 | reports/2026-06-09_density-analysis/report_en.md:95	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.A	19	0.342	0.341129524	0.341508182	0.341508182	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:95 | reports/2026-06-09_density-analysis/report_en.md:95	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.n	19	250	250			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.median	19	290	290			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.pct	19	-6	-6.451612903			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:125 | reports/2026-06-09_density-analysis/report_en.md:125	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block2	19	94	92.531914894	94.326530612	94.326530612	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block3	19	137	136.879310345	137.016393443	137.016393443	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
+WL.rho	-	0.81	0.812851656			reproduces	1			1	W:2-399 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:140 | reports/2026-06-09_density-analysis/report_en.md:140	ed9d059569a8ead0122d44e25c430f5781bfa598
+WL.n	-	376	376			reproduces	1			1	W:2-399 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:140 | reports/2026-06-09_density-analysis/report_en.md:140	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.B.order	-	17>0>19>21	17>0>19>21	17>0>19>21	17>0>19>21	depends_on_choice	1	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:175 | reports/2026-06-09_density-analysis/report_en.md:175	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.rows	21	221	221			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:34 | reports/2026-06-09_density-analysis/report_en.md:34	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.n	21	94	90	94	94	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.mean	21	88	89.888888889	88.382978723	88.382978723	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.median	21	78	79	78.5	78.5	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.pct	21	-21	-19.562515536	-21.163882788	-21.163882788	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:81 | reports/2026-06-09_density-analysis/report_en.md:81	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.B	21	0.460	0.452624706	0.459985556	0.460476923	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:96 | reports/2026-06-09_density-analysis/report_en.md:96	ed9d059569a8ead0122d44e25c430f5781bfa598
+O.A	21	0.259	0.262825556	0.25905	0.25905	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:96 | reports/2026-06-09_density-analysis/report_en.md:96	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.n	21	221	221			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.median	21	200	200			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.pct	21	-35	-35.483870968			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:126 | reports/2026-06-09_density-analysis/report_en.md:126	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block2	21	64	66	64.431818182	64.431818182	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:106 | reports/2026-06-09_density-analysis/report_en.md:106	ed9d059569a8ead0122d44e25c430f5781bfa598
+W.block3	21	109	110.791666667	109.46	109.46	depends_on_choice	0	1	1	1	O:2-973 W:2-399 L:11-10130 D2:15-328	reports/2026-06-09_density-analysis/report_ru.md:107 | reports/2026-06-09_density-analysis/report_en.md:107	ed9d059569a8ead0122d44e25c430f5781bfa598
+OL.B.rho	-	0.62	0.62267582			reproduces	1			1	O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:141 | reports/2026-06-09_density-analysis/report_en.md:141	ed9d059569a8ead0122d44e25c430f5781bfa598
+OL.B.n	-	370	370			reproduces	1			1	O:2-973 L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:141 | reports/2026-06-09_density-analysis/report_en.md:141	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.order	-	17>0>19>21	17>0>19>21			reproduces	1			1	L:11-10130	reports/2026-06-09_density-analysis/report_ru.md:176 | reports/2026-06-09_density-analysis/report_en.md:176	ed9d059569a8ead0122d44e25c430f5781bfa598
+L.rows	-	920	920			reproduces	1			1	L:11-10130	results/llm_full/llm_full.json:10131	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.n	0	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:362	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.mean	0	2844.5	2844.5			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:363	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.0	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:373	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.1	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:374	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.2	0	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:375	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.0	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:378	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.1	0	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:379	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.2	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:380	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.3	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:381	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.0	0	3	3			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:384	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.1	0	3	3			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:385	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.2	0	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:386	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.n	17	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:391	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.mean	17	3472.2	3472.166666667			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:392	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.0	17	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:402	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.1	17	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:403	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.2	17	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:404	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.0	17	2	2			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:407	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.1	17	3	3			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:408	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.2	17	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:409	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.3	17	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:410	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.0	17	4	4			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:413	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.1	17	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:414	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.2	17	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:415	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.n	19	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:420	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.mean	19	2772.3	2772.333333333			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:421	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.0	19	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:431	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.1	19	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:432	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.2	19	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:433	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.0	19	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:436	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.1	19	5	5			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:437	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.2	19	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:438	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.3	19	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:439	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.0	19	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:442	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.1	19	4	4			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:443	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.2	19	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:444	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.n	21	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:449	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.mean	21	2622.2	2622.166666667			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:450	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.0	21	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:460	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.1	21	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:461	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k1.2	21	6	6			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:462	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.0	21	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:465	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.1	21	5	5			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:466	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.2	21	1	1			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:467	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k2.3	21	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:468	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.0	21	4	4			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:471	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.1	21	2	2			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:472	ed9d059569a8ead0122d44e25c430f5781bfa598
+D1.k3.2	21	0	0			reproduces	1			1	D1:21-358	results/llm_blind/blind_run_1.json:473	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.n	0	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:333	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	0	2366.7	2366.666666667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:334	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.median	0	2416.5	2416.5			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:335	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.min	0	1200	1200			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:336	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.max	0	3500	3500			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:337	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.sd	0	737.8	737.849758871			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:338	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k1.2	0	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:340	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.1	0	5	5			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:343	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.0	0	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:344	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.1	0	5	5			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:347	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.0	0	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:348	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.n	17	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:370	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	17	2955.5	2955.5			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:371	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.median	17	3083.0	3083			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:372	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.min	17	1900	1900			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:373	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.max	17	3667	3667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:374	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.sd	17	731.0	730.966962318			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:375	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k1.2	17	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:377	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.1	17	4	4			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:380	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.0	17	2	2			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:381	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.1	17	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:384	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.0	17	4	4			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:385	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.2	17	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:386	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.n	19	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:408	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	19	2655.7	2655.666666667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:409	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.median	19	2667.0	2667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:410	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.min	19	2267	2267			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:411	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.max	19	3000	3000			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:412	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.sd	19	255.2	255.171837527			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:413	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k1.2	19	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:415	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.1	19	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:418	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.1	19	4	4			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:421	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.2	19	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:422	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.0	19	1	1			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:423	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.n	21	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:445	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	21	2216.7	2216.666666667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:446	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.median	21	2583.5	2583.5			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:447	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.min	21	1000	1000			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:448	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.max	21	3000	3000			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:449	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.sd	21	848.2	848.187636474			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:450	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k1.2	21	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:452	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.1	21	6	6			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:455	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.0	21	3	3			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:458	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.1	21	3	3			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:459	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.n	pool	18	18			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:480	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	pool	2609.3	2609.277777778			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:481	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.median	pool	2667.0	2667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:482	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k1.2	pool	18	18			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:493	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.1	pool	16	16			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:489	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k2.0	pool	2	2			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:490	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.1	pool	8	8			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:484	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.0	pool	8	8			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:485	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.k3.2	pool	2	2			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:486	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	0	2366.7	2366.666666667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:505	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	0	2366.7	2366.666666667			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:508	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.mean	pool	2609.3	2609.277777778			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:509	ed9d059569a8ead0122d44e25c430f5781bfa598
+D2.diff	pool	242.6	242.611111111			reproduces	1			1	D2:15-328	results/llm_blind/blind_run_2.json:510	ed9d059569a8ead0122d44e25c430f5781bfa598

@@ -322,7 +322,7 @@ The 10/10 tally reproduces for repeated model judgements on one image pair. It d
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L4)
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
 - **Say (EN):** The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
 - **Говорить (RU):** Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
 

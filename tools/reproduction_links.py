@@ -23,6 +23,13 @@ def checked(fact):
     lines = (ROOT / path).read_text().splitlines()
     if not 2 <= int(number) <= len(lines):
         raise ValueError('Missing reproduction result for ' + fact['id'])
+    fields = lines[int(number) - 1].split('\t')
+    header = lines[0].split('\t')
+    metric = fields[1] if fields[0] == 'qtdsa' else (
+        fields[0] + '/' + fields[1] if path.parent.name == 'yeast' else fields[0])
+    if metric != rec['metric'] or ('verdict' in header and
+                                   fields[header.index('verdict')] != rec['verdict']):
+        raise ValueError('Wrong result row for ' + fact['id'])
     labels = LABELS[rec['verdict']]
     return labels, code, str(path) + '#L' + number
 

@@ -415,3 +415,4 @@ facts:
     verdict: no_data
     code: tools/reproductions/qtdsa/reproduce.py
     result: results.tsv:20
+    metric: resolution_observed

@@ -8537,6 +8537,7 @@
    "neuron": "hyperbolic-agricultural",
    "reproduction": {
     "code": "tools/reproductions/agro/reproduce.py",
+    "metric": "area",
     "result": "sensitivity.tsv:2",
     "verdict": "depends_on_choice"
    },
@@ -8560,6 +8561,7 @@
    "neuron": "hyperbolic-agricultural",
    "reproduction": {
     "code": "tools/reproductions/agro/reproduce.py",
+    "metric": "logreg.BA",
     "result": "results.tsv:41",
     "verdict": "no_data"
    },
@@ -8583,6 +8585,7 @@
    "neuron": "hyperbolic-agricultural",
    "reproduction": {
     "code": "tools/reproductions/agro/reproduce.py",
+    "metric": "coherence.p",
     "result": "results.tsv:38",
     "verdict": "does_not"
    },
@@ -8606,6 +8609,7 @@
    "neuron": "hyperbolic-agricultural",
    "reproduction": {
     "code": "tools/reproductions/agro/reproduce.py",
+    "metric": "density",
     "result": "sensitivity.tsv:3",
     "verdict": "reproduces"
    },
@@ -8629,13 +8633,14 @@
    "neuron": "hyperbolic-agricultural",
    "reproduction": {
     "code": "tools/reproductions/agro/reproduce.py",
+    "metric": "radish.total",
     "result": "results.tsv:4",
     "verdict": "reproduces"
    },
    "say_en": "The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.",
    "say_ru": "Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80",
-   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L80",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82",
    "status": "stated",
    "supersedes": null,
    "unit": null,
@@ -9372,6 +9377,7 @@
    "neuron": "hyperbolic-blood-plasma",
    "reproduction": {
     "code": "tools/reproductions/aggregate/reproduce.py",
+    "metric": "P.max",
     "result": "diagnostics.tsv:2",
     "verdict": "depends_on_choice"
    },
@@ -9395,6 +9401,7 @@
    "neuron": "hyperbolic-blood-plasma",
    "reproduction": {
     "code": "tools/reproductions/aggregate/reproduce.py",
+    "metric": "P07",
     "result": "results.tsv:8",
     "verdict": "does_not"
    },
@@ -10462,6 +10469,7 @@
    "neuron": "hyperbolic-saccharomyces",
    "reproduction": {
     "code": "tools/reproductions/yeast/reproduce.py",
+    "metric": "WO/all",
     "result": "dependence.tsv:3",
     "verdict": "reproduces"
    },
@@ -10485,13 +10493,14 @@
    "neuron": "hyperbolic-saccharomyces",
    "reproduction": {
     "code": "tools/reproductions/yeast/reproduce.py",
+    "metric": "W.pct/17",
     "result": "results.tsv:19",
     "verdict": "depends_on_choice"
    },
    "say_en": "The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.",
    "say_ru": "Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась.",
-   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78",
-   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78",
+   "source": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79",
+   "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79",
    "status": "stated",
    "supersedes": null,
    "unit": null,
@@ -10508,6 +10517,7 @@
    "neuron": "hyperbolic-saccharomyces",
    "reproduction": {
     "code": "tools/reproductions/yeast/reproduce.py",
+    "metric": "ABC/19",
     "result": "mix.tsv:4",
     "verdict": "depends_on_choice"
    },
@@ -16489,6 +16499,7 @@
    "neuron": "qtdsa",
    "reproduction": {
     "code": "tools/reproductions/qtdsa/reproduce.py",
+    "metric": "resolution_observed",
     "result": "results.tsv:20",
     "verdict": "no_data"
    },
@@ -20130,6 +20141,7 @@
    "neuron": "uap-reverse-engineering",
    "reproduction": {
     "code": "tools/reproductions/aggregate/reproduce.py",
+    "metric": "U05",
     "result": "results.tsv:34",
     "verdict": "reproduces"
    },
@@ -20153,6 +20165,7 @@
    "neuron": "uap-reverse-engineering",
    "reproduction": {
     "code": "tools/reproductions/aggregate/reproduce.py",
+    "metric": "U10",
     "result": "results.tsv:39",
     "verdict": "depends_on_choice"
    },

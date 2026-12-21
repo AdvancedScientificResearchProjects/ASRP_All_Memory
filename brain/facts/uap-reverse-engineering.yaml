@@ -615,6 +615,7 @@ facts:
     verdict: reproduces
     code: tools/reproductions/aggregate/reproduce.py
     result: results.tsv:34
+    metric: U05
 - id: uap-reverse-engineering.reanalysis-sd
   claim: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range
     and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the
@@ -635,3 +636,4 @@ facts:
     verdict: depends_on_choice
     code: tools/reproductions/aggregate/reproduce.py
     result: results.tsv:39
+    metric: U10
