@@ -43,8 +43,8 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/FUNDING.md:21
   also:
-  - sources/ecosystem-map/docs/FUNDING.md:76
-  - sources/ecosystem-map/docs/FUNDING.md:77
+  - sources/ecosystem-map/docs/FUNDING.md:95
+  - sources/ecosystem-map/docs/FUNDING.md:96
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: 'no'
@@ -58,7 +58,7 @@ facts:
   claim: The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is registration
     in a submission portal, not an award.
   status: proven
-  source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:59
+  source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:60
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: 'no'
@@ -92,8 +92,8 @@ facts:
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:64
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:74
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:162
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:163
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:164
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:165
   as_of: '2026-11-20'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -140,7 +140,7 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
   also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:157
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:159
   as_of: '2026-11-20'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -175,10 +175,10 @@ facts:
     grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same
     list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
   status: stated
-  source: sources/ecosystem-map/docs/ROADMAP.md:91
+  source: sources/ecosystem-map/docs/ROADMAP.md:93
   also:
-  - sources/ecosystem-map/docs/ROADMAP.md:24
-  - sources/ecosystem-map/docs/ROADMAP.md:93
+  - sources/ecosystem-map/docs/ROADMAP.md:26
+  - sources/ecosystem-map/docs/ROADMAP.md:95
   as_of: '2026-12-12'
   checked: '2026-12-21'
   external: 'no'
@@ -739,7 +739,7 @@ facts:
   claim: The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the
     lists are the project's own, dated 2026-Q2.
   status: stated
-  source: sources/ecosystem-map/README.md:45
+  source: sources/ecosystem-map/README.md:93
   as_of: '2026-06-30'
   checked: '2026-12-21'
   external: caveat
@@ -753,7 +753,7 @@ facts:
   claim: The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection
     or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
   status: stated
-  source: sources/ecosystem-map/README.md:45
+  source: sources/ecosystem-map/README.md:93
   as_of: '2026-06-30'
   checked: '2026-12-21'
   external: caveat
@@ -796,7 +796,7 @@ facts:
   claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate
     (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
   status: stated
-  source: sources/ecosystem-map/README.md:130
+  source: sources/ecosystem-map/docs/VALUATION.md:45
   as_of: '2026-12-01'
   checked: '2026-12-21'
   external: caveat
@@ -811,7 +811,7 @@ facts:
   claim: The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500
     USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
   status: stated
-  source: sources/ecosystem-map/README.md:117
+  source: sources/ecosystem-map/docs/VALUATION.md:32
   as_of: '2026-12-01'
   checked: '2026-12-21'
   external: caveat

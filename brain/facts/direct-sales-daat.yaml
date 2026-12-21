@@ -20,7 +20,7 @@ facts:
   claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000
     USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.
   status: stated
-  source: sources/ecosystem-map/README.md:129
+  source: sources/ecosystem-map/docs/VALUATION.md:44
   as_of: '2026-12-01'
   checked: '2026-12-21'
   external: caveat

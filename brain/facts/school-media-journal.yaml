@@ -5,7 +5,7 @@ facts:
   claim: Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article text;
     the account link, journal links from media and school-to-study biodata are claims without evidence.
   status: open
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:157
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:159
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: 'no'

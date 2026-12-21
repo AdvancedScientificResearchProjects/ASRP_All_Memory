@@ -84,7 +84,7 @@
   why: osf.io/Jgt3h is called the yeast preregistration in ecosystem-map but the plants/fish-caviar one in v1 memory; the
     yeast repo cites osf.io/vxkum.
   evidence:
-  - sources/ecosystem-map/README.ru.md:346
+  - sources/ecosystem-map/README.ru.md:461
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:20
   found_by: fill:G2
   found_at: 2026-11-20
@@ -339,7 +339,7 @@
     to nothing else. Same error class, different lines.'
   evidence:
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
-  - sources/ecosystem-map/README.ru.md:346
+  - sources/ecosystem-map/README.ru.md:461
   - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -1061,7 +1061,7 @@
   why: mentioned together in 5 files across 5 sources (npmi 0.59)
   evidence:
   - sources/ecosystem-map/docs/OUTREACH.md:58
-  - sources/ecosystem-map/docs/OUTREACH.ru.md:89
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:86
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:44
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1508,8 +1508,8 @@
   confidence: medium
   why: mentioned together in 12 files across 5 sources (npmi 0.49)
   evidence:
-  - sources/ecosystem-map/docs/OUTREACH.md:64
-  - sources/ecosystem-map/docs/OUTREACH.ru.md:64
+  - sources/ecosystem-map/docs/OUTREACH.md:62
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:62
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:56
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1545,8 +1545,8 @@
   why: mentioned together in 14 files across 6 sources (npmi 0.47)
   evidence:
   - closed ASRP materials
-  - sources/ecosystem-map/docs/OUTREACH.md:85
-  - sources/ecosystem-map/docs/OUTREACH.ru.md:85
+  - sources/ecosystem-map/docs/OUTREACH.md:83
+  - sources/ecosystem-map/docs/OUTREACH.ru.md:83
   found_by: script:weave
   found_at: '2026-11-20'
 - from: channel-19-21-taxonomy
@@ -1651,7 +1651,7 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.41)
   evidence:
-  - sources/ecosystem-map/graph/preview.html:275
+  - sources/ecosystem-map/graph/preview.html:278
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'

@@ -5,7 +5,7 @@ facts:
   claim: Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response,
     autonomic metrics) that feeds publications, GFS forecasts and GMS tokens; marked NOT VERIFIED.
   status: open
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:162
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:164
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: 'no'
