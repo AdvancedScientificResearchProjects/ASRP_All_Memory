@@ -10,7 +10,7 @@
 
 ## Study information and hypothesis
 
-Check the aggregate 11/19 under a 1/3 reference. An exact tail reproduces the reported p = 0.027.
+Check the aggregate 11/19 under a 1/3 reference. Tested statement: an exact tail reproduces the reported p = 0.027. The recalculation below gives 0.024072.
 
 The prediction and decision rule are proposed here after seeing the cited summaries. Numbers described as reported below belong to those sources. No prospective claim.
 

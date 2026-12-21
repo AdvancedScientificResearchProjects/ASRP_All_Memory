@@ -1014,6 +1014,12 @@ def index_page(D: dict, key: str, lang: str) -> str:
                                   f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
             num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
             out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T(f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
+        hub = D["F"].get("kazpatent.hub-7-applications-6-families")
+        if hub and hub.get("external") in ("ok", "caveat"):  # the table lists neurons; the registry count lives in one fact
+            out += ["", T(f"This table lists only the applications that have a neuron of their own in this memory ({len(D['patents'])}). "
+                          f"The count and stages of all applications listed in the Patents Hub registry are in one fact:{fref(hub, frm)}.",
+                          f"В таблице только заявки, у которых в этой памяти есть собственный нейрон ({len(D['patents'])}). "
+                          f"Число и стадии всех заявок из реестра Patents Hub — в одном факте:{fref(hub, frm)}.")]
         out += ["", T("## Cited works with a DOI", "## Цитируемые работы с DOI"), "",
                 T("Works by others that ASRP texts or studies cite; listed so the citations can be followed.",
                   "Работы других авторов, на которые ссылаются тексты и исследования ASRP; перечислены, чтобы по ссылкам можно было пройти."), "",

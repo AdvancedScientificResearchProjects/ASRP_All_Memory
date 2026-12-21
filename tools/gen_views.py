@@ -463,9 +463,9 @@ def extra_views(ents, facts):
         lines = [f"# {T('Student and course-buyer brief', 'Справка для студента и покупателя курса')}\n", _intro(T),
                  "\n" + T(f"This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; {excl_n} facts with health wording are left out.",
                            f"Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией; описания курсов взяты из каталога - проверяйте страницу школы; фактов с медицинской формулировкой исключено: {excl_n}."),
-                 f"\n## {T('Courses and status', 'Курсы и статус')} ({len(its['main'])})\n"]
+                 f"\n## {T('Courses and status', 'Курсы и статус')} ({T('facts', 'фактов')}: {len(its['main'])})\n"]
         _fact_block(lines, its["main"], ru, T, out)
-        lines.append(f"\n## {T('Language', 'Язык')} ({len(its['lang'])})\n")
+        lines.append(f"\n## {T('Language', 'Язык')} ({T('facts', 'фактов')}: {len(its['lang'])})\n")
         if its["lang"]:
             _fact_block(lines, its["lang"], ru, T, out)
         else:
