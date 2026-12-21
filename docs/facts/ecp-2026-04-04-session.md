@@ -11,7 +11,7 @@ Not for outside use (status: stated): The label is used inconsistently.
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: no
 - **Review (2026-12-21):** current · next —
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003

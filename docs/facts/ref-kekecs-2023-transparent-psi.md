@@ -11,7 +11,7 @@ Not for outside use (status: stated): A large registered 2023 replication found 
 
 - **Status:** stated · **as of** 2023 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
-- **Author:** unknown
+- **Author:** Zoltan Kekecs; Bence Palfi; Barnabas Szaszi; Peter Szecsi; Mark Zrubka; Marton Kovacs; Bence E. Bakos; Denis Cousineau; Patrizio Tressoldi; Kathleen Schmidt; Massimo Grassi; Thomas Rhys Evans; Yuki Yamada; Jeremy K. Miller; Huanxu Liu; Fumiya Yonemitsu; Dmitrii Dubrov; Jan Philipp Röer; Marvin Becker; Roxane Schnepper; Atsunori Ariga; Patrícia Arriaga; Raquel Oliveira; Nele Põldver; Kairi Kreegipuu; Braeden Hall; Sera Wiechert; Bruno Verschuere; Kyra Girán; Balazs Aczel
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1098/rsos.191375

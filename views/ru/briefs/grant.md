@@ -296,7 +296,7 @@
 
 <details><summary><b>Архитектурная статья GMS / GFS</b> (3)</summary>
 
-- DOI журнала 10.33140/JIBF.03.01.03. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
@@ -305,7 +305,7 @@
 <details><summary><b>Гривцова — диагностика и управление стрессом</b> (4)</summary>
 
 - Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9. (с оговоркой) <sub>[pub-grivtsova-stress.dates-and-pages](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
-- DOI журнала 10.58372/2835-6276.1206. (с оговоркой) <sub>[pub-grivtsova-stress.doi](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
+- Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD. (с оговоркой) <sub>[pub-grivtsova-stress.doi](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
 - Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206). (с оговоркой) <sub>[pub-grivtsova-stress.published-2024](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
 - Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ. (с оговоркой) <sub>[pub-grivtsova-stress.venue-status-2026-11-20](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)</sub>
 

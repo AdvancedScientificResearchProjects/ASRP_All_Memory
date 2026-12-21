@@ -11,7 +11,7 @@ The review shows that low statistical power in small neuroscience studies inflat
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Katherine S. Button; John P. A. Ioannidis; Claire Mokrysz; Brian A. Nosek; Jonathan Flint; Emma S. J. Robinson; Marcus R. Munafò
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1038/nrn3475

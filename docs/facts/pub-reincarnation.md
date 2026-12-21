@@ -37,7 +37,7 @@ The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dr
 
 - **Status:** stated · **as of** 2026-05-17 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
@@ -66,7 +66,7 @@ Publication #9 'Reincarnation...' DOI 10.66082/asrp-2026-002, 2026-05-17; self-p
 
 - **Status:** stated · **as of** 2026-05-17 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
