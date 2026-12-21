@@ -11,15 +11,22 @@
 
 ## business-ip
 
-<details><summary><b>US-копирайты</b> (2)</summary>
+<details><summary><b>US-копирайты</b> (3)</summary>
 
 - Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>us-copyrights.four-registrations</sub>
+- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (с оговоркой) <sub>us-copyrights.hub-three-related</sub>
 - TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>us-copyrights.not-a-patent</sub>
 
 </details>
 
 
 ## commerce
+
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
+
+- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (с оговоркой) <sub>direct-sales-daat.stated-10-units-prepaid</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+
+</details>
 
 <details><summary><b>Patrons</b> (2)</summary>
 
@@ -37,9 +44,10 @@
 
 ## company
 
-<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (2)</summary>
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (3)</summary>
 
 - Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>asrp.ror-id</sub>
+- Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта). (с оговоркой) <sub>asrp.team-cbe-cofounder</sub>
 - ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>asrp.three-cores</sub>
 
 </details>
@@ -146,6 +154,15 @@
 
 
 ## science
+
+<details><summary><b>Kazpatent</b> (4)</summary>
+
+- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (с оговоркой) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
+- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>kazpatent.hub-7-applications-6-families</sub>
+- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>kazpatent.no-grant-documented</sub>
+- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+
+</details>
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 

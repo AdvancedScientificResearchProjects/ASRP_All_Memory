@@ -4124,6 +4124,63 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.components-active-development-12",
+   "identifier": "asrp-ecosystem-map.components-active-development-12",
+   "text": "The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-06-30",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.components-live-4",
+   "identifier": "asrp-ecosystem-map.components-live-4",
+   "text": "The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-06-30",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.components-planned-3",
+   "identifier": "asrp-ecosystem-map.components-planned-3",
+   "text": "The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-06-30",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.designed-data-flow",
    "identifier": "asrp-ecosystem-map.designed-data-flow",
    "text": "The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate; its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.",
@@ -4713,6 +4770,101 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.model-asset-core-1-28m",
+   "identifier": "asrp-ecosystem-map.model-asset-core-1-28m",
+   "text": "Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.model-base-scenario-4-6m",
+   "identifier": "asrp-ecosystem-map.model-base-scenario-4-6m",
+   "text": "Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.model-repo-portfolio-1-81m",
+   "identifier": "asrp-ecosystem-map.model-repo-portfolio-1-81m",
+   "text": "Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.model-upside-scenario-10-22m",
+   "identifier": "asrp-ecosystem-map.model-upside-scenario-10-22m",
+   "text": "Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.model-web-properties-140-7k",
+   "identifier": "asrp-ecosystem-map.model-web-properties-140-7k",
+   "text": "Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education) are valued at 140.7 thousand USD from measured content plus platform analogies.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.one-account-claim",
    "identifier": "asrp-ecosystem-map.one-account-claim",
    "text": "The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence table marks this NOT VERIFIED.",
@@ -4779,6 +4931,63 @@
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-11-20",
    "dateModified": "2026-11-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.stated-chocolate-60-bars",
+   "identifier": "asrp-ecosystem-map.stated-chocolate-60-bars",
+   "text": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.stated-product-revenue-38240",
+   "identifier": "asrp-ecosystem-map.stated-product-revenue-38240",
+   "text": "The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.studies-seven-stated",
+   "identifier": "asrp-ecosystem-map.studies-seven-stated",
+   "text": "The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal, Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-06-30",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -8380,6 +8589,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.team-cbe-cofounder",
+   "identifier": "asrp.team-cbe-cofounder",
+   "text": "The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-11-17",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.team-roles-stated",
    "identifier": "asrp.team-roles-stated",
    "text": "The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page and was not compared with it.",
@@ -9573,6 +9801,25 @@
    "keywords": [
     "status: stated",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-direct-sales-daat.stated-10-units-prepaid",
+   "identifier": "direct-sales-daat.stated-10-units-prepaid",
+   "text": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
    ]
   },
   {
@@ -12973,6 +13220,82 @@
    },
    "keywords": [
     "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kazpatent.filed-by-individuals-no-assignment",
+   "identifier": "kazpatent.filed-by-individuals-no-assignment",
+   "text": "The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment of the applications to the company is documented (as of 2026-06-06).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-06-06",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kazpatent.hub-7-applications-6-families",
+   "identifier": "kazpatent.hub-7-applications-6-families",
+   "text": "The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010) filed through Kazpatent as receiving office.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-07-14",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kazpatent.no-grant-documented",
+   "identifier": "kazpatent.no-grant-documented",
+   "text": "The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents (as of each card's source date, latest stage date 2026-07-14).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-07-14",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kazpatent.pct-deemed-withdrawn-2026-05-12",
+   "identifier": "kazpatent.pct-deemed-withdrawn-2026-05-12",
+   "text": "PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3), per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-05-12",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
     "external use: caveat"
    ]
   },
@@ -20559,6 +20882,82 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-10-dois",
+   "identifier": "research-hub.registry-10-dois",
+   "text": "The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI - 3 under ASRP's own prefix 10.66082 (ASRP Science, Crossref type dataset), 1 OSF preprint and 6 with outside publishers (4 typed journal-article, 2 typed proposal); the BCI technical review has no DOI.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-14-studies",
+   "identifier": "research-hub.registry-14-studies",
+   "text": "The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-5-public-studies",
+   "identifier": "research-hub.registry-5-public-studies",
+   "text": "Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (agricultural, blood plasma, yeast, UAP reverse engineering, QTDSA) and 9 private.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-8-families",
+   "identifier": "research-hub.registry-8-families",
+   "text": "The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-researchgate-lab.profiles",
    "identifier": "researchgate-lab.profiles",
    "text": "ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md); the page returned 403 to automated checks (not verified).",
@@ -22606,6 +23005,25 @@
    },
    "keywords": [
     "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-us-copyrights.hub-three-related",
+   "identifier": "us-copyrights.hub-three-related",
+   "text": "The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-us-copyrights"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
     "external use: caveat"
    ]
   },

@@ -177,3 +177,51 @@ LLM image analysis done with labels or the hypothesis visible is biased by that 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Говорить (RU):** Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma.
+
+<a id="research-hub.registry-10-dois"></a>
+
+### `research-hub.registry-10-dois`
+
+The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI - 3 under ASRP's own prefix 10.66082 (ASRP Science, Crossref type dataset), 1 OSF preprint and 6 with outside publishers (4 typed journal-article, 2 typed proposal); the BCI technical review has no DOI.
+
+- **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Value:** 10 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint.
+- **Говорить (RU):** В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт.
+
+<a id="research-hub.registry-14-studies"></a>
+
+### `research-hub.registry-14-studies`
+
+The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
+
+- **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Value:** 14 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The ASRP Research Hub lists 14 studies.
+- **Говорить (RU):** В научном хабе ASRP перечислено 14 исследований.
+
+<a id="research-hub.registry-5-public-studies"></a>
+
+### `research-hub.registry-5-public-studies`
+
+Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (agricultural, blood plasma, yeast, UAP reverse engineering, QTDSA) and 9 private.
+
+- **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Value:** 5 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** 5 of the 14 studies have public repositories (as of 2026-12-19).
+- **Говорить (RU):** У 5 из 14 исследований публичные репозитории (на 2026-12-19).
+
+<a id="research-hub.registry-8-families"></a>
+
+### `research-hub.registry-8-families`
+
+The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).
+
+- **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Value:** 8 families
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The studies fall into 8 study families.
+- **Говорить (RU):** Исследования сгруппированы в 8 семейств.

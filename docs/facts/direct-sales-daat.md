@@ -12,3 +12,15 @@ MONEY_FLOW marks the DAAT-crystal stream (bank top-management and Forbes-list we
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** DAAT crystal sales to named-category buyers are founder-disclosed only; no third-party evidence of realised sales.
 - **Говорить (RU):** Продажи DAAT-кристаллов заявлены основателем; независимого подтверждения нет.
+
+<a id="direct-sales-daat.stated-10-units-prepaid"></a>
+
+### `direct-sales-daat.stated-10-units-prepaid`
+
+The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 10 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified.
+- **Говорить (RU):** По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.

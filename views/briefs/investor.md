@@ -11,9 +11,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## business-ip
 
-<details><summary><b>US copyright registrations</b> (2)</summary>
+<details><summary><b>US copyright registrations</b> (3)</summary>
 
 - Four ASRP-related works have US copyright registrations; they are copyrights, not patents. (caveat) <sub>us-copyrights.four-registrations</sub>
+- 3 related US copyright registrations - records of works, not patents. (caveat) <sub>us-copyrights.hub-three-related</sub>
 - TXu002116250 is a US copyright of a work, not a patent. (caveat) <sub>us-copyrights.not-a-patent</sub>
 
 </details>
@@ -27,6 +28,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
+
+- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (caveat) <sub>direct-sales-daat.stated-10-units-prepaid</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+
+</details>
+
 <details><summary><b>Patrons</b> (2)</summary>
 
 - ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
@@ -37,9 +44,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## company
 
-<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (2)</summary>
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
 - ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
+- Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
 - ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
 
 </details>
@@ -146,6 +154,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 
 ## science
+
+<details><summary><b>Kazpatent</b> (4)</summary>
+
+- The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
+- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>kazpatent.hub-7-applications-6-families</sub>
+- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>kazpatent.no-grant-documented</sub>
+- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+
+</details>
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 

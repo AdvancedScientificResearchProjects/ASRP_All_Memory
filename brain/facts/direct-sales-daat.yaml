@@ -16,3 +16,20 @@ facts:
   ledger: C6
   supersedes: null
   origin: closed ASRP materials
+- id: direct-sales-daat.stated-10-units-prepaid
+  claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000
+    USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.
+  status: stated
+  source: sources/ecosystem-map/README.md:129
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 10
+  unit: count
+  amount_public: true
+  say_en: The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below
+    full price or on prepayment terms), not yet shipped; not independently verified.
+  say_ru: По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной
+    цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.
+  origin: agent:2026-12-21
+  supersedes: null

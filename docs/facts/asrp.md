@@ -13,6 +13,17 @@ The Research Organization Registry (ROR) lists Advanced Scientific Research Proj
 - **Say (EN):** ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52).
 - **Говорить (RU):** Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52).
 
+<a id="asrp.team-cbe-cofounder"></a>
+
+### `asrp.team-cbe-cofounder`
+
+The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.
+
+- **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page).
+- **Говорить (RU):** Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта).
+
 <a id="asrp.team-roles-stated"></a>
 
 ### `asrp.team-roles-stated`

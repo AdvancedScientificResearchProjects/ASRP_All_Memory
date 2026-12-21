@@ -1,3 +1,56 @@
 entity: kazpatent
 visibility: public
-facts: []
+facts:
+- id: kazpatent.hub-7-applications-6-families
+  claim: The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications
+    (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010)
+    filed through Kazpatent as receiving office.
+  status: proven
+  source: sources/legal/patents-hub/README.md:7
+  as_of: '2026-07-14'
+  checked: '2026-12-21'
+  external: caveat
+  value: 7
+  unit: applications
+  say_en: 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents.
+  say_ru: 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: kazpatent.pct-deemed-withdrawn-2026-05-12
+  claim: PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3),
+    per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.
+  status: proven
+  source: sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34
+  as_of: '2026-05-12'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.
+  say_ru: Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: kazpatent.filed-by-individuals-no-assignment
+  claim: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
+    of the applications to the company is documented (as of 2026-06-06).
+  status: stated
+  source: sources/legal/patents-hub/README.md:23
+  as_of: '2026-06-06'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The applications were filed by ASRP researchers as individuals; no transfer to the company is documented.
+  say_ru: Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: kazpatent.no-grant-documented
+  claim: The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents
+    (as of each card's source date, latest stage date 2026-07-14).
+  status: proven
+  source: sources/legal/patents-hub/README.md:22
+  as_of: '2026-07-14'
+  checked: '2026-12-21'
+  external: caveat
+  value: 0
+  unit: grants
+  say_en: No grant is documented for any of them; all are applications, not patents.
+  say_ru: Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты.
+  origin: agent:2026-12-21
+  supersedes: null

@@ -23,8 +23,8 @@ keywords:
   - research organisation
   - ASRP
 abstract: >-
-  The public memory map of ASRP, in total: 252 neurons, 1086 public facts with source and
-  status, 438 curated links and 229 hypotheses (the link map draws the 181
+  The public memory map of ASRP, in total: 252 neurons, 1108 public facts with source and
+  status, 438 curated links and 229 hypotheses (the link map draws the 182
   neurons that have public facts). documented (stored as proven) means a primary document says so, not that the
   claim is true; patents are applications, not grants; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.
   Texts and data CC-BY-4.0; code MIT.

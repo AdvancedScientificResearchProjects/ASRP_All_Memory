@@ -63,3 +63,15 @@ facts:
   say_ru: Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52).
   supersedes: null
   origin: agent:2026-12-20
+- id: asrp.team-cbe-cofounder
+  claim: The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README
+    names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.
+  status: stated
+  source: sources/ecosystem-map/docs/TEAM.md:25
+  as_of: '2026-11-17'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page).
+  say_ru: Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта).
+  origin: agent:2026-12-21
+  supersedes: null
