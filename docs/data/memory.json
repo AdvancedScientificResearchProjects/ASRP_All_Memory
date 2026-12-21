@@ -15312,6 +15312,7 @@
    },
    "reproduction": {
     "code": "tools/reproductions/yeast/reproduce.py",
+    "comparison_metric": "ABC/0",
     "metric": "ABC/19",
     "result": "mix.tsv:4",
     "verdict": "depends_on_choice"
