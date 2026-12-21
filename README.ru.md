@@ -157,6 +157,7 @@
 | [ADR-0010](decisions/ADR-0010-geo-review-dates-ids-provenance.md) | Для ИИ-читателей: даты проверки, постоянные ID, происхождение, переименование `proven` (предложение) | `proposed` 2026-12-19 |
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Генерируемая публичная витрина: README, llms.txt, оглавления и размеченные области в страницах | `proposed` 2026-12-19 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица | `proposed` 2026-12-21 |
+| [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Хаб-владелец свойства: даты и стадии берутся из профильного хаба | `accepted` 2026-12-21 |
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
 
