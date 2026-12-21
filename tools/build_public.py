@@ -35,6 +35,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
+import research_agenda  # noqa: E402
 import source_links  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
@@ -95,6 +96,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Investor / patron", "[Investor brief](views/briefs/investor.md)", "cleared facts on entities and IP; **awaits legal review**", "[Patent brief](views/briefs/patents.md)"),
         ("Grant maker / institute", "[Grant brief](views/briefs/grant.md)", "cleared facts on studies and methods", "[Evidence brief](views/briefs/evidence.md)"),
         ("Sceptical scientist", "[Evidence brief](views/briefs/evidence.md)", "claimed, documented, measured, replicated, by direction", "[Claims](views/claims.md)"),
+        ("Research reviewer", "[Research agenda](pages/research-agenda.md)", "predictions, aggregate checks and evidence gaps", "[Registration drafts](docs/preregistration/README.md)"),
         ("Fact-checker", "[Fact-check brief](views/briefs/factcheck.md)", "refuted and open claims; how to report an error", "[Open questions](views/open-questions.md)"),
         ("Student / course buyer", "[Student brief](views/briefs/student.md)", "courses and status; no health promises", "[Directions](pages/directions/README.md)"),
         ("Patent specialist", "[Patent brief](views/briefs/patents.md)", "numbers, stages, dates from the Patents Hub", "[Publications](publications/README.md)"),
@@ -118,6 +120,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Инвестор / меценат", "[Справка для инвестора](views/ru/briefs/investor.md)", "допущенные факты о юрлицах и ИС; **ждёт юриста**", "[Патентная справка](views/ru/briefs/patents.md)"),
         ("Грантодатель / институт", "[Справка для грантов](views/ru/briefs/grant.md)", "допущенные факты об исследованиях и методах", "[Справка о доказательствах](views/ru/briefs/evidence.md)"),
         ("Учёный-скептик", "[Справка о доказательствах](views/ru/briefs/evidence.md)", "заявлено, задокументировано, измерено, повторено, по направлениям", "[Утверждения](views/ru/claims.md)"),
+        ("Рецензент исследований", "[Исследовательская повестка](pages/research-agenda.ru.md)", "предсказания, сверки сводных данных и ограничения", "[Черновики предрегистрации](docs/preregistration/README.ru.md)"),
         ("Фактчекер", "[Справка для фактчекера](views/ru/briefs/factcheck.md)", "опровергнутое и открытое; как сообщить об ошибке", "[Открытые вопросы](views/ru/open-questions.md)"),
         ("Студент / покупатель курса", "[Справка для студента](views/ru/briefs/student.md)", "курсы и статус; без обещаний о здоровье", "[Направления](pages/directions/README.ru.md)"),
         ("Патентный специалист", "[Патентная справка](views/ru/briefs/patents.md)", "номера, стадии, даты из Patents Hub", "[Публикации](publications/README.ru.md)"),
@@ -1382,6 +1385,7 @@ def render() -> dict[Path, str]:
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
     out.update(fact_pages(D))
+    out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
     out[ROOT / "llms.txt"] = llms(D, {"json": mb(out[ROOT / "docs/data/memory.json"]),
                                       "jsonld": mb(out[ROOT / "docs/data/memory.jsonld"])})

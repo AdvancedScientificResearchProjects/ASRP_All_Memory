@@ -39,6 +39,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 | **Investor / patron** | [Investor brief](views/briefs/investor.md): cleared facts on entities and IP; **awaits legal review**<br>→ [Patent brief](views/briefs/patents.md) |
 | **Grant maker / institute** | [Grant brief](views/briefs/grant.md): cleared facts on studies and methods<br>→ [Evidence brief](views/briefs/evidence.md) |
 | **Sceptical scientist** | [Evidence brief](views/briefs/evidence.md): claimed, documented, measured, replicated, by direction<br>→ [Claims](views/claims.md) |
+| **Research reviewer** | [Research agenda](pages/research-agenda.md): predictions, aggregate checks and evidence gaps<br>→ [Registration drafts](docs/preregistration/README.md) |
 | **Fact-checker** | [Fact-check brief](views/briefs/factcheck.md): refuted and open claims; how to report an error<br>→ [Open questions](views/open-questions.md) |
 | **Student / course buyer** | [Student brief](views/briefs/student.md): courses and status; no health promises<br>→ [Directions](pages/directions/README.md) |
 | **Patent specialist** | [Patent brief](views/briefs/patents.md): numbers, stages, dates from the Patents Hub<br>→ [Publications](publications/README.md) |
