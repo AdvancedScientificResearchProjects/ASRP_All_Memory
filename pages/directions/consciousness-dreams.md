@@ -54,7 +54,7 @@ Kapusta) that is much larger than the code behind it.
 - 2023: the dream-synchronisation experiment [f:banchenko-dream-research.dream-sync-experiment-2023] and the first
   wave of media articles [f:era-2023-dream-publications.media-chronology]. The Arcanum12th bot appears the same year
   as a dream journal "based on the research" [f:arcanum12th-bot.origin-2023-media].
-- The dream-journal bot is developed from 2023 [f:arcanum12th-bot.origin-2023-media]. A "2021" Kapusta trace in the API is only a migration file-name timestamp; the file was added in 2024 [f:kapusta-money.first-appearance].
+- The dream-journal bot is developed from 2023 [f:arcanum12th-bot.origin-2023-media].
 - 2024-10-06: the first public statement of "predict decisions from dreams" [f:gfs.idea-first-text-2024-10-06], before any GFS filing.
 - 2025: GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01].
 
@@ -97,7 +97,7 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 | GFS | none public | the GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01] | no working forecast product documented |
 | GMS | none | concept only [f:gms.definition] | no dataset |
 | Kapusta | an activity counter [f:kapusta-money.definition] | — | no token sale documented |
-| ASRP.art | a reference base [f:asrp-art.kaplan-2024-not-a-paper] | design only | no human-subject studies or replication documented |
+| ASRP.art | a reference base | design only | no human-subject studies or replication documented |
 | ASRP.drift | a BCI review [f:pub-bci-neural-review.no-own-experiment] | | no data or measurement documented; the review is a technology overview with no ASRP experiment |
 
 ## Chain: dreams to bot to forecast
@@ -121,7 +121,6 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 |---|---|
 | Dream-synchronisation experiment, the Banchenko Algorithm, the bot, GFS/GMS designs, Kapusta | ASRP's own (individuals as authors/applicants) [f:pub-dream-synchronisation.doi] |
 | Theory anchors cited by the ASRP.art reference base: Tononi 2008 (integrated information, DOI 10.2307/25470707), Hameroff and Penrose 2014 (DOI 10.1016/j.plrev.2013.08.002), LaBerge 2000 (DOI 10.1017/S0140525X00574020), Voss 2009 (DOI 10.1093/sleep/32.9.1191) | external classics, Crossref-verified, not ASRP work [f:ref-tononi-2008-iit.doi] [f:ref-hameroff-penrose-2014-orch-or.doi] [f:ref-laberge-2000-lucid-dreaming.doi] [f:ref-voss-2009-lucid-dreaming.doi] |
-| Kaplan 2024 in the same reference base | a YouTube podcast, not a paper; no DOI [f:asrp-art.kaplan-2024-not-a-paper] |
 | Brain as H-field antenna | ASRP hypothesis on external Pavlov-Kokarev theory; no code or data |
 | Blokhin dreaming cell | an outside author's model, interviewed by ASRP.media [f:blokhin-dreaming-cell.definition] |
 
@@ -129,7 +128,7 @@ Companion to the all-lines table in [[hyperbolic-field]]. Only the first row hol
 Student and participant dream data never enter memory (memory policy). Of the published material, the induction paper prints a participant table [f:pub-lucid-dreaming-induction.participant-table-names].
 
 ## Built on
-- [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (a points balance earned by posting dreams, added to the API in 2024 [f:kapusta-money.first-appearance]; hypothesis lineage to [[arcanum12th-bot]]).
+- [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (a points balance earned by posting dreams; hypothesis lineage to [[arcanum12th-bot]]).
 - School teaching since 2020: [[era-2020-school]], [[art-of-dreaming-first-gates-2020]].
 
 ## Leads to

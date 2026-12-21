@@ -17,9 +17,9 @@ facts:
     the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT
     is older (2020-10-09).'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
+  source: closed ASRP materials
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:702
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   as_of: '2025-09-29'
   checked: '2026-11-20'
@@ -28,25 +28,3 @@ facts:
   say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
   supersedes: null
   origin: sleep:B1
-- id: hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20
-  claim: 'Live check of the public OSF API on 2026-11-20: the identifier m9h6g resolves to an OSF user account (type ''users'',
-    created 2026-03-28), not to a registration or project; that account shows 0 public registrations and 2 public projects
-    (jgt3h, yeast; azn5k, UAP study), none about the DAAT crystal. The study repo calls osf.io/m9h6g the registered protocol
-    v1.3 on fourteen lines of four files. An embargoed or private registration cannot be excluded from outside.'
-  status: open
-  source: https://api.osf.io/v2/guids/m9h6g/
-  also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:40
-  - sources/research-hub/studies/hyperbolic-daat-crystal/protocols/README.md:23
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/SAFETY_AND_ETHICS.md:53
-  - https://api.osf.io/v2/users/m9h6g/registrations/
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
-  external: 'no'
-  say_en: The public OSF record does not show a DAAT crystal registration under the link the study cites; the registration
-    status needs the owner's confirmation.
-  say_ru: Публичная запись OSF не показывает регистрации исследования кристалла DAAT по ссылке, которую приводит исследование;
-    статус регистрации должен подтвердить владелец.
-  supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-11-19
-  origin: agent:2026-11-20

@@ -5,7 +5,7 @@ facts:
   claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
     were on the site but missing in the registry).
   status: proven
-  source: sources/website-content/tech/pages/collaborations/content.en.md:15
+  source: closed ASRP materials
   as_of: '2026-07-14'
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -18,7 +18,7 @@ facts:
   claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
     the Hackathon') with six participants and no award listed.
   status: proven
-  source: sources/website-content/tech/pages/events/content.en.md:13-22
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: ok
@@ -30,7 +30,7 @@ facts:
   claim: The asrp.tech projects page (crawl 2026-07-09) lists "ASRP.science - Peer-reviewed scientific journal and research
     platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
   status: proven
-  source: sources/website-content/tech/pages/projects/content.en.md:17
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -44,9 +44,9 @@ facts:
     energy flows for sustainable development", while the patents page of the same site describes it as a system for "prediction
     of social, geopolitical, and economic events based on dream analysis, group mnemonic synchronization, and AI algorithms".
   status: proven
-  source: sources/website-content/tech/pages/projects/content.en.md:7
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/patents/content.en.md:36
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -73,16 +73,16 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
   also:
-  - sources/website-content/tech/pages/collaborations/content.en.md:13-46
+  - closed ASRP materials
 - id: asrp-tech.site-about-scope
   claim: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions" and
     lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric
     knowledge through modern academic perspectives". Its "They talk about us" carousel (about ten press titles and a "View
     all mentions" link) was deliberately not captured in the site content and lives in the press archive.
   status: proven
-  source: sources/website-content/tech/pages/about/content.en.md:5-13
+  source: closed ASRP materials
   also:
-  - sources/website-content/tech/pages/about/content.en.md:28-32
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -98,7 +98,7 @@ facts:
     & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7 June
     2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.'
   status: proven
-  source: sources/website-content/tech/pages/events/content.en.md:7-35
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -113,7 +113,7 @@ facts:
   status: stated
   source: https://asrp.tech/en/about
   also:
-  - sources/website-content/tech/pages/about/content.en.md:28-32
+  - closed ASRP materials
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: caveat

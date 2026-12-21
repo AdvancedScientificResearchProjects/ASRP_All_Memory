@@ -21,7 +21,7 @@ facts:
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
-  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:19
+  - closed ASRP materials
   as_of: '2024-07-04'
   checked: '2026-11-20'
   external: caveat

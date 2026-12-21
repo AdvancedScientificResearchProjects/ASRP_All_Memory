@@ -62,7 +62,7 @@ generated: tools/build_public.py
 |---|--:|---|
 | DOHOO — multi-platform publisher class<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Pinterest hourly-automation<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Общий инструментарий исследований<br>`active` | 4 | ■ 4 · □ 0 · ┄ 0 · ✕ 0 |
+| Общий инструментарий исследований<br>`active` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | Vidrush — AI production class<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 

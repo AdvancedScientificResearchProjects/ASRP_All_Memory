@@ -1,0 +1,18 @@
+# Source paths a public record may cite (ADR-0009 D9). A `sources/...` path in a public fact, link, entity or page must
+# fall under one of `public`, and not under a `nested` folder of that root unless that folder is itself listed.
+# Everything else is a closed ASRP repository: the public record says `source: closed ASRP materials` and the exact
+# path lives in private/brain/closed-sources.yaml (tools/check_visibility.py V7).
+# Refresh with the submodule list and `gh repo view <repo> --json visibility`.
+checked: '2026-12-21'
+public:
+- path: sources/ecosystem-map
+- path: sources/knowledge/arcanum12th-documents
+- path: sources/knowledge/media-documents
+- path: sources/press
+- path: sources/research-hub
+  nested: [studies/*, journal/documents]
+- path: sources/research-hub/studies/hyperbolic-agricultural
+- path: sources/research-hub/studies/hyperbolic-blood-plasma
+- path: sources/research-hub/studies/hyperbolic-saccharomyces
+- path: sources/research-hub/studies/qtdsa
+- path: sources/research-hub/studies/uap-reverse-engineering

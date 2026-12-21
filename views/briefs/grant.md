@@ -54,11 +54,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (9)</summary>
+<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (8)</summary>
 
 - On the site DAAT Crystal appears only as a study. (caveat) <sub>portfolio.daat-product-not-a-row</sub>
 - ASRP.dance is a concept with no published study. (caveat) <sub>portfolio.dance-no-study</sub>
-- ASRP.exchange is a design; no working exchange is documented. (caveat) <sub>portfolio.exchange-private-repos-only</sub>
 - ASRP.fashion is a product idea; no prototype is documented. (caveat) <sub>portfolio.fashion-listing-only</sub>
 - The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>portfolio.site-gfs-described-as-energy-flows</sub>
 - The asrp.tech projects page lists 18 projects. <sub>portfolio.site-lists-18-projects</sub>
@@ -383,16 +382,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## consciousness
 
-<details><summary><b>ASRP.art</b> (2)</summary>
+<details><summary><b>ASRP.art</b> (1)</summary>
 
-- The Kaplan 2024 reference is a podcast episode, not a journal article. <sub>asrp-art.kaplan-2024-not-a-paper</sub>
 - ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>asrp-art.printed-mention-2024</sub>
-
-</details>
-
-<details><summary><b>ASRP.drift (PlayOne)</b> (1)</summary>
-
-- ASRP wrote a 184-page technical review of brain-computer interfaces in 2025; it is a report without a DOI. (caveat) <sub>asrp-drift.bci-review-pdf-in-memory</sub>
 
 </details>
 
@@ -402,10 +394,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Global Mental System (GMS)</b> (2)</summary>
+<details><summary><b>Global Mental System (GMS)</b> (1)</summary>
 
 - GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. (caveat) <sub>gms.definition</sub>
-- In the current design GMS is a registry of authorship and usage rights for things made in the ASRP ecosystem; it is a design, not a running system. (caveat) <sub>gms.redefined-rights-registrar</sub>
 
 </details>
 
@@ -646,18 +637,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Finsler geometry (course repo finsler-geometry-course, draft)</b> (1)</summary>
-
-- The Finsler geometry course is a mathematics course; links to ASRP physics are on the old catalogue card only. (caveat) <sub>finsler-geometry.catalogue-card-pavlov-physics</sub>
-
-</details>
-
-<details><summary><b>Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)</b> (1)</summary>
-
-- The microelectronics course teaches breadboard electronics and digital logic. (caveat) <sub>microelectronics.catalogue-card-biomedical-scope</sub>
-
-</details>
-
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (7)</summary>
 
 - ASRP tested LLM agents inside its own school platform. (caveat) <sub>school-hub-tech-and-research-articles-2025-2026.adk-agent-course</sub>
@@ -697,12 +676,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (4)</summary>
+<details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (2)</summary>
 
 - Only the plant study's blind image test includes a flip control for position bias. <sub>study-toolchain.blind-photo-protocol</sub>
 - The image-scoring code of the yeast study was modelled on the plasma study's code. <sub>study-toolchain.provider-layer-lineage</sub>
-- The README and figure tooling is copied between study repositories rather than shared. <sub>study-toolchain.svgkit-identical</sub>
-- One shared figure toolkit is used across the science, consciousness and journal repositories. (caveat) <sub>study-toolchain.svgkit-spread</sub>
 
 </details>
 
@@ -808,14 +785,13 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>GFS — Global Forecasting System</b> (6)</summary>
+<details><summary><b>GFS — Global Forecasting System</b> (5)</summary>
 
 - GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. (caveat) <sub>gfs.definition</sub>
 - The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. (caveat) <sub>gfs.idea-first-text-2024-10-06</sub>
 - The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. (caveat) <sub>gfs.paper-2024-dream-count-breakdown</sub>
 - The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. (caveat) <sub>gfs.paper-2024-self-critique</sub>
 - Each later ASRP paper in the forecasting line cites the earlier ones. <sub>gfs.publication-chain-cites</sub>
-- The time windows used by GFS come from twelve observed cases reported in a 2024 paper; they are a starting assumption, not a validated result. (caveat) <sub>gfs.windows-origin-twelve-cases</sub>
 
 </details>
 

@@ -84,7 +84,7 @@ The company's own map (self-portrait: 121 evidence rows are unverified [f:asrp-e
 - **Designed flow, as the map states it** (each arrow is a claim unless marked):
   1. The Arcanum12th school and the bot collect dream journals and biosensor data that feed GFS/GMS forecasts [f:asrp-ecosystem-map.designed-data-flow]. The student raw-data claim is marked unverified by the map itself.
   2. Kapusta.money is the rating substrate (accuracy raises status). It is described as an internal activity counter, a points balance [f:kapusta-money.definition]; no rating function is documented.
-  3. Mental Objects on a quantum-resistant ledger, traded on ASRP.exchange [f:mental-object.definition]. No document shows a working exchange or code for this design [f:portfolio.exchange-private-repos-only].
+  3. Mental Objects on a quantum-resistant ledger, traded on ASRP.exchange [f:mental-object.definition].
   4. The hyperbolic-field platform and the FBHFS application are the base of studies (plasma, yeast, agricultural) and of products (DAAT Crystal, ASRP.fashion, HFAS). Documented: the studies are small and preliminary [f:hyperbolic-field.no-independent-replication]; the agricultural study is not shown to be the basis of HFAS [f:hyperbolic-agricultural.c21-claim].
   5. Inspira-X is the respiratory biosensor of the DAAT stack [f:asrp-ecosystem-map.inspira-in-daat-stack].
   6. The journal and publications give legitimacy and media distribute: the media lists the journal as a channel [f:asrp-media.journal-listed-as-channel]; journals do cite media interviews [f:asrp-media.journal-cites-media]; the journal is self-published; peer review is stated but not documented [f:asrp-science.self-published-journal].

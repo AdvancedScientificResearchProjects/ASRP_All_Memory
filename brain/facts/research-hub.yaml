@@ -1,26 +1,6 @@
 entity: research-hub
 visibility: public
 facts:
-- id: research-hub.induction-paper-stored-twice
-  claim: 'The hub stores the text of one ASRP paper (the 2023 lucid-dreaming induction paper) twice, as knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
-    and studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt: 758 lines each, identical except one
-    header line where one copy has the contact address removed. The three findings that support hub claim c-red-light-restores-pineal-melatonin
-    all quote this one paper (two from the first copy, one from the second), while the claim''s note speaks of ''two papers
-    read by two corners''.'
-  status: proven
-  source: sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:155
-  also:
-  - sources/research-hub/studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt:155
-  as_of: '2026-12-12'
-  checked: '2026-12-12'
-  external: 'no'
-  say_en: The support for the red-light claim comes from one ASRP paper stored twice in the hub, not from two independent
-    papers.
-  say_ru: Опора утверждения о красном свете — одна статья ASRP, хранящаяся в хабе дважды, а не две независимые работы.
-  note: Files compared with diff at research-hub 6a51575 (one differing line, line 15). Supports' sources checked in knowledge/findings.yaml
-    and studies/banchenko-dream-research/knowledge/findings.yaml. Deep study 2026-12-12, chains group, verified.
-  supersedes: null
-  origin: agent:2026-12-12
 - id: research-hub.k-thesis
   claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
     and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift

@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.1103/PhysRevE.61.4194
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:363
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -49,4 +49,4 @@ facts:
   say_ru: 'Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.'
   supersedes: null
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in private/.
+  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials

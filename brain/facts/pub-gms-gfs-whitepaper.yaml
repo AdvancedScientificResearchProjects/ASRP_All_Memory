@@ -22,9 +22,9 @@ facts:
   claim: 'Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project
     DOI, not a Crossref article.'
   status: refuted
-  source: sources/research-hub/journal/documents/guide/ARTICLES.md:50
+  source: closed ASRP materials
   also:
-  - sources/research-hub/studies/global-forecasting-system/metadata.yaml:41
+  - closed ASRP materials
   - v1:materials/identifiers.md:151
   as_of: '2026-11-19'
   checked: '2026-11-20'

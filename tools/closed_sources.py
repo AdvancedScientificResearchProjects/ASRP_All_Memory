@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
+"""Which source references in the public tree point into closed ASRP material (ADR-0009 D9).
+
+A reference is closed when it is a `sources/...` path outside rules/public-sources.yaml, an `ext/<repo>/...` path or a
+github.com/AdvancedScientificResearchProjects/<repo> link to a repository not in rules/public-repos.yaml, or a
+`private/...` path. Public records carry `closed ASRP materials` instead; the exact reference is kept in
+private/brain/closed-sources.yaml (tools/mask_closed_sources.py).
+"""
+import fnmatch
+import re
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+MASK = "closed ASRP materials"
+MAP = ROOT / "private/brain/closed-sources.yaml"
+ORG = "AdvancedScientificResearchProjects"
+
+SRC_RE = re.compile(r"(?<![\w/.-])(?:sources|private)/[^\s'\"`)\]>|,;]+")
+EXT_RE = re.compile(r"(?<![\w/.-])ext/([A-Za-z0-9._-]+)/[^\s'\"`)\]>|,;]*")
+GH_RE = re.compile(r"https?://github\.com/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
+
+
+def _ld(p):
+    return yaml.safe_load(p.read_text()) if p.exists() else None
+
+
+class Closed:
+    """Closed-reference test with the public lists of `root` (rules/public-sources.yaml, rules/public-repos.yaml)."""
+
+    def __init__(self, root=ROOT):
+        root = Path(root)
+        self.configured = (root / "rules/public-sources.yaml").exists()
+        ps = (_ld(root / "rules/public-sources.yaml") or {}).get("public") or []
+        self.roots = {e["path"].rstrip("/"): list(e.get("nested") or []) for e in ps}
+        self.repos = {r.lower() for r in ((_ld(root / "rules/public-repos.yaml") or {}).get("public") or [])}
+
+    def path_is_public(self, p: str) -> bool:
+        p = p.split(":")[0].rstrip("/.")
+        if p.startswith("private/") or p == "private":
+            return False
+        best = max((r for r in self.roots if p == r or p.startswith(r + "/")), key=len, default=None)
+        if best is None:
+            return False
+        parts = p[len(best) + 1:].split("/") if p != best else []
+        for pat in self.roots[best]:
+            depth = pat.count("/") + 1
+            head = "/".join(parts[:depth])
+            if len(parts) >= depth and fnmatch.fnmatch(head, pat) and f"{best}/{head}" not in self.roots:
+                return False
+        return True
+
+    def refs(self, text) -> list:
+        """Every closed reference inside a string."""
+        s = str(text or "")
+        out = [m.group(0) for m in SRC_RE.finditer(s) if not self.path_is_public(m.group(0))]
+        out += [m.group(0) for m in EXT_RE.finditer(s) if m.group(1).lower() not in self.repos]
+        out += [m.group(0) for m in GH_RE.finditer(s) if re.sub(r"\.git$", "", m.group(1)).lower() not in self.repos]
+        return out
+
+
+_DEFAULT = Closed()
+path_is_public = _DEFAULT.path_is_public
+closed_refs = _DEFAULT.refs

@@ -35,6 +35,10 @@ VIS_OK = re.compile(r"<!--\s*vis:ok\s+([\w.\-:]+)\s*-->")
 TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
+
+
 def ld(p):
     return yaml.safe_load(p.read_text()) if p.exists() else None
 
@@ -211,6 +215,20 @@ def check(root, deny=None, key=None):
     for where, s, amount_ok in texts:
         for kind, hit in leaks_in(s, amount_ok):
             err.append(f"V4 {where}: {kind} {mask(hit)}")
+    # V7 no closed source reference in a public record (ADR-0009 D9): the record says `closed ASRP materials`, the exact
+    # path or link lives in private/brain/closed-sources.yaml (tools/mask_closed_sources.py)
+    cl = Closed(t.root)
+    if not cl.configured:
+        warn.append("V7 skipped: rules/public-sources.yaml missing")
+    else:
+        recs = [(f"{rel(f)}:{fid}", x) for fid, (x, fv, f) in t.facts.items() if fv == "public"]
+        recs += [(f"entities:{i}", e) for i, e in t.ents.items() if e.get("visibility", "public") == "public"]
+        for name in ("strong", "weak"):
+            recs += [(f"brain/links/{name}:{l.get('from')}->{l.get('to')}", l) for l in ld(t.root / "brain/links" / f"{name}.yaml") or []]
+        for where, rec in recs:
+            for s in walk_strings(rec):
+                for r in cl.refs(s):
+                    err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:
         err.append("V5 rules/deny.hmac is missing or empty: build it with --build-deny (needs private/)")
@@ -256,7 +274,7 @@ def selftest():
     deny = {hmac.new(key, b"ivan testovich", hashlib.sha256).hexdigest()}
     e_good, _ = check(fx / "good", deny, key)
     e_bad, _ = check(fx / "bad", deny, key)
-    need = {"V1", "V2", "V3", "V4", "V5"}
+    need = {"V1", "V2", "V3", "V4", "V5", "V7"}
     got = {e.split()[0] for e in e_bad}
     kinds = {e.split()[2] for e in e_bad if e.startswith("V4")}
     ok = not e_good and need <= got and {"bin-iin", "email", "amount", "iban", "contract-no"} <= kinds

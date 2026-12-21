@@ -7,7 +7,7 @@
     of the DAAT crystal uses the same name. The 2020 text does not say it is the same object.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:7
+  - closed ASRP materials
   found_by: fill:G1
   found_at: '2026-11-20'
   fired: 2
@@ -59,8 +59,7 @@
   why: The 2026 DAAT hypothesis chain ends in the assembly point; the study's own primary source for that concept is the 2020
     school lecture. The lecture does not mention the DAAT crystal; the link is the concept, not the product.
   evidence:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/ASSEMBLY_POINT.md:71
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
+  - closed ASRP materials
   found_by: fill:G2
   found_at: 2026-11-20
   fired: 0
@@ -72,7 +71,7 @@
   why: Planned Plants study (germination and growth kinetics) and active agricultural study describe the same subject; no
     file says whether they are one study or two.
   evidence:
-  - sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:28
+  - closed ASRP materials
   - sources/research-hub/studies/hyperbolic-agricultural/README.md:9
   found_by: fill:G2
   found_at: 2026-11-20
@@ -109,8 +108,7 @@
   why: Both use Finsler geometry vocabulary (Berwald); the course teaches general Finsler connections, the maths base uses
     the Berwald-Moor metric. No document links them.
   evidence:
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
-  - ext/finsler-geometry-course/modules/03-connections-curvature-torsions/content.md:5
+  - closed ASRP materials
   found_by: fill:G2
   found_at: 2026-11-20
   fired: 0
@@ -122,8 +120,7 @@
   why: GFS repo calls its mechanism hypothesis 2 (brain as an H-field antenna) the direct link to the Hyperbolic Field studies;
     no experiment or shared data exists on either side.
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/methodology-papers/analysis/theoretical-hypotheses.md:17
-  - sources/research-hub/studies/global-forecasting-system/guide/ECOSYSTEM.md:50
+  - closed ASRP materials
   found_by: fill:G3
   found_at: 2026-11-20
   fired: 0
@@ -136,7 +133,7 @@
     the code does not reuse the dream-study algorithm.
   evidence:
   - sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
-  - sources/research-hub/studies/global-forecasting-system/analysis/cross-repo-coverage.md
+  - closed ASRP materials
   found_by: fill:G3
   found_at: 2026-11-20
   fired: 0
@@ -147,7 +144,7 @@
   confidence: low
   why: Drift names Banchenko dream-sync and Kapustin Markers as product layers; only drift states this.
   evidence:
-  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:85
+  - closed ASRP materials
   found_by: fill:G3
   found_at: 2026-11-20
   fired: 0
@@ -159,7 +156,7 @@
   why: GMS design needs a rating/settlement layer for tokenised Mental Objects; Kapusta is the named layer, but no code implements
     the Mental Object side.
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:44
+  - closed ASRP materials
   found_by: fill:G3
   found_at: 2026-11-20
   fired: 0
@@ -209,7 +206,7 @@
   why: The 2018 tarot-course copyright and the 2020-21 esoteric school content share the esoteric-teaching vocabulary and
     the author byline; no document links them explicitly.
   evidence:
-  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/d7232317-50de-4ea6-8796-84d07d1ea3e8_артефакты--амулетытехнологии-изготовления-и-исполь_ru.md:53
+  - closed ASRP materials
   found_by: fill:G4
   found_at: 2026-11-20
   fired: 0
@@ -221,7 +218,7 @@
   why: The bot feeds a dream-research corpus that article 002 and the dream studies cite; no document shows bot data reaching
     a journal article.
   evidence:
-  - sources/research-hub/studies/banchenko-dream-research/analysis/data-pipeline-arcanum12th.md:36
+  - closed ASRP materials
   found_by: fill:G4
   found_at: 2026-11-20
   fired: 0
@@ -264,7 +261,7 @@
   evidence:
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
-  - sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md:18
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -277,9 +274,7 @@
     the emitter 'feeds' a body centre and raises the assembly point) both treat the body as a receiver of the same field.
     One idea, written in a forecasting repo and again in a crystal protocol; neither cites the other.
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/guide/PUBLICATIONS.md:70
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:79
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:82
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -292,9 +287,7 @@
     on Penrose, Orch OR and quantum biology. One external theory bridges the art and crystal lines; neither project cites
     the other for it.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:179
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/PENROSE_QUANTUM_BIOLOGY_BRIDGE.md:9
-  - sources/research-hub/studies/hyperbolic-daat-crystal/references/bibliography.bib:2154
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -306,8 +299,7 @@
   why: 'Both studies sit on the idea that a state of consciousness can be located and moved: ASRP.art on a viewer-creator
     state transfer (unvalidated), DAAT on raising an assembly point. Both repos mark that layer as the author''s model.'
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/executive/EXECUTIVE_SUMMARY.md:18
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:45
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -320,8 +312,7 @@
     agent output. It is the only place where the agent practice of the studies is audited, though it is filed under a forecasting
     product.
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:3
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/ai-agent-infrastructure.md:110
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -334,8 +325,7 @@
     and photos with it. The studies use agent IDs and vision-LLM scorers on the same photos. The maths layer and the experiment
     layer are both produced by agents and cross-support each other.
   evidence:
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:15
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:66
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -350,7 +340,7 @@
   evidence:
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
   - sources/ecosystem-map/README.ru.md:346
-  - sources/research-hub/journal/documents/guide/STUDIES.md:21
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -363,7 +353,7 @@
     DOI, and an OSF DOI for the Grivtsova paper that returns 404. Both were found in the identifier audit, in different directions
     (forecasting versus diagnostics).'
   evidence:
-  - sources/research-hub/journal/documents/guide/ARTICLES.md:50
+  - closed ASRP materials
   - v1:materials/identifiers.md:79
   found_by: sleep:B2
   found_at: '2026-11-20'
@@ -391,9 +381,7 @@
   why: Drift calls itself the AI layer of the DAAT stack; the DAAT protocol keeps Drift only as a patent line and says Inspira-X
     is not operated in its sessions. The upstream is claimed from one side only.
   evidence:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/MEASUREMENT_PROTOCOL.md:289
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:37
-  - sources/research-hub/studies/asrp-drift/analysis/ecosystem-relations.md:129
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -406,7 +394,7 @@
     data exists. The sale of the object came before any test of what the object does.
   evidence:
   - sources/ecosystem-map/graph/MONEY_FLOW.md:32
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:39
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 2
@@ -432,8 +420,7 @@
   why: The Grivtsova stress-method paper and its DOI sit in the drift study's metadata, so a diagnostics person's work is
     filed inside the neuro-integration product repo.
   evidence:
-  - sources/research-hub/studies/asrp-drift/metadata.yaml:63
-  - sources/research-hub/studies/asrp-drift/metadata.yaml:66
+  - closed ASRP materials
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -448,7 +435,7 @@
   evidence:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:17
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -461,8 +448,7 @@
     Articles/ folder; same document seems to feed both.
   evidence:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/Articles/poiskovye-issledovaniya-prostranstvenno-vremennyh-effektov-tak-nazyvaemogo-giperbolicheskogo-ili-n-polya.pdf:1
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/README.md:21
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -506,7 +492,7 @@
     as a medical programme, the journal report calls the same idea chrono-regulation.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -519,7 +505,7 @@
     a breathing-correction biofeedback device.
   evidence:
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
-  - sources/research-hub/journal/documents/documents/inspira-x/content.en.md:15
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -531,7 +517,7 @@
   why: The 2023 market article sizes the breathing-training-device market (USD 21.61 million in 2020) as part of the Banchenko
     Market, two years before the Inspira-X patent filing.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p7
+  - closed ASRP materials
   - https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:47
   found_by: sleep:B1
   found_at: '2026-11-20'
@@ -544,8 +530,7 @@
   why: The 2026 tarot course (semiotics, archetypes, hermeneutics) is the later research-framed form of the 2018 beginners
     tarot book; the course repo does not mention the book or the copyright.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
-  - ext/tarot-course/README.md:1
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -557,8 +542,7 @@
   why: The extrasensory course (module 6 "Tarot and elements") puts tarot beside neurotraining; the same tarot line started
     with the 2018 book.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
-  - ext/extrasensory-course/README.md:60
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -571,7 +555,7 @@
     Market" of lucid-dream goods and courses, listing the 12th Arcanum school as a key player.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -583,8 +567,7 @@
   why: The only implemented "Kapusta" is a points balance driven by dream-journal actions; the 2021 date of its migration
     is a file-name timestamp only (file added 2024-09-16), so it does not predate the bot.
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-reconciliation.md:96
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:5
+  - closed ASRP materials
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
   found_by: sleep:B1
   found_at: '2026-11-20'
@@ -599,7 +582,7 @@
     in 2023 the school was listed as a key player in the lucid-dream education market.
   evidence:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p3
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p17
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:139
   found_by: sleep:B1
   found_at: '2026-11-20'
@@ -613,8 +596,7 @@
   why: The ASRP.art project history lists the 2023 Moscow Economic Journal article as the first dated public publication of
     the project, before any ASRP.art patent filing.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:24
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p1
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -627,7 +609,7 @@
     the study repo itself does not assert the exchange grows out of the market article.
   evidence:
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
-  - sources/research-hub/studies/banchenko-dream-research/banchenko-market-economics/analysis/MASTER_banchenko-market.md:123
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -640,7 +622,7 @@
     to electromagnetism; the 2026 DAAT study treats the hyperbolic field as its L1 author model.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:105
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:45
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -654,7 +636,7 @@
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:2
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:701
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -666,7 +648,7 @@
   why: ASRP.art traces its concept period to a 2020 lecture on artifacts as carriers of thought-forms, the same topic as the
     Artifacts course whose 2020 fragments date from 2020-09-30.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/history/PROJECT_HISTORY.md:16
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
   found_by: sleep:B1
   found_at: '2026-11-20'
@@ -680,7 +662,7 @@
     as the course titles ("Body Food System", genetics, microbiome, dreams).
   evidence:
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11
-  - ext/lucid-dreams-course/course.yaml:5
+  - closed ASRP materials
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -854,8 +836,8 @@
   confidence: medium
   why: mentioned together in 102 files across 14 sources (npmi 0.76)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:96
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:352
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:352
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:100
   found_by: script:weave
   found_at: '2026-11-20'
@@ -866,8 +848,7 @@
   confidence: medium
   why: mentioned together in 26 files across 4 sources (npmi 0.73)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:57
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
   - sources/research-hub/reports/banchenko-dream-synchronization/README.md:5
   found_by: script:weave
   found_at: '2026-11-20'
@@ -878,7 +859,7 @@
   confidence: medium
   why: mentioned together in 96 files across 12 sources (npmi 0.68)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:96
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:100
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:79
   found_by: script:weave
@@ -890,9 +871,7 @@
   confidence: medium
   why: mentioned together in 30 files across 7 sources (npmi 0.68)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:9
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:29
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/research_contents.json:21
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-exchange
@@ -902,8 +881,8 @@
   confidence: medium
   why: mentioned together in 39 files across 6 sources (npmi 0.67)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:55
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:352
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:352
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:147
   found_by: script:weave
   found_at: '2026-11-20'
@@ -914,8 +893,8 @@
   confidence: medium
   why: mentioned together in 55 files across 9 sources (npmi 0.67)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:145
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
   found_by: script:weave
   found_at: '2026-11-20'
@@ -926,7 +905,7 @@
   confidence: medium
   why: mentioned together in 74 files across 5 sources (npmi 0.67)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:96
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:131
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:131
   found_by: script:weave
@@ -938,8 +917,7 @@
   confidence: medium
   why: mentioned together in 16 files across 4 sources (npmi 0.66)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/ru/sleep/dream_phenomenology_schema.md:15
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
   - sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:4
   found_by: script:weave
   found_at: '2026-11-20'
@@ -950,8 +928,7 @@
   confidence: medium
   why: mentioned together in 19 files across 5 sources (npmi 0.66)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/ru/sleep/dream_phenomenology_schema.md:16
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
   found_by: script:weave
   found_at: '2026-11-20'
@@ -962,9 +939,8 @@
   confidence: medium
   why: mentioned together in 16 files across 4 sources (npmi 0.64)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:5
+  - closed ASRP materials
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.de.md:65
-  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:19
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -974,7 +950,7 @@
   confidence: medium
   why: mentioned together in 29 files across 6 sources (npmi 0.64)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/architecture/SYSTEM_ARCHITECTURE.md:167
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:79
   found_by: script:weave
@@ -986,9 +962,8 @@
   confidence: medium
   why: mentioned together in 62 files across 13 sources (npmi 0.63)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:56
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:21
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:46
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:46
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-algorithm
@@ -998,9 +973,7 @@
   confidence: medium
   why: mentioned together in 30 files across 6 sources (npmi 0.63)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:9
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:21
-  - ext/Kazpatent_Global_Forecasting_System_Patent/README.md:425
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: mental-object
@@ -1010,9 +983,9 @@
   confidence: medium
   why: mentioned together in 29 files across 5 sources (npmi 0.62)
   evidence:
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:71
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:71
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:31
-  - sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:102
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-market
@@ -1022,9 +995,7 @@
   confidence: medium
   why: mentioned together in 17 files across 5 sources (npmi 0.62)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:6
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:17
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/research_contents.json:210
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-exchange
@@ -1034,8 +1005,8 @@
   confidence: medium
   why: mentioned together in 52 files across 9 sources (npmi 0.61)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:20
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:352
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:352
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:131
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1046,7 +1017,7 @@
   confidence: medium
   why: mentioned together in 112 files across 13 sources (npmi 0.61)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:32
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:23
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:31
   found_by: script:weave
@@ -1058,7 +1029,7 @@
   confidence: medium
   why: mentioned together in 89 files across 8 sources (npmi 0.61)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:32
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:46
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:46
   found_by: script:weave
@@ -1070,9 +1041,7 @@
   confidence: medium
   why: mentioned together in 21 files across 9 sources (npmi 0.60)
   evidence:
-  - sources/knowledge/presentations/README.md:53
-  - sources/knowledge/presentations/notes/generation-summary-2026-06-29.md:46
-  - sources/knowledge/presentations/outputs/README.md:17
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-fashion
@@ -1106,9 +1075,7 @@
   confidence: medium
   why: mentioned together in 32 files across 9 sources (npmi 0.59)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:29
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:17
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/research_contents.json:210
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-market
@@ -1118,8 +1085,7 @@
   confidence: medium
   why: mentioned together in 23 files across 4 sources (npmi 0.59)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/publication_graph_nodes.csv:6
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/research_contents.json:210
+  - closed ASRP materials
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:25
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1130,9 +1096,7 @@
   confidence: medium
   why: mentioned together in 49 files across 4 sources (npmi 0.59)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/tvb_practice_ontology.csv:27
-  - ext/extrasensory-course/knowledge/ANALYSIS.md:171
-  - sources/research-hub/studies/global-forecasting-system/analysis/ecosystem-relations.md:63
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-drift
@@ -1142,9 +1106,8 @@
   confidence: medium
   why: mentioned together in 27 files across 6 sources (npmi 0.59)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/audit/dream_synchronization_publication_verification_20260910.md:91
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:154
-  - sources/research-hub/studies/asrp-drift/README.md:40
   found_by: script:weave
   found_at: '2026-11-20'
 - from: embedded-systems
@@ -1154,9 +1117,7 @@
   confidence: medium
   why: mentioned together in 19 files across 6 sources (npmi 0.59)
   evidence:
-  - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:28
-  - ext/microelectronics-course/.asrp/context.md:13
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:13
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-dream-research
@@ -1167,8 +1128,7 @@
   why: mentioned together in 13 files across 4 sources (npmi 0.59)
   evidence:
   - sources/research-hub/metadata.yaml:148
-  - sources/research-hub/studies/asrp-drift/README.md:215
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/name-resolution.md:30
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: osf
@@ -1180,7 +1140,7 @@
   evidence:
   - sources/research-hub/metadata.yaml:172
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:47
-  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:68
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: blokhin-dreaming-cell
@@ -1190,8 +1150,7 @@
   confidence: medium
   why: mentioned together in 30 files across 5 sources (npmi 0.58)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:57
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
   - sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.de.md:5
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1202,9 +1161,8 @@
   confidence: medium
   why: mentioned together in 64 files across 15 sources (npmi 0.57)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:57
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:22
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:147
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:147
   found_by: script:weave
   found_at: '2026-11-20'
 - from: mental-object
@@ -1214,7 +1172,7 @@
   confidence: medium
   why: mentioned together in 47 files across 6 sources (npmi 0.57)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/ecosystem/ASRP_ECOSYSTEM_INTEGRATION.md:50
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:126
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:126
   found_by: script:weave
@@ -1226,9 +1184,8 @@
   confidence: medium
   why: mentioned together in 18 files across 4 sources (npmi 0.57)
   evidence:
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:175
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:229
-  - sources/research-hub/studies/asrp-drift/README.md:230
   found_by: script:weave
   found_at: '2026-11-20'
 - from: irina-grivtsova
@@ -1238,8 +1195,7 @@
   confidence: medium
   why: mentioned together in 17 files across 6 sources (npmi 0.57)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/metadata/tvb_longitudinal_model_v1.0.0.json:196
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:26
+  - closed ASRP materials
   - sources/research-hub/CLAUDE.md:11
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1250,7 +1206,7 @@
   confidence: medium
   why: mentioned together in 134 files across 7 sources (npmi 0.57)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/README.md:32
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:17
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:17
   found_by: script:weave
@@ -1262,8 +1218,7 @@
   confidence: medium
   why: mentioned together in 19 files across 5 sources (npmi 0.56)
   evidence:
-  - ext/extrasensory-course/knowledge/media/materials-analysis/dark-side-to-light-of-knowledge/analysis.md:56
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.de.md:111
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1274,8 +1229,7 @@
   confidence: medium
   why: mentioned together in 17 files across 4 sources (npmi 0.56)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/graph/tvb_longitudinal_nodes.csv:60
-  - ext/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent/docs/SCIENTIFIC_RESEARCH_DATABASE.md:48
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:164
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1286,9 +1240,8 @@
   confidence: medium
   why: mentioned together in 13 files across 5 sources (npmi 0.56)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/REPORT_VERIFICATION_v3.md:147
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:90
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/raw/H-research-portfolio.md:72
   found_by: script:weave
   found_at: '2026-11-20'
 - from: channel-19-21-taxonomy
@@ -1298,9 +1251,7 @@
   confidence: medium
   why: mentioned together in 52 files across 9 sources (npmi 0.56)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/EVIDENCE_AUDIT.md:39
-  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
-  - sources/knowledge/presentations/prompts/deck-run-queue.md:102
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: mental-object
@@ -1310,8 +1261,8 @@
   confidence: medium
   why: mentioned together in 38 files across 8 sources (npmi 0.56)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:19
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:71
+  - closed ASRP materials
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:71
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:126
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1334,7 +1285,7 @@
   confidence: medium
   why: mentioned together in 56 files across 10 sources (npmi 0.55)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/ecosystem/ASRP_ECOSYSTEM_INTEGRATION.md:16
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:23
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:46
   found_by: script:weave
@@ -1346,9 +1297,7 @@
   confidence: medium
   why: mentioned together in 35 files across 5 sources (npmi 0.55)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:11
-  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:57
-  - sources/research-hub/studies/banchenko-dream-research/analysis/ecosystem-relations.md:95
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-fashion
@@ -1370,7 +1319,7 @@
   confidence: medium
   why: mentioned together in 10 files across 5 sources (npmi 0.55)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:6
+  - closed ASRP materials
   - sources/research-hub/CLAUDE.md:20
   - sources/research-hub/metadata.yaml:164
   found_by: script:weave
@@ -1382,7 +1331,7 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.54)
   evidence:
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/README.md:100
   - sources/knowledge/arcanum12th-documents/topics/ai-and-software.md:3
   found_by: script:weave
@@ -1394,9 +1343,7 @@
   confidence: medium
   why: mentioned together in 7 files across 5 sources (npmi 0.53)
   evidence:
-  - ext/embedded-systems-programming-course/knowledge/research/asrp-ecosystem.md:83
-  - ext/microelectronics-course/knowledge/deep-research/school-context.md:33
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-fashion
@@ -1430,8 +1377,7 @@
   confidence: medium
   why: mentioned together in 62 files across 26 sources (npmi 0.53)
   evidence:
-  - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:69
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:691
+  - closed ASRP materials
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:3
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1442,7 +1388,7 @@
   confidence: medium
   why: mentioned together in 21 files across 7 sources (npmi 0.52)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_PAPER_ANALYSIS.md:12
+  - closed ASRP materials
   - sources/research-hub/CLAUDE.md:11
   - sources/research-hub/metadata.yaml:169
   found_by: script:weave
@@ -1454,8 +1400,7 @@
   confidence: medium
   why: mentioned together in 29 files across 5 sources (npmi 0.52)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/README.md:301
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/README.md:53
+  - closed ASRP materials
   - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:45
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1466,8 +1411,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.85)
   evidence:
-  - sources/website-content/tech/README.md:165
-  - sources/website-content/tech/pages/collaborations/content.en.md:42
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-shop
@@ -1489,9 +1433,8 @@
   confidence: medium
   why: mentioned together in 15 files across 4 sources (npmi 0.51)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:33
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/gms-theory-of-operation.md:56
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-shop
@@ -1513,9 +1456,7 @@
   confidence: medium
   why: mentioned together in 47 files across 4 sources (npmi 0.51)
   evidence:
-  - ext/extrasensory-course/docs/reviews/2026-10-26/deep/04-promises.md:110
-  - sources/research-hub/studies/banchenko-dream-research/SPEC.md:204
-  - sources/research-hub/studies/inspira-x/analysis/ecosystem-relations.md:27
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: study-repo
@@ -1525,7 +1466,7 @@
   confidence: medium
   why: mentioned together in 22 files across 14 sources (npmi 0.50)
   evidence:
-  - ext/uap-reverse-engineering-course/.opencode/agent/research-to-curriculum-integrator.md:11
+  - closed ASRP materials
   - sources/ecosystem-map/docs/OUTREACH.md:87
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:145
   found_by: script:weave
@@ -1549,9 +1490,8 @@
   confidence: medium
   why: mentioned together in 7 files across 4 sources (npmi 0.49)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/reports/agent_execution/v9_master_state.md:52
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:148
-  - sources/research-hub/studies/banchenko-dream-research/README.ru.md:5
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-platform
@@ -1561,9 +1501,7 @@
   confidence: medium
   why: mentioned together in 16 files across 9 sources (npmi 0.49)
   evidence:
-  - sources/knowledge/presentations/README.md:53
-  - sources/knowledge/presentations/notes/generation-summary-2026-06-29.md:46
-  - sources/knowledge/presentations/outputs/README.md:17
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: channel-19-21-taxonomy
@@ -1585,7 +1523,7 @@
   confidence: medium
   why: mentioned together in 28 files across 6 sources (npmi 0.48)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/architecture/SYSTEM_ARCHITECTURE.md:167
+  - closed ASRP materials
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:56
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:79
   found_by: script:weave
@@ -1597,7 +1535,7 @@
   confidence: medium
   why: mentioned together in 23 files across 5 sources (npmi 0.47)
   evidence:
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:145
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:145
   - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:93
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
   found_by: script:weave
@@ -1609,7 +1547,7 @@
   confidence: medium
   why: mentioned together in 14 files across 6 sources (npmi 0.47)
   evidence:
-  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/a83800c4-ff14-4beb-adb8-6fba07112bc8_время-как-лекарство-перспективные-исследования-asr_ru.md:71
+  - closed ASRP materials
   - sources/ecosystem-map/docs/OUTREACH.md:85
   - sources/ecosystem-map/docs/OUTREACH.ru.md:85
   found_by: script:weave
@@ -1621,8 +1559,7 @@
   confidence: medium
   why: mentioned together in 57 files across 11 sources (npmi 0.47)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/ajna_daat_asrp_theoretical_integration.md:62
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/BOM.md:69
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:56
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1633,9 +1570,7 @@
   confidence: medium
   why: mentioned together in 38 files across 23 sources (npmi 0.46)
   evidence:
-  - ext/Kazpatent_Fractal_Biomedical_System_Patent/README.md:41
-  - ext/Kazpatent_Inspira-X_Respiratory_Analysis_Patent/README.md:35
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:691
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-ecosystem-map
@@ -1645,9 +1580,7 @@
   confidence: medium
   why: mentioned together in 14 files across 4 sources (npmi 0.46)
   evidence:
-  - sources/research-hub/studies/asrp-drift/README.md:9
-  - sources/research-hub/studies/banchenko-dream-research/guide/README.md:16
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/raw/F-ecosystem.md:1
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -1657,7 +1590,7 @@
   confidence: medium
   why: mentioned together in 16 files across 6 sources (npmi 0.44)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/architecture/SYSTEM_ARCHITECTURE.md:167
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:28
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:79
   found_by: script:weave
@@ -1669,9 +1602,7 @@
   confidence: medium
   why: mentioned together in 13 files across 9 sources (npmi 0.44)
   evidence:
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:51
-  - sources/courses-hub/README.md:25
-  - sources/courses-hub/docs/COURSE_READINESS.md:26
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -1681,9 +1612,7 @@
   confidence: medium
   why: mentioned together in 98 files across 15 sources (npmi 0.42)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/analysis/tvb_exposure_measurement_context.md:19
-  - ext/extrasensory-course/knowledge/ANALYSIS.md:171
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/documents/011-что-такое-кокон-фрагмент-курсаискусство-сновиденьяпервые-врата-вторая-ле--38325eef/document.md:42
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: pub-inspira-x-validation
@@ -1693,7 +1622,7 @@
   confidence: low
   why: mentioned together in 10 files across 2 sources (npmi 0.75)
   evidence:
-  - sources/research-hub/journal/documents/README.md:153
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:214
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1705,8 +1634,7 @@
   why: mentioned together in 13 files across 3 sources (npmi 0.58)
   evidence:
   - sources/research-hub/metadata.yaml:121
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/research-portfolio.md:96
-  - sources/research-hub/studies/hyperbolic-platform/README.md:5
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: communication-protocols
@@ -1716,9 +1644,7 @@
   confidence: medium
   why: mentioned together in 8 files across 3 sources (npmi 0.58)
   evidence:
-  - ext/embedded-systems-programming-course/modules/03-peripherals-drivers/lessons/01-gpio-timers-adc-uart-i2c-spi/content.md:913
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
-  - sources/website-content/arcanum12th/README.md:90
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: body-food-system
@@ -1729,8 +1655,7 @@
   why: mentioned together in 4 files across 4 sources (npmi 0.41)
   evidence:
   - sources/ecosystem-map/graph/preview.html:275
-  - sources/research-hub/studies/asrp-drift/graph/preview.html:271
-  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:271
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: embedded-systems
@@ -1740,9 +1665,7 @@
   confidence: medium
   why: mentioned together in 10 files across 6 sources (npmi 0.41)
   evidence:
-  - ext/embedded-systems-programming-course/knowledge/rtos/rtos-comparative-matrix.md:60
-  - ext/robotics-course/knowledge/deep-research/sources.yaml:169
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:13
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: strategy-medical-center
@@ -1752,8 +1675,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.74)
   evidence:
-  - sources/website-content/tech/README.md:81
-  - sources/website-content/tech/pages/collaborations/content.en.md:20
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ilya-blokhin
@@ -1763,10 +1685,9 @@
   confidence: medium
   why: mentioned together in 31 files across 9 sources (npmi 0.40)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/ru/sleep/dream_phenomenology_schema.md:16
-  - ext/documents/documents/asrp.media/files/«Это дополненная реальность». Илья Сергеевич Блохин о том, какие невероятные
-    возможности открывает изучение снов и осозн.md:9
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/_raw/tables/researches.json:89
+  - closed ASRP materials
+  - closed ASRP materials дополненная реальность». Илья Сергеевич Блохин о том, какие невероятные возможности открывает изучение
+    снов и осозн.md:9
   found_by: script:weave
   found_at: '2026-11-20'
 - from: channel-19-21-taxonomy
@@ -1776,9 +1697,7 @@
   confidence: medium
   why: mentioned together in 13 files across 5 sources (npmi 0.40)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/REPORT_VERIFICATION_v3.md:27
-  - sources/knowledge/presentations/plans/presentation-roadmap.md:104
-  - sources/knowledge/presentations/prompts/deck-run-queue.md:102
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: portfolio
@@ -1789,8 +1708,7 @@
   why: mentioned together in 19 files across 8 sources (npmi 0.39)
   evidence:
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:116
-  - sources/research-hub/studies/asrp-drift/README.md:56
-  - sources/research-hub/studies/banchenko-dream-research/STYLE_GUIDE.md:67
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: bob-lazar
@@ -1800,9 +1718,8 @@
   confidence: medium
   why: mentioned together in 8 files across 4 sources (npmi 0.39)
   evidence:
-  - ext/DENIS_BANCHENKO_WORKSPACE/content/documents/c8b82ba9-7e3a-4049-a39c-11ce1529290a_Untitled_ru.md:103
-  - ext/documents/documents/arcanum12th.education/files/Как я нашел дорогу домой или события, которые меняют нас навсегда—часть
-    девятая.md:9
+  - closed ASRP materials
+  - closed ASRP materials я нашел дорогу домой или события, которые меняют нас навсегда—часть девятая.md:9
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1813,9 +1730,9 @@
   confidence: medium
   why: mentioned together in 7 files across 4 sources (npmi 0.39)
   evidence:
-  - ext/documents/documents/asrp.media/files/ASRP.art пробуждение искусства или как сон становится душой холста.md:1
+  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:1
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:5
-  - sources/website-content/tech/README.md:85
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp-media
@@ -1825,9 +1742,7 @@
   confidence: medium
   why: mentioned together in 23 files across 4 sources (npmi 0.38)
   evidence:
-  - ext/breathing-practices-course/knowledge/deep-research/sources.yaml:181
-  - ext/extrasensory-course/knowledge/media/materials-analysis/ancient-greek-dreams/analysis.md:5
-  - sources/research-hub/studies/global-forecasting-system/analysis/ecosystem-relations.md:37
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ai-agents
@@ -1837,8 +1752,7 @@
   confidence: medium
   why: mentioned together in 4 files across 4 sources (npmi 0.38)
   evidence:
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
-  - sources/courses-hub/docs/census/scaffold-courses.md:116
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/README.md:100
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1849,8 +1763,7 @@
   confidence: medium
   why: mentioned together in 29 files across 6 sources (npmi 0.37)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:2
-  - ext/Kazpatent_Global_Forecasting_System_Patent/translations/2025-11-08_Abstract_KZ412106_EN.md:52
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:46
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1863,7 +1776,7 @@
   evidence:
   - sources/research-hub/metadata.yaml:171
   - sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:1
-  - sources/research-hub/studies/asrp-drift/README.md:97
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -1873,9 +1786,7 @@
   confidence: medium
   why: mentioned together in 17 files across 4 sources (npmi 0.36)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/research/ASRP_KAPUSTA_SOURCE_MATRIX.md:33
-  - sources/research-hub/studies/banchenko-dream-research/guide/PIPELINE.md:20
-  - sources/research-hub/studies/global-forecasting-system/README.ru.md:162
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: temporal-desynchronization
@@ -1887,7 +1798,7 @@
   evidence:
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:42
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:42
-  - sources/research-hub/studies/hyperbolic-platform/README.md:114
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: study-repo
@@ -1899,7 +1810,7 @@
   evidence:
   - sources/ecosystem-map/docs/OUTREACH.md:87
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:92
-  - sources/research-hub/studies/hyperbolic-platform/README.md:92
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -1909,9 +1820,7 @@
   confidence: medium
   why: mentioned together in 24 files across 3 sources (npmi 0.51)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/docs/architecture/SYSTEM_ARCHITECTURE.md:167
-  - sources/research-hub/studies/global-forecasting-system/README.md:167
-  - sources/research-hub/studies/gms/README.ru.md:153
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: pub-bci-neural-review
@@ -1922,7 +1831,7 @@
   why: mentioned together in 12 files across 2 sources (npmi 0.67)
   evidence:
   - sources/research-hub/metadata.yaml:164
-  - sources/research-hub/studies/asrp-drift/README.md:249
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-field
@@ -1932,9 +1841,8 @@
   confidence: medium
   why: mentioned together in 38 files across 5 sources (npmi 0.34)
   evidence:
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/Site/hypercomplex.info/page8ce6.html:99
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:28
-  - sources/research-hub/studies/global-forecasting-system/graph/global-forecasting-system-study_kumu.json:212
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-dream-research
@@ -1944,9 +1852,8 @@
   confidence: medium
   why: mentioned together in 40 files across 7 sources (npmi 0.33)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/docs/audit/dream_synchronization_publication_verification_20260910.md:24
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:148
-  - sources/research-hub/studies/asrp-drift/README.md:215
   found_by: script:weave
   found_at: '2026-11-20'
 - from: breathing-practices
@@ -1956,9 +1863,8 @@
   confidence: medium
   why: mentioned together in 9 files across 3 sources (npmi 0.49)
   evidence:
-  - ext/extrasensory-course/knowledge/media/materials-analysis/dark-side-to-light-of-knowledge/analysis.md:129
+  - closed ASRP materials
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
-  - sources/research-hub/studies/banchenko-dream-research/SPEC.md:111
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-dream-research
@@ -1969,7 +1875,7 @@
   why: mentioned together in 12 files across 2 sources (npmi 0.66)
   evidence:
   - sources/research-hub/metadata.yaml:148
-  - sources/research-hub/studies/asrp-drift/README.md:215
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp
@@ -1979,7 +1885,7 @@
   confidence: medium
   why: mentioned together in 187 files across 8 sources (npmi 0.32)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/CONTRIBUTING.md:9
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:3
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.ru.md:3
   found_by: script:weave
@@ -1991,8 +1897,7 @@
   confidence: medium
   why: mentioned together in 11 files across 3 sources (npmi 0.48)
   evidence:
-  - sources/research-hub/studies/asrp-drift/README.md:198
-  - sources/research-hub/studies/axionetic-art/README.md:343
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: grivtsova-method
@@ -2003,7 +1908,7 @@
   why: mentioned together in 5 files across 2 sources (npmi 0.65)
   evidence:
   - sources/research-hub/reports/grivtsova-stress-diagnostics/README.md:1
-  - sources/research-hub/studies/asrp-drift/README.md:78
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-dream-research
@@ -2014,7 +1919,7 @@
   why: mentioned together in 12 files across 2 sources (npmi 0.65)
   evidence:
   - sources/research-hub/metadata.yaml:148
-  - sources/research-hub/studies/asrp-drift/README.md:215
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-field-theory
@@ -2024,9 +1929,8 @@
   confidence: medium
   why: mentioned together in 54 files across 5 sources (npmi 0.31)
   evidence:
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/Site/hypercomplex.info/section8224.html:254
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.ru.md:105
-  - sources/research-hub/studies/global-forecasting-system/graph/global-forecasting-system-study_kumu.json:207
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-education
@@ -2036,9 +1940,7 @@
   confidence: medium
   why: mentioned together in 803 files across 5 sources (npmi 0.30)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/docs/analysis/corpus/corpus_register.json:4953
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/Site/hypercomplex.info/auth/index02d3.html:62
-  - ext/finsler-geometry-course/.asrp/context.md:72
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: extrasensory
@@ -2048,9 +1950,7 @@
   confidence: medium
   why: mentioned together in 15 files across 8 sources (npmi 0.30)
   evidence:
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:162
-  - sources/courses-hub/README.md:22
-  - sources/courses-hub/docs/COURSE_READINESS.md:23
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp
@@ -2060,7 +1960,7 @@
   confidence: medium
   why: mentioned together in 103 files across 24 sources (npmi 0.28)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:3
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -2070,9 +1970,7 @@
   confidence: medium
   why: mentioned together in 18 files across 11 sources (npmi 0.28)
   evidence:
-  - ext/embedded-systems-programming-course/modules/01-mcu-architecture-toolchain/lessons/02-compiler-linker-script-startup-code-i-flashing/content.md:138
-  - ext/microelectronics-course/.asrp/context.md:135
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:336
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -2082,9 +1980,7 @@
   confidence: medium
   why: mentioned together in 16 files across 6 sources (npmi 0.28)
   evidence:
-  - ext/embedded-systems-programming-course/README.md:49
-  - ext/microelectronics-course/.asrp/context.md:135
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:50
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: kapustin-dream-match-search
@@ -2095,8 +1991,7 @@
   why: mentioned together in 4 files across 4 sources (npmi 0.26)
   evidence:
   - sources/ecosystem-map/graph/preview.html:193
-  - sources/research-hub/studies/asrp-drift/graph/preview.html:189
-  - sources/research-hub/studies/banchenko-dream-research/graph/preview.html:189
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ai-agents
@@ -2106,9 +2001,7 @@
   confidence: medium
   why: mentioned together in 8 files across 7 sources (npmi 0.26)
   evidence:
-  - ext/ai-agents-course/.asrp/context.md:9
-  - ext/extrasensory-course/knowledge/author-voice/activity-profile.md:24
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: neurointerface
@@ -2118,9 +2011,8 @@
   confidence: medium
   why: mentioned together in 12 files across 6 sources (npmi 0.25)
   evidence:
-  - ext/ASRP_KAPUSTA_Hybrid_Quantum_Resistant_Cryptocurrency/research/primary_sources/KAPUSTA_ORIGIN_CLAIM_REGISTER.csv:2
+  - closed ASRP materials
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:57
-  - sources/research-hub/studies/axionetic-art/TECHNICAL_SPECIFICATION.md:22
   found_by: script:weave
   found_at: '2026-11-20'
 - from: asrp
@@ -2130,9 +2022,7 @@
   confidence: medium
   why: mentioned together in 58 files across 8 sources (npmi 0.25)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/public_derived/tvb_practice_ontology.csv:11
-  - ext/breathing-practices-course/knowledge/deep-research/sources.yaml:183
-  - ext/extrasensory-course/docs/reviews/2026-10-26/deep/04-promises.md:34
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -2142,9 +2032,7 @@
   confidence: medium
   why: mentioned together in 19 files across 13 sources (npmi 0.24)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/agents/full_workforce_registry.yaml:171
-  - ext/communication-protocols-telemetry-course/.asrp/context.md:134
-  - ext/embedded-systems-programming-course/knowledge/research/embedded-in-real-vehicles.md:82
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: artifacts
@@ -2154,8 +2042,7 @@
   confidence: medium
   why: mentioned together in 5 files across 4 sources (npmi 0.23)
   evidence:
-  - ext/embedded-systems-programming-course/modules/10-drivers-buses-distributed-systems/lessons/02-dma-cache-coherency-i-raspredelennye-uzly/content.md:615
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:50
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/README.md:38
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2166,9 +2053,7 @@
   confidence: medium
   why: mentioned together in 51 files across 9 sources (npmi 0.23)
   evidence:
-  - ext/embedded-systems-programming-course/.asrp/enhanced-standard.md:72
-  - ext/microelectronics-course/.asrp/context.md:73
-  - ext/rtos-embedded-os-course/knowledge/deep-research/sources.yaml:7
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: extrasensory
@@ -2178,9 +2063,7 @@
   confidence: medium
   why: mentioned together in 11 files across 7 sources (npmi 0.20)
   evidence:
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:162
-  - sources/courses-hub/README.md:22
-  - sources/courses-hub/docs/COURSE_READINESS.md:23
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-education
@@ -2190,9 +2073,7 @@
   confidence: medium
   why: mentioned together in 17 files across 6 sources (npmi 0.20)
   evidence:
-  - ext/embedded-systems-programming-course/knowledge/research/asrp-ecosystem.md:18
-  - ext/microelectronics-course/knowledge/deep-research/school-context.md:1
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:68
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: pub-bci-neural-review
@@ -2202,9 +2083,8 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.35)
   evidence:
-  - ext/ASRP_Channel19_Chocolate_Neurocognitive_Research/data/publications/publication_registry.csv:6
+  - closed ASRP materials
   - sources/research-hub/metadata.yaml:164
-  - sources/research-hub/studies/axionetic-art/docs/scientific-references/SCIENTIFIC_REFERENCES_DATABASE.md:84
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ai-agents
@@ -2214,9 +2094,8 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.35)
   evidence:
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/topics/README.md:7
-  - sources/website-content/arcanum12th/README.md:99
   found_by: script:weave
   found_at: '2026-11-20'
 - from: neurosputnik
@@ -2226,8 +2105,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.51)
   evidence:
-  - sources/website-content/tech/README.md:165
-  - sources/website-content/tech/pages/collaborations/content.en.md:45
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-field-theory
@@ -2237,9 +2115,7 @@
   confidence: medium
   why: mentioned together in 15 files across 3 sources (npmi 0.34)
   evidence:
-  - ext/ASRP_Hiperbolic_Emitter_Generator/README.ru.md:120
-  - ext/ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields/agents/knowledge_source.yaml:36
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:53
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: communication-protocols
@@ -2249,9 +2125,7 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.34)
   evidence:
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:16
-  - sources/website-content/arcanum12th/README.md:90
-  - sources/website-content/arcanum12th/catalog/robotics/card.en.md:3
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: arcanum12th-education
@@ -2261,9 +2135,7 @@
   confidence: medium
   why: mentioned together in 40 files across 10 sources (npmi 0.17)
   evidence:
-  - ext/breathing-practices-course/knowledge/deep-research/sources.yaml:160
-  - ext/extrasensory-course/docs/reviews/2026-10-26/deep/04-promises.md:63
-  - ext/lucid-dreams-course/knowledge/platform-snapshot/backup-export/documents/042-доступ-сознания-к-подсознанию-и-непосредственному-управлению-теломавтоно--b4139702/document.md:32
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: neurosputnik
@@ -2273,8 +2145,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.47)
   evidence:
-  - sources/website-content/tech/README.md:165
-  - sources/website-content/tech/pages/collaborations/content.en.md:45
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ai-agents
@@ -2284,9 +2155,7 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.29)
   evidence:
-  - ext/uap-reverse-engineering-course/knowledge/research/prerequisite-ladder.md:19
-  - sources/courses-hub/docs/census/scaffold-courses.md:116
-  - sources/website-content/arcanum12th/README.md:99
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: bob-lazar
@@ -2296,7 +2165,7 @@
   confidence: low
   why: mentioned together in 51 files across 2 sources (npmi 0.44)
   evidence:
-  - ext/uap-reverse-engineering-course/.opencode/agent/fringe-science-historian.md:2
+  - closed ASRP materials
   - sources/research-hub/studies/uap-reverse-engineering/README.md:77
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2307,8 +2176,7 @@
   confidence: medium
   why: mentioned together in 7 files across 3 sources (npmi 0.24)
   evidence:
-  - ext/extrasensory-course/docs/reviews/2026-09-06-external-review.md:6
-  - sources/courses-hub/docs/reviews/2026-09-07-copyright-audit.md:24
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:285
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2319,7 +2187,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.40)
   evidence:
-  - ext/uap-reverse-engineering-course/docs/reviews/2026-09-07-verification.md:118
+  - closed ASRP materials
   - sources/research-hub/studies/uap-reverse-engineering/README.md:157
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2330,8 +2198,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.40)
   evidence:
-  - sources/website-content/tech/README.md:165
-  - sources/website-content/tech/pages/collaborations/content.en.md:45
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: ecp-protocol
@@ -2341,7 +2208,7 @@
   confidence: low
   why: mentioned together in 9 files across 2 sources (npmi 0.40)
   evidence:
-  - ext/uap-reverse-engineering-course/docs/reviews/2026-09-07-verification.md:118
+  - closed ASRP materials
   - sources/research-hub/studies/uap-reverse-engineering/README.md:157
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2352,7 +2219,7 @@
   confidence: low
   why: mentioned together in 24 files across 2 sources (npmi 0.33)
   evidence:
-  - ext/uap-reverse-engineering-course/.opencode/agent/physicist.md:22
+  - closed ASRP materials
   - sources/research-hub/studies/uap-reverse-engineering/README.md:47
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2363,7 +2230,7 @@
   confidence: low
   why: mentioned together in 9 files across 2 sources (npmi 0.31)
   evidence:
-  - ext/uap-reverse-engineering-course/.opencode/agent/uap-orchestrator.md:39
+  - closed ASRP materials
   - sources/research-hub/studies/uap-reverse-engineering/analysis/uap-taxonomy.md:32
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2374,7 +2241,7 @@
   confidence: low
   why: mentioned together in 7 files across 2 sources (npmi 0.27)
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/research-portfolio.md:128
+  - closed ASRP materials
   - sources/research-hub/studies/qtdsa/README.ru.md:135
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2385,8 +2252,7 @@
   confidence: low
   why: mentioned together in 5 files across 2 sources (npmi 0.20)
   evidence:
-  - ext/body-building-course/.asrp/context.md:72
-  - sources/courses-hub/docs/census/scaffold-courses.md:66
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: extrasensory
@@ -2396,7 +2262,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.19)
   evidence:
-  - ext/uap-reverse-engineering-course/.asrp/enhanced-standard.md:162
+  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:110
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2407,8 +2273,7 @@
   confidence: low
   why: mentioned together in 6 files across 2 sources (npmi 0.15)
   evidence:
-  - ext/rtos-embedded-os-course/.asrp/context.md:72
-  - sources/website-content/arcanum12th/catalog/rtos-embedded-os/card.ru.md:6
+  - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
 - from: hyperbolic-daat-crystal
@@ -2418,8 +2283,7 @@
   confidence: medium
   why: Stage A estimand E4 is a planned sign test of channel 19 against channel 21; blocked because no CH21 file exists.
   evidence:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:88
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/CRYSTAL_GROWTH_PROTOCOL.md:91
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: daat-crystal
@@ -2430,7 +2294,7 @@
   why: The 2026 README places the crystal at the crossing of channels 15 and 17, the same pair the 2020 Daat artifact text
     names.
   evidence:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/README.md:81
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: gms
@@ -2441,8 +2305,7 @@
   why: 'Design decision R1/R2: GMS is a rights-registrar layer beneath the portfolio and GFS a consumer of registered dreams
     (reverses the older reading of GFS as a part of GMS); design, not built.'
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:45
-  - ext/asrp.gms-core/README.md:62
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: arcanum12th-bot
@@ -2452,7 +2315,7 @@
   confidence: medium
   why: 'Design decision R5: the existing Telegram bot is the input surface and is said to call GMS, not GFS; design, not built.'
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/design/DECISIONS.md:48
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: gfs
@@ -2463,7 +2326,7 @@
   why: 'Contradiction: the engine design documents reject Schumann resonance by name, the dream-synchronisation paper proposes
     it as a stimulus.'
   evidence:
-  - sources/research-hub/studies/global-forecasting-system/ecosystem-reconciliation/analysis/theory-of-operation.md:873
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: asrp-art
@@ -2474,7 +2337,7 @@
   why: Respiration is a named confound and channel in the art control plan; Inspira-X is a planned integration in the dependency
     register.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:20
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: asrp-art
@@ -2485,8 +2348,7 @@
   why: The art control strategy (blinding-integrity check, positive and negative controls) is the method the UAP perception
     session lacked.
   evidence:
-  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:21
-  - sources/research-hub/studies/axionetic-art/docs/experimental-design/CONTROL_STRATEGY.md:22
+  - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
 - from: tarot
@@ -2497,7 +2359,7 @@
   why: 'The platform tarot course has a thread named ''Stream I: Tarot as a science, a brief course on Tarot card reading
     for beginners'', the title of the 2018 book.'
   evidence:
-  - ext/tarot-course/knowledge/platform-snapshot/backup-export/threads/005-поток-i-таро-как-наука-краткий-курс-по-гаданию-на-картах-таро-для-начина--ec878a2c
+  - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: taro-app
@@ -2507,7 +2369,7 @@
   confidence: medium
   why: Both are the school tarot line; the app is a card reference book, the course teaches the cards.
   evidence:
-  - ext/TARO/README.md:2
+  - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: finsler-geometry
@@ -2518,7 +2380,7 @@
   why: The old catalogue card says the course is based on Pavlov's research with hypercomplex numbers; the repo course does
     not cite it.
   evidence:
-  - sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:5
+  - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: finsler-geometry
@@ -2529,7 +2391,7 @@
   why: Finsler and hypercomplex geometry are the maths behind the hyperbolic-field line; the course could be its teaching
     outlet, but no text links them.
   evidence:
-  - sources/website-content/arcanum12th/catalog/finsler-geometry/card.ru.md:6
+  - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: breathing-practices
@@ -2540,7 +2402,7 @@
   why: Same subject (slow breathing); the course is the careful mainstream counterpart and does not mention Inspira-X or its
     22 techniques.
   evidence:
-  - ext/breathing-practices-course/modules/03-slow-breathing/lessons/02-paced-breathing-cadence-comfort-adaptation/content.md:9
+  - closed ASRP materials
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: artifacts
@@ -2595,7 +2457,7 @@
   why: Section 7.5 of article 002 reads tarot as a symbolic system, the subject of the school's tarot course; no claim of
     predictive power.
   evidence:
-  - sources/research-hub/journal/documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21
+  - closed ASRP materials
   found_by: agent:memory-verify
   found_at: '2026-11-21'
 - from: uap
@@ -2607,7 +2469,7 @@
     the shared element is the method, not data.
   evidence:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
-  - sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
+  - closed ASRP materials
   found_by: agent:uap-dossier
   found_at: 2026-11-21
 - from: uap
@@ -2629,8 +2491,7 @@
   why: Lesson 7.1 of the extrasensory course teaches that sleepers form one network and 'can see the future in a dream'; GFS
     proposes forecasting events from dream text. Same premise, no document links them.
   evidence:
-  - ext/extrasensory-course/modules/07-integratsiya-i-praktika/lessons/01-final-teorii/contents/en.md:56
-  - sources/research-hub/studies/global-forecasting-system/README.md
+  - closed ASRP materials
   found_by: agent:dreams-dossier
   found_at: '2026-11-21'
 - from: arcanum12th-documents
@@ -2666,7 +2527,7 @@
   why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-all-asrp-results-preliminary-not-confirmatory.'
   evidence:
   - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
-  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  - closed ASRP materials
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: asrp-ecosystem-map
@@ -2678,7 +2539,7 @@
     research-hub:c-asrp-science-self-published-not-independent-validation, research-hub:c-no-independent-replication-all-in-house.'
   evidence:
   - sources/ecosystem-map/knowledge/claims.yaml:1
-  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  - closed ASRP materials
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: asrp-press
@@ -2760,7 +2621,7 @@
   why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-uncontrolled-pilots-cannot-attribute-effect.'
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
-  - ext/asrp.science-documents/knowledge/claims.yaml:1
+  - closed ASRP materials
   found_by: script:import_corners
   found_at: '2026-12-09'
 - from: science-documents
@@ -2772,6 +2633,6 @@
     c-yeast-ch17-up-ch21-down-two-of-three-cycles); whether the study backs the corpus or the corpus retells the study is
     not settled by the registry.
   evidence:
-  - ext/asrp.science-documents/knowledge/claims.yaml:253
+  - closed ASRP materials
   found_by: script:import_corners
   found_at: '2026-12-09'

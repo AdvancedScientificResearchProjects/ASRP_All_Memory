@@ -8,7 +8,7 @@ facts:
   status: proven
   source: https://doi.org/10.1017/S1092852925100515
   also:
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/LITERATURE.md:178
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -26,7 +26,7 @@ facts:
   source: https://doi.org/10.1017/S1092852925100515
   also:
   - https://pubmed.ncbi.nlm.nih.gov/40855750/
-  - sources/research-hub/studies/hyperbolic-daat-crystal/docs/EVIDENCE_CRYSTALS_BIOLOGY.md:112
+  - closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21

@@ -5,10 +5,9 @@ facts:
   claim: The public catalogue of arcanum12th.education showed a card "Fundamentals of Microelectronics and Digital Logic"
     for this course on 2026-07-09 with 1 lessons and 0 students visible through the public API.
   status: proven
-  source: sources/website-content/arcanum12th/catalog/microelectronics/metadata.yaml:12
+  source: closed ASRP materials
   also:
-  - sources/website-content/arcanum12th/catalog/microelectronics/metadata.yaml:13
-  - sources/website-content/arcanum12th/catalog/microelectronics/card.en.md:1
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
@@ -17,21 +16,4 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform fields; memory holds that the platform metrics are partly seeded ([f:private]), so the
-    student number is not traction.
-- id: microelectronics.catalogue-card-biomedical-scope
-  claim: The public catalogue card describes the course as embedded systems and microelectronics 'in the context of biomedical
-    device development' with biosensors and biosignal transmission; the repo course is a low-voltage breadboard course on
-    components, digital logic, timers, interfaces and debugging, with no biomedical module. Lesson 1.1 states the integration
-    trend as roughly doubling of components per chip every ~1-2 years (Moore's observation).
-  status: proven
-  source: sources/website-content/arcanum12th/catalog/microelectronics/card.en.md:3
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  external: caveat
-  say_en: The microelectronics course teaches breadboard electronics and digital logic.
-  say_ru: Курс микроэлектроники учит электронике на макетной плате и цифровой логике.
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: site crawl and ASRP document (course repo)
-  note: 'Grep of the 10 lesson texts for biomed / биомед / biosens: 0 hits.'
+  note: Student counters are platform-reported and unverified, so the student number is not traction.
