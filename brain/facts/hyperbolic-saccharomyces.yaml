@@ -776,7 +776,7 @@ facts:
   external: caveat
   say_en: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
     common class weights. Both use the same observations. The direction depends on composition.
-  say_ru: Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300
+  say_ru: Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300
     против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
   origin: agent:2026-12-21
   supersedes: null

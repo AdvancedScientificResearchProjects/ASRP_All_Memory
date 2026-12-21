@@ -596,7 +596,7 @@ The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) t
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/mix.tsv#L4)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
 - **Say (EN):** The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.
-- **Говорить (RU):** Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
+- **Говорить (RU):** Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
 
 <a id="f-hyperbolic-saccharomyces.s-sac-1"></a>
 <a id="hyperbolic-saccharomyces.s-sac-1"></a>

@@ -2,8 +2,7 @@ entity: global-forecasting-system
 visibility: public
 facts:
 - id: global-forecasting-system.k-only-test-null
-  claim: The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in
-    the 2024 paper, and it shows no significant predictor.
+  claim: "The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified. Its reported predictor p-values do not reach the 5% significance threshold."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
@@ -12,12 +11,8 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The forecasting paper presents a ten-row dataset for a regression. None of the predictors with reported p-values in
-    that model reaches the 5% significance threshold. The paper also presents another regression, and these analyses do not
-    establish predictive ability.
-  say_ru: В статье о прогнозировании приведён набор из десяти строк для регрессии. Ни один предиктор, для которого в этой модели
-    приведено p-значение, не достигает порога статистической значимости 5%. В статье представлена ещё одна регрессия, и эти
-    анализы не устанавливают прогностическую способность.
+  say_en: "The paper reports two regressions and a ten-row table. It does not give the sample size for the first regression. None of its reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability."
+  say_ru: "В статье приведены две регрессии и таблица из десяти строк. Размер выборки первой регрессии не указан. Для её предикторов ни одно приведённое p-значение не достигает порога значимости 5%. Прогностическая способность не установлена."
   note: 'Global id global-forecasting-system:p-only-test-null; supports: global-forecasting-system:f-p1-hub-guide-tracks-paper2-ten-row-regression,
     global-forecasting-system:f-p6-track4-raw-design-sn-only-document-with-empirical-test, global-forecasting-system:f-p6-track4-raw-design-sn-regression-dataset-ten-rows,
     global-forecasting-system:f-p6-track4-raw-design-sn-reported-r2-0111-on-n10, global-forecasting-system:f-p6-track4-raw-design-sn-no-predictor-significant-ci-spans-zero,

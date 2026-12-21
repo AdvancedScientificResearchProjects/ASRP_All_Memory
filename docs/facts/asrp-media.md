@@ -477,8 +477,8 @@ At the pinned archive (checked 2026-12-21) there are 31 English article texts (d
 - **Status:** open · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7
-- **Say (EN):** In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI.
-- **Говорить (RU):** В 31 английском тексте медиа, проверенном 2026-12-21, сайт журнала назван и дан ссылкой один раз, в одном интервью; ни одна статья не ссылается на DOI журнала.
+- **Say (EN):** Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
+- **Говорить (RU):** Из 31 англоязычного текста, проверенного 21 декабря 2026 года, одно интервью содержит ссылки на ASRP.science. DOI с префиксом 10.66082 не найдены.
 - **Replaces:** `asrp-media.no-journal-links@2026-11-20`
 
 <a id="f-asrp-media.ot-temnoj-2025-08-10"></a>

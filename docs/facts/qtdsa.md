@@ -85,7 +85,7 @@ QTDSA is at concept stage: no hardware, firmware or measurement data exist, and 
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L130
 - **Say (EN):** The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports no hardware, firmware or measurement data.
-- **Говорить (RU):** В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании, прошивке и данные измерений отсутствуют.
+- **Говорить (RU):** QTDSA представлен как концепция и спецификация. Числа обозначают проектные цели. Согласно описанию, оборудование не изготовлено, прошивка не разработана, данных измерений нет.
 - **Replaces:** `qtdsa.k-concept-stage@2026-12-07`
 
 <a id="f-qtdsa.k-context"></a>
