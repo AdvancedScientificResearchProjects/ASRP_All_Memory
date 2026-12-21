@@ -23,7 +23,29 @@ class IsolatedQuotes(unittest.TestCase):
                  say_ru="JGT3H — проект OSF.")
         self.assertEqual(index_text(x), "Original claim refuted. Correction — " + x["say_en"])
         self.assertEqual(index_text(x, True), "Исходное утверждение опровергнуто. Поправка — " + x["say_ru"])
-        self.assertEqual(index_text(dict(x, claim="Unrelated")), "Unrelated")
+        self.assertEqual(index_text(dict(x, claim="Unrelated")), index_text(x))
+        self.assertEqual(index_text(dict(x, status="stated", claim="Unrelated")), "Unrelated")
+
+    def test_index_uses_the_correction_even_for_unflagged_language(self):
+        fact = dict(status="refuted", external="caveat", claim="The team won.", neuron="demo", as_of="2025",
+                    say_en="No award is recorded.", say_ru="Награда не указана.")
+        exported = {"demo.prize": dict(fact, say_en=build_public.export_say(fact),
+                                      say_ru=build_public.export_say(fact, True))}
+        for ru in (False, True):
+            up = "../../" if ru else "../"
+            link = f"[record]({up}docs/facts/demo.md#demo.prize)"
+            for timeline, template in ((True, "- **2025** · {} _(refuted)_ · Team " + link),
+                                       (False, "- {} " + link)):
+                quote = index_text(fact, ru)
+                valid = template.format(quote)
+                self.assertTrue(q.index_correction(valid, exported, ru, timeline))
+                if timeline:
+                    self.assertFalse(q.index_correction(valid.replace("2025", "2024"), exported, ru, timeline))
+                for bad in (valid.replace("docs/facts/", "../docs/facts/"), template.format(fact["claim"]), template.format(q.verdict(fact, ru) + fact["claim"]),
+                            template.format(fact["claim"] + " — " + quote), valid.replace(link, ""),
+                            valid.replace(link, fact["claim"]), valid.replace("demo.md", "other.md")):
+                    self.assertFalse(q.index_correction(bad, exported, ru, timeline))
+        self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())

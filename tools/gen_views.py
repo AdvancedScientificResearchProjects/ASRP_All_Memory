@@ -93,7 +93,7 @@ def index_card(x, out, ru=False):
 
 def index_text(x, ru=False):
     claim = x.get("claim")
-    if quotations.unsafe(claim):
+    if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
     return (x.get("say_ru") if ru else None) or claim
@@ -177,7 +177,11 @@ def render(*, check_export=False):
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
             txt = index_text(x, ru)
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
+            if x.get("status") == "refuted":
+                # Put the verdict before a long title or URL so that short snippets retain it.
+                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
+            else:
+                lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -243,7 +247,10 @@ def render(*, check_export=False):
     for x in facts:
         c = str(x.get("claim", ""))
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
-            lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
+            if x.get("status") == "refuted":
+                lines.append(f"- {esc(index_text(x))} {index_card(x, V)}")
+            else:
+                lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 
