@@ -78,31 +78,49 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 - **Facts** (1133): checkable statements, one home each in [`brain/facts/`](brain/facts), with `status`, `source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. 7 repository inventory records (name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).
 - **Curated links** (441): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).
 - **Hypotheses** (229): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.
-- **Story pages** (18): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md).
+- **Story pages** (39): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`.
 
 ## Directions
 
 - **[Consciousness and dreams direction](pages/directions/consciousness-dreams.md)** — 19 tagged neurons, 86 facts
-- **Hyperbolic field** — 8 tagged neurons, 21 facts
-- **School, media and journal direction** — 14 tagged neurons, 192 facts
-- **UAP direction** — 1 tagged neuron, 12 facts
+- **[Hyperbolic field](pages/directions/hyperbolic-field.md)** — 8 tagged neurons, 21 facts
+- **[School, media and journal direction](pages/directions/school-media-journal.md)** — 14 tagged neurons, 192 facts
+- **[UAP direction](pages/directions/uap.md)** — 1 tagged neuron, 12 facts
 
 All direction tags and the flows between directions: [Directions](pages/directions/README.md).
 
 ## Projects
 
-54 projects, products, studies and channels; 3 of them have a story page:
+54 projects, products, studies and channels; 17 of them have a story page:
 
+- [ASRP.art](pages/projects/asrp-art.md) — 1 facts (0 documented, 1 stated, 0 open, 0 refuted)
+- [ASRP.drift (PlayOne)](pages/projects/asrp-drift.md) — story page only; public facts pending
 - [ASRP.media](pages/projects/asrp-media.md) — 44 facts (8 documented, 35 stated, 1 open, 0 refuted)
 - [ASRP.science (ASRP's own imprint)](pages/projects/asrp-science-journal.md) — 14 facts (5 documented, 6 stated, 3 open, 0 refuted)
 - [Banchenko Dream Research Study](pages/projects/banchenko-dream-research.md) — 10 facts (7 documented, 3 stated, 0 open, 0 refuted)
+- [Global forecasting system study](pages/projects/global-forecasting-system.md) — 1 facts (0 documented, 1 stated, 0 open, 0 refuted)
+- [Global Mental System](pages/projects/gms.md) — 2 facts (0 documented, 2 stated, 0 open, 0 refuted)
+- [Hyperbolic Field Agricultural Study](pages/projects/hyperbolic-agricultural.md) — 33 facts (15 documented, 13 stated, 4 open, 1 refuted)
+- [Hyperbolic Field BloodPlasma Study](pages/projects/hyperbolic-blood-plasma.md) — 39 facts (17 documented, 15 stated, 6 open, 1 refuted)
+- [Hyperbolic Field DAAT Crystal Study](pages/projects/hyperbolic-daat-crystal.md) — 2 facts (1 documented, 1 stated, 0 open, 0 refuted)
+- [Hyperbolic Field Fish Caviar Study](pages/projects/hyperbolic-fish-caviar.md) — 2 facts (2 documented, 0 stated, 0 open, 0 refuted)
+- [Hyperbolic Field Plants Study](pages/projects/hyperbolic-plants.md) — 2 facts (1 documented, 1 stated, 0 open, 0 refuted)
+- [Hyperbolic Field Platform Study](pages/projects/hyperbolic-platform.md) — story page only; public facts pending
+- [Hyperbolic Field SaccharomycesCerevisiae Study](pages/projects/hyperbolic-saccharomyces.md) — 45 facts (21 documented, 19 stated, 4 open, 1 refuted)
+- [Inspira-X](pages/projects/inspira-x.md) — 3 facts (1 documented, 2 stated, 0 open, 0 refuted)
+- [QTDSA — Quantum-Grade Time Deviation Sensor Array](pages/projects/qtdsa.md) — 24 facts (6 documented, 13 stated, 4 open, 1 refuted)
+- [UAP Reverse Engineering Study](pages/projects/uap-reverse-engineering.md) — 32 facts (14 documented, 13 stated, 5 open, 0 refuted)
 
-Works and other neurons with a story page (4; not counted in the 54 above):
+Works and other neurons with a story page (8; not counted in the 54 above):
 
 - [Arcanum12th school documents](pages/projects/arcanum12th-documents.md) — 36 facts (1 documented, 35 stated, 0 open, 0 refuted)
 - [ASRP.media documents](pages/projects/media-documents.md) — 33 facts (0 documented, 33 stated, 0 open, 0 refuted)
 - [ASRP.science documents (ASRP's own imprint)](pages/projects/science-documents.md) — story page only; public facts pending
+- [Banchenko-Market — Funding for Fundamental Science via Blockchain](pages/projects/pub-banchenko-market.md) — 13 facts (11 documented, 2 stated, 0 open, 0 refuted)
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](pages/projects/pub-chrono-regulatory.md) — 16 facts (13 documented, 3 stated, 0 open, 0 refuted)
+- [Grivtsova stress diagnostics & management](pages/projects/pub-grivtsova-stress.md) — 7 facts (4 documented, 2 stated, 0 open, 1 refuted)
 - [Press corpus about ASRP](pages/projects/asrp-press.md) — 30 facts (0 documented, 30 stated, 0 open, 0 refuted)
+- [Reincarnation as an Object of Interdisciplinary Research](pages/projects/pub-reincarnation.md) — 8 facts (6 documented, 2 stated, 0 open, 0 refuted)
 
 Full list: [Projects](pages/projects/README.md).
 
@@ -196,11 +214,11 @@ ASRP_All_Memory/
 
 ## How it is built
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.en.svg"><img src="docs/assets/visuals/howbuilt.en.svg" width="100%" alt="How the memory is built: 248 neurons, 1133 facts, 441 links, 229 hypotheses, 18 pages"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/howbuilt-mobile.en.svg"><img src="docs/assets/visuals/howbuilt.en.svg" width="100%" alt="How the memory is built: 248 neurons, 1133 facts, 441 links, 229 hypotheses, 39 pages"></picture>
 
 <details><summary>Figure description</summary>
 
-Five layers, from the thing to its proof. Each number lives in one fact, each fact names its source as path:line, and pages only cite facts. 1. Neurons (brain/entities.yaml): One row per thing: a project, a work, an idea, a person in a public role. id: kebab-case, stable, never reused; it also names the fact file. kind comes from a closed list (rules/schema.md §1). each fact has one home neuron: brain/facts/<neuron-id>.yaml. 2. Facts (brain/facts/<id>.yaml): One home per fact: claim, status, source path:line, as_of, checked, external, say_en / say_ru. proven means a document says so, not that the claim is true. A change is a new version with supersedes; history is kept. a link joins two neurons; a curated link carries its own source and status. 3. Links (brain/links/strong.yaml · weak.yaml): Curated links use a closed list of types (schema §3); each has a source and a status. A hypothesis has a weight, a why and evidence; only tools/learn.py changes weights. A hypothesis says where to look. It is never evidence. a page tells one neuron's story along its links and cites facts as [f:<id>]. 4. Pages (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): The EN story of one neuron: what it is, Built on, Leads to, honest status. Every number, date, status or ID cites a fact: [f:<fact-id>]. Unknown means "not documented" plus an open fact. No placeholders. the fact behind each [f:<id>] points to a line in a document. 5. Sources (sources/<x> (submodules) · ext/<repo>): Memory is not canonical: if a source disagrees, the source wins and the fact gets a new version. Trust: live source > document > owner decision > memory > archive. ext/<repo> is a GitHub repo of the organisation, not a folder here. has a story page 18; no page 230; 18 kinds in use: work 106 · project 27 · channel 24 · idea 14 · event 12 · other 65. documented 423 (stored as proven) — a document says so; stated 612 — someone says so; open 73 — not settled; refuted 25 — a document contradicts it. 441 curated links (types: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 39 · 17 more types; status: proven 194 · stated 246 · open 1); 229 hypotheses (kinds: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 1, ideas 2, projects 7, flows 4, people 3. Where the source of each public fact points. sources/ (submodules) 793; web address 216; ext/<repo> on GitHub 47; closed ASRP repo, named only 76; owner decision (log) 1. Counts: docs/data/memory.json · tools/build_public.py · fingerprint c6b1b5c05a01. As of 2026-12-21.
+Five layers, from the thing to its proof. Each number lives in one fact, each fact names its source as path:line, and pages only cite facts. 1. Neurons (brain/entities.yaml): One row per thing: a project, a work, an idea, a person in a public role. id: kebab-case, stable, never reused; it also names the fact file. kind comes from a closed list (rules/schema.md §1). each fact has one home neuron: brain/facts/<neuron-id>.yaml. 2. Facts (brain/facts/<id>.yaml): One home per fact: claim, status, source path:line, as_of, checked, external, say_en / say_ru. proven means a document says so, not that the claim is true. A change is a new version with supersedes; history is kept. a link joins two neurons; a curated link carries its own source and status. 3. Links (brain/links/strong.yaml · weak.yaml): Curated links use a closed list of types (schema §3); each has a source and a status. A hypothesis has a weight, a why and evidence; only tools/learn.py changes weights. A hypothesis says where to look. It is never evidence. a page tells one neuron's story along its links and cites facts as [f:<id>]. 4. Pages (pages/company.md · directions/ · ideas/ · projects/ · flows/ · people/): The EN story of one neuron: what it is, Built on, Leads to, honest status. Every number, date, status or ID cites a fact: [f:<fact-id>]. Unknown means "not documented" plus an open fact. No placeholders. the fact behind each [f:<id>] points to a line in a document. 5. Sources (sources/<x> (submodules) · ext/<repo>): Memory is not canonical: if a source disagrees, the source wins and the fact gets a new version. Trust: live source > document > owner decision > memory > archive. ext/<repo> is a GitHub repo of the organisation, not a folder here. has a story page 39; no page 209; 18 kinds in use: work 106 · project 27 · channel 24 · idea 14 · event 12 · other 65. documented 423 (stored as proven) — a document says so; stated 612 — someone says so; open 73 — not settled; refuted 25 — a document contradicts it. 441 curated links (types: supports 86 · part_of 71 · cites 67 · describes 41 · contradicts 39 · 17 more types; status: proven 194 · stated 246 · open 1); 229 hypotheses (kinds: co-mention 119 · semantic 35 · lineage 31 · shared-term 16 · shared-person 16 · usage 10 · shared-date 2). company.md 1, directions 4, ideas 2, projects 25, flows 4, people 3. Where the source of each public fact points. sources/ (submodules) 793; web address 216; ext/<repo> on GitHub 47; closed ASRP repo, named only 76; owner decision (log) 1. Counts: docs/data/memory.json · tools/build_public.py · fingerprint c6b1b5c05a01. As of 2026-12-21.
 
 </details>
 
@@ -208,7 +226,7 @@ Five layers, from the thing to its proof. Each number lives in one fact, each fa
 
 <details><summary>Figure description</summary>
 
-What may be shown, and what may be said. Two rules across the five layers: visibility decides what this public tree holds; external decides what ASRP may say outside. Show ≠ say: two separate questions. visibility: may it be shown? (public · internal · closed). This tree holds public only. external: may ASRP say it? (ok · caveat · no). external of the 1133 public facts: ok 67, caveat 582, no 484. Example: 20 refuted facts are shown here with external: no. The verdict is visible; the false claim is never said. Text for outside uses say_en / say_ru of facts with external ok or caveat; tools/check.py <file> applies rules/speech.yaml. Public tree vs private/. Public tree: visibility: public only; 248 neurons, 1133 facts, 441 links, 229 hypotheses, 18 pages. private/ closed submodule: internal + closed, facts, neurons, pages, owner/ questions, absent for most readers. A public page points to a closed fact only as [f:private]: no id, no text, no number. A link to a closed neuron is not shipped. views/, graph/, llms.txt and docs/data/ are built from the public tree only. tools/check_visibility.py checks it (V1–V5). Counts: docs/data/memory.json · tools/build_public.py · fingerprint c6b1b5c05a01. As of 2026-12-21.
+What may be shown, and what may be said. Two rules across the five layers: visibility decides what this public tree holds; external decides what ASRP may say outside. Show ≠ say: two separate questions. visibility: may it be shown? (public · internal · closed). This tree holds public only. external: may ASRP say it? (ok · caveat · no). external of the 1133 public facts: ok 67, caveat 582, no 484. Example: 20 refuted facts are shown here with external: no. The verdict is visible; the false claim is never said. Text for outside uses say_en / say_ru of facts with external ok or caveat; tools/check.py <file> applies rules/speech.yaml. Public tree vs private/. Public tree: visibility: public only; 248 neurons, 1133 facts, 441 links, 229 hypotheses, 39 pages. private/ closed submodule: internal + closed, facts, neurons, pages, owner/ questions, absent for most readers. A public page points to a closed fact only as [f:private]: no id, no text, no number. A link to a closed neuron is not shipped. views/, graph/, llms.txt and docs/data/ are built from the public tree only. tools/check_visibility.py checks it (V1–V5). Counts: docs/data/memory.json · tools/build_public.py · fingerprint c6b1b5c05a01. As of 2026-12-21.
 
 </details>
 
