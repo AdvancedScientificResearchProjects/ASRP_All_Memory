@@ -15,8 +15,9 @@ Banchenko's advice in the interview: night-sleep quality depends on daytime natu
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L17
-- **Say (EN):** General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment.
-- **Говорить (RU):** Общие советы по гигиене сна из интервью 2022 года (дневной свет, ранний отход ко сну, при хронических проблемах — к врачу) можно повторять как общие, не как лечение.
+- **Say (EN):** The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, see a therapist for chronic problems); it is his own statement, not treatment or medical advice.
+- **Говорить (RU):** В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация.
+- **Replaces:** `press-2022-12-21-mospravda-insomnia.daylight-advice@2026-11-21`
 
 <a id="f-press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin"></a>
 <a id="press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin"></a>

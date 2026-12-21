@@ -86,11 +86,12 @@ Not for outside use (status: stated): The dream study reports a pilot with eight
 
 Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisation (+23 %); lucid dreams 62 to 48. The paper itself says synchronisation does not raise lucidity; authors admit small sample; no funding.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity.
-- **Говорить (RU):** Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было
+- **Говорить (RU):** Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность.
+- **Replaces:** `banchenko-dream-research.s-drm-1@2026-11-19`
 
 <a id="f-banchenko-dream-research.s-drm-2"></a>
 <a id="banchenko-dream-research.s-drm-2"></a>

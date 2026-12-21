@@ -39,7 +39,7 @@ Not for outside use (status: stated): The stress method is individually selected
 
 ### `asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors`
 
-Not for outside use (status: stated): Do not reuse the sleep-stage passage of this interview without correction.
+Not for outside use (status: stated): The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band, Berger's date, a "20 Hz" brain); the corrections are not sourced here, so do not reuse the passage without correction.
 
 - **Status:** stated · **as of** 2024-12-26 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-06-19
@@ -47,8 +47,9 @@ Not for outside use (status: stated): Do not reuse the sleep-stage passage of th
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21
-- **Say (EN):** Not for outside use (status: stated): Do not reuse the sleep-stage passage of this interview without correction.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отрывок о стадиях сна из этого интервью без исправления не использовать.
+- **Say (EN):** Not for outside use (status: stated): The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band, Berger's date, a "20 Hz" brain); the corrections are not sourced here, so do not reuse the passage without correction.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отрывке о фазах сна из этого интервью есть утверждения, расходящиеся с общепринятой наукой о сне (диапазон веретён, дата Бергера, мозг «на 20 Гц»); поправки здесь не подкреплены источником, поэтому отрывок без исправления не использовать.
+- **Replaces:** `asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2026-11-21`
 
 <a id="f-asrp-media-grivtsova-stress-interview-2024.what"></a>
 <a id="asrp-media-grivtsova-stress-interview-2024.what"></a>

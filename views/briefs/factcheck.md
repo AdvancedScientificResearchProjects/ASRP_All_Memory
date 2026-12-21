@@ -11,15 +11,15 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 ## Refuted claims - correction shown (9)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
-
-- Correct version: The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
-
-</details>
-
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Correct version: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
+
+- Correct version: The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
@@ -78,7 +78,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
 
-- Claim: Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Open: NOT FOUND: the size of the database is never stated. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- Claim: Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Open: NOT FOUND: the 2023 tproger article calls the dream database "extensive" but never states its size. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
@@ -90,32 +90,32 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (1)</summary>
 
-- Claim: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Open: Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Claim: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Open: Exp29 has no result yet; issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Open: Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Open: Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed and there are no data yet. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (1)</summary>
 
-- Claim: Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Open: QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+- Claim: Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Open: QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
 - Claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Open: Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled). - Open: The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -127,7 +127,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
-- Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
@@ -169,7 +169,7 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -189,7 +189,7 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
 - Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 

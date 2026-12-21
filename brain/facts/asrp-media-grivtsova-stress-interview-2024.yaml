@@ -54,9 +54,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
-  claim: 'The sleep-physiology passage contains errors: it calls sleep spindles "alpha waves of 12-14 Hz" (spindles are sigma-band
-    activity), dates Berger''s first human EEG to 1928 (recorded 1924, published 1929) and says the brain "functions at a
-    frequency of 20 Hz".'
+  claim: 'The sleep-physiology passage contains statements that conflict with standard sleep neurophysiology: it calls sleep
+    spindles "alpha waves of 12-14 Hz" (spindles are sigma-band activity), dates Berger''s first human EEG to 1928 (recorded
+    1924, published 1929) and says the brain "functions at a frequency of 20 Hz". The corrections come from general neurophysiology
+    and are not sourced in this record.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
@@ -67,8 +68,12 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Do not reuse the sleep-stage passage of this interview without correction.
-  say_ru: Отрывок о стадиях сна из этого интервью без исправления не использовать.
-  supersedes: null
+  say_en: The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band,
+    Berger's date, a "20 Hz" brain); the corrections are not sourced here, so do not reuse the passage without correction.
+  say_ru: В отрывке о фазах сна из этого интервью есть утверждения, расходящиеся с общепринятой наукой о сне (диапазон веретён,
+    дата Бергера, мозг «на 20 Гц»); поправки здесь не подкреплены источником, поэтому отрывок без исправления не использовать.
+  supersedes: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21 New version 2026-12-21 (round
+    4 narrowing): caveat restored: the three statements are at :21, :198, :204; the corrections need primary neurophysiology
+    sources.'

@@ -18,10 +18,10 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: sixth-channel-tarot-spread-article-2020.thesis
-  claim: 'The article says that planetary gravity and emotional attraction between people "have the same nature": attraction
-    is "the action of gravitational forces between subtle bodies of individuals having mass", decreasing with the square of
-    distance and computable "using the same formulas" as gravity between planets. This is the author''s doctrine, stated without
-    measurement.'
+  claim: The article says emotional attachment or attraction "is nothing but the action of gravitational forces between subtle
+    bodies of individuals having mass", that the strength of such a state decreases "proportionally to the square of the distance",
+    and that the force of interaction "can be calculated precisely using the same formulas as the force of gravitational interaction
+    between planets". This is the author's doctrine, stated without measurement.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:175
@@ -32,12 +32,16 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor
-    of the school.
-  say_ru: Статья описывает влечение между людьми через образ гравитации; наружу это можно подавать только как метафору школы.
-  supersedes: null
+  say_en: The article says attraction between people is the action of gravitational forces between "subtle bodies" and can
+    be calculated with the formulas of gravity; it is the author's doctrine without measurement and can be presented outside
+    only as a metaphor of the school.
+  say_ru: В статье сказано, что влечение между людьми - это действие гравитационных сил между «тонкими телами», которое можно
+    считать по формулам гравитации; это учение автора без измерений, наружу его можно подавать только как метафору школы.
+  supersedes: sixth-channel-tarot-spread-article-2020.thesis@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:176 -> content.en.md:175"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:176 -> content.en.md:175 New version 2026-12-21 (round 4
+    narrowing): quote marks removed from "have the same nature" (not in the EN or RU text); wording now quotes :175 and :241
+    ("same formulas" is at :241).'
 - id: sixth-channel-tarot-spread-article-2020.spread-purpose
   claim: The spread of the 6th Major Arcanum is "intended for the exploration of newly started or beginning relationships
     between people or social structures, when there is only mutual attraction, affection, or sympathy" and no binding connection
@@ -161,22 +165,27 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The 2020 text places magic above science; this framing is not used outside.
-  say_ru: Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
-  supersedes: null
+  say_en: The 2020 text calls science a special case of magic and the Gaia hypothesis an "axiom" for magic; this framing is
+    not used outside.
+  say_ru: Текст 2020 года называет науку частным случаем магии, а гипотезу Гайи - «аксиомой» для магии; наружу эта рамка не
+    используется.
+  supersedes: sixth-channel-tarot-spread-article-2020.magic-over-science@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:76 -> content.en.md:75"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:76 -> content.en.md:75 New version 2026-12-21 (round 4 narrowing):
+    say states the two sentences the article contains instead of "places magic above science".'
 - id: sixth-channel-tarot-spread-article-2020.service-price-line
-  claim: The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it shows
-    the spread was offered as a service in 2020. The amount is not recorded here.
+  claim: The article ends with a line on a tarologist's working time for this spread (one to two hours) and its estimated
+    cost in gold units, with payment possible in any freely convertible currency; it indicates the spread was priced as work
+    in 2020. The amount is not recorded here.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:278
   as_of: '2020-09-23'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: In 2020 the spread was also offered as a paid reading.
-  say_ru: В 2020 году расклад предлагался и как платная услуга.
-  supersedes: null
+  say_en: In 2020 the article stated a price, in gold units, for a tarot reading of this spread; no sale is documented.
+  say_ru: В 2020 году статья называла цену расклада таро в золотых единицах; о продажах документов нет.
+  supersedes: sixth-channel-tarot-spread-article-2020.service-price-line@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:279 -> content.en.md:278"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:279 -> content.en.md:278 New version 2026-12-21 (round 4
+    narrowing): "offered as a service" narrowed to "states a price"; no sale is in the source.'

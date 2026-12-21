@@ -138,7 +138,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Supported: presentation, not a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 - Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
-- Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
+- Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain the rise in recorded dreams. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
 
@@ -160,7 +160,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Kazpatent</b> (4)</summary>
 
 - The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 

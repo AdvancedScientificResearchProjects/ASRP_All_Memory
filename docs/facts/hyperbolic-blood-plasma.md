@@ -169,13 +169,14 @@ Not for outside use (status: documented): A "temporal medicine" text on plasma w
 
 ### `hyperbolic-blood-plasma.gwa9e-timing-field`
 
-Not for outside use (status: documented): The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration of the results reported later.
+Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24) are one day apart; it is not a pre-registration of the results reported later.
 
 - **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
-- **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration of the results reported later.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Рамочная регистрация OSF по плазме и первая сессия сбора данных разнесены на один день; это не предрегистрация позднее описанных результатов.
+- **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24) are one day apart; it is not a pre-registration of the results reported later.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Рамочная регистрация OSF по плазме (2026-01-25) и начало периода сбора данных по README исследования (2026-01-24) разнесены на один день; это не предрегистрация позднее описанных результатов.
+- **Replaces:** `hyperbolic-blood-plasma.gwa9e-timing-field@2026-11-21`
 
 <a id="f-hyperbolic-blood-plasma.k-best-llm-run-confounded"></a>
 <a id="hyperbolic-blood-plasma.k-best-llm-run-confounded"></a>
@@ -248,7 +249,7 @@ Not for outside use (status: stated): Knowledge corner hyperbolic-blood-plasma: 
 
 ### `hyperbolic-blood-plasma.k-image-metrics-not-a-test`
 
-Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons do not establish a treatment effect.
+Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units. The record reports no significance test and no validation of image segmentation; photo angles were inconsistent and ratings were unblinded. The comparisons do not establish a treatment effect.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -256,7 +257,7 @@ Not for outside use (status: stated): The plasma study record treats the image d
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L224
-- **Say (EN):** Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons do not establish a treatment effect.
+- **Say (EN):** Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units. The record reports no significance test and no validation of image segmentation; photo angles were inconsistent and ratings were unblinded. The comparisons do not establish a treatment effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Запись исследования плазмы характеризует различия на изображениях как описательные. Независимыми единицами являются доноры. В записи указано, что проверки статистической значимости и валидации сегментации не было, ракурсы различались, а оценку проводили без ослепления. Сравнения не устанавливают эффект воздействия.
 - **Replaces:** `hyperbolic-blood-plasma.k-image-metrics-not-a-test@2026-12-07`
 
@@ -373,13 +374,14 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-blood-plasma.oq-blp-2`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): Clocks: photo EXIF times and protocol times do not match for several donors (photos before or within the irradiation window for four), so a clotting-time axis cannot be built; unresolved in the study repository. Do not cite affected numbers without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше/вместе с окном облучения у четырёх; сдвиг ≈3 ч согласовал бы, но не задокументирован) — ось времени свёртывания построить нельзя; дата OSF 25.01.2026 против более раннего лога донора
+- **Say (EN):** Not for outside use (status: open): Clocks: photo EXIF times and protocol times do not match for several donors (photos before or within the irradiation window for four), so a clotting-time axis cannot be built; unresolved in the study repository. Do not cite affected numbers without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше или внутри окна облучения у четырёх), поэтому ось времени свёртывания построить нельзя; не решено в репозитории исследования. Не приводите затронутые числа без этой оговорки.
+- **Replaces:** `hyperbolic-blood-plasma.oq-blp-2@2026-11-19`
 
 <a id="f-hyperbolic-blood-plasma.oq-blp-3"></a>
 <a id="hyperbolic-blood-plasma.oq-blp-3"></a>
@@ -526,11 +528,12 @@ CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when 
 
 The study's own CV clot detector is rejected by the repo (false positives >95 %); exactly 1 of 101 photos shows lysis (ch19), an n=1 observation.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
 - **Say (EN):** The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis.
-- **Говорить (RU):** Собственный CV-детектор сгустков отвергнут самим репо; ровно 1 фото из 101 показывает лизис (ch19) - False positives >95 %; n=1 наблюдение
+- **Говорить (RU):** Детектор сгустков отвергнут (ложных срабатываний более 95 %); один снимок из 101 показывает лизис.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-4@2026-11-19`
 
 <a id="f-hyperbolic-blood-plasma.s-blp-5"></a>
 <a id="hyperbolic-blood-plasma.s-blp-5"></a>
@@ -571,14 +574,15 @@ Claim: peer-reviewed article April-May 2026; preregistration 'before data collec
 
 Claim: 'reproducible signal across different models', 'time-lapse 1 frame/5 min', patent 'protects technology'. Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %); the dataset is 101 still photos; KZ 2025/1095.1 is an application not a patent.
 
-- **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
 - **Say (EN):** No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application.
-- **Говорить (RU):** Большинство слепых прогонов на/ниже шанса (GPT-5 23.6 %, Groq 33.3 %); датасет — 101 статичное фото; KZ 2025/1095.1 — заявка, не патент
+- **Говорить (RU):** Воспроизводимого сигнала между моделями не показано; набор данных - статичные фотографии; KZ 2025/1095.1 - заявка.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-7@2026-11-19`
 
 <a id="f-hyperbolic-blood-plasma.s-blp-8"></a>
 <a id="hyperbolic-blood-plasma.s-blp-8"></a>
@@ -587,8 +591,9 @@ Claim: 'reproducible signal across different models', 'time-lapse 1 frame/5 min'
 
 Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/data.py
-- **Say (EN):** Clotting time, the biochemical panel and randomized blinding are not done.
-- **Говорить (RU):** Нет данных / фиксированный порядок A/B/C / планы
+- **Say (EN):** Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed and there are no data yet.
+- **Говорить (RU):** Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован, данных пока нет.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-8@2026-11-19`

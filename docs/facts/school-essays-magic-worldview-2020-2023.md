@@ -23,13 +23,14 @@ Not for outside use (status: stated): The caste doctrine of the 2020 essays rank
 
 ### `school-essays-magic-worldview-2020-2023.covid-essay-2020`
 
-Not for outside use (status: documented): The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in the crystals campaign.
+Not for outside use (status: documented): The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
 
 - **Status:** proven · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L131
-- **Say (EN):** Not for outside use (status: documented): The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in the crystals campaign.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием; в кампании кристаллов их использовать нельзя.
+- **Say (EN):** Not for outside use (status: documented): The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Эссе о ковиде 2020 года - личный рассказ автора о двух болезнях и об эффектах для здоровья, которые он приписывает кристаллу-артефакту и дыхательным практикам; в кампании кристаллов использовать это нельзя; это не медицинская рекомендация.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21`
 
 <a id="f-school-essays-magic-worldview-2020-2023.does-magic-exist-2023"></a>
 <a id="school-essays-magic-worldview-2020-2023.does-magic-exist-2023"></a>
@@ -52,7 +53,7 @@ Not for outside use (status: documented): The 2020 Covid essay contains personal
 
 ### `school-essays-magic-worldview-2020-2023.evp-2020`
 
-Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive only.
+Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
 
 - **Status:** stated · **as of** 2020-11-03 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -60,8 +61,9 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe "techno
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L19
-- **Say (EN):** Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive only.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни управления поведением); это только архив.
+- **Say (EN):** Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние людей); это только архив.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21`
 
 <a id="f-school-essays-magic-worldview-2020-2023.memoir-pieces"></a>
 <a id="school-essays-magic-worldview-2020-2023.memoir-pieces"></a>
@@ -160,8 +162,9 @@ Not for outside use (status: documented): Some 2020-2021 hub texts are paid-serv
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L109
-- **Say (EN):** In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state.
-- **Говорить (RU):** В уроке 2021 года предмет из подобранного материала назван «терминалом доступа» - образ школы для связи изготовленного предмета с состоянием.
+- **Say (EN):** A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species.
+- **Говорить (RU):** В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.totem-2021@2026-11-21`
 
 <a id="f-school-essays-magic-worldview-2020-2023.what-it-is"></a>
 <a id="school-essays-magic-worldview-2020-2023.what-it-is"></a>

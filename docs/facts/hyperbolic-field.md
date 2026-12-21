@@ -35,11 +35,12 @@ Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6
 
 Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
-- **Say (EN):** The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
-- **Говорить (RU):** Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
+- **Say (EN):** The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import.
+- **Говорить (RU):** README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода.
+- **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-20`
 
 <a id="f-hyperbolic-field.zafar-doi-not-asrp"></a>
 <a id="hyperbolic-field.zafar-doi-not-asrp"></a>

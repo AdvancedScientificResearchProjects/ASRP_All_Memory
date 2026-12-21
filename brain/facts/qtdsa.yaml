@@ -97,12 +97,16 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: caveat
-  say_en: QTDSA is at concept stage; planned repo structure and team composition are not published.
-  say_ru: Собственные статус-строки README
+  say_en: QTDSA is at concept and design stage; the planned repository structure was not created and the team composition
+    is not published.
+  say_ru: QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды
+    не опубликован.
   ledger: S-QTD-4
-  supersedes: null
+  supersedes: qtdsa.s-qtd-4@2026-11-20
   origin: closed ASRP materials
-  note: "pointer fixed 2026-12-21 (round 3 verify): source unchanged; also (none) -> README_2026-11-19_pre-showcase.md:41, :44"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): source unchanged; also (none) -> README_2026-11-19_pre-showcase.md:41,
+    :44 New version 2026-12-21 (round 4 narrowing): say_ru was a fragment ("the README''s own status lines"); both languages
+    now state the claim.'
   verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-1
   claim: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?); resolution
@@ -329,12 +333,14 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for
-    estimating time deviation. The pinned record supplies no instrument test of that independence.
+  say_en: The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings
+    for estimating time deviation. The cited record supplies no instrument test of that independence.
   say_ru: Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности
-    для оценки отклонения времени. В закреплённой записи нет испытаний прибора, проверяющих эту независимость.
+    для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
   note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64.
-    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
+    version 2026-12-21 (round 4 narrowing): "pinned record" (internal process wording) replaced by "the cited record" in both
+    languages. Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
   supersedes: qtdsa.k-heterogeneous-array@2026-12-07
   origin: corner:qtdsa:p-heterogeneous-array
 - id: qtdsa.k-delay-compensation
@@ -347,12 +353,15 @@ facts:
   checked: '2026-12-21'
   external: 'no'
   say_en: The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining
-    timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption.
+    timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the
+    assumption.
   say_ru: Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы
-    остаточные вариации времени отражали нестабильность генераторов. В закреплённой записи нет измерений прибора, подтверждающих
+    остаточные вариации времени отражали нестабильность генераторов. В цитируемой записи нет измерений прибора, подтверждающих
     это допущение.
   note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. New version 2026-12-21 (round 3 verify):
-    say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    say_en/say_ru state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing):
+    "pinned record" (internal process wording) replaced by "the cited record" in both languages. Review fixes (PR #89): same-day
+    re-edit: the existing supersedes chain is kept.'
   supersedes: qtdsa.k-delay-compensation@2026-12-07
   origin: corner:qtdsa:p-delay-compensation
 - id: qtdsa.k-measurement-core
@@ -364,13 +373,15 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability
-    metrics. The pinned record contains no measured performance from a built instrument.
-  say_ru: Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных
-    показателей стабильности. В закреплённой записи нет измеренных характеристик собранного прибора.
+  say_en: The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard
+    stability metrics. The cited record contains no measured performance from a built instrument.
+  say_ru: Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу
+    стандартных показателей стабильности. В цитируемой записи нет измеренных характеристик собранного прибора.
   note: 'Global id qtdsa:p-measurement-core; supports: qtdsa:f-spec-fpga-tdc-core, qtdsa:f-spec-resolution-10-50ps, qtdsa:f-spec-metrics-allan,
     qtdsa:f-guides-validation-by-identical-signal. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict
-    instead of the "Critical premise" template.'
+    instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing): "pinned record" (internal process
+    wording) replaced by "the cited record" in both languages. Review fixes (PR #89): same-day re-edit: the existing supersedes
+    chain is kept.'
   supersedes: qtdsa.k-measurement-core@2026-12-07
   origin: corner:qtdsa:p-measurement-core
 - id: qtdsa.k-concept-stage

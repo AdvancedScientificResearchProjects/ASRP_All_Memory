@@ -7521,7 +7521,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-lucid-dreaming-induction.published-2023"
      },
-     "value": "2027-11-20"
+     "value": "2027-12-21"
     },
     {
      "@type": "PropertyValue",
@@ -11439,7 +11439,7 @@
    "alternateName": "asrp:entity/crystals-chakras-article-2025",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-crystals-chakras-article-2025",
    "identifier": "crystals-chakras-article-2025",
-   "name": "\"Crystals and their possible interaction with the so-called human energy centers…",
+   "name": "Crystals and Their Possible Interaction with the So-Called Human Energy Centers",
    "additionalType": "work"
   },
   {
@@ -15963,7 +15963,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story"
    },
    "identifier": "artifacts.daat-ver-2-origin-story",
-   "text": "The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them \"formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0\"; a photo caption reads \"Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level\". Two auctions are referenced: \"DAAT or Artificial Sephira\" and \"Crystal DAAT Ver. 2.0\".",
+   "text": "The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them \"formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0\"; a photo caption reads \"Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level of the 'Magic Rank' institute\" (the caption's \"second level\" belongs to the institute). Two auctions are referenced: \"DAAT or Artificial Sephira\" and \"Crystal DAAT Ver. 2.0\".",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
    },
@@ -16093,7 +16093,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.market-dangerous-claims"
    },
    "identifier": "artifacts.market-dangerous-claims",
-   "text": "Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line.",
+   "text": "Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and organisation claims are the lecture's own statements.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
    },
@@ -16119,7 +16119,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.market-three-levels"
    },
    "identifier": "artifacts.market-three-levels",
-   "text": "Not for outside use (status: stated): The 2020 lecture describes a three-level \"market of magic\"; it is doctrine of that era and not part of any campaign.",
+   "text": "Not for outside use (status: stated): The 2020 lecture describes a three-level \"market of magic\" with price bands; these are the lecture's own statements, not records of sales, and the doctrine is not part of any campaign.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
    },
@@ -18485,7 +18485,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors"
    },
    "identifier": "asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors",
-   "text": "Not for outside use (status: stated): Do not reuse the sleep-stage passage of this interview without correction.",
+   "text": "Not for outside use (status: stated): The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band, Berger's date, a \"20 Hz\" brain); the corrections are not sourced here, so do not reuse the passage without correction.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-grivtsova-stress-interview-2024"
    },
@@ -20227,7 +20227,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.cross-promo-banners-claimed"
    },
    "identifier": "asrp-media.cross-promo-banners-claimed",
-   "text": "Not for outside use (status: stated): Banner cross-promotion is a design; one affiliate sale is claimed without records.",
+   "text": "Not for outside use (status: stated): Banner cross-promotion is a design on the map; one affiliate sale is owner-reported and unverified, with no records.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
@@ -20773,7 +20773,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14"
    },
    "identifier": "asrp-media.press-archive-61-entries-2026-12-14",
-   "text": "The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.",
+   "text": "The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-19 (README): 51 live, 5 not found, 5 not checked yet.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
@@ -21975,7 +21975,7 @@
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/asrp-science.s-jrn-3",
    "sameAs": [],
    "isPartOf": {
@@ -22755,7 +22755,7 @@
    },
    "citation": "https://doi.org/10.33140/iimj.02.01.06",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/banchenko-dream-research.s-drm-1",
    "sameAs": [],
    "isPartOf": {
@@ -24101,7 +24101,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.school-author-2020"
    },
    "identifier": "denis-banchenko.school-author-2020",
-   "text": "In 2020 Banchenko personally ran an online course \"The Art of Dreaming - The First Gates\" and a course \"Artifacts | Amulets\", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the ASRP platform existed.",
+   "text": "In 2020 Banchenko wrote about running an online course \"The Art of Dreaming - The First Gates\" and a course \"Artifacts | Amulets\": the article gives schedules, links to Medium fragments of both courses, and a Facebook event for the artifacts course organised through his business profile. The article does not state when the ASRP platform was launched.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-denis-banchenko"
    },
@@ -24387,7 +24387,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.channels-17-15-daat-artifact"
    },
    "identifier": "era-2020-school.channels-17-15-daat-artifact",
-   "text": "Not for outside use (status: documented): A 2020 school article already speaks of numbered channels and a Daat artifact.",
+   "text": "Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
@@ -24413,7 +24413,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.course-format-and-price"
    },
    "identifier": "era-2020-school.course-format-and-price",
-   "text": "Not for outside use (status: documented): The 2020 courses were short weekend courses priced in gold-equivalent units.",
+   "text": "Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
@@ -24465,7 +24465,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.daat-artifact-auction-2020"
    },
    "identifier": "era-2020-school.daat-artifact-auction-2020",
-   "text": "Not for outside use (status: stated): The name DAAT first appears in 2020 school-era materials; no document ties that artifact to the later crystal study.",
+   "text": "Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is a 2020 school-era auction post; no document ties that artifact to the later crystal study.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
@@ -26187,7 +26187,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-agricultural.s-agr-7",
    "sameAs": [],
    "isPartOf": {
@@ -26545,7 +26545,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.gwa9e-timing-field"
    },
    "identifier": "hyperbolic-blood-plasma.gwa9e-timing-field",
-   "text": "Not for outside use (status: documented): The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration of the results reported later.",
+   "text": "Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24) are one day apart; it is not a pre-registration of the results reported later.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
@@ -26675,7 +26675,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-image-metrics-not-a-test"
    },
    "identifier": "hyperbolic-blood-plasma.k-image-metrics-not-a-test",
-   "text": "Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons do not establish a treatment effect.",
+   "text": "Not for outside use (status: stated): The plasma study record treats the image differences as descriptive. Donors are the independent units. The record reports no significance test and no validation of image segmentation; photo angles were inconsistent and ratings were unblinded. The comparisons do not establish a treatment effect.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
@@ -26883,7 +26883,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.oq-blp-2"
    },
    "identifier": "hyperbolic-blood-plasma.oq-blp-2",
-   "text": "Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.",
+   "text": "Not for outside use (status: open): Clocks: photo EXIF times and protocol times do not match for several donors (photos before or within the irradiation window for four), so a clotting-time axis cannot be built; unresolved in the study repository. Do not cite affected numbers without this caveat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
@@ -27175,7 +27175,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.s-blp-4",
    "sameAs": [],
    "isPartOf": {
@@ -27253,7 +27253,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.s-blp-7",
    "sameAs": [],
    "isPartOf": {
@@ -27279,7 +27279,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/data.py",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.s-blp-8",
    "sameAs": [],
    "isPartOf": {
@@ -27461,7 +27461,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-field.plasma-yeast-dependency",
    "sameAs": [],
    "isPartOf": {
@@ -28469,7 +28469,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e"
    },
    "identifier": "hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e",
-   "text": "The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.",
+   "text": "The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
@@ -28839,7 +28839,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.s-sac-7",
    "sameAs": [],
    "isPartOf": {
@@ -29249,7 +29249,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families"
    },
    "identifier": "kazpatent.hub-7-applications-6-families",
-   "text": "The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010) filed through Kazpatent as receiving office.",
+   "text": "The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010) filed through Kazpatent as receiving office; the Hub card records the PCT application as deemed withdrawn since 2026-05-12 (PCT Art. 14(3)), per the office notice of that date.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent"
    },
@@ -31043,7 +31043,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2021-11-17-aif-keys-to-subconscious.md#press-2021-11-17-aif-keys-to-subconscious.banchenko-claims"
    },
    "identifier": "press-2021-11-17-aif-keys-to-subconscious.banchenko-claims",
-   "text": "Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic). Not supported; contradicts the caution of both independent experts in the same article.",
+   "text": "Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence for it is in memory; do not repeat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2021-11-17-aif-keys-to-subconscious"
    },
@@ -31277,7 +31277,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2022-02-22-future-belongs-to-dreams.md#press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18"
    },
    "identifier": "press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18",
-   "text": "Not for outside use (status: stated): A January 2022 item announced a privately funded joint experiment with a RAS laboratory; outcome not documented, original URL only a probable match.",
+   "text": "Not for outside use (status: stated): A January 2022 item reports that a RAS laboratory head and Banchenko \"agreed\" on a joint experiment funded by Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable match.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-02-22-future-belongs-to-dreams"
    },
@@ -31511,7 +31511,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2023-06-16-tproger-ai-lucid-dreams.md#press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy"
    },
    "identifier": "press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy",
-   "text": "Not for outside use (status: stated): Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.",
+   "text": "Not for outside use (status: stated): The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat. The database is called \"extensive\"; its size is not stated.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2023-06-16-tproger-ai-lucid-dreams"
    },
@@ -31563,7 +31563,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.cocoa-shares-claim"
    },
    "identifier": "press-2024-06-10-economy-of-dreams.cocoa-shares-claim",
-   "text": "Not for outside use (status: stated): Risky: the 2024 interview links a share-price rise and cocoa futures to ASRP's article and says cocoa induces lucid dreams. Unsupported; never repeat.",
+   "text": "Not for outside use (status: stated): Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-06-10-economy-of-dreams"
    },
@@ -32239,7 +32239,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market"
    },
    "identifier": "press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market",
-   "text": "Not for outside use (status: stated): The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.",
+   "text": "Not for outside use (status: stated): The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity and carries its own medical disclaimer; never present them as advice.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
@@ -35099,13 +35099,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023"
    },
    "identifier": "pub-lucid-dreaming-induction.published-2023",
-   "text": "Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled).",
+   "text": "Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction"
    },
    "citation": "https://doi.org/10.15761/JBN.1000134",
    "dateCreated": "2023-03-24",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/pub-lucid-dreaming-induction.published-2023",
    "sameAs": [],
    "isPartOf": {
@@ -35541,7 +35541,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.ai-model-therapy-2023"
    },
    "identifier": "public-claims.ai-model-therapy-2023",
-   "text": "Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no therapeutic test of the model exists. Page still live 2026-11-21.",
+   "text": "Not for outside use (status: open): NOT FOUND: the 2023 article says the model can be useful in therapy; no clinical evidence and no therapeutic test of the model is in memory, and it is not medical advice. The page was still live on 2026-11-21.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -35697,7 +35697,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.cocoa-shares-90-2024"
    },
    "identifier": "public-claims.cocoa-shares-90-2024",
-   "text": "Not for outside use (status: open): NOT FOUND: no data, no cocoa study in memory. Never repeat.",
+   "text": "Not for outside use (status: open): NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP's article and \"confirmation\" of a cacao hypothesis; no data and no cocoa study is in memory. Never repeat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36321,7 +36321,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.led-lamps-melatonin-2022"
    },
    "identifier": "public-claims.led-lamps-melatonin-2022",
-   "text": "Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND in ASRP evidence; ASRP ran no light study. Do not repeat.",
+   "text": "Not for outside use (status: open): NOT FOUND: the founder said this in a 2022 interview; no clinical evidence and no ASRP light study is in memory, and it is not medical advice. Do not repeat.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36581,7 +36581,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.padova-conference-2024"
    },
    "identifier": "public-claims.padova-conference-2024",
-   "text": "Not for outside use (status: open): NOT FOUND: stated by one side only; no agreement or joint output in memory.",
+   "text": "Not for outside use (status: open): NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement, programme or joint output is in memory.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36763,7 +36763,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.rhythms-predict-disease-2022"
    },
    "identifier": "public-claims.rhythms-predict-disease-2022",
-   "text": "Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: neither the conference report nor any disease-prediction data is in memory.",
+   "text": "Not for outside use (status: open): NOT FOUND: the founder says in a 2022 interview that his team reported this at SPCN 2022; neither the report nor any disease-prediction data is in memory, so it is unverified and not medical advice.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -37023,7 +37023,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-delay-compensation"
    },
    "identifier": "qtdsa.k-delay-compensation",
-   "text": "Not for outside use (status: stated): The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption.",
+   "text": "Not for outside use (status: stated): The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the assumption.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
@@ -37075,7 +37075,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-heterogeneous-array"
    },
    "identifier": "qtdsa.k-heterogeneous-array",
-   "text": "Not for outside use (status: stated): The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The pinned record supplies no instrument test of that independence.",
+   "text": "Not for outside use (status: stated): The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The cited record supplies no instrument test of that independence.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
@@ -37101,7 +37101,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-measurement-core"
    },
    "identifier": "qtdsa.k-measurement-core",
-   "text": "Not for outside use (status: stated): The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The pinned record contains no measured performance from a built instrument.",
+   "text": "Not for outside use (status: stated): The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The cited record contains no measured performance from a built instrument.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
@@ -40065,7 +40065,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.covid-essay-2020"
    },
    "identifier": "school-essays-magic-worldview-2020-2023.covid-essay-2020",
-   "text": "Not for outside use (status: documented): The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in the crystals campaign.",
+   "text": "Not for outside use (status: documented): The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-essays-magic-worldview-2020-2023"
    },
@@ -40117,7 +40117,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.evp-2020"
    },
    "identifier": "school-essays-magic-worldview-2020-2023.evp-2020",
-   "text": "Not for outside use (status: stated): Two 2020-2021 essays survey fringe \"technologies\" (electronic voices, behaviour-control towers); they are archive only.",
+   "text": "Not for outside use (status: stated): Two 2020-2021 essays survey fringe \"technologies\" (electronic voices, towers said to influence people's states); they are archive only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-essays-magic-worldview-2020-2023"
    },
@@ -40793,7 +40793,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.magic-over-science"
    },
    "identifier": "sixth-channel-tarot-spread-article-2020.magic-over-science",
-   "text": "Not for outside use (status: documented): The 2020 text places magic above science; this framing is not used outside.",
+   "text": "Not for outside use (status: documented): The 2020 text calls science a special case of magic and the Gaia hypothesis an \"axiom\" for magic; this framing is not used outside.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sixth-channel-tarot-spread-article-2020"
    },
@@ -40845,7 +40845,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.service-price-line"
    },
    "identifier": "sixth-channel-tarot-spread-article-2020.service-price-line",
-   "text": "Not for outside use (status: documented): In 2020 the spread was also offered as a paid reading.",
+   "text": "Not for outside use (status: documented): In 2020 the article stated a price, in gold units, for a tarot reading of this spread; no sale is documented.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sixth-channel-tarot-spread-article-2020"
    },
@@ -40949,7 +40949,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.thesis"
    },
    "identifier": "sixth-channel-tarot-spread-article-2020.thesis",
-   "text": "Not for outside use (status: stated): The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor of the school.",
+   "text": "Not for outside use (status: stated): The article says attraction between people is the action of gravitational forces between \"subtle bodies\" and can be calculated with the formulas of gravity; it is the author's doctrine without measurement and can be presented outside only as a metaphor of the school.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sixth-channel-tarot-spread-article-2020"
    },
@@ -42119,7 +42119,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-ecp-matches-descriptive"
    },
    "identifier": "uap-reverse-engineering.k-ecp-matches-descriptive",
-   "text": "Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.",
+   "text": "Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
@@ -42645,7 +42645,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/uap-reverse-engineering.s-uap-3",
    "sameAs": [],
    "isPartOf": {
@@ -42749,7 +42749,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/uap-reverse-engineering.s-uap-7",
    "sameAs": [],
    "isPartOf": {

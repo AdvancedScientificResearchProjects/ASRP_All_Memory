@@ -39,19 +39,22 @@ facts:
   - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
 - id: public-claims.led-lamps-melatonin-2022
   claim: 'Public claim (Moskovskaya Pravda interview, 2022-12-21, ASRP founder): LED and mercury lamps "cause serious damage
-    in terms of melatonin synthesis"; red or incandescent lamps recommended. Not supported by clinical evidence.'
+    in terms of melatonin synthesis"; the interview says the team uses red lamps and that incandescent lamps have a smooth
+    spectrum. No clinical evidence and no ASRP light study is in memory.'
   status: open
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   as_of: '2022-12-21'
   checked: '2026-12-21'
   external: 'no'
-  say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND in ASRP
-    evidence; ASRP ran no light study. Do not repeat.
-  say_ru: Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО в материалах
-    ASRP; исследований света ASRP не проводила.
-  supersedes: null
+  say_en: 'NOT FOUND: the founder said this in a 2022 interview; no clinical evidence and no ASRP light study is in memory,
+    and it is not medical advice. Do not repeat.'
+  say_ru: 'НЕ НАЙДЕНО: основатель сказал это в интервью 2022 года; ни клинических доказательств, ни исследования света ASRP
+    в памяти нет; это не медицинская рекомендация. Не повторять.'
+  supersedes: public-claims.led-lamps-melatonin-2022@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:21 -> article.en.md:25-26"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:21 -> article.en.md:25-26 New version 2026-12-21 (round
+    4 narrowing): "ASRP ran no light study" restated as "none is in memory"; "red or incandescent lamps recommended" narrowed
+    to what the interview says (uses red lamps; incandescent spectrum is smooth).'
   basis: press
   support: NOT FOUND
   area: medical
@@ -101,8 +104,8 @@ facts:
   - press-mentions-archive-2021-2024.2024-01-10-postnews-sleep
 - id: public-claims.ai-model-therapy-2023
   claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-06-16): the dream model "can be useful in therapy, helping
-    people overcome fears and problems identified in their dreams"; dream analysis "facilitates the healing process". Not
-    supported by clinical evidence.'
+    people overcome fears and problems identified in their dreams"; dream analysis "facilitates the healing process". No clinical
+    evidence is in memory.'
   status: open
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   also:
@@ -111,13 +114,15 @@ facts:
   as_of: '2023-06-16'
   checked: '2026-12-21'
   external: 'no'
-  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no therapeutic
-    test of the model exists. Page still live 2026-11-21.'
-  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: терапевтической
-    проверки модели нет.'
-  supersedes: null
+  say_en: 'NOT FOUND: the 2023 article says the model can be useful in therapy; no clinical evidence and no therapeutic test
+    of the model is in memory, and it is not medical advice. The page was still live on 2026-11-21.'
+  say_ru: 'НЕ НАЙДЕНО: в статье 2023 года сказано, что модель может быть полезна в терапии; ни клинических доказательств,
+    ни терапевтической проверки модели в памяти нет; это не медицинская рекомендация. Страница ещё была доступна 2026-11-21.'
+  supersedes: public-claims.ai-model-therapy-2023@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49 New version 2026-12-21 (round
+    4 narrowing): "no therapeutic test exists" restated as "none is in memory"; EN and RU now carry the same page-liveness
+    date.'
   basis: press
   support: NOT FOUND
   area: medical
@@ -192,19 +197,21 @@ facts:
   - press-2024-06-10-economy-of-dreams.prophetic-dreambooks
 - id: public-claims.rhythms-predict-disease-2022
   claim: 'Public claim (Moskovskaya Pravda, 2022-12-21, ASRP founder): the team reported at SPCN 2022 that monitoring body
-    rhythms "allows ... to predict the appearance of many diseases and even prevent them". Not supported by clinical evidence.'
+    rhythms "allows ... to predict the appearance of many diseases and even prevent them". No clinical evidence and no conference
+    report is in memory.'
   status: open
   source: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   as_of: '2022-12-21'
   checked: '2026-12-21'
   external: 'no'
-  say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: neither
-    the conference report nor any disease-prediction data is in memory.'
-  say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни доклада,
-    ни данных о прогнозе болезней в памяти нет.'
-  supersedes: null
+  say_en: 'NOT FOUND: the founder says in a 2022 interview that his team reported this at SPCN 2022; neither the report nor
+    any disease-prediction data is in memory, so it is unverified and not medical advice.'
+  say_ru: 'НЕ НАЙДЕНО: основатель говорит в интервью 2022 года, что его команда доложила это на SPCN 2022; ни доклада, ни
+    данных о прогнозе болезней в памяти нет, поэтому это не проверено и не является медицинской рекомендацией.'
+  supersedes: public-claims.rhythms-predict-disease-2022@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:31 -> article.en.md:35 New version 2026-12-21 (round 4 narrowing):
+    "Not supported by clinical evidence" restated as "none is in memory"; say names the source of the statement.'
   basis: press
   support: NOT FOUND
   area: medical
@@ -346,16 +353,23 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
   also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p7
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   as_of: '2024-06-10'
   checked: '2026-12-21'
   external: caveat
-  say_en: 'Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control
-    group and its own alternative explanation.'
-  say_ru: 'Только заявлено: статья считает общие элементы снов у 7 из 18 участников, без контрольной группы.'
-  supersedes: null
+  say_en: 'Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants
+    and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain
+    the rise in recorded dreams.'
+  say_ru: 'Только заявлено (преувеличено): в интервью названы семь человек; в статье 2024 года о синхронизации указаны 8 участников
+    и подсчёты общих элементов снов, контрольной группы нет, а сама статья допускает, что рост числа записанных снов могло
+    объяснить более долгое ведение дневника.'
+  supersedes: public-claims.seven-person-sync-2024@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:109 -> article.en.md:113"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:109 -> article.en.md:113 New version 2026-12-21 (round 4
+    narrowing): "seven completers out of 18" removed (that is the lucid-induction paper, not the synchronisation paper); the
+    synchronisation paper reports 8 participants (p6, p7); also p9 repointed to p6, p7, p9.'
   basis: press vs ASRP paper (full text)
   support: stated only
   area: science
@@ -437,11 +451,14 @@ facts:
   as_of: '2024-06-10'
   checked: '2026-12-21'
   external: 'no'
-  say_en: 'NOT FOUND: no data, no cocoa study in memory. Never repeat.'
-  say_ru: 'НЕ НАЙДЕНО: ни данных, ни исследования какао в памяти нет.'
-  supersedes: null
+  say_en: 'NOT FOUND: the 2024 interview claims a share-price rise of almost 90% after ASRP''s article and "confirmation"
+    of a cacao hypothesis; no data and no cocoa study is in memory. Never repeat.'
+  say_ru: 'НЕ НАЙДЕНО: в интервью 2024 года заявлен рост акций почти на 90% после статьи ASRP и «подтверждение» гипотезы о
+    какао; ни данных, ни исследования какао в памяти нет. Не повторять.'
+  supersedes: public-claims.cocoa-shares-90-2024@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:33-65 -> article.en.md:39"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:33-65 -> article.en.md:39 New version 2026-12-21 (round
+    4 narrowing): say now names both parts of the claim (share price and the cacao hypothesis).'
   basis: press
   support: NOT FOUND
   area: money
@@ -683,18 +700,22 @@ facts:
   - press-2022-01-25-fund-lucid-dream-research.ihna-joint-project
   - press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
 - id: public-claims.padova-conference-2024
-  claim: 'Public claim (AiF Samara, 2024-06-10): "a large conference with our colleagues from University of Padova"; both
-    sides are "looking for ways to combine our research".'
+  claim: 'Public claim (AiF Samara, 2024-06-10): "a large conference with our colleagues from University of Padova"; the founder
+    says both teams "realized that we practically simultaneously arrived at the same discoveries, and are now looking for
+    ways to combine our research" - a statement of the ASRP side only.'
   status: open
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   as_of: '2024-06-10'
   checked: '2026-12-21'
   external: 'no'
-  say_en: 'NOT FOUND: stated by one side only; no agreement or joint output in memory.'
-  say_ru: 'НЕ НАЙДЕНО: заявлено одной стороной; соглашения нет.'
-  supersedes: null
+  say_en: 'NOT FOUND: the Padova conference and the plan to combine research are stated by the ASRP side only; no agreement,
+    programme or joint output is in memory.'
+  say_ru: 'НЕ НАЙДЕНО: конференция в Падуе и план объединить исследования заявлены только стороной ASRP; ни соглашения, ни
+    программы, ни совместного результата в памяти нет.'
+  supersedes: public-claims.padova-conference-2024@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:115 -> article.en.md:119"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:115 -> article.en.md:119 New version 2026-12-21 (round 4
+    narrowing): "both sides are looking" restated as the founder''s statement; EN and RU say the same.'
   basis: press
   support: NOT FOUND
   area: partners
@@ -904,11 +925,12 @@ facts:
   as_of: '2023-06-16'
   checked: '2026-12-21'
   external: caveat
-  say_en: 'NOT FOUND: the size of the database is never stated.'
-  say_ru: 'НЕ НАЙДЕНО: размер базы не указан.'
-  supersedes: null
+  say_en: 'NOT FOUND: the 2023 tproger article calls the dream database "extensive" but never states its size.'
+  say_ru: 'НЕ НАЙДЕНО: в статье tproger 2023 года база снов названа «обширной», но её размер нигде не указан.'
+  supersedes: public-claims.dream-matching-database-2023@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:17"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:17 New version 2026-12-21 (round
+    4 narrowing): say_en now has a subject (the article).'
   basis: press
   support: NOT FOUND
   area: product

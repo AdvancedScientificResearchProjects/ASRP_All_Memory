@@ -26,19 +26,21 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a
-    rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling
-    buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of
-    the tokens unspecified.
-  say_ru: Архитектурный документ GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю
-    возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте
-    создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют
-    ценообразование или юридическую силу токенов.
+  say_en: The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer
+    a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling
+    buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect
+    of the tokens unspecified.
+  say_ru: Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать
+    пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают
+    учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок
+    работы и не определяют ценообразование или юридическую силу токенов.
   note: 'Global id gms:p-3-whitepaper-mechanism; supports: gms:f-p1-whitepaper-fig4-user-decides-sell-or-store, gms:f-p1-whitepaper-fig4-gms-mints-identifier,
     gms:f-p1-whitepaper-fig4-sale-vs-licence-token, gms:f-p1-whitepaper-fig4-order-token-rights-ownership, gms:f-p1-whitepaper-fig4-system-assigns-to-creator,
     gms:f-p1-whitepaper-fig5-buyer-flow-sequence, gms:f-p1-whitepaper-fig5-exchange-initiates-transfer, gms:f-p1-whitepaper-fig5-exchange-own-database,
-    gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry); the
-    study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
-    state the verdict instead of the "Critical premise" template.'
+    gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry);
+    the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing): RU term aligned
+    with EN: the source calls the document a white paper (claim and publication id), RU said "architecture document". Review
+    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
   supersedes: gms.k-3-whitepaper-mechanism@2026-12-07
   origin: corner:gms:p-3-whitepaper-mechanism

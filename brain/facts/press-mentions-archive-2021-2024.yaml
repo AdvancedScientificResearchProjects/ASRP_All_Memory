@@ -228,13 +228,14 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical
-    disclaimer; never present them as advice.
-  say_ru: Дайджест обзора рынка перечисляет вещества (галантамин и др.) только как товары рынка и сам содержит медицинскую
-    оговорку; не подавать как совет.
-  supersedes: null
+  say_en: The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity and carries its
+    own medical disclaimer; never present them as advice.
+  say_ru: Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности,
+    и сам содержит медицинскую оговорку; не подавать как совет.
+  supersedes: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13 New version 2026-12-21 (round
+    4 narrowing): "only as market items" removed: the digest presents the items as said to help lucidity.'
 - id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
   claim: 'tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
     "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions

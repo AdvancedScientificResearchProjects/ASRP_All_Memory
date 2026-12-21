@@ -11,15 +11,15 @@
 
 ## Опровергнутые утверждения - дана поправка (9)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
-
-- Как на самом деле: Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
-
-</details>
-
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Как на самом деле: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
+
+- Как на самом деле: Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
@@ -72,19 +72,19 @@
 
 <details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (1)</summary>
 
-- Утверждение (англ.): Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: Ожидается; результата нет; issues открыты (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Утверждение (англ.): Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: У Exp29 пока нет результата; задачи (issues) №4-№8 открыты. (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Нет данных / фиксированный порядок A/B/C / планы (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован, данных пока нет. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — массив датчиков отклонения времени</b> (1)</summary>
 
-- Утверждение (англ.): Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: Собственные статус-строки README (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+- Утверждение (англ.): Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован. (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
@@ -96,13 +96,13 @@
 
 <details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (1)</summary>
 
-- Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Одна ECP-сессия, 3 перципиента, 1 объект (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект. (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -115,7 +115,7 @@
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
 - Утверждение (англ.): Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Открыто: Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled). - Открыто: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -127,7 +127,7 @@
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (1)</summary>
 
-- Утверждение (англ.): Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Открыто: НЕ НАЙДЕНО: размер базы не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- Утверждение (англ.): Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Открыто: НЕ НАЙДЕНО: в статье tproger 2023 года база снов названа «обширной», но её размер нигде не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
@@ -182,7 +182,7 @@
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -195,7 +195,7 @@
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
 - Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 

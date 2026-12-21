@@ -241,7 +241,6 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `market-of-magic-lecture-2020` | "Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21) | 0 | active |
-| `crystals-chakras-article-2025` | "Crystals and their possible interaction with the so-called human energy centers… | 17 | active |
 | `press-2024-12-09-tproger-vr-lucid-athletes` | "Lucid dreams and VR: training the Swiss Olympic team in their sleep", tproger.ru, 2024-12-09 (ASRP CTO) | 1 | active |
 | `press-2025-09-17-habr-gfs-hackathon` | "My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin", Habr, 2025-09-17 (ASRP CTO) | 1 | active |
 | `press-2024-12-05-tproger-hr-neurointerfaces` | "Neurointerfaces in HR: how technology changes recruitment", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author) | 2 | active |
@@ -289,6 +288,7 @@
 | `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 2 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
 | `creative-awakening-article-2024` | Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024) | 0 | active |
+| `crystals-chakras-article-2025` | Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives | 17 | active |
 | `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | active |
 | `embedded-systems` | Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft) | 2 | active |
 | `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |

@@ -539,11 +539,12 @@ Claim: percipient impressions on plant trays (n=3) and 'censored' sessions. Subj
 
 Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md
-- **Say (EN):** Exp29 has no result yet; the schedule and issues #4-#8 are open.
-- **Говорить (RU):** Ожидается; результата нет; issues открыты
+- **Say (EN):** Exp29 has no result yet; issues #4-#8 are open.
+- **Говорить (RU):** У Exp29 пока нет результата; задачи (issues) №4-№8 открыты.
+- **Replaces:** `hyperbolic-agricultural.s-agr-7@2026-11-19`
 
 <a id="f-hyperbolic-agricultural.substrate-matrix"></a>
 <a id="hyperbolic-agricultural.substrate-matrix"></a>

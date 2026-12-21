@@ -124,13 +124,14 @@ Not for outside use (status: documented): Do not reproduce Tables 1-3 of the pap
 
 ### `pub-lucid-dreaming-induction.published-2023`
 
-Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled).
+Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.
 
-- **Status:** open · **as of** 2023-03-24 · checked 2026-11-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-11-20
+- **Status:** open · **as of** 2023-03-24 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.15761/JBN.1000134
-- **Say (EN):** The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023).
-- **Говорить (RU):** Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023).
+- **Say (EN):** The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref.
+- **Говорить (RU):** Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref.
+- **Replaces:** `pub-lucid-dreaming-induction.published-2023@2026-11-20`
 
 <a id="f-pub-lucid-dreaming-induction.pwb-five-of-seven"></a>
 <a id="pub-lucid-dreaming-induction.pwb-five-of-seven"></a>

@@ -151,13 +151,14 @@ Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the 
 
 ### `denis-banchenko.school-author-2020`
 
-In 2020 Banchenko personally ran an online course "The Art of Dreaming - The First Gates" and a course "Artifacts | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the ASRP platform existed.
+In 2020 Banchenko wrote about running an online course "The Art of Dreaming - The First Gates" and a course "Artifacts | Amulets": the article gives schedules, links to Medium fragments of both courses, and a Facebook event for the artifacts course organised through his business profile. The article does not state when the ASRP platform was launched.
 
 - **Status:** proven · **as of** 2020-10-09 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L75
-- **Say (EN):** Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020.
-- **Говорить (RU):** До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году.
+- **Say (EN):** In a 2020 article Banchenko describes his own online courses on dreaming and artifacts, with Medium course fragments and a Facebook event on his business profile.
+- **Говорить (RU):** В статье 2020 года Банченко описывает свои онлайн-курсы по сновидениям и артефактам, приводя фрагменты курсов на Medium и событие в Facebook в бизнес-профиле.
+- **Replaces:** `denis-banchenko.school-author-2020@2026-11-20`
 
 <a id="f-denis-banchenko.wildlife-years"></a>
 <a id="denis-banchenko.wildlife-years"></a>

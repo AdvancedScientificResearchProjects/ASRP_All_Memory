@@ -487,13 +487,14 @@ osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401)
 
 ### `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e`
 
-The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
+The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
 
 - **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
 - **Говорить (RU):** Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
+- **Replaces:** `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21`
 
 <a id="f-hyperbolic-saccharomyces.protocol-emitter-observable"></a>
 <a id="hyperbolic-saccharomyces.protocol-emitter-observable"></a>
@@ -695,8 +696,9 @@ Claim: methylene-blue protocol registered. The analysed batch was unstained (con
 
 Image set: 990 files (972 HEIC + 18 PNG), only 198 dated (2026-04-19..04-22), 792 undated; one sample (cycle 2, control, nutrient medium, replica 1) excluded; recomputed by tools/facts.py.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
 - **Say (EN):** The yeast image set has 990 files of which only 198 are dated.
-- **Говорить (RU):** Набор изображений: 990 файлов (972 HEIC + 18 PNG), датированы только 198 (2026-04-19…04-22), 792 без даты; один образец (цикл 2, контроль, питательная среда, реплика 1) исключён - Пересчитано `tools/facts.py`
+- **Говорить (RU):** В наборе изображений дрожжей 990 файлов, из них датированы только 198.
+- **Replaces:** `hyperbolic-saccharomyces.s-sac-7@2026-11-19`

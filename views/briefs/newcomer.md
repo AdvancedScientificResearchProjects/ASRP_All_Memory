@@ -208,7 +208,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - ORCID iD: 0000-0002-1286-2981. <sub>[denis-banchenko.orcid](../../docs/facts/denis-banchenko.md#denis-banchenko.orcid)</sub>
 - The series includes a two-part podcast about higher civilizations. (caveat) <sub>[denis-banchenko.podcast-higher-civilizations](../../docs/facts/denis-banchenko.md#denis-banchenko.podcast-higher-civilizations)</sub>
 - Denis Banchenko is the Founder & CEO of ASRP. (caveat) <sub>[denis-banchenko.role-founder-ceo](../../docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo)</sub>
-- Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020. (caveat) <sub>[denis-banchenko.school-author-2020](../../docs/facts/denis-banchenko.md#denis-banchenko.school-author-2020)</sub>
+- In a 2020 article Banchenko describes his own online courses on dreaming and artifacts, with Medium course fragments and a Facebook event on his business profile. (caveat) <sub>[denis-banchenko.school-author-2020](../../docs/facts/denis-banchenko.md#denis-banchenko.school-author-2020)</sub>
 - He says he spent about seven years close to wild nature and kept birds of prey. (caveat) <sub>[denis-banchenko.wildlife-years](../../docs/facts/denis-banchenko.md#denis-banchenko.wildlife-years)</sub>
 - Banchenko wrote the 2021 series 'How I found my way home'. (caveat) <sub>[denis-banchenko.wrote-way-home-series](../../docs/facts/denis-banchenko.md#denis-banchenko.wrote-way-home-series)</sub>
 
@@ -616,7 +616,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…</b> (3)</summary>
 
 - By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed it in August 2023. (caveat) <sub>[press-2024-06-10-economy-of-dreams.four-countries](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.four-countries)</sub>
-- The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5 of 18 participants in one brand test). (caveat) <sub>[press-2024-06-10-economy-of-dreams.tdi-advertising](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)</sub>
+- The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is given. (caveat) <sub>[press-2024-06-10-economy-of-dreams.tdi-advertising](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)</sub>
 - AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026. (caveat) <sub>[press-2024-06-10-economy-of-dreams.what](../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.what)</sub>
 
 </details>
@@ -718,7 +718,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21</b> (3)</summary>
 
-- General sleep-hygiene advice from the 2022 interview (daylight exposure, earlier bedtime, see a doctor for chronic problems) is safe to repeat as general advice, not treatment. (caveat) <sub>[press-2022-12-21-mospravda-insomnia.daylight-advice](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice)</sub>
+- The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, see a therapist for chronic problems); it is his own statement, not treatment or medical advice. (caveat) <sub>[press-2022-12-21-mospravda-insomnia.daylight-advice](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice)</sub>
 - A 2022 pharmacy-chain study quoted by the newspaper: sleeping-pill sales up 43% in November against summer (third-party figure). (caveat) <sub>[press-2022-12-21-mospravda-insomnia.sber-figures](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.sber-figures)</sub>
 - In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia. (caveat) <sub>[press-2022-12-21-mospravda-insomnia.what](../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.what)</sub>
 
@@ -784,15 +784,15 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (10)</summary>
 
 - In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
-- In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
+- The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
 - The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
-- A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
+- A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
 - The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>[artifacts.link-object-to-person-ar-analogy](../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
 - As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>[artifacts.seven-base-courses](../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
-- The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
+- Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
 </details>
 
@@ -813,7 +813,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
 - The school taught that a dream diary is not only a record: rereading it brings back the state of the dream. (caveat) <sub>[school-essays-magic-worldview-2020-2023.secret-spell-dream-diary](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)</sub>
 - In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. (caveat) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
-- In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
+- A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
 - About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
 
 </details>
@@ -889,7 +889,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP Arcanum12th Extrasensory Course)</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method, and is not medical advice. (caveat) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -943,14 +943,14 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
 
-- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method, and is not medical advice. (caveat) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
 
 ## hyperbolic-field
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (12)</summary>
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (12)</summary>
 
 - The article proposes four mechanisms and presents them as things to test, not as findings. (caveat) <sub>[crystals-chakras-article-2025.four-testable-pathways](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.four-testable-pathways)</sub>
 - The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework. (caveat) <sub>[crystals-chakras-article-2025.hammerschlag-2015-verified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.hammerschlag-2015-verified)</sub>
@@ -1326,7 +1326,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>[uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
 - The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026). (caveat) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
-- ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>[uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
+- The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory measurement of the object is in it (the hardware folder is empty). (caveat) <sub>[uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>[uap-reverse-engineering.pursue-disk-counts](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>
 - Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source. (caveat) <sub>[uap-reverse-engineering.pursue-r01-163-files-161-records](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records)</sub>
@@ -1379,7 +1379,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Supported: presentation, not a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 - Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
-- Stated only (overstated): the paper counts shared dream elements in seven completers out of 18, with no control group and its own alternative explanation. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
+- Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain the rise in recorded dreams. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
 
@@ -1464,7 +1464,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Kazpatent</b> (4)</summary>
 
 - The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 

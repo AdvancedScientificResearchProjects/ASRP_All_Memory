@@ -241,7 +241,6 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `market-of-magic-lecture-2020` | "Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21) | 0 | active |
-| `crystals-chakras-article-2025` | "Crystals and their possible interaction with the so-called human energy centers… | 17 | active |
 | `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | active |
 | `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
@@ -254,6 +253,7 @@
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
+| `crystals-chakras-article-2025` | Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives | 17 | active |
 | `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | active |
 | `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |
 | `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | active |

@@ -106,14 +106,15 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Claim: article 001 (Inspira-X): statistically significant positive effect; 'practically unattainable by other methods'; SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not recompute from their own before/after.
 
-- **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute.
-- **Говорить (RU):** Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после
+- **Говорить (RU):** У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются.
+- **Replaces:** `asrp-science.s-jrn-3@2026-11-19`
 
 <a id="f-asrp-science.s-jrn-4"></a>
 <a id="asrp-science.s-jrn-4"></a>

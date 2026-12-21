@@ -51,13 +51,15 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: 'Risky: the 2024 interview links a share-price rise and cocoa futures to ASRP''s article and says cocoa induces
-    lucid dreams. Unsupported; never repeat.'
-  say_ru: 'Риск: интервью 2024 года связывает рост акций и фьючерсов на какао со статьёй ASRP и говорит, что какао вызывает
-    осознанные сны. Не подтверждено; не повторять.'
-  supersedes: null
+  say_en: 'Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP''s article, and that the group
+    confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.'
+  say_ru: 'Риск: в интервью 2024 года сказано, что за статьёй ASRP последовал рост акций и фьючерсов на какао и что группа
+    подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных не приведено. Не повторять.'
+  supersedes: press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:33-65 -> article.en.md:39"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:33-65 -> article.en.md:39 New version 2026-12-21 (round
+    4 narrowing): "says cocoa induces lucid dreams" narrowed to the interview''s "confirmation of our hypothesis about the
+    influence of cacao on induction".'
 - id: press-2024-06-10-economy-of-dreams.tdi-advertising
   claim: The interview cites an essay by sleep scientists from MIT, Harvard and McGill on marketers trying to enter dreams,
     and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised
@@ -69,13 +71,15 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5
-    of 18 participants in one brand test).
-  say_ru: Интервью ссылается на открытое письмо сомнологов 2021 года против рекламы через инкубацию снов (5 из 18 участников
-    в одном тесте бренда).
-  supersedes: null
+  say_en: The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says
+    an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is
+    given.
+  say_ru: 'В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская
+    компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.'
+  supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43 New version 2026-12-21 (round 4 narrowing):
+    "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s report.'
 - id: press-2024-06-10-economy-of-dreams.seven-person-sync
   claim: 'Banchenko: "We have already learned to partially synchronize dreams ... We managed to combine dream elements in
     a group of seven people. Using AI ... we were able to identify common elements in the dreams of the entire group."'
