@@ -98,7 +98,13 @@ class Agenda(unittest.TestCase):
                     if href.startswith("https://"):
                         self.assertRegex(href, r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/2c3f55eefd551118d14ded48e92576b0fc0bb94f/tools/reproductions/(yeast|agro)/(reproduce\.py|(mix|sensitivity)\.tsv#L2-L4)$")
                         continue
-                    if label.startswith("f:"):
+                    if label in ("History", "История"):
+                        ru = path.name.endswith(".ru.md")
+                        folder = ROOT / ("views/ru/evolution" if ru else "views/evolution")
+                        self.assertEqual(target.parent, folder)
+                        self.assertIn(target.name, {f"agenda-{key}.md" for key in self.cards})
+                        self.assertFalse(anchor)
+                    elif label.startswith("f:"):
                         fid = label[2:]
                         self.assertEqual(anchor, fid)
                         self.assertEqual(target, ROOT / "docs/facts" / (fid.split(".")[0] + ".md"))
@@ -122,7 +128,7 @@ class Agenda(unittest.TestCase):
                 self.assertEqual(numbers(en), numbers(ru))
                 self.assertEqual(fact_ids(en), fact_ids(ru))
                 self.assertEqual(re.findall(r"LEVEL_[A-Z]", en), re.findall(r"LEVEL_[A-Z]", ru))
-                targets = lambda s: [href.replace(".ru.md", ".md") for _, href in LINK.findall(s)]
+                targets = lambda s: [href.replace(".ru.md", ".md").replace("views/ru/evolution/", "views/evolution/") for _, href in LINK.findall(s)]
                 self.assertEqual(targets(en), targets(ru))
 
     def test_navigation(self):

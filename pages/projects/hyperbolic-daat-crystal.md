@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#daat-crystal-study--hyperbolic-daat-crystal) · [chronology](../chronology.md) (1 dated event)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-daat-crystal.md) · [Русский](../../views/ru/evolution/study-hyperbolic-daat-crystal.md)
+
 <!-- /build_public:nav -->
 
 # DAAT Crystal study

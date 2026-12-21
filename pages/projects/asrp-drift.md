@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#asrpdrift-playone--asrp-drift)
 
+> Study history · [English](../../views/evolution/study-asrp-drift.md) · [Русский](../../views/ru/evolution/study-asrp-drift.md)
+
 <!-- /build_public:nav -->
 
 # ASRP.drift (PlayOne)

@@ -36,37 +36,37 @@ python3 -IBS power.py --audit
 
 ## Поле и опубликованные таблицы
 
-- [Гиперболическое поле · повторяемость](field.ru.md) · сплошная сверка · LEVEL_U
-- [Дрожжи · плотность](density.ru.md) · сплошная сверка · LEVEL_D
-- [Дрожжи · состав сводной таблицы](composition.ru.md) · сплошная сверка · LEVEL_F
-- [Дрожжи · специфичность](morphology.ru.md) · сплошная сверка · LEVEL_D
-- [Плазма · выбор модели](plasma.ru.md) · сплошная сверка · LEVEL_D
-- [Плазма · ошибки измерения](detector.ru.md) · сплошная сверка · LEVEL_D
-- [Плазма · чувствительность к меткам](priming.ru.md) · сплошная сверка · LEVEL_D
-- [Редис · согласие оценок](radish.ru.md) · сплошная сверка · LEVEL_F
-- [Растения · классификация](frames.ru.md) · сплошная сверка · LEVEL_U
-- [Растения · плановое сравнение](plants.ru.md) · сплошная сверка · LEVEL_U
-- [Икра · доступность итогов](fish.ru.md) · сплошная сверка · LEVEL_U
+- [Гиперболическое поле · повторяемость](field.ru.md) · сплошная сверка · LEVEL_U · [История](../../views/ru/evolution/agenda-field.md)
+- [Дрожжи · плотность](density.ru.md) · сплошная сверка · LEVEL_D · [История](../../views/ru/evolution/agenda-density.md)
+- [Дрожжи · состав сводной таблицы](composition.ru.md) · сплошная сверка · LEVEL_F · [История](../../views/ru/evolution/agenda-composition.md)
+- [Дрожжи · специфичность](morphology.ru.md) · сплошная сверка · LEVEL_D · [История](../../views/ru/evolution/agenda-morphology.md)
+- [Плазма · выбор модели](plasma.ru.md) · сплошная сверка · LEVEL_D · [История](../../views/ru/evolution/agenda-plasma.md)
+- [Плазма · ошибки измерения](detector.ru.md) · сплошная сверка · LEVEL_D · [История](../../views/ru/evolution/agenda-detector.md)
+- [Плазма · чувствительность к меткам](priming.ru.md) · сплошная сверка · LEVEL_D · [История](../../views/ru/evolution/agenda-priming.md)
+- [Редис · согласие оценок](radish.ru.md) · сплошная сверка · LEVEL_F · [История](../../views/ru/evolution/agenda-radish.md)
+- [Растения · классификация](frames.ru.md) · сплошная сверка · LEVEL_U · [История](../../views/ru/evolution/agenda-frames.md)
+- [Растения · плановое сравнение](plants.ru.md) · сплошная сверка · LEVEL_U · [История](../../views/ru/evolution/agenda-plants.md)
+- [Икра · доступность итогов](fish.ru.md) · сплошная сверка · LEVEL_U · [История](../../views/ru/evolution/agenda-fish.md)
 
 ## Самоотчёты и групповые итоги
 
-- [ДААТ · распознавание](daat.ru.md) · независимые блоки, n = 333 · LEVEL_U
-- [Отчёты о снах · мотивы](motifs.ru.md) · сплошная сверка · LEVEL_C
-- [Сны · синхронизация](synchrony.ru.md) · независимые блоки, n = 333 · LEVEL_U
-- [Совместный просмотр · осознанность](lucidity.ru.md) · сплошная сверка · LEVEL_C
-- [Осознанные сны · индукция](induction.ru.md) · независимые блоки, n = 333 · LEVEL_C
-- [Inspira-X · арифметика](percentages.ru.md) · сплошная сверка · LEVEL_C
-- [Inspira-X · сравнительное изменение](inspira.ru.md) · независимые блоки, n = 333 · LEVEL_C
+- [ДААТ · распознавание](daat.ru.md) · независимые блоки, n = 333 · LEVEL_U · [История](../../views/ru/evolution/agenda-daat.md)
+- [Отчёты о снах · мотивы](motifs.ru.md) · сплошная сверка · LEVEL_C · [История](../../views/ru/evolution/agenda-motifs.md)
+- [Сны · синхронизация](synchrony.ru.md) · независимые блоки, n = 333 · LEVEL_U · [История](../../views/ru/evolution/agenda-synchrony.md)
+- [Совместный просмотр · осознанность](lucidity.ru.md) · сплошная сверка · LEVEL_C · [История](../../views/ru/evolution/agenda-lucidity.md)
+- [Осознанные сны · индукция](induction.ru.md) · независимые блоки, n = 333 · LEVEL_C · [История](../../views/ru/evolution/agenda-induction.md)
+- [Inspira-X · арифметика](percentages.ru.md) · сплошная сверка · LEVEL_C · [История](../../views/ru/evolution/agenda-percentages.md)
+- [Inspira-X · сравнительное изменение](inspira.ru.md) · независимые блоки, n = 333 · LEVEL_C · [История](../../views/ru/evolution/agenda-inspira.md)
 
 ## Прогноз, классификация и переносимость
 
-- [GFS · прогноз](gfs.ru.md) · независимые блоки, n = 333 · LEVEL_C
-- [GMS · воспроизводимость категорий](gms.ru.md) · независимые блоки, n = 318 · LEVEL_U
-- [Искусство · узнаваемость](art.ru.md) · независимые блоки, n = 318 · LEVEL_U
-- [Нейроинтеграция · переносимость](neuro.ru.md) · независимые блоки, n = 318 · LEVEL_U
+- [GFS · прогноз](gfs.ru.md) · независимые блоки, n = 333 · LEVEL_C · [История](../../views/ru/evolution/agenda-gfs.md)
+- [GMS · воспроизводимость категорий](gms.ru.md) · независимые блоки, n = 318 · LEVEL_U · [История](../../views/ru/evolution/agenda-gms.md)
+- [Искусство · узнаваемость](art.ru.md) · независимые блоки, n = 318 · LEVEL_U · [История](../../views/ru/evolution/agenda-art.md)
+- [Нейроинтеграция · переносимость](neuro.ru.md) · независимые блоки, n = 318 · LEVEL_U · [История](../../views/ru/evolution/agenda-neuro.md)
 
 ## UAP и измерение времени
 
-- [UAP · согласие ECP](ecp.ru.md) · независимые блоки, n = 333 · LEVEL_U
-- [UAP · визуальная различимость](artifact.ru.md) · сплошная сверка · LEVEL_U
-- [QTDSA · нестабильность](qtdsa.ru.md) · независимые блоки, n = 318 · LEVEL_U
+- [UAP · согласие ECP](ecp.ru.md) · независимые блоки, n = 333 · LEVEL_U · [История](../../views/ru/evolution/agenda-ecp.md)
+- [UAP · визуальная различимость](artifact.ru.md) · сплошная сверка · LEVEL_U · [История](../../views/ru/evolution/agenda-artifact.md)
+- [QTDSA · нестабильность](qtdsa.ru.md) · независимые блоки, n = 318 · LEVEL_U · [История](../../views/ru/evolution/agenda-qtdsa.md)

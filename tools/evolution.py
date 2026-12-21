@@ -6,8 +6,9 @@ from pathlib import Path
 import re
 
 if __package__:
-    from . import project_events
+    from . import agenda_history, project_events
 else:
+    import agenda_history
     import project_events
 
 EVENTS = {
@@ -259,7 +260,14 @@ def render(root, facts, public, out, write, tr):
             lines.append(f"| {e['date']} | {action} | [`{key}`]({e['link']}) |")
         write(out / "evolution" / (key + ".md"), "\n".join(lines) + "\n")
     root_relative = "../" * len(project_path.parent.relative_to(root).parts)
-    write(project_path, project_events.render_project_history(rows, visible_claims, tr, root_relative))
+    agenda_history.render(root, rows, visible_claims, tr, root_relative, project_path.parent, write)
+    agenda = "../" * len(out.relative_to(root).parts) + "pages/research-agenda" + tr(".md", ".ru.md")
+    index.extend(["", f"[{tr('Hypothesis histories in the research agenda', 'Истории гипотез в повестке')}]({agenda})"])
+    study_pages = {}
+    summary = project_events.render_project_history(rows, visible_claims, tr, root_relative, study_pages)
+    write(project_path, summary)
+    for key, text in study_pages.items():
+        write(project_path.parent / f"study-{key}.md", text)
     write(out / "evolution.md", "\n".join(index) + "\n")
 
 # Append a checkpoint for each accepted batch. Older prefixes must still match.
@@ -267,6 +275,7 @@ CHECKPOINTS = [
     (8976, "4c56c3eb5883b1a6241d8bf647fef2395e8533928f523e12eaa4b1b159e81800"),
     (15987, "f51fed712b767c880d90c35a3419f5f17f37cace8f5c34312c28992e1e33045a"),
     (21540, "e1ebbafa746c24670c1aa34964209eb8942055f79e5d4ceb21a6d95dec8aef9e"),
+    (38319, "cf9d0b1289fa0edba52fac5338335957ef00cc81b3ebee673bc53519f43d18d0"),
 ]
 
 

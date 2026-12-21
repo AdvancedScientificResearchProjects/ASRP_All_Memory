@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#uap-reverse-engineering-study--uap-reverse-engineering) · [chronology](../chronology.md) (2 dated events) · research context: [Taraz sky observation (1998) and UAP archives](../context/taraz-sighting-and-archives.md), [ECP session with percipients](../context/uap-ecp-percipient-protocol.md), [Fragment UAP-FRAG-001](../context/uap-fragment-material-analysis.md)
 
+> Study history · [English](../../views/evolution/study-uap-reverse-engineering.md) · [Русский](../../views/ru/evolution/study-uap-reverse-engineering.md)
+
 <!-- /build_public:nav -->
 
 # UAP Reverse Engineering Study
