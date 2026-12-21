@@ -17,3 +17,25 @@ facts:
   origin: agent:2026-11-21
   basis: site crawl
   note: Student counters are platform-reported and unverified, so the student number is not traction.
+- id: ai-agents.public-catalog-entry-2026-12-21
+  claim: 'ASRP_Courses_Catalog lists the course "AI Agents — From Theory to Living Systems" as on sale on the Arcanum12th
+    school website as of 2026-12-21 (group: artificial intelligence; frame: technical); per the school page it is a multi-module
+    programme (7 modules, 26 lessons). The course pages show and list 7 modules, while the Russian description embedded in
+    them says "8 modules, 26 lessons"; the catalog lists 7 (checked 2026-12-21).'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:6
+  also:
+  - ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:10
+  - ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:46
+  - ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:49
+  - ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:28
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:173
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the
+    school site.
+  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей); подробности и покупка — на сайте школы.
+  origin: agent:2026-12-21
+  supersedes: null

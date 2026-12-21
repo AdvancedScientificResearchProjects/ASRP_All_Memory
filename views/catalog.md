@@ -204,7 +204,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education | 8 | unknown |
+| `arcanum12th-education` | Arcanum12th.education | 16 | unknown |
 | `arcanum12th-bot` | Arcanum12th_BOT | 2 | unknown |
 | `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 8 | active |
 | `research-hub` | ASRP research hub (studies + reports) | 20 | active |
@@ -230,7 +230,7 @@
 | `inspira-x` | Inspira-X | 3 | unknown |
 | `kapusta-money` | Kapusta.money | 1 | unknown |
 | `qtdsa` | QTDSA — Quantum-Grade Time Deviation Sensor Array | 24 | unknown |
-| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study | 31 | unknown |
+| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study | 32 | unknown |
 
 ## study (2)
 
@@ -250,9 +250,9 @@
 | `press-2024-12-05-tproger-hr-neurointerfaces` | "Neurointerfaces in HR: how technology changes recruitment", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author) | 2 | active |
 | `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | active |
 | `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
-| `ai-agents` | AI agents: from theory to living systems (course repo ai-agents-course, draft) | 1 | active |
+| `ai-agents` | AI agents: from theory to living systems (course repo ai-agents-course, draft) | 2 | active |
 | `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 36 | active |
-| `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 17 | active |
+| `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 18 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
 | `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 49 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
@@ -285,21 +285,21 @@
 | `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 4 | unknown |
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21 | 5 | active |
-| `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 1 | active |
-| `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 1 | active |
+| `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 2 | active |
+| `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 2 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
 | `pub-chrono-regulatory` | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants | 16 | unknown |
-| `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 1 | active |
+| `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 2 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
 | `creative-awakening-article-2024` | Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024) | 0 | active |
 | `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | active |
-| `embedded-systems` | Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft) | 1 | active |
+| `embedded-systems` | Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft) | 2 | active |
 | `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |
 | `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | active |
-| `finsler-geometry` | Finsler geometry (course repo finsler-geometry-course, draft) | 1 | active |
+| `finsler-geometry` | Finsler geometry (course repo finsler-geometry-course, draft) | 2 | active |
 | `pub-forecasting-banchenko-technology` | Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology | 15 | unknown |
 | `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | active |
-| `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 1 | active |
+| `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 2 | active |
 | `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | active |
 | `pub-grivtsova-stress` | Grivtsova stress diagnostics & management | 7 | unknown |
 | `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | active |
@@ -321,7 +321,7 @@
 | `ref-lai-2012-crystal-eeg` | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147 | 1 | active |
 | `ref-lakens-2017-equivalence-tests` | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017 | 2 | active |
 | `ref-montagnier-2009-dna-em` | Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009 | 1 | active |
-| `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 0 | active |
+| `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 1 | active |
 | `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
 | `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 30 | active |
@@ -331,14 +331,14 @@
 | `pub-reincarnation` | Reincarnation as an Object of Interdisciplinary Research | 8 | unknown |
 | `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 18 | unknown |
 | `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
-| `robotics` | Robotics: systems design of robots (course repo robotics-course, draft) | 1 | active |
+| `robotics` | Robotics: systems design of robots (course repo robotics-course, draft) | 2 | active |
 | `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | active |
-| `rtos-embedded-os` | RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft) | 1 | active |
+| `rtos-embedded-os` | RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft) | 2 | active |
 | `ref-saunders-2016-incidence` | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016 | 3 | active |
-| `security-ssh-debugging` | Security, SSH and debugging (course repo security-ssh-debugging-course, draft) | 1 | active |
+| `security-ssh-debugging` | Security, SSH and debugging (course repo security-ssh-debugging-course, draft) | 2 | active |
 | `ref-storm-2017-dream-esp-meta` | Storm et al., "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016", Int. J. Dream Res. 10(2), 2017 | 1 | active |
 | `ref-stumbrys-2012-induction-review` | Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012 | 3 | active |
-| `tarot` | Tarot course (12th Arcanum school; platform course and repo tarot-course) | 1 | active |
+| `tarot` | Tarot course (12th Arcanum school; platform course and repo tarot-course) | 2 | active |
 | `ref-task-force-1996-hrv` | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996 | 2 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles) | 10 | active |
 | `pub-gms-gfs-whitepaper` | Technological Transformations — GMS / GFS architectural whitepaper | 4 | unknown |
@@ -348,4 +348,4 @@
 | `uap-literature-base` | UAP study literature base and references graph layer (references/, 20 Nov 2026) | 12 | active |
 | `ref-voss-2009-lucid-dreaming` | Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 | 1 | active |
 | `ref-wager-atlas-2015-placebo` | Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015 | 2 | active |
-| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 0 | unknown |
+| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 1 | unknown |

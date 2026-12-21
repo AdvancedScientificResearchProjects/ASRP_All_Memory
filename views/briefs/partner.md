@@ -112,11 +112,18 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## education
 
-<details><summary><b>Arcanum12th.education</b> (8)</summary>
+<details><summary><b>Arcanum12th.education</b> (15)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>arcanum12th-education.about-page-self-description</sub>
 - The platform catalogue has 14 courses. <sub>arcanum12th-education.catalogue-14-courses</sub>
 - On the live platform two courses (lucid dreams, tarot) carry most of the lessons. (caveat) <sub>arcanum12th-education.catalogue-lessons-62-of-14</sub>
+- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>arcanum12th-education.courses-catalog-15-courses-2026-12-21</sub>
+- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>arcanum12th-education.courses-catalog-editorial-rules</sub>
+- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice. (caveat) <sub>arcanum12th-education.courses-catalog-frames</sub>
+- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>arcanum12th-education.courses-catalog-from-courses-hub</sub>
+- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>arcanum12th-education.courses-catalog-groups</sub>
+- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>arcanum12th-education.courses-catalog-licence</sub>
+- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>arcanum12th-education.courses-catalog-repo-public</sub>
 - The school's public article archive holds 68 articles. (caveat) <sub>arcanum12th-education.hub-article-counts-disagree</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>arcanum12th-education.hub-layers</sub>
 - The school landing promotes ASRP.media. <sub>arcanum12th-education.landing-cross-promotes-media</sub>
@@ -311,6 +318,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Inspira-X</b> (1)</summary>
+
+- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+
+</details>
+
 <details><summary><b>Medical Center / Stress Relief Center «Strategy»</b> (1)</summary>
 
 - Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>strategy-medical-center.partner-collaborations-page</sub>
@@ -336,10 +349,11 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study</b> (16)</summary>
+<details><summary><b>UAP Reverse Engineering Study</b> (17)</summary>
 
 - An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>uap-reverse-engineering.ai-control-2026-04-09</sub>
 - In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>uap-reverse-engineering.control-test-numbers</sub>
+- The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026). (caveat) <sub>uap-reverse-engineering.course-in-development-2026-12-21</sub>
 - ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>uap-reverse-engineering.own-experiment-inventory</sub>
 - The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>uap-reverse-engineering.patrons-and-course-loop</sub>
 - The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>uap-reverse-engineering.pursue-disk-counts</sub>

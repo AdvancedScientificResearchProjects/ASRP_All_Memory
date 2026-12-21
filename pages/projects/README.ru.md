@@ -25,7 +25,7 @@ generated: tools/build_public.py
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
 | Arcanum12th BOT — дневник снов<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education — образовательная платформа<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education — образовательная платформа<br>`unknown` | 16 | ■ 16 · □ 0 · ┄ 0 · ✕ 0 |
 | Портфолио проектов ASRP<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
 | Хаб исследований ASRP<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
 | ASRP.art — нейрофизиологическая оценка искусства<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
@@ -47,10 +47,10 @@ generated: tools/build_public.py
 | Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
-| Inspira-X — двухканальный пневмограф + ЭКГ<br>`unknown` | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
+| Inspira-X — двухканальный пневмограф + ЭКГ<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money — субстрат рейтинговой системы<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | QTDSA — массив датчиков отклонения времени<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
-| UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом<br>`unknown` | 31 | ■ 13 · □ 13 · ┄ 5 · ✕ 0 |
+| UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом<br>`unknown` | 32 | ■ 14 · □ 13 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 

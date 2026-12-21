@@ -12,3 +12,14 @@ The public catalogue of arcanum12th.education showed a card "Breathing Practices
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The course has a card in the school catalogue.
 - **Говорить (RU):** У курса есть карточка в каталоге школы.
+
+<a id="breathing-practices.public-catalog-entry-2026-12-21"></a>
+
+### `breathing-practices.public-catalog-entry-2026-12-21`
+
+ASRP_Courses_Catalog lists the course "Breathing Practices" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.

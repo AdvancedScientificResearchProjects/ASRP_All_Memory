@@ -28,9 +28,10 @@ The article is a 77-person before/after pilot with no control group and no devic
 
 ### `inspira-x.kz-2025-0914-1-filing-open`
 
-The filing status of Inspira-X application KZ 2025/0914.1 is open: the research hub registry lists it as a filed patent application of the Inspira-X study, while an earlier memory record (from a non-public study source) did not confirm the filing. The memory does not decide between them.
+Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 and passed formal examination 2025-12-11; the start of substantive examination is not documented (per office documents as of 2025-12-17; not confirmed after). It is an application, not a granted patent.
 
-- **Status:** open · **as of** 2026-12-19 · checked 2026-12-19 · external: caveat
+- **Status:** proven · **as of** 2025-12-17 · checked 2026-12-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (an application, not a granted patent); its stage is not confirmed here.
-- **Говорить (RU):** У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (заявка, а не выданный патент); её стадия здесь не подтверждена.
+- **Say (EN):** Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed.
+- **Говорить (RU):** У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.
+- **Replaces:** `inspira-x.kz-2025-0914-1-filing-open@2026-12-19`

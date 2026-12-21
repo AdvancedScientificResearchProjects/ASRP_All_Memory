@@ -156,6 +156,17 @@ The lecture "Closed market of artifacts" describes a "market of magic" with thre
 - **Say (EN):** The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
 - **Говорить (RU):** Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
 
+<a id="artifacts.public-catalog-entry-2026-12-21"></a>
+
+### `artifacts.public-catalog-entry-2026-12-21`
+
+ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+
 <a id="artifacts.seven-base-courses"></a>
 
 ### `artifacts.seven-base-courses`

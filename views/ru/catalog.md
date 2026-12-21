@@ -204,7 +204,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 8 | unknown |
+| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 16 | unknown |
 | `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 2 | unknown |
 | `asrp-art` | ASRP.art — нейрофизиологическая оценка искусства | 1 | unknown |
 | `asrp-drift` | ASRP.drift (PlayOne) — нейроинтеграция | 0 | unknown |
@@ -228,7 +228,7 @@
 | `inspira-x` | Inspira-X — двухканальный пневмограф + ЭКГ | 3 | unknown |
 | `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 1 | unknown |
 | `qtdsa` | QTDSA — массив датчиков отклонения времени | 24 | unknown |
-| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом | 31 | unknown |
+| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом | 32 | unknown |
 | `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
 | `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 20 | active |
 
@@ -283,7 +283,7 @@
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |
 | `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
 | `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | active |
-| `rtos-embedded-os` | RTOS и встраиваемые операционные системы | 1 | active |
+| `rtos-embedded-os` | RTOS и встраиваемые операционные системы | 2 | active |
 | `ref-saunders-2016-incidence` | Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016 | 3 | active |
 | `ref-storm-2017-dream-esp-meta` | Storm et al., "On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016", Int. J. Dream Res. 10(2), 2017 | 1 | active |
 | `ref-stumbrys-2012-induction-review` | Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012 | 3 | active |
@@ -296,23 +296,23 @@
 | `press-2025-09-17-habr-gfs-hackathon` | «Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17 | 1 | active |
 | `press-2024-12-05-tproger-hr-neurointerfaces` | «Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05 | 2 | active |
 | `press-2024-12-09-tproger-vr-lucid-athletes` | «Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09 | 1 | active |
-| `artifacts` | Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование | 17 | active |
+| `artifacts` | Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование | 18 | active |
 | `press-mentions-archive-2021-2024` | Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала) | 22 | active |
 | `pub-gms-gfs-whitepaper` | Архитектурная статья GMS / GFS | 4 | unknown |
 | `sixth-channel-tarot-spread-article-2020` | Банченко Д., «Сила притяжения или 6-й системный канал "Гения планеты Земля" и расклад в "Системе Таро", отражающий его работу» (урок школы, 2020-09-23) | 10 | active |
 | `assembly-point-lecture-2020` | Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07) | 0 | active |
 | `school-essays-magic-worldview-2020-2023` | Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи) | 12 | closed |
-| `security-ssh-debugging` | Безопасность, SSH и отладка | 1 | active |
+| `security-ssh-debugging` | Безопасность, SSH и отладка | 2 | active |
 | `asrp-media-you-have-match-interview-2024` | Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06) | 7 | active |
 | `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 3 | unknown |
-| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 1 | active |
+| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
 | `pub-grivtsova-stress` | Гривцова — диагностика и управление стрессом | 7 | unknown |
 | `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
 | `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 0 | active |
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
-| `breathing-practices` | Дыхательные практики | 1 | active |
-| `ai-agents` | ИИ-агенты — от теории к живым системам | 1 | active |
+| `breathing-practices` | Дыхательные практики | 2 | active |
+| `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | active |
 | `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | active |
 | `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | active |
 | `asrp-media-banchenko-uap-interview-2025` | Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10) | 11 | active |
@@ -328,24 +328,24 @@
 | `asrp-ecosystem-map` | Карта экосистемы ASRP | 49 | active |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
 | `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 30 | active |
-| `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 1 | active |
+| `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 2 | active |
 | `press-2021-11-17-aif-keys-to-subconscious` | Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17 | 4 | active |
 | `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | active |
 | `uap-literature-base` | Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026) | 12 | active |
 | `pub-dream-synchronisation` | Метод мнемонической синхронизации сновидений Банченко | 14 | unknown |
 | `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 18 | unknown |
-| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 0 | active |
-| `microelectronics` | Основы микроэлектроники и цифровой логики | 1 | active |
-| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 0 | unknown |
+| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 1 | active |
+| `microelectronics` | Основы микроэлектроники и цифровой логики | 2 | active |
+| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 1 | unknown |
 | `astanahub-asrp-blog-posts` | Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования») | 1 | unknown |
 | `creative-awakening-article-2024` | Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024) | 0 | active |
 | `pub-forecasting-banchenko-technology` | Прогнозирование социально-геополитических событий — Banchenko-Technology | 15 | unknown |
-| `embedded-systems` | Программирование встроенных систем | 1 | active |
-| `communication-protocols` | Протоколы связи и телеметрия | 1 | active |
+| `embedded-systems` | Программирование встроенных систем | 2 | active |
+| `communication-protocols` | Протоколы связи и телеметрия | 2 | active |
 | `pub-reincarnation` | Реинкарнация как объект междисциплинарного исследования | 8 | unknown |
-| `robotics` | Робототехника | 1 | active |
+| `robotics` | Робототехника | 2 | active |
 | `asrp-media-dubna-interview-2025` | Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09) | 6 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи) | 10 | active |
 | `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 4 | unknown |
-| `finsler-geometry` | Финслерова геометрия | 1 | active |
+| `finsler-geometry` | Финслерова геометрия | 2 | active |
 | `pub-chrono-regulatory` | Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях | 16 | unknown |

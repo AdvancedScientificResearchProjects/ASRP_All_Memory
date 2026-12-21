@@ -18,3 +18,24 @@ facts:
   origin: agent:2026-11-21
   basis: site crawl
   note: Student counters are platform-reported and unverified, so the student number is not traction.
+- id: tarot.public-catalog-entry-2026-12-21
+  claim: 'ASRP_Courses_Catalog lists the course "Tarot course (semiotics and hermeneutics; full title on the school site)"
+    as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per
+    the school page it is a multi-module programme (6 modules, 25 lessons).'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6
+  also:
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:10
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:50
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:53
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:34
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the
+    school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
+  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс
+    подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+  origin: agent:2026-12-21
+  supersedes: null

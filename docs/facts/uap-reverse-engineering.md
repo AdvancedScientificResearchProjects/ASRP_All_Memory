@@ -24,6 +24,17 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 - **Say (EN):** In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).
 - **Говорить (RU):** В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99).
 
+<a id="uap-reverse-engineering.course-in-development-2026-12-21"></a>
+
+### `uap-reverse-engineering.course-in-development-2026-12-21`
+
+ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).
+- **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
+
 <a id="uap-reverse-engineering.frag-photo-provenance-open"></a>
 
 ### `uap-reverse-engineering.frag-photo-provenance-open`

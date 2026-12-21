@@ -112,11 +112,18 @@
 
 ## education
 
-<details><summary><b>Arcanum12th.education — образовательная платформа</b> (8)</summary>
+<details><summary><b>Arcanum12th.education — образовательная платформа</b> (15)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>arcanum12th-education.about-page-self-description</sub>
 - В каталоге платформы 14 курсов. <sub>arcanum12th-education.catalogue-14-courses</sub>
 - На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро). (с оговоркой) <sub>arcanum12th-education.catalogue-lessons-62-of-14</sub>
+- На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. (с оговоркой) <sub>arcanum12th-education.courses-catalog-15-courses-2026-12-21</sub>
+- В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений курса. (с оговоркой) <sub>arcanum12th-education.courses-catalog-editorial-rules</sub>
+- Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация. (с оговоркой) <sub>arcanum12th-education.courses-catalog-frames</sub>
+- Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми. (с оговоркой) <sub>arcanum12th-education.courses-catalog-from-courses-hub</sub>
+- Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP. (с оговоркой) <sub>arcanum12th-education.courses-catalog-groups</sub>
+- Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>arcanum12th-education.courses-catalog-licence</sub>
+- ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>arcanum12th-education.courses-catalog-repo-public</sub>
 - Публичный архив статей школы содержит 68 статей. (с оговоркой) <sub>arcanum12th-education.hub-article-counts-disagree</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>arcanum12th-education.hub-layers</sub>
 - Лендинг школы продвигает ASRP.media. <sub>arcanum12th-education.landing-cross-promotes-media</sub>
@@ -311,6 +318,12 @@
 
 </details>
 
+<details><summary><b>Inspira-X — двухканальный пневмограф + ЭКГ</b> (1)</summary>
+
+- У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены. (с оговоркой) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+
+</details>
+
 <details><summary><b>QTDSA — массив датчиков отклонения времени</b> (8)</summary>
 
 - QTDSA существует только как спецификация и не связан с патентными заявками ASRP. <sub>qtdsa.c24-readme-only</sub>
@@ -330,10 +343,11 @@
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (16)</summary>
+<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (17)</summary>
 
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>uap-reverse-engineering.ai-control-2026-04-09</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>uap-reverse-engineering.control-test-numbers</sub>
+- Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026). (с оговоркой) <sub>uap-reverse-engineering.course-in-development-2026-12-21</sub>
 - Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного лабораторного измерения. (с оговоркой) <sub>uap-reverse-engineering.own-experiment-inventory</sub>
 - Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. (с оговоркой) <sub>uap-reverse-engineering.patrons-and-course-loop</sub>
 - В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску. (с оговоркой) <sub>uap-reverse-engineering.pursue-disk-counts</sub>
