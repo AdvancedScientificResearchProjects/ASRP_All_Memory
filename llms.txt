@@ -2,15 +2,17 @@
 
 > Public memory map of Advanced Scientific Research Projects LLC (ASRP): 253 neurons, 1132 facts
 > with source (path:line) and status, 443 curated links and 229 hypotheses. documented means a
-> document says so, not that the claim is true. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld.
+> document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
+- [START](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.md): overview, counts, honesty rules, start-here table (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md))
-- [START](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/START.md): how to answer a question from this memory in 3–4 reads
 - [AGENTS](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/AGENTS.md): the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws
 - [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
-- [Memory as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld): schema.org graph: organisation, dataset, neurons, works, claims
-- [Memory as JSON](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.json): all public neurons, facts, links and hypotheses
+
+## Full data (large; read START first)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): all public neurons, facts, links and hypotheses (~1.8 MB, raw file)
+- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): schema.org graph: organisation, dataset, neurons, works, claims (~1.2 MB, raw file)
 
 ## Topic pages
 - [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows
