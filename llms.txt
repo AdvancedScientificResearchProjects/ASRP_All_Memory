@@ -396,7 +396,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.ot-temnoj-2025-08-10 | 2025-08-10 | 2026-11-20 | — | unverifiable |
 | asrp-media.outlets-tally-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.outside-voices-register | 2025-12-09 | 2026-11-21 | — | unverifiable |
-| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-11-20 | — | unverifiable |
+| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | asrp-media.press-archive-61-entries-2026-12-14 | 2026-12-14 | 2026-12-21 | — | unverifiable |
 | asrp-media.repetition-pattern-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.site-about-scope | 2026-07-09 | 2026-11-21 | — | unverifiable |
