@@ -49,3 +49,35 @@ class IdentifierTests(unittest.TestCase):
         for prefix in ("10.99999", "10.66082"):
             self.assertEqual(cli.classify_doi(prefix + "/OSF.IO/EXAMPLE"), "datacite")
         self.assertEqual(cli.classify_doi("10.66082/example"), "crossref_selfpub")
+
+    def test_registry_outages_are_inconclusive(self):
+        for registry in ("ror", "orcid", "copyright", "doi.org"):
+            for status in (None, 403, 429, 503, 404):
+                with self.subTest(registry=registry, status=status):
+                    with patch.object(cli, "fetch", return_value=(status, b"")):
+                        state, _ = cli.check(registry, "example")
+                    self.assertEqual(state, "DEAD" if status == 404 else "ERROR")
+
+    def test_response_format_and_incomplete_transfer(self):
+        for registry in ("ror", "orcid", "copyright"):
+            valid = {"copyright": b"%PDF-1.4", "ror": b'{"id":"https://ror.org/example"}',
+                     "orcid": b'{"path":"/example/person"}'}[registry]
+            for body in (valid, b"", b"<html>", b'{"error":"unavailable"}',
+                         b'{"message":"Service unavailable"}', b'{"path":"/other/person","id":"https://ror.org/other"}'):
+                with patch.object(cli, "fetch", return_value=(200, body)):
+                    state, _ = cli.check(registry, "example")
+                self.assertEqual(state, "ALIVE" if body == valid else "ERROR")
+        with patch.object(cli.subprocess, "run") as run:
+            run.return_value.returncode = 28
+            run.return_value.stdout = b"%PDF200"
+            self.assertEqual(cli.check("copyright", "example")[0], "ERROR")
+
+    def test_unavailable_registry_has_no_green_summary(self):
+        out, _ = self.call_cli("10.99999/example", status=429)
+        self.assertIn("::warning::", out)
+        self.assertIn("ERROR = 1", out)
+        self.assertNotIn("✅", out)
+
+    def test_unavailable_curl_is_not_a_dead_id(self):
+        with patch.object(cli.subprocess, "run", side_effect=FileNotFoundError):
+            self.assertEqual(cli.check("doi.org", "example")[0], "ERROR")
