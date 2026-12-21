@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Projects
 
-58 neurons of kind `project`, `product`, `study`, `channel`. Counts are public facts by status.
+54 neurons of kind `project`, `product`, `study`, `channel`. Counts are public facts by status.
 
 ## `project` (27)
 
@@ -69,19 +69,15 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | [Global forecasting system study](global-forecasting-system.md)<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Platform Study](hyperbolic-platform.md)<br>`unknown` | 0 | page only, facts pending |
 
-## `channel` (28)
+## `channel` (24)
 
 Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| ASRPROMOS bot<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Facebook /asrp.tech/<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Instagram @asrp.media<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn group<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| LinkedIn group (ASRP's own imprint)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn — ASRP<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (CTO engineering blog)<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (planned per-project)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium @lorddenisbanchenko<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |

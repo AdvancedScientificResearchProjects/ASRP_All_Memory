@@ -5,20 +5,16 @@
 
 [Карта памяти ASRP](../../README.ru.md) › **Представления**
 
-# Каталог нейронов (253)
+# Каталог нейронов (248)
 
 
-## channel (28)
+## channel (24)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrppromos-bot` | ASRPROMOS bot | 0 | unknown |
 | `facebook-asrp-tech` | Facebook /asrp.tech/ | 1 | unknown |
 | `instagram-asrp-media` | Instagram @asrp.media | 1 | unknown |
-| `linkedin-group-asrp-art` | LinkedIn group — ASRP.art | 0 | unknown |
-| `linkedin-group-asrp-science` | LinkedIn group — ASRP.science | 0 | unknown |
 | `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 1 | unknown |
-| `linkedin-asrp-second-company` | LinkedIn — ASRP (second company) | 0 | unknown |
 | `medium-cto-blog` | Medium (CTO engineering blog) | 0 | active |
 | `medium-planned` | Medium (planned per-project) | 0 | unknown |
 | `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 1 | dormant |
@@ -80,7 +76,7 @@
 | `era-2025-patents` | Эра 2025: патентные подачи, аккредитации, восстановление LLC | 0 | unknown |
 | `era-2026-studies` | Эра 2026: исследования гиперболического поля, собственный журнал | 0 | unknown |
 
-## event (13)
+## event (12)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
@@ -95,7 +91,6 @@
 | `taraz-sighting-1998` | Наблюдение над Таразом, апрель 1998 (рассказ автора) | 5 | closed |
 | `asrp-journal-first-record-2026-04` | Первая запись о статье в собственном журнале ASRP | 0 | unknown |
 | `uap-proof-of-concept-berlin-2026` | Сессия UAP Proof of Concept (21 мая 2026, Берлин) | 1 | unknown |
-| `asrpart-exp-001` | Эксперимент ASRPART-EXP-001 | 0 | unknown |
 | `genetic-bracelet-episode` | Эпизод с «генетическим браслетом» (рассказ автора) | 7 | closed |
 
 ## flow (6)

@@ -23492,22 +23492,6 @@
    "type": "promotes"
   },
   {
-   "from": "linkedin-group-asrp-art",
-   "note": "channel of",
-   "source": "closed ASRP materials",
-   "status": "stated",
-   "to": "asrp-art",
-   "type": "promotes"
-  },
-  {
-   "from": "linkedin-group-asrp-science",
-   "note": "channel of",
-   "source": "closed ASRP materials",
-   "status": "stated",
-   "to": "asrp-science",
-   "type": "promotes"
-  },
-  {
    "from": "medium-lorddenisbanchenko",
    "note": "channel of",
    "source": "closed ASRP materials",
@@ -25864,13 +25848,13 @@
   "as_of": "2026-12-21",
   "counts": {
    "facts": 1133,
-   "neurons": 253,
+   "neurons": 248,
    "open": 73,
    "pages": 39,
    "proven": 423,
    "refuted": 25,
    "stated": 612,
-   "strong": 443,
+   "strong": 441,
    "weak": 229
   },
   "fact_fields": {
@@ -25892,7 +25876,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "a74c36f001ac",
+  "fingerprint": "c6b1b5c05a01",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -26084,7 +26068,7 @@
   },
   {
    "cluster": "projects",
-   "degree": 37,
+   "degree": 36,
    "direction": "consciousness",
    "doi": null,
    "facts": {
@@ -26524,7 +26508,7 @@
   },
   {
    "cluster": "projects",
-   "degree": 14,
+   "degree": 13,
    "direction": "science",
    "doi": null,
    "facts": {
@@ -26643,26 +26627,6 @@
    "y": 56.9
   },
   {
-   "cluster": "context",
-   "degree": 0,
-   "direction": "media",
-   "doi": null,
-   "facts": {
-    "open": 0,
-    "proven": 0,
-    "refuted": 0,
-    "stated": 0
-   },
-   "home": null,
-   "id": "asrpart-exp-001",
-   "kind": "event",
-   "name": "ASRPART-EXP-001",
-   "name_ru": "Эксперимент ASRPART-EXP-001",
-   "status": "unknown",
-   "x": null,
-   "y": null
-  },
-  {
    "cluster": "works",
    "degree": 3,
    "direction": "media",
@@ -26679,26 +26643,6 @@
    "name": "ASRPART interview, 2024-12-18 (earliest located \"mental object\")",
    "name_ru": "Интервью ASRPART, 2024-12-18",
    "status": "active",
-   "x": null,
-   "y": null
-  },
-  {
-   "cluster": "projects",
-   "degree": 0,
-   "direction": "media",
-   "doi": null,
-   "facts": {
-    "open": 0,
-    "proven": 0,
-    "refuted": 0,
-    "stated": 0
-   },
-   "home": null,
-   "id": "asrppromos-bot",
-   "kind": "channel",
-   "name": "ASRPROMOS bot",
-   "name_ru": null,
-   "status": "unknown",
    "x": null,
    "y": null
   },
@@ -28101,66 +28045,6 @@
    "status": "unknown",
    "x": 238.5,
    "y": 71.6
-  },
-  {
-   "cluster": "projects",
-   "degree": 0,
-   "direction": "media",
-   "doi": null,
-   "facts": {
-    "open": 0,
-    "proven": 0,
-    "refuted": 0,
-    "stated": 0
-   },
-   "home": null,
-   "id": "linkedin-asrp-second-company",
-   "kind": "channel",
-   "name": "LinkedIn — ASRP (second company)",
-   "name_ru": null,
-   "status": "unknown",
-   "x": null,
-   "y": null
-  },
-  {
-   "cluster": "projects",
-   "degree": 1,
-   "direction": "consciousness",
-   "doi": null,
-   "facts": {
-    "open": 0,
-    "proven": 0,
-    "refuted": 0,
-    "stated": 0
-   },
-   "home": null,
-   "id": "linkedin-group-asrp-art",
-   "kind": "channel",
-   "name": "LinkedIn group — ASRP.art",
-   "name_ru": null,
-   "status": "unknown",
-   "x": null,
-   "y": null
-  },
-  {
-   "cluster": "projects",
-   "degree": 1,
-   "direction": "science",
-   "doi": null,
-   "facts": {
-    "open": 0,
-    "proven": 0,
-    "refuted": 0,
-    "stated": 0
-   },
-   "home": null,
-   "id": "linkedin-group-asrp-science",
-   "kind": "channel",
-   "name": "LinkedIn group — ASRP.science",
-   "name_ru": null,
-   "status": "unknown",
-   "x": null,
-   "y": null
   },
   {
    "cluster": "works",
