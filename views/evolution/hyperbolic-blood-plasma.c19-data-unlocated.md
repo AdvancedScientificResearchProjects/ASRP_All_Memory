@@ -11,7 +11,9 @@
 
 The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here.
 
-Recorded through 2026-12-21 · E1 · partial · caveat · normal
+Fact as of (`as_of`) 2026-11-20 · Source checked 2026-11-20 · Journal cutoff 2026-12-21
+
+E1 · partial · caveat · normal
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 
