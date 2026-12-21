@@ -19,10 +19,10 @@ facts:
     or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal
     and market terms undefined.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -37,10 +37,11 @@ facts:
   note: 'Global id gms:p-3-whitepaper-mechanism; supports: gms:f-p1-whitepaper-fig4-user-decides-sell-or-store, gms:f-p1-whitepaper-fig4-gms-mints-identifier,
     gms:f-p1-whitepaper-fig4-sale-vs-licence-token, gms:f-p1-whitepaper-fig4-order-token-rights-ownership, gms:f-p1-whitepaper-fig4-system-assigns-to-creator,
     gms:f-p1-whitepaper-fig5-buyer-flow-sequence, gms:f-p1-whitepaper-fig5-exchange-initiates-transfer, gms:f-p1-whitepaper-fig5-exchange-own-database,
-    gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-    the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
+    gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry); the
+    study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
     state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing): RU term aligned
     with EN: the source calls the document a white paper (claim and publication id), RU said "architecture document". Review
-    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
+    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506
+    -> 518'
   supersedes: gms.k-3-whitepaper-mechanism@2026-12-07
   origin: corner:gms:p-3-whitepaper-mechanism

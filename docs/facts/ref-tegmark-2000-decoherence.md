@@ -25,7 +25,7 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Max Tegmark
-- **Publisher:** unknown
+- **Publisher:** American Physical Society (APS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied.

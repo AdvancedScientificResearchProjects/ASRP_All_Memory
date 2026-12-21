@@ -2,24 +2,29 @@ entity: pub-dream-synchronisation
 visibility: public
 facts:
 - id: pub-dream-synchronisation.doi
-  claim: Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn;
-    ResearchGate 378492219.
+  claim: Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10.31219/osf.io/mgpxn
+    are listed under the same topic. Crossref links the preprint to 10.17605/OSF.IO/BKFHX via is-preprint-of.
+    This relation does not identify the journal article as the published version. ResearchGate 378492219.
   status: proven
   derived_from: [doi:10.33140/iimj.02.01.06]
   independent_sources: 0
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - https://api.osf.io/v2/preprints/mgpxn/
+  - https://api.crossref.org/works/10.31219/osf.io/mgpxn
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
-  say_en: DOI 10.33140/IIMJ.02.01.06.
-  say_ru: DOI 10.33140/IIMJ.02.01.06.
+  say_en: Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint
+    10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified.
+  say_ru: Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF
+    10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: pub-dream-synchronisation.published-2024
   claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'
   status: stated
@@ -38,10 +43,10 @@ facts:
   claim: Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal
     (Opast) vol. 2 issue 1, pp. 1-18.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -49,8 +54,8 @@ facts:
   say_ru: Статья о синхронизации снов подана 20 декабря 2023 и опубликована 29 января 2024.
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: pub-dream-synchronisation.tag-meme-table
   claim: 'Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows
     9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2),

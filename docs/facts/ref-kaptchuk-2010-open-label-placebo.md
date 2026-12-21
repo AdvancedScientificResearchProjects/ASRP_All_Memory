@@ -25,7 +25,7 @@ The trial was run at one centre with 80 patients with irritable bowel syndrome o
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo
-- **Publisher:** unknown
+- **Publisher:** Public Library of Science (PLoS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
 - **Say (EN):** Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises.

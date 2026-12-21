@@ -11,7 +11,7 @@ Body Food System is first documented by the US copyright TXu002116250 (2018-09-0
 
 - **Status:** proven · **as of** 2021-10-07 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alimentation-based-on-genetic-code/article.en.md#L21
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L21
 - **Say (EN):** Body Food System dates from 2018 and was publicly described in 2021.
 - **Говорить (RU):** Body Food System датируется 2018 годом, публично описана в 2021.
 

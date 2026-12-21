@@ -11,7 +11,7 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
 - **Говорить (RU):** Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
 
@@ -25,7 +25,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 - **Status:** stated · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** Denis Yurievich Banchenko
-- **Publisher:** unknown
+- **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
@@ -40,7 +40,7 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
 
@@ -68,7 +68,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 - **Status:** stated · **as of** 2024 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Denis Yurievich Banchenko
-- **Publisher:** unknown
+- **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
@@ -83,7 +83,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 

@@ -2,21 +2,25 @@ entity: pub-gms-gfs-whitepaper
 visibility: public
 facts:
 - id: pub-gms-gfs-whitepaper.doi
-  claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF preprint 10.31219/osf.io/yq5wt; ResearchGate 388438082.
+  claim: GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082.
+    Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of.
+    A version link to the journal article remains unverified.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   derived_from: [doi:10.33140/jibf.03.01.03]
   independent_sources: 0
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
   - https://api.crossref.org/works/10.31219/osf.io/yq5wt
   - https://api.osf.io/v2/preprints/yq5wt/
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: caveat
-  say_en: GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt.
-  say_ru: DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt.
+  say_en: GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt
+    to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified.
+  say_ru: DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан
+    с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
@@ -40,7 +44,7 @@ facts:
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   derived_from: [pub-gms-gfs-whitepaper.doi]
   independent_sources: 0
   source: https://doi.org/10.33140/JIBF.03.01.03
@@ -54,10 +58,10 @@ facts:
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
   claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -75,7 +79,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:475
   also:
-  - sources/research-hub/metadata.yaml:509
+  - sources/research-hub/metadata.yaml:521
   - https://doi.org/10.33140/JIBF.03.01.03
   as_of: '2026-12-21'
   checked: '2026-12-21'

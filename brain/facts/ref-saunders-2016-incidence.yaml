@@ -35,7 +35,7 @@ facts:
   claim: Many surveyed samples in the meta-analysis were students, so the estimate should be written as 'about half of those
     surveyed', not 'half of people'.
   status: stated
-  provenance: {"author": "David T. Saunders; Chris A. Roe; Graham Smith; Helen Clegg", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "David T. Saunders; Chris A. Roe; Graham Smith; Helen Clegg", "publisher": "Elsevier BV", "archive": "unknown"}
   source: https://doi.org/10.1016/j.concog.2016.06.002
   as_of: '2026-12-20'
   checked: '2026-12-20'
