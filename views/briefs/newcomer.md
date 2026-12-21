@@ -742,11 +742,24 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## education
 
-<details><summary><b>Arcanum12th.education</b> (8)</summary>
+<details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site. (caveat) <sub>ai-agents.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Arcanum12th.education</b> (15)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>arcanum12th-education.about-page-self-description</sub>
 - The platform catalogue has 14 courses. <sub>arcanum12th-education.catalogue-14-courses</sub>
 - On the live platform two courses (lucid dreams, tarot) carry most of the lessons. (caveat) <sub>arcanum12th-education.catalogue-lessons-62-of-14</sub>
+- As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale. (caveat) <sub>arcanum12th-education.courses-catalog-15-courses-2026-12-21</sub>
+- Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims. (caveat) <sub>arcanum12th-education.courses-catalog-editorial-rules</sub>
+- Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice. (caveat) <sub>arcanum12th-education.courses-catalog-frames</sub>
+- The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>arcanum12th-education.courses-catalog-from-courses-hub</sub>
+- The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>arcanum12th-education.courses-catalog-groups</sub>
+- The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>arcanum12th-education.courses-catalog-licence</sub>
+- ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>arcanum12th-education.courses-catalog-repo-public</sub>
 - The school's public article archive holds 68 articles. (caveat) <sub>arcanum12th-education.hub-article-counts-disagree</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>arcanum12th-education.hub-layers</sub>
 - The school landing promotes ASRP.media. <sub>arcanum12th-education.landing-cross-promotes-media</sub>
@@ -762,7 +775,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (9)</summary>
+<details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (10)</summary>
 
 - In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>artifacts.artifact-definition-2020</sub>
 - In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy. (caveat) <sub>artifacts.assembly-point-fixed-by-artifacts</sub>
@@ -771,6 +784,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>artifacts.daat-ver-2-origin-story</sub>
 - The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>artifacts.hub-lessons</sub>
 - In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>artifacts.link-object-to-person-ar-analogy</sub>
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>artifacts.public-catalog-entry-2026-12-21</sub>
 - The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>artifacts.seven-base-courses</sub>
 - The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. (caveat) <sub>artifacts.tarot-as-tuning-glyphs</sub>
 
@@ -804,6 +818,24 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>body-building.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Breathing practices (course repo breathing-practices-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice. (caveat) <sub>breathing-practices.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>communication-protocols.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
 <details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (12)</summary>
 
 - The lecture treats everyday changes of viewpoint and altered states as one scale of "shift". (caveat) <sub>art-of-dreaming-first-gates-2020.assembly-point-degrees</sub>
@@ -821,6 +853,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site. (caveat) <sub>embedded-systems.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
 <details><summary><b>Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns</b> (5)</summary>
 
 - The earliest school-era article in the archive is dated October 2020. (caveat) <sub>era-2020-school.covid-article-published-2020-10-09</sub>
@@ -828,6 +866,48 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site. (caveat) <sub>era-2020-school.first-published-on-medium-facebook</sub>
 - Press mentions of ASRP and its founders span 2021 to mid-2024. (caveat) <sub>era-2020-school.press-mentions-2021-2024</sub>
 - ASRP's crystal study did not appear from nowhere: its ideas were taught as doctrine in 2020 and rewritten as testable hypotheses in 2025-2026. (caveat) <sub>era-2020-school.thread-2020-to-2026</sub>
+
+</details>
+
+<details><summary><b>Finsler geometry (course repo finsler-geometry-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules); details and purchase on the school site. (caveat) <sub>finsler-geometry.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>microelectronics.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP Arcanum12th Extrasensory Course)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>extrasensory.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Robotics: systems design of robots (course repo robotics-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>robotics.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>rtos-embedded-os.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Security, SSH and debugging (course repo security-ssh-debugging-course, draft)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>security-ssh-debugging.public-catalog-entry-2026-12-21</sub>
+
+</details>
+
+<details><summary><b>Tarot course (12th Arcanum school; platform course and repo tarot-course)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>tarot.public-catalog-entry-2026-12-21</sub>
 
 </details>
 
@@ -852,6 +932,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 <details><summary><b>Woolf University</b> (1)</summary>
 
 - Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>woolf-university.partner-collaborations-page</sub>
+
+</details>
+
+<details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>lucid-dreams.public-catalog-entry-2026-12-21</sub>
 
 </details>
 
@@ -1167,6 +1253,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Inspira-X</b> (1)</summary>
+
+- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+
+</details>
+
 <details><summary><b>Kutsina, "Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis", AiF Samara, 2021-08-10</b> (4)</summary>
 
 - The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea. (caveat) <sub>press-2021-08-10-aif-neurorevolution.laser-lightcraft</sub>
@@ -1215,10 +1307,11 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study</b> (16)</summary>
+<details><summary><b>UAP Reverse Engineering Study</b> (17)</summary>
 
 - An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>uap-reverse-engineering.ai-control-2026-04-09</sub>
 - In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>uap-reverse-engineering.control-test-numbers</sub>
+- The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026). (caveat) <sub>uap-reverse-engineering.course-in-development-2026-12-21</sub>
 - ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>uap-reverse-engineering.own-experiment-inventory</sub>
 - The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>uap-reverse-engineering.patrons-and-course-loop</sub>
 - The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>uap-reverse-engineering.pursue-disk-counts</sub>

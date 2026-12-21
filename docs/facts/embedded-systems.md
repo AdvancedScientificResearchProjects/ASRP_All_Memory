@@ -12,3 +12,14 @@ The public catalogue card 'Programming of Embedded Systems' (C/C++ for Arduino, 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The course has a card in the school catalogue.
 - **Говорить (RU):** У курса есть карточка в каталоге школы.
+
+<a id="embedded-systems.public-catalog-entry-2026-12-21"></a>
+
+### `embedded-systems.public-catalog-entry-2026-12-21`
+
+ASRP_Courses_Catalog lists the course "Programming of Embedded Systems" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (15 modules, 52 lessons).
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы.

@@ -12,3 +12,14 @@ The public catalogue of arcanum12th.education showed a card "Fundamentals of Mic
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The course has a card in the school catalogue.
 - **Говорить (RU):** У курса есть карточка в каталоге школы.
+
+<a id="microelectronics.public-catalog-entry-2026-12-21"></a>
+
+### `microelectronics.public-catalog-entry-2026-12-21`
+
+ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digital Logic" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)). The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09) showed 1 lesson; the site now lists none.
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.
+- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.

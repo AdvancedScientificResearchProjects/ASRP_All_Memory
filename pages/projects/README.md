@@ -25,7 +25,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Neuron | Facts | By status |
 |---|--:|---|
 | Arcanum12th BOT<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education<br>`unknown` | 16 | ■ 16 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP project portfolio<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
 | ASRP research hub<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
 | ASRP.art<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
@@ -47,10 +47,10 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field SaccharomycesCerevisiae Study<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
-| Inspira-X<br>`unknown` | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
+| Inspira-X<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | QTDSA — Quantum-Grade Time Deviation Sensor Array<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
-| UAP Reverse Engineering Study<br>`unknown` | 31 | ■ 13 · □ 13 · ┄ 5 · ✕ 0 |
+| UAP Reverse Engineering Study<br>`unknown` | 32 | ■ 14 · □ 13 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 

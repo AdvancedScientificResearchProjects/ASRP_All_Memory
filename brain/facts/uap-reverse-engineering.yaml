@@ -578,3 +578,22 @@ facts:
   note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:uap-reverse-engineering:t-main
+- id: uap-reverse-engineering.course-in-development-2026-12-21
+  claim: 'ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school
+    website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims
+    to be tested, not established facts (frame: esoteric).'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
+  also:
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:9
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:14
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:33
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:8
+  - ext/ASRP_Courses_Catalog/metadata.yaml:22
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).
+  say_ru: Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
+  origin: agent:2026-12-21
+  supersedes: null

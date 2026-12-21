@@ -2376,6 +2376,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ai-agents.public-catalog-entry-2026-12-21",
+   "identifier": "ai-agents.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"AI Agents — From Theory to Living Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: artificial intelligence; frame: technical); per the school page it is a multi-module programme (7 modules, 26 lessons). The course pages show and list 7 modules, while the Russian description embedded in them says \"8 modules, 26 lessons\"; the catalog lists 7 (checked 2026-12-21).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ai-agents"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-bot.media-chain",
    "identifier": "arcanum12th-bot.media-chain",
    "text": "Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which ends with a step \"Go to the Arcanum12th bot\".",
@@ -3145,6 +3164,158 @@
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-07-09",
    "dateModified": "2026-11-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-15-courses-2026-12-21",
+   "identifier": "arcanum12th-education.courses-catalog-15-courses-2026-12-21",
+   "text": "ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school website and 1 in development, not on sale (UAP Reverse Engineering), with statuses re-checked on the school website on 2026-12-21.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-editorial-rules",
+   "identifier": "arcanum12th-education.courses-catalog-editorial-rules",
+   "text": "The catalog's rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains or related, never as support, and a research link does not confirm a course's claims; lessons, exercises, homework and lecture text are never quoted or linked; generated pages are tested to contain neither the spelling \"Arcanum 12th\" nor the honorific \"Lord\".",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-frames",
+   "identifier": "arcanum12th-education.courses-catalog-frames",
+   "text": "Every catalog card carries a frame under its title: esoteric = practice, tradition and the school's author's approach, not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes it, the catalog does not certify skills or outcomes.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-from-courses-hub",
+   "identifier": "arcanum12th-education.courses-catalog-from-courses-hub",
+   "text": "Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public course catalog; the course repositories, internal documents and tooling moved to a closed module private/ that a public clone does not fetch. The repository became public on 2026-12-21 (release 1.1.0).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-groups",
+   "identifier": "arcanum12th-education.courses-catalog-groups",
+   "text": "The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS, protocols, then robotics or security), artificial intelligence 1 (AI agents), mathematics and physics 1 (Finsler geometry), body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory, artifacts), UAP studies 1 (UAP reverse engineering).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-licence",
+   "identifier": "arcanum12th-education.courses-catalog-licence",
+   "text": "ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are a commercial product of the Arcanum12th school and are not licensed by the repository.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-open-gaps",
+   "identifier": "arcanum12th-education.courses-catalog-open-gaps",
+   "text": "ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked from a public clone.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-repo-public",
+   "identifier": "arcanum12th-education.courses-catalog-repo-public",
+   "text": "The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.1 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -4006,6 +4177,25 @@
    "keywords": [
     "status: stated",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-artifacts.public-catalog-entry-2026-12-21",
+   "identifier": "artifacts.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Artifacts as High-Tech Devices (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -9083,6 +9273,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-body-building.public-catalog-entry-2026-12-21",
+   "identifier": "body-building.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Bodybuilding for Women: A Comprehensive Approach\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is a multi-module programme (6 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-building"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-body-food-system.first-appearance",
    "identifier": "body-food-system.first-appearance",
    "text": "Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item \"Nutrition Based on Genetic Code\" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).",
@@ -9140,6 +9349,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-breathing-practices.public-catalog-entry-2026-12-21",
+   "identifier": "breathing-practices.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Breathing Practices\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-breathing-practices"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-communication-protocols.catalogue-card-2026-07-09",
    "identifier": "communication-protocols.catalogue-card-2026-07-09",
    "text": "The public catalogue of arcanum12th.education showed a card \"Communication Protocols and Telemetry\" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.",
@@ -9155,6 +9383,25 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-communication-protocols.public-catalog-entry-2026-12-21",
+   "identifier": "communication-protocols.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Communication Protocols and Telemetry\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-communication-protocols"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -9919,6 +10166,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-embedded-systems.public-catalog-entry-2026-12-21",
+   "identifier": "embedded-systems.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Programming of Embedded Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (15 modules, 52 lessons).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-embedded-systems"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.channels-17-15-daat-artifact",
    "identifier": "era-2020-school.channels-17-15-daat-artifact",
    "text": "A 2020-10-09 article says the auctioned artifact 'Daat or Artificial Sephira' contains the frequencies of the seventeenth and fifteenth channels of the 'Earth Genius'; the author later added practice on the fifteenth channel to the course 'Artifacts'.",
@@ -10128,6 +10394,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-extrasensory.public-catalog-entry-2026-12-21",
+   "identifier": "extrasensory.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Neuroengineering: extrasensory perception course (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page it is a multi-module programme (9 modules, 40 lessons).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-extrasensory"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-facebook-asrp-tech.crosspost",
    "identifier": "facebook-asrp-tech.crosspost",
    "text": "Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.",
@@ -10162,6 +10447,25 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-finsler-geometry.public-catalog-entry-2026-12-21",
+   "identifier": "finsler-geometry.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Foundations of Finsler Geometry and Its Applications in Physics\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: mathematics and physics; frame: technical); per the school page it is a multi-module programme (3 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-finsler-geometry"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -12999,18 +13303,18 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-inspira-x.kz-2025-0914-1-filing-open",
    "identifier": "inspira-x.kz-2025-0914-1-filing-open",
-   "text": "The filing status of Inspira-X application KZ 2025/0914.1 is open: the research hub registry lists it as a filed patent application of the Inspira-X study, while an earlier memory record (from a non-public study source) did not confirm the filing. The memory does not decide between them.",
+   "text": "Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 and passed formal examination 2025-12-11; the start of substantive examination is not documented (per office documents as of 2025-12-17; not confirmed after). It is an application, not a granted patent.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-19",
+   "dateCreated": "2025-12-17",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: open",
+    "status: documented",
     "external use: caveat"
    ]
   },
@@ -13315,6 +13619,25 @@
    },
    "keywords": [
     "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-lucid-dreams.public-catalog-entry-2026-12-21",
+   "identifier": "lucid-dreams.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Lucid Dreams (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page it is a multi-module programme (10 modules, 56 lessons).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-lucid-dreams"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
     "external use: caveat"
    ]
   },
@@ -14057,6 +14380,25 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-microelectronics.public-catalog-entry-2026-12-21",
+   "identifier": "microelectronics.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Fundamentals of Microelectronics and Digital Logic\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)). The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09) showed 1 lesson; the site now lists none.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-microelectronics"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -20996,6 +21338,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-robotics.public-catalog-entry-2026-12-21",
+   "identifier": "robotics.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Robotics\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-robotics"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-rtos-embedded-os.catalogue-card-2026-07-09",
    "identifier": "rtos-embedded-os.catalogue-card-2026-07-09",
    "text": "The public catalogue of arcanum12th.education showed a card \"RTOS and Embedded Operating Systems\" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.",
@@ -21011,6 +21372,25 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-rtos-embedded-os.public-catalog-entry-2026-12-21",
+   "identifier": "rtos-embedded-os.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"RTOS and Embedded Operating Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-rtos-embedded-os"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -21528,6 +21908,25 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-security-ssh-debugging.public-catalog-entry-2026-12-21",
+   "identifier": "security-ssh-debugging.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Security, SSH and Debugging\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-security-ssh-debugging"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-sixth-channel-tarot-spread-article-2020.chakras-as-ports",
    "identifier": "sixth-channel-tarot-spread-article-2020.chakras-as-ports",
    "text": "The article says \"chakras are similar to computer ports, from power ports to various data and video output ports\" and that what seers describe is their projection on the astral body; what one sees depends on the position of the assembly point.",
@@ -21923,6 +22322,25 @@
    "keywords": [
     "status: documented",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-tarot.public-catalog-entry-2026-12-21",
+   "identifier": "tarot.public-catalog-entry-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"Tarot course (semiotics and hermeneutics; full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tarot"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
    ]
   },
   {
@@ -22411,6 +22829,25 @@
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-04-09",
    "dateModified": "2026-11-20",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.course-in-development-2026-12-21",
+   "identifier": "uap-reverse-engineering.course-in-development-2026-12-21",
+   "text": "ASRP_Courses_Catalog lists the course \"UAP Reverse Engineering\" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },

@@ -129,3 +129,177 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: site crawl
+- id: arcanum12th-education.courses-catalog-repo-public
+  claim: The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th
+    school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records
+    visibility public, version 1.1.1 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.
+  status: proven
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:11
+  also:
+  - ext/ASRP_Courses_Catalog/metadata.yaml:6
+  - ext/ASRP_Courses_Catalog/metadata.yaml:12
+  - ext/ASRP_Courses_Catalog/metadata.yaml:14
+  - ext/ASRP_Courses_Catalog/metadata.yaml:37
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:22
+  - ext/ASRP_Courses_Catalog/metadata.yaml:13
+  - ext/ASRP_Courses_Catalog/metadata.yaml:38
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:13
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes
+    the courses and links to the school website.
+  say_ru: ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и
+    ведёт на сайт школы.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-from-courses-hub
+  claim: Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public
+    course catalog; the course repositories, internal documents and tooling moved to a closed module private/ that a public
+    clone does not fetch. The repository became public on 2026-12-21 (release 1.1.0).
+  status: proven
+  source: ext/ASRP_Courses_Catalog/CHANGELOG.md:36
+  also:
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:33
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:37
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:19
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:22
+  - ext/ASRP_Courses_Catalog/.gitmodules:3
+  - ext/ASRP_Courses_Catalog/AGENTS.md:11
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed.
+  say_ru: Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-licence
+  claim: ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under
+    MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are
+    a commercial product of the Arcanum12th school and are not licensed by the repository.
+  status: proven
+  source: ext/ASRP_Courses_Catalog/NOTICE:8
+  also:
+  - ext/ASRP_Courses_Catalog/NOTICE:3
+  - ext/ASRP_Courses_Catalog/NOTICE:10
+  - ext/ASRP_Courses_Catalog/NOTICE:17
+  - ext/ASRP_Courses_Catalog/metadata.yaml:41
+  - ext/ASRP_Courses_Catalog/metadata.yaml:46
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school
+    and are not openly licensed.
+  say_ru: Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  claim: 'ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school website and 1 in development, not
+    on sale (UAP Reverse Engineering), with statuses re-checked on the school website on 2026-12-21.'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:20
+  also:
+  - ext/ASRP_Courses_Catalog/metadata.yaml:21
+  - ext/ASRP_Courses_Catalog/metadata.yaml:22
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  value: 15
+  unit: courses
+  say_en: As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
+  say_ru: На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-groups
+  claim: 'The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS,
+    communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS,
+    protocols, then robotics or security), artificial intelligence 1 (AI agents), mathematics and physics 1 (Finsler geometry),
+    body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory,
+    artifacts), UAP studies 1 (UAP reverse engineering).'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:91
+  also:
+  - ext/ASRP_Courses_Catalog/metadata.yaml:95
+  - ext/ASRP_Courses_Catalog/metadata.yaml:104
+  - ext/ASRP_Courses_Catalog/metadata.yaml:109
+  - ext/ASRP_Courses_Catalog/metadata.yaml:114
+  - ext/ASRP_Courses_Catalog/metadata.yaml:120
+  - ext/ASRP_Courses_Catalog/metadata.yaml:128
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  value: 6
+  unit: groups
+  say_en: The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice
+    and UAP studies.
+  say_ru: 'Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований
+    UAP.'
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-frames
+  claim: 'Every catalog card carries a frame under its title: esoteric = practice, tradition and the school''s author''s approach,
+    not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational
+    content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes
+    it, the catalog does not certify skills or outcomes.'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:77
+  also:
+  - ext/ASRP_Courses_Catalog/metadata.yaml:82
+  - ext/ASRP_Courses_Catalog/metadata.yaml:87
+  - ext/ASRP_Courses_Catalog/AGENTS.md:33
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses
+    are educational, not medical advice.
+  say_ru: Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные,
+    не медицинская рекомендация.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-editorial-rules
+  claim: 'The catalog''s rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles
+    are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains
+    or related, never as support, and a research link does not confirm a course''s claims; lessons, exercises, homework and
+    lecture text are never quoted or linked; generated pages are tested to contain neither the spelling "Arcanum 12th" nor
+    the honorific "Lord".'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/AGENTS.md:35
+  also:
+  - ext/ASRP_Courses_Catalog/AGENTS.md:36
+  - ext/ASRP_Courses_Catalog/AGENTS.md:38
+  - ext/ASRP_Courses_Catalog/AGENTS.md:39
+  - ext/ASRP_Courses_Catalog/AGENTS.md:41
+  - ext/ASRP_Courses_Catalog/README.md:114
+  - ext/ASRP_Courses_Catalog/tests/test_typography.py:106
+  - ext/ASRP_Courses_Catalog/tests/test_catalog.py:134
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's
+    claims.
+  say_ru: В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений
+    курса.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: arcanum12th-education.courses-catalog-open-gaps
+  claim: 'ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks
+    (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked
+    from a public clone.'
+  status: proven
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:24
+  also:
+  - ext/ASRP_Courses_Catalog/metadata.yaml:25
+  - ext/ASRP_Courses_Catalog/metadata.yaml:28
+  - ext/ASRP_Courses_Catalog/metadata.yaml:26
+  - ext/ASRP_Courses_Catalog/metadata.yaml:27
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: 'no'
+  value: 4
+  unit: gaps
+  say_en: 'Internal: the catalog''s checks are run by hand; no CI.'
+  say_ru: 'Внутреннее: проверки каталога запускаются вручную; CI нет.'
+  origin: agent:2026-12-21
+  supersedes: null

@@ -105,6 +105,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"AI Agents — From Theory to Living Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: artificial intelligence; frame: technical); per the school page it is a multi-module programme (7 modules, 26 lessons). The course pages show and list 7 modules, while the Russian description embedded in them says \"8 modules, 26 lessons\"; the catalog lists 7 (checked 2026-12-21).",
+   "external": "caveat",
+   "id": "ai-agents.public-catalog-entry-2026-12-21",
+   "neuron": "ai-agents",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ai-agents.md#ai-agents.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2023",
    "checked": "2026-11-20",
    "claim": "Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which ends with a step \"Go to the Arcanum12th bot\".",
@@ -839,6 +857,150 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school website and 1 in development, not on sale (UAP Reverse Engineering), with statuses re-checked on the school website on 2026-12-21.",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-15-courses-2026-12-21",
+   "neuron": "arcanum12th-education",
+   "say_en": "As of 21 Dec 2026 the school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.",
+   "say_ru": "На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.",
+   "source": "ext/ASRP_Courses_Catalog/metadata.yaml:20",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "courses",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21",
+   "value": 15
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The catalog's rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains or related, never as support, and a research link does not confirm a course's claims; lessons, exercises, homework and lecture text are never quoted or linked; generated pages are tested to contain neither the spelling \"Arcanum 12th\" nor the honorific \"Lord\".",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-editorial-rules",
+   "neuron": "arcanum12th-education",
+   "say_en": "Public course descriptions carry no prices or student numbers, and a linked ASRP study does not confirm a course's claims.",
+   "say_ru": "В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений курса.",
+   "source": "ext/ASRP_Courses_Catalog/AGENTS.md:35",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "Every catalog card carries a frame under its title: esoteric = practice, tradition and the school's author's approach, not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes it, the catalog does not certify skills or outcomes.",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-frames",
+   "neuron": "arcanum12th-education",
+   "say_en": "Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice.",
+   "say_ru": "Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация.",
+   "source": "ext/ASRP_Courses_Catalog/metadata.yaml:77",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public course catalog; the course repositories, internal documents and tooling moved to a closed module private/ that a public clone does not fetch. The repository became public on 2026-12-21 (release 1.1.0).",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-from-courses-hub",
+   "neuron": "arcanum12th-education",
+   "say_en": "The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed.",
+   "say_ru": "Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.",
+   "source": "ext/ASRP_Courses_Catalog/CHANGELOG.md:36",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS, protocols, then robotics or security), artificial intelligence 1 (AI agents), mathematics and physics 1 (Finsler geometry), body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory, artifacts), UAP studies 1 (UAP reverse engineering).",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-groups",
+   "neuron": "arcanum12th-education",
+   "say_en": "The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.",
+   "say_ru": "Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP.",
+   "source": "ext/ASRP_Courses_Catalog/metadata.yaml:91",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "groups",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups",
+   "value": 6
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are a commercial product of the Arcanum12th school and are not licensed by the repository.",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-licence",
+   "neuron": "arcanum12th-education",
+   "say_en": "The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed.",
+   "say_ru": "Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают.",
+   "source": "ext/ASRP_Courses_Catalog/NOTICE:8",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked from a public clone.",
+   "external": "no",
+   "id": "arcanum12th-education.courses-catalog-open-gaps",
+   "neuron": "arcanum12th-education",
+   "say_en": "Internal: the catalog's checks are run by hand; no CI.",
+   "say_ru": "Внутреннее: проверки каталога запускаются вручную; CI нет.",
+   "source": "ext/ASRP_Courses_Catalog/metadata.yaml:24",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "gaps",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-open-gaps",
+   "value": 4
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education, course list https://arcanum12th.education/en/courses); its passport records visibility public, version 1.1.1 dated 2026-12-21. It describes the courses; lessons and materials are not part of it.",
+   "external": "caveat",
+   "id": "arcanum12th-education.courses-catalog-repo-public",
+   "neuron": "arcanum12th-education",
+   "say_en": "ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.",
+   "say_ru": "ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.",
+   "source": "ext/ASRP_Courses_Catalog/metadata.yaml:11",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public",
    "value": null
   },
   {
@@ -1649,6 +1811,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.market-three-levels",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Artifacts as High-Tech Devices (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).",
+   "external": "caveat",
+   "id": "artifacts.public-catalog-entry-2026-12-21",
+   "neuron": "artifacts",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:7",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -6459,6 +6639,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Bodybuilding for Women: A Comprehensive Approach\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is a multi-module programme (6 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "body-building.public-catalog-entry-2026-12-21",
+   "neuron": "body-building",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. Educational content, not medical advice.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/body-building.md#body-building.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2021-10-07",
    "checked": "2026-11-20",
    "claim": "Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item \"Nutrition Based on Genetic Code\" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).",
@@ -6513,6 +6711,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Breathing Practices\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).",
+   "external": "caveat",
+   "id": "breathing-practices.public-catalog-entry-2026-12-21",
+   "neuron": "breathing-practices",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. Educational content, not medical advice.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:7",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/breathing-practices.md#breathing-practices.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-07-09",
    "checked": "2026-11-21",
    "claim": "The public catalogue of arcanum12th.education showed a card \"Communication Protocols and Telemetry\" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.",
@@ -6527,6 +6743,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/communication-protocols.md#communication-protocols.catalogue-card-2026-07-09",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Communication Protocols and Telemetry\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "communication-protocols.public-catalog-entry-2026-12-21",
+   "neuron": "communication-protocols",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/communication-protocols.md#communication-protocols.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -7251,6 +7485,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Programming of Embedded Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (15 modules, 52 lessons).",
+   "external": "caveat",
+   "id": "embedded-systems.public-catalog-entry-2026-12-21",
+   "neuron": "embedded-systems",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (15 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (15 модулей); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/embedded-systems.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/embedded-systems.md#embedded-systems.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2020-10-09",
    "checked": "2026-11-20",
    "claim": "A 2020-10-09 article says the auctioned artifact 'Daat or Artificial Sephira' contains the frequencies of the seventeenth and fifteenth channels of the 'Earth Genius'; the author later added practice on the fifteenth channel to the course 'Artifacts'.",
@@ -7449,6 +7701,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Neuroengineering: extrasensory perception course (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page it is a multi-module programme (9 modules, 40 lessons).",
+   "external": "caveat",
+   "id": "extrasensory.public-catalog-entry-2026-12-21",
+   "neuron": "extrasensory",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-11-19",
    "checked": "2026-12-21",
    "claim": "Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.",
@@ -7481,6 +7751,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/finsler-geometry.md#finsler-geometry.catalogue-card-2026-07-09",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Foundations of Finsler Geometry and Its Applications in Physics\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: mathematics and physics; frame: technical); per the school page it is a multi-module programme (3 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "finsler-geometry.public-catalog-entry-2026-12-21",
+   "neuron": "finsler-geometry",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (3 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/finsler-geometry.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/finsler-geometry.md#finsler-geometry.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -10167,18 +10455,18 @@
   },
   {
    "amount_public": false,
-   "as_of": "2026-12-19",
-   "checked": "2026-12-19",
-   "claim": "The filing status of Inspira-X application KZ 2025/0914.1 is open: the research hub registry lists it as a filed patent application of the Inspira-X study, while an earlier memory record (from a non-public study source) did not confirm the filing. The memory does not decide between them.",
+   "as_of": "2025-12-17",
+   "checked": "2026-12-21",
+   "claim": "Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 and passed formal examination 2025-12-11; the start of substantive examination is not documented (per office documents as of 2025-12-17; not confirmed after). It is an application, not a granted patent.",
    "external": "caveat",
    "id": "inspira-x.kz-2025-0914-1-filing-open",
    "neuron": "inspira-x",
-   "say_en": "Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (an application, not a granted patent); its stage is not confirmed here.",
-   "say_ru": "У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (заявка, а не выданный патент); её стадия здесь не подтверждена.",
-   "source": "sources/research-hub/metadata.yaml:655",
+   "say_en": "Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed.",
+   "say_ru": "У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.",
+   "source": "sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:34",
    "source_url": "source held in a closed ASRP repository",
-   "status": "open",
-   "supersedes": null,
+   "status": "proven",
+   "supersedes": "inspira-x.kz-2025-0914-1-filing-open@2026-12-19",
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open",
    "value": null
@@ -10469,6 +10757,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Lucid Dreams (full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page it is a multi-module programme (10 modules, 56 lessons).",
+   "external": "caveat",
+   "id": "lucid-dreams.public-catalog-entry-2026-12-21",
+   "neuron": "lucid-dreams",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -11171,6 +11477,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/microelectronics.md#microelectronics.catalogue-card-2026-07-09",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Fundamentals of Microelectronics and Digital Logic\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)). The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09) showed 1 lesson; the site now lists none.",
+   "external": "caveat",
+   "id": "microelectronics.public-catalog-entry-2026-12-21",
+   "neuron": "microelectronics",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/microelectronics.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/microelectronics.md#microelectronics.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -17745,6 +18069,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Robotics\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "robotics.public-catalog-entry-2026-12-21",
+   "neuron": "robotics",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/robotics.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-07-09",
    "checked": "2026-11-21",
    "claim": "The public catalogue of arcanum12th.education showed a card \"RTOS and Embedded Operating Systems\" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.",
@@ -17759,6 +18101,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/rtos-embedded-os.md#rtos-embedded-os.catalogue-card-2026-07-09",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"RTOS and Embedded Operating Systems\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "rtos-embedded-os.public-catalog-entry-2026-12-21",
+   "neuron": "rtos-embedded-os",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/rtos-embedded-os.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/rtos-embedded-os.md#rtos-embedded-os.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -18249,6 +18609,24 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Security, SSH and Debugging\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).",
+   "external": "caveat",
+   "id": "security-ssh-debugging.public-catalog-entry-2026-12-21",
+   "neuron": "security-ssh-debugging",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2020-09-23",
    "checked": "2026-11-21",
    "claim": "The article says \"chakras are similar to computer ports, from power ports to various data and video output ports\" and that what seers describe is their projection on the astral body; what one sees depends on the position of the assembly point.",
@@ -18623,6 +19001,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tarot.md#tarot.catalogue-card-2026-07-09",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"Tarot course (semiotics and hermeneutics; full title on the school site)\" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons).",
+   "external": "caveat",
+   "id": "tarot.public-catalog-entry-2026-12-21",
+   "neuron": "tarot",
+   "say_en": "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.",
+   "say_ru": "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод.",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21",
    "value": null
   },
   {
@@ -19091,6 +19487,24 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "ASRP_Courses_Catalog lists the course \"UAP Reverse Engineering\" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).",
+   "external": "caveat",
+   "id": "uap-reverse-engineering.course-in-development-2026-12-21",
+   "neuron": "uap-reverse-engineering",
+   "say_en": "The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).",
+   "say_ru": "Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).",
+   "source": "ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21",
    "value": null
   },
   {
@@ -25373,11 +25787,11 @@
  "meta": {
   "as_of": "2026-12-21",
   "counts": {
-   "facts": 1108,
+   "facts": 1131,
    "neurons": 252,
-   "open": 74,
+   "open": 73,
    "pages": 17,
-   "proven": 399,
+   "proven": 423,
    "refuted": 25,
    "stated": 610,
    "strong": 438,
@@ -25402,7 +25816,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "251bb8cf54d0",
+  "fingerprint": "ad4c9fc4c56b",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -25419,7 +25833,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -25429,8 +25843,8 @@
    "name": "AI agents: from theory to living systems (course repo ai-agents-course, draft)",
    "name_ru": "ИИ-агенты — от теории к живым системам",
    "status": "active",
-   "x": 631.5,
-   "y": 457.7
+   "x": 237.1,
+   "y": 319.7
   },
   {
    "cluster": "projects",
@@ -25449,8 +25863,8 @@
    "name": "Arcanum12th_BOT",
    "name_ru": "Arcanum12th_BOT — дневник снов",
    "status": "unknown",
-   "x": 490.3,
-   "y": 321.5
+   "x": 448.7,
+   "y": 323.6
   },
   {
    "cluster": "works",
@@ -25469,8 +25883,8 @@
    "name": "Arcanum12th school documents (texts of the school; knowledge corner)",
    "name_ru": "Документы школы Arcanum12th (тексты школы; уголок знаний)",
    "status": "active",
-   "x": 463.5,
-   "y": 436.4
+   "x": 379.9,
+   "y": 409.1
   },
   {
    "cluster": "projects",
@@ -25479,7 +25893,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 8,
+    "proven": 16,
     "refuted": 0,
     "stated": 0
    },
@@ -25489,8 +25903,8 @@
    "name": "Arcanum12th.education",
    "name_ru": "Arcanum12th.education — образовательная платформа",
    "status": "unknown",
-   "x": 541.5,
-   "y": 381.4
+   "x": 337.8,
+   "y": 298.1
   },
   {
    "cluster": "directions",
@@ -25509,8 +25923,8 @@
    "name": "Arecibo reply claim (Chilbolton 2001, as presented in the series)",
    "name_ru": "Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)",
    "status": "unknown",
-   "x": 210.6,
-   "y": 519.4
+   "x": 58.2,
+   "y": 374.3
   },
   {
    "cluster": "works",
@@ -25529,8 +25943,8 @@
    "name": "Course \"The Art of Dreaming - The First Gates\" (2020-06-27 .. 2020-08-08) and its lecture…",
    "name_ru": null,
    "status": "closed",
-   "x": 578.4,
-   "y": 345.2
+   "x": 471.2,
+   "y": 266.9
   },
   {
    "cluster": "works",
@@ -25539,7 +25953,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 12,
+    "proven": 13,
     "refuted": 1,
     "stated": 4
    },
@@ -25549,8 +25963,8 @@
    "name": "Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)",
    "name_ru": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование",
    "status": "active",
-   "x": 553.8,
-   "y": 447.7
+   "x": 320.4,
+   "y": 383.0
   },
   {
    "cluster": "works",
@@ -25589,8 +26003,8 @@
    "name": "ASRP - Advanced Scientific Research Projects (the company as a whole)",
    "name_ru": "ASRP - Advanced Scientific Research Projects (компания целиком)",
    "status": "active",
-   "x": 387.1,
-   "y": 313.4
+   "x": 325.0,
+   "y": 290.8
   },
   {
    "cluster": "projects",
@@ -25609,8 +26023,8 @@
    "name": "ASRP.art",
    "name_ru": "ASRP.art — нейрофизиологическая оценка искусства",
    "status": "unknown",
-   "x": 493.0,
-   "y": 398.3
+   "x": 449.5,
+   "y": 385.3
   },
   {
    "cluster": "projects",
@@ -25649,8 +26063,8 @@
    "name": "ASRP Ecosystem map (self-portrait repository)",
    "name_ru": "Карта экосистемы ASRP",
    "status": "active",
-   "x": 429.4,
-   "y": 365.2
+   "x": 417.0,
+   "y": 372.2
   },
   {
    "cluster": "projects",
@@ -25729,8 +26143,8 @@
    "name": "ASRP LLC (Florida)",
    "name_ru": null,
    "status": "unknown",
-   "x": 289.5,
-   "y": 212.8
+   "x": 258.0,
+   "y": 183.4
   },
   {
    "cluster": "projects",
@@ -25749,8 +26163,8 @@
    "name": "ASRP.media",
    "name_ru": "ASRP.media — официальное СМИ",
    "status": "unknown",
-   "x": 489.2,
-   "y": 232.7
+   "x": 434.7,
+   "y": 231.5
   },
   {
    "cluster": "works",
@@ -25769,8 +26183,8 @@
    "name": "ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)",
    "name_ru": null,
    "status": "active",
-   "x": 536.4,
-   "y": 184.8
+   "x": 502.0,
+   "y": 197.6
   },
   {
    "cluster": "works",
@@ -25789,8 +26203,8 @@
    "name": "ASRP.media interview with Denis Banchenko, \"From the dark side of the Force to the light of knowledge of a new time\" (2025-08-10)",
    "name_ru": "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)",
    "status": "active",
-   "x": 293.4,
-   "y": 395.3
+   "x": 268.3,
+   "y": 461.4
   },
   {
    "cluster": "works",
@@ -25850,7 +26264,7 @@
    "name_ru": "Интервью ASRP.media с Ириной Гривцовой «Стресс убивает: как вернуть мозг к нормальной жизни» (2024-12-26)",
    "status": "active",
    "x": 912.0,
-   "y": 340.0
+   "y": 338.9
   },
   {
    "cluster": "works",
@@ -25869,8 +26283,8 @@
    "name": "ASRP.media interview with Ilya Blokhin, \"This is augmented reality\" (2023-04-26)",
    "name_ru": "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)",
    "status": "active",
-   "x": 493.6,
-   "y": 147.8
+   "x": 537.7,
+   "y": 182.5
   },
   {
    "cluster": "works",
@@ -25889,8 +26303,8 @@
    "name": "ASRP.media interview with Prof. Vladimir Dorokhov, \"A chance shared dream led to a unique study of lucid dreaming\" (2023-04-18)",
    "name_ru": "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)",
    "status": "active",
-   "x": 489.5,
-   "y": 126.1
+   "x": 468.4,
+   "y": 149.5
   },
   {
    "cluster": "works",
@@ -25909,8 +26323,8 @@
    "name": "ASRP.media interview with Prof. Dr. Daniel Erlacher, \"Training athletes in their sleep\" (2023-11-06)",
    "name_ru": "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)",
    "status": "active",
-   "x": 564.2,
-   "y": 101.6
+   "x": 493.2,
+   "y": 104.1
   },
   {
    "cluster": "works",
@@ -25929,8 +26343,8 @@
    "name": "ASRP.media interview with Prof. Samuil Gorelik, \"Cybernetics, space and microflora\" (2023-05-25)",
    "name_ru": "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)",
    "status": "active",
-   "x": 508.8,
-   "y": 119.5
+   "x": 447.3,
+   "y": 142.2
   },
   {
    "cluster": "works",
@@ -25949,8 +26363,8 @@
    "name": "ASRP.media interview with anthropologist Alexis Karkotis, \"Anthropology of Dreams\" (Ngöbe, Panama; 2023-03-27)",
    "name_ru": "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)",
    "status": "active",
-   "x": 567.0,
-   "y": 142.8
+   "x": 493.1,
+   "y": 139.9
   },
   {
    "cluster": "works",
@@ -25969,8 +26383,8 @@
    "name": "ASRP.media interview with Michael Raduga, \"Connect the world of dreams and reality\" (2023-03-10)",
    "name_ru": "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)",
    "status": "active",
-   "x": 525.0,
-   "y": 131.4
+   "x": 512.7,
+   "y": 147.5
   },
   {
    "cluster": "works",
@@ -25989,8 +26403,8 @@
    "name": "ASRP.media interview with Prof. Michael Schredl, \"This is a real experience\" (2023-03-10)",
    "name_ru": "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)",
    "status": "active",
-   "x": 545.9,
-   "y": 133.6
+   "x": 469.8,
+   "y": 131.1
   },
   {
    "cluster": "works",
@@ -26009,8 +26423,8 @@
    "name": "ASRP.media conversation \"You have match\" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06)",
    "name_ru": "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)",
    "status": "active",
-   "x": 639.2,
-   "y": 308.9
+   "x": 604.2,
+   "y": 354.2
   },
   {
    "cluster": "works",
@@ -26029,8 +26443,8 @@
    "name": "Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)",
    "name_ru": "Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)",
    "status": "active",
-   "x": 406.8,
-   "y": 360.5
+   "x": 389.4,
+   "y": 358.6
   },
   {
    "cluster": "projects",
@@ -26049,8 +26463,8 @@
    "name": "ASRP.science",
    "name_ru": "ASRP.science — журнал (self-published; peer review не задокументирован)",
    "status": "unknown",
-   "x": 412.8,
-   "y": 300.6
+   "x": 395.7,
+   "y": 292.8
   },
   {
    "cluster": "projects",
@@ -26089,8 +26503,8 @@
    "name": "asrp.tech",
    "name_ru": "asrp.tech — портфолио проектов и патентов",
    "status": "unknown",
-   "x": 420.8,
-   "y": 231.2
+   "x": 357.2,
+   "y": 197.8
   },
   {
    "cluster": "company",
@@ -26149,8 +26563,8 @@
    "name": "ASRP UK entity (dissolved 2019)",
    "name_ru": null,
    "status": "unknown",
-   "x": 188.6,
-   "y": 145.8
+   "x": 156.9,
+   "y": 110.6
   },
   {
    "cluster": "context",
@@ -26249,8 +26663,8 @@
    "name": "Astana Hub blog posts by ASRP (BCI overview; \"From pet project to scientific research\")",
    "name_ru": "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)",
    "status": "unknown",
-   "x": 619.9,
-   "y": 205.0
+   "x": 630.8,
+   "y": 254.7
   },
   {
    "cluster": "directions",
@@ -26269,8 +26683,8 @@
    "name": "Banchenko Algorithm",
    "name_ru": "Алгоритм Банченко",
    "status": "unknown",
-   "x": 594.5,
-   "y": 202.9
+   "x": 581.7,
+   "y": 228.1
   },
   {
    "cluster": "projects",
@@ -26289,8 +26703,8 @@
    "name": "Banchenko Dream Research Study",
    "name_ru": "Banchenko Dream Research Study — исследование сновидений",
    "status": "unknown",
-   "x": 485.9,
-   "y": 353.9
+   "x": 466.2,
+   "y": 362.8
   },
   {
    "cluster": "directions",
@@ -26309,8 +26723,8 @@
    "name": "Banchenko-Market (concept)",
    "name_ru": "Banchenko-Market (концепция)",
    "status": "unknown",
-   "x": 600.8,
-   "y": 234.1
+   "x": 589.2,
+   "y": 251.4
   },
   {
    "cluster": "works",
@@ -26369,8 +26783,8 @@
    "name": "Blokhin's Dreaming Cell Concept",
    "name_ru": "Концепция «ячейки сновидений» Блохина",
    "status": "unknown",
-   "x": 547.4,
-   "y": 92.6
+   "x": 623.2,
+   "y": 188.5
   },
   {
    "cluster": "people",
@@ -26389,8 +26803,8 @@
    "name": "Bob Lazar",
    "name_ru": null,
    "status": "unknown",
-   "x": 185.6,
-   "y": 438.6
+   "x": 128.7,
+   "y": 453.9
   },
   {
    "cluster": "works",
@@ -26399,7 +26813,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -26409,8 +26823,8 @@
    "name": "Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women')",
    "name_ru": "Бодибилдинг: биомеханика, техника и тренировочный процесс",
    "status": "active",
-   "x": 638.1,
-   "y": 372.0
+   "x": 268.3,
+   "y": 247.6
   },
   {
    "cluster": "projects",
@@ -26429,8 +26843,8 @@
    "name": "Body Food System",
    "name_ru": "Body Food System — персональное питание по генетике",
    "status": "unknown",
-   "x": 253.1,
-   "y": 228.3
+   "x": 379.1,
+   "y": 302.6
   },
   {
    "cluster": "directions",
@@ -26459,7 +26873,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -26469,8 +26883,8 @@
    "name": "Breathing practices (course repo breathing-practices-course, draft)",
    "name_ru": "Дыхательные практики",
    "status": "active",
-   "x": 504.4,
-   "y": 343.1
+   "x": 358.1,
+   "y": 318.7
   },
   {
    "cluster": "directions",
@@ -26499,7 +26913,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -26509,8 +26923,8 @@
    "name": "Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft)",
    "name_ru": "Протоколы связи и телеметрия",
    "status": "active",
-   "x": 602.7,
-   "y": 441.9
+   "x": 266.6,
+   "y": 325.0
   },
   {
    "cluster": "directions",
@@ -26629,8 +27043,8 @@
    "name": "\"Crystals and their possible interaction with the so-called human energy centers…",
    "name_ru": null,
    "status": "active",
-   "x": 508.9,
-   "y": 484.0
+   "x": 381.2,
+   "y": 464.0
   },
   {
    "cluster": "projects",
@@ -26649,8 +27063,8 @@
    "name": "DAAT Crystal",
    "name_ru": "DAAT Crystal — кристалл (название продукта)",
    "status": "unknown",
-   "x": 443.2,
-   "y": 506.5
+   "x": 326.5,
+   "y": 466.5
   },
   {
    "cluster": "people",
@@ -26669,8 +27083,8 @@
    "name": "Denis Y. Banchenko",
    "name_ru": null,
    "status": "unknown",
-   "x": 341.8,
-   "y": 345.1
+   "x": 300.3,
+   "y": 330.6
   },
   {
    "cluster": "context",
@@ -26689,8 +27103,8 @@
    "name": "Direct sales (DAAT crystals)",
    "name_ru": null,
    "status": "unknown",
-   "x": 398.6,
-   "y": 429.4
+   "x": 326.3,
+   "y": 407.2
   },
   {
    "cluster": "context",
@@ -26749,8 +27163,8 @@
    "name": "ASRP.drift patent application (Kazakhstan)",
    "name_ru": "Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…",
    "status": "unknown",
-   "x": 431.2,
-   "y": 312.2
+   "x": 409.3,
+   "y": 305.7
   },
   {
    "cluster": "context",
@@ -26769,8 +27183,8 @@
    "name": "ECP-2026-04-04 session",
    "name_ru": null,
    "status": "unknown",
-   "x": 361.5,
-   "y": 448.1
+   "x": 362.8,
+   "y": 467.2
   },
   {
    "cluster": "directions",
@@ -26789,8 +27203,8 @@
    "name": "ECP perception-session protocol",
    "name_ru": "Протокол сессий восприятия ECP",
    "status": "unknown",
-   "x": 248.1,
-   "y": 412.8
+   "x": 264.8,
+   "y": 498.7
   },
   {
    "cluster": "works",
@@ -26799,7 +27213,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -26809,8 +27223,8 @@
    "name": "Embedded systems programming (course repo embedded-systems-programming-course, bilingual draft)",
    "name_ru": "Программирование встроенных систем",
    "status": "active",
-   "x": 613.8,
-   "y": 429.9
+   "x": 262.4,
+   "y": 311.7
   },
   {
    "cluster": "context",
@@ -26849,8 +27263,8 @@
    "name": "Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns",
    "name_ru": "Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе",
    "status": "closed",
-   "x": 479.6,
-   "y": 407.9
+   "x": 363.7,
+   "y": 360.7
   },
   {
    "cluster": "context",
@@ -26869,8 +27283,8 @@
    "name": "Era 2023: dream research and first publications",
    "name_ru": "Эра 2023: исследования снов и первые публикации",
    "status": "unknown",
-   "x": 482.4,
-   "y": 277.7
+   "x": 412.5,
+   "y": 265.4
   },
   {
    "cluster": "context",
@@ -26939,7 +27353,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 0,
+    "proven": 1,
     "refuted": 0,
     "stated": 0
    },
@@ -26949,8 +27363,8 @@
    "name": "Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)",
    "name_ru": "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга",
    "status": "active",
-   "x": null,
-   "y": null
+   "x": 265.6,
+   "y": 351.9
   },
   {
    "cluster": "projects",
@@ -26969,8 +27383,8 @@
    "name": "Facebook /asrp.tech/",
    "name_ru": null,
    "status": "unknown",
-   "x": 389.2,
-   "y": 112.9
+   "x": 343.0,
+   "y": 83.1
   },
   {
    "cluster": "works",
@@ -26979,7 +27393,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -26989,8 +27403,8 @@
    "name": "Finsler geometry (course repo finsler-geometry-course, draft)",
    "name_ru": "Финслерова геометрия",
    "status": "active",
-   "x": 634.8,
-   "y": 405.1
+   "x": 284.6,
+   "y": 232.3
   },
   {
    "cluster": "people",
@@ -27029,8 +27443,8 @@
    "name": "Genetic bracelet episode (author's account)",
    "name_ru": "Эпизод с «генетическим браслетом» (рассказ автора)",
    "status": "closed",
-   "x": 190.1,
-   "y": 509.2
+   "x": 143.2,
+   "y": 375.0
   },
   {
    "cluster": "projects",
@@ -27049,8 +27463,8 @@
    "name": "GFS — Global Forecasting System",
    "name_ru": "GFS — Глобальная система прогнозирования",
    "status": "unknown",
-   "x": 511.9,
-   "y": 308.0
+   "x": 463.7,
+   "y": 334.5
   },
   {
    "cluster": "ip",
@@ -27069,8 +27483,8 @@
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "name_ru": null,
    "status": "unknown",
-   "x": 447.5,
-   "y": 292.5
+   "x": 427.1,
+   "y": 300.9
   },
   {
    "cluster": "context",
@@ -27109,8 +27523,8 @@
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "name_ru": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "status": "unknown",
-   "x": 495.3,
-   "y": 383.3
+   "x": 472.7,
+   "y": 401.3
   },
   {
    "cluster": "projects",
@@ -27129,8 +27543,8 @@
    "name": "Global Mental System (GMS)",
    "name_ru": "Global Mental System (GMS) — мета-кластер",
    "status": "unknown",
-   "x": 507.2,
-   "y": 381.6
+   "x": 479.4,
+   "y": 393.3
   },
   {
    "cluster": "directions",
@@ -27149,8 +27563,8 @@
    "name": "Grivtsova stress diagnosis and correction method",
    "name_ru": "Метод диагностики и коррекции стресса Гривцовой",
    "status": "unknown",
-   "x": 796.8,
-   "y": 337.5
+   "x": 793.9,
+   "y": 338.5
   },
   {
    "cluster": "projects",
@@ -27169,8 +27583,8 @@
    "name": "Hyperbolic_Field_Agricultural_Study",
    "name_ru": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
    "status": "unknown",
-   "x": 423.1,
-   "y": 419.1
+   "x": 411.2,
+   "y": 429.3
   },
   {
    "cluster": "projects",
@@ -27189,8 +27603,8 @@
    "name": "Hyperbolic_Field_BloodPlasma_Study",
    "name_ru": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
    "status": "unknown",
-   "x": 448.4,
-   "y": 420.0
+   "x": 429.6,
+   "y": 421.1
   },
   {
    "cluster": "projects",
@@ -27209,8 +27623,8 @@
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
    "name_ru": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
    "status": "planned",
-   "x": 469.1,
-   "y": 497.6
+   "x": 413.2,
+   "y": 484.2
   },
   {
    "cluster": "directions",
@@ -27229,8 +27643,8 @@
    "name": "Hyperbolic field (research direction)",
    "name_ru": "Гиперболическое поле (направление исследований)",
    "status": "active",
-   "x": 371.6,
-   "y": 387.8
+   "x": 341.0,
+   "y": 377.9
   },
   {
    "cluster": "directions",
@@ -27249,8 +27663,8 @@
    "name": "Hyperbolic field (H-field) theory",
    "name_ru": "Теория гиперболического поля (H-поле)",
    "status": "unknown",
-   "x": 461.6,
-   "y": 374.5
+   "x": 435.9,
+   "y": 378.8
   },
   {
    "cluster": "projects",
@@ -27289,8 +27703,8 @@
    "name": "Hyperbolic Field Plants Study",
    "name_ru": "Hyperbolic Field Plants Study — растения (OSF)",
    "status": "unknown",
-   "x": 385.9,
-   "y": 478.8
+   "x": 478.8,
+   "y": 481.1
   },
   {
    "cluster": "projects",
@@ -27329,8 +27743,8 @@
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
    "name_ru": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
    "status": "unknown",
-   "x": 446.8,
-   "y": 410.4
+   "x": 434.1,
+   "y": 405.9
   },
   {
    "cluster": "directions",
@@ -27398,8 +27812,8 @@
    "direction": "rnd",
    "doi": null,
    "facts": {
-    "open": 1,
-    "proven": 0,
+    "open": 0,
+    "proven": 1,
     "refuted": 0,
     "stated": 2
    },
@@ -27409,8 +27823,8 @@
    "name": "Inspira-X",
    "name_ru": "Inspira-X — двухканальный пневмограф + ЭКГ",
    "status": "unknown",
-   "x": 481.1,
-   "y": 376.4
+   "x": 457.8,
+   "y": 380.9
   },
   {
    "cluster": "projects",
@@ -27429,8 +27843,8 @@
    "name": "Instagram @asrp.media",
    "name_ru": null,
    "status": "unknown",
-   "x": 455.6,
-   "y": 109.8
+   "x": 414.4,
+   "y": 115.2
   },
   {
    "cluster": "people",
@@ -27469,8 +27883,8 @@
    "name": "Author's childhood UAP encounter in Jambul",
    "name_ru": "Детская встреча автора с НЛО в Джамбуле",
    "status": "closed",
-   "x": 189.4,
-   "y": 485.6
+   "x": 60.1,
+   "y": 398.5
   },
   {
    "cluster": "context",
@@ -27509,8 +27923,8 @@
    "name": "Kapusta.money",
    "name_ru": "Kapusta.money — субстрат рейтинговой системы",
    "status": "unknown",
-   "x": 524.5,
-   "y": 325.9
+   "x": 497.7,
+   "y": 339.1
   },
   {
    "cluster": "directions",
@@ -27529,8 +27943,8 @@
    "name": "Kapustin Dream Match Search AI Model",
    "name_ru": "Kapustin Dream Match Search AI Model",
    "status": "unknown",
-   "x": 106.4,
-   "y": 281.2
+   "x": 233.1,
+   "y": 431.6
   },
   {
    "cluster": "context",
@@ -27609,8 +28023,8 @@
    "name": "LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC",
    "name_ru": null,
    "status": "unknown",
-   "x": 210.2,
-   "y": 125.6
+   "x": 180.9,
+   "y": 93.2
   },
   {
    "cluster": "projects",
@@ -27679,7 +28093,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 0,
+    "proven": 1,
     "refuted": 0,
     "stated": 0
    },
@@ -27689,8 +28103,8 @@
    "name": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…",
    "name_ru": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…",
    "status": "unknown",
-   "x": null,
-   "y": null
+   "x": 552.0,
+   "y": 195.2
   },
   {
    "cluster": "works",
@@ -27729,8 +28143,8 @@
    "name": "ASRP.media documents (articles and interviews; knowledge corner)",
    "name_ru": "Документы ASRP.media (статьи и интервью; уголок знаний)",
    "status": "active",
-   "x": 446.8,
-   "y": 354.3
+   "x": 411.4,
+   "y": 353.7
   },
   {
    "cluster": "directions",
@@ -27769,8 +28183,8 @@
    "name": "Flow: one account across media, school and journal (claim)",
    "name_ru": "Поток: один аккаунт для медиа, школы и журнала (заявление)",
    "status": "unknown",
-   "x": 177.7,
-   "y": 202.4
+   "x": 121.0,
+   "y": 172.4
   },
   {
    "cluster": "projects",
@@ -27809,8 +28223,8 @@
    "name": "Medium @lorddenisbanchenko",
    "name_ru": null,
    "status": "dormant",
-   "x": 214.3,
-   "y": 344.5
+   "x": 156.7,
+   "y": 315.8
   },
   {
    "cluster": "projects",
@@ -27849,8 +28263,8 @@
    "name": "Mental Object",
    "name_ru": "Ментальный объект (Mental Object)",
    "status": "unknown",
-   "x": 548.8,
-   "y": 345.7
+   "x": 524.5,
+   "y": 365.2
   },
   {
    "cluster": "works",
@@ -27859,7 +28273,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -27869,8 +28283,8 @@
    "name": "Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft)",
    "name_ru": "Основы микроэлектроники и цифровой логики",
    "status": "active",
-   "x": 616.6,
-   "y": 465.2
+   "x": 236.3,
+   "y": 334.3
   },
   {
    "cluster": "directions",
@@ -27889,8 +28303,8 @@
    "name": "Mnemonic Dream Synchronization Method (Banchenko)",
    "name_ru": "Метод мнемонической синхронизации сновидений (Банченко)",
    "status": "unknown",
-   "x": 552.9,
-   "y": 206.7
+   "x": 593.4,
+   "y": 272.5
   },
   {
    "cluster": "people",
@@ -27909,8 +28323,8 @@
    "name": "Mykhailo M. Kapustin",
    "name_ru": null,
    "status": "unknown",
-   "x": 387.2,
-   "y": 259.4
+   "x": 362.9,
+   "y": 243.3
   },
   {
    "cluster": "directions",
@@ -27929,8 +28343,8 @@
    "name": "Neurointerface (ASRP usage)",
    "name_ru": "Нейроинтерфейс (в терминологии ASRP)",
    "status": "unknown",
-   "x": 469.5,
-   "y": 256.1
+   "x": 430.3,
+   "y": 256.7
   },
   {
    "cluster": "context",
@@ -27949,8 +28363,8 @@
    "name": "NeuroSputnik",
    "name_ru": null,
    "status": "unknown",
-   "x": 682.1,
-   "y": 576.9
+   "x": 747.7,
+   "y": 491.4
   },
   {
    "cluster": "context",
@@ -27989,8 +28403,8 @@
    "name": "Open Science Framework (OSF)",
    "name_ru": null,
    "status": "unknown",
-   "x": 755.0,
-   "y": 284.6
+   "x": 736.6,
+   "y": 373.0
   },
   {
    "cluster": "context",
@@ -28109,8 +28523,8 @@
    "name": "ASRP project portfolio (the 18 projects on asrp.tech/projects)",
    "name_ru": "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)",
    "status": "active",
-   "x": 268.0,
-   "y": 285.1
+   "x": 193.7,
+   "y": 233.4
   },
   {
    "cluster": "works",
@@ -28129,8 +28543,8 @@
    "name": "Kutsina, \"Who Will Lead the Neurorevolution? Denis Banchenko on Space and Psychokinesis\", AiF Samara, 2021-08-10",
    "name_ru": "Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10",
    "status": "active",
-   "x": 33.0,
-   "y": 489.1
+   "x": 0.0,
+   "y": 463.7
   },
   {
    "cluster": "works",
@@ -28189,8 +28603,8 @@
    "name": "Banchenko, \"What motivates the wealthy and influential to fund research on lucid…",
    "name_ru": null,
    "status": "active",
-   "x": 697.1,
-   "y": 238.8
+   "x": 679.2,
+   "y": 262.8
   },
   {
    "cluster": "works",
@@ -28209,8 +28623,8 @@
    "name": "Kutsina, Blokhina, Banchenko, \"The future belongs to dreams\", AiF Samara, 2022-02-22",
    "name_ru": null,
    "status": "active",
-   "x": 682.9,
-   "y": 210.6
+   "x": 680.3,
+   "y": 290.5
   },
   {
    "cluster": "works",
@@ -28249,8 +28663,8 @@
    "name": "Kapustin, \"How AI helps to study lucid dreaming\", tproger.ru, 2023-06-16",
    "name_ru": null,
    "status": "active",
-   "x": 0.0,
-   "y": 262.4
+   "x": 168.2,
+   "y": 535.7
   },
   {
    "cluster": "works",
@@ -28269,8 +28683,8 @@
    "name": "\"The Economy of Dreams. How do our dreams influence global markets?\", AiF Samara,…",
    "name_ru": null,
    "status": "active",
-   "x": 444.4,
-   "y": 225.2
+   "x": 498.4,
+   "y": 254.3
   },
   {
    "cluster": "works",
@@ -28289,8 +28703,8 @@
    "name": "\"Neurointerfaces in HR: how technology changes recruitment\", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author)",
    "name_ru": "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05",
    "status": "active",
-   "x": 766.6,
-   "y": 266.9
+   "x": 737.9,
+   "y": 314.8
   },
   {
    "cluster": "works",
@@ -28309,7 +28723,7 @@
    "name": "\"Lucid dreams and VR: training the Swiss Olympic team in their sleep\", tproger.ru, 2024-12-09 (ASRP CTO)",
    "name_ru": "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09",
    "status": "active",
-   "x": 603.6,
+   "x": 519.3,
    "y": 0.0
   },
   {
@@ -28329,8 +28743,8 @@
    "name": "\"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin\", Habr, 2025-09-17 (ASRP CTO)",
    "name_ru": "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17",
    "status": "active",
-   "x": 640.1,
-   "y": 240.6
+   "x": 623.0,
+   "y": 370.9
   },
   {
    "cluster": "works",
@@ -28349,8 +28763,8 @@
    "name": "Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item)",
    "name_ru": "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)",
    "status": "active",
-   "x": 486.1,
-   "y": 189.6
+   "x": 479.7,
+   "y": 202.9
   },
   {
    "cluster": "directions",
@@ -28369,8 +28783,8 @@
    "name": "Progressive aerospace transport (PAT)",
    "name_ru": "Прогрессивный аэрокосмический транспорт (ПАТ)",
    "status": "unknown",
-   "x": 142.0,
-   "y": 456.4
+   "x": 124.6,
+   "y": 424.4
   },
   {
    "cluster": "works",
@@ -28389,8 +28803,8 @@
    "name": "Banchenko Business Model (NFT-funding)",
    "name_ru": "Бизнес-модель Банченко (NFT-финансирование)",
    "status": "unknown",
-   "x": 869.2,
-   "y": 257.0
+   "x": 858.4,
+   "y": 397.4
   },
   {
    "cluster": "works",
@@ -28409,8 +28823,8 @@
    "name": "Banchenko-Market — Funding for Fundamental Science via Blockchain",
    "name_ru": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
    "status": "unknown",
-   "x": 573.9,
-   "y": 285.9
+   "x": 542.1,
+   "y": 297.7
   },
   {
    "cluster": "works",
@@ -28429,8 +28843,8 @@
    "name": "BCI Systems and Neural Interfaces — ASRP Research Group Technical Review",
    "name_ru": "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)",
    "status": "unknown",
-   "x": 543.2,
-   "y": 275.3
+   "x": 530.4,
+   "y": 291.2
   },
   {
    "cluster": "works",
@@ -28449,8 +28863,8 @@
    "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
    "name_ru": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
    "status": "unknown",
-   "x": 395.2,
-   "y": 293.6
+   "x": 452.2,
+   "y": 301.0
   },
   {
    "cluster": "works",
@@ -28469,8 +28883,8 @@
    "name": "Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)",
    "name_ru": "Метод мнемонической синхронизации сновидений Банченко",
    "status": "unknown",
-   "x": 545.8,
-   "y": 260.2
+   "x": 541.0,
+   "y": 275.7
   },
   {
    "cluster": "works",
@@ -28489,8 +28903,8 @@
    "name": "Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology",
    "name_ru": "Прогнозирование социально-геополитических событий — Banchenko-Technology",
    "status": "unknown",
-   "x": 545.1,
-   "y": 299.6
+   "x": 526.1,
+   "y": 322.7
   },
   {
    "cluster": "works",
@@ -28509,8 +28923,8 @@
    "name": "Technological Transformations — GMS / GFS architectural whitepaper",
    "name_ru": "Архитектурная статья GMS / GFS",
    "status": "unknown",
-   "x": 584.3,
-   "y": 313.0
+   "x": 562.2,
+   "y": 343.7
   },
   {
    "cluster": "works",
@@ -28529,8 +28943,8 @@
    "name": "Grivtsova stress diagnostics & management",
    "name_ru": "Гривцова — диагностика и управление стрессом",
    "status": "unknown",
-   "x": 626.5,
-   "y": 333.8
+   "x": 613.6,
+   "y": 337.8
   },
   {
    "cluster": "works",
@@ -28549,8 +28963,8 @@
    "name": "Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…",
    "name_ru": "Inspira-X — клиническая валидация (статья)",
    "status": "unknown",
-   "x": 427.0,
-   "y": 283.9
+   "x": 485.5,
+   "y": 310.4
   },
   {
    "cluster": "works",
@@ -28569,8 +28983,8 @@
    "name": "Research on methods of inducing lucid dreaming (Banchenko Algorithm)",
    "name_ru": "Методы инициации осознанных сновидений (алгоритм Банченко)",
    "status": "unknown",
-   "x": 551.7,
-   "y": 308.3
+   "x": 518.4,
+   "y": 315.4
   },
   {
    "cluster": "works",
@@ -28589,8 +29003,8 @@
    "name": "Reincarnation as an Object of Interdisciplinary Research",
    "name_ru": "Реинкарнация как объект междисциплинарного исследования",
    "status": "unknown",
-   "x": 490.7,
-   "y": 300.2
+   "x": 464.8,
+   "y": 288.8
   },
   {
    "cluster": "directions",
@@ -28609,8 +29023,8 @@
    "name": "Flow: ASRP's public claims to outside audiences (register)",
    "name_ru": "Поток: публичные заявления ASRP (реестр)",
    "status": "active",
-   "x": 383.5,
-   "y": 192.9
+   "x": 356.8,
+   "y": 179.3
   },
   {
    "cluster": "projects",
@@ -28629,8 +29043,8 @@
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
    "name_ru": "QTDSA — массив датчиков отклонения времени",
    "status": "unknown",
-   "x": 480.0,
-   "y": 426.6
+   "x": 464.3,
+   "y": 431.1
   },
   {
    "cluster": "directions",
@@ -28689,8 +29103,8 @@
    "name": "Aspy (record name: Adventure-Heart), \"Findings From the International Lucid Dream Induction Study\", Front. Psychol. 11:1746, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 430,
-   "y": 748
+   "x": 665.3,
+   "y": 135.3
   },
   {
    "cluster": "works",
@@ -28709,8 +29123,8 @@
    "name": "Babcock et al., \"Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures\", J. Phys. Chem. B 128(17):4035-4046, 2024",
    "name_ru": null,
    "status": "active",
-   "x": 396.9,
-   "y": 609.3
+   "x": 455.8,
+   "y": 600.3
   },
   {
    "cluster": "works",
@@ -28729,8 +29143,8 @@
    "name": "Beevers & Lipson, \"The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O\", Proc. R. Soc. Lond. A 146(858):570-582, 1934",
    "name_ru": null,
    "status": "active",
-   "x": 438.2,
-   "y": 625.7
+   "x": 478.8,
+   "y": 594.3
   },
   {
    "cluster": "works",
@@ -28749,8 +29163,8 @@
    "name": "Button et al., \"Power failure: why small sample size undermines the reliability of neuroscience\", Nat. Rev. Neurosci. 14(5):365-376, 2013",
    "name_ru": null,
    "status": "active",
-   "x": 542.4,
-   "y": 598.2
+   "x": 498.3,
+   "y": 582.6
   },
   {
    "cluster": "works",
@@ -28769,8 +29183,8 @@
    "name": "Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, \"At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory\", Phys. Life Rev. 42:8-14, 2022",
    "name_ru": null,
    "status": "active",
-   "x": 522.8,
-   "y": 644.6
+   "x": 427.2,
+   "y": 631.6
   },
   {
    "cluster": "works",
@@ -28789,8 +29203,8 @@
    "name": "Erlacher & Stumbrys, \"Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study\", Front. Psychol. 11:1383, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 456,
-   "y": 748
+   "x": 603.4,
+   "y": 91.7
   },
   {
    "cluster": "works",
@@ -28809,8 +29223,8 @@
    "name": "Escolà-Gascón et al., \"Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?\", CNS Spectrums 30(1):e70, 2025",
    "name_ru": null,
    "status": "active",
-   "x": 449.7,
-   "y": 580.1
+   "x": 368.7,
+   "y": 553.9
   },
   {
    "cluster": "works",
@@ -28829,8 +29243,8 @@
    "name": "French, O'Donnell & Williams, \"Hypnotic susceptibility, paranormal belief and reports of 'crystal power'\", British Psychological Society Centenary Annual Conference, Glasgow, 2001",
    "name_ru": null,
    "status": "active",
-   "x": 482.9,
-   "y": 577.3
+   "x": 456.8,
+   "y": 546.1
   },
   {
    "cluster": "works",
@@ -28849,8 +29263,8 @@
    "name": "Garfinkel et al., \"Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness\", Biol. Psychol. 104:65-74, 2015",
    "name_ru": null,
    "status": "active",
-   "x": 512.8,
-   "y": 610.6
+   "x": 515.9,
+   "y": 566.2
   },
   {
    "cluster": "works",
@@ -28869,7 +29283,7 @@
    "name": "Hameroff & Penrose, \"Consciousness in the universe\" (Orch OR review), Phys. Life Rev.…",
    "name_ru": null,
    "status": "active",
-   "x": 578.5,
+   "x": 415.7,
    "y": 710.0
   },
   {
@@ -28889,8 +29303,8 @@
    "name": "Jain & Mills, \"Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis\", Int. J. Behav. Med. 17(1):1-16, 2010",
    "name_ru": null,
    "status": "active",
-   "x": 464.3,
-   "y": 565.7
+   "x": 418.7,
+   "y": 554.7
   },
   {
    "cluster": "works",
@@ -28909,8 +29323,8 @@
    "name": "Jorgensen & Tyers, \"How Cells Coordinate Growth and Division\", Curr. Biol. 14(23):R1014-R1027, 2004",
    "name_ru": null,
    "status": "active",
-   "x": 361.8,
-   "y": 505.5
+   "x": 538.0,
+   "y": 484.6
   },
   {
    "cluster": "works",
@@ -28929,8 +29343,8 @@
    "name": "Kaptchuk et al., \"Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome\", PLoS ONE 5(12):e15591, 2010",
    "name_ru": null,
    "status": "active",
-   "x": 562.7,
-   "y": 582.9
+   "x": 428.1,
+   "y": 599.3
   },
   {
    "cluster": "works",
@@ -28949,7 +29363,7 @@
    "name": "Kekecs et al., \"Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project\", R. Soc. Open Sci. 10:191375, 2023",
    "name_ru": null,
    "status": "active",
-   "x": 482,
+   "x": 430,
    "y": 748
   },
   {
@@ -28989,8 +29403,8 @@
    "name": "Konkoly et al., \"Real-time dialogue between experimenters and dreamers during REM sleep\", Curr. Biol. 31(7):1417-1427, 2021",
    "name_ru": null,
    "status": "active",
-   "x": 508,
-   "y": 748
+   "x": 630.7,
+   "y": 96.0
   },
   {
    "cluster": "works",
@@ -29009,8 +29423,8 @@
    "name": "LaBerge, Nagel, Dement & Zarcone, \"Lucid Dreaming Verified by Volitional Communication during REM Sleep\", Percept. Mot. Skills 52(3):727-732, 1981",
    "name_ru": null,
    "status": "active",
-   "x": 534,
-   "y": 748
+   "x": 663.3,
+   "y": 115.1
   },
   {
    "cluster": "works",
@@ -29029,7 +29443,7 @@
    "name": "LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000",
    "name_ru": null,
    "status": "active",
-   "x": 560,
+   "x": 456,
    "y": 748
   },
   {
@@ -29049,8 +29463,8 @@
    "name": "Lai, Liao, Shih & Chen, \"EEG power spectrum analysis to the human impact of energy crystal\", ICSAI 2012, pp. 143-147",
    "name_ru": null,
    "status": "active",
-   "x": 516.0,
-   "y": 543.5
+   "x": 380.7,
+   "y": 530.4
   },
   {
    "cluster": "works",
@@ -29069,8 +29483,8 @@
    "name": "Lakens, \"Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses\", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017",
    "name_ru": null,
    "status": "active",
-   "x": 460.4,
-   "y": 629.4
+   "x": 324.6,
+   "y": 578.6
   },
   {
    "cluster": "works",
@@ -29089,8 +29503,8 @@
    "name": "Montagnier et al., \"Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences\", Interdiscip. Sci. 1(2):81-90, 2009",
    "name_ru": null,
    "status": "active",
-   "x": 431.6,
-   "y": 567.3
+   "x": 396.3,
+   "y": 559.1
   },
   {
    "cluster": "works",
@@ -29109,8 +29523,8 @@
    "name": "Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, \"Hyperbolic fields. Search experiments with a vacuum diode\", Metafizika 2020 No. 4, pp. 115-125",
    "name_ru": null,
    "status": "active",
-   "x": 411.5,
-   "y": 559.3
+   "x": 477.4,
+   "y": 538.3
   },
   {
    "cluster": "works",
@@ -29129,8 +29543,8 @@
    "name": "Radin, Hayssen, Emoto & Kizu, \"Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation\", Explore 2(5):408-411, 2006",
    "name_ru": null,
    "status": "active",
-   "x": 505.5,
-   "y": 568.5
+   "x": 440.1,
+   "y": 557.2
   },
   {
    "cluster": "works",
@@ -29149,7 +29563,7 @@
    "name": "Ritchie, Wiseman & French, \"Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect\", PLoS ONE 7(3): e33423, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 586,
+   "x": 482,
    "y": 748
   },
   {
@@ -29169,8 +29583,8 @@
    "name": "Rosa, Rosa, Sarner & Barrett, \"A Close Look at Therapeutic Touch\", JAMA 279(13):1005-1010, 1998",
    "name_ru": null,
    "status": "active",
-   "x": 483.5,
-   "y": 623.6
+   "x": 395.1,
+   "y": 599.8
   },
   {
    "cluster": "works",
@@ -29189,8 +29603,8 @@
    "name": "Saunders, Roe, Smith & Clegg, \"Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research\", Conscious. Cogn. 43:197-215, 2016",
    "name_ru": null,
    "status": "active",
-   "x": 612,
-   "y": 748
+   "x": 635.1,
+   "y": 116.9
   },
   {
    "cluster": "works",
@@ -29209,7 +29623,7 @@
    "name": "Storm et al., \"On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016\", Int. J. Dream Res. 10(2), 2017",
    "name_ru": null,
    "status": "active",
-   "x": 638,
+   "x": 508,
    "y": 748
   },
   {
@@ -29229,8 +29643,8 @@
    "name": "Stumbrys, Erlacher, Schädlich & Schredl, \"Induction of lucid dreams: A systematic review of evidence\", Conscious. Cogn. 21(3):1456-1475, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 664,
-   "y": 748
+   "x": 680.2,
+   "y": 151.5
   },
   {
    "cluster": "works",
@@ -29249,8 +29663,8 @@
    "name": "Task Force of the ESC and NASPE, \"Heart Rate Variability: standards of measurement, physiological interpretation and clinical use\", Circulation 93(5):1043-1065, 1996",
    "name_ru": null,
    "status": "active",
-   "x": 378.6,
-   "y": 593.1
+   "x": 344.8,
+   "y": 592.8
   },
   {
    "cluster": "works",
@@ -29269,8 +29683,8 @@
    "name": "Tegmark, \"Importance of quantum decoherence in brain processes\", Phys. Rev. E 61(4):4194-4206, 2000",
    "name_ru": null,
    "status": "active",
-   "x": 543.8,
-   "y": 635.3
+   "x": 402.3,
+   "y": 631.8
   },
   {
    "cluster": "works",
@@ -29289,7 +29703,7 @@
    "name": "Tononi, \"Consciousness as Integrated Information: a Provisional Manifesto\", Biol. Bull.,…",
    "name_ru": null,
    "status": "active",
-   "x": 690,
+   "x": 534,
    "y": 748
   },
   {
@@ -29309,7 +29723,7 @@
    "name": "Voss et al., \"Lucid Dreaming: a State of Consciousness...\", Sleep 32(9), 2009",
    "name_ru": null,
    "status": "active",
-   "x": 716,
+   "x": 560,
    "y": 748
   },
   {
@@ -29329,8 +29743,8 @@
    "name": "Wager & Atlas, \"The neuroscience of placebo effects: connecting context, learning and health\", Nat. Rev. Neurosci. 16(7):403-418, 2015",
    "name_ru": null,
    "status": "active",
-   "x": 417.1,
-   "y": 619.6
+   "x": 368.0,
+   "y": 600.7
   },
   {
    "cluster": "projects",
@@ -29349,8 +29763,8 @@
    "name": "ASRP research hub (studies + reports)",
    "name_ru": "Хаб исследований ASRP (исследования + отчёты)",
    "status": "active",
-   "x": 453.4,
-   "y": 393.9
+   "x": 424.2,
+   "y": 395.5
   },
   {
    "cluster": "directions",
@@ -29389,7 +29803,7 @@
    "name": "ResearchGate Lab",
    "name_ru": null,
    "status": "unknown",
-   "x": 742,
+   "x": 586,
    "y": 748
   },
   {
@@ -29399,7 +29813,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -29409,8 +29823,8 @@
    "name": "Robotics: systems design of robots (course repo robotics-course, draft)",
    "name_ru": "Робототехника",
    "status": "active",
-   "x": 637.6,
-   "y": 443.3
+   "x": 244.2,
+   "y": 344.9
   },
   {
    "cluster": "works",
@@ -29419,7 +29833,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -29429,8 +29843,8 @@
    "name": "RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft)",
    "name_ru": "RTOS и встраиваемые операционные системы",
    "status": "active",
-   "x": 643.2,
-   "y": 389.1
+   "x": 251.7,
+   "y": 264.9
   },
   {
    "cluster": "works",
@@ -29449,8 +29863,8 @@
    "name": "Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)",
    "name_ru": "Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)",
    "status": "closed",
-   "x": 584.0,
-   "y": 402.7
+   "x": 372.2,
+   "y": 268.4
   },
   {
    "cluster": "works",
@@ -29469,8 +29883,8 @@
    "name": "Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)",
    "name_ru": "Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)",
    "status": "active",
-   "x": 465.7,
-   "y": 280.1
+   "x": 343.4,
+   "y": 217.1
   },
   {
    "cluster": "directions",
@@ -29489,8 +29903,8 @@
    "name": "School, media and journal direction",
    "name_ru": "Направление: школа, медиа, журнал",
    "status": "active",
-   "x": 283.8,
-   "y": 262.7
+   "x": 232.4,
+   "y": 239.9
   },
   {
    "cluster": "directions",
@@ -29509,8 +29923,8 @@
    "name": "Flow: school to research participants and data",
    "name_ru": "Поток: школа — участники исследований и данные",
    "status": "unknown",
-   "x": 165.1,
-   "y": 227.6
+   "x": 104.2,
+   "y": 195.2
   },
   {
    "cluster": "works",
@@ -29559,7 +29973,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -29569,8 +29983,8 @@
    "name": "Security, SSH and debugging (course repo security-ssh-debugging-course, draft)",
    "name_ru": "Безопасность, SSH и отладка",
    "status": "active",
-   "x": 687.7,
-   "y": 402.7
+   "x": 232.1,
+   "y": 213.5
   },
   {
    "cluster": "works",
@@ -29589,8 +30003,8 @@
    "name": "Banchenko D., \"The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work\" (school lesson, 2020-09-23)",
    "name_ru": "Банченко Д., «Сила притяжения или 6-й системный канал \"Гения планеты Земля\" и расклад в \"Системе Таро\", отражающий его работу» (урок школы, 2020-09-23)",
    "status": "active",
-   "x": 557.1,
-   "y": 475.5
+   "x": 266.9,
+   "y": 379.1
   },
   {
    "cluster": "directions",
@@ -29609,8 +30023,8 @@
    "name": "SPR — Sensing Platform of Reactions",
    "name_ru": "SPR — платформа считывания реакций",
    "status": "unknown",
-   "x": 768,
-   "y": 748
+   "x": 122.8,
+   "y": 344.9
   },
   {
    "cluster": "context",
@@ -29649,8 +30063,8 @@
    "name": "Medical Center / Stress Relief Center «Strategy»",
    "name_ru": "Медицинский центр «Стратегия» (центр снятия стресса)",
    "status": "unknown",
-   "x": 692.5,
-   "y": 474.9
+   "x": 708.9,
+   "y": 432.0
   },
   {
    "cluster": "directions",
@@ -29709,8 +30123,8 @@
    "name": "Shared study toolchain (providers, figure kit, blind protocol, agent roster)",
    "name_ru": "Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…",
    "status": "active",
-   "x": 443.4,
-   "y": 379.6
+   "x": 417.3,
+   "y": 383.8
   },
   {
    "cluster": "context",
@@ -29729,8 +30143,8 @@
    "name": "Taraz sighting, April 1998 (author account)",
    "name_ru": "Наблюдение над Таразом, апрель 1998 (рассказ автора)",
    "status": "closed",
-   "x": 223.4,
-   "y": 538.6
+   "x": 68.2,
+   "y": 422.3
   },
   {
    "cluster": "projects",
@@ -29759,7 +30173,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 1,
+    "proven": 2,
     "refuted": 0,
     "stated": 0
    },
@@ -29769,8 +30183,8 @@
    "name": "Tarot course (12th Arcanum school; platform course and repo tarot-course)",
    "name_ru": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования",
    "status": "active",
-   "x": 547.4,
-   "y": 403.6
+   "x": 336.5,
+   "y": 326.2
   },
   {
    "cluster": "projects",
@@ -29849,8 +30263,8 @@
    "name": "Temporal-desynchronization hypothesis",
    "name_ru": null,
    "status": "unknown",
-   "x": 339.6,
-   "y": 476.8
+   "x": 364.4,
+   "y": 503.2
   },
   {
    "cluster": "ip",
@@ -29869,7 +30283,7 @@
    "name": "Tesla Business Program accreditation",
    "name_ru": null,
    "status": "unknown",
-   "x": 794,
+   "x": 612,
    "y": 748
   },
   {
@@ -29889,8 +30303,8 @@
    "name": "Theta Network Hackathon — Berlin",
    "name_ru": null,
    "status": "unknown",
-   "x": 744.3,
-   "y": 170.2
+   "x": 750.0,
+   "y": 405.1
   },
   {
    "cluster": "directions",
@@ -29909,8 +30323,8 @@
    "name": "Three-Dimensional Time framework",
    "name_ru": null,
    "status": "unknown",
-   "x": 345.9,
-   "y": 422.3
+   "x": 352.1,
+   "y": 447.0
   },
   {
    "cluster": "projects",
@@ -30009,8 +30423,8 @@
    "name": "TikTok @asrp.tech",
    "name_ru": null,
    "status": "unknown",
-   "x": 366.6,
-   "y": 119.8
+   "x": 318.3,
+   "y": 87.0
   },
   {
    "cluster": "works",
@@ -30089,8 +30503,8 @@
    "name": "UAP study literature base and references graph layer (references/, 20 Nov 2026)",
    "name_ru": "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)",
    "status": "active",
-   "x": 270.9,
-   "y": 429.6
+   "x": 217.4,
+   "y": 448.3
   },
   {
    "cluster": "directions",
@@ -30129,7 +30543,7 @@
    "name": "UAP Proof of Concept session (21 May 2026, Berlin)",
    "name_ru": "Сессия UAP Proof of Concept (21 мая 2026, Берлин)",
    "status": "unknown",
-   "x": 820,
+   "x": 638,
    "y": 748
   },
   {
@@ -30139,7 +30553,7 @@
    "doi": null,
    "facts": {
     "open": 5,
-    "proven": 13,
+    "proven": 14,
     "refuted": 0,
     "stated": 13
    },
@@ -30149,8 +30563,8 @@
    "name": "UAP_Reverse_Engineering_Study",
    "name_ru": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
    "status": "unknown",
-   "x": 416.6,
-   "y": 390.8
+   "x": 370.4,
+   "y": 387.7
   },
   {
    "cluster": "projects",
@@ -30169,8 +30583,8 @@
    "name": "Udemy instructor profile denis-banchenko",
    "name_ru": null,
    "status": "active",
-   "x": 217.2,
-   "y": 317.9
+   "x": 160.3,
+   "y": 290.9
   },
   {
    "cluster": "ip",
@@ -30189,7 +30603,7 @@
    "name": "US copyright registrations",
    "name_ru": "US-копирайты",
    "status": "active",
-   "x": 846,
+   "x": 664,
    "y": 748
   },
   {
@@ -30229,8 +30643,8 @@
    "name": "Vadim Chernobrov",
    "name_ru": null,
    "status": "unknown",
-   "x": 131.3,
-   "y": 388.0
+   "x": 156.3,
+   "y": 485.2
   },
   {
    "cluster": "directions",
@@ -30249,7 +30663,7 @@
    "name": "Vidrush — AI production class",
    "name_ru": null,
    "status": "unknown",
-   "x": 872,
+   "x": 690,
    "y": 748
   },
   {
@@ -30289,8 +30703,8 @@
    "name": "Waverox",
    "name_ru": null,
    "status": "unknown",
-   "x": 625.1,
-   "y": 524.6
+   "x": 646.3,
+   "y": 463.6
   },
   {
    "cluster": "works",
@@ -30309,8 +30723,8 @@
    "name": "How I found my way home (article series)",
    "name_ru": "Как я нашёл дорогу домой",
    "status": "dormant",
-   "x": 305.9,
-   "y": 446.0
+   "x": 198.2,
+   "y": 381.3
   },
   {
    "cluster": "context",
@@ -30329,8 +30743,8 @@
    "name": "Woolf University",
    "name_ru": "Woolf University",
    "status": "unknown",
-   "x": 641.0,
-   "y": 628.6
+   "x": 748.1,
+   "y": 524.0
   },
   {
    "cluster": "projects",
@@ -30349,8 +30763,8 @@
    "name": "X (Twitter) @ASRPtech",
    "name_ru": null,
    "status": "unknown",
-   "x": 345.9,
-   "y": 128.8
+   "x": 295.6,
+   "y": 92.9
   },
   {
    "cluster": "projects",
@@ -30449,8 +30863,8 @@
    "name": "YouTube @ASRPtech",
    "name_ru": null,
    "status": "unknown",
-   "x": 330.4,
-   "y": 146.6
+   "x": 276.0,
+   "y": 106.6
   }
  ]
 }
