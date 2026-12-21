@@ -131,6 +131,46 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Участник ASRP", "[Правила публикации](docs/agents/PUBLISHING.ru.md)", "что куда попадает", "[Статусы фактов](rules/schema.md#2-facts--brainfactsentity-idyaml)"),
     ],
 }
+# One route for a reader or an agent: question -> page -> fact. Each row: (question EN, question RU, [(label EN, label RU, path EN, path RU)]).
+ROUTE = [
+    ("What is this thing or term?", "Что это за сущность или термин?",
+     [("Definitions", "Определения", "pages/definitions.md", "pages/definitions.ru.md"),
+      ("Glossary", "Глоссарий (EN+RU)", "pages/glossary.md", "pages/glossary.md")]),
+    ("What does a direction state, and how far up the evidence ladder is it?", "Что заявляет направление и до какой ступени доказательств дошло?",
+     [("Directions", "Направления", "pages/directions/README.md", "pages/directions/README.ru.md"),
+      ("Evidence map", "Карта доказательств", "views/evidence-map.md", "views/ru/evidence-map.md")]),
+    ("How was one study done: design, sample, registration, raw data, repeats?", "Как устроено одно исследование: схема, выборка, регистрация, сырые данные, повторы?",
+     [("Projects and studies", "Проекты и исследования", "pages/projects/README.md", "pages/projects/README.ru.md")]),
+    ("What does published research outside ASRP report on the topic?", "Что по теме сообщают опубликованные исследования вне ASRP?",
+     [("Research context", "Научный контекст", "pages/context/README.md", "pages/context/README.ru.md")]),
+    ("When did it happen, and what is the documentary record of a statement?", "Когда это произошло и какова документальная история утверждения?",
+     [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
+      ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
+    ("What is planned, and what result would count?", "Что запланировано и какой результат будет засчитан?",
+     [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
+    ("What is open or refuted?", "Что открыто или опровергнуто?",
+     [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
+      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md")]),
+]
+ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card "
+             "`docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. "
+             "The record itself is `brain/facts/<neuron>.yaml`. \"Claims vs documents\" gives the source path:line instead of a fact link: "
+             "find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.",
+             "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые сводки дают ссылку на сам идентификатор факта. "
+             "Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
+             "Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: "
+             "факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.")
+
+
+def route_md(lang: str) -> list[str]:
+    """README table built from ROUTE; llms() renders the same ROUTE as a list."""
+    i = 0 if lang == "en" else 1
+    out = ["| Question | Open |" if lang == "en" else "| Вопрос | Открыть |", "|---|---|"]
+    for row in ROUTE:
+        out.append(f"| {row[i]} | " + " · ".join(f"[{x[i]}]({x[2 + i]})" for x in row[2]) + " |")
+    return out + ["", ROUTE_END[i]]
+
+
 ECOSYSTEM = [  # order and wording of the hub's llms.txt, Research Hub first
     ("ASRP_Research_Hub", "registry of ASRP studies, publications, reports and patent applications",
      "реестр исследований, публикаций, отчётов и патентных заявок ASRP"),
@@ -457,6 +497,25 @@ def picture(frm: str, name: str, lang: str, alt: str, D: dict, extra: str = "") 
             f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D) + extra)}\n\n</details>')
 
 
+def osf_version(fact, lang):
+    """Link only OSF objects with an explicit API locator and a matching DOI in the fact."""
+    if not fact or fact.get("status") not in ("proven", "stated") or fact.get("external") not in ("ok", "caveat"):
+        return ""
+    for url in fact.get("also") or []:
+        obj = re.fullmatch(r"https://api\.osf\.io/v2/(preprints|registrations)/([a-z0-9]{5})/", url)
+        if not obj:
+            continue
+        kind, guid = obj.groups()
+        doi = re.search(r"\b10\.\d{4,5}/osf\.io/" + guid + r"\b", fact["claim"], re.I)
+        if doi:
+            if kind == "preprints":
+                label = "OSF preprint" if lang == "en" else "Препринт OSF"
+            else:
+                label = "OSF registration" if lang == "en" else "Регистрация OSF"
+            return f"<br>{label} · [{doi[0]}](https://doi.org/{doi[0]})"
+    return ""
+
+
 def doi_t(doi: str) -> str:
     """DOI as link text that may wrap on a phone (after the prefix and after dots of a long suffix)."""
     return doi.replace("/", "/<wbr>", 1)
@@ -602,10 +661,10 @@ def readme(D: dict, lang: str) -> str:
         # the icon sits inside the text cell: GitHub tables are max-content, so an icon-only column collapses on a phone
         out.append(f'| <img src="docs/assets/visuals/icons/{icon}.svg" width="44" height="44" align="left" alt=""> **[{lab}]({to})**<br>{line} |')
     anchors = T(
-        [("Overview", "overview"), ("Directions", "directions"), ("Projects", "projects"), ("Publications", "publications"),
+        [("Overview", "overview"), ("Find an answer", "find-an-answer"), ("Directions", "directions"), ("Projects", "projects"), ("Publications", "publications"),
          ("People", "people-in-public-roles"), ("Fact status", "fact-status-documented--true"), ("Standard", "the-memory-standard"),
          ("Ecosystem", "asrp-ecosystem"), ("Contact", "contact")],
-        [("Обзор", "обзор"), ("Направления", "направления"), ("Проекты", "проекты"), ("Публикации", "публикации"),
+        [("Обзор", "обзор"), ("Как найти ответ", "как-найти-ответ"), ("Направления", "направления"), ("Проекты", "проекты"), ("Публикации", "публикации"),
          ("Люди", "люди-в-публичных-ролях"), ("Статус факта", "статус-факта-задокументировано--верно"), ("Стандарт", "стандарт-памяти"),
          ("Экосистема", "экосистема-asrp"), ("Контакты", "контакты")])
     out += ["", T("**On this page:** ", "**На этой странице:** ") + " · ".join(f"[{a}](#{b})" for a, b in anchors), ""]
@@ -635,8 +694,10 @@ def readme(D: dict, lang: str) -> str:
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
-        f"Справочные страницы: [глоссарий (EN)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
+        f"Справочные страницы: [глоссарий (EN+RU)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
     # Directions
+    out += [T("## Find an answer", "## Как найти ответ"), "",
+            T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
     out += [T("## Directions", "## Направления"), ""]
     for i in sorted(i for i, e in E.items() if e["kind"] == "direction"):
         e = E[i]
@@ -923,6 +984,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
             meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
+            meta += osf_version(p['dfact'], lang)
             out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
@@ -1275,6 +1337,9 @@ def llms(D: dict, sizes: dict) -> str:
            "", "## By audience"] + [
         f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
+           "", "## Route: question → page → fact"] + [
+        "- " + q + " → " + " · ".join(f"[{x[0]}]({BLOB}{x[2]})" for x in links) for q, _ru, links in ROUTE] + [
+           "- " + ROUTE_END[0],
            "", "## Optional",
            f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
            f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
@@ -1284,6 +1349,15 @@ def llms(D: dict, sizes: dict) -> str:
                  ("publications", "works with a DOI, patent applications (not granted), cited works"),
                  ("linkmap", "the public graph as SVG and an offline viewer"), ("flows", "flows between directions")):
         out.append(b(SECTIONS[k][0], L["en"][k] if k != "people" else "People in public roles", d))
+    for path, lab, d in (("pages/context/README.md", "Research context", "per topic: what ASRP states, what published research with a DOI reports, the gap (EN + RU)"),
+                         ("pages/definitions.md", "Definitions", "one paragraph per entity, each sentence with its fact (Russian: pages/definitions.ru.md)"),
+                         ("pages/glossary.md", "Glossary", "terms as ASRP uses them, EN + RU, with the fact behind each"),
+                         ("pages/chronology.md", "Chronology", "dated events with the fact behind each; date conflicts listed"),
+                         ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
+                         ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
+                         ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
+        out.append(b(path, lab, d))
     out += ["", "## Standard",
             b("rules/schema.md", "Schema", "neurons, facts, links, pages, visibility"),
             b("rules/memory-policy.md", "Memory policy", "no personal data, no secrets"),

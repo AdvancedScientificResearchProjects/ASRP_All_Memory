@@ -5,7 +5,7 @@ facts:
   claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer
     review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: '2026-11-19'
   checked: '2026-12-20'
@@ -20,7 +20,7 @@ facts:
     SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not
     recompute from their own before/after.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: 2026-11-19
   checked: '2026-12-21'
@@ -55,7 +55,7 @@ facts:
   claim: 'Claim: article 002 (reincarnation): a scientific paradigm. The article admits ''absence of unambiguous empirical
     proof''; the fifth aspect is self-declared speculative; no experiment; no full English text.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-002
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -120,7 +120,7 @@ facts:
 - id: asrp-science.003-uses-school-cohort
   claim: Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:615

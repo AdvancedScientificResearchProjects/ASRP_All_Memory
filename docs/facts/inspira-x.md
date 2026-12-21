@@ -11,7 +11,7 @@ Not for outside use (status: stated): ASRP's own imprint ASRP Science published 
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
@@ -28,7 +28,7 @@ Not for outside use (status: stated): The Research Hub concludes that the Inspir
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001

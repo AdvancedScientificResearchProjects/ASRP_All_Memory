@@ -51,7 +51,7 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Syed Muhammad Sohaib Zafar; Igor Iatsunskyi
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.3390/bios13060595

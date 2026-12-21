@@ -80,7 +80,7 @@ Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-
 
 - **Status:** stated · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
@@ -140,7 +140,7 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L21-L23

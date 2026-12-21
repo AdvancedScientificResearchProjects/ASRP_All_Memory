@@ -27,6 +27,16 @@
 - Data user / developer: [Data brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/data.md)
 - ASRP contributor: [Publishing rules](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/agents/PUBLISHING.md)
 
+## Route: question → page → fact
+- What is this thing or term? → [Definitions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/definitions.md) · [Glossary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/glossary.md)
+- What does a direction state, and how far up the evidence ladder is it? → [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md) · [Evidence map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evidence-map.md)
+- How was one study done: design, sample, registration, raw data, repeats? → [Projects and studies](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/README.md)
+- What does published research outside ASRP report on the topic? → [Research context](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/context/README.md)
+- When did it happen, and what is the documentary record of a statement? → [Chronology](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/chronology.md) · [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md)
+- What is planned, and what result would count? → [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md)
+- What is open or refuted? → [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md) · [Claims vs documents](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/claims.md)
+- Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
+
 ## Optional
 - [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.5 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.2 MB, raw file)
@@ -39,6 +49,14 @@
 - [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md): works with a DOI, patent applications (not granted), cited works
 - [Link map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/graph/README.md): the public graph as SVG and an offline viewer
 - [Flows](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/flows/README.md): flows between directions
+- [Research context](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/context/README.md): per topic: what ASRP states, what published research with a DOI reports, the gap (EN + RU)
+- [Definitions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/definitions.md): one paragraph per entity, each sentence with its fact (Russian: pages/definitions.ru.md)
+- [Glossary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/glossary.md): terms as ASRP uses them, EN + RU, with the fact behind each
+- [Chronology](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/chronology.md): dated events with the fact behind each; date conflicts listed
+- [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md): proposed thresholds, aggregate checks, registration drafts
+- [Evidence map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evidence-map.md): which facts rest on which evidence
+- [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md): documentary events (documented, reviewed, corrections) for selected statements and per research project
+- [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md): open facts; refuted claims are in views/claims.md
 
 ## Standard
 - [Schema](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/schema.md): neurons, facts, links, pages, visibility
@@ -889,7 +907,7 @@ Review snapshot: 2026-12-21.
 | pub-forecasting-banchenko-technology.venue-status-2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-gms-gfs-whitepaper.doi | 2026-11-20 | 2027-11-20 | current |
 | pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2027-12-21 | current |
-| pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-11-20 | 2027-11-20 | current |
+| pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.published-2025-01 | 2026-12-20 | 2027-12-20 | current |
 | pub-gms-gfs-whitepaper.submit-accept-2024-12 | 2026-11-20 | 2027-11-20 | current |
 | pub-grivtsova-stress.dates-and-pages | 2026-11-21 | 2027-11-21 | current |

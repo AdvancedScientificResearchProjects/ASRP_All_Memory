@@ -144,6 +144,7 @@ facts:
   - ext/ASRP_Courses_Catalog/metadata.yaml:13
   - ext/ASRP_Courses_Catalog/metadata.yaml:38
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:21
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:13
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -250,25 +251,28 @@ facts:
 - id: arcanum12th-education.courses-catalog-frames
   claim: 'Every catalog card carries a frame under its title: esoteric = practice, tradition and the school''s author''s approach,
     not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational
-    content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes
+    content, not medical advice, does not replace a doctor, check contraindications; research = engineering and research course,
+    the claims it studies are hypotheses to be tested, not established facts; technical = content as the school describes
     it, the catalog does not certify skills or outcomes.'
   status: proven
   source: ext/ASRP_Courses_Catalog/metadata.yaml:77
   also:
   - ext/ASRP_Courses_Catalog/metadata.yaml:82
+  - ext/ASRP_Courses_Catalog/metadata.yaml:86
   - ext/ASRP_Courses_Catalog/metadata.yaml:92
   - ext/ASRP_Courses_Catalog/AGENTS.md:36
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   say_en: Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses
-    are educational, not medical advice.
+    are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested.
   say_ru: Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные,
-    не медицинская рекомендация.
+    не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки.
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: arcanum12th-education.courses-catalog-frames@2026-12-21
   note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/metadata.yaml:87 -> 92; ext/ASRP_Courses_Catalog/AGENTS.md:33
-    -> 36'
+    -> 36. New version 2026-12-21 (repin): catalog d08cf18 adds a fourth frame, research (metadata.yaml:86-89); claim and say list
+    it.'
 - id: arcanum12th-education.courses-catalog-editorial-rules
   claim: 'The catalog''s rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles
     are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains

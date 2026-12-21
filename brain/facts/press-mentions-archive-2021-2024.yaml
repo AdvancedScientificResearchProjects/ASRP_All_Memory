@@ -241,7 +241,7 @@ facts:
     "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions
     with more vivid and longer dreams. This occupational result needs checking against the paper before reuse.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:15
   also:
   - sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:11
@@ -260,7 +260,7 @@ facts:
     quantum communications, neurointerfaces); it quotes a neurologist calling "an article from a British journal describing
     the Banchenko algorithm" proof of lifelong neuroplasticity, and says eavesdropping on quantum-protected messages "is impossible".
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:5-29
   also:
   - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:11
@@ -279,7 +279,7 @@ facts:
     indeed synchronized between participants, including cases of lucid dreams" and that the AI model "demonstrated a statistically
     significant increase in accuracy"; links the preprint at osf.io/bkfhx.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:4-37
   also:
   - sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:7

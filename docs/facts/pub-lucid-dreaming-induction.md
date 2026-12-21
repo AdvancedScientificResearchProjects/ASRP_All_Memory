@@ -194,7 +194,7 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Banchenko D Y; Burilova T V; Saveliev L V; Shishkin L K
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.15761/JBN.1000134

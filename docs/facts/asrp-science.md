@@ -27,7 +27,7 @@ Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12t
 
 - **Status:** stated · **as of** 2026-04-30 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
@@ -108,7 +108,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
@@ -141,7 +141,7 @@ Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'a
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
@@ -157,7 +157,7 @@ ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal 
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: ok
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001

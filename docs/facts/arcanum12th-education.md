@@ -73,13 +73,14 @@ The catalog's rules: no prices, currency, student counts, reviews, ratings or in
 
 ### `arcanum12th-education.courses-catalog-frames`
 
-Every catalog card carries a frame under its title: esoteric = practice, tradition and the school's author's approach, not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational content, not medical advice, does not replace a doctor, check contraindications; technical = content as the school describes it, the catalog does not certify skills or outcomes.
+Every catalog card carries a frame under its title: esoteric = practice, tradition and the school's author's approach, not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational content, not medical advice, does not replace a doctor, check contraindications; research = engineering and research course, the claims it studies are hypotheses to be tested, not established facts; technical = content as the school describes it, the catalog does not certify skills or outcomes.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L77
-- **Say (EN):** Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice.
-- **Говорить (RU):** Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация.
+- **Say (EN):** Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested.
+- **Говорить (RU):** Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки.
+- **Replaces:** `arcanum12th-education.courses-catalog-frames@2026-12-21`
 
 <a id="f-arcanum12th-education.courses-catalog-from-courses-hub"></a>
 <a id="arcanum12th-education.courses-catalog-from-courses-hub"></a>

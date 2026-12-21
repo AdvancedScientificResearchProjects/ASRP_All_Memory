@@ -566,7 +566,7 @@ facts:
   claim: 'Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible
     but preliminary cross-system signal, not proof".'
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:615
@@ -981,7 +981,7 @@ facts:
 - id: public-claims.dream-matching-stack-2023
   claim: 'Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:21-23
   as_of: '2023-06-16'
   checked: '2026-11-21'

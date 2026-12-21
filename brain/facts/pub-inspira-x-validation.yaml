@@ -6,7 +6,7 @@ facts:
     has self-published DOI 10.66082/asrp-2026-001 (article header ''Sept. 13, 2025'', journal DB record 2026-04-11; title
     checked against Crossref).'
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   derived_from: [doi:10.66082/asrp-2026-001]
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
@@ -191,7 +191,7 @@ facts:
   claim: The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the
     year 2026.
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   derived_from: [pub-inspira-x-validation.doi]
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001

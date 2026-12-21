@@ -1134,7 +1134,6 @@
   confidence: medium
   why: mentioned together in 28 files across 6 sources (npmi 0.58)
   evidence:
-  - sources/research-hub/metadata.yaml:172
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:47
   - closed ASRP materials
   found_by: script:weave
@@ -1181,7 +1180,7 @@
   why: mentioned together in 18 files across 4 sources (npmi 0.57)
   evidence:
   - closed ASRP materials
-  - sources/research-hub/metadata.yaml:229
+  - sources/research-hub/metadata.yaml:241
   found_by: script:weave
   found_at: '2026-11-20'
 - from: irina-grivtsova
@@ -1386,7 +1385,7 @@
   evidence:
   - closed ASRP materials
   - sources/research-hub/CLAUDE.md:11
-  - sources/research-hub/metadata.yaml:169
+  - sources/research-hub/metadata.yaml:181
   found_by: script:weave
   found_at: '2026-11-20'
 - from: channel-19-21-taxonomy
