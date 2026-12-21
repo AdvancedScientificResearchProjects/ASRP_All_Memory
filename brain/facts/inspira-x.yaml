@@ -8,14 +8,19 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:478
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+  say_en: ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). According to the Research Hub, it
+    received no independent review. Its uniqueness is not proven.
+  say_ru: Статью об Inspira-X выпустило издание ASRP Science (DOI 10.66082/asrp-2026-001). По данным научного хаба, статья
+    не проходила независимого рецензирования. Уникальность не доказана.
   note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
     inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
-    registry); the study repository that held the copy is private (ADR-0009 D4, A14).'
-  supersedes: null
+    registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported
+    recheck): say_en/say_ru state who published the article and that the hub found no independent review (instead of the ''Critical
+    premise'' template); external ''no'' kept explicit (astra). The last EN sentence ''Its uniqueness is not proven.'' added
+    by dev for EN/RU parity.'
+  supersedes: inspira-x.k-2@2026-12-07
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
   claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that

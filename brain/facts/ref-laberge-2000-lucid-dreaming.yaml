@@ -2,29 +2,41 @@ entity: ref-laberge-2000-lucid-dreaming
 visibility: public
 facts:
 - id: ref-laberge-2000-lucid-dreaming.doi
-  claim: 'LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000 has DOI 10.1017/S0140525X00574020
-    (Crossref-verified 2026-07-14: title, author and year match); an external classic cited in the axionetic-art reference
-    DB, NOT an ASRP work.'
+  claim: 'LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, has DOI 10.1017/S0140525X00574020
+    (Crossref 2026-12-21: title, author, year, volume, issue and pages match); an external work, NOT an ASRP work.'
   status: proven
   source: https://doi.org/10.1017/S0140525X00574020
-  as_of: '2026-07-14'
-  checked: '2026-11-20'
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: ok
-  say_en: 'External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020.'
-  say_ru: 'Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020.'
-  supersedes: null
+  say_en: 'External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964,
+    DOI 10.1017/S0140525X00574020.'
+  say_ru: 'Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964,
+    DOI 10.1017/S0140525X00574020.'
+  supersedes: ref-laberge-2000-lucid-dreaming.doi@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
+  also:
+  - https://api.crossref.org/works/10.1017/S0140525X00574020
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented ''Crossref-verified 2026-07-14''
+    and the local-database mention; Crossref 2026-12-21: title, author LaBerge, 2000, 23(6), pages 962-964 match; pages added.'
 - id: ref-laberge-2000-lucid-dreaming.what-it-is
-  claim: Crossref rechecked on 2026-11-20. The item is a short commentary in Behavioral and Brain Sciences 23(6), not an experiment.
-    For the claim "lucid dreaming was verified in the laboratory" the primary experiment is LaBerge et al. 1981 (ref-laberge-1981-volitional-communication).
+  claim: The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6)
+    as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981
+    (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
   status: stated
   source: https://doi.org/10.1017/S0140525X00574020
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981.
-  say_ru: LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981.
-  supersedes: null
+  say_en: LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981.
+  say_ru: LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981.
+  supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21
   origin: agent:2026-11-20
+  also:
+  - https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
+  - https://doi.org/10.2466/pms.1981.52.3.727
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): the publisher page (checked 2026-12-21) labels the 2000 item
+    a Brief Report; removed the unestablished ''Crossref rechecked on 2026-11-20''; experiment cited to LaBerge et al. 1981
+    (DOI 10.2466/pms.1981.52.3.727, Crossref title ''Lucid Dreaming Verified by Volitional Communication during Rem Sleep'').'

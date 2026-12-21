@@ -20,18 +20,23 @@ facts:
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-grivtsova-stress.osf-trbq5-dead
-  claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified
-    2026-07-14).'
+  claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite
+    on 2026-12-21).'
   status: refuted
   source: https://doi.org/10.31219/osf.io/trbq5
-  as_of: '2026-07-14'
-  checked: '2026-12-20'
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
   say_ru: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
-  supersedes: null
+  supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
   origin: closed ASRP materials
-  note: no primary source found
+  note: 'no primary source found New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
+    2026-07-14; doi.org and DataCite return HTTP 404 for 10.31219/osf.io/trbq5 on 2026-12-21; JGUBD is a separate live registration
+    (OSF API).'
+  also:
+  - https://api.datacite.org/dois/10.31219/osf.io/trbq5
+  - https://api.osf.io/v2/registrations/jgubd/
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
   status: stated

@@ -148,10 +148,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## hyperbolic-field
 
-<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
 - The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. (caveat) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
-- A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -295,7 +294,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Yeast imaging took place 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
-- The yeast study repository is public on GitHub. (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+- The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
 - Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel. (caveat) <sub>[hyperbolic-saccharomyces.morphometry-area](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area)</sub>
 - The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration. (caveat) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
@@ -359,7 +358,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - Release 2 adds 64 records, mostly video, with three agencies not present in Release 1. (caveat) <sub>[uap-reverse-engineering.pursue-r02-composition](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition)</sub>
 - The archive draws on records of seven US agencies across two releases (225 records). (caveat) <sub>[uap-reverse-engineering.pursue-seven-agencies](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies)</sub>
 - The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. <sub>[uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
-- The AI control test neither confirms nor excludes an anomalous origin of the artifact. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
+- AI control test: by the report, the artifact's score falls within the range of five echinoid fossils and above the negative controls; an image cannot establish composition or origin, so the test neither confirms nor excludes an anomalous origin; laboratory analysis is needed. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>[uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
 - The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement. (caveat) <sub>[uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
 - UAP outreach and funding-target claims are graph nodes only; no correspondence is documented. (caveat) <sub>[uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>

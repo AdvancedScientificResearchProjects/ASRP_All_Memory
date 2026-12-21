@@ -17,16 +17,23 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ref-beevers-lipson-1934-cuso4.reading
-  claim: The paper gives the first X-ray structure of copper sulphate pentahydrate (CuSO4·5H2O). The structure is triclinic
-    and centrosymmetric, and a centrosymmetric crystal cannot be piezoelectric or pyroelectric; a 'piezo' effect of such crystals
-    has no physical basis.
+  claim: The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuSO4·5H2O). The structure is triclinic
+    and centrosymmetric (class -1); by symmetry such a crystal has no bulk linear piezoelectric effect and no pyroelectric
+    effect.
   status: stated
   source: https://doi.org/10.1098/rspa.1934.0173
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric.
-  say_ru: Кристаллы медного купороса центросимметричны (Beevers, Lipson, 1934) и не могут быть пьезоэлектриками.
-  supersedes: null
+  say_en: Copper sulphate pentahydrate (CuSO4·5H2O) is triclinic and centrosymmetric (class -1; structure by Beevers and Lipson,
+    1934), so by symmetry it has no bulk linear piezoelectric or pyroelectric effect.
+  say_ru: Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934),
+    поэтому по симметрии у него нет объёмного линейного пьезоэффекта и пироэффекта.
+  supersedes: ref-beevers-lipson-1934-cuso4.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-21
+    (round 4 not_supported recheck): named the substance CuSO4·5H2O; removed the ''first structure'' priority claim and the
+    general statement about piezo effects of such crystals; claim now limited to symmetry (class -1: no bulk linear piezoelectric
+    or pyroelectric effect). Handbook of Mineralogy: chalcanthite triclinic, centrosymmetric.'
+  also:
+  - https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf

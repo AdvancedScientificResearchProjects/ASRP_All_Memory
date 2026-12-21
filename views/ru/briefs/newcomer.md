@@ -109,7 +109,7 @@
 
 <details><summary><b>Banchenko-Market (концепция)</b> (2)</summary>
 
-- Banchenko-Market — концепция ASRP глобального рынка осознанных сновидений и изменённых состояний сознания (концепция, не работающий рынок). (с оговоркой) <sub>[banchenko-market.definition](../../../docs/facts/banchenko-market.md#banchenko-market.definition)</sub>
+- Banchenko-Market — концепция ASRP рынка осознанных сновидений и других трансцендентных состояний сознания (концепция, не работающий рынок). (с оговоркой) <sub>[banchenko-market.definition](../../../docs/facts/banchenko-market.md#banchenko-market.definition)</sub>
 - У идеи рынка есть печатный след с января 2022 года. (с оговоркой) <sub>[banchenko-market.first-appearance](../../../docs/facts/banchenko-market.md#banchenko-market.first-appearance)</sub>
 
 </details>
@@ -129,7 +129,7 @@
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Кристаллы медного купороса центросимметричны (Beevers, Lipson, 1934) и не могут быть пьезоэлектриками. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезоэффекта и пироэффекта. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.record](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -143,11 +143,11 @@
 
 <details><summary><b>Denis Y. Banchenko</b> (12)</summary>
 
-- В 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым источникам энергии в Казахстане. (с оговоркой) <sub>[denis-banchenko.1996-energy-program](../../../docs/facts/denis-banchenko.md#denis-banchenko.1996-energy-program)</sub>
+- По словам автора, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым источникам энергии в Казахстане. (с оговоркой) <sub>[denis-banchenko.1996-energy-program](../../../docs/facts/denis-banchenko.md#denis-banchenko.1996-energy-program)</sub>
 - «В серии 2021 года его имя с титулом Lord стоит в подписях к фото и хэштегах.» (с оговоркой) <sub>[denis-banchenko.byline-lord](../../../docs/facts/denis-banchenko.md#denis-banchenko.byline-lord)</sub>
 - По его словам, события его детства происходили в городе Джамбул (ныне Тараз), Казахстан. (с оговоркой) <sub>[denis-banchenko.childhood-jambyl](../../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-jambyl)</sub>
 - В детстве он читал советские научно-популярные журналы и брошюры издательства «Знание». (с оговоркой) <sub>[denis-banchenko.childhood-reading](../../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-reading)</sub>
-- С идеями Козырева о природе времени он познакомился через знакомого. (с оговоркой) <sub>[denis-banchenko.kozyrev-introduction](../../../docs/facts/denis-banchenko.md#denis-banchenko.kozyrev-introduction)</sub>
+- По словам автора, о работах Козырева о природе времени он узнал от знакомого. (с оговоркой) <sub>[denis-banchenko.kozyrev-introduction](../../../docs/facts/denis-banchenko.md#denis-banchenko.kozyrev-introduction)</sub>
 - Он описывает многолетний личный интерес к НЛО/НЯВ. (с оговоркой) <sub>[denis-banchenko.long-term-uap-interest](../../../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest)</sub>
 - ORCID: 0000-0002-1286-2981. <sub>[denis-banchenko.orcid](../../../docs/facts/denis-banchenko.md#denis-banchenko.orcid)</sub>
 - В серию встроен двухчастный подкаст о высших цивилизациях. (с оговоркой) <sub>[denis-banchenko.podcast-higher-civilizations](../../../docs/facts/denis-banchenko.md#denis-banchenko.podcast-higher-civilizations)</sub>
@@ -168,7 +168,7 @@
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
 - В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020). (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
-- Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
@@ -253,8 +253,8 @@
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -967,10 +967,9 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (2)</summary>
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
 - Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. (с оговоркой) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
-- Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g). (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -1177,7 +1176,7 @@
 - Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Съёмка дрожжей проведена 19-22 апреля 2026 г. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. (с оговоркой) <sub>[hyperbolic-saccharomyces.literature-base-40](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
-- Репозиторий исследования дрожжей открыт на GitHub. (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+- Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026). (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки. (с оговоркой) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
 - Клетки во всех трёх облучённых группах были чуть меньше контрольных, поэтому размер клеток не выделяет ни один канал. (с оговоркой) <sub>[hyperbolic-saccharomyces.morphometry-area](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area)</sub>
 - Текст пререгистрации по дрожжам закоммичен после сбора данных; не называть его пререгистрацией до данных. (с оговоркой) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
@@ -1249,7 +1248,7 @@
 - Второй выпуск добавляет 64 записи, в основном видео, и три ведомства, которых не было в первом. (с оговоркой) <sub>[uap-reverse-engineering.pursue-r02-composition](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition)</sub>
 - Архив опирается на записи семи ведомств США в двух выпусках (225 записей). (с оговоркой) <sub>[uap-reverse-engineering.pursue-seven-agencies](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies)</sub>
 - ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет <sub>[uap-reverse-engineering.s-uap-1](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
-- ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
+- ИИ-контроль: по отчёту оценка артефакта попала в диапазон пяти ископаемых эхиноидов и превысила отрицательные контроли; по изображению нельзя определить состав и происхождение, поэтому тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ. <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - 10-стадийный CV-пайплайн существует как код, выходы стадий закоммичены; OSINT-метод к Лазару: проходит только Element 115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести <sub>[uap-reverse-engineering.s-uap-3](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
 - Только ссылка на директора программы; нет SEM/XRF/гамма; 0.98 в README — это кроп (0.89 на полном фото); «Supported» в старом README при нарушенной слепоте (с оговоркой) <sub>[uap-reverse-engineering.s-uap-4](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
 - Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет (с оговоркой) <sub>[uap-reverse-engineering.s-uap-5](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>

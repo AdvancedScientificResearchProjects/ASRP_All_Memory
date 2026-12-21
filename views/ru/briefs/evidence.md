@@ -18,7 +18,7 @@
 | consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
-| hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
+| hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 52 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
@@ -200,19 +200,25 @@
 Фактов: 8; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (7)
+### заявлено (6)
 
-Фактов: 7; строки — на страницах нейронов и в справках по ролям.
+Фактов: 6; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
 
 
-### Опровергнутые утверждения - дана поправка (1)
+### Опровергнутые утверждения - дана поправка (2)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
 - Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -492,7 +498,7 @@
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Кристаллы медного купороса центросимметричны (Beevers, Lipson, 1934) и не могут быть пьезоэлектриками. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезоэффекта и пироэффекта. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.record](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -514,7 +520,7 @@
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
 - В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении, около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020). (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
-- Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
@@ -581,8 +587,8 @@
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 

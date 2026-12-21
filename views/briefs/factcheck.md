@@ -9,7 +9,7 @@
 
 Only facts cleared for outside use (external ok/caveat). The correction and open-question wording is the approved one; caveats are part of it. Lines starting with "Claim:" quote the record's claim field: they are not approved wording for reuse.
 
-## Refuted claims - correction shown (8)
+## Refuted claims - correction shown (9)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -32,6 +32,12 @@ Only facts cleared for outside use (external ok/caveat). The correction and open
 <details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
 
 - Correct version: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- Correct version: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 

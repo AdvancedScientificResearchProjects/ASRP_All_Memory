@@ -39,12 +39,13 @@ The paper prints no group statistics. Figure 7 shows alpha-range values for 'som
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returns 404 on doi.org and DataCite, verified 2026-07-14).
+OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite on 2026-12-21).
 
-- **Status:** refuted · **as of** 2026-07-14 · checked 2026-12-20 · external: no
+- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
 - **Say (EN):** Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
 - **Говорить (RU):** Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
+- **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 
 <a id="pub-grivtsova-stress.published-2024"></a>
 

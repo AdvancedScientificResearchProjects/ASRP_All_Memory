@@ -9,7 +9,7 @@
 
 Только факты, разрешённые наружу (external ok/caveat). Формулировки поправок и открытых вопросов — согласованные; оговорки обязательны. Строки «Утверждение (англ.)» цитируют поле claim записи: это не согласованная формулировка для повторного использования.
 
-## Опровергнутые утверждения - дана поправка (8)
+## Опровергнутые утверждения - дана поправка (9)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -32,6 +32,12 @@
 <details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
 
 - Как на самом деле: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- Как на самом деле: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 

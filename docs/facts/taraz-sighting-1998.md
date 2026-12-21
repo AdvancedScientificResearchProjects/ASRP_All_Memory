@@ -41,7 +41,7 @@ He describes a bubble-shaped object at about two kilometres altitude that crosse
 
 The author relays a second-hand account from an acquaintance of an encounter during Soviet army service in Kazakhstan with a craft the acquaintance entered; the author finds it identical to Lazar's description and concludes ancient craft were being studied in the Kazakh SSR.
 
-- **Status:** stated · **as of** 2021-06-22 · checked 2026-11-20 · external: no
+- **Status:** stated · **as of** 2021-06-22 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
 - **Say (EN):** The author relays a second-hand account that he links to Lazar's.
 - **Говорить (RU):** Автор передаёт чужой рассказ, который связывает с рассказом Лазара.

@@ -4,9 +4,9 @@ facts:
 - id: hyperbolic-agricultural.c21-claim
   claim: 'Claim: live field trials, Day-4+ measurements, double-blind; the agricultural study is the commercial basis of HFAS.'
   status: refuted
-  source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+  source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-12-21'
   verified_by: provenance-auditor
   external: 'no'
   say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
@@ -14,6 +14,9 @@ facts:
   ledger: C21
   supersedes: null
   origin: closed ASRP materials
+  note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
+    -> sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76. Lines 60-76 at
+    739c269: protocol v8.3, no quantitative results, preliminary photo set; no double-blind run shown.'
 - id: hyperbolic-agricultural.c21-no-results
   claim: 'Repo: ''no quantitative results exist yet''; status ''Protocol Complete, Equipment Setup Pending''; the terms ''field
     trial'', ''Day 4'', ''double-blind'' do not occur; HFAS is not mentioned and the study ''asserts no separate IP claim''.'
@@ -426,17 +429,21 @@ facts:
   claim: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises, 2
     of them rest only on E0–E1; core 35 (7 on the source''s own text); 5 failed the strict check.'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:3
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises,
     2 of them rest only on E0–E1; core 35 (7 on the source''s own text); 5 failed the strict check.'
   say_ru: 'Уголок знаний hyperbolic-agricultural: 213 выводов (E0 22, E1 183, E2 8, E3 0, E4 0); критичных посылок 3, из них
     2 держатся только на E0–E1; ядро 35 (на тексте источника 7); строгую проверку не прошли 5.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  note: 'All semantic checks are agent-made; human spot check pending (ADR-0006 D8). pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1
+    -> sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:3 [also sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:106].
+    Recount 2026-12-21 matches; argument.yaml:106 is the premises list.'
   supersedes: null
   origin: corner:hyperbolic-agricultural
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:106
 - id: hyperbolic-agricultural.k-design
   claim: 'The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes),
     6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the

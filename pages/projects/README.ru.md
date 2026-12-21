@@ -43,7 +43,7 @@ generated: tools/build_public.py
 | [Global Mental System](gms.md) (EN)<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Agricultural Study — агро-полевые испытания](hyperbolic-agricultural.md) (EN)<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
-| [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>`planned` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field Plants Study](hyperbolic-plants.md) (EN)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](hyperbolic-saccharomyces.md) (EN)<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
