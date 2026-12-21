@@ -74,7 +74,7 @@ class ConstraintTest(unittest.TestCase):
 
 class TokenTest(unittest.TestCase):
     def test_unsigned_integer_boundaries(self):
-        for bad in ["-25", "−25", "1.25", "1,25", "+25", "25.5", "25,5", "25x"]:
+        for bad in ["-25", "−25", "1.25", "1,25", "+25", "25.5", "25,5", "25x", "1 025", "6 000", "1 025", "1 025"]:
             with self.subTest(bad=bad):
                 self.assertNotRegex(bad, c.natural_pattern(r"(\d+)"))
         self.assertRegex("stack 6, next", c.natural_pattern(r"stack (\d+)"))

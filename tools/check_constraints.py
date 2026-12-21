@@ -36,7 +36,7 @@ def day(value):
 
 def natural_pattern(pattern):
     # Forbid partial matches inside negative, signed or fractional counts.
-    return pattern.replace(r"(\d+)", r"(?<![\w.+,−-])(\d+)(?!\w|[.,]\d)")
+    return pattern.replace(r"(\d+)", r"(?<![\w.+,−'’/-])(?<!\d\s)([0-9]+)(?!\w|[.,'’/]\d|\s+\d)")
 
 
 def check(facts, rules):
@@ -47,7 +47,7 @@ def check(facts, rules):
             errors.append(f"{label}: {actual!r} != {expected!r}")
 
     def extract(key, pattern):
-        m = re.search(pattern, facts[key]["claim"])
+        m = re.search(pattern, " ".join(facts[key]["claim"].split()))
         if not m:
             raise ValueError(f"{key}: review extraction rule {pattern}")
         return m.groups()
