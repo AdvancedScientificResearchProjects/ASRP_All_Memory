@@ -37,7 +37,7 @@ class IsolatedQuotes(unittest.TestCase):
 
     def test_review_table_only_exempts_exact_known_id(self):
         fid = "osf.prereg-jgt3h-2026-04-22"
-        row = f"| {fid} | 2026-12-21 | — | unverifiable |"
+        row = f"| {fid} | 2026-04-22 | 2026-12-21 | — | unverifiable |"
         self.assertFalse(list(q.quotation_errors("llms.txt", row, {fid})))
         self.assertTrue(list(q.quotation_errors("llms.txt", row)))
         self.assertTrue(list(q.quotation_errors("views/claims.md", row, {fid})))

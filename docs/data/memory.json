@@ -35277,7 +35277,7 @@
    "neuron": "id of the neuron the fact is about",
    "next_review_at": "scheduled review date, if applicable",
    "provenance": "documented author, publisher and archive",
-   "review_status": "review state at meta.review_as_of",
+   "review_status": "scheduling state at meta.review_as_of. Unverifiable includes records without an applicable schedule.",
    "say_en": "honest public wording",
    "say_ru": "the same in Russian",
    "short_id": "compact fact identifier",
