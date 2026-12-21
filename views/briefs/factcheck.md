@@ -7,7 +7,7 @@
 
 # Fact-checker brief
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+Only facts cleared for outside use (external ok/caveat). The correction and open-question wording is the approved one; caveats are part of it. Lines starting with "Claim:" quote the record's claim field: they are not approved wording for reuse.
 
 ## Refuted claims - correction shown (5)
 

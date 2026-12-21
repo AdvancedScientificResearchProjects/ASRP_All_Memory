@@ -7,7 +7,7 @@
 
 # Справка для фактчекера
 
-Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.
+Только факты, разрешённые наружу (external ok/caveat). Формулировки поправок и открытых вопросов — согласованные; оговорки обязательны. Строки «Утверждение (англ.)» цитируют поле claim записи: это не согласованная формулировка для повторного использования.
 
 ## Опровергнутые утверждения - дана поправка (5)
 
@@ -36,68 +36,68 @@
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
-- Утверждение: Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Открыто: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения. (с оговоркой) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+- Утверждение (англ.): Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Открыто: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения. (с оговоркой) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (1)</summary>
 
-- Утверждение: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: Ожидается; результата нет; issues открыты (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Утверждение (англ.): Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: Ожидается; результата нет; issues открыты (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Утверждение: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Нет данных / фиксированный порядок A/B/C / планы (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Открыто: Нет данных / фиксированный порядок A/B/C / планы (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — массив датчиков отклонения времени</b> (1)</summary>
 
-- Утверждение: Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: Собственные статус-строки README (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+- Утверждение (англ.): Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: Собственные статус-строки README (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
-- Утверждение: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Открыто: Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
+- Утверждение (англ.): A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Открыто: Трёхмерное время — предложение одного автора 2025 года; его пока никто не проверил. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
 <details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (1)</summary>
 
-- Утверждение: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Одна ECP-сессия, 3 перципиента, 1 объект (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Одна ECP-сессия, 3 перципиента, 1 объект (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- Утверждение: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
 <details><summary><b>Как я нашёл дорогу домой</b> (1)</summary>
 
-- Утверждение: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated. - Открыто: В тексте не объясняется, что именно значит «дорога домой» в названии. (с оговоркой) <sub>[way-home-series.title-meaning-open](../../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
+- Утверждение (англ.): No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated. - Открыто: В тексте не объясняется, что именно значит «дорога домой» в названии. (с оговоркой) <sub>[way-home-series.title-meaning-open](../../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
 
 </details>
 
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
-- Утверждение: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Открыто: Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Утверждение: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled). - Открыто: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Утверждение (англ.): Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Открыто: Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled). - Открыто: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
 <details><summary><b>Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)</b> (1)</summary>
 
-- Утверждение: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Открыто: ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
+- Утверждение (англ.): Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Открыто: ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (1)</summary>
 
-- Утверждение: Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Открыто: НЕ НАЙДЕНО: размер базы не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- Утверждение (англ.): Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Открыто: НЕ НАЙДЕНО: размер базы не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 

@@ -365,10 +365,12 @@ def extra_views(ents, facts):
         stats["factcheck"] = sum(map(len, items.values()))
         cav_ = T(" (caveat)", " (с оговоркой)")
         FMT = {"refuted": lambda e, x, say: f"{T('Correct version:', 'Как на самом деле:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}",
-               "open": lambda e, x, say: f"{T('Claim', 'Утверждение')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
+               "open": lambda e, x, say: f"{T('Claim', 'Утверждение (англ.)')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
                   if _say(x, ru) and CONTRA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
-        lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n", _intro(T)]
+        lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n",
+                 T("Only facts cleared for outside use (external ok/caveat). The correction and open-question wording is the approved one; caveats are part of it. Lines starting with \"Claim:\" quote the record's claim field: they are not approved wording for reuse.",
+                   "Только факты, разрешённые наружу (external ok/caveat). Формулировки поправок и открытых вопросов — согласованные; оговорки обязательны. Строки «Утверждение (англ.)» цитируют поле claim записи: это не согласованная формулировка для повторного использования.")]
         for k in ("refuted", "open"):
             lines.append(f"\n## {T(*SEC_LAB[k])} ({len(items[k])})\n")
             _fact_block(lines, items[k], ru, T, out, FMT[k])
