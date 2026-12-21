@@ -482,7 +482,8 @@ The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engi
 
 Article 'you-have-match' (publication_date 2024-10-06) describes a pattern where employees' dreams show intentions before a decision: the earliest GFS-precursor idea text in media.
 
-- **Status:** stated · **as of** 2024-10-06 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **as of** 2024-10-06 · checked 2026-12-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Early (2024) media text framed the forecasting idea before the first Kazpatent GFS filing.
-- **Говорить (RU):** В статье 2024 идея прогнозирования изложена до первой подачи GFS.
+- **Say (EN):** An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025).
+- **Говорить (RU):** Статья октября 2024 года изложила идею прогнозирования примерно за год до патентной заявки GFS (подана в ноябре 2025 года).
+- **Replaces:** `asrp-media.you-have-match-2024-10-06@2026-11-20`

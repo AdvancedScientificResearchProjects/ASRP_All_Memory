@@ -1,16 +1,18 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 253 neurons, 1132 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 253 neurons, 1133 facts
 > with source (path:line) and status, 443 curated links and 229 hypotheses. documented means a
-> document says so, not that the claim is true. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld.
+> document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
+- [START](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.md): overview, counts, honesty rules, start-here table (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md))
-- [START](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/START.md): how to answer a question from this memory in 3–4 reads
 - [AGENTS](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/AGENTS.md): the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws
 - [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
-- [Memory as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld): schema.org graph: organisation, dataset, neurons, works, claims
-- [Memory as JSON](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.json): all public neurons, facts, links and hypotheses
+
+## Optional
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~1.8 MB, raw file)
+- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.2 MB, raw file)
 
 ## Topic pages
 - [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows
@@ -34,10 +36,11 @@
 - [ADR-0006](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0006-knowledge-corners.md): Knowledge corners: one standard, knowledge kept in its own repository (study → hub → memory) (accepted; in Russian)
 - [ADR-0007](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0007-knowledge-standard-1-1.md): Knowledge standard 1.1: core vs raw, basis of the quote, claim registry, split files, index (accepted; in Russian)
 - [ADR-0008](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0008-knowledge-standard-1-2.md): Knowledge standard 1.2: school and media as content hubs, document records, source attribution, chain of support across hubs (accepted; in Russian)
-- [ADR-0009](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0009-visibility-public-memory.md): Visibility: public memory map and the closed module (memory schema 2.1, knowledge standard 1.3) (proposed; in Russian)
-- [ADR-0010](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0010-geo-review-dates-ids-provenance.md): For AI readers: review dates, persistent IDs, provenance, renaming `proven` (proposal) (proposed; in Russian)
-- [ADR-0011](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0011-generated-public-presentation.md): Generated public presentation: README, llms.txt, index pages and marked regions in pages (proposed; in Russian)
-- [ADR-0012](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0012-facts-cited-by-other-repos.md): Facts cited by other repositories: stable anchors, value and unit (proposed; in Russian)
+- [ADR-0009](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0009-visibility-public-memory.md): Visibility: public memory map and the closed module (memory schema 2.1, knowledge standard 1.3) (accepted; in Russian)
+- [ADR-0010](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0010-geo-review-dates-ids-provenance.md): For AI readers: review dates, persistent IDs, provenance, renaming `proven` (accepted; in Russian)
+- [ADR-0011](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0011-generated-public-presentation.md): Generated public presentation: README, llms.txt, index pages and marked regions in pages (accepted; in Russian)
+- [ADR-0012](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0012-facts-cited-by-other-repos.md): Facts cited by other repositories: stable anchors, value and unit (accepted; in Russian)
+- [ADR-0013](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0013-owner-hub-of-a-property.md): Owner hub of a property: dates and stages come from the profile hub (accepted; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications
