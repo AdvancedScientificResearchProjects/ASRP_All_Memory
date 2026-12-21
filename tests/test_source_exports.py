@@ -19,8 +19,8 @@ class SourceExports(unittest.TestCase):
             card = root / "docs/facts/demo.md"
             card.parent.mkdir()
             citations = {"demo.a": ("demo", "sources/test/source.md:2")}
-            check = resolver.return_value.check
-            check.return_value = (link, "")
+            resolve = resolver.return_value.url
+            resolve.return_value = link
 
             def errors(url=link, ref=link, body=link, duplicate=False):
                 rows = [{"id": "demo.a", "source_url": url}] * (2 if duplicate else 1)
@@ -35,7 +35,10 @@ class SourceExports(unittest.TestCase):
                 for wrong in ("closed", link + "0"):
                     self.assertEqual(len(errors(**{field: wrong})), 1)
             self.assertEqual(len(errors(duplicate=True)), 1)
-            check.return_value = (None, "not in line cache")
-            self.assertIn("missing public line cache", errors()[0])
-            check.return_value = (None, "not public or no pinned commit")
-            self.assertEqual(errors(url="closed", ref="closed", body="closed"), [])
+            resolve.return_value = None
+            for value in (link, "closed"):
+                self.assertIn("cannot be verified", errors(url=value, ref=value, body=value)[0])
+            resolve.return_value = link
+            self.assertEqual(errors(), [])
+            (data / "memory.json").write_text('{"facts":[]}')
+            self.assertEqual(len(list(source_links.export_errors(root, citations))), 1)

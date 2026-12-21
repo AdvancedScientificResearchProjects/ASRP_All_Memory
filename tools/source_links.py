@@ -168,11 +168,10 @@ def export_errors(root, citations):
     links = Links(root)
     cards = {}
     for fid, (neuron, src) in citations.items():
-        url, reason = links.check(src)
-        if reason == "not in line cache":
-            yield f"{fid}: missing public line cache at committed pin"
-            continue
+        url = links.url(src)
         if not url:
+            # Never print the path or interpolate a resolver error into CI output.
+            yield f"{fid}: public citation cannot be verified at committed pin"
             continue
         if not re.fullmatch(r"[a-z0-9][a-z0-9.-]*", str(neuron)):
             yield f"{fid}: invalid citation target"
