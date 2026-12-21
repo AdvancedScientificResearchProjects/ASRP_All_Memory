@@ -64,14 +64,17 @@ facts:
   supersedes: null
   origin: agent:2026-12-20
 - id: asrp.team-cbe-cofounder
-  claim: The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README
-    names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.
+  claim: The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the
+    owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.
   status: stated
   source: sources/ecosystem-map/docs/TEAM.md:25
-  as_of: '2026-11-17'
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:43
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  say_en: Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page).
-  say_ru: Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта).
+  say_en: Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
+  say_ru: Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: asrp.team-cbe-cofounder@2026-11-17
+  note: 'New version: the team table now reads "Founder, CBE" (old: "Co-Founder and CBE").'

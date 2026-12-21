@@ -47,7 +47,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
 - ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
-- Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
+- Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
 - ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
 
 </details>

@@ -17,12 +17,13 @@ The Research Organization Registry (ROR) lists Advanced Scientific Research Proj
 
 ### `asrp.team-cbe-cofounder`
 
-The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.
+The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.
 
-- **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page).
-- **Говорить (RU):** Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта).
+- **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
+- **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
+- **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
 
 <a id="asrp.team-roles-stated"></a>
 

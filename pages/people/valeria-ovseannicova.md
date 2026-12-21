@@ -18,7 +18,7 @@ visibility: public
 
 # Valeria Ovseannicova
 
-Co-founder of ASRP and its CBE (Chief Biomedical Engineer), alongside Denis Banchenko (Founder & CEO)
+Founder of ASRP and its CBE (Chief Biomedical Engineer); Denis Banchenko is Founder & CEO
 [f:valeria-ovseannicova.role-founder-cbe]. Public professional role only.
 
 ## Role
@@ -36,4 +36,4 @@ Co-founder of ASRP and its CBE (Chief Biomedical Engineer), alongside Denis Banc
 - Authorship: as printed on each paper; who did which part is not documented here.
 
 ## How to say it outside
-"Valeria Ovseannicova is a co-founder of ASRP and its Chief Biomedical Engineer (CBE)."
+"Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE)."
