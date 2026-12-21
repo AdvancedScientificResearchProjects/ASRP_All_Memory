@@ -59,7 +59,7 @@ facts:
   source: https://api.ror.org/v2/organizations/03v7hjb52
   also:
   - https://ror.org/03v7hjb52
-  - ext/ASRP_Research_Hub/docs/data/registry.jsonld:21
+  - sources/research-hub/docs/data/registry.jsonld:16
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
