@@ -136,7 +136,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Copper sulphate pentahydrate (CuSO4·5H2O) is triclinic and centrosymmetric (class -1; structure by Beevers and Lipson, 1934), so by symmetry it has no bulk linear piezoelectric or pyroelectric effect. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.record](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -158,7 +158,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
 - In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
-- Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
@@ -273,8 +273,8 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -776,10 +776,9 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 </details>
 
-<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
 - The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. (caveat) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
-- A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -996,7 +995,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Yeast imaging took place 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
-- The yeast study repository is public on GitHub. (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+- The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
 - Cells in all three exposed groups were slightly smaller than control, so cell size does not single out any channel. (caveat) <sub>[hyperbolic-saccharomyces.morphometry-area](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area)</sub>
 - The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration. (caveat) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
@@ -1071,7 +1070,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin. (caveat) <sub>[uap-reverse-engineering.reanalysis-score](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score)</sub>
 - The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention. (caveat) <sub>[uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd)</sub>
 - The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. <sub>[uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
-- The AI control test neither confirms nor excludes an anomalous origin of the artifact. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
+- AI control test: by the report, the artifact's score falls within the range of five echinoid fossils and above the negative controls; an image cannot establish composition or origin, so the test neither confirms nor excludes an anomalous origin; laboratory analysis is needed. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>[uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
 - The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement. (caveat) <sub>[uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
 - UAP outreach and funding-target claims are graph nodes only; no correspondence is documented. (caveat) <sub>[uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>

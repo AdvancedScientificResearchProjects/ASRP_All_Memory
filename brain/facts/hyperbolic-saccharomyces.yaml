@@ -32,9 +32,9 @@ facts:
 - id: hyperbolic-saccharomyces.c20-claim
   claim: 'Claim: yeast ''CH17 +83 %'' is an effect on fermentation kinetics.'
   status: refuted
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:237
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:378-388
   as_of: 2026-11-19
-  checked: 2026-11-20
+  checked: '2026-12-21'
   verified_by: provenance-auditor
   external: 'no'
   say_en: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
@@ -42,6 +42,11 @@ facts:
   ledger: C20
   supersedes: null
   origin: closed ASRP materials
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:23
+  note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:237
+    -> sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:378-388 [also sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:23].
+    +83 % is a cell count at 100x in cycles 2-3; EVIDENCE.md:23: no fermentation kinetics data in the repository.'
 - id: hyperbolic-saccharomyces.c20-n2
   claim: '+83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3: ''the count effect is N=2 cycles''; CH21 -21
     %; the CH19 hypothesis is not confirmed.'
@@ -452,23 +457,29 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.medium-split-recomputed
-  claim: 'Agent recomputation (2026-11-20) of the 100x counts split by medium, which the 2026-06-09 report does not show:
-    in neutral medium CH0 124, CH17 279 (+125 %), CH19 137, CH21 114 (-9 %); in nutrient medium CH0 92, CH17 102 (+11 %),
-    CH19 105, CH21 60 (-35 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237
-    and 269, nutrient 121 and 71. The CH17 excess sits in the four neutral-medium dishes; the CH21 deficit sits mainly in
-    the nutrient dishes. Not in any study document.'
+  claim: 'Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium,
+    which the 2026-06-09 report does not show; mean per field: in neutral medium CH0 124, CH17 279 (+124.71 %), CH19 137,
+    CH21 114 (-8.48 %); in nutrient medium CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %). Dish means for CH17:
+    cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0
+    in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document.'
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:2-399
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Split by medium, the channel-17 excess appears only in the neutral medium; in the nutrient medium channel 17 is
-    close to control (agent recomputation, not in the study report).
-  say_ru: При разбивке по средам превышение у канала 17 видно только в нейтральной среде; в питательной канал 17 близок к
-    контролю (пересчёт агента, в отчёте исследования этого нет).
-  supersedes: null
+  say_en: At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient
+    +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+  say_ru: При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная
+    +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
+  supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21
   origin: agent:2026-11-20
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:19-82
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:36-44
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control in the nutrient
+    medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral; CH21 -8.48 % in neutral);
+    marked as a per-frame recount; pointer ranges added.'
 - id: hyperbolic-saccharomyces.focus-covaries-recomputed
   claim: 'Agent recomputation (2026-11-20): the focus_var column of white_counts.csv has mean 97 for CH0, 122 for CH17, 104
     for CH19, 95 for CH21 across the 398 counted fields, and correlates with cell count per field (Spearman 0.68 overall,
@@ -492,17 +503,25 @@ facts:
     CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21
     values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.'
   status: stated
-  derived_from: [series:yeast]
+  derived_from:
+  - series:yeast
   independent_sources: 1
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:1
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:2-183
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3.
   say_ru: В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3.
   supersedes: null
   origin: agent:2026-11-20
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:2-18
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113
+  note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:1
+    -> sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:2-183 [also sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:2-18,
+    sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113]. Recount against
+    journal and CSV matches, including the per-medium means; the report gives only CH0 and CH21 for cycle 1 (line 113).'
 - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20
   claim: 'Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JPG (data/photos/jpg) and 990 originals
     (972 HEIC + 18 PNG); 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout);
@@ -521,18 +540,24 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.live-repo-2026-11-20
-  claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 2 commits ahead of the memory snapshot
-    (8230757): pull request 3 changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed.'
+  claim: 'At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead of the memory snapshot (8230757):
+    the pull request changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed. The
+    visibility of the repository on that date is not established; it is public on GitHub as of 2026-12-21.'
   status: stated
-  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/tools/waivers.json:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/compare/8230757...58bd4cdf8bb6ac91b9c4fe3e48047f996884e85b
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The yeast study repository is public on GitHub.
-  say_ru: Репозиторий исследования дрожжей открыт на GitHub.
-  supersedes: null
+  say_en: The yeast study repository is public on GitHub (as of 2026-12-21).
+  say_ru: Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026).
+  supersedes: hyperbolic-saccharomyces.live-repo-2026-11-20@2026-11-21
   origin: agent:2026-11-20
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/pull/3
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): removed ''the live repository is public'' as of 2026-11-20
+    (visibility on that date is not established; gh shows PUBLIC on 2026-12-21); pointer to the compare view and the pull
+    request.'
 - id: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
   claim: The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)'
     to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on

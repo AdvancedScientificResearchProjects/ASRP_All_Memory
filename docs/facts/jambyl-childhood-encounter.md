@@ -63,7 +63,7 @@ He describes a silent silvery object from a few stepped discs, about four metres
 
 The author says that while writing he tried to find the most rational earthly origin of the object, promising the result in the next part.
 
-- **Status:** stated · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **as of** 2021-06-18 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
 - **Say (EN):** He says he looked for an earthly explanation first.
 - **Говорить (RU):** Он говорит, что сначала искал земное объяснение.
