@@ -79,7 +79,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 - **Facts** (1146): checkable statements, one home each in [`brain/facts/`](brain/facts), with `status`, `source` (path:line), `as_of` and the honest wording `say_en`/`say_ru`. 7 repository inventory records (name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).
 - **Curated links** (441): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).
 - **Hypotheses** (229): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.
-- **Story pages** (39): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md).
+- **Story pages** (39): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md), [research context](pages/context/README.md).
 
 ## Directions
 

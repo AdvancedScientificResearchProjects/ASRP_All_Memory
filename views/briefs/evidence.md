@@ -7,7 +7,9 @@
 
 # Evidence brief (for a sceptical scientist)
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+These records are marked external ok or caveat. Keep the caveats when quoting them.
+
+Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).
 
 ## [Evidence map](../evidence-map.md)
 
