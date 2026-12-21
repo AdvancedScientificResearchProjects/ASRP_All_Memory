@@ -56,7 +56,7 @@ Not documented in public facts.
 ## Not documented
 - What ASRP.drift does, who uses it, any product or result.
 - Any experiment, dataset or method.
-- Number, stage and status of its patent application.
+- Stage and status of its patent application. The application number is recorded: KZ 2026/0347.1, a number that does not establish a grant [f:drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number).
 
 ## Built on
 - [[consciousness-dreams]], [[study-toolchain]], [[pub-dream-synchronisation]]
