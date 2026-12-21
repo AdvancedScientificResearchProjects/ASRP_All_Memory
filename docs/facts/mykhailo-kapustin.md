@@ -31,6 +31,6 @@ Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some 
 Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/ea95dcf8b04997794b44048de87ed2657783bf6a/docs/TEAM.md#L26
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L26
 - **Say (EN):** Mykhailo Kapustin is co-founder and CTO of ASRP.
 - **Говорить (RU):** Михаил Капустин - сооснователь и CTO ASRP.

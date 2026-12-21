@@ -43,7 +43,7 @@ The press interview "The Economy of Dreams" (2024-06-10) describes a "market of 
 MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
 
 - **Status:** refuted · **as of** 2026-07-14 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/ea95dcf8b04997794b44048de87ed2657783bf6a/graph/MONEY_FLOW.md#L67
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/graph/MONEY_FLOW.md#L67
 - **Say (EN):** The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
 - **Говорить (RU):** Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
 

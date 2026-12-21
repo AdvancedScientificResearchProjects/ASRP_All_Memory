@@ -20,7 +20,7 @@ The Research Organization Registry (ROR) lists Advanced Scientific Research Proj
 The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/ea95dcf8b04997794b44048de87ed2657783bf6a/docs/TEAM.md#L25
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L25
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
 - **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
@@ -32,7 +32,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page and was not compared with it.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/ea95dcf8b04997794b44048de87ed2657783bf6a/docs/TEAM.md#L25
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L25
 - **Say (EN):** The public team page names founders and five lead engineers and scientists.
 - **Говорить (RU):** Публичная страница команды называет основателей и пятерых ведущих специалистов.
 
@@ -54,6 +54,6 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/ea95dcf8b04997794b44048de87ed2657783bf6a/docs/TEAM.md#L21
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L21
 - **Say (EN):** The flagship whitepaper has seven credited authors, not only the founders.
 - **Говорить (RU):** У флагманского whitepaper семь указанных авторов, не только основатели.
