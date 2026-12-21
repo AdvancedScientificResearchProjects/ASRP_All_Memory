@@ -121,11 +121,14 @@ def render(*, check_export=False):
     for ru in (False, True):
         out = V / "ru" if ru else V
         T = (lambda en, r: r if ru else en)
+        import evolution
+        evolution.render(ROOT, facts, PUBLIC, out, write, T)
         # catalog
         kinds = defaultdict(list)
         for e in ents.values():
             kinds[e.get("kind", "?")].append(e)
         lines = [f"# {T('Catalog of neurons', 'Каталог нейронов')} ({len(ents)})\n"]
+        lines.append(T("[Evidence history](evolution.md)", "[История свидетельств](evolution.md)"))
         for k in sorted(kinds):
             lines.append(f"\n## {k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
             for e in sorted(kinds[k], key=lambda e: nm(e, ru).lower()):
@@ -481,7 +484,12 @@ def main():
     if HEADER is None:  # standalone run (CI "Views are regenerated"): same headers as tools/build_public.py writes
         import build_public
         HEADER = build_public.view_head
-    for path, text in render(check_export=True).items():
+    generated = render(check_export=True)
+    for directory in (V / "evolution", V / "ru/evolution"):
+        for old in directory.glob("*.md"):
+            if old not in generated:
+                old.unlink()
+    for path, text in generated.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text)
     print("views written:", sorted(str(p.relative_to(ROOT)) for p in V.rglob("*.md"))[:20])
