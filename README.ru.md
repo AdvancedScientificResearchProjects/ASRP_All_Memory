@@ -56,7 +56,7 @@
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" align="left" alt=""> **[Проекты](pages/projects/README.ru.md)**<br>Проекты, продукты, исследования и каналы с числом фактов |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" align="left" alt=""> **[Публикации](publications/README.ru.md)**<br>Работы с DOI: собственный импринт ASRP, журналы, препринты; патентные заявки (не выданные патенты) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" align="left" alt=""> **[Люди в публичных ролях](pages/people/README.ru.md)**<br>Только имя и публичная роль |
-| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Представления](views/ru/catalog.md)**<br>Генерируемые представления: <a href="views/ru/catalog.md">каталог</a>, <a href="views/ru/claims.md">утверждения</a>, <a href="views/ru/open-questions.md">открытые вопросы</a>, <a href="views/ru/conflicts.md">противоречия</a>, <a href="views/ru/timeline.md">хронология</a>, <a href="views/ru/briefs/media.md">справки</a> |
 | <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" align="left" alt=""> **[Карта связей](docs/graph/README.ru.md)**<br>Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора) |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" align="left" alt=""> **[Патентные заявки](publications/README.ru.md#патентные-заявки)**<br>Заявки, а не выданные патенты; заявители — физлица |
 | <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" align="left" alt=""> **[Стандарт](#стандарт-памяти)**<br>Схема, видимость, правила речи и решения (ADR) |
@@ -204,6 +204,7 @@
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Хаб-владелец свойства: даты и стадии берутся из профильного хаба | `accepted` 2026-12-21 |
 | [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Модель фактов v-next | `unknown` |
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `proposed` |
+| [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
