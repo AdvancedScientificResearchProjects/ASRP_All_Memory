@@ -61,6 +61,12 @@ Rule: documented = a document exists that supports the claim as worded.
 - OSF registration of the study: status "to be determined" [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 - Independent evidence for statements about extraterrestrial origin: none documented; NASA's 2023 independent study states there is no reason to conclude that existing UAP reports have an extraterrestrial source [f:uap-literature-base.nasa-2023-no-et-source](../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source).
 
+## Research context
+What published research with a DOI reports on these topics ([all topics](../context/README.md)):
+- [ECP percipient session and comparable research](../context/uap-ecp-percipient-protocol.md) · [RU](../context/uap-ecp-percipient-protocol.ru.md)
+- [Material analysis of an alleged UAP fragment](../context/uap-fragment-material-analysis.md) · [RU](../context/uap-fragment-material-analysis.ru.md)
+- [Taraz sighting (1998) and UAP archive tracks](../context/taraz-sighting-and-archives.md) · [RU](../context/taraz-sighting-and-archives.ru.md)
+
 ## Built on
 - [[uap-reverse-engineering]], [[uap-proof-of-concept-berlin-2026]], [[uap-media-to-study]], [[asrp-media-dubna-interview-2025]], [[asrp-media-banchenko-uap-interview-2025]], [[way-home-series]].
 

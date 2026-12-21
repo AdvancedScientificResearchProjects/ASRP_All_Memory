@@ -607,7 +607,7 @@ def readme(D: dict, lang: str) -> str:
         f"- **Curated links** ({n['strong']}): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Hypotheses** ({n['weak']}): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.\n"
         f"- **Story pages** ({n['pages']}): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. "
-        f"Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md).",
+        f"Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md), [research context](pages/context/README.md).",
         f"- **Нейроны** ({n['neurons']}): то, о чём знает память, — компания, проекты, работы, люди в публичных ролях, "
         f"идеи, события; по строке в [`brain/entities.yaml`](brain/entities.yaml); у {nf_with} из них есть публичные факты.\n"
         f"- **Факты** ({n['facts']}): проверяемые утверждения, у каждого один дом в [`brain/facts/`](brain/facts), со "
@@ -616,7 +616,7 @@ def readme(D: dict, lang: str) -> str:
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
-        f"Справочные страницы: [глоссарий (EN)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md)."), ""]
+        f"Справочные страницы: [глоссарий (EN)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
     # Directions
     out += [T("## Directions", "## Направления"), ""]
     for i in sorted(i for i, e in E.items() if e["kind"] == "direction"):

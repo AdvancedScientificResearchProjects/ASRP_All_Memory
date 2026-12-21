@@ -64,6 +64,10 @@ Rule: documented = a document exists that supports the claim as worded.
 - Any independent mention of the school or the journal: none found [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
 - Whether the 5 press items not found were ever live: no fact beyond the link check [f:asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found).
 
+## Research context
+What published research with a DOI reports on these topics ([all topics](../context/README.md)):
+- [Esoteric school materials: claims and published research](../context/esoteric-school-claims.md) · [RU](../context/esoteric-school-claims.ru.md)
+
 ## Built on
 - [[hyperbolic-field]], [[media-to-journal]], [[media-to-school-to-journal]], [[research-to-journal]], [[school-to-research-participants]], [[uap-media-to-study]], [[public-claims]].
 

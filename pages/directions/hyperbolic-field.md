@@ -74,6 +74,14 @@ Rule: documented = a document exists that supports the claim as worded.
 - Any outside group that tried to replicate: no record; replication is not possible while the emitter is closed [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication).
 - Peer review of article 003: none documented; the journal is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
 
+## Research context
+What published research with a DOI reports on these topics ([all topics](../context/README.md)):
+- [Hyperbolic field experiments and published field-effect research](../context/hyperbolic-field-bioeffects.md) · [RU](../context/hyperbolic-field-bioeffects.ru.md)
+- [Blinded vision-model scoring of images in ASRP experiments](../context/llm-blind-image-scoring.md) · [RU](../context/llm-blind-image-scoring.ru.md)
+- [DAAT Crystal, crystal-tissue coupling hypothesis and published crystal research](../context/crystals-daat.md) · [RU](../context/crystals-daat.ru.md)
+- [Brain as H-field antenna hypothesis and published research on brain magnetoreception and pineal calcification](../context/brain-h-field-antenna.md) · [RU](../context/brain-h-field-antenna.ru.md)
+- [QTDSA oscillator-array concept and published time-and-frequency research](../context/time-deviation-qtdsa.md) · [RU](../context/time-deviation-qtdsa.ru.md)
+
 ## Built on
 - [[hyperbolic-blood-plasma]], [[hyperbolic-saccharomyces]], [[hyperbolic-agricultural]], [[hyperbolic-daat-crystal]], [[hypercomplex-hyperbolic-math]].
 

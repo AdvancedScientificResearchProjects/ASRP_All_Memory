@@ -161,6 +161,17 @@ Rule: documented = a document exists that supports the claim as worded.
 | 158 dreams (86 + 34 + 16 = 136) | dreams analysed in the forecasting paper | same paper [f:gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) | 22 not classified |
 | 7 people vs 8 participants | press figure vs paper figure for the synchronisation group | [f:public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024) [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) | the two figures are not reconciled in public facts |
 
+## Research context
+What published research with a DOI reports on these topics ([all topics](../context/README.md)):
+- [Lucid dream induction](../context/lucid-dream-induction.md) · [RU](../context/lucid-dream-induction.ru.md)
+- [Dream synchronisation](../context/dream-synchronisation.md) · [RU](../context/dream-synchronisation.ru.md)
+- [Dream-based forecasting and precognition research](../context/dream-forecasting-precognition.md) · [RU](../context/dream-forecasting-precognition.ru.md)
+- [Global Mental System and Mental Object concepts](../context/global-mind-mental-object.md) · [RU](../context/global-mind-mental-object.ru.md)
+- [Reincarnation: case literature and memory research](../context/reincarnation-cases.md) · [RU](../context/reincarnation-cases.ru.md)
+- [Brain-computer and brain-to-brain interfaces: published context](../context/bci-neurointerface-drift.md) · [RU](../context/bci-neurointerface-drift.ru.md)
+- [Biosignals and reactions to art: published context](../context/axionetic-art-biosensing.md) · [RU](../context/axionetic-art-biosensing.ru.md)
+- [Binaural beats, EEG and stress: published context](../context/grivtsova-stress-method.md) · [RU](../context/grivtsova-stress-method.ru.md)
+
 ## Built on
 - [[banchenko-dream-research]] (method and the only dataset), [[hyperbolic-field-theory]] (hypothesis, weak); [[kapusta-money]] (a points balance earned by posting dreams; hypothesis lineage to [[arcanum12th-bot]]).
 - School teaching since 2020: [[era-2020-school]], [[art-of-dreaming-first-gates-2020]].
