@@ -790,6 +790,7 @@ facts:
     code: tools/reproductions/yeast/reproduce.py
     result: mix.tsv:4
     metric: ABC/19
+    comparison_metric: ABC/0
 - id: hyperbolic-saccharomyces.reanalysis-count
   claim: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
     assignments give +82.81%. This is not a rate measurement.
