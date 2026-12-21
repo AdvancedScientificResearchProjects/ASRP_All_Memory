@@ -11,27 +11,31 @@
 
 Номера, стадии и даты ниже — только из фактов с источником в Patents Hub (`sources/legal/patents-hub`).
 
-- **Права компании не задокументированы; заявители — физические лица.** <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- **Патентов не выдано.** <sub>kazpatent.no-grant-documented</sub>
+## Главное (из фактов, с датой и статусом)
+
+- **Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (на 2026-06-06, Patents Hub; заявлено)** <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- **Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (на 2026-07-14, Patents Hub)** <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+
+## Все факты
 
 <details><summary><b>Inspira-X — двухканальный пневмограф + ЭКГ</b> (1)</summary>
 
-- У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены. (с оговоркой) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+- У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены. (на 2025-12-17, Patents Hub) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (с оговоркой) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>kazpatent.hub-7-applications-6-families</sub>
-- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>kazpatent.no-grant-documented</sub>
-- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (на 2026-06-06, Patents Hub; заявлено) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (на 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (на 2026-07-14, Patents Hub) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (на 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>US-копирайты</b> (1)</summary>
 
-- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (с оговоркой) <sub>us-copyrights.hub-three-related</sub>
+- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (на 2026-12-21, Patents Hub) <sub>[us-copyrights.hub-three-related](../../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 
 </details>
 

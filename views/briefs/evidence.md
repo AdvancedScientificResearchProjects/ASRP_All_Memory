@@ -9,22 +9,20 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (a dataset or recording is described) -> replicated (independently repeated). Rungs are derived by rule from fact status and wording; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict.
+Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and only when the wording has no negation. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
 
-| direction | claimed (stated) | documented (proven) | measured | replicated | open | refuted |
+| direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
 | business-ip | 17 | 1 | 0 | 0 | 0 | 0 |
 | commerce | 3 | 4 | 0 | 0 | 0 | 0 |
-| company | 77 | 99 | 10 | 0 | 5 | 0 |
 | consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
-| education | 13 | 64 | 2 | 0 | 0 | 0 |
-| hyperbolic-field | 7 | 7 | 2 | 0 | 0 | 1 |
+| education | 13 | 66 | 0 | 0 | 0 | 0 |
+| hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 52 | 61 | 32 | 0 | 5 | 1 |
+| rnd | 52 | 88 | 5 | 0 | 5 | 1 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
 | science | 14 | 17 | 4 | 0 | 0 | 0 |
-| uap | 0 | 1 | 3 | 0 | 0 | 3 |
 
 ## business-ip
 
@@ -37,7 +35,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (1)
+### documented (1)
 
 1 facts; see the neuron pages and the role briefs for the lines.
 
@@ -50,12 +48,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## commerce
@@ -69,7 +67,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (4)
+### documented (4)
 
 4 facts; see the neuron pages and the role briefs for the lines.
 
@@ -82,120 +80,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
-
-
-## company
-
-
-### replicated (0)
-
-No fact documents independent replication.
-
-
-### measured (10)
-
-<details><summary><b>ASRP research hub (studies + reports)</b> (1)</summary>
-
-- The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>research-hub.registry-10-dois</sub>
-
-</details>
-
-<details><summary><b>Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology</b> (1)</summary>
-
-- The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023. (caveat) <sub>pub-forecasting-banchenko-technology.cites-own-media-and-school</sub>
-
-</details>
-
-<details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
-
-- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>ref-french-2001-crystal-power.finding</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
-
-- Results so far are preliminary, self-published, and not independently replicated. <sub>hyperbolic-field.no-independent-replication</sub>
-
-</details>
-
-<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (2)</summary>
-
-- The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments. (caveat) <sub>pub-inspira-x-validation.no-device-signal-in-article</sub>
-- The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after. (caveat) <sub>pub-inspira-x-validation.training-protocol</sub>
-
-</details>
-
-<details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (3)</summary>
-
-- The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended. (caveat) <sub>pub-lucid-dreaming-induction.lucid-dream-counts-table2</sub>
-- Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective. (caveat) <sub>pub-lucid-dreaming-induction.no-eeg-self-report</sub>
-- The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks. (caveat) <sub>pub-lucid-dreaming-induction.routine-components</sub>
-
-</details>
-
-<details><summary><b>Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996</b> (1)</summary>
-
-- External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability. (caveat) <sub>ref-task-force-1996-hrv.record</sub>
-
-</details>
-
-
-### documented (proven) (99)
-
-99 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (77)
-
-77 facts; see the neuron pages and the role briefs for the lines.
-
-
-### open (5)
-
-<details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
-
-- This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>ref-escola-gascon-2025-crystal-placebo.status</sub>
-
-</details>
-
-<details><summary><b>How I found my way home (article series)</b> (1)</summary>
-
-- The text does not say what 'home' refers to in the title. (caveat) <sub>way-home-series.title-meaning-open</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
-
-- The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>hyperbolic-field.plasma-yeast-dependency</sub>
-
-</details>
-
-<details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
-
-- Publication year 2022 or 2023 is unresolved. (caveat) <sub>pub-lucid-dreaming-induction.date-2023-vs-2022</sub>
-- The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>pub-lucid-dreaming-induction.published-2023</sub>
-
-</details>
-
-
-### refuted (0)
-
-
-### Public raw data
-
-What facts say about datasets and raw data (a fact that says data exist does not say they are public):
-
-<details><summary><b>ASRP research hub (studies + reports)</b> (1)</summary>
-
-- The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>research-hub.registry-10-dois</sub>
-
-</details>
+public raw data: not documented
 
 
 ## consciousness
@@ -209,7 +99,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (2)
+### documented (2)
 
 2 facts; see the neuron pages and the role briefs for the lines.
 
@@ -222,12 +112,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## consciousness-dreams
@@ -241,7 +131,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (16)
+### documented (16)
 
 16 facts; see the neuron pages and the role briefs for the lines.
 
@@ -254,12 +144,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## education
@@ -270,24 +160,12 @@ not documented
 No fact documents independent replication.
 
 
-### measured (2)
-
-<details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (1)</summary>
-
-- A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>artifacts.daat-ver-2-origin-story</sub>
-
-</details>
-
-<details><summary><b>Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)</b> (1)</summary>
-
-- The school taught that a dream diary is not only a record: rereading it brings back the state of the dream. (caveat) <sub>school-essays-magic-worldview-2020-2023.secret-spell-dream-diary</sub>
-
-</details>
+### measured (0)
 
 
-### documented (proven) (64)
+### documented (66)
 
-64 facts; see the neuron pages and the role briefs for the lines.
+66 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (13)
@@ -298,12 +176,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## hyperbolic-field
@@ -314,24 +192,12 @@ not documented
 No fact documents independent replication.
 
 
-### measured (2)
-
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (1)</summary>
-
-- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>crystals-chakras-article-2025.pmc8981232-identified</sub>
-
-</details>
-
-<details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (1)</summary>
-
-- Only the plant study's blind image test includes a flip control for position bias. <sub>study-toolchain.blind-photo-protocol</sub>
-
-</details>
+### measured (0)
 
 
-### documented (proven) (7)
+### documented (8)
 
-7 facts; see the neuron pages and the role briefs for the lines.
+8 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (7)
@@ -342,18 +208,18 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (1)
+### Refuted claims - correction shown (1)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (1)</summary>
+<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
-- The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>crystals-chakras-article-2025.lai-2012-checked-against-primary</sub>
+- The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## media
@@ -367,7 +233,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (11)
+### documented (11)
 
 11 facts; see the neuron pages and the role briefs for the lines.
 
@@ -380,12 +246,12 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## rnd
@@ -396,89 +262,22 @@ not documented
 No fact documents independent replication.
 
 
-### measured (32)
+### measured (5)
 
-<details><summary><b>ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (5)</summary>
 
-- ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025. (caveat) <sub>asrp-media-blockjam-interviews-2025.what</sub>
-
-</details>
-
-<details><summary><b>ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09)</b> (1)</summary>
-
-- In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements. (caveat) <sub>asrp-media-dubna-interview-2025.what</sub>
-
-</details>
-
-<details><summary><b>Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants</b> (4)</summary>
-
-- The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed. (caveat) <sub>pub-chrono-regulatory.nine-limitations</sub>
-- In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which. (caveat) <sub>pub-chrono-regulatory.plasma-method-as-stated</sub>
-- When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts. (caveat) <sub>pub-chrono-regulatory.priming-finding</sub>
-- The authors themselves call the result 'a signal, not proof'. (caveat) <sub>pub-chrono-regulatory.self-verdict-not-proof</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
-
-- The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>hyperbolic-fish-caviar.hub-readme-declared</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic Field Agricultural Study</b> (7)</summary>
-
-- Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded. (caveat) <sub>hyperbolic-agricultural.exp29-design</sub>
-- A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>hyperbolic-agricultural.incoming-batch-2026-07-08</sub>
-- Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says this may be a difference between samples, not a treatment effect. (caveat) <sub>hyperbolic-agricultural.microscopy-07-03-details</sub>
-- A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated. (caveat) <sub>hyperbolic-agricultural.pattern-embedding-2026-07-03</sub>
-- Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy. (caveat) <sub>hyperbolic-agricultural.photo-set-labelled-pair</sub>
-- The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>hyperbolic-agricultural.photo-window-2026</sub>
-- One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference. (caveat) <sub>hyperbolic-agricultural.radish-frame-design</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (6)</summary>
-
-- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>hyperbolic-blood-plasma.c19-data</sub>
-- The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>hyperbolic-blood-plasma.data-collection-2026-01-24</sub>
-- The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>hyperbolic-blood-plasma.file-inventory-2026-11-19</sub>
-- A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable. <sub>hyperbolic-blood-plasma.llm-report-2026-02-26</sub>
-- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>hyperbolic-blood-plasma.s-blp-1</sub>
-- The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. <sub>hyperbolic-blood-plasma.s-blp-4</sub>
-
-</details>
-
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (8)</summary>
-
-- In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128. (caveat) <sub>hyperbolic-saccharomyces.counts-per-cycle</sub>
-- Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>hyperbolic-saccharomyces.field-counts-by-measure</sub>
-- The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. (caveat) <sub>hyperbolic-saccharomyces.group2-correction</sub>
-- A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>hyperbolic-saccharomyces.llm-median-crosscheck</sub>
-- The protocol describes the emitter as six nodes drawing 60 W on average; the per-minute sensor logs it mentions are not in the repository. (caveat) <sub>hyperbolic-saccharomyces.protocol-emitter-observable</sub>
-- Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood. (caveat) <sub>hyperbolic-saccharomyces.protocol-exposure-conditions</sub>
-- Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point. (caveat) <sub>hyperbolic-saccharomyces.protocol-schedule-vs-data</sub>
-- The yeast image set has 990 files of which only 198 are dated. <sub>hyperbolic-saccharomyces.s-sac-7</sub>
-
-</details>
-
-<details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (2)</summary>
-
-- QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. (caveat) <sub>qtdsa.design-components</sub>
-- The QTDSA design describes a detector of oscillator instability, not a clock. (caveat) <sub>qtdsa.self-stated-limits</sub>
-
-</details>
-
-<details><summary><b>UAP Reverse Engineering Study</b> (2)</summary>
-
-- ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement. (caveat) <sub>uap-reverse-engineering.own-experiment-inventory</sub>
-- The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>uap-reverse-engineering.s-uap-3</sub>
+- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
+- The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
+- The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
+- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-1](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
+- The clot detector was rejected (false positives >95 %); one photo of 101 shows lysis. <sub>[hyperbolic-blood-plasma.s-blp-4](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
 
 </details>
 
 
-### documented (proven) (61)
+### documented (88)
 
-61 facts; see the neuron pages and the role briefs for the lines.
+88 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (52)
@@ -490,59 +289,61 @@ No fact documents independent replication.
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (1)</summary>
 
-- Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>hyperbolic-agricultural.s-agr-7</sub>
+- Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>hyperbolic-blood-plasma.s-blp-8</sub>
+- Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (1)</summary>
 
-- QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>qtdsa.s-qtd-4</sub>
+- QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
-- Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>three-dimensional-time.kletetschka-reception</sub>
+- Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
-- Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>uap-reverse-engineering.s-uap-7</sub>
+- Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
 
-### refuted (1)
+### Refuted claims - correction shown (1)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>bob-lazar.stable-115-claim</sub>
+- The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
 
-### Public raw data
+### Raw data: what the facts say
 
-What facts say about datasets and raw data (a fact that says data exist does not say they are public):
+public raw data: not documented
+
+Facts that mention datasets or raw data (a fact that says data exist does not say they are public):
 
 <details><summary><b>Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants</b> (1)</summary>
 
-- In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which. (caveat) <sub>pub-chrono-regulatory.plasma-method-as-stated</sub>
+- In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which. (caveat) <sub>[pub-chrono-regulatory.plasma-method-as-stated](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.plasma-method-as-stated)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (3)</summary>
 
-- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>hyperbolic-blood-plasma.c19-data</sub>
-- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>hyperbolic-blood-plasma.s-blp-1</sub>
-- No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application. (caveat) <sub>hyperbolic-blood-plasma.s-blp-7</sub>
+- The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
+- The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-1](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
+- No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-7](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
 
 </details>
 
@@ -558,7 +359,7 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (proven) (10)
+### documented (10)
 
 10 facts; see the neuron pages and the role briefs for the lines.
 
@@ -572,23 +373,23 @@ No fact documents independent replication.
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
-- ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>astanahub-asrp-blog-posts.what</sub>
+- ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
 
-- NOT FOUND: the size of the database is never stated. (caveat) <sub>public-claims.dream-matching-database-2023</sub>
+- NOT FOUND: the size of the database is never stated. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-not documented
+public raw data: not documented
 
 
 ## science
@@ -601,22 +402,22 @@ No fact documents independent replication.
 
 ### measured (4)
 
-<details><summary><b>ASRP.science</b> (1)</summary>
+<details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
-- ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>asrp-science.crossref-records-typed-dataset</sub>
+- The Banchenko Algorithm was published in March 2023. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 
 <details><summary><b>Banchenko Dream Research Study</b> (3)</summary>
 
-- A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>banchenko-dream-research.dream-sync-experiment-2023</sub>
-- Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. <sub>banchenko-dream-research.s-drm-1</sub>
-- The 2023 pilot linked participants in six countries across time zones. (caveat) <sub>banchenko-dream-research.sync-map-figure</sub>
+- A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
+- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 
 </details>
 
 
-### documented (proven) (17)
+### documented (17)
 
 17 facts; see the neuron pages and the role briefs for the lines.
 
@@ -629,63 +430,256 @@ No fact documents independent replication.
 ### open (0)
 
 
-### refuted (0)
+### Refuted claims - correction shown (0)
 
 
-### Public raw data
+### Raw data: what the facts say
 
-What facts say about datasets and raw data (a fact that says data exist does not say they are public):
+public raw data: not documented
+
+Facts that mention datasets or raw data (a fact that says data exist does not say they are public):
 
 <details><summary><b>ASRP.science</b> (2)</summary>
 
-- ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>asrp-science.crossref-records-typed-dataset</sub>
-- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>asrp-science.s-jrn-3</sub>
+- ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
 </details>
 
 
-## uap
+## Outside literature (not ASRP work) (75)
 
+Studies by others that the memory records; not rated on the ladder.
 
-### replicated (0)
+<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
-No fact documents independent replication.
+- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
 
+</details>
 
-### measured (3)
+<details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
-<details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (3)</summary>
+- Always give the Aspy figure together with the alarm condition. (caveat) <sub>[ref-aspy-2020-ildis.asrp-use](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
+- In a study of 355 volunteers, people practising MILD after an alarm set five hours into the night reported a lucid dream on about one night in six during the practice week (Aspy, 2020); it relied on self-report and had no control group. (caveat) <sub>[ref-aspy-2020-ildis.finding](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
+- External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746. (caveat) <sub>[ref-aspy-2020-ildis.record](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.record)</sub>
 
-- Every known isotope of element 115 decays in under about one second; no stable isotope has been observed. (caveat) <sub>uap-literature-base.moscovium-half-lives</sub>
-- NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). (caveat) <sub>uap-literature-base.nasa-2023-no-et-source</sub>
-- The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. (caveat) <sub>uap-literature-base.ubatuba-precedent</sub>
+</details>
+
+<details><summary><b>Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024</b> (3)</summary>
+
+- A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals. (caveat) <sub>[ref-babcock-2024-superradiance.finding](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.finding)</sub>
+- Babcock et al. 2024 is about collective optics in tryptophan networks, not about consciousness. (caveat) <sub>[ref-babcock-2024-superradiance.reading](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.reading)</sub>
+- External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035. (caveat) <sub>[ref-babcock-2024-superradiance.record](../../docs/facts/ref-babcock-2024-superradiance.md#ref-babcock-2024-superradiance.record)</sub>
+
+</details>
+
+<details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
+
+- Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.record](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
+
+</details>
+
+<details><summary><b>Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013</b> (2)</summary>
+
+- Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a larger blinded test. (caveat) <sub>[ref-button-2013-power-failure.reading](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
+- External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365. (caveat) <sub>[ref-button-2013-power-failure.record](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.record)</sub>
+
+</details>
+
+<details><summary><b>Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022</b> (2)</summary>
+
+- An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model "highly implausible" (Derakhshani et al., 2022); other versions remain untested. (caveat) <sub>[ref-derakhshani-2022-orch-or-bounds.finding](../../docs/facts/ref-derakhshani-2022-orch-or-bounds.md#ref-derakhshani-2022-orch-or-bounds.finding)</sub>
+- External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8. (caveat) <sub>[ref-derakhshani-2022-orch-or-bounds.record](../../docs/facts/ref-derakhshani-2022-orch-or-bounds.md#ref-derakhshani-2022-orch-or-bounds.record)</sub>
+
+</details>
+
+<details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
+
+- In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
+- Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
+
+</details>
+
+<details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (4)</summary>
+
+- In a 14-day randomised study of 138 adults, people who believed in crystals felt less anxious whether they held rose quartz or a look-alike placebo; non-believers did not improve (Escolà-Gascón et al., 2025). (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.finding](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.finding)</sub>
+- A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake stones alike. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.not-described-blinded](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.not-described-blinded)</sub>
+- External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.record](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.record)</sub>
+- This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+
+</details>
+
+<details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (2)</summary>
+
+- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper. (caveat) <sub>[ref-french-2001-crystal-power.record](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.record)</sub>
+
+</details>
+
+<details><summary><b>Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015</b> (2)</summary>
+
+- A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy. (caveat) <sub>[ref-garfinkel-2015-interoception.reading](../../docs/facts/ref-garfinkel-2015-interoception.md#ref-garfinkel-2015-interoception.reading)</sub>
+- External reference: Garfinkel et al. 2015, Biol. Psychol. 104:65. (caveat) <sub>[ref-garfinkel-2015-interoception.record](../../docs/facts/ref-garfinkel-2015-interoception.md#ref-garfinkel-2015-interoception.record)</sub>
+
+</details>
+
+<details><summary><b>Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…</b> (2)</summary>
+
+- Orch OR is a published but contested theory of consciousness; several physics papers argue against it. (caveat) <sub>[ref-hameroff-penrose-2014-orch-or.criticism](../../docs/facts/ref-hameroff-penrose-2014-orch-or.md#ref-hameroff-penrose-2014-orch-or.criticism)</sub>
+- External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002. <sub>[ref-hameroff-penrose-2014-orch-or.doi](../../docs/facts/ref-hameroff-penrose-2014-orch-or.md#ref-hameroff-penrose-2014-orch-or.doi)</sub>
+
+</details>
+
+<details><summary><b>Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010</b> (2)</summary>
+
+- The Jain and Mills review is about practitioner therapies, not crystals or devices. (caveat) <sub>[ref-jain-mills-2010-biofield.reading](../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.reading)</sub>
+- External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1. (caveat) <sub>[ref-jain-mills-2010-biofield.record](../../docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.record)</sub>
+
+</details>
+
+<details><summary><b>Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004</b> (2)</summary>
+
+- That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question. (caveat) <sub>[ref-jorgensen-tyers-2004-growth-division.asrp-use](../../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use)</sub>
+- External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014. (caveat) <sub>[ref-jorgensen-tyers-2004-growth-division.record](../../docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.record)</sub>
+
+</details>
+
+<details><summary><b>Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010</b> (3)</summary>
+
+- In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010). (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
+- Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.reading](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.reading)</sub>
+- External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.record](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.record)</sub>
+
+</details>
+
+<details><summary><b>Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021</b> (3)</summary>
+
+- It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.asrp-use](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.asrp-use)</sub>
+- Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants). (caveat) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
+- External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.record](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.record)</sub>
+
+</details>
+
+<details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
+
+- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+
+</details>
+
+<details><summary><b>LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981</b> (2)</summary>
+
+- For "verified in the laboratory", cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-1981-volitional-communication.asrp-use](../../docs/facts/ref-laberge-1981-volitional-communication.md#ref-laberge-1981-volitional-communication.asrp-use)</sub>
+- External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727. (caveat) <sub>[ref-laberge-1981-volitional-communication.record](../../docs/facts/ref-laberge-1981-volitional-communication.md#ref-laberge-1981-volitional-communication.record)</sub>
+
+</details>
+
+<details><summary><b>Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147</b> (1)</summary>
+
+- External reference: Lai et al. 2012, IEEE ICSAI conference paper. (caveat) <sub>[ref-lai-2012-crystal-eeg.record](../../docs/facts/ref-lai-2012-crystal-eeg.md#ref-lai-2012-crystal-eeg.record)</sub>
+
+</details>
+
+<details><summary><b>Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017</b> (2)</summary>
+
+- Equivalence tests (Lakens, 2017) let a null result be stated as a finding. (caveat) <sub>[ref-lakens-2017-equivalence-tests.reading](../../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.reading)</sub>
+- External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355. (caveat) <sub>[ref-lakens-2017-equivalence-tests.record](../../docs/facts/ref-lakens-2017-equivalence-tests.md#ref-lakens-2017-equivalence-tests.record)</sub>
+
+</details>
+
+<details><summary><b>Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009</b> (1)</summary>
+
+- External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81. (caveat) <sub>[ref-montagnier-2009-dna-em.record](../../docs/facts/ref-montagnier-2009-dna-em.md#ref-montagnier-2009-dna-em.record)</sub>
+
+</details>
+
+<details><summary><b>Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125</b> (3)</summary>
+
+- The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
+- Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.reading](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.reading)</sub>
+- External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.record](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.record)</sub>
+
+</details>
+
+<details><summary><b>Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006</b> (2)</summary>
+
+- The Radin 2006 water-crystal pilot is not evidence for water or crystal claims. (caveat) <sub>[ref-radin-2006-water-crystals.reading](../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.reading)</sub>
+- External reference: Radin et al. 2006, Explore 2:408. (caveat) <sub>[ref-radin-2006-water-crystals.record](../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.record)</sub>
+
+</details>
+
+<details><summary><b>Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998</b> (3)</summary>
+
+- In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44 % of 280 trials, no better than chance (Rosa et al., JAMA 1998). (caveat) <sub>[ref-rosa-1998-therapeutic-touch.finding](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.finding)</sub>
+- Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance. (caveat) <sub>[ref-rosa-1998-therapeutic-touch.reading](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.reading)</sub>
+- External reference: Rosa et al. 1998, JAMA 279:1005. (caveat) <sub>[ref-rosa-1998-therapeutic-touch.record](../../docs/facts/ref-rosa-1998-therapeutic-touch.md#ref-rosa-1998-therapeutic-touch.record)</sub>
+
+</details>
+
+<details><summary><b>Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016</b> (3)</summary>
+
+- About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or more (Saunders et al., 2016, a meta-analysis of 50 years of surveys). (caveat) <sub>[ref-saunders-2016-incidence.finding](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
+- About half of those surveyed report at least one lucid dream (Saunders et al., 2016). (caveat) <sub>[ref-saunders-2016-incidence.reading](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.reading)</sub>
+- External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002. (caveat) <sub>[ref-saunders-2016-incidence.record](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.record)</sub>
+
+</details>
+
+<details><summary><b>Stumbrys, Erlacher, Schädlich & Schredl, "Induction of lucid dreams: A systematic review of evidence", Conscious. Cogn. 21(3):1456-1475, 2012</b> (3)</summary>
+
+- Say "a 2012 review" and keep "although some looked promising". (caveat) <sub>[ref-stumbrys-2012-induction-review.asrp-use](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.asrp-use)</sub>
+- A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012). (caveat) <sub>[ref-stumbrys-2012-induction-review.finding](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.finding)</sub>
+- External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003. (caveat) <sub>[ref-stumbrys-2012-induction-review.record](../../docs/facts/ref-stumbrys-2012-induction-review.md#ref-stumbrys-2012-induction-review.record)</sub>
+
+</details>
+
+<details><summary><b>Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996</b> (2)</summary>
+
+- The 1996 Task Force paper is an HRV measurement standard, not evidence for any effect. (caveat) <sub>[ref-task-force-1996-hrv.reading](../../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.reading)</sub>
+- External reference: Task Force 1996, Circulation 93:1043, the measurement standard for heart rate variability. (caveat) <sub>[ref-task-force-1996-hrv.record](../../docs/facts/ref-task-force-1996-hrv.md#ref-task-force-1996-hrv.record)</sub>
+
+</details>
+
+<details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (3)</summary>
+
+- A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002) replied. (caveat) <sub>[ref-tegmark-2000-decoherence.reading](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.reading)</sub>
+- External reference: Tegmark 2000, Phys. Rev. E 61:4194. (caveat) <sub>[ref-tegmark-2000-decoherence.record](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.record)</sub>
+
+</details>
+
+<details><summary><b>Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…</b> (2)</summary>
+
+- External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707. <sub>[ref-tononi-2008-iit.doi](../../docs/facts/ref-tononi-2008-iit.md#ref-tononi-2008-iit.doi)</sub>
+- Integrated information theory (Tononi, 2008) is a theory, and a disputed one. (caveat) <sub>[ref-tononi-2008-iit.record-2026-11-20](../../docs/facts/ref-tononi-2008-iit.md#ref-tononi-2008-iit.record-2026-11-20)</sub>
+
+</details>
+
+<details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (7)</summary>
+
+- No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
+- Every known isotope of element 115 decays in under about one second; no stable isotope has been observed. (caveat) <sub>[uap-literature-base.moscovium-half-lives](../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
+- NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). (caveat) <sub>[uap-literature-base.nasa-2023-no-et-source](../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source)</sub>
+- The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane. (caveat) <sub>[uap-literature-base.odni-report-counts](../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
+- The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. (caveat) <sub>[uap-literature-base.ubatuba-precedent](../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)</sub>
+
+</details>
+
+<details><summary><b>Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009</b> (1)</summary>
+
+- External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. <sub>[ref-voss-2009-lucid-dreaming.doi](../../docs/facts/ref-voss-2009-lucid-dreaming.md#ref-voss-2009-lucid-dreaming.doi)</sub>
+
+</details>
+
+<details><summary><b>Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015</b> (2)</summary>
+
+- Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it. (caveat) <sub>[ref-wager-atlas-2015-placebo.reading](../../docs/facts/ref-wager-atlas-2015-placebo.md#ref-wager-atlas-2015-placebo.reading)</sub>
+- External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403. (caveat) <sub>[ref-wager-atlas-2015-placebo.record](../../docs/facts/ref-wager-atlas-2015-placebo.md#ref-wager-atlas-2015-placebo.record)</sub>
 
 </details>
 
 
-### documented (proven) (1)
-
-1 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (0)
-
-
-### open (0)
-
-
-### refuted (3)
-
-<details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (3)</summary>
-
-- No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>uap-literature-base.half-life-range-sentence</sub>
-- IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>uap-literature-base.iupac-credit-sentence</sub>
-- The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>uap-literature-base.non-trivial-prediction-sentence</sub>
-
-</details>
-
-
-### Public raw data
-
-not documented
-
+Neurons without a direction: 124 facts, not rated.

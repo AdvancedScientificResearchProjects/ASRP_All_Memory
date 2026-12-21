@@ -9,6 +9,8 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
+**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.
+
 ## business-ip
 
 <details><summary><b>US copyright registrations</b> (3)</summary>

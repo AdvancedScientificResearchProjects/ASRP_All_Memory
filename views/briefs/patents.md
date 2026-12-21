@@ -11,27 +11,31 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).
 
-- **No company rights are documented; applicants are individuals.** <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- **No patents granted.** <sub>kazpatent.no-grant-documented</sub>
+## Headlines (from the backing facts, with date and status)
+
+- **The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (as of 2026-06-06, Patents Hub; stated)** <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- **No grant is documented for any of them; all are applications, not patents. (as of 2026-07-14, Patents Hub)** <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+
+## All facts
 
 <details><summary><b>Inspira-X</b> (1)</summary>
 
-- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>inspira-x.kz-2025-0914-1-filing-open</sub>
+- Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (as of 2025-12-17, Patents Hub) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
 
 <details><summary><b>Kazpatent</b> (4)</summary>
 
-- The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (caveat) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
-- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>kazpatent.hub-7-applications-6-families</sub>
-- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>kazpatent.no-grant-documented</sub>
-- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
+- The applications were filed by ASRP researchers as individuals; no transfer to the company is documented. (as of 2026-06-06, Patents Hub; stated) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
+- 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- No grant is documented for any of them; all are applications, not patents. (as of 2026-07-14, Patents Hub) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (as of 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
 
 <details><summary><b>US copyright registrations</b> (1)</summary>
 
-- 3 related US copyright registrations - records of works, not patents. (caveat) <sub>us-copyrights.hub-three-related</sub>
+- 3 related US copyright registrations - records of works, not patents. (as of 2026-12-21, Patents Hub) <sub>[us-copyrights.hub-three-related](../../docs/facts/us-copyrights.md#us-copyrights.hub-three-related)</sub>
 
 </details>
 

@@ -84,7 +84,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
          "works with a DOI: own imprint vs external journals, preprints; patent applications",
          "[Directions](pages/directions/README.md) · [Claims](views/claims.md)"),
         ("AI agent, in a browser", "[`llms.txt`](llms.txt)", "the map as one text file",
-         "[`memory.jsonld`](docs/data/memory.jsonld)"),
+         f"[`memory.jsonld`]({RAW}docs/data/memory.jsonld) · [`memory.json`]({RAW}docs/data/memory.json)"),
         ("AI agent, with a terminal", "[`START.md`](START.md)", "how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md)",
          "[`brain/facts/`](brain/facts/)"),
         ("Newcomer", "[Company](pages/company.md)", "the whole picture: idea cores, entities, people, eras",
@@ -107,7 +107,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
          "работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки",
          "[Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md)"),
         ("ИИ-агент в браузере", "[`llms.txt`](llms.txt)", "карта одним текстовым файлом",
-         "[`memory.jsonld`](docs/data/memory.jsonld)"),
+         f"[`memory.jsonld`]({RAW}docs/data/memory.jsonld) · [`memory.json`]({RAW}docs/data/memory.json)"),
         ("ИИ-агент с терминалом", "[`START.md`](START.md)", "как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)",
          "[`brain/facts/`](brain/facts/)"),
         ("Новичок", "[Справка для новичка](views/ru/briefs/newcomer.md)", "вводная справка по-русски",
@@ -1198,6 +1198,9 @@ def llms(D: dict, sizes: dict) -> str:
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
+           "", "## By audience"] + [
+        f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
+        for who, first, _what, _then in AUDIENCES["en"]] + [
            "", "## Optional",
            f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
            f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",

@@ -32,7 +32,7 @@
 |---|---|
 | **Журналист** | [Справка для прессы](views/ru/briefs/media.md): только факты, допущенные наружу, утверждённая формулировка, оговорки<br>→ [Корпус прессы (EN)](pages/projects/asrp-press.md) |
 | **Исследователь** | [Публикации](publications/README.ru.md): работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки<br>→ [Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md) |
-| **ИИ-агент в браузере** | [`llms.txt`](llms.txt): карта одним текстовым файлом<br>→ [`memory.jsonld`](docs/data/memory.jsonld) |
+| **ИИ-агент в браузере** | [`llms.txt`](llms.txt): карта одним текстовым файлом<br>→ [`memory.jsonld`](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld) · [`memory.json`](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json) |
 | **ИИ-агент с терминалом** | [`START.md`](START.md): как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)<br>→ [`brain/facts/`](brain/facts/) |
 | **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md): вводная справка по-русски<br>→ [Компания (EN)](pages/company.md) |
 | **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md): допущенные факты о продуктах и коммерции<br>→ [хаб экосистемы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |

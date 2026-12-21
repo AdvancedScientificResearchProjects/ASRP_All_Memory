@@ -32,7 +32,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 253 ne
 |---|---|
 | **Journalist** | [Media brief](views/briefs/media.md): only externally cleared facts, approved wording, caveats<br>→ [Press corpus](pages/projects/asrp-press.md) |
 | **Researcher** | [Publications](publications/README.md): works with a DOI: own imprint vs external journals, preprints; patent applications<br>→ [Directions](pages/directions/README.md) · [Claims](views/claims.md) |
-| **AI agent, in a browser** | [`llms.txt`](llms.txt): the map as one text file<br>→ [`memory.jsonld`](docs/data/memory.jsonld) |
+| **AI agent, in a browser** | [`llms.txt`](llms.txt): the map as one text file<br>→ [`memory.jsonld`](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld) · [`memory.json`](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json) |
 | **AI agent, with a terminal** | [`START.md`](START.md): how to answer in 3–4 reads; then the contract [`AGENTS.md`](AGENTS.md)<br>→ [`brain/facts/`](brain/facts/) |
 | **Newcomer** | [Company](pages/company.md): the whole picture: idea cores, entities, people, eras<br>→ [Newcomer brief](views/briefs/newcomer.md) |
 | **Partner** | [Partner brief](views/briefs/partner.md): cleared facts on products and commerce<br>→ [ASRP ecosystem hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Contact](#contact) |

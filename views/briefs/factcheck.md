@@ -9,25 +9,25 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-## refuted (5)
+## Refuted claims - correction shown (5)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (1)</summary>
+<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
-- The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>crystals-chakras-article-2025.lai-2012-checked-against-primary</sub>
+- Correct version: The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>bob-lazar.stable-115-claim</sub>
+- Correct version: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (3)</summary>
 
-- No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>uap-literature-base.half-life-range-sentence</sub>
-- IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>uap-literature-base.iupac-credit-sentence</sub>
-- The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>uap-literature-base.non-trivial-prediction-sentence</sub>
+- Correct version: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Correct version: IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
+- Correct version: The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
@@ -36,68 +36,142 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
-- ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>astanahub-asrp-blog-posts.what</sub>
+- Claim: Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Open: ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked. (caveat) <sub>[astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
 
 </details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
-- This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>ref-escola-gascon-2025-crystal-placebo.status</sub>
+- Claim: Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Open: This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
 
 </details>
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
 
-- NOT FOUND: the size of the database is never stated. (caveat) <sub>public-claims.dream-matching-database-2023</sub>
+- Claim: Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Open: NOT FOUND: the size of the database is never stated. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
 <details><summary><b>How I found my way home (article series)</b> (1)</summary>
 
-- The text does not say what 'home' refers to in the title. (caveat) <sub>way-home-series.title-meaning-open</sub>
+- Claim: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated. - Open: The text does not say what 'home' refers to in the title. (caveat) <sub>[way-home-series.title-meaning-open](../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>hyperbolic-field.plasma-yeast-dependency</sub>
+- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (1)</summary>
 
-- Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>hyperbolic-agricultural.s-agr-7</sub>
+- Claim: Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Open: Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>hyperbolic-blood-plasma.s-blp-8</sub>
+- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Open: Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (1)</summary>
 
-- QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>qtdsa.s-qtd-4</sub>
+- Claim: Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Open: QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
-- Publication year 2022 or 2023 is unresolved. (caveat) <sub>pub-lucid-dreaming-induction.date-2023-vs-2022</sub>
-- The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>pub-lucid-dreaming-induction.published-2023</sub>
+- Claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Open: Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24; Crossref per the study repo gives year 2022 (not reconciled). - Open: The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
-- Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>three-dimensional-time.kletetschka-reception</sub>
+- Claim: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Open: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
-- Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>uap-reverse-engineering.s-uap-7</sub>
+- Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+
+</details>
+
+
+## Contradictions (14)
+
+Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
+
+<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (1)</summary>
+
+- The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>[portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows)</sub>
+
+</details>
+
+<details><summary><b>Bob Lazar</b> (1)</summary>
+
+- The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
+
+- In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
+- The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+
+</details>
+
+<details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
+
+- In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper). (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
+
+- The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (2)</summary>
+
+- One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
+
+</details>
+
+<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (1)</summary>
+
+- Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+
+</details>
+
+<details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
+
+- Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs between sources (2022 vs 2023). (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+
+</details>
+
+<details><summary><b>Shared study toolchain (providers, figure kit, blind protocol, agent roster)</b> (1)</summary>
+
+- Only the plant study's blind image test includes a flip control for position bias. <sub>[study-toolchain.blind-photo-protocol](../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol)</sub>
+
+</details>
+
+<details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (1)</summary>
+
+- A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers. (caveat) <sub>[ref-tegmark-2000-decoherence.finding](../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+
+</details>
+
+<details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (1)</summary>
+
+- The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 

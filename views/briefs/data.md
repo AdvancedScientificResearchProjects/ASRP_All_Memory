@@ -21,6 +21,7 @@
 
 - [LICENSE](../../LICENSE) — CC BY 4.0: original text, tables, diagrams, metadata and documentation, unless stated otherwise.
 - [LICENSE-CODE](../../LICENSE-CODE) — MIT: source code in tools/ and the graph viewer.
+- [NOTICE](../../NOTICE) — not covered by that grant: git submodules under sources/ (own licences); cited works, titles, abstracts, DOIs and bibliographic data (rights stay with authors and publishers); the private/ submodule; names, logos and trademarks; third-party JavaScript libraries in graph/libs/.
 
 ## How to cite
 
