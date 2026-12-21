@@ -51,7 +51,7 @@
 	update = none
 [submodule "sources/courses-hub"]
 	path = sources/courses-hub
-	url = ../asrp.courses-hub.git
+	url = ../ASRP_Courses_Catalog_Sensitive.git
 	update = none
 [submodule "sources/legal/patents-hub"]
 	path = sources/legal/patents-hub
