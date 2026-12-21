@@ -28,8 +28,12 @@ References: [Wikidata EntitySchemas tutorial](https://www.wikidata.org/wiki/Wiki
 | Type (`schema_type`) | Which public entities |
 |---|---|
 | `application` | kind `patent-application` or `grant-application` |
-| `course` | `work` with the historic path `v1` in `maps/courses/` |
-| `study` | canonical kind `study`; properties of a study that sits inside a publication stay with the source fact |
+| `course` | the entities listed under "Course entities" below (kind `work`, no kind marker exists) |
+| `study` | kind `study`; properties of a study that sits inside a publication stay with the source fact |
+
+Course entities (checked by `tools/check_properties.py`; every one must exist in `brain/entities.yaml` with kind `work`): `ai-agents`, `artifacts`, `body-building`, `breathing-practices`, `communication-protocols`, `embedded-systems`, `extrasensory`, `finsler-geometry`, `lucid-dreams`, `microelectronics`, `robotics`, `rtos-embedded-os`, `security-ssh-debugging`, `tarot`.
+
+`entity` in `brain/properties.tsv` is the owner of the fact. When the fact belongs to another public entity (for example a register summary that names an application), `subject_entity` names the described application or study; the type is taken from the subject.
 
 Only these three types are published. Properties of other types (publication, legal entity) are not part of this layer.
 
@@ -82,12 +86,13 @@ They describe a date or edition found in the same claim and never stand alone.
 
 ## Reading `brain/properties.tsv`
 
-Columns: `fact_id entity schema_type property value unit scope as_of event_date date_precision source claim_status value_state role group char_start char_end visibility basis`.
+Columns: `fact_id entity subject_entity schema_type property value unit scope as_of event_date date_precision source claim_status value_state role group char_start char_end visibility basis`.
 
 - `fact_id` is a public fact (`external: ok|caveat`) of `entity`; `scope` says what the value refers to inside the claim.
 - `char_start`/`char_end` are the first and last positions (from 1) of the extracted span in the current `claim` of the fact.
 - `claim_status` is the status of the fact (`proven`, `stated`, `open`, `refuted`); `as_of` is the fact's date; `event_date`/`observation_date` are dates stated in the claim, with `date_precision` (`day`, `month`, `year`).
-- `value_state`: `present` (a literal zero counts as present), `explicit_missing` (the claim says the value is missing or unknown), `unspecified`.
+- `value_state`: `present` (a literal zero counts as present), `explicit_missing` (the claim says the value is missing or unknown, e.g. "no lessons listed (0)"; `value` is empty), `unspecified`.
+- `value` equals the text of the claim span `claim[char_start..char_end]`, except four normalised labels: `on sale` -> `offered for sale`, `Programme in development` -> `in development`, `one` -> `1`, `Four` -> `4`.
 - `source` is a public locator `sources/<path>:<line>` or `ext/<repo>/<path>:<line>`, as in facts.
 - `visibility=public_citable` and `basis=public_pointer` are the only allowed values: a row is backed by a public pointer, never by the claim text alone.
 

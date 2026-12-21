@@ -28,8 +28,12 @@ related: ["[[ADR-0017-properties-by-type]]", "[[schema]]"]
 | Тип (`schema_type`) | Какие публичные сущности |
 |---|---|
 | `application` (заявка) | вид `patent-application` или `grant-application` |
-| `course` (курс) | `work` с историческим путём `v1` в `maps/courses/` |
+| `course` (курс) | сущности из списка «Сущности-курсы» ниже (вид `work`, маркера вида нет) |
 | `study` (исследование) | канонический вид `study`; свойства исследования внутри публикации остаются при исходном факте |
+
+Сущности-курсы (проверяет `tools/check_properties.py`; каждая должна быть в `brain/entities.yaml` с видом `work`): `ai-agents`, `artifacts`, `body-building`, `breathing-practices`, `communication-protocols`, `embedded-systems`, `extrasensory`, `finsler-geometry`, `lucid-dreams`, `microelectronics`, `robotics`, `rtos-embedded-os`, `security-ssh-debugging`, `tarot`.
+
+`entity` в `brain/properties.tsv` — владелец факта. Если факт принадлежит другой публичной сущности (например, реестровая сводка называет заявку), `subject_entity` указывает описываемую заявку или исследование; тип берётся по ней.
 
 Публикуются только эти три типа. Свойства других типов (публикация, юрлицо) в этот слой не входят.
 
@@ -82,12 +86,13 @@ related: ["[[ADR-0017-properties-by-type]]", "[[schema]]"]
 
 ## Чтение `brain/properties.tsv`
 
-Колонки: `fact_id entity schema_type property value unit scope as_of event_date date_precision source claim_status value_state role group char_start char_end visibility basis`.
+Колонки: `fact_id entity subject_entity schema_type property value unit scope as_of event_date date_precision source claim_status value_state role group char_start char_end visibility basis`.
 
 - `fact_id` — публичный факт (`external: ok|caveat`) сущности `entity`; `scope` — к чему относится значение внутри claim.
 - `char_start`/`char_end` — первая и последняя позиции (с 1) извлечённого фрагмента в текущем `claim` факта.
-- `claim_status` — статус факта; `as_of` — дата факта; `event_date`/`observation_date` — даты из claim, точность — `date_precision` (`day`, `month`, `year`).
-- `value_state`: `present` (буквальный ноль — присутствует), `explicit_missing` (claim сообщает об отсутствии или неизвестности), `unspecified`.
+- `claim_status` — статус факта (`proven`, `stated`, `open`, `refuted`); `as_of` — дата факта; `event_date`/`observation_date` — даты из claim, точность — `date_precision` (`day`, `month`, `year`).
+- `value_state`: `present` (буквальный ноль — присутствует), `explicit_missing` (claim сообщает об отсутствии или неизвестности, например «no lessons listed (0)»; `value` пусто), `unspecified`.
+- `value` совпадает с текстом фрагмента `claim[char_start..char_end]`, кроме четырёх нормализованных меток: `on sale` -> `offered for sale`, `Programme in development` -> `in development`, `one` -> `1`, `Four` -> `4`.
 - `source` — публичный указатель `sources/<путь>:<строка>` или `ext/<репозиторий>/<путь>:<строка>`, как в фактах.
 - Допустимы только `visibility=public_citable` и `basis=public_pointer`: строка опирается на публичный указатель, не на один текст claim.
 
