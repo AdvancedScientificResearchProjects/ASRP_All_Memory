@@ -274,6 +274,8 @@ def schema():
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
             if name == "weak" and not l.get("why"):
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
+    import check_osf_pages
+    err.extend(check_osf_pages.check(ROOT))
     pages = 0
     for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
