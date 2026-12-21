@@ -19,31 +19,35 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
-  claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
+  claim: For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date.
+    Crossref lists 2022 for both issued and published-online. The records disagree on the year.
   status: open
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:589
+  - sources/research-hub/metadata.yaml:589-591
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:12-13
+  - https://api.crossref.org/works/10.15761/JBN.1000134
+  - https://oatext.com/pdf/JBN-8-134.pdf#page=1
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: Publication year 2022 or 2023 is unresolved.
-  say_ru: Год публикации (2022 или 2023) не сведён.
-  supersedes: null
-  origin: closed ASRP materials
-  verified_by: provenance-auditor
+  say_en: The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved.
+  say_ru: Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.
+  supersedes: pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19
+  origin: agent:2026-12-21
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.published-2023
   claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, date 2023-03 in the
-    hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12);
+    hub registry and published 2023-03-24 in the report metadata;
     the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022
     or 2023, is not reconciled.'
   status: open
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:589
-  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:12
+  - sources/research-hub/metadata.yaml:589-591
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:12-13
+  - https://api.crossref.org/works/10.15761/JBN.1000134
   as_of: '2023-03-24'
   checked: '2026-12-21'
   external: caveat
@@ -52,12 +56,11 @@ facts:
   say_ru: 'Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба,
     2022 по Crossref.'
   supersedes: pub-lucid-dreaming-induction.published-2023@2026-11-20
-  origin: closed ASRP materials
-  verified_by: provenance-auditor
+  origin: agent:2026-12-21
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say no longer states 2023 as fact; Crossref read on 2026-12-21.
-    Review fixes (PR #89): registry date corrected (2023-03 at metadata.yaml:579); the 2023-03-24 date is in the report metadata.
-    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
+    Review fixes (PR #89): registry date corrected (2023-03); the 2023-03-24 date is in the report metadata.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589. The date is on line 591 at pin 353b63e.'
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
   claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
   status: stated
