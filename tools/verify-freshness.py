@@ -5,7 +5,7 @@
 
 Реализует verifier-feasibility matrix (investigations/2026-07-14-research-backlog §10.2).
 Извлекает внешние ID из views/identifiers.md, проверяет машинно-верифицируемые против ЖИВЫХ
-реестров и репортит ALIVE / DEAD / UNVERIFIABLE-OFFLINE. Это ловит «тихую смерть» DOI
+реестров и репортит ALIVE / DEAD / ERROR / UNVERIFIABLE-OFFLINE. Это ловит «тихую смерть» DOI
 (как trbq5) и протухание, без ручной сверки.
 
 ПРИНЦИП (важно): скрипт READ-ONLY — НИЧЕГО не мутирует в каноне. `last_verified` обратно
@@ -21,7 +21,7 @@ Usage:
 Exit code: 0 если нет DEAD; 1 если найден хоть один DEAD (CI-совместимо).
 """
 from __future__ import annotations
-import argparse, re, subprocess
+import argparse, json, re, subprocess
 import sys
 from pathlib import Path
 
@@ -74,10 +74,12 @@ def fetch(url: str, accept: str = "application/json"):
             ["curl", "-sS", "-m", str(TIMEOUT), "-A", UA, "-H", f"Accept: {accept}",
              "-w", "%{http_code}", url],
             capture_output=True, timeout=TIMEOUT + 5)
-    except FileNotFoundError:
-        sys.exit("ERROR: требуется `curl` (не найден в PATH).")
+    except OSError:
+        return None, b"curl unavailable"
     except subprocess.TimeoutExpired:
         return None, b"timeout"
+    if p.returncode:
+        return None, p.stderr or b"incomplete transfer"
     out = p.stdout
     if len(out) < 3 or not out[-3:].isdigit():
         return None, (p.stderr or b"no-status")
@@ -99,21 +101,30 @@ def check(registry: str, val: str):
             return ("DEAD", f"doi.org 404{extra}")
         if 200 <= st < 400: return ("ALIVE", f"doi.org {st}")
         return ("ERROR", f"doi.org {st}")
-    if registry == "orcid":
-        st, _ = fetch(f"https://pub.orcid.org/v3.0/{val}/person")
-        if st is None: return ("ERROR", "orcid network/timeout")
-        return ("ALIVE", "orcid 200") if st == 200 else ("DEAD", f"orcid {st}")
-    if registry == "ror":
-        st, _ = fetch(f"https://api.ror.org/organizations/{val}")
-        if st is None: return ("ERROR", "ror network/timeout")
-        return ("ALIVE", "ror 200") if st == 200 else ("DEAD", f"ror {st}")
+    if registry in ("orcid", "ror"):
+        url = (f"https://pub.orcid.org/v3.0/{val}/person" if registry == "orcid"
+               else f"https://api.ror.org/organizations/{val}")
+        st, body = fetch(url)
+        if st is None:
+            return ("ERROR", f"{registry} network/timeout")
+        if st != 200:
+            return ("DEAD" if st == 404 else "ERROR", f"{registry} {st}")
+        try:
+            record = json.loads(body)
+        except ValueError:
+            record = None
+        field, expected = (("id", f"https://ror.org/{val}") if registry == "ror"
+                           else ("path", f"/{val}/person"))
+        if not isinstance(record, dict) or "error" in record or record.get(field) != expected:
+            return ("ERROR", f"{registry} 200 / no JSON record")
+        return ("ALIVE", f"{registry} 200")
     if registry == "copyright":
         url = f"https://api.publicrecords.copyright.gov/search_service_external/copyrights/pdf?copyright_number={val}"
         st, body = fetch(url, accept="application/pdf")
         if st is None: return ("ERROR", "copyright.gov network/timeout")
         if st == 200 and body[:4] == b"%PDF":
             return ("ALIVE", f"copyright.gov PDF {len(body)}B")
-        return ("DEAD", f"copyright.gov {st} / not-pdf")
+        return ("DEAD" if st == 404 else "ERROR", f"copyright.gov {st} / not-pdf")
     return ("ERROR", f"unknown registry {registry}")
 
 def main():
@@ -148,6 +159,7 @@ def main():
 
     print(f"# freshness-verify: {args.file}  ({len(auto)} auto-verifiable, {len(inter)} interactive-only)\n")
     dead = []
+    errors = 0
     if args.offline:
         print("## OFFLINE dry-run — классификация без сети\n")
         for registry, _tier, val in auto:
@@ -162,6 +174,8 @@ def main():
                 continue
             mark = {"ALIVE": "✅", "DEAD": "🔴", "ERROR": "⚠️"}.get(state, "?")
             print(f"  {mark} {state:5} [{registry:18}] {val}  — {note}  (line {line})")
+            if state == "ERROR":
+                errors += 1
             if state == "DEAD":
                 dead.append((registry, val, note, line))
 
@@ -169,11 +183,17 @@ def main():
     for registry, _tier, val in inter:
         print(f"  ⏭️  UNVERIFIABLE-OFFLINE [{registry}] {val}  (line {found[(registry,'interactive',val)]}) — нужна ручная/интерактивная сверка")
 
+    if errors:
+        # freshness.yml opens a dead-ID issue on *any* nonzero exit.
+        # Use a workflow warning for inconclusive checks and reserve exit 1 for new DEAD.
+        print(f"::warning::Неполная проверка. ERROR = {errors}. Повторите проверку этих ID.")
     if dead:
         print(f"\n🔴 {len(dead)} НОВЫХ DEAD — требуют внимания (не в KNOWN_DEAD):")
         for registry, val, note, line in dead:
             print(f"    - {val} ({registry}) line {line}: {note}")
         sys.exit(1)
+    if errors:
+        return
     print("\n✅ Новых мёртвых ID не найдено (KNOWN_DEAD игнорируются)." if not args.offline
           else "\n(offline — сеть не запрашивалась)")
 
