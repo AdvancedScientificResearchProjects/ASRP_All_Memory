@@ -4,7 +4,7 @@ facts:
 - id: inspira-x.k-2
   claim: The Research Hub lists one publication for Inspira-X, an ASRP Science article without independent review (DOI 10.66082/asrp-2026-001).
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:472-625
@@ -31,7 +31,7 @@ facts:
   claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that
     the device works; the hub judges the validation claim overstated.
   status: stated
-  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
+  provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478

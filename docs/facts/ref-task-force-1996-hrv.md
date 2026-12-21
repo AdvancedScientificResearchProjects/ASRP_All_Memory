@@ -11,7 +11,7 @@ The Task Force paper is a methods standard for heart-rate-variability measuremen
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Task Force of the European Society of Cardiology the North A Electrophysiology
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1161/01.CIR.93.5.1043

@@ -11,7 +11,7 @@ The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuS
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-21
-- **Author:** unknown
+- **Author:** C. A. Beevers; H. Lipson
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1098/rspa.1934.0173

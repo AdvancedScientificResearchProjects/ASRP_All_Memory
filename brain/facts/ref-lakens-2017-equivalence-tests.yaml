@@ -20,7 +20,7 @@ facts:
   claim: The paper introduces two one-sided tests (TOST) for equivalence, which let a study state 'no meaningful difference'
     as a tested finding rather than as a failure to find an effect.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Daniël Lakens", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1177/1948550617697177
   as_of: '2026-12-20'
   checked: '2026-12-20'

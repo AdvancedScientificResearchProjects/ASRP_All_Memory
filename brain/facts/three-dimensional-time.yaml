@@ -18,7 +18,7 @@ facts:
   claim: '3DT - Three-Dimensional Time: T+/T0/T- formalism, temporal backbone of the platform. An EXTERNAL publication (Kletetschka,
     World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Gunther Kletetschka", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1142/S2424942425500045
   as_of: '2026-11-19'
   checked: '2026-12-20'

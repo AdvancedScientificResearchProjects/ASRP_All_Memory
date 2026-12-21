@@ -11,7 +11,7 @@ The review shows that expectancy alters autonomic and brain measures, so studies
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Tor D. Wager; Lauren Y. Atlas
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1038/nrn3976

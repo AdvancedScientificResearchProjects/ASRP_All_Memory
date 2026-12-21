@@ -41,7 +41,7 @@ facts:
   claim: The article reports exploratory accelerator experiments motivated by the hyperbolic-geometry idea in a small university
     journal; it is not experimental confirmation of a hyperbolic field, and no replication is recorded.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "D. G Pavlov; S. S Kokarev; Yu. V Gorlova; A. V Lapshin; M. S Panchelyuga; V. A Panchelyuga", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.22363/2224-7580-2020-4-115-125
   as_of: '2026-12-20'
   checked: '2026-12-20'

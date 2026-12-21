@@ -24,7 +24,7 @@ The published article 003 reports no ethical approval and no informed consent of
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
@@ -79,7 +79,7 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
 - **Status:** stated · **as of** 2026-07-19 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
@@ -160,7 +160,7 @@ Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-0
 
 - **Status:** stated · **as of** 2026-07-19 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003

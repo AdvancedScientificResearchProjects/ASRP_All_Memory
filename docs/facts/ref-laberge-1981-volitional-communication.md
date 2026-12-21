@@ -11,7 +11,7 @@ The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading 
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-21
-- **Author:** unknown
+- **Author:** Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.2466/pms.1981.52.3.727

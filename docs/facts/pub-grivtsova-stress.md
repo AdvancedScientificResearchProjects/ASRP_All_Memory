@@ -24,7 +24,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 - **Status:** stated · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Denis Yurievich Banchenko
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
@@ -67,7 +67,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 
 - **Status:** stated · **as of** 2024 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Denis Yurievich Banchenko
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
