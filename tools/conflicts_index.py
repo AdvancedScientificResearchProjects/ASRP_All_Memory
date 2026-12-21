@@ -12,7 +12,7 @@ on the cited lines (the fact entries of brain/facts files; `[f:id]`, `[[f:id]]`,
 and the `external` value each had at the pin (`nonpublic:<class>` if its file was not public). tools/check.py reads only the committed index (no git).
 Only the registry's `source_sha` / `legacy_sha` and commits that are ancestors of HEAD are accepted. Output is deterministic.
 """
-import re, subprocess, sys, unicodedata
+import html, re, subprocess, sys, unicodedata
 from urllib.parse import unquote
 from pathlib import Path
 import yaml
@@ -23,7 +23,7 @@ ORG = "AdvancedScientificResearchProjects"
 # anything that looks like a link to GitHub (any scheme, host spelling, query or anchor)
 # start of anything link-like: a scheme, a GitHub-family host (github.com/.dev, raw.githubusercontent.com, jsdelivr) or a path through ASRP_All_Memory;
 # the token then runs to white space or `<` as in GFM autolinks (so text after `'`, `,`, `;` or `]` stays part of the token)
-URL_ANY = re.compile(r"(?i)(?:\b[a-z][a-z0-9+.\-]*://|\b(?:www\.)?(?:raw\.)?github(?:usercontent)?\.(?:com|dev)\b|\bcdn\.jsdelivr\.net\b|\bASRP_All_Memory[@/])[^\s<]*")
+URL_ANY = re.compile(r"(?i)(?:\b[a-z][a-z0-9+.\-]*://|\b(?:www\.)?(?:raw\.)?github(?:usercontent)?\.(?:com|dev)\b|\bcdn\.jsdelivr\.net\b|\bASRP_All_Memory[@/\\])[^\s<]*")
 HOST_OF = re.compile(r"(?i)\b[a-z][a-z0-9+.\-]*://([^/?#\s<]*)")
 DOTS = {0x3002: ".", 0xFF61: ".", 0xFF0E: "."}
 CANON = re.compile(rf"^https://github\.com/{ORG}/([^/?#\s]+)/(blob|tree)/([0-9a-f]{{40}})/([^?#\s]+?)/?(?:#(L\d+(?:-L\d+)?))?$")
@@ -50,7 +50,7 @@ def _clean(t):
 
 def _views(s):
     n = unicodedata.normalize("NFKC", s)
-    return [n, unquote(n), unquote(unquote(n))]
+    return [n, unquote(n), unquote(unquote(n)), html.unescape(n)]
 
 
 def _trim(u):
@@ -74,12 +74,12 @@ def urls(s):
 
 
 def odd_hosts(s):
-    """Hosts that are plain-looking GitHub-family hosts only after cleaning (non-ASCII, `%`, invisible characters in the host)."""
+    """Every link host that holds a non-ASCII character or `%` (invisible characters included)."""
     bad = []
     for t in _views(s):
         for m in HOST_OF.finditer(t):
             h = m.group(1)
-            if (not h.isascii() or "%" in h) and re.search(r"(?i)github|jsdelivr", _clean(h)):
+            if not h.isascii() or "%" in h:  # any non-ASCII or % in a host: a WHATWG parser may turn it into another host
                 bad.append(h)
     return bad
 
@@ -87,7 +87,7 @@ def odd_hosts(s):
 def canonical(u):
     """(repo, kind, sha, path, anchor) of a canonical pinned link, else None. Dot segments, queries and column anchors are not canonical."""
     m = CANON.match(u)
-    if not m or "%" in u or not u.isascii() or any(seg in ("", ".", "..") for seg in m.group(4).split("/")):
+    if not m or "%" in u or "\\" in u or not u.isascii() or any(seg in ("", ".", "..") for seg in m.group(4).split("/")):
         return None
     return m.groups()
 

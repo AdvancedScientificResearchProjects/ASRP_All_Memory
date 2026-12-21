@@ -188,7 +188,7 @@ CONFLICT_SOURCE_KIND = {"legacy-source", "crosscheck", "question-origin", "git-t
 CONFLICT_ID = re.compile(r"[PSWBRU]\d+|R3-F\d{4}")
 # local folders of a working machine: never in public data (ADR-0016 D3); written in parts so that this file itself holds none
 LOCAL_PATHS = ("memory-" + "quality/", "/Us" + "ers/", "GE" + "O/", "priv" + "ate/", "sources/" + "legal", "_Sens" + "itive", "/t" + "mp/", "scratch" + "pad")
-GITHUB_HOST = re.compile(r"(?i)github(?:usercontent)?\.(?:com|dev)|jsdelivr|ASRP_All_Memory[@/]")
+GITHUB_HOST = re.compile(r"(?i)github(?:usercontent)?\.(?:com|dev)|jsdelivr|ASRP_All_Memory[@/\\]")
 REGISTER_ROW = re.compile(r"^round-2 register, row \d+$")
 # one `;`-part of resolution_basis: a register row or a pinned GitHub link; `(reconstructed)` marks a basis rebuilt after the source register
 BASIS_PART = re.compile(r"^(round-2 register, row \d+|https://github\.com/AdvancedScientificResearchProjects/[^/\s]+/(?:blob|tree)/[0-9a-f]{40}/\S+)( \(reconstructed\))?$")
