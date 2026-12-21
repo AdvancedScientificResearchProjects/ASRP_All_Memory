@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **QTDSA (Quantum-Grade Time Deviation Sensor Array)**
 
-> Neuron `qtdsa` · kind `project` · 24 public facts (6 documented, 13 stated, 4 open, 1 refuted) in [`brain/facts/qtdsa.yaml`](../../brain/facts/qtdsa.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `qtdsa` · kind `project` · 25 public facts (6 documented, 14 stated, 4 open, 1 refuted) in [`brain/facts/qtdsa.yaml`](../../brain/facts/qtdsa.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -20,6 +20,12 @@ visibility: public
 
 ## What it is
 QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation only [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
+
+## Recalculation of published numbers
+
+Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+
+- **Insufficient data.** The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. [f:qtdsa.reanalysis-readout](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [code](../../tools/reproductions/qtdsa/reproduce.py)
 
 ## Study card
 | Field | Value |

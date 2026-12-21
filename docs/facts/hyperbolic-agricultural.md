@@ -269,6 +269,66 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 - **Say (EN):** One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference.
 - **Говорить (RU):** На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли.
 
+<a id="hyperbolic-agricultural.reanalysis-area"></a>
+
+### `hyperbolic-agricultural.reanalysis-area`
+
+The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/sensitivity.tsv#L2)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
+- **Say (EN):** The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+- **Говорить (RU):** Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+
+<a id="hyperbolic-agricultural.reanalysis-classifier"></a>
+
+### `hyperbolic-agricultural.reanalysis-classifier`
+
+The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** insufficient data · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L41)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+- **Say (EN):** The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.
+- **Говорить (RU):** Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921.
+
+<a id="hyperbolic-agricultural.reanalysis-coherence"></a>
+
+### `hyperbolic-agricultural.reanalysis-coherence`
+
+The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** no · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L38)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57
+- **Say (EN):** The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.
+- **Говорить (RU):** Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами.
+
+<a id="hyperbolic-agricultural.reanalysis-density"></a>
+
+### `hyperbolic-agricultural.reanalysis-density`
+
+The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/sensitivity.tsv#L3)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
+- **Say (EN):** The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.
+- **Говорить (RU):** Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений.
+
+<a id="hyperbolic-agricultural.reanalysis-panel"></a>
+
+### `hyperbolic-agricultural.reanalysis-panel`
+
+The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L4)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
+- **Say (EN):** The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
+- **Говорить (RU):** Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
+
 <a id="hyperbolic-agricultural.report-own-limits-and-fix"></a>
 
 ### `hyperbolic-agricultural.report-own-limits-and-fix`

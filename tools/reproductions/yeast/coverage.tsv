@@ -1,0 +1,5 @@
+subset	n	L_rows	L_values	D1	D2	D_and_L_values	W_and_L_values
+all	972	920	919	24	24	47	376
+A	398	377	376	0	0	0	376
+B	392	370	370	24	24	47	0
+C	182	173	173	0	0	0	0
