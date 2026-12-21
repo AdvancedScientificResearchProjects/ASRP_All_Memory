@@ -22644,7 +22644,7 @@
   {
    "from": "ai-agents",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/ai-agents.md:14",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22652,7 +22652,7 @@
   {
    "from": "artifacts",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/artifacts.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22660,7 +22660,7 @@
   {
    "from": "body-building",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/body-building.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22668,7 +22668,7 @@
   {
    "from": "breathing-practices",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/breathing-practices.md:16",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22676,7 +22676,7 @@
   {
    "from": "communication-protocols",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/communication-protocols.md:14",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22684,7 +22684,7 @@
   {
    "from": "embedded-systems",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/embedded-systems.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22692,7 +22692,7 @@
   {
    "from": "extrasensory",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/extrasensory.md:17",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22700,7 +22700,7 @@
   {
    "from": "finsler-geometry",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/finsler-geometry.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22708,7 +22708,7 @@
   {
    "from": "lucid-dreams",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/lucid-dreams.md:18",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22716,7 +22716,7 @@
   {
    "from": "microelectronics",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/microelectronics.md:14",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22724,7 +22724,7 @@
   {
    "from": "robotics",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/robotics.md:14",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22732,7 +22732,7 @@
   {
    "from": "rtos-embedded-os",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/rtos-embedded-os.md:14",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22740,7 +22740,7 @@
   {
    "from": "security-ssh-debugging",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/security-ssh-debugging.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
@@ -22748,7 +22748,7 @@
   {
    "from": "tarot",
    "note": "course repository aggregated in the school course hub",
-   "source": "closed ASRP materials",
+   "source": "ext/ASRP_Courses_Catalog/docs/courses/tarot.md:15",
    "status": "proven",
    "to": "arcanum12th-education",
    "type": "part_of"
