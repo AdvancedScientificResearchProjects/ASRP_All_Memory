@@ -1,6 +1,6 @@
 ---
-title: "ADR-0010 — For AI readers: review dates, persistent IDs, provenance, renaming `proven` (proposal)"
-title_ru: "ADR-0010 — Для ИИ-читателей: даты проверки, постоянные ID, происхождение, переименование `proven` (предложение)"
+title: "ADR-0010 — For AI readers: review dates, persistent IDs, provenance, renaming `proven`"
+title_ru: "ADR-0010 — Для ИИ-читателей: даты проверки, постоянные ID, происхождение, переименование `proven`"
 type: moc
 lang: ru
 status: accepted

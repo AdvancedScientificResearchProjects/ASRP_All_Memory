@@ -154,7 +154,7 @@
 | [ADR-0007](decisions/ADR-0007-knowledge-standard-1-1.md) | Стандарт знаний 1.1: ядро и сырьё, основа цитаты, реестр утверждений, файлы по документам, индекс | `accepted` 2026-12-19 |
 | [ADR-0008](decisions/ADR-0008-knowledge-standard-1-2.md) | Стандарт знаний 1.2: школа и СМИ как контент-хабы, запись документа, атрибуция источников, цепочка опоры между хабами | `accepted` 2026-12-19 |
 | [ADR-0009](decisions/ADR-0009-visibility-public-memory.md) | Видимость: публичная карта памяти и закрытый модуль (схема памяти 2.1, стандарт знаний 1.3) | `accepted` 2026-12-21 |
-| [ADR-0010](decisions/ADR-0010-geo-review-dates-ids-provenance.md) | Для ИИ-читателей: даты проверки, постоянные ID, происхождение, переименование `proven` (предложение) | `accepted` 2026-12-21 |
+| [ADR-0010](decisions/ADR-0010-geo-review-dates-ids-provenance.md) | Для ИИ-читателей: даты проверки, постоянные ID, происхождение, переименование `proven` | `accepted` 2026-12-21 |
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Генерируемая публичная витрина: README, llms.txt, оглавления и размеченные области в страницах | `accepted` 2026-12-21 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица | `accepted` 2026-12-21 |
 

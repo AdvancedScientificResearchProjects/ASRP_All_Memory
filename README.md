@@ -154,7 +154,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0007](decisions/ADR-0007-knowledge-standard-1-1.md) | Knowledge standard 1.1: core vs raw, basis of the quote, claim registry, split files, index | `accepted` 2026-12-19 |
 | [ADR-0008](decisions/ADR-0008-knowledge-standard-1-2.md) | Knowledge standard 1.2: school and media as content hubs, document records, source attribution, chain of support across hubs | `accepted` 2026-12-19 |
 | [ADR-0009](decisions/ADR-0009-visibility-public-memory.md) | Visibility: public memory map and the closed module (memory schema 2.1, knowledge standard 1.3) | `accepted` 2026-12-21 |
-| [ADR-0010](decisions/ADR-0010-geo-review-dates-ids-provenance.md) | For AI readers: review dates, persistent IDs, provenance, renaming `proven` (proposal) | `accepted` 2026-12-21 |
+| [ADR-0010](decisions/ADR-0010-geo-review-dates-ids-provenance.md) | For AI readers: review dates, persistent IDs, provenance, renaming `proven` | `accepted` 2026-12-21 |
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Generated public presentation: README, llms.txt, index pages and marked regions in pages | `accepted` 2026-12-21 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Facts cited by other repositories: stable anchors, value and unit | `accepted` 2026-12-21 |
 
