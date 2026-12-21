@@ -6,6 +6,8 @@ facts:
     independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object
     earlier; no chance baseline.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -27,6 +29,8 @@ facts:
     classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin;
     lab analysis needed.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -177,6 +181,8 @@ facts:
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
     double.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md
   as_of: '2026-04-09'
   checked: '2026-11-20'
@@ -231,6 +237,8 @@ facts:
     files (184 text extracts and 100 metadata files) and a master synthesis of 9306 lines. The archive README still gives
     the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and ''6 new cards'' for Release 02.'
   status: proven
+  derived_from: [doc:archive]
+  independent_sources: 0
   source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:17
   also:
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:40
@@ -328,6 +336,8 @@ facts:
     at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped
     image.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
   as_of: '2026-04-09'
   checked: '2026-11-20'

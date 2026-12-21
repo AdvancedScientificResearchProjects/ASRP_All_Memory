@@ -61,6 +61,12 @@ facts:
     value: 2                             # optional (ADR-0012): headline number of the claim
     unit: applications                   # optional (ADR-0012): unit of value (USD, count, families, …)
 ```
+Optional provenance fields ([ADR-0015](../decisions/ADR-0015-evidence-provenance.md), proposed) appear together on selected public facts.
+`derived_from` is a non-empty list of distinct fact IDs or terminal references (`series:`, `doc:`, `doi:`).
+`independent_sources` is the number of distinct study series reachable through those references, including negative results.
+A document alone adds zero series. Absence means unassessed. External replication requires separate review.
+`tools/gen_views.py` checks the graph against `brain/evidence.yaml` and generates the bilingual map and brief.
+
 Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
 personal data — never (rules/memory-policy.md).

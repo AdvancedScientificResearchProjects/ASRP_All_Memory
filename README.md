@@ -167,6 +167,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Generated public presentation: README, llms.txt, index pages and marked regions in pages | `accepted` 2026-12-21 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Facts cited by other repositories: stable anchors, value and unit | `accepted` 2026-12-21 |
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Owner hub of a property: dates and stages come from the profile hub | `accepted` 2026-12-21 |
+| [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Evidence provenance in the public map | `proposed` |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 

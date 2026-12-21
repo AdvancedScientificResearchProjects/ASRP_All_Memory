@@ -47,6 +47,8 @@ facts:
 - id: hyperbolic-blood-plasma.c19-detector
   claim: The -37 %/-42 % figures come from an automatic detector with a '95 %+ false positive rate'.
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
   as_of: 2026-11-19
   checked: 2026-11-20
@@ -62,6 +64,8 @@ facts:
     for 11/19 at 1/3 is 0.024; the method for 0.027 is not given and no stats script exists; blinding labels are fixed order
     (A control / B ch19 / C ch21), no shuffle.
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md
@@ -76,6 +80,8 @@ facts:
 - id: hyperbolic-blood-plasma.c19-multiplicity
   claim: In the article the authors themselves state that significance does not survive correction for multiplicity.
   status: proven
+  derived_from: [pub-chrono-regulatory.caveat-p-0.027-multiplicity]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -305,6 +311,8 @@ facts:
 - id: hyperbolic-blood-plasma.llm-report-2026-02-26
   claim: 2026-02-26 LLM photo-analysis report; the repo itself rejects the CV clot detector (95%+ false positives).
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md:228
   as_of: '2026-02-26'
   checked: 2026-11-20
@@ -319,6 +327,8 @@ facts:
   claim: '2026-03-12/14 comparative blind LLM analysis: Gemini 11 of 19 triplets chose channel 19 (57.9%); the CV/ML report
     states no CV model reaches p<0.05.'
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:169
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
@@ -379,6 +389,8 @@ facts:
   claim: The exact one-sided binomial for 11 of 19 at 1/3 is 0.024; the 0.027 quoted in reports has no stated method and no
     statistics script exists.
   status: proven
+  derived_from: [series:plasma]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
   as_of: '2026-11-20'
   checked: '2026-11-20'

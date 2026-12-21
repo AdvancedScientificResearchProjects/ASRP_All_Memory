@@ -46,6 +46,8 @@ facts:
   claim: '+83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3: ''the count effect is N=2 cycles''; CH21 -21
     %; the CH19 hypothesis is not confirmed.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
   as_of: 2026-11-19
   checked: 2026-11-20
@@ -59,6 +61,8 @@ facts:
 - id: hyperbolic-saccharomyces.c20-flip
   claim: 'Cycle 1 flips the order (CH21 densest, +74 %): ''2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)''.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113
   as_of: 2026-11-19
   checked: 2026-11-20
@@ -273,6 +277,8 @@ facts:
 - id: hyperbolic-saccharomyces.density-analysis-2026-06-09
   claim: 2026-06-09 density-analysis report (CH17 +83%, CH21 -21% for cycles 2-3 - agent recalculation).
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
   as_of: '2026-06-09'
   checked: 2026-11-20
@@ -378,6 +384,8 @@ facts:
     191, CH19 137, CH21 109 (cycle 1 has no 100x fields). Recomputed on 2026-11-20 from results/cv_analysis/white_counts.csv
     joined to data/photos/journal-mapping.csv: 94.7/225.6/94.3/64.4 and 127.9/191.1/137.0/109.5.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:106
   as_of: '2026-06-09'
   checked: '2026-11-20'
@@ -404,6 +412,8 @@ facts:
     -35 %); per-field Spearman agreement at 100x: count vs occupancy 0.88, occupancy vs LLM 0.89, count vs LLM 0.81; at 10x
     occupancy vs LLM 0.62. The report notes the methods share the same images, so agreement does not exclude an imaging confound.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:123
   as_of: '2026-06-09'
   checked: '2026-11-20'
@@ -417,6 +427,8 @@ facts:
     -7.6 %, CH21 -6.1 %), so the area change is not specific to CH19; the report says the CH19 ''faster division, thinner
     cells'' prediction is not supported on this endpoint batch and names an OD600 growth curve as the minimum proper test.'
   status: proven
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201
   as_of: '2026-06-09'
   checked: '2026-11-20'
@@ -480,6 +492,8 @@ facts:
     CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21
     values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.'
   status: stated
+  derived_from: [series:yeast]
+  independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/occupancy_full.csv:1
   as_of: '2026-11-20'
   checked: '2026-11-21'

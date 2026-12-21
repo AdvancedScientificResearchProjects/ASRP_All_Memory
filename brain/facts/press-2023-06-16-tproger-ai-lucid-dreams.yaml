@@ -5,6 +5,8 @@ facts:
   claim: Article "How AI Helps to Study Lucid Dreaming", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing
     ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage.
   status: proven
+  derived_from: [doc:model]
+  independent_sources: 0
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:11
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:93
