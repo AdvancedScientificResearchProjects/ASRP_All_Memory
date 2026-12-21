@@ -11,7 +11,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 
 - **Status:** stated · **as of** 2021-08-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L31-L33
@@ -27,7 +27,7 @@ Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefac
 
 - **Status:** stated · **as of** 2021-08-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
@@ -43,7 +43,7 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 
 - **Status:** stated · **as of** 2021-08-10 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L51

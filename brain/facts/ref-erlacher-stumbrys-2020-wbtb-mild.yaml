@@ -37,7 +37,7 @@ facts:
   claim: The sample was mainly students. The three MILD groups (11, 15 and 14 participants) spent one laboratory night each;
     the control group (11 participants) spent two non-consecutive nights; a quoted induction rate should carry these limits.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Daniel Erlacher; Tadas Stumbrys", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.3389/fpsyg.2020.01383
   as_of: '2026-12-20'
   checked: '2026-12-21'

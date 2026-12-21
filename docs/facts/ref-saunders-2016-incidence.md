@@ -24,7 +24,7 @@ Many surveyed samples in the meta-analysis were students, so the estimate should
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** David T. Saunders; Chris A. Roe; Graham Smith; Helen Clegg
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002

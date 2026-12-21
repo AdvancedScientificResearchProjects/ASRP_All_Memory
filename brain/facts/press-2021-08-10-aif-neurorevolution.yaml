@@ -22,7 +22,7 @@ facts:
     a 2008 article on the US DOE OSTI site by "William Larson"; the craft matches the published laser Lightcraft experiments
     (the interview's attribution was not checked).
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Марина Куцина", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:31-33
   as_of: '2021-08-10'
   checked: '2026-11-21'
@@ -51,7 +51,7 @@ facts:
     hour", fireflies converting "up to 98%" of energy to light, and Mars colonisation as a race for "trophies" of a previous
     civilisation.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Марина Куцина", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:43-85
   as_of: '2021-08-10'
   checked: '2026-11-21'
@@ -68,7 +68,7 @@ facts:
     communication"; the same references are put as a question to Blokhin in 2023, who answers that such signals do not leave
     the body.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance: {"author": "Марина Куцина", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:51
   also:
   - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
