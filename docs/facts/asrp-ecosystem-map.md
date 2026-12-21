@@ -54,11 +54,12 @@ The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.medi
 
 The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
 
-- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 3 count
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** 3 components are planned.
 - **Говорить (RU):** 3 компонента запланированы.
+- **Replaces:** `asrp-ecosystem-map.components-planned-3@2026-06-30`
 
 <a id="asrp-ecosystem-map.designed-data-flow"></a>
 
@@ -511,37 +512,40 @@ The ecosystem map names six core clusters: Education (Arcanum12th platform, Tele
 
 ### `asrp-ecosystem-map.stated-chocolate-60-bars`
 
-The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
+The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
 
-- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 60 count
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).
 - **Говорить (RU):** По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).
+- **Replaces:** `asrp-ecosystem-map.stated-chocolate-60-bars@2026-12-01`
 
 <a id="asrp-ecosystem-map.stated-product-revenue-38240"></a>
 
 ### `asrp-ecosystem-map.stated-product-revenue-38240`
 
-The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
 
-- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 38240 USD
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified.
 - **Говорить (RU):** По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+- **Replaces:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01`
 
 <a id="asrp-ecosystem-map.studies-seven-stated"></a>
 
 ### `asrp-ecosystem-map.studies-seven-stated`
 
-The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal, Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.
+The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gives (checked 2026-12-21) - UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other 9 are private and not named; the Plants and Fish Caviar studies are still listed but marked 'not counted as a study by the Research Hub'. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration) including Plants and Fish Caviar and excluding QTDSA.
 
-- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
-- **Value:** 7 count
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Value:** 5 count
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2).
-- **Говорить (RU):** На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2).
+- **Say (EN):** The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private.
+- **Говорить (RU):** На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты.
+- **Replaces:** `asrp-ecosystem-map.studies-seven-stated@2026-06-30`
 
 <a id="asrp-ecosystem-map.uk-reinstatement-claim"></a>
 

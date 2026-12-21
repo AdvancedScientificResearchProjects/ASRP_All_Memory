@@ -766,38 +766,48 @@ facts:
 - id: asrp-ecosystem-map.components-planned-3
   claim: The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
   status: stated
-  source: sources/ecosystem-map/README.md:46
-  as_of: '2026-06-30'
+  source: sources/ecosystem-map/README.md:269
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   value: 3
   unit: count
   say_en: 3 components are planned.
   say_ru: 3 компонента запланированы.
+  supersedes: asrp-ecosystem-map.components-planned-3@2026-06-30
   origin: agent:2026-12-21
-  supersedes: null
+  note: Claim unchanged; old cite README.md:46 is CHANGED (line rewritten), the same list is now at README.md:264.
 - id: asrp-ecosystem-map.studies-seven-stated
-  claim: The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at
-    the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal,
-    Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and
-    Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.
+  claim: 'The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research
+    Hub, with the status the Hub gives (checked 2026-12-21) - UAP reverse engineering (planned, no results), Blood plasma
+    (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other
+    9 are private and not named; the Plants and Fish Caviar studies are still listed but marked ''not counted as a study by
+    the Research Hub''. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration)
+    including Plants and Fish Caviar and excluding QTDSA.'
   status: stated
-  source: sources/ecosystem-map/README.md:46
-  as_of: '2026-06-30'
+  source: sources/ecosystem-map/README.md:269
+  also:
+  - sources/ecosystem-map/README.md:337
+  - sources/ecosystem-map/README.md:338
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  value: 7
+  value: 5
   unit: count
-  say_en: The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2).
-  say_ru: На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2).
+  say_en: The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private.
+  say_ru: На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты.
+  supersedes: asrp-ecosystem-map.studies-seven-stated@2026-06-30
   origin: agent:2026-12-21
-  supersedes: null
+  note: Id kept (ADR-0012 stable ids); value changed 7 -> 5 because the source no longer gives 7. The overlap gap with research-hub.registry-14-studies
+    noted in the old version is closed at 9d18e62.
 - id: asrp-ecosystem-map.stated-chocolate-60-bars
-  claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate
-    (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
+  claim: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated
+    chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
   status: stated
   source: sources/ecosystem-map/docs/VALUATION.md:45
-  as_of: '2026-12-01'
+  also:
+  - sources/ecosystem-map/README.md:644
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   value: 60
@@ -805,14 +815,15 @@ facts:
   amount_public: true
   say_en: The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).
   say_ru: По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).
+  supersedes: asrp-ecosystem-map.stated-chocolate-60-bars@2026-12-01
   origin: agent:2026-12-21
-  supersedes: null
+  note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
-  claim: The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500
-    USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+  claim: The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals
+    x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
   status: stated
   source: sources/ecosystem-map/docs/VALUATION.md:32
-  as_of: '2026-12-01'
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   value: 38240
@@ -822,8 +833,10 @@ facts:
     about $3.2k of chocolate sales; not independently verified.
   say_ru: По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT
     (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+  supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01
   origin: agent:2026-12-21
-  supersedes: null
+  note: Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at most
+    35,000 USD (3 of 10 below full price), so 38,240 USD is an upper figure.
 - id: asrp-ecosystem-map.model-repo-portfolio-1-81m
   claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus
     the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly
