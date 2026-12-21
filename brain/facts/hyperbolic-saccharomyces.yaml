@@ -612,15 +612,18 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E2 (7 supporting, 3 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E2 (поддерживают 7, подрывают 3 выводов).
+  say_en: The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than
+    the control and the other had fewer. The ordering was the same across the analysis methods used.
+  say_ru: По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше, чем
+    в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
   note: 'Global id hyperbolic-saccharomyces:p-density-order; supports: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83,
     hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21, hyperbolic-saccharomyces:f-p2-density-results-count-order,
     hyperbolic-saccharomyces:f-p2-density-results-percycle-rank, hyperbolic-saccharomyces:f-p2-density-results-order-all-methods,
-    hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x'
-  supersedes: null
+    hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x. New
+    version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-saccharomyces.k-density-order@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-density-order
 - id: hyperbolic-saccharomyces.k-order-reflects-channel
   claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
@@ -628,28 +631,34 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:145
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (2 supporting, 9 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 2, подрывают 9 выводов).
+  say_en: The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out
+    effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record.
+  say_ru: Запись исследования дрожжей рассматривает воздействие как предполагаемую причину различий в плотности клеток между
+    группами. Исключение влияния цикла наблюдения, чашки, сеанса съёмки или анализа зависит от допущений, указанных в записи.
   note: 'Global id hyperbolic-saccharomyces:p-order-reflects-channel; supports: hyperbolic-saccharomyces:f-p1-thesis-readme-numbers-reproduce-report,
-    hyperbolic-saccharomyces:f-p2-density-results-journal-mapping-coverage'
-  supersedes: null
+    hyperbolic-saccharomyces:f-p2-density-results-journal-mapping-coverage. New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-saccharomyces.k-order-reflects-channel@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-order-reflects-channel
 - id: hyperbolic-saccharomyces.k-ch19-division-not-supported
   claim: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E2 (6 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E2 (поддерживают 6, подрывают 0 выводов).
+  say_en: The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division
+    and thinner, more elongated cells.
+  say_ru: По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении и
+    о том, что клетки становятся тоньше и более вытянутыми.
   note: 'Global id hyperbolic-saccharomyces:p-ch19-division-not-supported; supports: hyperbolic-saccharomyces:f-p2-density-results-ch19-verdict-unsupported,
     hyperbolic-saccharomyces:f-p2-density-results-count-ch19-equals-control, hyperbolic-saccharomyces:f-p2-density-results-ch19-budding-flat,
     hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated, hyperbolic-saccharomyces:f-p2-density-results-area-all-channels-smaller,
-    hyperbolic-saccharomyces:f-p2-density-results-area-not-diagnostic'
-  supersedes: null
+    hyperbolic-saccharomyces:f-p2-density-results-area-not-diagnostic. New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-saccharomyces.k-ch19-division-not-supported@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-ch19-division-not-supported
 - id: hyperbolic-saccharomyces.k-status-preliminary
   claim: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are
@@ -657,16 +666,19 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (8 supporting, 2 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 8, подрывают 2 выводов).
+  say_en: The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation
+    kinetics and viability remain untested, and the registered programme has yet to yield data.
+  say_ru: В записи исследования дрожжей описана предварительная закономерность, воспроизводимость которой пока не установлена.
+    Кинетика ферментации и жизнеспособность не проверялись, а зарегистрированная программа пока не дала данных.
   note: 'Global id hyperbolic-saccharomyces:p-status-preliminary; supports: hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict,
     hyperbolic-saccharomyces:f-p2-density-results-confirmation-needs-5, hyperbolic-saccharomyces:f-p1-thesis-readme-results-do-not-establish-effect,
     hyperbolic-saccharomyces:f-p1-thesis-readme-only-density-signal-shown, hyperbolic-saccharomyces:f-p1-thesis-readme-fermentation-viability-untested,
     hyperbolic-saccharomyces:f-p2-density-results-no-fermentation-data, hyperbolic-saccharomyces:f-p2-density-results-no-viability,
-    hyperbolic-saccharomyces:f-p1-thesis-readme-analysed-data-single-batch'
-  supersedes: null
+    hyperbolic-saccharomyces:f-p1-thesis-readme-analysed-data-single-batch. New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-saccharomyces.k-status-preliminary@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-status-preliminary
 - id: hyperbolic-saccharomyces.k-sources
   claim: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text

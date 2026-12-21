@@ -221,16 +221,14 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
 
 - The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
 
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 - The only plant data so far belong to the agricultural study's pilot. (caveat) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
@@ -394,7 +392,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - The 2023 induction paper states that all participants consented to data processing and publication of results. (caveat) <sub>[banchenko-dream-research.induction-paper-consent-line](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. <sub>[banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
-- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator. <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - The 2023 pilot linked participants in six countries across time zones. (caveat) <sub>[banchenko-dream-research.sync-map-figure](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
 - In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 - The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. (caveat) <sub>[banchenko-dream-research.sync-viewing-dates-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)</sub>
@@ -407,12 +405,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
-
-</details>
-
-<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
-
-- osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 

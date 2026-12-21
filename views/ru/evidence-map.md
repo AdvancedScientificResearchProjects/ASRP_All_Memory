@@ -46,7 +46,7 @@
 | [`hyperbolic-saccharomyces.llm-median-crosscheck`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck) | задокументировано · с оговоркой | `series:yeast` | 1 |
 | [`hyperbolic-saccharomyces.morphometry-area`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area) | задокументировано · с оговоркой | `series:yeast` | 1 |
 | [`pub-chrono-regulatory.caveat-p-0.027-multiplicity`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity) | задокументировано · с оговоркой | `series:plasma` | 1 |
-| [`pub-chrono-regulatory.caveat-plants-rct-empty`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty) | задокументировано · с оговоркой | `series:plants` | 1 |
+| [`pub-chrono-regulatory.caveat-plants-rct-empty`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty) | задокументировано · с оговоркой | [doi:10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | 0 |
 | [`pub-chrono-regulatory.caveat-yeast-ch17`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17) | задокументировано · с оговоркой | `series:yeast` | 1 |
 | [`pub-chrono-regulatory.doi-first-hyperbolic-pub`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) | заявлено · с оговоркой | [doi:10.66082/asrp-2026-003](https://doi.org/10.66082/asrp-2026-003) | 0 |
 | [`pub-chrono-regulatory.priming-finding`](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.priming-finding) | задокументировано · с оговоркой | `series:plasma` | 1 |

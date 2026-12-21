@@ -9,7 +9,7 @@
 
 Только факты, разрешённые наружу (external ok/caveat). Формулировки поправок и открытых вопросов — согласованные; оговорки обязательны. Строки «Утверждение (англ.)» цитируют поле claim записи: это не согласованная формулировка для повторного использования.
 
-## Опровергнутые утверждения - дана поправка (5)
+## Опровергнутые утверждения - дана поправка (8)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -20,6 +20,24 @@
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Как на самом деле: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
+
+- Как на самом деле: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
+
+- Как на самом деле: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- Как на самом деле: osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
@@ -102,9 +120,15 @@
 </details>
 
 
-## Противоречия (14)
+## Противоречия (15)
 
 Факты, в тексте которых сказано, что источники расходятся, противоречат друг другу или не сведены (отобраны по формулировке).
+
+<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (1)</summary>
+
+- Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+
+</details>
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 

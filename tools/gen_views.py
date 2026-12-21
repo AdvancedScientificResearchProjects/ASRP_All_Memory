@@ -275,12 +275,14 @@ def _say(x, ru):
     return (x.get("say_ru") if ru else x.get("say_en")) or ""
 
 
-def _rung(x):
+def _rung(x, replicated=frozenset()):
     """Evidence ladder, deterministic: refuted/open as given; else replicated > measured > documented (proven) > claimed (stated)."""
     st = x.get("status")
     if st in ("refuted", "open"):
         return st
     txt = f"{x.get('claim', '')} {x.get('say_en', '')}"
+    if st == "proven" and x["id"] in replicated:
+        return "replicated"
     if st == "proven" and "derived_from" not in x and REPLICATED.search(txt) and not NEG.search(txt):
         return "replicated"
     if st == "proven" and MEASURED.search(txt) and not NEG.search(txt):
@@ -315,6 +317,7 @@ def extra_views(ents, facts):
     IDS.clear()
     evidence = evidence_map.load()
     provenance = evidence_map.collect(evidence, ents, facts, PUBLIC)
+    replicated = {pair["original"] for pair in evidence["external_repeats"]}
     for ru in (False, True):
         out = V / "ru" if ru else V
         T = (lambda en, r: r if ru else en)
@@ -340,7 +343,7 @@ def extra_views(ents, facts):
             elif not e.get("direction"):
                 nodir += 1  # no direction: not rated here, no "company" bucket
             else:
-                groups[e["direction"]][_rung(x)].append((e, x, say))
+                groups[e["direction"]][_rung(x, replicated)].append((e, x, say))
         n = sum(len(v) for g in groups.values() for v in g.values())
         stats["evidence"] = n
         lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),

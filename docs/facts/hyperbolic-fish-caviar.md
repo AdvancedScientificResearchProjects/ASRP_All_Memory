@@ -20,7 +20,8 @@ The research hub's Hyperbolic Field family page lists the fish-caviar study only
 
 The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.
 
-- **Status:** proven · **as of** 2026-04-22 · checked 2026-07-14 · external: ok
-- **Source:** https://doi.org/10.17605/OSF.IO/JGT3H
-- **Say (EN):** A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication.
-- **Говорить (RU):** На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация.
+- **Status:** refuted · **as of** 2026-04-22 · checked 2026-12-21 · external: caveat
+- **Source:** https://api.osf.io/v2/nodes/jgt3h/
+- **Say (EN):** osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented.
+- **Говорить (RU):** osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован.
+- **Replaces:** `hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-07-14`

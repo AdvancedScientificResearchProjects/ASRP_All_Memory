@@ -91,6 +91,10 @@ class EvidenceTest(unittest.TestCase):
         self.rows[-1]["derived_from"] = ["series:second"]
         self.config["families"]["pilot"]["series"].append("second")
         self.assertEqual(self.collect()[0][3], {"second"})
+        replicated = {r["original"] for r in self.config["external_repeats"]}
+        self.assertEqual(gen_views._rung(self.rows[1], replicated), "replicated")
+        self.assertNotEqual(gen_views._rung(self.rows[0], replicated), "replicated")
+        self.assertEqual(gen_views._rung(dict(self.rows[1], status="open"), replicated), "open")
 
     def test_stale_export_blocks_standalone_views(self):
         path = Mock()

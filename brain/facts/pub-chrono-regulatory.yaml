@@ -80,8 +80,8 @@ facts:
 - id: pub-chrono-regulatory.caveat-plants-rct-empty
   claim: The planned plant RCT was not run — all 13 cells are empty.
   status: proven
-  derived_from: [series:plants]
-  independent_sources: 1
+  derived_from: [doi:10.66082/asrp-2026-003]
+  independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603

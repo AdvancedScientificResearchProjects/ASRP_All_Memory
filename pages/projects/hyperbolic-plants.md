@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field plants study**
 
-> Neuron `hyperbolic-plants` · kind `project` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/hyperbolic-plants.yaml`](../../brain/facts/hyperbolic-plants.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-plants` · kind `project` · 2 public facts (0 documented, 1 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-plants.yaml`](../../brain/facts/hyperbolic-plants.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
