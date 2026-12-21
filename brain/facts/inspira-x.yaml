@@ -2,27 +2,29 @@ entity: inspira-x
 visibility: public
 facts:
 - id: inspira-x.k-2
-  claim: The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001).
+  claim: The Research Hub lists one publication for Inspira-X, an ASRP Science article without independent review (DOI 10.66082/asrp-2026-001).
   status: stated
   provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:473-490
-  as_of: '2026-12-07'
+  - sources/research-hub/metadata.yaml:472-625
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: 'no'
-  say_en: ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001), the only paper
-    cited as validating the device. According to the Research Hub, it received no independent review.
+  say_en: ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub
+    lists it as the sole publication for this project and reports no independent review.
     ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
-  say_ru: Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001); это единственная
-    работа, на которую ссылаются как на подтверждение устройства. По данным научного хаба, статья не проходила независимого
-    рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
+  say_ru: Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе
+    это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования.
+    По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
   note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
     inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
     registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported
     recheck): say_en/say_ru state who published the article and that the hub found no independent review (instead of the ''Critical
     premise'' template); external ''no'' kept explicit (astra). Evidence review 2026-12-21: say names ASRP''s own imprint and the
-    claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence dropped; also metadata.yaml:478 -> 473-490.'
+    claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence dropped; also metadata.yaml:478 -> 473-490.
+    Scope correction 2026-12-21: one entry tagged inspira-x in the publications list at hub revision 733df40.
+    The count covers only that list.'
   supersedes: inspira-x.k-2@2026-12-07
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
