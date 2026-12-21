@@ -63,7 +63,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 | <img src="docs/assets/visuals/icons/data.svg" width="44" height="44" align="left" alt=""> **[Machine-readable](llms.txt)**<br><code>llms.txt</code>, JSON-LD, JSON export and <code>brain/</code> |
 | <img src="docs/assets/visuals/icons/changelog.svg" width="44" height="44" align="left" alt=""> **[Changelog](CHANGELOG.md)**<br>What changed in each release |
 
-**On this page:** [Overview](#overview) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Ecosystem](#asrp-ecosystem) · [Contact](#contact)
+**On this page:** [Overview](#overview) · [Find an answer](#find-an-answer) · [Directions](#directions) · [Projects](#projects) · [Publications](#publications) · [People](#people-in-public-roles) · [Fact status](#fact-status-documented--true) · [Standard](#the-memory-standard) · [Ecosystem](#asrp-ecosystem) · [Contact](#contact)
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/memory-overview-mobile.en.svg"><img src="docs/assets/visuals/memory-overview.en.svg" width="100%" alt="441 curated links between 7 kinds of neuron (company, directions, projects, works, people, IP, context), as of 2026-12-21"></picture>
 
@@ -80,6 +80,22 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 - **Curated links** (441): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).
 - **Hypotheses** (229): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.
 - **Story pages** (39): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md), [research context](pages/context/README.md).
+
+## Find an answer
+
+One route: question → page → fact.
+
+| Question | Open |
+|---|---|
+| What is this thing or term? | [Definitions](pages/definitions.md) · [Glossary](pages/glossary.md) |
+| What does a direction state, and how far up the evidence ladder is it? | [Directions](pages/directions/README.md) · [Evidence map](views/evidence-map.md) |
+| How was one study done: design, sample, registration, raw data, repeats? | [Projects and studies](pages/projects/README.md) |
+| What does published research outside ASRP report on the topic? | [Research context](pages/context/README.md) |
+| When did it happen, and what is the documentary record of a statement? | [Chronology](pages/chronology.md) · [Evidence history](views/evolution.md) |
+| What is planned, and what result would count? | [Research agenda](pages/research-agenda.md) |
+| What is open or refuted? | [Open questions](views/open-questions.md) · [Claims vs documents](views/claims.md) |
+
+Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Directions
 
