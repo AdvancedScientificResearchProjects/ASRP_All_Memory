@@ -3,6 +3,10 @@ type: reference
 title: "Синхронизация снов: контекст опубликованных исследований"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  banchenko-dream-research.dream-sync-experiment-2023: Эксперимент
+  pub-dream-synchronisation.tag-meme-table: Образы
+  pub-dream-synchronisation.lucid-dreams-did-not-rise: Осознанные сны
 visibility: public
 ---
 
@@ -10,6 +14,8 @@ visibility: public
 [Company](../company.md) · [Directions](../directions/README.md) · [Ideas](../ideas/README.md) · [Projects](../projects/README.md) · [Publications](../../publications/README.md) · [People](../people/README.md) · [Views](../../views/catalog.md) · [Link map](../../docs/graph/README.md)
 
 [ASRP memory map](../../README.md) › **Синхронизация снов: контекст опубликованных исследований**
+
+> Даты фактов (`as_of`). Поле `updated` относится к странице. [Эксперимент](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Образы](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Осознанные сны](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->
 
