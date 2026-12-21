@@ -35,6 +35,8 @@ itself is `brain/facts/<neuron>.yaml`. If no page covers the question, use the t
    pages and facts to read and shows the link path between them.
 2. **A specific number, date, ID, status** → `brain/facts/<neuron-id>.yaml` (find the id in `brain/entities.yaml` by name/alias,
    or `grep -ril "<term>" brain/facts/`). Each fact has `status`, `source` (path:line), `as_of`, `external`, `say_en/say_ru`.
+   **The date of an answer is the fact's `as_of`** (when the statement held), not `checked` / `last_verified_at` (when the
+   source was last opened) and not the "as of" date of this repository's build.
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    the patent registry is public: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub),
