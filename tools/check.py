@@ -201,7 +201,7 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     ap = ROOT / "rules/id-aliases.yaml"
-    al = (ld(ap) or []) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
+    al = ld(ap) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
     if not isinstance(al, list):
         err.append("rules/id-aliases.yaml: top level must be a list")
         al = []

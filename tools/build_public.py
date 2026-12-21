@@ -265,6 +265,7 @@ def load(review_as_of=None) -> dict:
     ents = [e for e in ld(ROOT / "brain/entities.yaml") or [] if e.get("visibility") == "public"]
     E = {e["id"]: dict(e) for e in ents}
     facts = []
+    omitted_ids = set()
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         for x in d.get("facts") or []:
@@ -273,6 +274,8 @@ def load(review_as_of=None) -> dict:
                 if errors:
                     raise ValueError(f"{f.name}:{x['id']}: {'; '.join(errors)}")
                 facts.append(dict(x, _e=d.get("entity", f.stem), _fact_file=f.name))
+            else:
+                omitted_ids.add(x.get("id"))
     F = {x["id"]: x for x in facts}
     by_e = defaultdict(list)
     for x in facts:
@@ -320,8 +323,14 @@ def load(review_as_of=None) -> dict:
     review_as_of = review_as_of or iso_day(as_of)
     for x in facts:
         x.update(review_metadata(x, E[x["_e"]], review_as_of))
-    alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
-    aliases, _ = fact_aliases([row for row in alias_rows if row.get("kind") == "fact"], F)
+    registry = ROOT / "rules/id-aliases.yaml"
+    alias_rows = ld(registry) if registry.exists() else []
+    if not isinstance(alias_rows, list) or not all(isinstance(row, dict) for row in alias_rows):
+        raise ValueError("Invalid fact aliases. Expected a list of records in rules/id-aliases.yaml.")
+    aliases, alias_errors = fact_aliases(
+        [row for row in alias_rows if row.get("kind") == "fact"], F, omitted_ids=omitted_ids)
+    if alias_errors:
+        raise ValueError("Invalid fact aliases. Check rules/id-aliases.yaml and supersedes before export.")
     aliases_by_fact = defaultdict(list)
     for old, target in sorted(aliases.items()):
         aliases_by_fact[target].append(old)
@@ -1361,6 +1370,15 @@ def llms(D: dict, sizes: dict) -> str:
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
+           "", "## Before quoting a claim",
+           "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
+           "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- For `caveat`, keep every qualification. "
+           "For `ok`, external quotation is allowed.",
+           "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
+           "Never substitute the raw `text` or `claim`.",
+           "- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.",
+           "- Before publishing, run `python3 tools/check.py <file>` on the draft.",
            "", "## By audience"] + [
         f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
