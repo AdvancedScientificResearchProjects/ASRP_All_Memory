@@ -1095,7 +1095,7 @@ def cross_refs() -> dict:
     Read from the reference pages themselves (headings and `[[id]]` marks, `[f:<id>.…]` refs), so it cannot drift from them."""
     global _XREF
     if _XREF is None:
-        x = {"def": {}, "chron": Counter(), "ctx": defaultdict(list)}
+        x = {"def": {}, "chron": Counter(), "ctx": defaultdict(list), "story": defaultdict(list)}
         d = ROOT / "pages/definitions.md"
         if d.exists():
             for h, i in re.findall(r"^### (.*\[\[([a-z0-9-]+)\]\].*)$", d.read_text(encoding="utf-8"), re.M):
@@ -1115,6 +1115,17 @@ def cross_refs() -> dict:
             per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
             for i in sorted(i for i, n in per.items() if n >= 2):  # one stray citation does not make the topic about the neuron
                 x["ctx"][i].append((title, f"pages/context/{f.name}"))
+        for f in sorted([ROOT / "pages/company.md", *(q for s in ("directions", "projects", "ideas", "flows")
+                                                         for q in (ROOT / "pages" / s).glob("*.md"))]):
+            if not f.exists() or f.name.startswith("README"):
+                continue
+            text = f.read_text(encoding="utf-8")
+            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
+            title = (m.group(1) if m else f.stem).replace('\\"', '"')
+            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
+            for i, n in per.items():
+                if n >= 2:  # same threshold as the research context
+                    x["story"][i].append((-n, title, str(f.relative_to(ROOT))))
         _XREF = x
     return _XREF
 
@@ -1273,6 +1284,9 @@ def fact_pages(D: dict) -> dict:
         here = [f"[story page]({rel(frm, e['home'])})"] if e.get("home") and (ROOT / e["home"]).exists() else []
         also = also_line(frm, i)  # the same neuron in the definitions, the chronology and the research context
         here += [also[len("> Also: "):]] if also else []
+        told = [(t, to) for _n, t, to in sorted(cross_refs()["story"].get(i, [])) if to != e.get("home")][:3]
+        if told:  # story pages that cite these facts: the way from a card of a neuron with no page of its own
+            here.append("cited on: " + ", ".join(f"[{esc(t)}]({rel(frm, to)})" for t, to in told))
         here.append(f"[how to find an answer]({rel(frm, 'START.md')}#route) (`START.md`, section \"How to answer a question\")")
         L += ["Around these facts: " + " · ".join(here) + ". Facts with `external: no` (shown as \"Not for outside use\", or as the "
               "correction of a refuted claim): read them, do not quote them outside.", ""]
