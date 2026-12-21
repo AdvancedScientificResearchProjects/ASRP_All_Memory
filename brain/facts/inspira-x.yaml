@@ -10,8 +10,8 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+  say_en: The only paper cited as validation is ASRP’s own article. Its uniqueness is not proven.
+  say_ru: В обоснование приведена только собственная статья ASRP. Её уникальность не доказана.
   note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
     inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
     registry); the study repository that held the copy is private (ADR-0009 D4, A14).'

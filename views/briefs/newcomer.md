@@ -970,7 +970,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (2)</summary>
 
 - The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text. (caveat) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
-- A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g). (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+- The OSF identifier m9h6g identifies a user account. It provides no DAAT Crystal protocol registration. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 

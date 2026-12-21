@@ -28,8 +28,8 @@
 - ASRP contributor: [Publishing rules](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/agents/PUBLISHING.md)
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.0 MB, raw file)
-- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.6 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~1.9 MB, raw file)
+- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.5 MB, raw file)
 
 ## Topic pages
 - [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows

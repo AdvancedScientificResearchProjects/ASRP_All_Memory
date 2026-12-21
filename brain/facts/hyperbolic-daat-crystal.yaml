@@ -2,14 +2,14 @@ entity: hyperbolic-daat-crystal
 visibility: public
 facts:
 - id: hyperbolic-daat-crystal.osf-m9h6g
-  claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+  claim: DAAT material cites osf.io/m9h6g for a protocol. The identifier resolves to a user account.
   status: stated
   source: https://osf.io/m9h6g
   as_of: 2026-03
   checked: '2026-12-20'
   external: caveat
-  say_en: A DAAT Crystal protocol is registered on OSF (osf.io/m9h6g).
-  say_ru: Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g).
+  say_en: The OSF identifier m9h6g identifies a user account. It provides no DAAT Crystal protocol registration.
+  say_ru: Идентификатор OSF m9h6g ведёт на учётную запись пользователя. Он не подтверждает регистрацию протокола DAAT Crystal.
   supersedes: null
   origin: closed ASRP materials
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras

@@ -184,12 +184,12 @@ In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast 
 
 ### `hyperbolic-saccharomyces.k-evidence`
 
-Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
+Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/findings.yaml#L1
-- **Say (EN):** Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
-- **Говорить (RU):** Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.
+- **Say (EN):** Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
+- **Говорить (RU):** Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.
 
 <a id="hyperbolic-saccharomyces.k-order-reflects-channel"></a>
 

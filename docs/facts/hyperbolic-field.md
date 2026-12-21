@@ -21,8 +21,8 @@ Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (n
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
-- **Say (EN):** Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
-- **Говорить (RU):** Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
+- **Say (EN):** JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
+- **Говорить (RU):** JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
 
 <a id="hyperbolic-field.plasma-yeast-dependency"></a>
 

@@ -10,8 +10,8 @@ The only paper said to validate the device is ASRP's own self-published article 
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+- **Say (EN):** The only paper cited as validation is ASRP’s own article. Its uniqueness is not proven.
+- **Говорить (RU):** В обоснование приведена только собственная статья ASRP. Её уникальность не доказана.
 
 <a id="inspira-x.k-3"></a>
 
