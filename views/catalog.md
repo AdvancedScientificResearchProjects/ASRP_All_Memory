@@ -76,8 +76,8 @@
 | `era-2017-founding` | Era 2017-2019: founding and first copyrights | 0 | unknown |
 | `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 9 | closed |
 | `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | unknown |
-| `era-2024-kz` | Era 2024: Kazakhstan entity, media licence, first patent filings | 0 | unknown |
-| `era-2025-patents` | Era 2025: patent filings, accreditations, LLC reinstatement | 0 | unknown |
+| `era-2024-kz` | Era 2024: Kazakhstan entity, media licence | 0 | unknown |
+| `era-2025-patents` | Era 2025: first patent filings, accreditations, LLC reinstatement | 0 | unknown |
 | `era-2026-studies` | Era 2026: hyperbolic-field studies, self-published journal | 0 | unknown |
 
 ## event (13)
@@ -342,7 +342,7 @@
 | `tarot` | Tarot course (12th Arcanum school; platform course and repo tarot-course) | 2 | active |
 | `ref-task-force-1996-hrv` | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996 | 2 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles) | 10 | active |
-| `pub-gms-gfs-whitepaper` | Technological Transformations — GMS / GFS architectural whitepaper | 4 | unknown |
+| `pub-gms-gfs-whitepaper` | Technological Transformations — GMS / GFS architectural whitepaper | 5 | unknown |
 | `ref-tegmark-2000-decoherence` | Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000 | 3 | active |
 | `artifacts-lecture-2020-03-22` | Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively… | 0 | unknown |
 | `ref-tononi-2008-iit` | Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… | 2 | active |

@@ -646,17 +646,17 @@
    "@type": "Thing",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2024-kz",
    "identifier": "era-2024-kz",
-   "name": "Era 2024: Kazakhstan entity, media licence, first patent filings",
+   "name": "Era 2024: Kazakhstan entity, media licence",
    "additionalType": "era",
-   "alternateName": "Эра 2024: казахстанское юрлицо, медиа-лицензия, первые патентные подачи"
+   "alternateName": "Эра 2024: казахстанское юрлицо, медиа-лицензия"
   },
   {
    "@type": "Thing",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2025-patents",
    "identifier": "era-2025-patents",
-   "name": "Era 2025: patent filings, accreditations, LLC reinstatement",
+   "name": "Era 2025: first patent filings, accreditations, LLC reinstatement",
    "additionalType": "era",
-   "alternateName": "Эра 2025: патентные подачи, аккредитации, восстановление LLC"
+   "alternateName": "Эра 2025: первые патентные подачи, аккредитации, восстановление LLC"
   },
   {
    "@type": "Thing",
@@ -7732,7 +7732,7 @@
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2024-10-06",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -10633,13 +10633,13 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gfs.idea-first-text-2024-10-06",
    "identifier": "gfs.idea-first-text-2024-10-06",
-   "text": "The earliest GFS-precursor text in ASRP media is the interview \"You have - match!\" (publication_date 2024-10-06): Banchenko says that when processing employees' dreams \"before a person consciously makes a decision ... their subconscious has already formed certain intentions\", which can be \"predicted in advance\". It predates the first GFS Kazpatent filing of 2024-11-27 by 52 days.",
+   "text": "The earliest GFS-precursor text in ASRP media is the interview \"You have - match!\" (publication_date 2024-10-06): Banchenko says that when processing employees' dreams \"before a person consciously makes a decision ... their subconscious has already formed certain intentions\", which can be \"predicted in advance\". It predates the GFS Kazpatent application KZ 2025/1096.1, filed 2025-11-08 per the Patents Hub card.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs"
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2024-10-06",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -17239,6 +17239,25 @@
    "keywords": [
     "status: stated",
     "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.marketing-date-oct-2024",
+   "identifier": "pub-gms-gfs-whitepaper.marketing-date-oct-2024",
+   "text": "The marketing hub's credentials timeline dates the GMS/GFS whitepaper \"Oct 2024\"; the Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13. The memory follows the Research Hub and the DOI record.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "external use: no"
    ]
   },
   {
