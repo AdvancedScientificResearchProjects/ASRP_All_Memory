@@ -162,6 +162,9 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
     rel = f.relative_to(ROOT)
     for r, href in re.findall(r"\[f:([^\]\s]+)\]\(([^)\s]*)\)", t):
         path, _, anchor = href.partition("#")
+        if r == "private":
+            out.append(f"{rel}: [f:private] must not be a link")
+            continue
         want = fent.get(r)
         if want is None:
             continue  # unknown id is reported by the existence check
@@ -169,6 +172,9 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
             out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}.md")
         if anchor != r:
             out.append(f"{rel}: [f:{r}] link anchor #{anchor} != #{r}")
+        card = ROOT / "docs/facts" / f"{want}.md"
+        if not card.exists() or f'<a id="{r}">' not in card.read_text(encoding="utf-8"):
+            out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}.md (no public card)")
     return out
 
 
