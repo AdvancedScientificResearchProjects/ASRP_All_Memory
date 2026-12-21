@@ -5,6 +5,7 @@ facts:
   claim: The author says that during his 'scientific research' period at a closed educational institution called 'the Tradition',
     after returning from London to Russia and meeting a mentor, he was given a 'Genetic Bracelet'; no date is given.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
   as_of: '2021-06-23'
   checked: '2026-11-20'
@@ -17,6 +18,7 @@ facts:
   claim: He describes it as a silicon-based data store holding genome-sequence data, apparently of other advanced civilizations,
     in encrypted form, worn on the left wrist to pass 'epigenetic information'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
   as_of: '2021-06-23'
   checked: '2026-11-20'
@@ -29,6 +31,7 @@ facts:
   claim: He says one recorded sequence belonged to a representative of the Zeta Reticuli civilization, the one Lazar speaks
     of, though he then knew nothing about Lazar.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:15
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
@@ -43,6 +46,7 @@ facts:
   claim: He says the idea of the 'Tradition' was that epigenetic activation of such a sequence would give direct (psychokinetic)
     control of a vimana and its navigation computer.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:21
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
@@ -57,6 +61,7 @@ facts:
   claim: He says he wore the camouflaged bracelet continuously for about a year; his own focus was human psychic abilities
     rather than the sequence.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
   as_of: '2021-06-23'
   checked: '2026-11-20'
@@ -69,6 +74,7 @@ facts:
   claim: The author asserts that anomalous-aerial-phenomenon technologies are known to initiated people and agencies of various
     countries and traded on a closed market.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:29
   as_of: '2021-06-23'
   checked: '2026-11-20'
@@ -81,6 +87,7 @@ facts:
   claim: The author says two screen works (District 9 and the series Taken) and a former intelligence officer's remark that
     Hollywood adapts real stories helped him fit his stories into one picture.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:33
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:37

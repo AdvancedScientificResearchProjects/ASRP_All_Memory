@@ -4,6 +4,7 @@ facts:
 - id: kapustin-dream-match-search.definition
   claim: 'Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
@@ -17,6 +18,7 @@ facts:
     matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index
     and notifies on a match.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553

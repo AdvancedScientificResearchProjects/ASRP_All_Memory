@@ -5,6 +5,7 @@ facts:
   claim: 'Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); ''rating
     substrate on QRL'' is [design], not implemented.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'

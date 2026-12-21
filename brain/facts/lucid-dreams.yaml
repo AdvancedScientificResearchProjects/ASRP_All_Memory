@@ -13,13 +13,17 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:62
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:39
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
+  - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:31
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on
-    the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка — на сайте школы. Курс
-    подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+    the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method,
+    and is not medical advice.
+  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Курс
+    подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
   origin: agent:2026-12-21
   supersedes: null
-  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+  note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review fixes
+    (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
+    left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

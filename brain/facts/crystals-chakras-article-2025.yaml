@@ -39,6 +39,7 @@ facts:
     modes of tissue), and crystals as a physical model of resonant structures that could couple to tissue through piezoelectricity,
     electromagnetic resonance and possibly quantum coherence.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   derived_from: [doc:crystals]
   independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:83
@@ -62,6 +63,7 @@ facts:
     plexus and thyroid; third eye - cavernous plexus and pituitary; crown - pineal gland and cerebral cortex. It calls this
     mapping a hypothesis based on co-location that "must be treated carefully".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:55
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:67
@@ -80,6 +82,7 @@ facts:
     own resonant modes and high Q-factor (the quartz resonator), which makes them sensitive to contact with biological layers
     (the basis of QCM biosensors).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:87
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:89
@@ -98,6 +101,7 @@ facts:
     disturbance into local potentials; resonant energy transfer when frequency components coincide; modification of ultra-weak
     photon emission; secondary effects through afferent activation of the autonomic network and a neuro-endocrine response.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:95
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:97
@@ -116,6 +120,7 @@ facts:
     calibration questions that "prevent unambiguous conclusions"; claims of complex information fields with quantum coherence
     "remain disputed".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   derived_from: [doc:crystals]
   independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:103
@@ -150,6 +155,7 @@ facts:
     s with eyes closed while counting; in 18 of 20 (90%) delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels.
     This is the article''s account of an outside study; the article does not mention a control object or blinding.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:121
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:119
@@ -169,6 +175,7 @@ facts:
     in a quartz crystal, checked by pendulum dowsing; electrical/magnetic instruments showed no standard effects. The article
     itself calls the approach speculative and subjective and says it "requires very strict scientific validation".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:135
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:129
@@ -185,6 +192,7 @@ facts:
   claim: The article says tourmaline emits in the far infrared and can generate negative ions, linked by cited papers to changes
     of cell-membrane potential and lower oxidative stress; these are the article's readings of outside papers.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:111
   as_of: '2025-09-29'
   checked: '2026-11-21'

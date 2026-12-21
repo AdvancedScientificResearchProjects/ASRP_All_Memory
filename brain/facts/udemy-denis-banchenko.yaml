@@ -4,6 +4,7 @@ facts:
 - id: udemy-denis-banchenko.profile
   claim: 'Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 reviews); an external course platform.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://www.udemy.com/user/denis-banchenko/
   as_of: '2026-11-19'
   checked: '2026-11-19'

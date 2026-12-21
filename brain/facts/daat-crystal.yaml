@@ -5,6 +5,7 @@ facts:
   claim: 'DAAT Crystal: product name of a ''crystal'' based on FBHFS; the stack crystal + Inspira-X + neurointerface is [stated]
     by the website; the expansion of DAAT is not found in the corpus.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'

@@ -35,6 +35,7 @@ facts:
   claim: The review covers practitioner-delivered biofield therapies (Reiki, therapeutic touch, healing touch). It gives no
     evidence about crystals or devices and should not be cited for a crystal claim in either direction.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1007/s12529-009-9062-4
   as_of: '2026-12-20'
   checked: '2026-12-20'

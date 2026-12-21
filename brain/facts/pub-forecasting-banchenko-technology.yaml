@@ -4,6 +4,7 @@ facts:
 - id: pub-forecasting-banchenko-technology.doi
   claim: Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   derived_from: [doi:10.33425/2690-8077.1119]
   independent_sources: 0
   source: https://doi.org/10.33425/2690-8077.1119
@@ -25,6 +26,7 @@ facts:
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553
@@ -43,6 +45,7 @@ facts:
 - id: pub-forecasting-banchenko-technology.published-2024
   claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   as_of: '2024'
   checked: '2026-12-20'
@@ -54,6 +57,7 @@ facts:
 - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
   claim: 'Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553
@@ -128,6 +132,7 @@ facts:
     the prophetic nature'' of a dream and receive bonuses. No counts of users, dreams matched or confirmations are given for
     this pipeline.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
@@ -260,6 +265,7 @@ facts:
     A straight-line fit over the ten rows printed in Table 1 gives r = 0.433, R2 = 0.187, p = 0.21. The analysed data may
     differ from the printed table; this does not say the paper's R2 is wrong, and neither value is significant.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553

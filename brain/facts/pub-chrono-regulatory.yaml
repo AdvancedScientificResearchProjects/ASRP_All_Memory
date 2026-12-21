@@ -6,6 +6,7 @@ facts:
     experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
     on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   derived_from: [doi:10.66082/asrp-2026-003]
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-003
@@ -101,6 +102,7 @@ facts:
   claim: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the
     hyperbolic field; Crossref deposit carries 2026-07-18.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-07-19'
   checked: '2026-12-20'
@@ -300,6 +302,7 @@ facts:
 - id: pub-chrono-regulatory.caveat-no-ethics
   claim: The published article 003 reports no ethical approval and no informed consent of donors.
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-11-19'
   checked: '2026-12-20'

@@ -124,6 +124,7 @@ facts:
   claim: 'Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No fermentation, gas, OD600 or kinetics
     are in the repo; LME was not run.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -138,6 +139,7 @@ facts:
     says ''not yet a reproducible effect''; CH19 not confirmed in this batch (area -7.6 % but all fields smaller); the ''blue
     whales'' claim is not sourced anywhere.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -153,6 +155,7 @@ facts:
     was first committed 2026-06-10 after the data (2026-04-19..22) and report of 06-09 and contains the result; registration
     DOI ''TBD - pending''; blinding only at assessment; the CH17+CH19 group is absent from data.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -167,6 +170,7 @@ facts:
   claim: 'Claim: methylene-blue protocol registered. The analysed batch was unstained (confirmed by the researcher): density,
     not viability.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -182,14 +186,15 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: ok
   say_en: The yeast image set has 990 files of which only 198 are dated.
-  say_ru: 'Набор изображений: 990 файлов (972 HEIC + 18 PNG), датированы только 198 (2026-04-19…04-22), 792 без даты; один
-    образец (цикл 2, контроль, питательная среда, реплика 1) исключён - Пересчитано `tools/facts.py`'
+  say_ru: В наборе изображений дрожжей 990 файлов, из них датированы только 198.
   ledger: S-SAC-7
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.s-sac-7@2026-11-19
   origin: closed ASRP materials
+  note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (the extra file-type split, dates
+    and tool name moved out; they stay in the claim).'
 - id: hyperbolic-saccharomyces.oq-sac-1
   claim: 'The preregistration file contains an already-obtained result (''found: raises cell count x1.6-1.8'') and was first
     committed 2026-06-10 after data and report; the early README made fermentation primary while the file has cell count,
@@ -259,6 +264,7 @@ facts:
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
   claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
   status: stated
+  provenance: {"author": "unknown", "publisher": "osf.io", "archive": "unknown"}
   source: https://osf.io/vxkum
   as_of: '2026-04-04'
   checked: '2026-12-20'
@@ -447,6 +453,7 @@ facts:
     i.e. 4 dishes per condition per cycle; one of them (cycle 2, control, nutrient, replicate 1) is the spilled sample. Counted
     by the agent on 2026-11-20 from the set/channel/exposure/replicate columns.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
   as_of: '2026-06-09'
   checked: '2026-11-21'
@@ -463,6 +470,7 @@ facts:
     cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0
     in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:2-399
   as_of: '2026-11-20'
   checked: '2026-12-21'
@@ -487,6 +495,7 @@ facts:
     make a field sharper or sharper focus raises the count. In the 24-image pilot key (results/llm_blind/KEY.json, 6 images
     per channel) mean focus is 15164 for CH17 against 10614 for control.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/results/cv_analysis/white_counts.csv:1
   as_of: '2026-11-20'
   checked: '2026-11-21'
@@ -503,6 +512,7 @@ facts:
     CH0 0.141 (24 fields), CH17 0.189 (62), CH19 0.134 (48), CH21 0.246 (48); the report text gives only the CH0 and CH21
     values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   derived_from:
   - series:yeast
   independent_sources: 1
@@ -529,6 +539,7 @@ facts:
     5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM). No chart shows
     cycle 1, no photo shows the emitter, a dish in place, or a person.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:83
   as_of: '2026-11-19'
   checked: '2026-11-21'
@@ -544,6 +555,7 @@ facts:
     the pull request changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed. The
     visibility of the repository on that date is not established; it is public on GitHub as of 2026-12-21.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/compare/8230757...58bd4cdf8bb6ac91b9c4fe3e48047f996884e85b
   as_of: '2026-11-20'
   checked: '2026-12-21'
@@ -562,8 +574,8 @@ facts:
   claim: The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)'
     to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on
     2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic
-    irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported.
-    Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
+    irradiation 'system A' and 'system B' and describes work still to be done. Files attached to the OSF project and the plasma
+    repository's own reports were not checked in that reading.
   status: proven
   source: https://doi.org/10.17605/OSF.IO/GWA9E
   also:
@@ -575,9 +587,13 @@ facts:
   external: caveat
   say_en: The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
   say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E; also + DESIGN.md:46 (yeast-side attribution). The reading note asrp2026chrono_osf.md is not in the repository at the pin or on main; the sentence about it awaits the claim-narrowing PR."
+  note: 'pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E; also
+    + DESIGN.md:46 (yeast-side attribution). The reading note asrp2026chrono_osf.md is not in the repository at the pin or
+    on main; the sentence about it awaits the claim-narrowing PR. New version 2026-12-21 (round 4 narrowing): sentence "The
+    reading note''s verdict is misreported" removed: the reading note does not exist in the repository, so no document backs
+    it.'
   basis: registration text (public OSF API) plus ASRP documents
 - id: hyperbolic-saccharomyces.literature-base-40
   claim: 'The yeast study''s literature base (references/sources.json, 2026-11-20) has 40 sources, 38 verified against Crossref,
@@ -602,6 +618,7 @@ facts:
     in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and
     the CH19 division-rate hypothesis is not supported.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:5-9
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -618,16 +635,17 @@ facts:
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
 - id: hyperbolic-saccharomyces.k-evidence
-  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
     2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
     2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
-  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
+  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
     них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
@@ -636,6 +654,7 @@ facts:
   claim: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control
     (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -655,6 +674,7 @@ facts:
   claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
     or analysis artefact.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:145
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -671,6 +691,7 @@ facts:
 - id: hyperbolic-saccharomyces.k-ch19-division-not-supported
   claim: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -690,6 +711,7 @@ facts:
   claim: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are
     untested, and the registered programme has not yet produced data.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -710,6 +732,7 @@ facts:
   claim: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
     7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -729,6 +752,7 @@ facts:
     T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
     for this emitter, and the studies differ in field type, dose and endpoint.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -750,6 +774,7 @@ facts:
   claim: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
     common class weights. Both use the same observations. The direction depends on composition.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -769,6 +794,7 @@ facts:
   claim: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
     assignments give +82.81%. This is not a rate measurement.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -788,6 +814,7 @@ facts:
   claim: The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all
     398 rows, so their agreement is not independent confirmation.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
   as_of: '2026-12-21'
   checked: '2026-12-21'

@@ -6,6 +6,7 @@ facts:
     1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable
     32, unresolved 133; 237 before merging duplicates), 30 run records.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/knowledge/manifest.yaml:4
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -26,6 +27,7 @@ facts:
   claim: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
     154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/knowledge/README.md:1
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -46,6 +48,7 @@ facts:
     3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified:
     pending 20, pass 10, none 1.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -68,6 +71,7 @@ facts:
   claim: 'media-documents checks the repository''s own statements against outside sources in 76 findings: unconfirmed 55,
     consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/knowledge/README.md:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -97,6 +101,7 @@ facts:
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -112,6 +117,7 @@ facts:
     study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -134,6 +140,7 @@ facts:
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -149,6 +156,7 @@ facts:
     18, unconfirmed 5, contradicted 3 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
   note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -164,6 +172,7 @@ facts:
     17 (остаются open); в памяти фактами — 24, владельцу — 5 (коммерция, деньги, ИС, юридическое, люди).'
   note: Open (failed) claims are leads, not findings; they are never imported.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -183,6 +192,7 @@ facts:
   note: Hub claim media-documents:c-mild-taught-the-same-way-without-source (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -208,6 +218,7 @@ facts:
   note: Hub claim media-documents:c-accessible-to-anyone-vs-hard-and-rare (11 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -228,6 +239,7 @@ facts:
   note: Hub claim media-documents:c-induction-devices-promised-vs-not-reliable (8 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -245,6 +257,7 @@ facts:
   note: Hub claim media-documents:c-brain-imaging-confirms-lucidity-unnamed-studies (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -264,6 +277,7 @@ facts:
   note: Hub claim media-documents:c-clinical-use-nightmares-and-ptsd (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -283,6 +297,7 @@ facts:
   note: Hub claim media-documents:c-lucid-rehearsal-improves-skills (3 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -308,6 +323,7 @@ facts:
   note: Hub claim media-documents:c-banchenko-algorithm-presented-as-working-method (11 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -329,6 +345,7 @@ facts:
   note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (7 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -354,6 +371,7 @@ facts:
   note: Hub claim media-documents:c-algorithm-content-drifts-across-documents (4 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -376,6 +394,7 @@ facts:
   note: Hub claim media-documents:c-arcanum12th-presented-as-research-product (8 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -395,6 +414,7 @@ facts:
   note: Hub claim media-documents:c-dream-sync-retold-as-aim-not-result (6 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -414,6 +434,7 @@ facts:
   note: Hub claim media-documents:c-sync-brain-rhythms-stronger-than-pilot (4 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -436,6 +457,7 @@ facts:
   note: Hub claim media-documents:c-predictive-dreams-recur-without-accuracy (9 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -455,6 +477,7 @@ facts:
   note: Hub claim media-documents:c-gfs-gms-dataflow-asserted (4 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -479,6 +502,7 @@ facts:
   note: Hub claim media-documents:c-grivtsova-method-retold-without-limits (8 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -502,6 +526,7 @@ facts:
   note: Hub claim media-documents:c-lazar-element-115-shared-frame (7 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -524,6 +549,7 @@ facts:
   note: Hub claim media-documents:c-shared-dreams-reported-but-not-accepted (6 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -545,6 +571,7 @@ facts:
   note: Hub claim media-documents:c-what-a-dream-is-differs (8 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -564,6 +591,7 @@ facts:
   note: Hub claim media-documents:c-castaneda-as-vocabulary (3 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -586,6 +614,7 @@ facts:
   note: Hub claim media-documents:c-guests-decline-the-questions-premises (9 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -607,6 +636,7 @@ facts:
   note: Hub claim media-documents:c-explainer-cluster-cites-itself (6 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -626,6 +656,7 @@ facts:
   note: Hub claim media-documents:c-history-pieces-name-figures-not-passages (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -651,6 +682,7 @@ facts:
   note: Hub claim media-documents:c-texts-contradict-themselves (8 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -673,6 +705,7 @@ facts:
   note: Hub claim media-documents:c-health-claims-without-evidence (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
