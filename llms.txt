@@ -889,7 +889,7 @@ Review snapshot: 2026-12-21.
 | pub-forecasting-banchenko-technology.venue-status-2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-gms-gfs-whitepaper.doi | 2026-11-20 | 2027-11-20 | current |
 | pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2027-12-21 | current |
-| pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-11-20 | 2027-11-20 | current |
+| pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.published-2025-01 | 2026-12-20 | 2027-12-20 | current |
 | pub-gms-gfs-whitepaper.submit-accept-2024-12 | 2026-11-20 | 2027-11-20 | current |
 | pub-grivtsova-stress.dates-and-pages | 2026-11-21 | 2027-11-21 | current |
