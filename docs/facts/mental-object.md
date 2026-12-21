@@ -40,6 +40,6 @@ The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), 
 
 - **Status:** proven · **as of** 2025-01-23 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
 - **Say (EN):** Mental Object is a 2025 whitepaper concept.
 - **Говорить (RU):** Mental Object - понятие white paper 2025 года.

@@ -199,6 +199,6 @@ The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-0
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L490
 - **Say (EN):** The journal has three articles with DOIs under ASRP's own prefix.
 - **Говорить (RU):** В журнале три статьи с DOI под собственным префиксом ASRP.
