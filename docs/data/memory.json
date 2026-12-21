@@ -1179,7 +1179,7 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The map lists DARPA BAA proposal-portal access (2025-09-16) under 'Accreditations & Credentials'; it is registration in a submission portal, not an award.",
    "external": "no",
    "id": "asrp-ecosystem-map.accreditation-framing",
@@ -1203,38 +1203,38 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate; its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.",
    "external": "caveat",
    "id": "asrp-ecosystem-map.designed-data-flow",
    "neuron": "asrp-ecosystem-map",
    "say_en": "The data flow from school and bot into forecasts is a design, not a documented working pipeline.",
    "say_ru": "Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:56",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:64",
    "status": "stated"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.",
    "external": "caveat",
    "id": "asrp-ecosystem-map.gms-meta-cluster",
    "neuron": "asrp-ecosystem-map",
    "say_en": "GMS is the umbrella concept that ties five projects together on paper.",
    "say_ru": "GMS — зонтичная концепция, связывающая пять проектов на бумаге.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:114",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:128",
    "status": "stated"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface) and as an ASRP.drift module; the DAAT study does not combine them.",
    "external": "caveat",
    "id": "asrp-ecosystem-map.inspira-in-daat-stack",
    "neuron": "asrp-ecosystem-map",
    "say_en": "Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.",
    "say_ru": "Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:96",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:112",
    "status": "stated"
   },
   {
@@ -1575,7 +1575,7 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence table marks this NOT VERIFIED.",
    "external": "no",
    "id": "asrp-ecosystem-map.one-account-claim",
@@ -1587,7 +1587,7 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The map's 22 named patron amounts re-add to about 164.1 thousand USD (rounded to about 165 thousand); that the patrons actually paid is STATED only, with no payment records in the repository.",
    "external": "no",
    "id": "asrp-ecosystem-map.patron-figure",
@@ -1606,7 +1606,7 @@
    "neuron": "asrp-ecosystem-map",
    "say_en": "The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.",
    "say_ru": "Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.",
-   "source": "sources/ecosystem-map/docs/ROADMAP.md:63",
+   "source": "sources/ecosystem-map/docs/ROADMAP.md:91",
    "status": "stated"
   },
   {
@@ -1623,7 +1623,7 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The map says a UK entity is under corporate-status reinstatement (NOT VERIFIED on the page); Companies House shows the entity dissolved on 2019-03-26.",
    "external": "no",
    "id": "asrp-ecosystem-map.uk-reinstatement-claim",
@@ -2703,14 +2703,14 @@
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles served from the press archive.",
    "external": "caveat",
    "id": "asrp-media.about-us-seven-topics-stated",
    "neuron": "asrp-media",
    "say_en": "Describe the block as third-party mentions archived in the press repo, not as a count of outlets.",
    "say_ru": "Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:180",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223",
    "status": "stated"
   },
   {
@@ -3015,14 +3015,14 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style articles'.",
    "external": "caveat",
    "id": "asrp-media.journal-listed-as-channel",
    "neuron": "asrp-media",
    "say_en": "Say 'ASRP.science is ASRP's own journal'; no peer review is documented.",
    "say_ru": "ASRP.science — собственный журнал; рецензирование не задокументировано.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:84",
    "status": "stated"
   },
   {
@@ -3891,7 +3891,7 @@
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page and was not compared with it.",
    "external": "no",
    "id": "asrp.team-roles-stated",
@@ -4587,7 +4587,7 @@
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Banchenko is founder and CEO of ASRP per the team table and the Florida registry listing; his title differs in one study metadata file (see asrp.banchenko-title-conflict).",
    "external": "caveat",
    "id": "denis-banchenko.role-founder-ceo",
@@ -4839,14 +4839,14 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.",
    "external": "ok",
    "id": "facebook-asrp-tech.crosspost",
    "neuron": "facebook-asrp-tech",
    "say_en": "ASRP has a Facebook page used for cross-posting.",
    "say_ru": "У ASRP есть страница в Facebook для кросс-постинга.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:138",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183",
    "status": "stated"
   },
   {
@@ -6663,14 +6663,14 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Instagram @asrp.media is active (login-gated preview); cross-post.",
    "external": "ok",
    "id": "instagram-asrp-media.crosspost",
    "neuron": "instagram-asrp-media",
    "say_en": "ASRP cross-posts on Instagram.",
    "say_ru": "ASRP кросс-постит в Instagram.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:140",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:185",
    "status": "stated"
   },
   {
@@ -6795,14 +6795,14 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second company page and project groups ASRP.art / ASRP.science): 50-65 followers, 8 employees, St. Petersburg FL; LinkedIn is the highest-yield B2B channel. Reach is stated, not verified.",
    "external": "caveat",
    "id": "linkedin-asrp-llc.company-page",
    "neuron": "linkedin-asrp-llc",
    "say_en": "ASRP has a LinkedIn company page with about 50+ followers.",
    "say_ru": "У ASRP есть страница компании в LinkedIn (50+ подписчиков).",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:111",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:156",
    "status": "stated"
   },
   {
@@ -7311,7 +7311,7 @@
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI model of the dream-research study is attributed to him.",
    "external": "caveat",
    "id": "mykhailo-kapustin.role-cto",
@@ -7359,7 +7359,7 @@
   },
   {
    "as_of": "2026-07-14",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Founder-disclosed claim: about $165k cumulative patron funding 'confirmed' from 22+ contributors; no bank statement or third-party confirmation; inherited verbatim into the v1 commerce canon.",
    "external": "ok",
    "id": "patrons.c4-165k",
@@ -7371,26 +7371,26 @@
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The page evidence table marks \"patrons actually paid these amounts\" as STATED: no payment records in the repository, and the Russian text says \"accumulated\" not \"confirmed\".",
    "external": "no",
    "id": "patrons.payments-not-documented",
    "neuron": "patrons",
    "say_en": "Patron contributions are founder-disclosed; payment records are not in the corpus.",
    "say_ru": "Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.",
-   "source": "sources/ecosystem-map/docs/FUNDING.md:75",
+   "source": "sources/ecosystem-map/docs/FUNDING.md:77",
    "status": "stated"
   },
   {
    "as_of": "2026-11-17",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the \"about $165k\" figure is that sum rounded.",
    "external": "ok",
    "id": "patrons.table-sums-164k",
    "neuron": "patrons",
    "say_en": "The patron figure is the sum of the public list on the company site.",
    "say_ru": "Цифра по патронам - сумма публичного списка.",
-   "source": "sources/ecosystem-map/docs/FUNDING.md:74",
+   "source": "sources/ecosystem-map/docs/FUNDING.md:76",
    "status": "proven"
   },
   {
@@ -7402,43 +7402,43 @@
    "neuron": "pinterest-boards-planned",
    "say_en": "These channels are planned and not yet launched.",
    "say_ru": "Эти каналы запланированы, но ещё не запущены.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:142",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187",
    "status": "stated"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while the ecosystem map lists DAAT Crystal as its own product component.",
    "external": "caveat",
    "id": "portfolio.daat-product-not-a-row",
    "neuron": "portfolio",
    "say_en": "On the site DAAT Crystal appears only as a study.",
    "say_ru": "На сайте DAAT Crystal представлен только исследованием.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:99",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:115",
    "status": "proven"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "ASRP.dance is described by the ecosystem map as a research-project stage with no published study; its activation target is a target, not a result; the map's own evidence table marks this as stated.",
    "external": "caveat",
    "id": "portfolio.dance-no-study",
    "neuron": "portfolio",
    "say_en": "ASRP.dance is a concept with no published study.",
    "say_ru": "ASRP.dance — концепция без опубликованного исследования.",
-   "source": "sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:92",
+   "source": "sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:108",
    "status": "stated"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-21",
+   "checked": "2026-12-21",
    "claim": "ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grown ... under hyperbolic + quantum field exposure' under Active Development; no experiment, prototype or product document for it is in the sources, and its base is the hyperbolic platform family.",
    "external": "caveat",
    "id": "portfolio.fashion-listing-only",
    "neuron": "portfolio",
    "say_en": "ASRP.fashion is a product idea; no prototype is documented.",
    "say_ru": "ASRP.fashion — продуктовая идея; прототип не задокументирован.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:98",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:114",
    "status": "stated"
   },
   {
@@ -11583,14 +11583,14 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md); the page returned 403 to automated checks (not verified).",
    "external": "caveat",
    "id": "researchgate-lab.profiles",
    "neuron": "researchgate-lab",
    "say_en": "ASRP has a ResearchGate lab profile.",
    "say_ru": "У ASRP есть профиль лаборатории на ResearchGate.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:175",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:218",
    "status": "stated"
   },
   {
@@ -11883,26 +11883,26 @@
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article text; the account link, journal links from media and school-to-study biodata are claims without evidence.",
    "external": "no",
    "id": "school-media-journal.flows-evidence",
    "neuron": "school-media-journal",
    "say_en": "Say which links are shown and which are plans.",
    "say_ru": "Говорить, какие связи показаны, а какие — планы.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:149",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:157",
    "status": "open"
   },
   {
    "as_of": "2026-11-20",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response, autonomic metrics) that feeds publications, GFS forecasts and GMS tokens; marked NOT VERIFIED.",
    "external": "no",
    "id": "school-to-research-participants.biodata-claim-not-verified",
    "neuron": "school-to-research-participants",
    "say_en": "Do not claim the school collects participants' biodata or that it feeds forecasts.",
    "say_ru": "Не утверждать, что школа собирает биоданные учеников и питает прогнозы.",
-   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:154",
+   "source": "sources/ecosystem-map/docs/ECOSYSTEM.md:162",
    "status": "open"
   },
   {
@@ -11914,7 +11914,7 @@
    "neuron": "school-to-research-participants",
    "say_en": "Statement of the funnel design; the code ingests free-text dreams only.",
    "say_ru": "Описание воронки; код принимает только текст снов.",
-   "source": "sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:80",
+   "source": "sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:112",
    "status": "stated"
   },
   {
@@ -12303,26 +12303,26 @@
   },
   {
    "as_of": "2026-06-30",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (stated, as of 2026-Q2, not re-measured); content is mostly derivative.",
    "external": "caveat",
    "id": "tiktok-asrp-tech.main-reach",
    "neuron": "tiktok-asrp-tech",
    "say_en": "ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).",
    "say_ru": "Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:123",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:168",
    "status": "stated"
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under different handles is ONE entity (identity = concept, not handle).",
    "external": "ok",
    "id": "tiktok-asrp-tech.same-brand-as-asrptech",
    "neuron": "tiktok-asrp-tech",
    "say_en": "The same brand uses different handles on different platforms.",
    "say_ru": "Один бренд использует разные хэндлы на разных платформах.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:107",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:152",
    "status": "proven"
   },
   {
@@ -12910,7 +12910,7 @@
    "neuron": "vidrush",
    "say_en": "Social posts are mostly automated derivatives of a few primary sources.",
    "say_ru": "Соцпосты — в основном автоматические производные от нескольких первичных источников.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:37",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51",
    "status": "stated"
   },
   {
@@ -13095,26 +13095,26 @@
   },
   {
    "as_of": "2026-11-19",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "X (Twitter) @ASRPtech is active; announcements.",
    "external": "ok",
    "id": "x-asrptech.announcements",
    "neuron": "x-asrptech",
    "say_en": "ASRP posts announcements on X.",
    "say_ru": "ASRP публикует анонсы в X.",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:139",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184",
    "status": "stated"
   },
   {
    "as_of": "2026-06-30",
-   "checked": "2026-11-20",
+   "checked": "2026-12-21",
    "claim": "YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere else.",
    "external": "caveat",
    "id": "youtube-asrptech.main-reach",
    "neuron": "youtube-asrptech",
    "say_en": "ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).",
    "say_ru": "Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).",
-   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:129",
+   "source": "sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:174",
    "status": "stated"
   }
  ],

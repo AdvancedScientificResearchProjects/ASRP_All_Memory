@@ -28,9 +28,9 @@ facts:
   status: refuted
   source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
   also:
-  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:90
+  - sources/ecosystem-map/docs/LEGAL_ENTITIES.md:94
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The UK entity is dissolved; no reinstatement is documented.
   say_ru: Британское юрлицо ликвидировано; восстановление не документировано.
@@ -43,10 +43,10 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/FUNDING.md:21
   also:
-  - sources/ecosystem-map/docs/FUNDING.md:74
-  - sources/ecosystem-map/docs/FUNDING.md:75
+  - sources/ecosystem-map/docs/FUNDING.md:76
+  - sources/ecosystem-map/docs/FUNDING.md:77
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: About 165 thousand USD from patrons is the project's own figure, not independently confirmed.
   say_ru: Около 165 тыс. USD от патронов — собственная цифра проекта, независимо не подтверждена.
@@ -60,7 +60,7 @@ facts:
   status: proven
   source: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:59
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: DARPA portal access is registration for submitting proposals, not a credential of partnership.
   say_ru: Доступ к порталу DARPA — регистрация для подачи заявок, а не партнёрство.
@@ -89,13 +89,13 @@ facts:
     publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate;
     its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.
   status: stated
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:56
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:64
   also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:60
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:154
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:155
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:74
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:162
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:163
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The data flow from school and bot into forecasts is a design, not a documented working pipeline.
@@ -106,11 +106,11 @@ facts:
   claim: The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface)
     and as an ASRP.drift module; the DAAT study does not combine them.
   status: stated
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:96
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:112
   also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:99
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:115
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built.
@@ -122,12 +122,12 @@ facts:
   claim: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money
     into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
   status: stated
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:114
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:23
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:109
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:123
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: GMS is the umbrella concept that ties five projects together on paper.
@@ -140,9 +140,9 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
   also:
-  - sources/ecosystem-map/docs/ECOSYSTEM.md:149
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:157
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A single account for all services is a claim with no evidence.
@@ -175,10 +175,10 @@ facts:
     grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same
     list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
   status: stated
-  source: sources/ecosystem-map/docs/ROADMAP.md:63
+  source: sources/ecosystem-map/docs/ROADMAP.md:91
   also:
-  - sources/ecosystem-map/docs/ROADMAP.md:21
-  - sources/ecosystem-map/docs/ROADMAP.md:65
+  - sources/ecosystem-map/docs/ROADMAP.md:24
+  - sources/ecosystem-map/docs/ROADMAP.md:93
   as_of: '2026-12-12'
   checked: '2026-12-21'
   external: 'no'

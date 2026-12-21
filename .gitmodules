@@ -3,7 +3,7 @@
 	url = ../ASRP_ecosystem_marketing.git
 [submodule "sources/knowledge/media-documents"]
 	path = sources/knowledge/media-documents
-	url = ../asrp.media-documents.git
+	url = ../ASRP_ASRP.media_Documents.git
 	update = none
 [submodule "sources/knowledge/arcanum12th-documents"]
 	path = sources/knowledge/arcanum12th-documents
