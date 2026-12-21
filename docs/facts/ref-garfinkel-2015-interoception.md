@@ -12,7 +12,7 @@ The paper separates interoceptive accuracy (objective performance), sensibility 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** Sarah N. Garfinkel; Anil K. Seth; Adam B. Barrett; Keisuke Suzuki; Hugo D. Critchley
-- **Publisher:** unknown
+- **Publisher:** Elsevier BV
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1016/j.biopsycho.2014.11.004
 - **Say (EN):** A felt sensation is a self-report, which Garfinkel et al. (2015) distinguish from measured interoceptive accuracy.

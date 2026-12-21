@@ -6,7 +6,7 @@ facts:
     10(2), DOI 10.11588/ijodr.2017.2.34888): a homogeneous set of 50 studies (14 from the Maimonides laboratory, 36 others)
     gives mean z 0.75 (effect size .20, SD 0.31).'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "International Journal of Dream Research", "archive": "unknown"}
   source: https://doi.org/10.11588/ijodr.2017.2.34888
   as_of: '2017'
   checked: '2026-12-12'

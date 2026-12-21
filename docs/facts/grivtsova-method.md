@@ -12,7 +12,7 @@ Grivtsova stress diagnostics: stress diagnosis and management method (publicatio
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** Denis Yurievich Banchenko
-- **Publisher:** unknown
+- **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** A stress diagnosis and management method by I. Grivtsova (publication #4).

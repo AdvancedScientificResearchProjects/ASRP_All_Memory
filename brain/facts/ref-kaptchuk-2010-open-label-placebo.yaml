@@ -38,7 +38,7 @@ facts:
   claim: The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported
     symptoms. It shows that expectation can change symptoms; it is no basis for a health promise about any object.
   status: stated
-  provenance: {"author": "Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo", "publisher": "Public Library of Science (PLoS)", "archive": "unknown"}
   source: https://doi.org/10.1371/journal.pone.0015591
   as_of: '2026-12-20'
   checked: '2026-12-20'

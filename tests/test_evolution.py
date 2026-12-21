@@ -1,7 +1,7 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from tools.evolution import journal, replay, validate
+from tools.evolution import journal, replay, validate, record_dates
 
 
 def row(n=1, event="documented", **extra):
@@ -91,3 +91,24 @@ class HistoryTest(unittest.TestCase):
                 events = [row(i, event, registered_before_data=True)
                           for i, event in enumerate(scenario, start=1)]
                 self.assertEqual(fold(*events)["evidence"] == "E3", scenario == order)
+
+class EvidenceDates(unittest.TestCase):
+    def test_date_meanings_and_precision(self):
+        for ru in (False, True):
+            for as_of in ("2024", "2024-07", "2024-07-04"):
+                text = record_dates(dict(as_of=as_of, checked="2026-11-20"), "2026-12-21",
+                                    lambda en, translated: translated if ru else en)
+                self.assertEqual(text.split(" · "), [
+                    ("Дата факта" if ru else "Fact as of") + " (`as_of`) " + as_of,
+                    ("Сверка с источником" if ru else "Source checked") + " 2026-11-20",
+                    ("Срез журнала" if ru else "Journal cutoff") + " 2026-12-21"])
+
+    def test_no_substitution_or_invalid_dates(self):
+        en = lambda text, _: text
+        text = record_dates({}, "2026-12-21", en)
+        self.assertEqual(text.count("—"), 2)
+        self.assertIn("Source checked 2024-02-29", record_dates(
+            {"last_verified_at": "2024-02-29"}, "2026-12-21", en))
+        for invalid in ("2023-02-29", "2024-13", "2026 an annotation"):
+            with self.assertRaises(ValueError):
+                record_dates({"as_of": invalid}, "2026-12-21", en)

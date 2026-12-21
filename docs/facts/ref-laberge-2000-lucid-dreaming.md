@@ -26,7 +26,7 @@ The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in B
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Author:** Stephen LaBerge
-- **Publisher:** unknown
+- **Publisher:** Cambridge University Press (CUP)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1017/S0140525X00574020
 - **Say (EN):** The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.

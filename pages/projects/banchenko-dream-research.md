@@ -4,6 +4,10 @@ kind: project
 title: "Banchenko dream research"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  banchenko-dream-research.dream-sync-experiment-2023: Experiment
+  pub-dream-synchronisation.tag-meme-table: Dream imagery
+  pub-dream-synchronisation.lucid-dreams-did-not-rise: Lucid dream count
 visibility: public
 ---
 
@@ -13,6 +17,8 @@ visibility: public
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Banchenko dream research**
 
 > Neuron `banchenko-dream-research` · kind `project` · 10 public facts (7 documented, 3 stated, 0 open, 0 refuted) in [`brain/facts/banchenko-dream-research.yaml`](../../brain/facts/banchenko-dream-research.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Experiment](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Dream imagery](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Lucid dream count](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->
 

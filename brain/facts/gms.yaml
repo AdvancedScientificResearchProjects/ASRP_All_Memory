@@ -19,7 +19,7 @@ facts:
     or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal
     and market terms undefined.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
   - sources/research-hub/metadata.yaml:518

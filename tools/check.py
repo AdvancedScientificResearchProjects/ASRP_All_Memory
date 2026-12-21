@@ -183,6 +183,8 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
 
 def schema():
     import check_quotations
+    import source_links
+    citations = {}
     err, warn = check_quotations.check(ROOT), []
     ents = ld(ROOT / "brain/entities.yaml") or []
     ids = set()
@@ -199,7 +201,7 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     ap = ROOT / "rules/id-aliases.yaml"
-    al = (ld(ap) or []) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
+    al = ld(ap) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
     if not isinstance(al, list):
         err.append("rules/id-aliases.yaml: top level must be a list")
         al = []
@@ -255,6 +257,8 @@ def schema():
             if not x.get("claim"):
                 err.append(f"{f.name}:{fid}: empty claim")
             src = str(x.get("source") or "")
+            if public and src.startswith(("sources/", "ext/")) and eid in ids:
+                citations[fid] = (eid, src)
             if not SRC.match(src):
                 (err if x.get("status") == "proven" else warn).append(f"{f.name}:{fid}: source {src[:60]!r} not a path/URL")
             elif x.get("status") == "proven" and src.startswith("v1:"):
@@ -279,6 +283,7 @@ def schema():
             for m in PII.finditer(blob):
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
+    err.extend(source_links.export_errors(ROOT, citations))
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):

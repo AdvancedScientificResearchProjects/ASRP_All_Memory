@@ -12,7 +12,7 @@ Not for outside use (status: stated): The paper reports two regressions and a te
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Not for outside use (status: stated): The paper reports two regressions and a ten-row table. It does not give the sample size for the first regression. None of its reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability.

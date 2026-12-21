@@ -410,7 +410,7 @@
 
 <details><summary><b>Архитектурная статья GMS / GFS</b> (3)</summary>
 
-- DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
@@ -457,7 +457,7 @@
 
 <details><summary><b>Метод мнемонической синхронизации сновидений Банченко</b> (12)</summary>
 
-- DOI 10.33140/IIMJ.02.01.06. <sub>[pub-dream-synchronisation.doi](../../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
+- Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF 10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено. <sub>[pub-dream-synchronisation.doi](../../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
 - Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше негативных снов. (с оговоркой) <sub>[pub-dream-synchronisation.emotion-reporting-fell](../../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.emotion-reporting-fell)</sub>
 - В статье указано, что финансирования не было и что главное ограничение — малое число участников. (с оговоркой) <sub>[pub-dream-synchronisation.funding-coi-limitation](../../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.funding-coi-limitation)</sub>
 - Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution. (с оговоркой) <sub>[pub-dream-synchronisation.licence-cc-by](../../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.licence-cc-by)</sub>
@@ -1399,7 +1399,7 @@
 - Только заявлено автором; код не перечитывался. (с оговоркой) <sub>[public-claims.dream-matching-stack-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - Подтверждено: выступление, не победа. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
-- Подтверждено как факт публикации; год открыт. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
+- Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 - Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Только заявлено (преувеличено): в интервью названы семь человек; в статье 2024 года о синхронизации указаны 8 участников и подсчёты общих элементов снов, контрольной группы нет, а сама статья допускает, что рост числа записанных снов могло объяснить более долгое ведение дневника. (с оговоркой) <sub>[public-claims.seven-person-sync-2024](../../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 

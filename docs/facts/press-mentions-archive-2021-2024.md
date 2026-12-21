@@ -250,7 +250,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L1-L41
 - **Say (EN):** Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
 

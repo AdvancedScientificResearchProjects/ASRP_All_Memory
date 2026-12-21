@@ -98,7 +98,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)</b> (12)</summary>
 
-- DOI 10.33140/IIMJ.02.01.06. <sub>[pub-dream-synchronisation.doi](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
+- Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified. <sub>[pub-dream-synchronisation.doi](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
 - Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams. (caveat) <sub>[pub-dream-synchronisation.emotion-reporting-fell](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.emotion-reporting-fell)</sub>
 - The paper states that it received no funding and that its main limit is the small number of participants. (caveat) <sub>[pub-dream-synchronisation.funding-coi-limitation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.funding-coi-limitation)</sub>
 - The 2024 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>[pub-dream-synchronisation.licence-cc-by](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.licence-cc-by)</sub>
@@ -366,7 +366,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
-- GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
@@ -1055,7 +1055,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - Fermentation kinetics were not measured; the study contains only cell-density data. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-3](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
 - The yeast result is not yet a reproducible effect; CH19 and the 'blue whales' claim are unconfirmed. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-4](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)</sub>
-- The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
+- The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
 - The analysed yeast batch was unstained, so the data measure density not viability. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-6](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-6)</sub>
 - The yeast image set has 990 files of which only 198 are dated. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 

@@ -23,13 +23,13 @@ Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JP
 
 ### `hyperbolic-saccharomyces.c20-claim`
 
-Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+Original claim refuted. Correction — The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388
-- **Say (EN):** Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
-- **Говорить (RU):** Опровергнуто: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
+- **Say (EN):** Original claim refuted. Correction — The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
 
 <a id="f-hyperbolic-saccharomyces.c20-flip"></a>
 <a id="hyperbolic-saccharomyces.c20-flip"></a>
@@ -670,7 +670,7 @@ Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** The yeast preregistration file post-dates the data and contains the result; it is not a true pre-data registration.
+- **Say (EN):** The yeast preregistration file was first committed on 2026-06-10, after the data (19–22 April 2026) and the report (9 June 2026). It includes the result and is not a pre-data registration.
 - **Говорить (RU):** Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует
 
 <a id="f-hyperbolic-saccharomyces.s-sac-6"></a>

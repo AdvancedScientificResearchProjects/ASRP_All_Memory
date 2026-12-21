@@ -152,13 +152,13 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 ### `public-claims.dream-sync-confirmed-2023`
 
-Refuted: Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
+Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 
 - **Status:** refuted · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
-- **Say (EN):** Refuted: Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
-- **Говорить (RU):** Опровергнуто: Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
+- **Say (EN):** Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
 
 <a id="f-public-claims.drug-free-treatment-2024"></a>
 <a id="public-claims.drug-free-treatment-2024"></a>
@@ -178,13 +178,13 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.dubna-115-in-2010`
 
-Refuted: Contradicted by the public record: first synthesis reported 2003-2004.
+Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
 
 - **Status:** refuted · **as of** 2025-12-09 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L9
-- **Say (EN):** Refuted: Contradicted by the public record: first synthesis reported 2003-2004.
-- **Говорить (RU):** Опровергнуто: Опровергнуто: первый синтез — 2003-2004.
+- **Say (EN):** Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — первый синтез — 2003-2004.
 
 <a id="f-public-claims.dubna-psycholinguistic-note-2025"></a>
 <a id="public-claims.dubna-psycholinguistic-note-2025"></a>
@@ -256,13 +256,13 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Refuted: Contradicted: Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
+Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
 
 - **Status:** refuted · **as of** 2025-09 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Refuted: Contradicted: Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
-- **Говорить (RU):** Опровергнуто: Опровергнуто: на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.
+- **Say (EN):** Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.
 
 <a id="f-public-claims.gfs-presented-hackathon-2025"></a>
 <a id="public-claims.gfs-presented-hackathon-2025"></a>
@@ -343,33 +343,33 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open.
-- **Говорить (RU):** Подтверждено как факт публикации; год открыт.
+- **Говорить (RU):** Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено.
 
 <a id="f-public-claims.inspira-x-clinical-validation-2026"></a>
 <a id="public-claims.inspira-x-clinical-validation-2026"></a>
 
 ### `public-claims.inspira-x-clinical-validation-2026`
 
-Refuted: Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
+Original claim refuted. Correction — Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
 
 - **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Refuted: Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
-- **Говорить (RU):** Опровергнуто: Опровергнуто собственными методами статьи: пилотное наблюдение до/после вне клиники, без контроля и без данных самого прибора.
+- **Say (EN):** Original claim refuted. Correction — Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственными методами статьи: пилотное наблюдение до/после вне клиники, без контроля и без данных самого прибора.
 
 <a id="f-public-claims.inspira-x-rr-25-percent-2026"></a>
 <a id="public-claims.inspira-x-rr-25-percent-2026"></a>
 
 ### `public-claims.inspira-x-rr-25-percent-2026`
 
-Refuted: Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
+Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
 
 - **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Refuted: Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-- **Говорить (RU):** Опровергнуто: Опровергнуто таблицей 1 самой статьи (-24,70 %).
+- **Say (EN):** Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто таблицей 1 самой статьи (-24,70 %).
 
 <a id="f-public-claims.inspira-x-statistically-significant-2026"></a>
 <a id="public-claims.inspira-x-statistically-significant-2026"></a>
@@ -402,13 +402,13 @@ Not for outside use (status: open): NOT FOUND: no date or document; the tooltip 
 
 ### `public-claims.journal-peer-reviewed`
 
-Refuted: Contradicted: the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
+Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
 
 - **Status:** refuted · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Refuted: Contradicted: the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
-- **Говорить (RU):** Опровергнуто: Опровергнуто: журнал самоиздаваемый, записей рецензирования нет.
+- **Say (EN):** Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP издаёт журнал самостоятельно. Записей о рецензировании нет. На 2026-11-21 сам сайт asrp.science не заявлял о рецензировании.
 
 <a id="f-public-claims.led-lamps-melatonin-2022"></a>
 <a id="public-claims.led-lamps-melatonin-2022"></a>
@@ -455,26 +455,26 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.media-13-languages-100-articles`
 
-Refuted: Contradicted: the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
+Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Refuted: Contradicted: the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
-- **Говорить (RU):** Опровергнуто: Опровергнуто: сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).
+- **Say (EN):** Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).
 
 <a id="f-public-claims.media-medical-title"></a>
 <a id="public-claims.media-medical-title"></a>
 
 ### `public-claims.media-medical-title`
 
-Refuted: Contradicted: the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
+Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Refuted: Contradicted: the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
-- **Говорить (RU):** Опровергнуто: Опровергнуто: издание публикует интервью и популярные тексты, не медицинские исследования.
+- **Say (EN):** Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — издание публикует интервью и популярные тексты, не медицинские исследования.
 
 <a id="f-public-claims.melatonin-pills-cancer-2023"></a>
 <a id="public-claims.melatonin-pills-cancer-2023"></a>
@@ -601,7 +601,7 @@ Not for outside use (status: stated): Stated only: the paper is in Brain and Ner
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L1
 - **Say (EN):** Not for outside use (status: stated): Stated only: the paper is in Brain and Nerves (OAText, DOI 10.15761/JBN.1000134); "prestigious" is ASRP's own adjective.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText); «престижный» — оценка самой ASRP.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText, DOI 10.15761/JBN.1000134). «Престижный» — оценка самой ASRP.
 
 <a id="f-public-claims.programmers-led-induction-2023"></a>
 <a id="public-claims.programmers-led-induction-2023"></a>

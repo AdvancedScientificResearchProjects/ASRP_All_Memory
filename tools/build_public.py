@@ -265,6 +265,7 @@ def load(review_as_of=None) -> dict:
     ents = [e for e in ld(ROOT / "brain/entities.yaml") or [] if e.get("visibility") == "public"]
     E = {e["id"]: dict(e) for e in ents}
     facts = []
+    omitted_ids = set()
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         for x in d.get("facts") or []:
@@ -273,6 +274,8 @@ def load(review_as_of=None) -> dict:
                 if errors:
                     raise ValueError(f"{f.name}:{x['id']}: {'; '.join(errors)}")
                 facts.append(dict(x, _e=d.get("entity", f.stem), _fact_file=f.name))
+            else:
+                omitted_ids.add(x.get("id"))
     F = {x["id"]: x for x in facts}
     by_e = defaultdict(list)
     for x in facts:
@@ -320,8 +323,14 @@ def load(review_as_of=None) -> dict:
     review_as_of = review_as_of or iso_day(as_of)
     for x in facts:
         x.update(review_metadata(x, E[x["_e"]], review_as_of))
-    alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
-    aliases, _ = fact_aliases([row for row in alias_rows if row.get("kind") == "fact"], F)
+    registry = ROOT / "rules/id-aliases.yaml"
+    alias_rows = ld(registry) if registry.exists() else []
+    if not isinstance(alias_rows, list) or not all(isinstance(row, dict) for row in alias_rows):
+        raise ValueError("Invalid fact aliases. Expected a list of records in rules/id-aliases.yaml.")
+    aliases, alias_errors = fact_aliases(
+        [row for row in alias_rows if row.get("kind") == "fact"], F, omitted_ids=omitted_ids)
+    if alias_errors:
+        raise ValueError("Invalid fact aliases. Check rules/id-aliases.yaml and supersedes before export.")
     aliases_by_fact = defaultdict(list)
     for old, target in sorted(aliases.items()):
         aliases_by_fact[target].append(old)
@@ -497,7 +506,7 @@ def picture(frm: str, name: str, lang: str, alt: str, D: dict, extra: str = "") 
             f'<details><summary>{L[lang]["fig"]}</summary>\n\n{esc(PF.desc(name, lang, D) + extra)}\n\n</details>')
 
 
-def osf_version(fact, lang):
+def related_osf_record(fact, lang):
     """Link only OSF objects with an explicit API locator and a matching DOI in the fact."""
     if not fact or fact.get("status") not in ("proven", "stated") or fact.get("external") not in ("ok", "caveat"):
         return ""
@@ -512,7 +521,11 @@ def osf_version(fact, lang):
                 label = "OSF preprint" if lang == "en" else "Препринт OSF"
             else:
                 label = "OSF registration" if lang == "en" else "Регистрация OSF"
-            return f"<br>{label} · [{doi[0]}](https://doi.org/{doi[0]})"
+            note = ""
+            if kind == "preprints":
+                note = (" · same topic, version link unverified" if lang == "en" else
+                        " · по той же теме, связь версий не подтверждена")
+            return f"<br>{label} · [{doi[0]}](https://doi.org/{doi[0]}){note}"
     return ""
 
 
@@ -984,7 +997,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
             meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
-            meta += osf_version(p['dfact'], lang)
+            meta += related_osf_record(p['dfact'], lang)
             out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
@@ -1045,6 +1058,24 @@ def page_section(path: str) -> tuple[str | None, str | None]:
             "ideas": ("ideas", "ideas"), "flows": (None, "flows")}.get(d, ("company", None) if path == "pages/company.md" else (None, None))
 
 
+def fact_dates(D: dict, path: str, fm: dict) -> str:
+    """Show selected public fact dates at their original precision, independently of page edits."""
+    selected = fm.get("fact_dates") or {}
+    if not selected:
+        return ""
+    ru = path.endswith(".ru.md")
+    heading = ("Даты фактов (`as_of`). Поле `updated` относится к странице."
+               if ru else "Fact dates (`as_of`). The `updated` field dates the page.")
+    entries = []
+    for fid, label in selected.items():
+        fact = D["F"].get(fid)
+        if not fact or not fact.get("as_of"):
+            raise ValueError(f"{path}: no dated public fact for {fid}")
+        target = rel(path, f"docs/facts/{fact['_e']}.md#{fid}")
+        entries.append(f"[{esc(label)}]({target}) {fact['as_of']}")
+    return f"> {heading} " + " · ".join(entries)
+
+
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
@@ -1059,6 +1090,9 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
+    dates = fact_dates(D, path, fm)
+    if dates:
+        lines.extend([dates, ""])
     lines.append(NAV_B)
     return "\n".join(lines) + "\n"
 
@@ -1336,6 +1370,15 @@ def llms(D: dict, sizes: dict) -> str:
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
+           "", "## Before quoting a claim",
+           "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
+           "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- For `caveat`, keep every qualification. "
+           "For `ok`, external quotation is allowed.",
+           "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
+           "Never substitute the raw `text` or `claim`.",
+           "- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.",
+           "- Before publishing, run `python3 tools/check.py <file>` on the draft.",
            "", "## By audience"] + [
         f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
@@ -1563,13 +1606,14 @@ def validate(files: dict[Path, str]) -> list[str]:
             if t not in known and t not in dirs:
                 errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
+    refuted_prefix = quotations.verdict({"status": "refuted"})
     for n in json.loads(ld_text)["@graph"]:  # `text` must not state a refuted / not-for-outside thesis bare
         if n.get("@type") != "Claim":
             continue
         kw, t = n.get("keywords", []), str(n.get("text", ""))
-        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith("Refuted"):
+        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith(refuted_prefix):
             errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
-        elif "external use: no" in kw and not t.startswith(("Refuted", "Not for outside use")):
+        elif "external use: no" in kw and not t.startswith((refuted_prefix, "Not for outside use")):
             errs.append(f"JSON-LD external:no Claim {n['identifier']}: text states the thesis without the caveat")
     try:
         import rdflib  # noqa: F401
