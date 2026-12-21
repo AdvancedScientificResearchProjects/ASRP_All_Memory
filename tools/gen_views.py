@@ -185,8 +185,8 @@ def render(*, check_export=False):
                 if not say:
                     continue
                 groups[e.get("direction") or "company"].append((e, x, say))
-            lines = [f"# {T(en, r)}\n", T("Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.",
-                                       "Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.")]
+            lines = [f"# {T(en, r)}\n", T("These records are marked external ok or caveat. Keep the caveats when quoting them.",
+                                       "Записи с пометкой external ok или caveat. При цитировании сохраняйте оговорки.")]
             if role == "investor":
                 lines.append("\n" + T("**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.",
                                      "**Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов."))
@@ -309,8 +309,8 @@ def _fact_block(lines, items, ru, T, out, fmt=None):
 
 
 def _intro(T):
-    return T("Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.",
-             "Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.")
+    return T("These records are marked external ok or caveat. Keep the caveats when quoting them.",
+             "Записи с пометкой external ok или caveat. При цитировании сохраняйте оговорки.")
 
 
 def extra_views(ents, facts):
@@ -395,8 +395,8 @@ def extra_views(ents, facts):
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
                   if _say(x, ru) and CONTRA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
         lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n",
-                 T("Only facts cleared for outside use (external ok/caveat). The correction and open-question wording is the approved one; caveats are part of it. Lines starting with \"Claim:\" quote the record's claim field: they are not approved wording for reuse.",
-                   "Только факты, разрешённые наружу (external ok/caveat). Формулировки поправок и открытых вопросов — согласованные; оговорки обязательны. Строки «Утверждение (англ.)» цитируют поле claim записи: это не согласованная формулировка для повторного использования.")]
+                 T("These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with \"Claim:\" quote the record's claim field: do not reuse those lines in isolation.",
+                   "Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.")]
         for k in ("refuted", "open"):
             lines.append(f"\n## {T(*SEC_LAB[k])} ({len(items[k])})\n")
             _fact_block(lines, items[k], ru, T, out, FMT[k])

@@ -7,7 +7,7 @@
 
 # Grant-writer brief
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+These records are marked external ok or caveat. Keep the caveats when quoting them.
 
 ## business-ip
 
