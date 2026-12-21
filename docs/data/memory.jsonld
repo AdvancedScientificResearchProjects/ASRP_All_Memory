@@ -4368,7 +4368,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-06-30",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -5142,12 +5142,12 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.stated-chocolate-60-bars",
    "identifier": "asrp-ecosystem-map.stated-chocolate-60-bars",
-   "text": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).",
+   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-01",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -5161,12 +5161,12 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.stated-product-revenue-38240",
    "identifier": "asrp-ecosystem-map.stated-product-revenue-38240",
-   "text": "The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
+   "text": "The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-01",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -5180,12 +5180,12 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.studies-seven-stated",
    "identifier": "asrp-ecosystem-map.studies-seven-stated",
-   "text": "The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal, Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.",
+   "text": "The ecosystem README no longer counts 7 research studies: it lists 5 public studies of the 14 in the ASRP Research Hub, with the status the Hub gives (checked 2026-12-21) - UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available) - and says the other 9 are private and not named; the Plants and Fish Caviar studies are still listed but marked 'not counted as a study by the Research Hub'. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration) including Plants and Fish Caviar and excluding QTDSA.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-06-30",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -10044,13 +10044,13 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-direct-sales-daat.c6-realised",
    "identifier": "direct-sales-daat.c6-realised",
-   "text": "MONEY_FLOW marks the DAAT-crystal stream (bank top-management and Forbes-list wearers) as 'realised' while the same file says 'founder-disclosed; names not disclosed'; zero third-party evidence.",
+   "text": "The money map now marks the DAAT-crystal direct-sales stream as 'orders, shipment pending': 10 DAAT crystals at the 3,500 USD list price under contracts or prepayments (at most 35,000 USD of the 38,240 USD stated product sales), not yet shipped, owner-reported and not verified; buyers are described as a bank top-management cohort and Forbes-list individuals (founder-disclosed; institution and names not disclosed). At 957c07f the same row marked the stream 'realised'. No third-party evidence of any sale.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-14",
-   "dateModified": "2026-11-20",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -10063,12 +10063,12 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-direct-sales-daat.stated-10-units-prepaid",
    "identifier": "direct-sales-daat.stated-10-units-prepaid",
-   "text": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
+   "text": "The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-01",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -14547,12 +14547,12 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-patrons.c4-165k",
    "identifier": "patrons.c4-165k",
-   "text": "Founder-disclosed claim: about $165k cumulative patron funding 'confirmed' from 22+ contributors; no bank statement or third-party confirmation; inherited verbatim into the v1 commerce canon.",
+   "text": "Founder-disclosed figure: the funding page gives patron community support of about 165k USD as 'stated (self-reported; the list below sums to $164.1 k) - gifts, not revenue'; the list has 22 named patrons; no bank statement or third-party confirmation. At 957c07f the same line called it 'cumulative confirmed ≈$165 k', the wording inherited verbatim into the v1 commerce canon.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-patrons"
    },
    "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-14",
+   "dateCreated": "2026-12-21",
    "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"

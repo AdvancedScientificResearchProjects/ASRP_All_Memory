@@ -27,7 +27,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - ASRP describes itself as six clusters. (caveat) <sub>asrp-ecosystem-map.six-clusters</sub>
 - The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified). (caveat) <sub>asrp-ecosystem-map.stated-chocolate-60-bars</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
 - The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. (caveat) <sub>asrp-ecosystem-map.stated-product-revenue-38240</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
-- The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2). (caveat) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
+- The ecosystem page names 5 public studies out of the 14 in the ASRP Research Hub; the other 9 are private. (caveat) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
 
 </details>
 
@@ -69,7 +69,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
 - The patron figure is the sum of the public list on the company site. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

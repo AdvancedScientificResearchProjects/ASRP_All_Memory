@@ -388,8 +388,8 @@
   kind: semantic
   weight: 0.675
   confidence: medium
-  why: Money map marks DAAT crystal sales as 'realised' (founder-disclosed, no names). The DAAT study says no human-subject
-    data exists. The sale of the object came before any test of what the object does.
+  why: Money map lists DAAT crystal orders as shipment pending (owner-reported, not verified; buyers not named). The DAAT
+      study says no human-subject data exists. The orders for the object came before any test of what the object does.
   evidence:
   - sources/ecosystem-map/graph/MONEY_FLOW.md:32
   - closed ASRP materials
@@ -1060,9 +1060,7 @@
   confidence: medium
   why: mentioned together in 5 files across 5 sources (npmi 0.59)
   evidence:
-  - sources/ecosystem-map/docs/OUTREACH.md:58
-  - sources/ecosystem-map/docs/OUTREACH.ru.md:86
-  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:44
+  - sources/ecosystem-map/archive/README_2026-11-17_pre-marketing-update.md:536
   found_by: script:weave
   found_at: '2026-11-20'
 - from: banchenko-market
@@ -1464,7 +1462,7 @@
   why: mentioned together in 22 files across 14 sources (npmi 0.50)
   evidence:
   - closed ASRP materials
-  - sources/ecosystem-map/docs/OUTREACH.md:87
+  - sources/ecosystem-map/docs/OUTREACH.md:39
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:145
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1805,7 +1803,7 @@
   confidence: medium
   why: mentioned together in 6 files across 3 sources (npmi 0.52)
   evidence:
-  - sources/ecosystem-map/docs/OUTREACH.md:87
+  - sources/ecosystem-map/docs/OUTREACH.md:88
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:92
   - closed ASRP materials
   found_by: script:weave

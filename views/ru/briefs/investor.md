@@ -30,7 +30,7 @@
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
+- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
 - Цифра по патронам - сумма публичного списка. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

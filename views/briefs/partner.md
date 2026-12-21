@@ -32,7 +32,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. <sub>patrons.c4-165k</sub> <!-- vis:ok patrons.c4-165k -->
 - The patron figure is the sum of the public list on the company site. <sub>patrons.table-sums-164k</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

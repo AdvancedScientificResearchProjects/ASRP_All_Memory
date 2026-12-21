@@ -147,7 +147,7 @@
 - from: asrp-too-pnir-kazakhstan
   type: part_of
   to: asrp
-  source: sources/ecosystem-map/graph/MONEY_FLOW.md:22
+  source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:65
   status: stated
   origin: fill:G1
 - from: era-2020-school

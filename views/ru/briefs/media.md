@@ -27,7 +27,7 @@
 - ASRP описывает себя как шесть кластеров. (с оговоркой) <sub>asrp-ecosystem-map.six-clusters</sub>
 - По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено). (с оговоркой) <sub>asrp-ecosystem-map.stated-chocolate-60-bars</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
 - По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. (с оговоркой) <sub>asrp-ecosystem-map.stated-product-revenue-38240</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
-- На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2). (с оговоркой) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
+- На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты. (с оговоркой) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
 
 </details>
 

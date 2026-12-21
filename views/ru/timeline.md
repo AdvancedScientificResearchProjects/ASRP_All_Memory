@@ -3,9 +3,9 @@
 
 [Компания (EN)](../../pages/company.md) · [Направления](../../pages/directions/README.ru.md) · [Идеи](../../pages/ideas/README.ru.md) · [Проекты](../../pages/projects/README.ru.md) · [Публикации](../../publications/README.ru.md) · [Люди](../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (595 датированных фактов)**
+[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (592 датированных фактов)**
 
-# Хронология (595 датированных фактов)
+# Хронология (592 датированных фактов)
 
 
 ## 1996
@@ -461,8 +461,6 @@
 - **2026-06-29** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан. _(proven)_ `hyperbolic-agricultural.exp29-design`
 - **2026-06-30** · Карта экосистемы ASRP — 4 сервиса ASRP работают онлайн (по собственному списку проекта). _(stated)_ `asrp-ecosystem-map.components-live-4`
 - **2026-06-30** · Карта экосистемы ASRP — 12 компонентов в разработке по метке самого проекта (это не готовые продукты). _(stated)_ `asrp-ecosystem-map.components-active-development-12`
-- **2026-06-30** · Карта экосистемы ASRP — 3 компонента запланированы. _(stated)_ `asrp-ecosystem-map.components-planned-3`
-- **2026-06-30** · Карта экосистемы ASRP — На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2). _(stated)_ `asrp-ecosystem-map.studies-seven-stated`
 - **2026-06-30** · TikTok @asrp.tech — Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2). _(stated)_ `tiktok-asrp-tech.main-reach`
 - **2026-06-30** · YouTube @ASRPtech — Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2). _(stated)_ `youtube-asrptech.main-reach`
 - **2026-07-03** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку завышенной. _(proven)_ `hyperbolic-agricultural.pattern-embedding-2026-07-03`
@@ -527,13 +525,11 @@
 - **2026-07-14** · asrp.tech — портфолио проектов и патентов — ASRP указывает девять публичных партнёров на странице сотрудничества. _(proven)_ `asrp-tech.public-partner-count`
 - **2026-07-14** · ASRP UK entity (dissolved 2019) — Британская компания ликвидирована в 2019 году; восстановление не идёт. _(refuted)_ `asrp-uk-entity.mf15-uk`
 - **2026-07-14** · [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) — ORCID: 0000-0002-1286-2981. _(proven)_ `denis-banchenko.orcid`
-- **2026-07-14** · Direct sales (DAAT crystals) — Продажи DAAT-кристаллов заявлены основателем; независимого подтверждения нет. _(stated)_ `direct-sales-daat.c6-realised`
 - **2026-07-14** · GFS — Глобальная система прогнозирования — Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название. _(refuted)_ `gfs.mf59-title`
 - **2026-07-14** · Гиперболическое поле (направление исследований) — Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP. _(stated)_ `hyperbolic-field.zafar-doi-not-asrp`
 - **2026-07-14** · Kazpatent — 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. _(proven)_ `kazpatent.hub-7-applications-6-families`
 - **2026-07-14** · Kazpatent — Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. _(proven)_ `kazpatent.no-grant-documented`
 - **2026-07-14** · [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) — ORCID: 0009-0004-6680-7349. _(proven)_ `mykhailo-kapustin.orcid`
-- **2026-07-14** · Patrons — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. _(stated)_ `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
 - **2026-07-14** · Архитектурная статья GMS / GFS — DOI журнала 10.33140/JIBF.03.01.03. _(stated)_ `pub-gms-gfs-whitepaper.doi`
 - **2026-07-14** · Гривцова — диагностика и управление стрессом — DOI журнала 10.58372/2835-6276.1206. _(stated)_ `pub-grivtsova-stress.doi`
 - **2026-07-14** · Гривцова — диагностика и управление стрессом — Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5. _(refuted)_ `pub-grivtsova-stress.osf-trbq5-dead`
@@ -615,7 +611,6 @@
 - **2026-11-21** · Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи — Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. _(proven)_ `hyperbolic-saccharomyces.literature-base-40`
 - **2026-11-21** · Поток: публичные заявления ASRP (реестр) — Опровергнуто: издание публикует интервью и популярные тексты, не медицинские исследования. _(refuted)_ `public-claims.media-medical-title`
 - **2026-11-21** · Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 — Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково с настоящим и поддельным камнем. _(proven)_ `ref-escola-gascon-2025-crystal-placebo.not-described-blinded`
-- **2026-12-01** · Карта экосистемы ASRP — По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. _(stated)_ `asrp-ecosystem-map.stated-product-revenue-38240` <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
 - **2026-12-01** · Карта экосистемы ASRP — Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн). _(stated)_ `asrp-ecosystem-map.model-asset-core-1-28m` <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
 - **2026-12-12** · Методы инициации осознанных сновидений (алгоритм Банченко) — В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение. _(proven)_ `pub-lucid-dreaming-induction.volume-and-year-records-differ`
 - **2026-12-14** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. _(stated)_ `asrp-media.press-archive-61-entries-2026-12-14`
@@ -624,6 +619,8 @@
 - **2026-12-21** · Arcanum12th.education — образовательная платформа — Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми. _(proven)_ `arcanum12th-education.courses-catalog-from-courses-hub`
 - **2026-12-21** · Arcanum12th.education — образовательная платформа — На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. _(proven)_ `arcanum12th-education.courses-catalog-15-courses-2026-12-21`
 - **2026-12-21** · Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. _(proven)_ `artifacts.public-catalog-entry-2026-12-21`
+- **2026-12-21** · Карта экосистемы ASRP — На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты. _(stated)_ `asrp-ecosystem-map.studies-seven-stated`
+- **2026-12-21** · Карта экосистемы ASRP — По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. _(stated)_ `asrp-ecosystem-map.stated-product-revenue-38240` <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
 - **2026-12-21** · Бодибилдинг: биомеханика, техника и тренировочный процесс — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. _(proven)_ `body-building.public-catalog-entry-2026-12-21`
 - **2026-12-21** · Дыхательные практики — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация. _(proven)_ `breathing-practices.public-catalog-entry-2026-12-21`
 - **2026-12-21** · Протоколы связи и телеметрия — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы. _(proven)_ `communication-protocols.public-catalog-entry-2026-12-21`

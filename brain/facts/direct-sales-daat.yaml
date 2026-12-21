@@ -2,26 +2,35 @@ entity: direct-sales-daat
 visibility: public
 facts:
 - id: direct-sales-daat.c6-realised
-  claim: MONEY_FLOW marks the DAAT-crystal stream (bank top-management and Forbes-list wearers) as 'realised' while the same
-    file says 'founder-disclosed; names not disclosed'; zero third-party evidence.
+  claim: 'The money map now marks the DAAT-crystal direct-sales stream as ''orders, shipment pending'': 10 DAAT crystals at
+    the 3,500 USD list price under contracts or prepayments (at most 35,000 USD of the 38,240 USD stated product sales), not
+    yet shipped, owner-reported and not verified; buyers are described as a bank top-management cohort and Forbes-list individuals
+    (founder-disclosed; institution and names not disclosed). At 957c07f the same row marked the stream ''realised''. No third-party
+    evidence of any sale.'
   status: stated
   source: sources/ecosystem-map/graph/MONEY_FLOW.md:32
-  as_of: 2026-07-14
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: Line fixed 24->32.
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: DAAT crystal sales to named-category buyers are founder-disclosed only; no third-party evidence of realised sales.
-  say_ru: Продажи DAAT-кристаллов заявлены основателем; независимого подтверждения нет.
+  amount_public: true
+  say_en: The owner reports DAAT crystal orders on contracts or prepayment, not yet shipped; buyers are not named and nothing
+    is independently confirmed.
+  say_ru: По словам владельца, кристаллы DAAT заказаны по договорам или предоплате и ещё не отгружены; покупатели не названы,
+    независимого подтверждения нет.
   ledger: C6
-  supersedes: null
-  origin: closed ASRP materials
+  supersedes: direct-sales-daat.c6-realised@2026-07-14
+  origin: agent:2026-12-21
+  note: Source text changed 957c07f -> 9d18e62 ('✅ realised' -> '🟡 orders, shipment pending'). closed-sources key direct-sales-daat.c6-realised
+    (origin v1 claims-ledger:48) describes the old version only.
 - id: direct-sales-daat.stated-10-units-prepaid
-  claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000
-    USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.
+  claim: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD
+    (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment
+    terms.
   status: stated
   source: sources/ecosystem-map/docs/VALUATION.md:44
-  as_of: '2026-12-01'
+  also:
+  - sources/ecosystem-map/README.md:644
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
   value: 10
@@ -31,5 +40,7 @@ facts:
     full price or on prepayment terms), not yet shipped; not independently verified.
   say_ru: По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной
     цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.
+  supersedes: direct-sales-daat.stated-10-units-prepaid@2026-12-01
   origin: agent:2026-12-21
-  supersedes: null
+  note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:44; values unchanged. README.md:639 now says the DAAT total
+    is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.
