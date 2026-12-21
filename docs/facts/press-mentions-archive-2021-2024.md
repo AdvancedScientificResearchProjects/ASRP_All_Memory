@@ -153,8 +153,9 @@ Digest "Goods and Services on the Lucid Dream Market" (archive date 2023-09-22; 
 
 - **Status:** stated · **as of** 2023-09-22 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L9-L13
-- **Say (EN):** The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.
-- **Говорить (RU):** Дайджест обзора рынка перечисляет вещества (галантамин и др.) только как товары рынка и сам содержит медицинскую оговорку; не подавать как совет.
+- **Say (EN):** The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity and carries its own medical disclaimer; never present them as advice.
+- **Говорить (RU):** Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности, и сам содержит медицинскую оговорку; не подавать как совет.
+- **Replaces:** `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2026-11-21`
 
 <a id="press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code"></a>
 

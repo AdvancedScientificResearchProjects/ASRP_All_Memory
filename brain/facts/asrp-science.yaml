@@ -21,15 +21,16 @@ facts:
   status: stated
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: caveat
   say_en: Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages
     do not recompute.
-  say_ru: Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются
-    из собственных до/после
+  say_ru: У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов
+    не пересчитываются.
   ledger: S-JRN-3
-  supersedes: null
+  supersedes: asrp-science.s-jrn-3@2026-11-19
   origin: closed ASRP materials
+  note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
   claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
     says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;

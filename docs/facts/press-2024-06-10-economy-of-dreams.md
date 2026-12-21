@@ -10,8 +10,9 @@ The interview claims that after the economic article was published "shares of on
 
 - **Status:** stated · **as of** 2024-06-10 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
-- **Say (EN):** Risky: the 2024 interview links a share-price rise and cocoa futures to ASRP's article and says cocoa induces lucid dreams. Unsupported; never repeat.
-- **Говорить (RU):** Риск: интервью 2024 года связывает рост акций и фьючерсов на какао со статьёй ASRP и говорит, что какао вызывает осознанные сны. Не подтверждено; не повторять.
+- **Say (EN):** Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.
+- **Говорить (RU):** Риск: в интервью 2024 года сказано, что за статьёй ASRP последовал рост акций и фьючерсов на какао и что группа подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных не приведено. Не повторять.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21`
 
 <a id="press-2024-06-10-economy-of-dreams.dual-use-and-personal"></a>
 
@@ -87,8 +88,9 @@ The interview cites an essay by sleep scientists from MIT, Harvard and McGill on
 
 - **Status:** stated · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
-- **Say (EN):** The interview refers to the 2021 open letter of sleep researchers warning against dream-incubation advertising (5 of 18 participants in one brand test).
-- **Говорить (RU):** Интервью ссылается на открытое письмо сомнологов 2021 года против рекламы через инкубацию снов (5 из 18 участников в одном тесте бренда).
+- **Say (EN):** The interview cites an essay by sleep scientists (MIT, Harvard, McGill) on dream-incubation advertising and says an American company reported that 5 of 18 test subjects dreamed of the advertised product; no source for that test is given.
+- **Говорить (RU):** В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2026-11-21`
 
 <a id="press-2024-06-10-economy-of-dreams.what"></a>
 

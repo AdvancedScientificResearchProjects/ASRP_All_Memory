@@ -21,8 +21,9 @@ The article states that science "is essentially just a special case of magic" an
 
 - **Status:** proven · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L75
-- **Say (EN):** The 2020 text places magic above science; this framing is not used outside.
-- **Говорить (RU):** Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
+- **Say (EN):** The 2020 text calls science a special case of magic and the Gaia hypothesis an "axiom" for magic; this framing is not used outside.
+- **Говорить (RU):** Текст 2020 года называет науку частным случаем магии, а гипотезу Гайи - «аксиомой» для магии; наружу эта рамка не используется.
+- **Replaces:** `sixth-channel-tarot-spread-article-2020.magic-over-science@2026-11-21`
 
 <a id="sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim"></a>
 
@@ -39,12 +40,13 @@ The article claims the periodic law was "deliberately and universally falsified 
 
 ### `sixth-channel-tarot-spread-article-2020.service-price-line`
 
-The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it shows the spread was offered as a service in 2020. The amount is not recorded here.
+The article ends with a line on a tarologist's working time for this spread (one to two hours) and its estimated cost in gold units, with payment possible in any freely convertible currency; it indicates the spread was priced as work in 2020. The amount is not recorded here.
 
 - **Status:** proven · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L278
-- **Say (EN):** In 2020 the spread was also offered as a paid reading.
-- **Говорить (RU):** В 2020 году расклад предлагался и как платная услуга.
+- **Say (EN):** In 2020 the article stated a price, in gold units, for a tarot reading of this spread; no sale is documented.
+- **Говорить (RU):** В 2020 году статья называла цену расклада таро в золотых единицах; о продажах документов нет.
+- **Replaces:** `sixth-channel-tarot-spread-article-2020.service-price-line@2026-11-21`
 
 <a id="sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel"></a>
 
@@ -83,12 +85,13 @@ Reading rule: the layout scheme is taken from the picture of card VI of the Ride
 
 ### `sixth-channel-tarot-spread-article-2020.thesis`
 
-The article says that planetary gravity and emotional attraction between people "have the same nature": attraction is "the action of gravitational forces between subtle bodies of individuals having mass", decreasing with the square of distance and computable "using the same formulas" as gravity between planets. This is the author's doctrine, stated without measurement.
+The article says emotional attachment or attraction "is nothing but the action of gravitational forces between subtle bodies of individuals having mass", that the strength of such a state decreases "proportionally to the square of the distance", and that the force of interaction "can be calculated precisely using the same formulas as the force of gravitational interaction between planets". This is the author's doctrine, stated without measurement.
 
 - **Status:** stated · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L175
-- **Say (EN):** The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor of the school.
-- **Говорить (RU):** Статья описывает влечение между людьми через образ гравитации; наружу это можно подавать только как метафору школы.
+- **Say (EN):** The article says attraction between people is the action of gravitational forces between "subtle bodies" and can be calculated with the formulas of gravity; it is the author's doctrine without measurement and can be presented outside only as a metaphor of the school.
+- **Говорить (RU):** В статье сказано, что влечение между людьми - это действие гравитационных сил между «тонкими телами», которое можно считать по формулам гравитации; это учение автора без измерений, наружу его можно подавать только как метафору школы.
+- **Replaces:** `sixth-channel-tarot-spread-article-2020.thesis@2026-11-21`
 
 <a id="sixth-channel-tarot-spread-article-2020.tree-time-columns"></a>
 

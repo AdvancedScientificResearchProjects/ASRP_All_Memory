@@ -9,9 +9,9 @@
 
 These records are marked external ok or caveat. Keep the caveats when quoting them.
 
-This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 12 facts with health wording are left out.
+This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
 
-## Courses and status (60)
+## Courses and status (62)
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 
@@ -47,15 +47,15 @@ This brief makes no medical or health claim and is not medical advice; course de
 <details><summary><b>Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)</b> (10)</summary>
 
 - In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
-- In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
+- The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
 - The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
-- A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
+- A school lecture on the hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
 - The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>[artifacts.link-object-to-person-ar-analogy](../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
 - As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (1 module); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>[artifacts.seven-base-courses](../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
-- The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
+- Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck. (caveat) <sub>[artifacts.tarot-as-tuning-glyphs](../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
 </details>
 
@@ -74,7 +74,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 - The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope. (caveat) <sub>[school-essays-magic-worldview-2020-2023.does-magic-exist-2023](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.does-magic-exist-2023)</sub>
 - The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
 - In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. (caveat) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
-- In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
+- A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
 - About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
 
 </details>
@@ -126,6 +126,12 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
+<details><summary><b>Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP Arcanum12th Extrasensory Course)</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method, and is not medical advice. (caveat) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
+
+</details>
+
 <details><summary><b>Robotics: systems design of robots (course repo robotics-course, draft)</b> (1)</summary>
 
 - As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules); details and purchase on the school site. (caveat) <sub>[robotics.public-catalog-entry-2026-12-21](../../docs/facts/robotics.md#robotics.public-catalog-entry-2026-12-21)</sub>
@@ -170,6 +176,12 @@ This brief makes no medical or health claim and is not medical advice; course de
 <details><summary><b>Woolf University</b> (1)</summary>
 
 - Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+<details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
+
+- As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method, and is not medical advice. (caveat) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 

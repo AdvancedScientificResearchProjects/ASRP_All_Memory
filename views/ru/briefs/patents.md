@@ -27,7 +27,7 @@
 <details><summary><b>Kazpatent</b> (4)</summary>
 
 - Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (на 2026-06-06, Patents Hub; заявлено) <sub>[kazpatent.filed-by-individuals-no-assignment](../../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
-- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (на 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
+- Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты. (на 2026-07-14, Patents Hub) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (на 2026-07-14, Patents Hub) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (на 2026-05-12, Patents Hub) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 

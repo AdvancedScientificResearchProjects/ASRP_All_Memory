@@ -228,7 +228,7 @@
 
 ### Опровергнутые утверждения - дана поправка (1)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
 - Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
@@ -288,7 +288,7 @@
 - Исследование плазмы: данные собраны 24 января - 7 февраля 2026 (7 участников, 101 фото); регистрация OSF датирована днём позже первой сессии. (с оговоркой) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
 - От пилота с плазмой остались 101 фотография, 11 сканов протоколов и четыре аналитических отчёта. (с оговоркой) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
 - Набор данных по плазме (7 участников, 101 фото) существует как описан в его README. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-1](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
-- Собственный CV-детектор сгустков отвергнут самим репо; ровно 1 фото из 101 показывает лизис (ch19) - False positives >95 %; n=1 наблюдение <sub>[hyperbolic-blood-plasma.s-blp-4](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
+- Детектор сгустков отвергнут (ложных срабатываний более 95 %); один снимок из 101 показывает лизис. <sub>[hyperbolic-blood-plasma.s-blp-4](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
 
 </details>
 
@@ -307,19 +307,19 @@
 
 <details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (1)</summary>
 
-- Ожидается; результата нет; issues открыты (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- У Exp29 пока нет результата; задачи (issues) №4-№8 открыты. (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Нет данных / фиксированный порядок A/B/C / планы (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован, данных пока нет. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — массив датчиков отклонения времени</b> (1)</summary>
 
-- Собственные статус-строки README (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+- QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован. (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
@@ -331,7 +331,7 @@
 
 <details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (1)</summary>
 
-- Одна ECP-сессия, 3 перципиента, 1 объект (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект. (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
@@ -367,7 +367,7 @@
 
 - Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
 - Набор данных по плазме (7 участников, 101 фото) существует как описан в его README. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-1](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
-- Большинство слепых прогонов на/ниже шанса (GPT-5 23.6 %, Groq 33.3 %); датасет — 101 статичное фото; KZ 2025/1095.1 — заявка, не патент (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
+- Воспроизводимого сигнала между моделями не показано; набор данных остаётся фотографиями; KZ 2025/1095.1 - заявка. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
 
 </details>
 
@@ -409,7 +409,7 @@
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (1)</summary>
 
-- НЕ НАЙДЕНО: размер базы не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- НЕ НАЙДЕНО: в статье tproger 2023 года база снов названа «обширной», но её размер нигде не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
@@ -477,7 +477,7 @@
 <details><summary><b>ASRP.science — журнал (self-published; peer review не задокументирован)</b> (2)</summary>
 
 - ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
-- Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
 </details>
 
@@ -485,12 +485,6 @@
 ## Внешняя литература (не работа ASRP) (75)
 
 Исследования других авторов, записанные в памяти; на лестнице не оцениваются.
-
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
-
-- Стороннее исследование 2020 года измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 44 человек; авторы пишут, что значение для здоровья неизвестно. (с оговоркой) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
-
-</details>
 
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
@@ -519,6 +513,12 @@
 
 - Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки. (с оговоркой) <sub>[ref-button-2013-power-failure.reading](../../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
 - Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci. (с оговоркой) <sub>[ref-button-2013-power-failure.record](../../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.record)</sub>
+
+</details>
+
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
+
+- Стороннее исследование 2020 года измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 44 человек; авторы пишут, что значение для здоровья неизвестно. (с оговоркой) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
 
 </details>
 

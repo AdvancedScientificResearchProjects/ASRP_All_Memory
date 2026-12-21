@@ -10,8 +10,9 @@ Banchenko's statements in the article include: in a lucid dream a person "can in
 
 - **Status:** stated · **as of** 2021-11-17 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L17
-- **Say (EN):** Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic). Not supported; contradicts the caution of both independent experts in the same article.
-- **Говорить (RU):** Рискованные формулировки 2021 года (омоложение, восстановление памяти, все сны вещие). Не подтверждены; противоречат осторожности обоих независимых экспертов в той же статье.
+- **Say (EN):** Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence for it is in memory; do not repeat.
+- **Говорить (RU):** Рискованные формулировки 2021 года (омоложение, восстановление памяти, все сны вещие) - собственные высказывания Банченко; подтверждений в памяти нет; не повторять.
+- **Replaces:** `press-2021-11-17-aif-keys-to-subconscious.banchenko-claims@2026-11-21`
 
 <a id="press-2021-11-17-aif-keys-to-subconscious.dali-pushkin"></a>
 

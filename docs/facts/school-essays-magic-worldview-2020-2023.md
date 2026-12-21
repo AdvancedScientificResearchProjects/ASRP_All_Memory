@@ -17,12 +17,13 @@ Four 2020 texts set out the "caste" doctrine: three castes of people (workers, m
 
 ### `school-essays-magic-worldview-2020-2023.covid-essay-2020`
 
-"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that breathing practices from the dreaming course made "the immune system react much faster". These are personal health claims of the author.
+"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that after breathing and consciousness practices from the dreaming course "the immune system reacted much faster than usual". These are personal health claims of the author.
 
 - **Status:** proven · **as of** 2020-10-09 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L131
-- **Say (EN):** The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in the crystals campaign.
-- **Говорить (RU):** Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием; в кампании кристаллов их использовать нельзя.
+- **Say (EN):** The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
+- **Говорить (RU):** Эссе о ковиде 2020 года - личный рассказ автора о двух болезнях и об эффектах для здоровья, которые он приписывает кристаллу-артефакту и дыхательным практикам; в кампании кристаллов использовать это нельзя; это не медицинская рекомендация.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21`
 
 <a id="school-essays-magic-worldview-2020-2023.does-magic-exist-2023"></a>
 
@@ -39,12 +40,13 @@ Four 2020 texts set out the "caste" doctrine: three castes of people (workers, m
 
 ### `school-essays-magic-worldview-2020-2023.evp-2020`
 
-"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek's "Spiricom", ending with Tesla and Crookes; it is the first of a series on "magical technologies", continued in 2021 by "Magical technologies - part one", which argues that TV towers were used to influence behaviour and cites I.V. Smirnov's "psychoecology".
+"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), George Meek's "Spiricom", ending with Tesla and Crookes. Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the 2021 "Magical technologies - part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic "defence towers" of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in the hands of others; it also presents I.V. Smirnov's "psychoecology".
 
 - **Status:** stated · **as of** 2020-11-03 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L19
-- **Say (EN):** Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive only.
-- **Говорить (RU):** Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни управления поведением); это только архив.
+- **Say (EN):** Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
+- **Говорить (RU):** Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние людей); это только архив.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21`
 
 <a id="school-essays-magic-worldview-2020-2023.memoir-pieces"></a>
 
@@ -120,8 +122,9 @@ Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a pai
 
 - **Status:** stated · **as of** 2021-03-13 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L109
-- **Say (EN):** In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state.
-- **Говорить (RU):** В уроке 2021 года предмет из подобранного материала назван «терминалом доступа» - образ школы для связи изготовленного предмета с состоянием.
+- **Say (EN):** A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species.
+- **Говорить (RU):** В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида.
+- **Replaces:** `school-essays-magic-worldview-2020-2023.totem-2021@2026-11-21`
 
 <a id="school-essays-magic-worldview-2020-2023.what-it-is"></a>
 

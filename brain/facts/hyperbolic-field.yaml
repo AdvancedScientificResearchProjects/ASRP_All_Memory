@@ -23,13 +23,19 @@ facts:
   also:
   - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:363
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
-  say_ru: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
-  supersedes: null
+  say_en: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the
+    plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not
+    of evidence.
+  say_ru: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README
+    плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а
+    не доказательств.
+  supersedes: hyperbolic-field.plasma-yeast-dependency@2026-11-20
   origin: fill:G2
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (round 4 narrowing): say names the discrepancy between the two READMEs instead of presenting
+    it as resolved.'
 - id: hyperbolic-field.zafar-doi-not-asrp
   claim: DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection',
     Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.

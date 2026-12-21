@@ -10,8 +10,9 @@ A separate archive item dated 2022-01-18, "Lucid Dreams Will Be Studied in Russi
 
 - **Status:** stated · **as of** 2022-01-18 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
-- **Say (EN):** A January 2022 item announced a privately funded joint experiment with a RAS laboratory; outcome not documented, original URL only a probable match.
-- **Говорить (RU):** Заметка января 2022 года объявляла о совместном эксперименте с лабораторией РАН на личные средства; результат не задокументирован, исходный URL — лишь вероятное совпадение.
+- **Say (EN):** A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by Banchenko; this is the item's statement only, the outcome is not documented and the original URL is only a probable match.
+- **Говорить (RU):** Заметка января 2022 года сообщает, что руководитель лаборатории РАН и Банченко «договорились» о совместном эксперименте на средства Банченко; это только утверждение заметки, результат не задокументирован, исходный URL - лишь вероятное совпадение.
+- **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2026-11-21`
 
 <a id="press-2022-02-22-future-belongs-to-dreams.what"></a>
 

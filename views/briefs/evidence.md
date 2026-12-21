@@ -228,7 +228,7 @@ No fact documents independent replication.
 
 ### Refuted claims - correction shown (1)
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
 - The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
@@ -307,19 +307,19 @@ No fact documents independent replication.
 
 <details><summary><b>Hyperbolic Field Agricultural Study</b> (1)</summary>
 
-- Exp29 has no result yet; the schedule and issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Exp29 has no result yet; issues #4-#8 are open. (caveat) <sub>[hyperbolic-agricultural.s-agr-7](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Clotting time, the biochemical panel and randomized blinding are not done. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed and there are no data yet. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (1)</summary>
 
-- QTDSA is at concept stage; planned repo structure and team composition are not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+- QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
 </details>
 
@@ -331,7 +331,7 @@ No fact documents independent replication.
 
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
-- Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
@@ -409,7 +409,7 @@ No fact documents independent replication.
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (1)</summary>
 
-- NOT FOUND: the size of the database is never stated. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- NOT FOUND: the 2023 tproger article calls the dream database "extensive" but never states its size. (caveat) <sub>[public-claims.dream-matching-database-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
 
 </details>
 
@@ -486,12 +486,6 @@ Facts that mention datasets or raw data (a fact that says data exist does not sa
 
 Studies by others that the memory records; not rated on the ladder.
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
-
-- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
-
-</details>
-
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
 - Always give the Aspy figure together with the alarm condition. (caveat) <sub>[ref-aspy-2020-ildis.asrp-use](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
@@ -519,6 +513,12 @@ Studies by others that the memory records; not rated on the ladder.
 
 - Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a larger blinded test. (caveat) <sub>[ref-button-2013-power-failure.reading](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.reading)</sub>
 - External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365. (caveat) <sub>[ref-button-2013-power-failure.record](../../docs/facts/ref-button-2013-power-failure.md#ref-button-2013-power-failure.record)</sub>
+
+</details>
+
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
+
+- An outside 2020 study measured high-frequency skin-surface signals at seven body sites in 44 people; its authors say the meaning for health is unknown. (caveat) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
 
 </details>
 

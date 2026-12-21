@@ -86,7 +86,7 @@ the 16 medical claims is supported. See the public claims register ([`views/clai
 - **Proven:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18).
-- **Open:** exact publication dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); media-to-journal link [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
+- **Open:** exact publication dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); journal DOI citation from media [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
 
 ## How to say it outside
 "ASRP.media publishes interviews and articles on lucid dreaming, consciousness and deep-tech" [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).

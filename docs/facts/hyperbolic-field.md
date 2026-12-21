@@ -30,10 +30,11 @@ Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (n
 
 Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
-- **Say (EN):** The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
-- **Говорить (RU):** Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
+- **Say (EN):** The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not of evidence.
+- **Говорить (RU):** README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а не доказательств.
+- **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-20`
 
 <a id="hyperbolic-field.zafar-doi-not-asrp"></a>
 

@@ -97,43 +97,57 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:13
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:57
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:63
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:101
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:115
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:121
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:137
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
   as_of: '2021-03-13'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how
-    a made object relates to a state.
-  say_ru: В уроке 2021 года предмет из подобранного материала назван «терминалом доступа» - образ школы для связи изготовленного
-    предмета с состоянием.
-  supersedes: null
+  say_en: A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal"
+    to an animal "totem", which it describes as a shared super-consciousness of a species.
+  say_ru: В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа»
+    к «тотему» животных, который урок описывает как общее сверхсознание вида.
+  supersedes: school-essays-magic-worldview-2020-2023.totem-2021@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:110 -> content.en.md:109"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:110 -> content.en.md:109 New version 2026-12-21 (round 4
+    narrowing): say limited to what the lesson states; also :63, :115, :121 and metadata:8, :13 added (species, teacher, earthquake,
+    date, course id).'
 - id: school-essays-magic-worldview-2020-2023.evp-2020
   claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic
-    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and Crookes;
-    it is the first of a series on "magical technologies", continued in 2021 by "Magical technologies - part one", which argues
-    that TV towers were used to influence behaviour and cites I.V. Smirnov''s "psychoecology".'
+    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), George Meek''s "Spiricom", ending with Tesla and Crookes.
+    Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the 2021 "Magical technologies -
+    part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic "defence towers"
+    of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in the
+    hands of others; it also presents I.V. Smirnov''s "psychoecology".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:19
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:71
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:124
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:3
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:71
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:121
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:125
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:135
-  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:249
   as_of: '2020-11-03'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive
-    only.
-  say_ru: Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни управления поведением);
-    это только архив.
-  supersedes: null
+  say_en: Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states);
+    they are archive only.
+  say_ru: Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние
+    людей); это только архив.
+  supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:20 -> content.en.md:19"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:20 -> content.en.md:19 New version 2026-12-21 (round 4 narrowing):
+    "first of a series" replaced by the author''s "I continue a series" (part one: "I begin a series"); "Bacci" removed (not
+    in the text); the TV-tower argument restated as the text has it and re-pointed to part one RU :71/:121/:125 (old also
+    :249, Stalin/Hitler/Gurdjieff, unrelated, dropped).'
 - id: school-essays-magic-worldview-2020-2023.caste-series-2020
   claim: 'Four 2020 texts set out the "caste" doctrine: three castes of people (workers, merchants, warriors) and a fourth
     of magi, each tied to the position of the assembly point at a chakra and, the texts claim, to physical differences in
@@ -174,8 +188,9 @@ facts:
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.covid-essay-2020
   claim: '"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful
-    crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that breathing practices
-    from the dreaming course made "the immune system react much faster". These are personal health claims of the author.'
+    crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that after breathing
+    and consciousness practices from the dreaming course "the immune system reacted much faster than usual". These are personal
+    health claims of the author.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:131
   also:
@@ -185,13 +200,14 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in
-    the crystals campaign.
-  say_ru: Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием; в
-    кампании кристаллов их использовать нельзя.
-  supersedes: null
+  say_en: The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal
+    artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
+  say_ru: Эссе о ковиде 2020 года - личный рассказ автора о двух болезнях и об эффектах для здоровья, которые он приписывает
+    кристаллу-артефакту и дыхательным практикам; в кампании кристаллов использовать это нельзя; это не медицинская рекомендация.
+  supersedes: school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:132 -> content.en.md:131"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:132 -> content.en.md:131 New version 2026-12-21 (round 4
+    narrowing): quote corrected to "reacted much faster than usual"; say marks the effects as attributed by the author.'
 - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a withdrawn
     Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side of

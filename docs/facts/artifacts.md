@@ -21,8 +21,9 @@ The market lecture says "the necessary condition for the development of wizards 
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L85
-- **Say (EN):** In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy.
-- **Говорить (RU):** В учении школы 2020 года артефакт - инструмент удержания состояния внимания, а не лекарство.
+- **Say (EN):** The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy.
+- **Говорить (RU):** В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится.
+- **Replaces:** `artifacts.assembly-point-fixed-by-artifacts@2026-11-21`
 
 <a id="artifacts.catalogue-card-2026-07-09"></a>
 
@@ -83,12 +84,13 @@ The basic course "Artifacts | Amulets" is described as four weeks of weekend gro
 
 ### `artifacts.daat-ver-2-origin-story`
 
-The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0"; a photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level". Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".
+The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0"; a photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level of the 'Magic Rank' institute" (the caption's "second level" belongs to the institute). Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75
-- **Say (EN):** A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought in Mount Shasta, grown in a device the author called a "magic machine".
-- **Говорить (RU):** Выращенный кристалл под названием DAAT Ver. 2.0 описан уже в лекции школы в октябре 2020 года: затравочные кристаллы куплены в Маунт-Шасте и выращены в устройстве, которое автор называл «магической машиной».
+- **Say (EN):** A school lecture on the hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine".
+- **Говорить (RU):** В лекции школы на сайте (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине».
+- **Replaces:** `artifacts.daat-ver-2-origin-story@2026-11-21`
 
 <a id="artifacts.gaia-argument"></a>
 
@@ -138,12 +140,13 @@ The lecture states that "magic is an advanced science of a higher order studying
 
 ### `artifacts.market-dangerous-claims`
 
-The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses", "complete regeneration" healing "diseases of any severity", "complete invulnerability" against nuclear weapons, tablets reviving the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of the market; people and organs as payment units; wars fought for access to the market.
+The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses"; a "Complete Regeneration" spell said to heal "injuries or diseases of any severity"; a "Complete Invulnerability" thought-form said to protect for ten Earth hours against all weapons, including nuclear; IBM, CERN, Los Alamos and EG&G captioned as participants of the third level of the market, with IONS and the Monroe Institute shown with encyclopedic captions among its second-level examples (those two captions do not say "participant"); "body parts, internal organs of humans and animals, and even people" listed as payment units, sold "through smuggling"; the sentence that practically any global war is fought for access to the third level.
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245
-- **Say (EN):** The 2020 market lecture is not quotable outside except for the DAAT origin line.
-- **Говорить (RU):** Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
+- **Say (EN):** The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and organisation claims are the lecture's own statements.
+- **Говорить (RU):** Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT; её утверждения о здоровье, неуязвимости и организациях - собственные утверждения лекции.
+- **Replaces:** `artifacts.market-dangerous-claims@2026-11-21`
 
 <a id="artifacts.market-three-levels"></a>
 
@@ -153,8 +156,9 @@ The lecture "Closed market of artifacts" describes a "market of magic" with thre
 
 - **Status:** stated · **as of** 2020-10-21 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L89
-- **Say (EN):** The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
-- **Говорить (RU):** Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
+- **Say (EN):** The 2020 lecture describes a three-level "market of magic" with price bands; these are the lecture's own statements, not records of sales, and the doctrine is not part of any campaign.
+- **Говорить (RU):** Лекция 2020 года описывает трёхуровневый «рынок магии» с ценовыми диапазонами; это собственные утверждения лекции, а не записи о продажах; в кампаниях это учение не используется.
+- **Replaces:** `artifacts.market-three-levels@2026-11-21`
 
 <a id="artifacts.public-catalog-entry-2026-12-21"></a>
 
@@ -197,5 +201,6 @@ Captions in the market lecture define tarot as "a system of cryptographic visual
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207
-- **Say (EN):** The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel.
-- **Говорить (RU):** Школа читает каждый Старший аркан как рисунок-инструкцию для настройки внимания на один нумерованный канал.
+- **Say (EN):** Captions in the 2020 market lecture call tarot a system of visual glyphs for tuning the consciousness and brain to the "systemic channels" of Gaia; they show four cards (13, 15, 17 and 20), not the whole deck.
+- **Говорить (RU):** Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода.
+- **Replaces:** `artifacts.tarot-as-tuning-glyphs@2026-11-21`

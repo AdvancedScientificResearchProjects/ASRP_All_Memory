@@ -32,8 +32,9 @@ The article says the model "can be useful in therapy, helping people overcome fe
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49
-- **Say (EN):** Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
-- **Говорить (RU):** Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов не указан.
+- **Say (EN):** The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat. The database is called "extensive"; its size is not stated.
+- **Говорить (RU):** В статье tproger 2023 года сказано, что модель может быть полезна в терапии; терапевтической проверки в памяти нет; не повторять. База снов названа «обширной», её размер не указан.
+- **Replaces:** `press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy@2026-11-21`
 
 <a id="press-2023-06-16-tproger-ai-lucid-dreams.what"></a>
 

@@ -160,12 +160,13 @@ Agent comparison of topics: research with no outside coverage found - the DAAT c
 
 ### `asrp-media.cross-promo-banners-claimed`
 
-The map says every article, interview, video and course carries a banner to an own product or an affiliate partner (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase with an affiliate commission, with no amount or receipt.
+The map says every article, interview, video and course carries a banner to an own product or an affiliate partner (media to school upsell, journal to shop); its only worked example is one owner-reported, unverified neurointerface banner click-through purchase with an affiliate commission (amount not published), which the map says does not prove the model at scale.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_PRODUCTS.md#L77
-- **Say (EN):** Banner cross-promotion is a design; one affiliate sale is claimed without records.
-- **Говорить (RU):** Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
+- **Say (EN):** Banner cross-promotion is a design on the map; one affiliate sale is owner-reported and unverified, with no records.
+- **Говорить (RU):** Перекрёстные баннеры - это замысел на карте; одна партнёрская продажа сообщена владельцем и не проверена, документов нет.
+- **Replaces:** `asrp-media.cross-promo-banners-claimed@2026-11-20`
 
 <a id="asrp-media.dubna-2025-12-09"></a>
 
@@ -392,7 +393,7 @@ The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full
 
 ### `asrp-media.press-archive-61-entries-2026-12-14`
 
-The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.
+The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-19 (README): 51 live, 5 not found, 5 not checked yet.
 
 - **Status:** stated · **as of** 2026-12-14 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11

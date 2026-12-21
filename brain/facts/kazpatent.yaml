@@ -4,7 +4,8 @@ facts:
 - id: kazpatent.hub-7-applications-6-families
   claim: The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications
     (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010)
-    filed through Kazpatent as receiving office.
+    filed through Kazpatent as receiving office; the Hub card records the PCT application as deemed withdrawn since 2026-05-12
+    (PCT Art. 14(3)), per the office notice of that date.
   status: proven
   source: sources/legal/patents-hub/README.md:7
   as_of: '2026-07-14'
@@ -12,10 +13,16 @@ facts:
   external: caveat
   value: 7
   unit: applications
-  say_en: 7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents.
-  say_ru: 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты.
+  say_en: 'The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT,
+    which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents.'
+  say_ru: 'Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT,
+    которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты.'
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: kazpatent.hub-7-applications-6-families@2026-12-21
+  also:
+  - sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34
+  note: 'New version 2026-12-21 (round 4 narrowing): tense and PCT stage: the PCT application is recorded as deemed withdrawn
+    since 2026-05-12 (Patents Hub card line 34), not as a live application; ownership untouched.'
 - id: kazpatent.pct-deemed-withdrawn-2026-05-12
   claim: PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3),
     per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.

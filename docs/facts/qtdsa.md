@@ -88,8 +88,8 @@ Cable, hardware and communication delays can be subtracted from the measured tim
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L76
-- **Say (EN):** The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption.
-- **Говорить (RU):** Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы остаточные вариации времени отражали нестабильность генераторов. В закреплённой записи нет измерений прибора, подтверждающих это допущение.
+- **Say (EN):** The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the assumption.
+- **Говорить (RU):** Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы остаточные вариации времени отражали нестабильность генераторов. В цитируемой записи нет измерений прибора, подтверждающих это допущение.
 - **Replaces:** `qtdsa.k-delay-compensation@2026-12-07`
 
 <a id="qtdsa.k-evidence"></a>
@@ -111,8 +111,8 @@ A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillato
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L48
-- **Say (EN):** The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The pinned record supplies no instrument test of that independence.
-- **Говорить (RU):** Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности для оценки отклонения времени. В закреплённой записи нет испытаний прибора, проверяющих эту независимость.
+- **Say (EN):** The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The cited record supplies no instrument test of that independence.
+- **Говорить (RU):** Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
 - **Replaces:** `qtdsa.k-heterogeneous-array@2026-12-07`
 
 <a id="qtdsa.k-measurement-core"></a>
@@ -123,8 +123,8 @@ An FPGA with a time-to-digital converter and synchronous multi-channel processin
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L100
-- **Say (EN):** The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The pinned record contains no measured performance from a built instrument.
-- **Говорить (RU):** Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных показателей стабильности. В закреплённой записи нет измеренных характеристик собранного прибора.
+- **Say (EN):** The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The cited record contains no measured performance from a built instrument.
+- **Говорить (RU):** Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных показателей стабильности. В цитируемой записи нет измеренных характеристик собранного прибора.
 - **Replaces:** `qtdsa.k-measurement-core@2026-12-07`
 
 <a id="qtdsa.k-principle"></a>
@@ -247,8 +247,9 @@ Not done: status 'concept and design stage'; planned structure (hardware/firmwar
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L11
-- **Say (EN):** QTDSA is at concept stage; planned repo structure and team composition are not published.
-- **Говорить (RU):** Собственные статус-строки README
+- **Say (EN):** QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published.
+- **Говорить (RU):** QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован.
+- **Replaces:** `qtdsa.s-qtd-4@2026-11-20`
 
 <a id="qtdsa.self-stated-limits"></a>
 

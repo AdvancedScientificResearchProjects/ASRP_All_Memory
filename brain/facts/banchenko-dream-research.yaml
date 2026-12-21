@@ -9,17 +9,18 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:553
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: ok
   say_en: Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise
     lucidity.
-  say_ru: 'Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама:
-    синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было'
+  say_ru: Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация
+    не повышает осознанность.
   ledger: S-DRM-1
-  supersedes: null
+  supersedes: banchenko-dream-research.s-drm-1@2026-11-19
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (extra dates and percentages
+    stay in the claim).'
 - id: banchenko-dream-research.s-drm-2
   claim: 'Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining
     11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated

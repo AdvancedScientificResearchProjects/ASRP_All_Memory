@@ -55,12 +55,14 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
-  say_ru: Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов
-    не указан.
-  supersedes: null
+  say_en: The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat.
+    The database is called "extensive"; its size is not stated.
+  say_ru: В статье tproger 2023 года сказано, что модель может быть полезна в терапии; терапевтической проверки в памяти нет;
+    не повторять. База снов названа «обширной», её размер не указан.
+  supersedes: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49 New version 2026-12-21 (round
+    4 narrowing): "not evidenced" restated as "no test in memory"; both say fields now quote the article''s wording.'
 - id: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
   claim: The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream
     market for exchanging research, data and creative ideas.

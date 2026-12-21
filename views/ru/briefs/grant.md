@@ -441,7 +441,7 @@
 <details><summary><b>"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…</b> (3)</summary>
 
 - По словам автора, статью о рынке снов отклонили в других странах, прежде чем её напечатал российский экономический журнал в августе 2023 года. (с оговоркой) <sub>[press-2024-06-10-economy-of-dreams.four-countries](../../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.four-countries)</sub>
-- Интервью ссылается на открытое письмо сомнологов 2021 года против рекламы через инкубацию снов (5 из 18 участников в одном тесте бренда). (с оговоркой) <sub>[press-2024-06-10-economy-of-dreams.tdi-advertising](../../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)</sub>
+- В интервью приведено эссе сомнологов (MIT, Гарвард, McGill) о рекламе через инкубацию снов и сказано, что американская компания сообщила: 5 из 18 испытуемых видели во сне рекламируемый продукт; источник этого теста не указан. (с оговоркой) <sub>[press-2024-06-10-economy-of-dreams.tdi-advertising](../../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.tdi-advertising)</sub>
 - В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года. (с оговоркой) <sub>[press-2024-06-10-economy-of-dreams.what](../../../docs/facts/press-2024-06-10-economy-of-dreams.md#press-2024-06-10-economy-of-dreams.what)</sub>
 
 </details>
@@ -488,7 +488,7 @@
 
 <details><summary><b>Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21</b> (3)</summary>
 
-- Общие советы по гигиене сна из интервью 2022 года (дневной свет, ранний отход ко сну, при хронических проблемах — к врачу) можно повторять как общие, не как лечение. (с оговоркой) <sub>[press-2022-12-21-mospravda-insomnia.daylight-advice](../../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice)</sub>
+- В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - к терапевту); это его собственное высказывание, не лечение и не медицинская рекомендация. (с оговоркой) <sub>[press-2022-12-21-mospravda-insomnia.daylight-advice](../../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice)</sub>
 - Исследование аптечной сети, приведённое газетой (2022): продажи снотворных в ноябре выросли на 43% к лету (сторонняя цифра). (с оговоркой) <sub>[press-2022-12-21-mospravda-insomnia.sber-figures](../../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.sber-figures)</sub>
 - В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице. (с оговоркой) <sub>[press-2022-12-21-mospravda-insomnia.what](../../../docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.what)</sub>
 
@@ -638,15 +638,15 @@
 <details><summary><b>Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование</b> (10)</summary>
 
 - В 2020 году основатель определил артефакт как изготовленное устройство, которое должно оказывать регистрируемое влияние на человека; слово «регистрируемое» исследование 2026 года понимает буквально. (с оговоркой) <sub>[artifacts.artifact-definition-2020](../../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
-- В учении школы 2020 года артефакт - инструмент удержания состояния внимания, а не лекарство. (с оговоркой) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
+- В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. (с оговоркой) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
 - Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный сервер. (с оговоркой) <sub>[artifacts.channels-as-data-lines](../../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - Курс «Артефакты» 2020 года - четырёхнедельный курс выходного дня в западной эзотерической традиции. (с оговоркой) <sub>[artifacts.course-shape](../../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
-- Выращенный кристалл под названием DAAT Ver. 2.0 описан уже в лекции школы в октябре 2020 года: затравочные кристаллы куплены в Маунт-Шасте и выращены в устройстве, которое автор называл «магической машиной». (с оговоркой) <sub>[artifacts.daat-ver-2-origin-story](../../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
+- В лекции школы на сайте (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине». (с оговоркой) <sub>[artifacts.daat-ver-2-origin-story](../../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
 - У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год. (с оговоркой) <sub>[artifacts.hub-lessons](../../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - В 2020 году основатель объяснял артефакт как предмет с добавленным слоем, подобно дополненной реальности поверх физического мира. (с оговоркой) <sub>[artifacts.link-object-to-person-ar-analogy](../../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
 - На 21.12.2026 курс продаётся на сайте школы Arcanum12th (1 модуль); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[artifacts.public-catalog-entry-2026-12-21](../../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты. (с оговоркой) <sub>[artifacts.seven-base-courses](../../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
-- Школа читает каждый Старший аркан как рисунок-инструкцию для настройки внимания на один нумерованный канал. (с оговоркой) <sub>[artifacts.tarot-as-tuning-glyphs](../../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
+- Подписи в лекции о рынке 2020 года называют таро системой визуальных глифов для настройки сознания и мозга на «системные каналы» Гайи; показаны четыре карты (13, 15, 17 и 20), а не вся колода. (с оговоркой) <sub>[artifacts.tarot-as-tuning-glyphs](../../../docs/facts/artifacts.md#artifacts.tarot-as-tuning-glyphs)</sub>
 
 </details>
 
@@ -667,7 +667,7 @@
 - Интерес основателя к сновидениям начался с книги Кастанеды «Искусство сновидения», как он сам рассказывает. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
 - Школа учила, что дневник снов - не только запись: перечитывание возвращает состояние сна. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.secret-spell-dream-diary](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)</sub>
 - По словам самой школы, карта таро - физический предмет, связанный с одним каналом: карта - инструмент, работу делает читающий. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
-- В уроке 2021 года предмет из подобранного материала назван «терминалом доступа» - образ школы для связи изготовленного предмета с состоянием. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
+- В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
 - Около двадцати эссе школьных лет 2020-2023 хранятся на сайте школы как архив. (с оговоркой) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>
 
 </details>
@@ -704,7 +704,7 @@
 
 <details><summary><b>Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка - на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация. (с оговоркой) <sub>[extrasensory.public-catalog-entry-2026-12-21](../../../docs/facts/extrasensory.md#extrasensory.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -716,7 +716,7 @@
 
 <details><summary><b>Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…</b> (1)</summary>
 
-- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
+- На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация. (с оговоркой) <sub>[lucid-dreams.public-catalog-entry-2026-12-21](../../../docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21)</sub>
 
 </details>
 
@@ -759,7 +759,7 @@
 
 ## hyperbolic-field
 
-<details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…</b> (12)</summary>
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (12)</summary>
 
 - Статья предлагает четыре механизма и подаёт их как предмет проверки, а не как выводы. (с оговоркой) <sub>[crystals-chakras-article-2025.four-testable-pathways](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.four-testable-pathways)</sub>
 - Работа по физиологии биополей, на которую опирается статья, - реальный обзор 2015 года, предлагающий исследовательскую рамку. (с оговоркой) <sub>[crystals-chakras-article-2025.hammerschlag-2015-verified](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.hammerschlag-2015-verified)</sub>
@@ -916,10 +916,10 @@
 - Набор данных по плазме (7 участников, 101 фото) существует как описан в его README. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-1](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
 - Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3) - Не отделим от предпочтения позиции: метки фиксированного порядка A контроль / B ch19 / C ch21, shuffle нет <sub>[hyperbolic-blood-plasma.s-blp-2](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2)</sub>
 - CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462) <sub>[hyperbolic-blood-plasma.s-blp-3](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3)</sub>
-- Собственный CV-детектор сгустков отвергнут самим репо; ровно 1 фото из 101 показывает лизис (ch19) - False positives >95 %; n=1 наблюдение <sub>[hyperbolic-blood-plasma.s-blp-4](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
+- Детектор сгустков отвергнут (ложных срабатываний более 95 %); один снимок из 101 показывает лизис. <sub>[hyperbolic-blood-plasma.s-blp-4](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
 - За ними — неслепой CV/LLM без inferential-теста; точный односторонний биномиальный тест для 11/19 при 1/3 = 0.024 (метод 0.027 не указан, скрипта статистики нет); −37 %/−42 % без теста (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-5](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5)</sub>
 - Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-6](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-6)</sub>
-- Большинство слепых прогонов на/ниже шанса (GPT-5 23.6 %, Groq 33.3 %); датасет — 101 статичное фото; KZ 2025/1095.1 — заявка, не патент (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
+- Воспроизводимого сигнала между моделями не показано; набор данных остаётся фотографиями; KZ 2025/1095.1 - заявка. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
 
 </details>
 
@@ -957,7 +957,7 @@
 - Отчёт: «not yet a reproducible effect»; CH19 не подтверждено на этом батче (площадь −7.6 %, но все поля меньше); «синие киты» нигде не источены (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-4](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)</sub>
 - Файл `OSF_PREREGISTRATION.md` впервые закоммичен 2026-06-10, после данных (2026-04-19…22) и отчёта 06-09, и содержит результат; DOI регистрации «TBD - pending»; слепота только при оценке; группа CH17+CH19 в данных отсутствует (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-5](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
 - Проанализированный батч — без окраски (подтверждено исследователем): плотность, не жизнеспособность (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-6](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-6)</sub>
-- Набор изображений: 990 файлов (972 HEIC + 18 PNG), датированы только 198 (2026-04-19…04-22), 792 без даты; один образец (цикл 2, контроль, питательная среда, реплика 1) исключён - Пересчитано `tools/facts.py` <sub>[hyperbolic-saccharomyces.s-sac-7](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
+- В наборе изображений дрожжей 990 файлов, из них датированы только 198. <sub>[hyperbolic-saccharomyces.s-sac-7](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 
 </details>
 
@@ -994,7 +994,7 @@
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>[uap-reverse-engineering.control-test-numbers](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
 - Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026). (с оговоркой) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
-- Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного лабораторного измерения. (с оговоркой) <sub>[uap-reverse-engineering.own-experiment-inventory](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
+- В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста). (с оговоркой) <sub>[uap-reverse-engineering.own-experiment-inventory](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. (с оговоркой) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску. (с оговоркой) <sub>[uap-reverse-engineering.pursue-disk-counts](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>
 - Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике. (с оговоркой) <sub>[uap-reverse-engineering.pursue-r01-163-files-161-records](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records)</sub>
@@ -1004,7 +1004,7 @@
 - Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения. (с оговоркой) <sub>[uap-reverse-engineering.reanalysis-sd](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd)</sub>
 - ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет <sub>[uap-reverse-engineering.s-uap-1](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
 - ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
-- 10-стадийный CV-пайплайн существует как код, выходы стадий закоммичены; OSINT-метод к Лазару: проходит только Element 115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести <sub>[uap-reverse-engineering.s-uap-3](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
+- Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует. <sub>[uap-reverse-engineering.s-uap-3](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
 - Только ссылка на директора программы; нет SEM/XRF/гамма; 0.98 в README — это кроп (0.89 на полном фото); «Supported» в старом README при нарушенной слепоте (с оговоркой) <sub>[uap-reverse-engineering.s-uap-4](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
 - Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет (с оговоркой) <sub>[uap-reverse-engineering.s-uap-5](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>
 - README: патента под исследованием нет; курс не запущен (с оговоркой) <sub>[uap-reverse-engineering.s-uap-6](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-6)</sub>
@@ -1126,7 +1126,7 @@
 - ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
 - Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале». (с оговоркой) <sub>[asrp-science.external-venues-summary-2026-11-20](../../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г. (с оговоркой) <sub>[asrp-science.header-date-2025-09-13](../../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
-- Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются из собственных до/после (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 - Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401) (с оговоркой) <sub>[asrp-science.s-jrn-4](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
 - Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста (с оговоркой) <sub>[asrp-science.s-jrn-5](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-5)</sub>
 - Журнал ASRP — самиздат; не называть его рецензируемым. <sub>[asrp-science.self-published-journal](../../../docs/facts/asrp-science.md#asrp-science.self-published-journal)</sub>
@@ -1139,7 +1139,7 @@
 
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. (с оговоркой) <sub>[banchenko-dream-research.induction-paper-consent-line](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
-- Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было <sub>[banchenko-dream-research.s-drm-1](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
+- Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность. <sub>[banchenko-dream-research.s-drm-1](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
 - Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - Пилот 2023 года связал участников из шести стран в разных часовых поясах. (с оговоркой) <sub>[banchenko-dream-research.sync-map-figure](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>[banchenko-dream-research.sync-pilot-adherence](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>

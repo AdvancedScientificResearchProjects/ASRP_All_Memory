@@ -35,23 +35,25 @@ facts:
   note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-lucid-dreaming-induction.published-2023
-  claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, canon date 2023-03-24;
-    Crossref per the study repo gives year 2022 (not reconciled).'
+  claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, canon date 2023-03-24
+    in the hub registry; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19.
+    The year, 2022 or 2023, is not reconciled.'
   status: open
   source: https://doi.org/10.15761/JBN.1000134
   also:
   - sources/research-hub/metadata.yaml:577
   as_of: '2023-03-24'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The article was published in Brain and Nerves in 2023 (DOI 10.15761/JBN.1000134); the exact publication year differs
-    between sources (2022 vs 2023).
-  say_ru: Статья опубликована в Brain and Nerves в 2023 г. (DOI 10.15761/JBN.1000134); год в источниках расходится (2022/2023).
-  supersedes: null
+  say_en: 'The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the
+    hub registry, 2022 in Crossref.'
+  say_ru: 'Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба,
+    2022 по Crossref.'
+  supersedes: pub-lucid-dreaming-induction.published-2023@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say no longer states 2023 as fact; Crossref read on 2026-12-21.'
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
   claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
   status: stated

@@ -50,15 +50,15 @@ facts:
   status: proven
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:168
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: ok
   say_en: 'The UAP CV pipeline exists but cannot be reproduced: the source photo is missing.'
-  say_ru: '10-стадийный CV-пайплайн существует как код, выходы стадий закоммичены; OSINT-метод к Лазару: проходит только Element
-    115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести'
+  say_ru: 'Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует.'
   ledger: S-UAP-3
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-3@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (the internal file path removed).'
 - id: uap-reverse-engineering.s-uap-4
   claim: 'Claim: artifact function (navigation beacon/triangulation), ''biometal'', ''variable radioactivity''. Only a reference
     to the programme director; no SEM/XRF/gamma; 0.98 in README is a crop (0.89 on the full photo); ''Supported'' in the old
@@ -114,16 +114,20 @@ facts:
   status: open
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done.
-  say_ru: Одна ECP-сессия, 3 перципиента, 1 объект
+  say_en: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done;
+    there was one ECP session, with 3 percipients and 1 object.
+  say_ru: 'Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная
+    заявка; была одна сессия ECP, 3 перципиента и 1 объект.'
   ledger: S-UAP-7
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-7@2026-11-20
   origin: closed ASRP materials
   also:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (round 4 narrowing): say_ru was only the last sentence of the claim; both languages now state
+    the same two parts.'
 - id: uap-reverse-engineering.oq-uap-1
   claim: 'Graph stats: graph/README says 275 entities/447 links/64 facts, JSON has 499/896/83; PURSUE: README 164 cards/8
     syntheses/6362 MASTER lines, on disk 222/10/9306; Lazar ''24 talks'' vs ''25 + 1 external'' transcripts, 26 on disk; ''14
@@ -324,15 +328,20 @@ facts:
   - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:13
   - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:21
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
+  - sources/research-hub/studies/uap-reverse-engineering/hardware/.gitkeep
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: caveat
-  say_en: ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
-  say_ru: Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного
-    лабораторного измерения.
-  supersedes: null
+  say_en: The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory
+    measurement of the object is in it (the hardware folder is empty).
+  say_ru: В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента;
+    лабораторных измерений объекта в нём нет (папка hardware пуста).
+  supersedes: uap-reverse-engineering.own-experiment-inventory@2026-11-20
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): INVENTORY.md:20 -> INVENTORY.md:19"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): INVENTORY.md:20 -> INVENTORY.md:19 New version 2026-12-21 (round 4 narrowing):
+    say states what the repository holds instead of "no laboratory measurement" as a fact about the world; counts in the claim
+    checked against the directory listing at the pin (3 protocols, 3 percipient reports, 3 AI reports, 14 images, 11 processed
+    JSON, empty hardware/).'
 - id: uap-reverse-engineering.control-test-numbers
   claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the ''bio/organic'' prompt;
     the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment
@@ -500,13 +509,15 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed
-    disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+  say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference
+    was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
   say_ru: Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер,
-    поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а
-    ослепление было нарушено.
+    поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения,
+    а ослепление было нарушено.
   note: 'Global id uap-reverse-engineering:p-ecp-matches-descriptive; supports: uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive.
-    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
+    version 2026-12-21 (round 4 narrowing): EN now says "the reference was scored after disclosure" as the source premise
+    (claim_en/claim_ru in argument.yaml) does; RU "эталона" is the source wording.'
   supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
   origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
 - id: uap-reverse-engineering.k-vision-no-discrimination

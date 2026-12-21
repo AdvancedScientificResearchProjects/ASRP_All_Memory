@@ -77,7 +77,7 @@ The single ECP session shows 7 of 10 reference parameters matching exactly, but 
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86
-- **Say (EN):** The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+- **Say (EN):** The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
 - **Говорить (RU):** Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
 - **Replaces:** `uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07`
 
@@ -190,8 +190,9 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/data/raw/percipient-sketches/INVENTORY.md#L19
-- **Say (EN):** ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
-- **Говорить (RU):** Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного лабораторного измерения.
+- **Say (EN):** The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory measurement of the object is in it (the hardware folder is empty).
+- **Говорить (RU):** В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста).
+- **Replaces:** `uap-reverse-engineering.own-experiment-inventory@2026-11-20`
 
 <a id="uap-reverse-engineering.patrons-and-course-loop"></a>
 
@@ -300,10 +301,11 @@ AI control: the artifact lies visually inside the range of echinoid fossils (n=5
 
 A 10-stage CV pipeline exists as code with stage outputs committed; the OSINT method on Lazar passes only Element 115 as standard physics. The source photo data/raw/UAP-FRAG-001.jpg is absent (Issue #4), so the pipeline cannot be reproduced from a clone.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168
 - **Say (EN):** The UAP CV pipeline exists but cannot be reproduced: the source photo is missing.
-- **Говорить (RU):** 10-стадийный CV-пайплайн существует как код, выходы стадий закоммичены; OSINT-метод к Лазару: проходит только Element 115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести
+- **Говорить (RU):** Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует.
+- **Replaces:** `uap-reverse-engineering.s-uap-3@2026-11-20`
 
 <a id="uap-reverse-engineering.s-uap-4"></a>
 
@@ -344,10 +346,11 @@ Claim: the graph anchors FBHFS patent to 'UAP-adjacent oncology' and a research-
 
 Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48
-- **Say (EN):** Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done.
-- **Говорить (RU):** Одна ECP-сессия, 3 перципиента, 1 объект
+- **Say (EN):** Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object.
+- **Говорить (RU):** Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект.
+- **Replaces:** `uap-reverse-engineering.s-uap-7@2026-11-20`
 
 <a id="uap-reverse-engineering.site-listing"></a>
 
