@@ -889,8 +889,8 @@
   origin: closed ASRP materials
   visibility: public
 - id: era-2024-kz
-  name: 'Era 2024: Kazakhstan entity, media licence, first patent filings'
-  name_ru: 'Эра 2024: казахстанское юрлицо, медиа-лицензия, первые патентные подачи'
+  name: 'Era 2024: Kazakhstan entity, media licence'
+  name_ru: 'Эра 2024: казахстанское юрлицо, медиа-лицензия'
   kind: era
   status: unknown
   since: '2024'
