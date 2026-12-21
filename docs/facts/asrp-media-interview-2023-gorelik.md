@@ -23,7 +23,7 @@ Gorelik on astrology: "artificially reviving it is not worth it", although he ex
 
 ### `asrp-media-interview-2023-gorelik.do-not-gamble`
 
-In the passage on Poincaré recurrence and ergodicity Gorelik ends: "Do not gamble and do not trade on the stock exchange - it won't work!" The passage also gives a loose popular reading of the Poincaré conjecture ("the world was created from a single point") that is not the mathematical statement Perelman proved.
+Not for outside use (status: stated): Do not reuse the Poincaré passage as mathematics: it mixes the Poincaré conjecture with the recurrence theorem.
 
 - **Status:** stated · **as of** 2023-05-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -31,15 +31,15 @@ In the passage on Poincaré recurrence and ergodicity Gorelik ends: "Do not gamb
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L65-L72
-- **Say (EN):** Do not reuse the Poincaré passage as mathematics: it mixes the Poincaré conjecture with the recurrence theorem.
-- **Говорить (RU):** Отрывок о Пуанкаре нельзя использовать как математику: в нём смешаны гипотеза Пуанкаре и теорема о возвращении.
+- **Say (EN):** Not for outside use (status: stated): Do not reuse the Poincaré passage as mathematics: it mixes the Poincaré conjecture with the recurrence theorem.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отрывок о Пуанкаре нельзя использовать как математику: в нём смешаны гипотеза Пуанкаре и теорема о возвращении.
 
 <a id="f-asrp-media-interview-2023-gorelik.prenosology"></a>
 <a id="asrp-media-interview-2023-gorelik.prenosology"></a>
 
 ### `asrp-media-interview-2023-gorelik.prenosology`
 
-Gorelik defines prenosology as the field of preventive medicine that studies unstable borderline states between health and disease, says his team predicts disease risks early from monitoring of metabolism, motor functions and gait, and adds "We are in great need of co-investors and partners".
+Not for outside use (status: stated): Disease-risk prediction wording in this interview is the interviewee's own claim about his work; not for campaign use.
 
 - **Status:** stated · **as of** 2023-05-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -47,8 +47,8 @@ Gorelik defines prenosology as the field of preventive medicine that studies uns
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L102-L103
-- **Say (EN):** Disease-risk prediction wording in this interview is the interviewee's own claim about his work; not for campaign use.
-- **Говорить (RU):** Слова о предсказании рисков болезней — утверждение собеседника о своей работе; для кампаний не использовать.
+- **Say (EN):** Not for outside use (status: stated): Disease-risk prediction wording in this interview is the interviewee's own claim about his work; not for campaign use.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Слова о предсказании рисков болезней — утверждение собеседника о своей работе; для кампаний не использовать.
 
 <a id="f-asrp-media-interview-2023-gorelik.rhythms-accepted"></a>
 <a id="asrp-media-interview-2023-gorelik.rhythms-accepted"></a>

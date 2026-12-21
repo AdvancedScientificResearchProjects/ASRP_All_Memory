@@ -33,26 +33,26 @@ digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology
 
 ### `press-mentions-archive-2021-2024.2021-10-14-kp-ritual`
 
-Komsomolskaya Pravda (kp.ru), 2021-10-14, crime report from Ryazan region: Denis Banchenko quoted as "mystic, psychokinetic" in a brief expert sidebar unrelated to the crime; metadata only, live 2026-07-10.
+Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
 
 - **Status:** proven · **as of** 2026-07-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L11
-- **Say (EN):** Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
-- **Говорить (RU):** Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».
+- **Say (EN):** Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».
 
 <a id="f-press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum"></a>
 <a id="press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum"></a>
 
 ### `press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum`
 
-Argumenty Nedeli (argumenti.ru), 2021-10-27, article on postpartum depression: Denis Banchenko quoted once, as "researcher, psychokinetician, and author of self-development courses", on postpartum depression in fathers; the other voices are an obstetrician and psychologists.
+Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
 
 - **Status:** proven · **as of** 2021-10-27 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L19
-- **Say (EN):** Not for citing: a one-paragraph comment in a medical-topic article outside his field.
-- **Говорить (RU):** Не для цитирования: один абзац комментария в медицинской статье вне его области.
+- **Say (EN):** Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: один абзац комментария в медицинской статье вне его области.
 
 <a id="f-press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld"></a>
 <a id="press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld"></a>
@@ -88,7 +88,7 @@ RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Swit
 
 ### `press-mentions-archive-2021-2024.2022-09-23-btc-nft`
 
-Item "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?", dated 2022-09-23, no outside original found (the text carries an "AiF Reference" box): Denis Banchenko as "inventor and software engineer" explains NFTs; he says "I would not recommend beginners to enter this market at the present time" and that crypto payments are "beneficial because such transactions are difficult to record by tax authorities".
+Not for outside use (status: stated): Not for citing: crypto commentary, including a remark on tax visibility.
 
 - **Status:** stated · **as of** 2022-09-23 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -96,8 +96,8 @@ Item "Return of BTC. Will NFTs and Cryptocurrency Get a 'Second' Wind in Russia?
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md#L3-L43
-- **Say (EN):** Not for citing: crypto commentary, including a remark on tax visibility.
-- **Говорить (RU):** Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.
+- **Say (EN):** Not for outside use (status: stated): Not for citing: crypto commentary, including a remark on tax visibility.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.
 
 <a id="f-press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god"></a>
 <a id="press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god"></a>
@@ -117,13 +117,13 @@ AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quote
 
 ### `press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found`
 
-Press (archive metadata). "Insomnia is not a sentence. What to do if you can't fall asleep?", dated 2023-02-28: outlet not found (self-hosted copy only); the only lead is a secondary bibliography.
+Not for outside use (status: open): Do not cite the 2023 insomnia piece; its outlet is not found.
 
 - **Status:** open · **as of** 2026-07-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml#L6
-- **Say (EN):** Do not cite the 2023 insomnia piece; its outlet is not found.
-- **Говорить (RU):** Не ссылаться на материал 2023 года о бессоннице: издание не найдено.
+- **Say (EN):** Not for outside use (status: open): Do not cite the 2023 insomnia piece; its outlet is not found.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не ссылаться на материал 2023 года о бессоннице: издание не найдено.
 
 <a id="f-press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day"></a>
 <a id="press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day"></a>
@@ -146,7 +146,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 
 ### `press-mentions-archive-2021-2024.2023-05-17-mospravda-iq`
 
-Moskovskaya Pravda, 2023-05-17, "Why is the IQ Level Decreasing?": Denis Banchenko quoted as "writer, inventor, and entrepreneur" among five experts; he cites a claim that two weeks of idle holiday reduce IQ "by 20 points" and that average IQ will drop below 84 by 2110. The article itself notes each expert is "right in their own way".
+Not for outside use (status: stated): Not for citing: popular IQ-decline figures without sources.
 
 - **Status:** stated · **as of** 2023-05-17 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -154,8 +154,8 @@ Moskovskaya Pravda, 2023-05-17, "Why is the IQ Level Decreasing?": Denis Banchen
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md#L21-L27
-- **Say (EN):** Not for citing: popular IQ-decline figures without sources.
-- **Говорить (RU):** Не для цитирования: популярные цифры о падении IQ без источников.
+- **Say (EN):** Not for outside use (status: stated): Not for citing: popular IQ-decline figures without sources.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: популярные цифры о падении IQ без источников.
 
 <a id="f-press-mentions-archive-2021-2024.2023-07-18-prime-exchange"></a>
 <a id="press-mentions-archive-2021-2024.2023-07-18-prime-exchange"></a>
@@ -194,7 +194,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 
 ### `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market`
 
-Digest "Goods and Services on the Lucid Dream Market" (archive date 2023-09-22; live mirror at phasetoday.com, the qje.su original returns 404): a third-party summary of the group's market overview published in August 2023 in Moscow Economic Journal; it lists drugs, herbs, cocoa, essential oils and diet items said to help lucidity and ends with the disclaimer "The use of drugs or plant substances may have side effects and should be agreed upon with a doctor. This article does not encourage independent experiments."
+Not for outside use (status: stated): The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.
 
 - **Status:** stated · **as of** 2023-09-22 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -202,15 +202,15 @@ Digest "Goods and Services on the Lucid Dream Market" (archive date 2023-09-22; 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L9-L13
-- **Say (EN):** The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.
-- **Говорить (RU):** Дайджест обзора рынка перечисляет вещества (галантамин и др.) только как товары рынка и сам содержит медицинскую оговорку; не подавать как совет.
+- **Say (EN):** Not for outside use (status: stated): The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Дайджест обзора рынка перечисляет вещества (галантамин и др.) только как товары рынка и сам содержит медицинскую оговорку; не подавать как совет.
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code"></a>
 
 ### `press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code`
 
-tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP's CTO: says that in the "Banchenko's Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions with more vivid and longer dreams. This occupational result needs checking against the paper before reuse.
+Not for outside use (status: stated): A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the paper.
 
 - **Status:** stated · **as of** 2023-09-02 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -218,15 +218,15 @@ tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15
-- **Say (EN):** A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the paper.
-- **Говорить (RU):** Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье не проверено.
+- **Say (EN):** Not for outside use (status: stated): A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the paper.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье не проверено.
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies"></a>
 
 ### `press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies`
 
-tproger.ru, 2023-09-03, "4 Future Technologies That Will Change the World", by ASRP's CTO (AI, quantum computing, quantum communications, neurointerfaces); it quotes a neurologist calling "an article from a British journal describing the Banchenko algorithm" proof of lifelong neuroplasticity, and says eavesdropping on quantum-protected messages "is impossible".
+Not for outside use (status: stated): Not for citing: the induction paper is not proof of neuroplasticity, and "a British journal" overstates the venue.
 
 - **Status:** stated · **as of** 2023-09-03 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -234,15 +234,15 @@ tproger.ru, 2023-09-03, "4 Future Technologies That Will Change the World", by A
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md#L5-L29
-- **Say (EN):** Not for citing: the induction paper is not proof of neuroplasticity, and "a British journal" overstates the venue.
-- **Говорить (RU):** Не для цитирования: статья об индукции — не доказательство нейропластичности, а «британский журнал» преувеличивает статус площадки.
+- **Say (EN):** Not for outside use (status: stated): Not for citing: the induction paper is not proof of neuroplasticity, and "a British journal" overstates the venue.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: статья об индукции — не доказательство нейропластичности, а «британский журнал» преувеличивает статус площадки.
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project"></a>
 
 ### `press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project`
 
-tproger.ru, 2023-09-05, "From Pet Project to Scientific Research", by ASRP's CTO: tells the dream-synchronisation study as a pet project that became research; states "The first non-directional hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams" and that the AI model "demonstrated a statistically significant increase in accuracy"; links the preprint at osf.io/bkfhx.
+Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
 
 - **Status:** stated · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -250,15 +250,15 @@ tproger.ru, 2023-09-05, "From Pet Project to Scientific Research", by ASRP's CTO
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37
-- **Say (EN):** The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
-- **Говорить (RU):** Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
+- **Say (EN):** Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases"></a>
 
 ### `press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases`
 
-get-investor.ru, 2023-09-15, "Two Real Cases of Unsuccessful Investment Searches", co-authored by Denis Banchenko: a first-person account of two failed attempts to fund the Body Food System nutrition concept (word of mouth; then a Finnish startup studio), with a registered "vision document".
+Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 
 - **Status:** stated · **as of** 2023-09-15 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -266,15 +266,15 @@ get-investor.ru, 2023-09-15, "Two Real Cases of Unsuccessful Investment Searches
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L19
-- **Say (EN):** A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
-- **Говорить (RU):** Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
+- **Say (EN):** Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 
 <a id="f-press-mentions-archive-2021-2024.2024-01-10-postnews-sleep"></a>
 <a id="press-mentions-archive-2021-2024.2024-01-10-postnews-sleep"></a>
 
 ### `press-mentions-archive-2021-2024.2024-01-10-postnews-sleep`
 
-postnews.ru, "How Sleep Quality Affects Health" (archive date 2024-01-10; PROBABLE match, no date on the page): Denis Banchenko quoted as head of the research group; cites a cold-virus study of 153 volunteers (those sleeping under 7 hours had 2.9 times the risk of a cold versus 8 hours or more) and a "less than 5 hours raises hypertension risk by 60%" figure, and attributes sleep-deprivation findings to "a study conducted recently by our team".
+Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article blurs this.
 
 - **Status:** stated · **as of** 2024-01-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -282,8 +282,8 @@ postnews.ru, "How Sleep Quality Affects Health" (archive date 2024-01-10; PROBAB
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L11-L13
-- **Say (EN):** The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article blurs this.
-- **Говорить (RU):** Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья это смешивает.
+- **Say (EN):** Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article blurs this.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья это смешивает.
 
 <a id="f-press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest"></a>
 <a id="press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest"></a>

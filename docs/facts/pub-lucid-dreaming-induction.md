@@ -46,13 +46,13 @@ Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (jour
 
 ### `pub-lucid-dreaming-induction.health-claim-single-case`
 
-The paper infers that the technique 'has the potential to strengthen mental and physical health' from one named participant's two blood tests (four out-of-range values before the course, one after). It is a single uncontrolled case.
+Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The paper makes no supported health claim; never present the routine as improving blood values or health.
-- **Говорить (RU):** Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
+- **Say (EN):** Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
 
 <a id="f-pub-lucid-dreaming-induction.licence-cc-by"></a>
 <a id="pub-lucid-dreaming-induction.licence-cc-by"></a>
@@ -85,13 +85,13 @@ Table 2 lists the seven completers with their lucid-dream counts over the 68 day
 
 ### `pub-lucid-dreaming-induction.ninety-ten-base-unstated`
 
-The paper says '90% of the participants experienced an improvement in sleep quality and more vivid dreams' and '10% experienced increased anxiety' (p. 7, about Figure 4). No base is given; 10 % is not a whole number of the 7 completers, so the shares cannot be recomputed from the paper.
+Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** Do not quote the 90 %/10 % figures: the paper gives no base for them.
-- **Говорить (RU):** Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.
+- **Say (EN):** Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.
 
 <a id="f-pub-lucid-dreaming-induction.no-eeg-self-report"></a>
 <a id="pub-lucid-dreaming-induction.no-eeg-self-report"></a>
@@ -111,13 +111,13 @@ No EEG or other sleep recording was used. Lucidity was judged by self-report aga
 
 ### `pub-lucid-dreaming-induction.participant-table-names`
 
-Table 1 and Table 2 of the published paper print participants' full names next to blood-test dates and practice data. This is personal data published by the journal; campaign and memory materials must not reproduce the tables or the names.
+Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** Do not reproduce Tables 1-3 of the paper: they contain participants' names.
-- **Говорить (RU):** Таблицы 1-3 статьи не воспроизводить: в них имена участников.
+- **Say (EN):** Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Таблицы 1-3 статьи не воспроизводить: в них имена участников.
 
 <a id="f-pub-lucid-dreaming-induction.published-2023"></a>
 <a id="pub-lucid-dreaming-induction.published-2023"></a>
@@ -137,26 +137,26 @@ Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JB
 
 ### `pub-lucid-dreaming-induction.pwb-five-of-seven`
 
-A well-being questionnaire (34 + 16 + 18 items) was filled in over two months; Figure 2 shows it for five participants. The text says lucid dreams 'statistically significantly coincide' with above-average self-assessment, but no test, statistic or p-value is printed, and the paper itself notes that the questionnaire contents and data processing 'are not described'.
+Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The paper reports no statistical test; do not say its results were statistically significant.
-- **Говорить (RU):** Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
+- **Say (EN):** Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
 
 <a id="f-pub-lucid-dreaming-induction.remaining-11-misprint"></a>
 <a id="pub-lucid-dreaming-induction.remaining-11-misprint"></a>
 
 ### `pub-lucid-dreaming-induction.remaining-11-misprint`
 
-The paper says 18 volunteers started and 11 dropped out before the midpoint, then says 'Of the remaining 11 participants, 7 completed the project'. 18 minus 11 leaves 7, so 'remaining 11' is a misprint; the paper's other numbers (11 out, 7 completed) agree with each other.
+Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 
 - **Status:** proven · **as of** 2023-03-24 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
-- **Говорить (RU):** В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
+- **Say (EN):** Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
 
 <a id="f-pub-lucid-dreaming-induction.routine-components"></a>
 <a id="pub-lucid-dreaming-induction.routine-components"></a>
@@ -205,13 +205,13 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 
 ### `pub-lucid-dreaming-induction.twelve-hypotheses-none-measured`
 
-The paper states twelve hypotheses (pineal calcification, endogenous DMT and melatonin, visual after-image work, interhemispheric finger exercises, low-sugar diet, chlorella/spirulina and methylmercury, daylight plus red light, reality checks, 10,000 steps forward, 10,000 steps backward, and the combined 'Algorithm'). None of the biological ones was measured: the conclusions say the theobromine hypothesis 'was partially proven indirectly, but requires further research in laboratory conditions', hypotheses 2-7 got 'indirect confirmation', and the discussion says 'Blood tests for hormone levels and general analysis did not reflect subsequent research results'.
+Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
-- **Говорить (RU):** В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
+- **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
 
 <a id="f-pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>
 <a id="pub-lucid-dreaming-induction.venue-status-2026-11-20"></a>
@@ -231,11 +231,11 @@ Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt 
 
 ### `pub-lucid-dreaming-induction.volume-and-year-records-differ`
 
-The two records of DOI 10.15761/JBN.1000134 disagree on volume and year: the paper's own header prints 'Volume 8: 1-8', 'Brain Nerves, 2023', received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the Crossref record (re-queried 2026-12-12) gives volume 6, issue 2, year 2022 (issued and online). Which record is right is not settled.
+Not for outside use (status: documented): The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
 
 - **Status:** proven · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** current · next 2027-12-12
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
-- **Говорить (RU):** В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение.
+- **Say (EN):** Not for outside use (status: documented): The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение.
 - **Replaces:** `pub-lucid-dreaming-induction.date-2023-vs-2022@2026-11-19`

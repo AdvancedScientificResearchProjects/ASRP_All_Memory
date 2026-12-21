@@ -55,7 +55,7 @@ Raduga says publications in his field almost doubled year on year and that lucid
 
 ### `asrp-media-interview-2023-raduga.researcher-count-question`
 
-The interviewer's question asserts that there are "no more than 20" serious lucid-dream researchers in the world and in Russia; Raduga does not confirm the number and answers that uniting for its own sake makes no sense.
+Not for outside use (status: stated): The "no more than 20 researchers" figure is the interviewer's premise, not a confirmed number.
 
 - **Status:** stated · **as of** 2023-03-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -63,8 +63,8 @@ The interviewer's question asserts that there are "no more than 20" serious luci
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L28-L32
-- **Say (EN):** The "no more than 20 researchers" figure is the interviewer's premise, not a confirmed number.
-- **Говорить (RU):** «Не более 20 исследователей» — посылка вопроса, а не подтверждённая цифра.
+- **Say (EN):** Not for outside use (status: stated): The "no more than 20 researchers" figure is the interviewer's premise, not a confirmed number.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Не более 20 исследователей» — посылка вопроса, а не подтверждённая цифра.
 
 <a id="f-asrp-media-interview-2023-raduga.what"></a>
 <a id="asrp-media-interview-2023-raduga.what"></a>

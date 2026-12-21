@@ -126,14 +126,14 @@ ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and
 
 ### `arcanum12th-education.courses-catalog-open-gaps`
 
-ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked from a public clone.
+Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Value:** 4 gaps
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/b7cfa3f5f03e03a25151ca4517703d8473f6e718/metadata.yaml#L24
-- **Say (EN):** Internal: the catalog's checks are run by hand; no CI.
-- **Говорить (RU):** Внутреннее: проверки каталога запускаются вручную; CI нет.
+- **Say (EN):** Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Внутреннее: проверки каталога запускаются вручную; CI нет.
 
 <a id="f-arcanum12th-education.courses-catalog-repo-public"></a>
 <a id="arcanum12th-education.courses-catalog-repo-public"></a>

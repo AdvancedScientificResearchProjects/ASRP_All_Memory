@@ -23,7 +23,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF 10.31219/o
 
 ### `pub-gms-gfs-whitepaper.marketing-date-oct-2024`
 
-The marketing hub's credentials timeline dates the GMS/GFS whitepaper "Oct 2024"; the Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13. The memory follows the Research Hub and the DOI record.
+Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
@@ -31,21 +31,21 @@ The marketing hub's credentials timeline dates the GMS/GFS whitepaper "Oct 2024"
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/README.md#L475
-- **Say (EN):** The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
-- **Говорить (RU):** Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
+- **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
 
 <a id="f-pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
 <a id="pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
 
 ### `pub-gms-gfs-whitepaper.p9khu-not-article-doi`
 
-Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project DOI, not a Crossref article.
+Refuted: The article DOI is 10.33140/JIBF.03.01.03.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The article DOI is 10.33140/JIBF.03.01.03.
-- **Говорить (RU):** DOI статьи — 10.33140/JIBF.03.01.03.
+- **Say (EN):** Refuted: The article DOI is 10.33140/JIBF.03.01.03.
+- **Говорить (RU):** Опровергнуто: DOI статьи — 10.33140/JIBF.03.01.03.
 
 <a id="f-pub-gms-gfs-whitepaper.published-2025-01"></a>
 <a id="pub-gms-gfs-whitepaper.published-2025-01"></a>

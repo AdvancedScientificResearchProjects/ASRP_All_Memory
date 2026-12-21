@@ -72,13 +72,13 @@ The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 
 
 ### `pub-dream-synchronisation.mechanism-is-hypothesis-only`
 
-The paper recorded no EEG or other physiology. Its mechanism sections (electromagnetic fields between brains, DNA luminescence, the seven-member 'dreaming cell' of the Cubbit theory, Schumann resonance, dark matter, qubits) are literature and hypothesis; the paper says of the cell 'this hypothesis requires further research' and of the signal 'the mechanism of signal encoding remains presently uncertain'.
+Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
-- **Say (EN):** The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
-- **Говорить (RU):** В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
+- **Say (EN):** Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
 
 <a id="f-pub-dream-synchronisation.model-limits-stated"></a>
 <a id="pub-dream-synchronisation.model-limits-stated"></a>
@@ -182,10 +182,10 @@ Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('Int
 
 ### `pub-dream-synchronisation.voss-abstract-first-person`
 
-Page 5 reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text, and cites them as [23] (Kox et al. 2014) although Voss et al. is reference 22. ASRP ran no stimulation experiment.
+Not for outside use (status: documented): The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
-- **Say (EN):** The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
-- **Говорить (RU):** Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.
+- **Say (EN):** Not for outside use (status: documented): The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.

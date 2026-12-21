@@ -33,7 +33,7 @@ The Docling article says the tool was explored while "automating academic submis
 
 ### `school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph`
 
-The Docling article calls Docling an open-source project 'designed for linguists, researchers, and digital humanists' and describes a paper in Docling as a knowledge graph; the Docling README describes a general document-conversion toolkit started by IBM Research Zurich and does not mention linguists, and its documents link items to parents and children (a tree), with no statement that any node can link to any other.
+Not for outside use (status: stated): Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
 
 - **Status:** stated · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -41,8 +41,8 @@ The Docling article calls Docling an open-source project 'designed for linguists
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L11
-- **Say (EN):** Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
-- **Говорить (RU):** Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
+- **Say (EN):** Not for outside use (status: stated): Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.electronics-lessons"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.electronics-lessons"></a>
@@ -88,7 +88,7 @@ Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telepho
 
 ### `school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row`
 
-The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit model on an RTX 4090 and names the model 'Gemini 2-27B (NVIDIA blog)'; the NVIDIA blog it cites shows 8.2 tokens/s at 90% GPU offload and 39 tokens/s at 100% for Gemma 2 27B (2.1 tokens/s is the CPU-only value), with no '8-12' range.
+Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
 
 - **Status:** stated · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -96,8 +96,8 @@ The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit mode
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L372
-- **Say (EN):** The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
-- **Говорить (RU):** Приводимые NVIDIA цифры для Gemma 2 27B на RTX 4090: 8,2 токена/с (90% на GPU) и 39 токенов/с (полностью на GPU).
+- **Say (EN):** Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Приводимые NVIDIA цифры для Gemma 2 27B на RTX 4090: 8,2 токена/с (90% на GPU) и 39 токенов/с (полностью на GPU).
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review"></a>
@@ -120,7 +120,7 @@ The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit mode
 
 ### `school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims`
 
-"Time as medicine: prospective ASRP research in biomedicine" (hub article, 76 lines, no publish date in metadata) describes "temporal medicine": carriers such as cells or blood plasma processed in "hyperbolically modulated fields" to change the local rate of biological processes; it names regeneration, oncology, transplantology and physiotherapy as possible uses, says "our pilot tests are striking", and also says the concept is hypothetical, "early-stage research requires verification in controlled trials", and that it draws on Kozyrev and on a "purely speculative" idea of Chernobrov. No data are given.
+Not for outside use (status: stated): The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
 
 - **Status:** stated · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -128,8 +128,8 @@ The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit mode
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L12
-- **Say (EN):** The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
-- **Говорить (RU):** Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни в одной кампании.
+- **Say (EN):** Not for outside use (status: stated): The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни в одной кампании.
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.what-it-is"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.what-it-is"></a>

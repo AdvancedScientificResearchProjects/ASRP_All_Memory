@@ -53,7 +53,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 
 ### `asrp.team-roles-stated`
 
-The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page and was not compared with it.
+Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -61,8 +61,8 @@ The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CT
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L25
-- **Say (EN):** The public team page names founders and five lead engineers and scientists.
-- **Говорить (RU):** Публичная страница команды называет основателей и пятерых ведущих специалистов.
+- **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
 
 <a id="f-asrp.three-cores"></a>
 <a id="asrp.three-cores"></a>
@@ -85,7 +85,7 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 
 ### `asrp.whitepaper-seven-coauthors`
 
-The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.
+Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -93,5 +93,5 @@ The GMS/GFS whitepaper credits seven co-authors: the four leadership members on 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/TEAM.md#L21
-- **Say (EN):** The flagship whitepaper has seven credited authors, not only the founders.
-- **Говорить (RU):** У флагманского whitepaper семь указанных авторов, не только основатели.
+- **Say (EN):** Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.

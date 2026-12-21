@@ -630,7 +630,7 @@ facts:
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
 - id: hyperbolic-saccharomyces.k-evidence
-  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
     2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
@@ -638,9 +638,9 @@ facts:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
+  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
     2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
-  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
+  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
     них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null

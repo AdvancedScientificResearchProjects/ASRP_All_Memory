@@ -23,7 +23,7 @@ The series dates Lazar's public appearance to an interview with journalist Georg
 
 ### `bob-lazar.author-confirmation-argument`
 
-The author argues two Lazar claims were later confirmed: Area 51's existence and element 115, synthesised at Dubna in 2003 and named Moscovium in 2015.
+Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
 
 - **Status:** stated · **as of** 2021-06-21 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -31,8 +31,8 @@ The author argues two Lazar claims were later confirmed: Area 51's existence and
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
-- **Say (EN):** The author says element 115 supports Lazar; this is his argument.
-- **Говорить (RU):** Автор считает элемент 115 подтверждением Лазара; это его аргумент.
+- **Say (EN):** Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор считает элемент 115 подтверждением Лазара; это его аргумент.
 
 <a id="f-bob-lazar.author-turning-point"></a>
 <a id="bob-lazar.author-turning-point"></a>
@@ -55,7 +55,7 @@ The author says Lazar changed the view that Area 51 had nothing to do with extra
 
 ### `bob-lazar.series-account`
 
-The series reports Lazar's claims: work at site S-4 near Area 51, nine disc craft in a hangar, a reactor powered by element 115, gravity-lens effects, and documents on Zeta Reticuli contacts.
+Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 
 - **Status:** stated · **as of** 2021-06-21 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -63,18 +63,18 @@ The series reports Lazar's claims: work at site S-4 near Area 51, nine disc craf
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L11
-- **Say (EN):** Parts six and seven repeat Lazar's claims.
-- **Говорить (RU):** Шестая и седьмая части пересказывают заявления Лазара.
+- **Say (EN):** Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шестая и седьмая части пересказывают заявления Лазара.
 
 <a id="f-bob-lazar.stable-115-claim"></a>
 <a id="bob-lazar.stable-115-claim"></a>
 
 ### `bob-lazar.stable-115-claim`
 
-Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel ("115 is strictly an extraterrestrial material"); the claim rests on his testimony alone. Every measured isotope of element 115 decays in under about one second and no stable isotope has been observed.
+Refuted: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 
 - **Status:** refuted · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
-- **Say (EN):** The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
-- **Говорить (RU):** Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.
+- **Say (EN):** Refuted: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
+- **Говорить (RU):** Опровергнуто: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.

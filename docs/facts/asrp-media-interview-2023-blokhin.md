@@ -103,7 +103,7 @@ Blokhin says dream reports "cannot be considered scientific data" because they d
 
 ### `asrp-media-interview-2023-blokhin.sleep-cube`
 
-Blokhin says he has studied weak electromagnetic fields and sleep since 2015 and built the "Sleep Cube": weak electromagnetic pulses of 1-40 Hz, 1-2 Hz for deep sleep and 32-40 Hz said to be able to stimulate lucid dreaming (he cites Voss et al., Nature Neuroscience 17, 810-812, 2014); he cites his own papers with Dorokhov (Journal of Sleep Research 27 S1; Sleep Medicine Research 2019; 10(2): 97-102) as showing improved sleep quality.
+Not for outside use (status: stated): The Sleep Cube is an outside device described by its author; sleep-improvement and lucid-dream stimulation wording is his claim and is not an ASRP result.
 
 - **Status:** stated · **as of** 2023-04-26 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -111,8 +111,8 @@ Blokhin says he has studied weak electromagnetic fields and sleep since 2015 and
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
-- **Say (EN):** The Sleep Cube is an outside device described by its author; sleep-improvement and lucid-dream stimulation wording is his claim and is not an ASRP result.
-- **Говорить (RU):** «Куб сна» — стороннее устройство в описании автора; слова об улучшении сна и стимуляции осознанных снов — его утверждение, не результат ASRP.
+- **Say (EN):** Not for outside use (status: stated): The Sleep Cube is an outside device described by its author; sleep-improvement and lucid-dream stimulation wording is his claim and is not an ASRP result.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Куб сна» — стороннее устройство в описании автора; слова об улучшении сна и стимуляции осознанных снов — его утверждение, не результат ASRP.
 
 <a id="f-asrp-media-interview-2023-blokhin.what"></a>
 <a id="asrp-media-interview-2023-blokhin.what"></a>

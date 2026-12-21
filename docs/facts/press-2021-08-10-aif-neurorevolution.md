@@ -23,7 +23,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 
 ### `press-2021-08-10-aif-neurorevolution.risky-claims`
 
-The interview presents as fact: an "artifact from the time of Atlantis" (the Crown of Upper Egypt as a wireless neurointerface), "meta-contact" technology with personal experience of it, a human brain consuming "about 25 Watts per hour", fireflies converting "up to 98%" of energy to light, and Mars colonisation as a race for "trophies" of a previous civilisation.
+Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 
 - **Status:** stated · **as of** 2021-08-10 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -31,8 +31,8 @@ The interview presents as fact: an "artifact from the time of Atlantis" (the Cro
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
-- **Say (EN):** Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
-- **Говорить (RU):** Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать.
+- **Say (EN):** Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать.
 
 <a id="f-press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
 <a id="press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>

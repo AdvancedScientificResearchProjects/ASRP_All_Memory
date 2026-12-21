@@ -23,13 +23,13 @@ Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JP
 
 ### `hyperbolic-saccharomyces.c20-claim`
 
-Claim: yeast 'CH17 +83 %' is an effect on fermentation kinetics.
+Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388
-- **Say (EN):** The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
-- **Говорить (RU):** +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
+- **Say (EN):** Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+- **Говорить (RU):** Опровергнуто: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
 
 <a id="f-hyperbolic-saccharomyces.c20-flip"></a>
 <a id="hyperbolic-saccharomyces.c20-flip"></a>
@@ -146,7 +146,7 @@ Of 972 eyepiece photos, cell counts exist for 398 fields at 100x (cycles 2-3; CH
 
 ### `hyperbolic-saccharomyces.focus-covaries-recomputed`
 
-Agent recomputation (2026-11-20): the focus_var column of white_counts.csv has mean 97 for CH0, 122 for CH17, 104 for CH19, 95 for CH21 across the 398 counted fields, and correlates with cell count per field (Spearman 0.68 overall, 0.53-0.74 within each channel). Sharper fields carry higher counts in every group; the data cannot say whether more cells make a field sharper or sharper focus raises the count. In the 24-image pilot key (results/llm_blind/KEY.json, 6 images per channel) mean focus is 15164 for CH17 against 10614 for control.
+Not for outside use (status: stated): Photos of the channel-17 dishes are on average sharper, and sharper photos have higher counts in every group; the existing data cannot separate the two.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -154,8 +154,8 @@ Agent recomputation (2026-11-20): the focus_var column of white_counts.csv has m
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L1
-- **Say (EN):** Photos of the channel-17 dishes are on average sharper, and sharper photos have higher counts in every group; the existing data cannot separate the two.
-- **Говорить (RU):** Снимки чашек канала 17 в среднем резче, а у более резких снимков счёт выше во всех группах; имеющиеся данные не позволяют разделить эти два фактора.
+- **Say (EN):** Not for outside use (status: stated): Photos of the channel-17 dishes are on average sharper, and sharper photos have higher counts in every group; the existing data cannot separate the two.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Снимки чашек канала 17 в среднем резче, а у более резких снимков счёт выше во всех группах; имеющиеся данные не позволяют разделить эти два фактора.
 
 <a id="f-hyperbolic-saccharomyces.group2-correction"></a>
 <a id="hyperbolic-saccharomyces.group2-correction"></a>
@@ -188,7 +188,7 @@ Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
 
 ### `hyperbolic-saccharomyces.k-ch19-division-not-supported`
 
-The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
+Not for outside use (status: stated): The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division and thinner, more elongated cells.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -196,8 +196,8 @@ The CH19 hypothesis (faster division, thinner and more elongated cells) is not s
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L193
-- **Say (EN):** The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division and thinner, more elongated cells.
-- **Говорить (RU):** По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении и о том, что клетки становятся тоньше и более вытянутыми.
+- **Say (EN):** Not for outside use (status: stated): The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division and thinner, more elongated cells.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении и о том, что клетки становятся тоньше и более вытянутыми.
 - **Replaces:** `hyperbolic-saccharomyces.k-ch19-division-not-supported@2026-12-07`
 
 <a id="f-hyperbolic-saccharomyces.k-context"></a>
@@ -205,7 +205,7 @@ The CH19 hypothesis (faster division, thinner and more elongated cells) is not s
 
 ### `hyperbolic-saccharomyces.k-context`
 
-No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
+Not for outside use (status: stated): No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -213,15 +213,15 @@ No independent work on the ASRP hyperbolic field emitter or on its channels was 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L4
-- **Say (EN):** No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
-- **Говорить (RU):** Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому ни одно внешнее исследование не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост дрожжей тоже не найдено. Работы по другим полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста, жизнеспособности или выхода этанола у дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и исходом.
+- **Say (EN):** Not for outside use (status: stated): No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the studies differ in field type, dose and endpoint.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому ни одно внешнее исследование не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост дрожжей тоже не найдено. Работы по другим полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста, жизнеспособности или выхода этанола у дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и исходом.
 
 <a id="f-hyperbolic-saccharomyces.k-density-order"></a>
 <a id="hyperbolic-saccharomyces.k-density-order"></a>
 
 ### `hyperbolic-saccharomyces.k-density-order`
 
-In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
+Not for outside use (status: stated): The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis methods used.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -229,8 +229,8 @@ In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L92
-- **Say (EN):** The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis methods used.
-- **Говорить (RU):** По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше, чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
+- **Say (EN):** Not for outside use (status: stated): The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis methods used.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше, чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
 - **Replaces:** `hyperbolic-saccharomyces.k-density-order@2026-12-07`
 
 <a id="f-hyperbolic-saccharomyces.k-evidence"></a>
@@ -238,7 +238,7 @@ In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast 
 
 ### `hyperbolic-saccharomyces.k-evidence`
 
-Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
+Not for outside use (status: stated): Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -246,15 +246,15 @@ Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/findings.yaml#L1
-- **Say (EN):** Knowledge corner hyperbolic-saccharomyces: 232 findings (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
-- **Говорить (RU):** Уголок знаний hyperbolic-saccharomyces: 232 выводов (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.
 
 <a id="f-hyperbolic-saccharomyces.k-order-reflects-channel"></a>
 <a id="hyperbolic-saccharomyces.k-order-reflects-channel"></a>
 
 ### `hyperbolic-saccharomyces.k-order-reflects-channel`
 
-The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session or analysis artefact.
+Not for outside use (status: stated): The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -262,8 +262,8 @@ The density difference between channels is caused by the emitter channel and not
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L145
-- **Say (EN):** The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record.
-- **Говорить (RU):** Запись исследования дрожжей рассматривает воздействие как предполагаемую причину различий в плотности клеток между группами. Исключение влияния цикла наблюдения, чашки, сеанса съёмки или анализа зависит от допущений, указанных в записи.
+- **Say (EN):** Not for outside use (status: stated): The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Запись исследования дрожжей рассматривает воздействие как предполагаемую причину различий в плотности клеток между группами. Исключение влияния цикла наблюдения, чашки, сеанса съёмки или анализа зависит от допущений, указанных в записи.
 - **Replaces:** `hyperbolic-saccharomyces.k-order-reflects-channel@2026-12-07`
 
 <a id="f-hyperbolic-saccharomyces.k-sources"></a>
@@ -271,7 +271,7 @@ The density difference between channels is caused by the emitter channel and not
 
 ### `hyperbolic-saccharomyces.k-sources`
 
-Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appraised 9 (read: abstract 2, full-text 7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.
+Not for outside use (status: stated): Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appraised 9 (read: abstract 2, full-text 7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -279,15 +279,15 @@ Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appra
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/sources.yaml#L1
-- **Say (EN):** Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appraised 9 (read: abstract 2, full-text 7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.
-- **Говорить (RU):** Ядро hyperbolic-saccharomyces опирается на 9 источников, из них собственных ASRP 5; оценено 9 (прочитано: abstract 2, full-text 7; уровень источников: E0 1, E1 6, E2 2; верность цитирования: matches 8, not-checked 1); судьба источников: not-tested 2, replicated 2.
+- **Say (EN):** Not for outside use (status: stated): Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP's own; appraised 9 (read: abstract 2, full-text 7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро hyperbolic-saccharomyces опирается на 9 источников, из них собственных ASRP 5; оценено 9 (прочитано: abstract 2, full-text 7; уровень источников: E0 1, E1 6, E2 2; верность цитирования: matches 8, not-checked 1); судьба источников: not-tested 2, replicated 2.
 
 <a id="f-hyperbolic-saccharomyces.k-status-preliminary"></a>
 <a id="hyperbolic-saccharomyces.k-status-preliminary"></a>
 
 ### `hyperbolic-saccharomyces.k-status-preliminary`
 
-The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are untested, and the registered programme has not yet produced data.
+Not for outside use (status: stated): The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation kinetics and viability remain untested, and the registered programme has yet to yield data.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-06-19
@@ -295,8 +295,8 @@ The result is a preliminary directional signal, not a reproducible effect; ferme
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L233
-- **Say (EN):** The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation kinetics and viability remain untested, and the registered programme has yet to yield data.
-- **Говорить (RU):** В записи исследования дрожжей описана предварительная закономерность, воспроизводимость которой пока не установлена. Кинетика ферментации и жизнеспособность не проверялись, а зарегистрированная программа пока не дала данных.
+- **Say (EN):** Not for outside use (status: stated): The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation kinetics and viability remain untested, and the registered programme has yet to yield data.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В записи исследования дрожжей описана предварительная закономерность, воспроизводимость которой пока не установлена. Кинетика ферментации и жизнеспособность не проверялись, а зарегистрированная программа пока не дала данных.
 - **Replaces:** `hyperbolic-saccharomyces.k-status-preliminary@2026-12-07`
 
 <a id="f-hyperbolic-saccharomyces.k-thesis"></a>
@@ -304,7 +304,7 @@ The result is a preliminary directional signal, not a reproducible effect; ferme
 
 ### `hyperbolic-saccharomyces.k-thesis`
 
-Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
+Not for outside use (status: stated): Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -312,8 +312,8 @@ Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L5-L9
-- **Say (EN):** Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
-- **Говорить (RU):** Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля CH0) может менять деление и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
+- **Say (EN):** Not for outside use (status: stated): Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля CH0) может менять деление и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
 
 <a id="f-hyperbolic-saccharomyces.literature-base-40"></a>
 <a id="hyperbolic-saccharomyces.literature-base-40"></a>
@@ -363,7 +363,7 @@ Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 
 
 ### `hyperbolic-saccharomyces.medium-split-recomputed`
 
-Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium, which the 2026-06-09 report does not show; mean per field: in neutral medium CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %); in nutrient medium CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0 in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document.
+Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -371,8 +371,8 @@ Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
-- **Say (EN):** At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
-- **Говорить (RU):** При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
+- **Say (EN):** Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
 - **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21`
 
 <a id="f-hyperbolic-saccharomyces.morphometry-area"></a>
@@ -393,52 +393,52 @@ Per-cell morphometry at 100x: mean cell area is smaller than control in every ex
 
 ### `hyperbolic-saccharomyces.oq-sac-1`
 
-The preregistration file contains an already-obtained result ('found: raises cell count x1.6-1.8') and was first committed 2026-06-10 after data and report; the early README made fermentation primary while the file has cell count, occlusion and LLM scoring; the frozen April OSF text is needed.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Файл пререгистрации содержит уже полученный результат («found: raises cell count ×1.6–1.8») и впервые закоммичен 2026-06-10, после данных и отчёта; ранний README первичными ставил ферментацию, файл — счёт клеток, окклюзию и LLM-оценку; нужен замороженный апрельский текст OSF
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Файл пререгистрации содержит уже полученный результат («found: raises cell count ×1.6–1.8») и впервые закоммичен 2026-06-10, после данных и отчёта; ранний README первичными ставил ферментацию, файл — счёт клеток, окклюзию и LLM-оценку; нужен замороженный апрельский текст OSF
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-2"></a>
 <a id="hyperbolic-saccharomyces.oq-sac-2"></a>
 
 ### `hyperbolic-saccharomyces.oq-sac-2`
 
-README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are software IDs, not frequencies'.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** README «reproducible» против отчёта «not yet a reproducible effect» (строже отчёт); крепость окраски «0.1 % MB + 0.01 % цитрата» против «0.1 мг/мл в 2 % цитрата»; журнал «ускорение 19-й частоты» против «номера каналов — идентификаторы ПО, не частоты»
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): README «reproducible» против отчёта «not yet a reproducible effect» (строже отчёт); крепость окраски «0.1 % MB + 0.01 % цитрата» против «0.1 мг/мл в 2 % цитрата»; журнал «ускорение 19-й частоты» против «номера каналов — идентификаторы ПО, не частоты»
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-3"></a>
 <a id="hyperbolic-saccharomyces.oq-sac-3"></a>
 
 ### `hyperbolic-saccharomyces.oq-sac-3`
 
-The CH17+CH19 group is in README/hypotheses H9-H11 but not in OSF conditions, journal mapping or data (N=25-50 for five groups, data has four); data/README says 198 photos/180 HEIC and 'NOT attribute photos' vs 990 images and a mapping; pilot blind runs assume a stain that was not used; OSF title vs README subtitle differ; 'randomized double-blind' without a randomization record.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology») против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Группа CH17+CH19 в README/гипотезах H9–H11, но не в условиях OSF, не в маппинге журнала, не в данных (N=25–50 под пять групп, в данных четыре); `data/README.md` — 198 фото/180 HEIC и «NOT attribute photos», против 990 изображений и маппинга; пилотные слепые прогоны предполагают окраску, которой не было; заголовок OSF («…Cell Dynamics and Morphology») против подзаголовка README («…Fermentation Dynamics»); «randomized double-blind» без записи рандомизации
 
 <a id="f-hyperbolic-saccharomyces.oq-sac-5"></a>
 <a id="hyperbolic-saccharomyces.oq-sac-5"></a>
 
 ### `hyperbolic-saccharomyces.oq-sac-5`
 
-Access outside the repo is needed: the OSF page (what was registered 2026-04-04, DOI 'TBD - pending'), the handwritten lab journal (3 pages, only a transcription in repo), original HEIC files; the hardware lead's statement on channels; the staining recipe; the randomization log; the 'blue whales' citation.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Review (2026-12-21):** current · next 2027-05-18
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт окраски; лог рандомизации; цитата «синие киты»
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Нужен доступ вне репо: страница OSF (что зарегистрировано 2026-04-04, DOI «TBD - pending»), рукописный лабораторный журнал (3 страницы, в репо только транскрипция), оригиналы HEIC; заявление аппаратного руководителя о каналах; рецепт окраски; лог рандомизации; цитата «синие киты»
 
 <a id="f-hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10"></a>
 <a id="hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10"></a>

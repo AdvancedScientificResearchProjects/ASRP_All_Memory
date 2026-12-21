@@ -33,13 +33,13 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 ### `pub-inspira-x-validation.c18-validated`
 
-Claim: 'Inspira-X is clinically validated'; the article validates the respiratory biosensor of the DAAT stack.
+Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
-- **Говорить (RU):** Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
+- **Say (EN):** Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
+- **Говорить (RU):** Опровергнуто: Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
 - **Replaces:** `pub-inspira-x-validation.c18-validated@2026-11-20`
 
 <a id="f-pub-inspira-x-validation.doi"></a>
@@ -92,13 +92,13 @@ The article reports no output of the Inspira-X device itself: no belt trace, no 
 
 ### `pub-inspira-x-validation.percent-columns-two-formulas`
 
-In the article, Table 1's percent column is the change divided by the before value (SpO2 3.8 / 94.2 = 4.03%), while Table 3's percent column is the change divided by the midpoint of before and after (SpO2 3.2 / 95.4 = 3.35%; RR 4.8 / 15.0 = 32.00%; QoL 18.3 / 64.25 = 28.48%). The two tables are not comparable as printed.
+Not for outside use (status: documented): The article computes its percent changes two different ways in two tables.
 
 - **Status:** proven · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Review (2026-12-21):** current · next 2027-12-12
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The article computes its percent changes two different ways in two tables.
-- **Говорить (RU):** В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
+- **Say (EN):** Not for outside use (status: documented): The article computes its percent changes two different ways in two tables.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
 
 <a id="f-pub-inspira-x-validation.rg-id"></a>
 <a id="pub-inspira-x-validation.rg-id"></a>
@@ -121,26 +121,26 @@ ResearchGate publication id is 404163473.
 
 ### `pub-inspira-x-validation.sample-composition`
 
-Sample as stated: N=77 recruited outside clinical settings: 44 adults (18-64), 28 elderly (65-82) and 5 children (10-14); about 48% with chronic or past respiratory conditions. The article has no ethics statement and no consent statement, including for the children's group.
+Not for outside use (status: documented): The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
 
 - **Status:** proven · **as of** 2025-09-13 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
-- **Говорить (RU):** Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
+- **Say (EN):** Not for outside use (status: documented): The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
 
 <a id="f-pub-inspira-x-validation.text-table-mismatches"></a>
 <a id="pub-inspira-x-validation.text-table-mismatches"></a>
 
 ### `pub-inspira-x-validation.text-table-mismatches`
 
-Further mismatches inside the article beyond the percentage column: the text says respiratory rate fell 'by more than 25%' while Table 1 gives -24.70%; the whole sample gains 3.8 SpO2 points (94.2 to 98.0) while the elderly group, called the 'maximum effect', gains 3.2 and the Inspira-X row of Table 4 gives +3.0; Table 2 covers n=31 with no explanation of the subset; Table 4 compares five 'correction systems' although the methods describe no comparison arms or allocation.
+Not for outside use (status: documented): The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
 
 - **Status:** proven · **as of** 2025-09-13 · checked 2026-11-20 · external: no
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
-- **Говорить (RU):** Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
+- **Say (EN):** Not for outside use (status: documented): The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
 
 <a id="f-pub-inspira-x-validation.training-protocol"></a>
 <a id="pub-inspira-x-validation.training-protocol"></a>

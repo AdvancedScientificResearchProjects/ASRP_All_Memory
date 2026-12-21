@@ -182,7 +182,8 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
 
 
 def schema():
-    err, warn = [], []
+    import check_quotations
+    err, warn = check_quotations.check(ROOT), []
     ents = ld(ROOT / "brain/entities.yaml") or []
     ids = set()
     entities = {e.get("id"): e for e in ents}
@@ -241,6 +242,9 @@ def schema():
             err.extend(f"{f.name}:{fid}: {msg}" for msg in fact_errors(x, public=public, strict=strict))
             if fid in fids:
                 err.append(f"{f.name}: duplicate fact id {fid}")
+            for key in ("say_en", "say_ru"):
+                if check_quotations.unsafe(x.get(key)):
+                    err.append(f"{fid}.{key}: missing standalone correction")
             fids.add(fid)
             fent[fid] = eid
             fext[fid] = x.get("external")

@@ -68,7 +68,8 @@ A document alone adds zero series. Absence means unassessed. External replicatio
 `tools/gen_views.py` checks the graph against `brain/evidence.yaml` and generates the bilingual map and brief.
 
 Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
-`refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
+`refuted` keeps the false wording in `claim` and the correction in `say_*`. In machine exports, `memory.json` `claim` and JSON-LD `text` carry the verdict and the correction for refuted facts, and a restriction for `external: no`. The original wording remains in YAML.
+Students' data, biodata, counterparty
 personal data — never (rules/memory-policy.md).
 
 ### ADR-0010 P1–P3

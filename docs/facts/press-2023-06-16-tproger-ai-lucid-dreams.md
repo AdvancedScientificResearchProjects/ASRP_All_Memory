@@ -23,7 +23,7 @@ The article describes the dream-analysis stack: Elasticsearch for storage and in
 
 ### `press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain`
 
-The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream market for exchanging research, data and creative ideas.
+Not for outside use (status: stated): The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -31,15 +31,15 @@ The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasti
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L65-L79
-- **Say (EN):** The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
-- **Говорить (RU):** Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
+- **Say (EN):** Not for outside use (status: stated): The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
 
 <a id="f-press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy"></a>
 <a id="press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy"></a>
 
 ### `press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy`
 
-The article says the model "can be useful in therapy, helping people overcome fears and problems identified in their dreams" and that dream analysis "facilitates the healing process"; it also calls the dream database "extensive" without a number.
+Not for outside use (status: stated): Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -47,8 +47,8 @@ The article says the model "can be useful in therapy, helping people overcome fe
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49
-- **Say (EN):** Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
-- **Говорить (RU):** Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов не указан.
+- **Say (EN):** Not for outside use (status: stated): Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов не указан.
 
 <a id="f-press-2023-06-16-tproger-ai-lucid-dreams.what"></a>
 <a id="press-2023-06-16-tproger-ai-lucid-dreams.what"></a>

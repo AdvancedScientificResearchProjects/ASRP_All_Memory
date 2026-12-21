@@ -33,6 +33,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
@@ -1028,13 +1029,13 @@ def memory_json(D: dict) -> dict:
               "note": open_text(l.get("note"))} for l in D["strong"]]
     hyps = [{"from": l["from"], "to": l["to"], "kind": l.get("kind"), "weight": l.get("weight"),
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
-    facts = [{"id": x["id"], "neuron": x["_e"], "claim": open_text(x.get("claim")), "status": x.get("status"),
+    facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
               "source": open_text(x.get("source")),
               "as_of": str(x.get("as_of")), "checked": x["last_verified_at"], "external": x.get("external"),
               "last_verified_at": x["last_verified_at"], "next_review_at": x["next_review_at"],
               "review_status": x["review_status"], "canonical_id": canonical_fact_id(x["id"]),
               "short_id": f"asrp:fact/{x['id']}", **exported_provenance(x),
-              "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
+              "say_en": export_say(x), "say_ru": export_say(x, ru=True),
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
@@ -1059,7 +1060,7 @@ def memory_json(D: dict) -> dict:
 
 FACT_FIELDS = {
     "id": "stable fact id <neuron>.<slug>; a new version keeps the id and names the old one in `supersedes` (id@as_of)",
-    "neuron": "id of the neuron the fact is about", "claim": "the checkable statement (EN)",
+    "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
     "as_of": "date the claim is true for", "checked": "legacy alias for last_verified_at",
@@ -1113,7 +1114,7 @@ def fact_pages(D: dict) -> dict:
                 L.append(f'<a id="f-{alias}"></a>')
                 if alias != x["id"]:
                     L.append(f'<a id="{alias}"></a>')
-            L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(open_text(x.get("claim")) or "").strip(), "",
+            L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
                   f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}",
                   f"- **Review ({D['review_as_of']}):** {x['review_status']} · next {x['next_review_at'] or '—'}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
@@ -1126,9 +1127,9 @@ def fact_pages(D: dict) -> dict:
                 L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
             if x.get("say_en"):
-                L.append(f"- **Say (EN):** {open_text(x.get('say_en'))}")
+                L.append(f"- **Say (EN):** {export_say(x)}")
             if x.get("say_ru"):
-                L.append(f"- **Говорить (RU):** {open_text(x.get('say_ru'))}")
+                L.append(f"- **Говорить (RU):** {export_say(x, True)}")
             if x.get("supersedes"):
                 L.append(f"- **Replaces:** `{x.get('supersedes')}`")
             L.append("")
@@ -1211,21 +1212,18 @@ def memory_jsonld(D: dict) -> dict:
 
 
 def claim_text(x: dict):
-    """JSON-LD `text` of a fact. `claim` is raw data: a refuted fact keeps the false wording there (rules/schema.md) and an
-    `external: no` fact keeps a thesis that is not for outside use, so a reader of `text` alone would take it as an
-    assertion. For those two the verdict stays in the text itself; every other fact keeps its claim unchanged."""
+    """A machine-readable quotation must stand alone. Keep the disputed wording in YAML."""
     claim = open_text(x.get("claim"))
-    refuted, internal = x.get("status") == "refuted", x.get("external") == "no"
-    if not (refuted or internal):
+    prefix = quotations.verdict(x)
+    if not prefix and not quotations.unsafe(claim):
         return claim
-    norm = lambda t: re.sub(r"\s+", " ", re.sub(r"^Claim:\s*", "", str(t or ""))).strip().rstrip(".").strip()
-    claim, say = norm(claim), norm(open_text(x.get("say_en")))
-    if refuted:
-        return f"Refuted: {say} (claim record: {claim})" if say else f"Refuted (claim record: {claim})"
-    head = f"Not for outside use (status: {SW('en', x.get('status'))}): {claim}"
-    if not say or say == claim:
-        return head
-    return head + (". " if " \u2014 " in say else " \u2014 ") + say
+    say = export_say(x)
+    return " ".join(say.split()) if say else prefix + "See the correction in the linked record."
+
+
+def export_say(x, ru=False):
+    say = open_text(quotations.say_text(x, ru=ru))
+    return quotations.verdict(x, ru=ru) + say if say else say
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])

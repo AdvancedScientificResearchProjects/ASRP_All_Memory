@@ -20,11 +20,11 @@ The crystal-and-centres line has dated texts: the Artifacts-course article on cr
 
 ### `hyperbolic-daat-crystal.osf-m9h6g`
 
-osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+Refuted: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
 
 - **Status:** refuted · **as of** 2026-03 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://api.osf.io/v2/guids/m9h6g/
-- **Say (EN):** osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
-- **Говорить (RU):** osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.
+- **Say (EN):** Refuted: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
+- **Говорить (RU):** Опровергнуто: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.
 - **Replaces:** `hyperbolic-daat-crystal.osf-m9h6g@2026-12-20`

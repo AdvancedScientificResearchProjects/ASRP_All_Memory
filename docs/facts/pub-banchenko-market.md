@@ -33,13 +33,13 @@ Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economi
 
 ### `pub-banchenko-market.drug-market-section`
 
-The article treats prescription dementia drugs (donepezil, galantamine, memantine, rivastigmine) as 'one of the main components' of the lucid-dream market and prints their Russian sales for 2020-2022 (total 25,087.9 to 41,679.7 thousand defined daily doses; 1,975.3 to 2,584.8 million roubles) as 'the entire market of lucid dreams'. These are sales for dementia treatment; the only lucid-dream evidence cited is LaBerge, LaMarca and Baird 2018 for galantamine.
+Not for outside use (status: documented): Never present prescription drugs as part of a lucid-dream product or market.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Never present prescription drugs as part of a lucid-dream product or market.
-- **Говорить (RU):** Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.
+- **Say (EN):** Not for outside use (status: documented): Never present prescription drugs as part of a lucid-dream product or market.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не представлять рецептурные препараты частью продукта или рынка осознанных сновидений.
 
 <a id="f-pub-banchenko-market.full-text-located"></a>
 <a id="pub-banchenko-market.full-text-located"></a>
@@ -85,20 +85,20 @@ The article restates the 2023 induction pilot as: 'out of 18 participants, 7 wer
 
 ### `pub-banchenko-market.investment-and-military-wording`
 
-The conclusion says the market 'has enormous potential for development and investment' and that 'investing in this market can be highly promising'; a section on 'military and dual-use' cites a Russian defence-ministry magazine and press pieces on DARPA and the Stargate project. Neither is supported by data in the article.
+Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Never quote the article's investment-promise or military passages.
-- **Говорить (RU):** Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
+- **Say (EN):** Not for outside use (status: documented): Never quote the article's investment-promise or military passages.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не цитировать фрагменты статьи об инвестиционных перспективах и военном применении.
 
 <a id="f-pub-banchenko-market.nft-partial-funding-claim"></a>
 <a id="pub-banchenko-market.nft-partial-funding-claim"></a>
 
 ### `pub-banchenko-market.nft-partial-funding-claim`
 
-The abstract states that a joint study of lucid-dream techniques with a Moscow research institute of higher nervous activity is a 'notable example utilizing NFTs for partial project financing'. The article gives no amount, token, contract or date for it.
+Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
@@ -106,8 +106,8 @@ The abstract states that a joint study of lucid-dream techniques with a Moscow r
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Not for outside use: an unverified statement that a study was partly financed with NFTs.
-- **Говорить (RU):** Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.
+- **Say (EN):** Not for outside use (status: stated): Not for outside use: an unverified statement that a study was partly financed with NFTs.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для внешнего использования: неподтверждённое утверждение о частичном финансировании исследования через NFT.
 
 <a id="f-pub-banchenko-market.published-2023-08"></a>
 <a id="pub-banchenko-market.published-2023-08"></a>
@@ -130,13 +130,13 @@ Publication #7 'Banchenko-Market', Moscow Economic Journal, DOI 10.55186/2413046
 
 ### `pub-banchenko-market.school-named-as-market-player`
 
-The article lists 'the "12th Arcanum" School by Denis Banchenko' (a co-founder's name is omitted here) first among the 'key players' of the market for lucid-dream courses, next to the Institute of Noetic Sciences, the Monroe Institute and Raduga's course, and says course prices 'range from tens of dollars to several thousand dollars'. The authors' own school is thus presented as a market participant without a conflict-of-interest note.
+Not for outside use (status: documented): The 2023 article names ASRP's own school among the providers of lucid-dream courses.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** The 2023 article names ASRP's own school among the providers of lucid-dream courses.
-- **Говорить (RU):** Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.
+- **Say (EN):** Not for outside use (status: documented): The 2023 article names ASRP's own school among the providers of lucid-dream courses.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья 2023 года называет собственную школу ASRP среди поставщиков курсов по осознанным сновидениям.
 
 <a id="f-pub-banchenko-market.venue-status-2026-11-20"></a>
 <a id="pub-banchenko-market.venue-status-2026-11-20"></a>
@@ -156,13 +156,13 @@ Web check 2026-11-20: the DOI is registered in Crossref by 'Electronic Science' 
 
 ### `pub-banchenko-market.weak-citations-herbs-foods`
 
-Several health statements rest on sources that do not carry them: a 'traditional Tibetan tea Pouchong' is cited to a review of oolong tea chemistry (ref 25); a '2012 green tea study' to a 2008 web article (ref 28); a '2011 mugwort study' to an IUCN Red List entry for Achillea millefolium, a different plant (ref 29); galangal to a Wikipedia page (ref 27). The foods paragraph (egg yolks, bananas, dairy, nuts, oatmeal 'can promote the induction of lucid dreams') and the claim that a genetic-code diet helps 'more effective generation of lucid dreams' have no study behind them; the article itself adds that 'these products do not guarantee the induction of lucid dreaming'.
+Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them.
-- **Говорить (RU):** Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают.
+- **Say (EN):** Not for outside use (status: documented): Do not reuse the article's statements about teas, herbs, foods or diet and lucid dreaming; their references do not support them.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не использовать утверждения статьи о чаях, травах, продуктах и диете для осознанных сновидений: ссылки их не подтверждают.
 
 <a id="f-pub-banchenko-market.what-it-is"></a>
 <a id="pub-banchenko-market.what-it-is"></a>

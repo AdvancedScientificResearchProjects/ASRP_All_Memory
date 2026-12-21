@@ -23,7 +23,7 @@ Historical references in the essay: Hervey de Saint-Denys's 1867 French book on 
 
 ### `press-2022-01-25-fund-lucid-dream-research.ihna-joint-project`
 
-The essay says a joint project of the Institute of Higher Nervous Activity and Neurophysiology (RAS) and independent researcher Denis Banchenko "is developing successfully" and that a new study of the author's techniques "is being launched"; no later document in this corpus shows the joint experiment completed or published.
+Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
 
 - **Status:** stated · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -31,15 +31,15 @@ The essay says a joint project of the Institute of Higher Nervous Activity and N
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L3-L17
-- **Say (EN):** A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
-- **Говорить (RU):** Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано.
+- **Say (EN):** Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано.
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.nft-investor-wording"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.nft-investor-wording"></a>
 
 ### `press-2022-01-25-fund-lucid-dream-research.nft-investor-wording`
 
-The essay says buyers of the NFT tokens "become investors in the research" and "can expect that upon completion of the series of experiments and publication of scientific findings, the price of the token will increase significantly".
+Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
 
 - **Status:** stated · **as of** 2022-01-25 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -47,15 +47,15 @@ The essay says buyers of the NFT tokens "become investors in the research" and "
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L21
-- **Say (EN):** Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
-- **Говорить (RU):** Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи.
+- **Say (EN):** Not for outside use (status: stated): Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must not promise financial return.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами не обещает финансовой отдачи.
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.obe-claim"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.obe-claim"></a>
 
 ### `press-2022-01-25-fund-lucid-dream-research.obe-claim`
 
-The essay says scientific articles describe subjects who after a lucid dream "recounted with remarkable accuracy" an adjacent room they had never entered; no reference is given.
+Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
 
 - **Status:** stated · **as of** 2022-01-25 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -63,8 +63,8 @@ The essay says scientific articles describe subjects who after a lucid dream "re
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md#L29
-- **Say (EN):** Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
-- **Говорить (RU):** Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять.
+- **Say (EN):** Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять.
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.what"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.what"></a>

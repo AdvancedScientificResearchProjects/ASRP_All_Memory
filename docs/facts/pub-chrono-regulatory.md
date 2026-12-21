@@ -104,26 +104,26 @@ Section 8 lists nine limitations: small samples; pseudoreplication; no independe
 
 ### `pub-chrono-regulatory.percipient-at-chance`
 
-A blind 'percipient' survey on the same microscopy frames gave 6 of 10 correct treated/control calls from one person (p about 0.38), and the channel named did not match; the article states that this layer 'does not distinguish treated from control above chance'.
+Not for outside use (status: documented): A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
-- **Говорить (RU):** Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает.
+- **Say (EN):** Not for outside use (status: documented): A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает.
 
 <a id="f-pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
 <a id="pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
 
 ### `pub-chrono-regulatory.plants-biomass-and-microscopy`
 
-Plant arm as stated: self-reported harvest biomass, three replicates per crop, kale about +34 % and radish about -21 % against control (no weighing documentation, units not specified; the article keeps the negative sign); epidermis microscopy of broccoli microgreens, 52 phone-through-eyepiece frames (34 control, 18 treated), classifier balanced accuracy 0.92 with permutation p = 0.001 at frame level, which the article calls inflated by pseudoreplication; a blind language-model panel was at chance (51 %).
+Not for outside use (status: documented): Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** current · next 2027-11-21
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory.
-- **Говорить (RU):** Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.
+- **Say (EN):** Not for outside use (status: documented): Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.
 
 <a id="f-pub-chrono-regulatory.plasma-method-as-stated"></a>
 <a id="pub-chrono-regulatory.plasma-method-as-stated"></a>

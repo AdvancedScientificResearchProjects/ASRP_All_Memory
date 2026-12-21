@@ -20,13 +20,13 @@ The only publication on the field is the self-published article with DOI 10.6608
 
 ### `hyperbolic-field.osf-jgt3h-live-2026-11-20`
 
-Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose record is not publicly readable (authentication required); m9h6g, cited as the DAAT protocol, is the user account that owns jgt3h. So jgt3h belongs to the yeast study, not to plants or fish caviar, and none of the three identifiers shows a publicly readable registration.
+Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
-- **Say (EN):** Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
-- **Говорить (RU):** Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
+- **Say (EN):** Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
 
 <a id="f-hyperbolic-field.plasma-yeast-dependency"></a>
 <a id="hyperbolic-field.plasma-yeast-dependency"></a>

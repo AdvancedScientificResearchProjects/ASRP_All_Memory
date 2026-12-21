@@ -33,13 +33,13 @@ The market lecture says "the necessary condition for the development of wizards 
 
 ### `artifacts.catalogue-card-2026-07-09`
 
-The public catalogue of arcanum12th.education showed a card "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" for this course on 2026-07-09 with 1 lessons and 15 students visible through the public API.
+Not for outside use (status: documented): The course has a card in the school catalogue.
 
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The course has a card in the school catalogue.
-- **Говорить (RU):** У курса есть карточка в каталоге школы.
+- **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
 
 <a id="f-artifacts.channels-as-data-lines"></a>
 <a id="artifacts.channels-as-data-lines"></a>
@@ -59,7 +59,7 @@ The lecture describes the Tree of Sephiroth as the structure of the planet's con
 
 ### `artifacts.charon-coin-example`
 
-The worked example of the lecture is the "Charon coin": a copper coin said to be made by a special technology and "tuned by the structure of its substance" to the 13th system channel, so that a dying person's bonds are switched off and "pain subsides". The 13th Major Arcanum is described as the setting of consciousness on the 13th channel ("stopping of time").
+Not for outside use (status: stated): The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
 
 - **Status:** stated · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -67,15 +67,15 @@ The worked example of the lecture is the "Charon coin": a copper coin said to be
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L183
-- **Say (EN):** The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
-- **Говорить (RU):** Пример артефакта в лекции - погребальная монета; утверждение о боли наружу не выносится.
+- **Say (EN):** Not for outside use (status: stated): The lecture's example artifact is a funerary coin; its claim about pain is not usable outside.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пример артефакта в лекции - погребальная монета; утверждение о боли наружу не выносится.
 
 <a id="f-artifacts.copper-nmr-claim"></a>
 <a id="artifacts.copper-nmr-claim"></a>
 
 ### `artifacts.copper-nmr-claim`
 
-The lecture claims copper is "the highest-frequency Yang metal" because in the NMR table it "absorbs the highest-frequency spectrum of electromagnetic radiation" among metals, and silver "the strongest Yin metal"; it also presents a 1906 Mendeleev table with an element "ether" lighter than hydrogen. The NMR statement is the lecture's own reading of a frequency table and is not a recognised result.
+Not for outside use (status: stated): Material claims of the 2020 lecture (copper, silver, ether) are school doctrine, not science.
 
 - **Status:** stated · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -83,8 +83,8 @@ The lecture claims copper is "the highest-frequency Yang metal" because in the N
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L221
-- **Say (EN):** Material claims of the 2020 lecture (copper, silver, ether) are school doctrine, not science.
-- **Говорить (RU):** Утверждения лекции 2020 года о материалах (медь, серебро, эфир) - доктрина школы, не наука.
+- **Say (EN):** Not for outside use (status: stated): Material claims of the 2020 lecture (copper, silver, ether) are school doctrine, not science.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения лекции 2020 года о материалах (медь, серебро, эфир) - доктрина школы, не наука.
 
 <a id="f-artifacts.course-shape"></a>
 <a id="artifacts.course-shape"></a>
@@ -117,13 +117,13 @@ The market lecture says the author bought crystals in a shop in Mount Shasta, Ca
 
 ### `artifacts.gaia-argument`
 
-The lecture argues from Vernadsky's noosphere, the Lovelock-Margulis Gaia hypothesis, Lenton et al. "Selection for Gaia across multiple scales" (2018, said to be in "Ecology and Evolution" of Cell Press) and Lenton and Latour "Gaia 2.0" (Science), and concludes that the Gaia hypothesis has been "confirmed and proven" and that Earth is "a thinking super-being". The cited papers propose mechanisms for planetary self-regulation; they do not show that the planet thinks, and the first paper appeared in Trends in Ecology & Evolution.
+Refuted: The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
 
 - **Status:** refuted · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91
-- **Say (EN):** The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
-- **Говорить (RU):** Работы о Гее, на которые ссылается лекция, реальны, но они о саморегуляции планеты, а не о разумной Земле.
+- **Say (EN):** Refuted: The Gaia papers the lecture cites are real, but they are about planetary self-regulation, not about a conscious Earth.
+- **Говорить (RU):** Опровергнуто: Работы о Гее, на которые ссылается лекция, реальны, но они о саморегуляции планеты, а не о разумной Земле.
 
 <a id="f-artifacts.hub-lessons"></a>
 <a id="artifacts.hub-lessons"></a>
@@ -156,33 +156,33 @@ The lecture explains how a "subtle component" is tied to a physical object by an
 
 ### `artifacts.magic-ahead-of-science`
 
-The lecture states that "magic is an advanced science of a higher order studying the physics of multidimensional spaces", with academic science "about 2000 years behind".
+Not for outside use (status: documented): The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.
 
 - **Status:** proven · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91
-- **Say (EN):** The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.
-- **Говорить (RU):** Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на измерение.
+- **Say (EN):** Not for outside use (status: documented): The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на измерение.
 
 <a id="f-artifacts.market-dangerous-claims"></a>
 <a id="artifacts.market-dangerous-claims"></a>
 
 ### `artifacts.market-dangerous-claims`
 
-The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses", "complete regeneration" healing "diseases of any severity", "complete invulnerability" against nuclear weapons, tablets reviving the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of the market; people and organs as payment units; wars fought for access to the market.
+Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line.
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245
-- **Say (EN):** The 2020 market lecture is not quotable outside except for the DAAT origin line.
-- **Говорить (RU):** Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
+- **Say (EN):** Not for outside use (status: documented): The 2020 market lecture is not quotable outside except for the DAAT origin line.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
 
 <a id="f-artifacts.market-three-levels"></a>
 <a id="artifacts.market-three-levels"></a>
 
 ### `artifacts.market-three-levels`
 
-The lecture "Closed market of artifacts" describes a "market of magic" with three levels and price bands: first level 9-999 GBP (public esoteric shops, amulets made to order), second level 999-99,000 GBP (closed, for "healer magi and alchemist magi"), third level from 99,000 GBP with no upper limit, said to be trade with "extraterrestrial or higher civilizations". Price bands are the lecture's statements, not records of sales.
+Not for outside use (status: stated): The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
 
 - **Status:** stated · **as of** 2020-10-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -190,8 +190,8 @@ The lecture "Closed market of artifacts" describes a "market of magic" with thre
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L89
-- **Say (EN):** The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
-- **Говорить (RU):** Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
+- **Say (EN):** Not for outside use (status: stated): The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
 
 <a id="f-artifacts.public-catalog-entry-2026-12-21"></a>
 <a id="artifacts.public-catalog-entry-2026-12-21"></a>
@@ -224,7 +224,7 @@ Both the market lecture and "The society of magi" end with the same list of seve
 
 ### `artifacts.society-of-magi-thesis`
 
-The fragment "The society of magi" says that above the 17th channel lies a "magical area"; magi work by tuning consciousness to channels through the settings described by the corresponding arcanum ("taking the arcanum"); it grades "healer magi" (4.2, assembly point at Vishuddha) and "alchemist magi" (4.3, at Ajna); it presents samadhi as irreversible conservation of the body and cites undecayed bodies of Buddhist monks; it says a "body of light" can also be formed through lucid dreaming.
+Not for outside use (status: stated): The society-of-magi fragment is internal doctrine; only its link between tarot arcana, channels and dreaming is useful as background.
 
 - **Status:** stated · **as of** 2024-03-03 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
@@ -232,8 +232,8 @@ The fragment "The society of magi" says that above the 17th channel lies a "magi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md#L15
-- **Say (EN):** The society-of-magi fragment is internal doctrine; only its link between tarot arcana, channels and dreaming is useful as background.
-- **Говорить (RU):** Фрагмент о социуме магов - внутренняя доктрина; полезна только его связка арканов таро, каналов и сновидений как фон.
+- **Say (EN):** Not for outside use (status: stated): The society-of-magi fragment is internal doctrine; only its link between tarot arcana, channels and dreaming is useful as background.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагмент о социуме магов - внутренняя доктрина; полезна только его связка арканов таро, каналов и сновидений как фон.
 
 <a id="f-artifacts.tarot-as-tuning-glyphs"></a>
 <a id="artifacts.tarot-as-tuning-glyphs"></a>
