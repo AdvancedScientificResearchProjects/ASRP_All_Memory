@@ -40,12 +40,17 @@ def unsafe(text):
 
 
 def say_text(fact, ru=False):
-    return fact.get("say_ru" if ru else "say_en")
+    text = fact.get("say_ru" if ru else "say_en")
+    if text and fact.get("status") == "refuted":
+        # A second bare verdict would negate the correction that follows it.
+        # Keep attributions such as "Contradicted by the article's own Table 1".
+        return text.removeprefix("Опровергнуто: " if ru else "Contradicted: ")
+    return text
 
 
 def verdict(fact, ru=False):
     if fact["status"] == "refuted":
-        return "Опровергнуто: " if ru else "Refuted: "
+        return "Исходное утверждение опровергнуто. Поправка — " if ru else "Original claim refuted. Correction — "
     if fact["external"] == "no":
         status = fact["status"]
         if ru:
@@ -68,7 +73,7 @@ def quotation_errors(path, text, fact_ids=()):
                     yield f"{path}:{line_no}: missing verdict in claim cell"
             for column, cell in enumerate(cells[1:], 1):
                 # A stable fact ID can contain obsolete wording such as "prereg-jgt3h".
-                if (str(path) == "llms.txt" and column == 1 and len(cells) == 6
+                if (str(path) == "llms.txt" and column == 1 and len(cells) == 7
                         and not cells[-1] and cell in fact_ids):
                     continue
                 if unsafe(cell):

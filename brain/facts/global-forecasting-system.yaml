@@ -4,10 +4,10 @@ facts:
 - id: global-forecasting-system.k-only-test-null
   claim: "The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified. Its reported predictor p-values do not reach the 5% significance threshold."
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:553
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -20,6 +20,7 @@ facts:
     global-forecasting-system:f-p6-track4-raw-design-sn-paper-cited-as-evidence-contradicted-by-own-tables, global-forecasting-system:f-p1-hub-guide-tracks-paper2-states-demonstrated-despite-null,
     global-forecasting-system:f-p6-track4-raw-design-sn-paper-concludes-correlation-demonstrated Re-sourced 2026-12-19 to the
     public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21
-    (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:541 -> 553'
   supersedes: global-forecasting-system.k-only-test-null@2026-12-07
   origin: corner:global-forecasting-system:p-only-test-null

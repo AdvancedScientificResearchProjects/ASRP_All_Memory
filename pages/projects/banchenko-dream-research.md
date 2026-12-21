@@ -4,6 +4,10 @@ kind: project
 title: "Banchenko dream research"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  banchenko-dream-research.dream-sync-experiment-2023: Experiment
+  pub-dream-synchronisation.tag-meme-table: Dream imagery
+  pub-dream-synchronisation.lucid-dreams-did-not-rise: Lucid dream count
 visibility: public
 ---
 
@@ -13,6 +17,8 @@ visibility: public
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Banchenko dream research**
 
 > Neuron `banchenko-dream-research` · kind `project` · 10 public facts (7 documented, 3 stated, 0 open, 0 refuted) in [`brain/facts/banchenko-dream-research.yaml`](../../brain/facts/banchenko-dream-research.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Experiment](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Dream imagery](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Lucid dream count](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->
 
@@ -89,7 +95,7 @@ The bot is presented in media as based on the research [f:arcanum12th-bot.origin
   [[gfs]] (idea lineage, hypothesis).
 
 ## Honest status
-- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1); in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence); Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2): 18 started, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout), the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts), no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report), and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.participant-table-names). In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation).
+- Proven: Track 2 numbers as reported [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1); in that pilot only 4 of 8 participants kept journals regularly and 5 of 8 attended the shared viewings regularly [f:banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence); Track 1 is a very small self-report group [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2): 18 started, 11 dropped out, 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout); the paper's 90 %/10 % shares state no denominator [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2), the paper calls the dropouts its control group [f:pub-lucid-dreaming-induction.control-group-is-dropouts](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts), no EEG was used [f:pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report), and its tables print participants' names, so they are never reproduced [f:pub-lucid-dreaming-induction.participant-table-names](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.participant-table-names). In Track 2 lucid dreams did not rise [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) and the authors name journal practice as an alternative explanation [f:pub-dream-synchronisation.own-alternative-explanation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation).
 - Stated: that synchronisation causes dream matching [f:pub-dream-synchronisation.mechanism-is-hypothesis-only](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.mechanism-is-hypothesis-only); its use in GFS is not documented.
 
 ## How to say it outside

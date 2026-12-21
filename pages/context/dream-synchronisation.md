@@ -3,6 +3,10 @@ type: reference
 title: "Dream synchronisation: published research context"
 status: draft
 updated: 2026-12-21
+fact_dates:
+  banchenko-dream-research.dream-sync-experiment-2023: Experiment
+  pub-dream-synchronisation.tag-meme-table: Dream imagery
+  pub-dream-synchronisation.lucid-dreams-did-not-rise: Lucid dream count
 visibility: public
 ---
 
@@ -10,6 +14,8 @@ visibility: public
 [Company](../company.md) · [Directions](../directions/README.md) · [Ideas](../ideas/README.md) · [Projects](../projects/README.md) · [Publications](../../publications/README.md) · [People](../people/README.md) · [Views](../../views/catalog.md) · [Link map](../../docs/graph/README.md)
 
 [ASRP memory map](../../README.md) › **Dream synchronisation: published research context**
+
+> Fact dates (`as_of`). The `updated` field dates the page. [Experiment](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Dream imagery](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Lucid dream count](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->
 

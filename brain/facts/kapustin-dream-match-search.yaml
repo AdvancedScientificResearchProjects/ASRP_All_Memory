@@ -18,10 +18,10 @@ facts:
     matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index
     and notifies on a match.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:553
   as_of: '2024-07-04'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -31,5 +31,5 @@ facts:
   say_ru: В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс сходства.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'

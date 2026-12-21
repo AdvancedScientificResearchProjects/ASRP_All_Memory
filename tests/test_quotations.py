@@ -21,8 +21,8 @@ class IsolatedQuotes(unittest.TestCase):
         x = dict(claim="OSF pre-registration osf.io/JGT3H", status="refuted",
                  external="no", say_en="JGT3H is a project (10.17605/OSF.IO/JGT3H).",
                  say_ru="JGT3H — проект OSF.")
-        self.assertEqual(index_text(x), "Refuted: " + x["say_en"])
-        self.assertEqual(index_text(x, True), "Опровергнуто: " + x["say_ru"])
+        self.assertEqual(index_text(x), "Original claim refuted. Correction — " + x["say_en"])
+        self.assertEqual(index_text(x, True), "Исходное утверждение опровергнуто. Поправка — " + x["say_ru"])
         self.assertEqual(index_text(dict(x, claim="Unrelated")), "Unrelated")
 
     def test_paired_prompts(self):
@@ -37,7 +37,7 @@ class IsolatedQuotes(unittest.TestCase):
 
     def test_review_table_only_exempts_exact_known_id(self):
         fid = "osf.prereg-jgt3h-2026-04-22"
-        row = f"| {fid} | 2026-12-21 | — | unverifiable |"
+        row = f"| {fid} | 2026-04-22 | 2026-12-21 | — | unverifiable |"
         self.assertFalse(list(q.quotation_errors("llms.txt", row, {fid})))
         self.assertTrue(list(q.quotation_errors("llms.txt", row)))
         self.assertTrue(list(q.quotation_errors("views/claims.md", row, {fid})))
@@ -46,7 +46,7 @@ class IsolatedQuotes(unittest.TestCase):
 
     def test_regressions(self):
         for text in ("JGT3H registration", "регистрация m9h6g", "Critical premise; E1",
-                     "Критичная посылка; E1", "Refuted: correction (claim record: X)"):
+                     "Критичная посылка; E1", "Original claim refuted. Correction — correction (claim record: X)"):
             self.assertTrue(q.unsafe(text), text)
         for text in ("JGT3H is an OSF project, not a registration.",
                      "m9h6g — учётная запись пользователя.", "JGT3H — проект OSF."):
@@ -94,14 +94,35 @@ class IsolatedQuotes(unittest.TestCase):
         fact = dict(id="fixture", claim="JGT3H is a registration", status="refuted",
                     external="caveat", say_en="JGT3H is an OSF project.",
                     say_ru="JGT3H — проект OSF.")
-        for ru, prefix, key in ((False, "Refuted: ", "say_en"),
-                                (True, "Опровергнуто: ", "say_ru")):
+        for ru, prefix, key in ((False, "Original claim refuted. Correction — ", "say_en"),
+                                (True, "Исходное утверждение опровергнуто. Поправка — ", "say_ru")):
             row = claim_row(fact, "OSF", ru)
             cells = q.CELL_DIVIDER.split(row)
             for column in (2, 5):
                 self.assertEqual(cells[column].strip(), prefix + fact[key])
             self.assertEqual(list(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", row)), [])
             self.assertNotIn(fact["claim"], row)
+
+    def test_refuted_does_not_negate_the_correction(self):
+        for ru, legacy in ((False, "Refuted: "), (True, "Опровергнуто: ")):
+            path = "views/ru/claims.md" if ru else "views/claims.md"
+            row = f"| topic | {legacy}A | refuted | no | {legacy}A |"
+            self.assertIn("missing verdict", next(q.quotation_errors(path, row)))
+            fact = dict(status="refuted", external="no", say_en="A", say_ru="A")
+            text = build_public.export_say(fact, ru)
+            self.assertNotIn(legacy, text)
+            self.assertTrue(text.endswith("Поправка — A" if ru else "Correction — A"))
+
+    def test_no_second_verdict_inside_the_correction(self):
+        fact = dict(status="refuted", external="no", claim="old", source="reference",
+                    say_ru="Опровергнуто: запись исправлена.", say_en="Contradicted: record corrected.")
+        for ru, label in ((False, "Contradicted: "), (True, "Опровергнуто: ")):
+            quote = build_public.export_say(fact, ru)
+            self.assertNotIn(label, quote)
+            self.assertIn(quote, claim_row(fact, "Example", ru))
+        for text in ("Contradicted by the source: example", "A. Contradicted: B"):
+            self.assertEqual(q.say_text(dict(fact, say_en=text)), text)
+        self.assertEqual(q.say_text(dict(fact, status="open")), fact["say_en"])
 
     def test_inspira_preserves_evidence_with_verdict(self):
         import yaml
@@ -120,7 +141,7 @@ class IsolatedQuotes(unittest.TestCase):
         self.assertEqual(build_public.claim_text(fact), build_public.export_say(fact))
 
     def test_machine_guard_checks_say_fields_in_isolation(self):
-        en = "Refuted: JGT3H is an OSF project."
+        en = "Original claim refuted. Correction — JGT3H is an OSF project."
         fact = dict(id="fixture", claim=en, status="refuted", external="caveat",
                     say_en=en, say_ru="JGT3H — проект OSF.")
         with TemporaryDirectory(dir=ROOT) as directory:
@@ -140,14 +161,14 @@ class IsolatedQuotes(unittest.TestCase):
 
     def test_card_body_must_match(self):
         fact = {"id": "demo.bad", "status": "refuted", "external": "no",
-                "claim": "Refuted: missing data", "neuron": "demo"}
+                "claim": "Original claim refuted. Correction — missing data", "neuron": "demo"}
         with TemporaryDirectory() as directory:
             root = Path(directory)
             for path, value in {
                     "docs/data/memory.json": json.dumps({"facts": [fact]}),
                     "docs/data/memory.jsonld": json.dumps({"@graph": [
                         {"@type": "Claim", "identifier": fact["id"], "text": fact["claim"]}]}),
-                    "docs/facts/demo.md": "### `demo.bad`\n\nRefuted: wrong body\n\n- **Status:** refuted",
+                    "docs/facts/demo.md": "### `demo.bad`\n\nOriginal claim refuted. Correction — wrong body\n\n- **Status:** refuted",
                     "llms.txt": "", "views/claims.md": "", "views/ru/claims.md": ""}.items():
                 (root / path).parent.mkdir(parents=True, exist_ok=True)
                 (root / path).write_text(value)

@@ -206,6 +206,20 @@ def replay(events, at, disclosure="unknown"):
                 revision=version, edges=edges, events=sorted(types))
 
 
+def record_dates(fact, cutoff, tr):
+    """Keep the precision of the current fact, even if it only names a month or year."""
+    value = str(fact.get("as_of") or "")
+    if value:
+        require(re.fullmatch(r"[0-9]{4}(?:-[0-9]{2}){0,2}", value), "invalid as_of")
+        day(value + "-01" * (2 - value.count("-")))
+    checked = fact.get("last_verified_at") or fact.get("checked")
+    return " · ".join((
+        tr("Fact as of", "Дата факта") + " (`as_of`) " + (value or "—"),
+        tr("Source checked", "Сверка с источником") + " " + (str(day(str(checked))) if checked else "—"),
+        tr("Journal cutoff", "Срез журнала") + " " + str(day(cutoff)),
+    ))
+
+
 def render(root, facts, public, out, write, tr):
     """Expose only permitted card IDs. No free-form source text is interpolated."""
     path = root / "brain/evidence-events.jsonl"
@@ -233,7 +247,8 @@ def render(root, facts, public, out, write, tr):
         index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
                  tr(f["say_en"], f["say_ru"]), "",
-                 tr("Recorded through", "Учтено по") + f" {as_at} · {state['evidence']} · "
+                 record_dates(f, as_at, tr), "",
+                 f"{state['evidence']} · "
                  f"{state['support']} · {state['external']} · {state['rank']}", "",
                  tr("Documentary support concerns the recorded statement. Replication requires its own event.",
                     "Опора относится к формулировке записи. Для независимого повтора нужно отдельное событие."), "",

@@ -78,7 +78,7 @@
           lead: (n, e, w) => n + ' neurons (those with public facts, plus the patent applications) · ' + (e - w) + ' curated links + ' + w + ' hypotheses between them, as on the static map. Click a neuron (or search and press Enter) for its facts and neighbours.',
           honest: 'documented = a document says so (path:line), not that the claim is true (stored as proven). Dashed grey = hypothesis, never evidence. Patent entries are applications, not grants.',
           asof: 'As of ', q: 'Search neurons', weak: 'Hypotheses', on: 'on', off: 'off', lang: 'Русский', facts: 'public facts', kind: 'kind', page: 'story page',
-          file: 'facts file', nb: 'linked to', none: 'Click a neuron.', skip: 'Skip to the neuron panel', all: 'All data:', static: 'the static map and its description:',
+          cards: 'Fact cards and citation limits', file: 'facts file', nb: 'linked to', none: 'Click a neuron.', skip: 'Skip to the neuron panel', all: 'All data:', static: 'the static map and its description:',
           alt: 'Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.',
           legend: [['page', 'neuron with a story page'], ['nopage', 'neuron without a page'], ['own', "ASRP's own imprint"],
                    ['doi', 'journal DOI'], ['preprint', 'preprint (not peer-reviewed)'], ['patent', 'application — not granted'],
@@ -88,7 +88,7 @@
           lead: (n, e, w) => 'Нейронов: ' + n + ' (с публичными фактами и патентные заявки) · курируемых связей ' + (e - w) + ' + гипотез ' + w + ', как на статичной карте. Нажмите на нейрон (или найдите его и нажмите Enter), чтобы увидеть его факты и соседей.',
           honest: 'задокументировано = так написано в документе (путь:строка), а не «это правда» (в данных — proven). Серый пунктир — гипотеза, не доказательство. Патентные записи — заявки, патенты не выданы.',
           asof: 'Данные на ', q: 'Поиск нейронов', weak: 'Гипотезы', on: 'вкл.', off: 'выкл.', lang: 'English', facts: 'публичных фактов', kind: 'вид', page: 'страница',
-          file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.', skip: 'К панели нейрона', all: 'Все данные:', static: 'статичная карта и её описание:',
+          cards: 'Карточки и условия цитирования', file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.', skip: 'К панели нейрона', all: 'Все данные:', static: 'статичная карта и её описание:',
           alt: 'Клавиатура: Tab — на граф, стрелки переходят от нейрона к нейрону, Enter открывает его панель; или найдите нейрон по имени и нажмите Enter. Дальше Tab идёт по его соседям.',
           legend: [['page', 'нейрон со страницей'], ['nopage', 'нейрон без страницы'], ['own', 'собственный импринт ASRP'],
                    ['doi', 'DOI журнала'], ['preprint', 'препринт (без рецензирования)'], ['patent', 'заявка — патент не выдан'],
@@ -177,7 +177,10 @@
     ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
     h += '</p>';
     if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
-    h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
+    if (total > 0) {
+      h += '<p><a href="../facts/' + esc(n.id) + '.md">' + t.cards + '</a></p>';
+      h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
+    }
     if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';
     const seen = new Map();  // one entry per neighbour; a curated link wins over a hypothesis to the same neuron
     node.connectedEdges().forEach(e => { const o = e.source().id() === id ? e.target() : e.source();
@@ -238,14 +241,29 @@
   };
   // keyboard path: arrows walk the neurons (largest first), Enter opens the panel, Escape clears
   const order = cy.nodes().sort((a, b) => (b.data('size') - a.data('size')) || (a.id() < b.id() ? -1 : 1));
-  let ki = -1;
+  let keyboardId = null;
   const cyEl = document.getElementById('cy');
-  function kmove(d) {
-    const vis = order.filter(nd => nd.style('display') !== 'none');
-    if (!vis.length) return;
-    ki = (ki + d + vis.length) % vis.length;
+  const graphLabel = cyEl.getAttribute('aria-label');
+  function clearCursor() {
+    keyboardId = null;
+    cyEl.setAttribute('aria-label', graphLabel);
+    document.getElementById('klive').textContent = '';
     cy.nodes().removeClass('kbd');
-    const nd = vis[ki]; nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
+  }
+  function keyboardHits() {
+    const q = document.getElementById('q').value.trim();
+    const nodes = q ? searchHits(q).map(n => cy.getElementById(n.id)) : Array.from(order);
+    return nodes.filter(nd => nd.style('display') !== 'none');
+  }
+  function kmove(d) {
+    const vis = keyboardHits();
+    const previous = vis.findIndex(nd => nd.id() === keyboardId);
+    clearCursor();
+    if (!vis.length) return;
+    const ki = previous < 0 ? (d < 0 ? vis.length - 1 : 0) : (previous + d + vis.length) % vis.length;
+    const nd = vis[ki];
+    keyboardId = nd.id();
+    nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
     const f = nd.data('n').facts;
     const msg = short(nd.data('n')) + ': ' + (f.proven + f.stated + f.open + f.refuted) + ' ' + S[lang].facts + ' (' + (ki + 1) + '/' + vis.length + ')';
     cyEl.setAttribute('aria-label', msg); document.getElementById('klive').textContent = msg;
@@ -254,17 +272,38 @@
   cyEl.addEventListener('keydown', ev => {
     if (['ArrowRight', 'ArrowDown'].includes(ev.key)) { ev.preventDefault(); kmove(1); }
     else if (['ArrowLeft', 'ArrowUp'].includes(ev.key)) { ev.preventDefault(); kmove(-1); }
-    else if (ev.key === 'Enter' && ki >= 0) { ev.preventDefault(); const nd = order.filter(n => n.style('display') !== 'none')[ki];
-      cy.$(':selected').unselect(); nd.select(); focus(nd.id()); document.getElementById('panel').focus(); }
-    else if (ev.key === 'Escape') { cy.nodes().removeClass('kbd'); ki = -1; focus(null); }
+    else if (ev.key === 'Enter' && keyboardId !== null) {
+      ev.preventDefault();
+      const nd = keyboardHits().find(n => n.id() === keyboardId);
+      if (!nd) { clearCursor(); return; }
+      cy.$(':selected').unselect(); nd.select(); focus(nd.id()); document.getElementById('panel').focus();
+    } else if (ev.key === 'Escape') {
+      clearCursor(); cy.$(':selected').unselect(); focus(null);
+    }
   });
-  cyEl.addEventListener('blur', () => cy.nodes().removeClass('kbd'));
-  function bestHit(q) {  // exact name first, then the best-linked neuron whose name contains the query
-    q = q.trim().toLowerCase();
-    if (!q) return null;
-    const txt = n => (n.id + ' ' + n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase();
-    const ex = deg.find(n => [n.name, n.name_ru, n.label_en, n.label_ru].some(x => x && x.toLowerCase() === q));
-    const n = ex || deg.find(n => txt(n).includes(q));
+  cyEl.addEventListener('blur', clearCursor);
+  document.getElementById('panel').addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    ev.preventDefault();
+    clearCursor(); cy.$(':selected').unselect(); focus(null);
+    (cyEl.hidden ? document.getElementById('q') : cyEl).focus();
+  });
+  function searchHits(query) {
+    const q = query.trim().toLowerCase();
+    if (!q) return deg;
+    // Keep degree order for ties. A literal ID must win even when another name contains it.
+    const rank = n => {
+      if (n.id.toLowerCase() === q) return 0;
+      const local = lang === 'ru' ? [n.label_ru, n.name_ru] : [n.label_en, n.name];
+      if (local.some(x => x && x.toLowerCase() === q)) return 1;
+      if ([n.name, n.name_ru, n.label_en, n.label_ru].some(x => x && x.toLowerCase() === q)) return 2;
+      return 3;
+    };
+    return deg.filter(n => qtxt(n).includes(q)).sort((a, b) => rank(a) - rank(b));
+  }
+  function bestHit(q) {
+    if (!q.trim()) return null;
+    const n = searchHits(q)[0];
     return n ? cy.getElementById(n.id) : null;
   }
   // phone mode (<= 600 px): a list of neurons, best-linked first, filtered by the search; a tap opens the panel
@@ -274,7 +313,7 @@
     if (!phone.matches) { ul.hidden = true; if (cyEl.hidden) { cyEl.hidden = false; cy.resize(); cy.fit(undefined, 30); } return; }
     cyEl.hidden = true; ul.hidden = false;
     const q = document.getElementById('q').value.trim().toLowerCase();
-    const rows = deg.filter(n => !q || (n.name + ' ' + (n.name_ru || '') + ' ' + n.label_en + ' ' + n.label_ru).toLowerCase().includes(q)).slice(0, 60);
+    const rows = searchHits(q).slice(0, 60);
     ul.innerHTML = rows.map(n => '<li><button type="button" class="nb" data-id="' + esc(n.id) + '">' + esc(short(n)) + '</button> <span class="note">· ' +
       (n.facts.proven + n.facts.stated + n.facts.open + n.facts.refuted) + ' ' + esc(S[lang].facts) + '</span></li>').join('');
     ul.querySelectorAll('.nb').forEach(a => a.onclick = () => { cy.$(':selected').unselect(); const o = cy.getElementById(a.dataset.id); o.select(); focus(o.id());

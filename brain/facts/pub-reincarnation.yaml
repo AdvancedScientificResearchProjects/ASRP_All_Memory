@@ -8,7 +8,7 @@ facts:
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-05-17'
   checked: '2026-11-20'
   external: caveat
@@ -17,8 +17,9 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.published-2026-05-17
   claim: 'Publication #9 ''Reincarnation...'' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.'
   status: stated
@@ -41,7 +42,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -50,8 +51,8 @@ facts:
   say_ru: Теоретический обзор на 34 страницах о том, как разные дисциплины обсуждают реинкарнацию; экспериментов в нём нет.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.speculative-disclaimer
   claim: 'Aspect five opens with a boxed disclaimer: the model ''is not an empirically confirmed scientific theory, has no
     direct experimental verification and is treated as a philosophical-metaphysical ontology''; it uses Kabbalistic Sefirot
@@ -61,7 +62,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -70,8 +71,8 @@ facts:
   say_ru: Статья помечает свою метафизическую модель как спекулятивную и не имеющую экспериментальной проверки.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.tarot-section-no-predictive-claim
   claim: Section 7.5 'Tarot as a cryptographic system' (speculative) says the Arcana may be read as archetypal operators in
     the Jungian sense, as schemes of predictive information processing 'in a conditional functional sense', and as models
@@ -80,7 +81,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -91,8 +92,8 @@ facts:
     что не утверждает его предсказательной силы.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.boundary-statement-uap
   claim: 'Section 6.5 fixes a boundary: ''no independently verified case'' of the esoteric claim about UAP visiting cemeteries
     was found in open academic sources, and the claim that a non-human operator ''extracts the information structure'' of
@@ -100,7 +101,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -109,8 +110,8 @@ facts:
   say_ru: Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.predictions-p1-p4
   claim: The predictions section formulates P1 as a falsifiable hypothesis (ultra-weak photon emission in the first 72 hours
     post mortem in tukdam cases against controls, paired design with n of at least 6 per group, falsified if no difference
@@ -119,7 +120,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -128,8 +129,8 @@ facts:
   say_ru: Статья предлагает эксперименты, которые могли бы проверить части её доводов; ни один не проведён.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.cites-own-papers
   claim: The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dream induction, dream synchronisation
     by its OSF DOI, the forecasting paper), the OSF framework preregistration osf.io/gwa9e and the Arcanum12th platform (references
@@ -137,7 +138,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:588
+  - sources/research-hub/metadata.yaml:600
   as_of: '2026-11-20'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -146,5 +147,5 @@ facts:
   say_ru: Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
