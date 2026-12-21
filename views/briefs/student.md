@@ -186,7 +186,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 </details>
 
 
-## Language (1)
+## Language (facts: 1)
 
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (1)</summary>
 
