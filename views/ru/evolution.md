@@ -9,6 +9,8 @@
 
 Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект.
 
+[Хронология исследований](evolution/research-projects.md)
+
 - [`gfs.paper-2024-self-critique`](evolution/gfs.paper-2024-self-critique.md) · E1 · partial
 - [`hyperbolic-agricultural.c21-pilot`](evolution/hyperbolic-agricultural.c21-pilot.md) · E1 · partial
 - [`hyperbolic-blood-plasma.c19-data-unlocated`](evolution/hyperbolic-blood-plasma.c19-data-unlocated.md) · E1 · partial
