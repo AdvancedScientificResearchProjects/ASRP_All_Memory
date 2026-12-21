@@ -42,6 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "ASRP_All_Memory"
 GH = f"https://github.com/AdvancedScientificResearchProjects/{REPO}"
 BLOB = f"{GH}/blob/main/"
+RAW = f"https://raw.githubusercontent.com/AdvancedScientificResearchProjects/{REPO}/main/"
 ROR = "https://ror.org/03v7hjb52"
 OWN_DOI = "10.66082/"          # asrp.science, ASRP's own imprint
 PREPRINT_DOI = ("10.31219/",)  # OSF preprints
@@ -702,13 +703,13 @@ def readme(D: dict, lang: str) -> str:
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
         "and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` on the hub's engine (`tools/svg_engine.py`, "
         "theme `tools/theme/`); the build aborts on text overflow or text below the size floor. CI steps: `tools/ci/`. "
-        "Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed).",
+        "Decision: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).",
         "Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/`, генерирует "
         "[`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). "
         "`python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска "
         "дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` на движке хаба "
         "(`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней "
-        "границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (proposed)."), "", "</details>", ""]
+        "границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted)."), "", "</details>", ""]
     # Security
     out += [T("## Security", "## Безопасность"), "", T(
         "The public tree holds only `public` records (ADR-0009). Internal and closed material lives in `private/`, a "
@@ -1146,20 +1147,26 @@ def public_cite(src) -> str:
     return CLOSED
 
 
-def llms(D: dict) -> str:
+def mb(text: str) -> str:
+    """Size of a rendered file for llms.txt, one decimal MB (deterministic, coarse so small edits do not churn it)."""
+    return f"~{len(text.encode('utf-8')) / 1e6:.1f} MB"
+
+
+def llms(D: dict, sizes: dict) -> str:
     n = D["n"]
     b = lambda p, lab, d: f"- [{lab}]({BLOB}{p}): {d}"
     out = ["# ASRP memory map", "",
            f"> Public memory map of Advanced Scientific Research Projects LLC (ASRP): {n['neurons']} neurons, {n['facts']} facts",
            f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} hypotheses. documented means a",
-           f"> document says so, not that the claim is true. Machine-readable data: {BLOB}docs/data/memory.jsonld.", "",
+           f"> document says so, not that the claim is true. Machine-readable data (raw JSON): {RAW}docs/data/memory.json", "",
            "## Read first",
+           f"- [START]({RAW}START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
-           b("START.md", "START", "how to answer a question from this memory in 3–4 reads"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
-           b("docs/data/memory.jsonld", "Memory as JSON-LD", "schema.org graph: organisation, dataset, neurons, works, claims"),
-           b("docs/data/memory.json", "Memory as JSON", "all public neurons, facts, links and hypotheses"),
+           "", "## Optional",
+           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
+           f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
                  ("ideas", "ideas, concepts, methods"), ("people", "people in public roles (name and role only)"),
@@ -1325,7 +1332,8 @@ def render() -> dict[Path, str]:
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
     out.update(fact_pages(D))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
-    out[ROOT / "llms.txt"] = llms(D)
+    out[ROOT / "llms.txt"] = llms(D, {"json": mb(out[ROOT / "docs/data/memory.json"]),
+                                      "jsonld": mb(out[ROOT / "docs/data/memory.jsonld"])})
     out[ROOT / "CITATION.cff"] = citation(D)
     out[ROOT / ".asrp/project.yaml"] = project_yaml(D)
     for path, fm in D["pages"].items():
@@ -1399,11 +1407,15 @@ def validate(files: dict[Path, str]) -> list[str]:
             break
         ep[k] -= 1
     # llms.txt links resolve to files of this tree
-    for url in re.findall(r"\((https://github\.com/[^)]+)\)", files[ROOT / "llms.txt"]):
-        if url.startswith(BLOB):
-            p = url[len(BLOB):].split("#")[0]
+    eco = {f"https://github.com/AdvancedScientificResearchProjects/{r}" for r, _, _ in ECOSYSTEM}
+    for url in re.findall(r"https://(?:github\.com|raw\.githubusercontent\.com)/[^\s)>\]]+", files[ROOT / "llms.txt"]):
+        url = url.rstrip(".,;:")
+        if url.startswith((BLOB, RAW)):
+            p = url[len(BLOB if url.startswith(BLOB) else RAW):].split("#")[0]
             if not (ROOT / p).exists() and ROOT / p not in files:
                 errs.append(f"llms.txt: {p} does not exist")
+        elif url not in eco:
+            errs.append(f"llms.txt: URL is neither blob/ nor raw of this repo nor an ecosystem repo: {url}")
     return errs
 
 
@@ -1424,6 +1436,7 @@ def main() -> int:
                     p.unlink()
                     print("removed extra", p.relative_to(ROOT))
         print(f"build_public: wrote {len(files)} files (as of {D_asof(files)})")
+        stale_warn()
         return 0
     again = render()
     errs = []
@@ -1437,6 +1450,7 @@ def main() -> int:
     for p in extra:
         print("extra:", p.relative_to(ROOT))
     errs += validate(files)
+    stale_warn()
     for e in errs:
         print("ERROR", e)
     if stale or extra or errs:
@@ -1444,6 +1458,14 @@ def main() -> int:
         return 1
     print(f"build_public --check: {len(files)} files up to date, 0 stale, 0 extra, two runs byte-identical")
     return 0
+
+
+def stale_warn() -> None:
+    """Public citations that stay closed only because the line cache has no entry at the current pin (submodule bumped
+    or a new file cited without `tools/refresh_source_lines.py`)."""
+    if LINKS.stale:
+        print(f"WARN {len(LINKS.stale)} public source citations have no entry in rules/public-source-lines.yaml at the "
+              f"current commit pin and keep the closed label: run python3 tools/refresh_source_lines.py")
 
 
 def D_asof(files) -> str:

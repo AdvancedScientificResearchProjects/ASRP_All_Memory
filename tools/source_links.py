@@ -77,6 +77,7 @@ class Links:
         lock = _ld(self.root / LINES) or {}
         self.modules = lock.get("modules") or {}      # nested public gitlinks: path -> {repo, sha}
         self.files = lock.get("files") or {}          # "<repo>@<sha>" -> {path: line count | null}
+        self.stale = set()                            # public citations with no cache entry at the current pin
         self.pins = (_ld(self.root / PINS) or {}).get("pins") or {}
 
     def closed_repos(self):
@@ -113,6 +114,7 @@ class Links:
         repo, sha, rel = r
         files = self.files.get(f"{repo}@{sha}") or {}
         if rel not in files:
+            self.stale.add(str(src))
             return None, "not in line cache"
         n = files[rel]
         if n is None:
