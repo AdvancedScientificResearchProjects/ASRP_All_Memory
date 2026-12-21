@@ -34,6 +34,11 @@ def day(value):
     return date.fromisoformat(str(value))
 
 
+def natural_pattern(pattern):
+    # Forbid partial matches inside negative, signed or fractional counts.
+    return pattern.replace(r"(\d+)", r"(?<![\w.+,−-])(\d+)(?!\w|[.,]\d)")
+
+
 def check(facts, rules):
     errors = []
 
@@ -48,7 +53,7 @@ def check(facts, rules):
         return m.groups()
 
     def numbers(key, pattern):
-        return tuple(map(int, extract(key, pattern)))
+        return tuple(map(int, extract(key, natural_pattern(pattern))))
 
     for key, f in facts.items():
         # Partial dates constrain the earliest possible day, not the end of the period.
@@ -104,6 +109,7 @@ def check(facts, rules):
     suffix = ".public-catalog-entry-" + stamp
     cards = {k.removesuffix(suffix) for k in facts if k.endswith(suffix)}
     equal("sale cohort", cards, set(rules["courses"]))
+    equal("sale/development overlap", cards.intersection(rules["development"]), set())
     groups = Counter(rules["development"].values())
     for slug, (shown, omitted, lessons, group) in rules["courses"].items():
         key = slug + suffix
@@ -118,6 +124,7 @@ def check(facts, rules):
     for key in (TOTAL, GROUPS):
         equal(key, str(facts[key]["as_of"]), stamp)
     size = facts[TOTAL]["value"]
+    equal("unique course count", len(cards.union(rules["development"])), size)
     equal(TOTAL, numbers(TOTAL, r"describes (\d+) courses: (\d+) on sale .*? and (\d+) in development"),
           (size, len(cards), len(rules["development"])))
     equal(GROUPS, numbers(GROUPS, r"groups the (\d+) courses"), (size,))
@@ -128,10 +135,15 @@ def check(facts, rules):
 
     # Independent July crawl. Two course counts are in the site summary only.
     july = ".catalogue-card-2026-07-09"
-    counts = [numbers(k, r"(\d+) lessons?\b")[0] for k in facts if k.endswith(july)]
+    july_cards = {k.removesuffix(july) for k in facts if k.endswith(july)}
+    equal("July card identities", july_cards, set(rules["july_cards"]))
+    counts = [numbers(k + july, r"(\d+) lessons?\b")[0] for k in july_cards]
     site = SCHOOL + "site-course-cards-dream-tarot-artifacts"
     counts.append(numbers(site, r"lucid-dreams course (\d+) lessons")[0])
     summary = SCHOOL + "catalogue-lessons-62-of-14"
+    for key in [site, summary, SCHOOL + "catalogue-14-courses", SCHOOL + "lessons-zero-8-of-14",
+                *(slug + july for slug in july_cards)]:
+        equal("July as_of " + key, str(facts[key]["as_of"]), "2026-07-09")
     counts.append(numbers(summary, r"and (\d+) each for artifacts, breathing-practices, extrasensory")[0])
     equal(summary, numbers(summary, r"The (\d+) public .*? showed (\d+) lessons in total"),
           (len(counts), sum(counts)))

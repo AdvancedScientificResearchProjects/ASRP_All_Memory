@@ -41,3 +41,8 @@ events:
   inspira-x.kz-2025-0914-1-filing-open:
     - 'filed (\d{4}-\d{2}-\d{2})'
     - 'passed formal examination (\d{4}-\d{2}-\d{2})'
+
+# The July crawl has two additional entries covered by the summary records.
+july_cards: [ai-agents, artifacts, body-building, breathing-practices, communication-protocols,
+             embedded-systems, finsler-geometry, microelectronics, robotics,
+             rtos-embedded-os, security-ssh-debugging, tarot]

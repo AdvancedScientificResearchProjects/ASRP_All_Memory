@@ -60,3 +60,21 @@ class ConstraintTest(unittest.TestCase):
     def test_public_vs_total(self):
         self.facts["research-hub.registry-5-public-studies"]["value"] += 1
         self.assertTrue(self.verify())
+
+    def test_snapshot_join(self):
+        self.facts["tarot.catalogue-card-2026-07-09"]["as_of"] = "2026-07-08"
+        self.assertIn("July as_of tarot.", "\n".join(self.verify()))
+
+    def test_overlap(self):
+        rules = dict(self.rules, development={"tarot": "uap"})
+        issues = "\n".join(c.check(self.facts, rules))
+        self.assertIn("sale/development overlap", issues)
+        self.assertIn("unique course count", issues)
+
+
+class TokenTest(unittest.TestCase):
+    def test_unsigned_integer_boundaries(self):
+        for bad in ["-25", "−25", "1.25", "1,25", "+25", "25.5", "25,5", "25x"]:
+            with self.subTest(bad=bad):
+                self.assertNotRegex(bad, c.natural_pattern(r"(\d+)"))
+        self.assertRegex("stack 6, next", c.natural_pattern(r"stack (\d+)"))
