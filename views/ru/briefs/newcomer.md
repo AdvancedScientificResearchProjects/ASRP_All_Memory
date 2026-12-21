@@ -1103,16 +1103,14 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
 
 - Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан. (с оговоркой) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
-- На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
 
-- На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 - Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования. (с оговоркой) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
@@ -1424,7 +1422,7 @@
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. (с оговоркой) <sub>[banchenko-dream-research.induction-paper-consent-line](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было <sub>[banchenko-dream-research.s-drm-1](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
-- Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - Пилот 2023 года связал участников из шести стран в разных часовых поясах. (с оговоркой) <sub>[banchenko-dream-research.sync-map-figure](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>[banchenko-dream-research.sync-pilot-adherence](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 - Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами. (с оговоркой) <sub>[banchenko-dream-research.sync-viewing-dates-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)</sub>
@@ -1437,12 +1435,6 @@
 - 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>[kazpatent.hub-7-applications-6-families](../../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
 - Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>[kazpatent.no-grant-documented](../../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
-
-</details>
-
-<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
-
-- osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 

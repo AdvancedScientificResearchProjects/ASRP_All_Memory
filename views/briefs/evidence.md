@@ -20,9 +20,9 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 52 | 88 | 5 | 0 | 5 | 1 |
+| rnd | 52 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
-| science | 14 | 17 | 4 | 0 | 0 | 0 |
+| science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
 
@@ -275,9 +275,9 @@ No fact documents independent replication.
 </details>
 
 
-### documented (88)
+### documented (86)
 
-88 facts; see the neuron pages and the role briefs for the lines.
+86 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (52)
@@ -318,11 +318,23 @@ No fact documents independent replication.
 </details>
 
 
-### Refuted claims - correction shown (1)
+### Refuted claims - correction shown (3)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -400,7 +412,7 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (4)
+### measured (3)
 
 <details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
@@ -408,29 +420,34 @@ No fact documents independent replication.
 
 </details>
 
-<details><summary><b>Banchenko Dream Research Study</b> (3)</summary>
+<details><summary><b>Banchenko Dream Research Study</b> (2)</summary>
 
 - A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
-- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 
 </details>
 
 
-### documented (17)
+### documented (18)
 
-17 facts; see the neuron pages and the role briefs for the lines.
+18 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (14)
+### claimed (stated) (13)
 
-14 facts; see the neuron pages and the role briefs for the lines.
+13 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
 
 
-### Refuted claims - correction shown (0)
+### Refuted claims - correction shown (1)
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
 
 
 ### Raw data: what the facts say

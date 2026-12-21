@@ -7734,13 +7734,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.no-journal-links",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.no-journal-links",
    "identifier": "asrp-media.no-journal-links",
-   "text": "Not for outside use (status: open): None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's journal-creator mention) — No documented media-to-journal link exists",
+   "text": "Not for outside use (status: open): At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot — In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-20",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9354,13 +9354,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-dream-research.s-drm-2",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2",
    "identifier": "banchenko-dream-research.s-drm-2",
-   "text": "Track 1: 18 volunteers, 11 remained, 7 completed; 90 %/10 % are shares of this small self-report group (in the Track 1 PDF).",
+   "text": "Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says \"of the remaining 11 participants, 7 completed\", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated denominator.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
-   "citation": "https://doi.org/10.15761/JBN.1000134",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12874,19 +12874,19 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-fish-caviar.osf-prereg-jgt3h",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h",
    "identifier": "hyperbolic-fish-caviar.osf-prereg-jgt3h",
-   "text": "The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.",
+   "text": "Refuted: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented (claim record: The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-fish-caviar"
    },
-   "citation": "https://doi.org/10.17605/OSF.IO/JGT3H",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-07-14",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: documented",
-    "external use: ok"
+    "status: refuted",
+    "external use: caveat"
    ]
   },
   {
@@ -12894,19 +12894,19 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-plants.osf-prereg-jgt3h",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h",
    "identifier": "hyperbolic-plants.osf-prereg-jgt3h",
-   "text": "OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14).",
+   "text": "Refuted: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented (claim record: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14))",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-plants"
    },
-   "citation": "https://doi.org/10.17605/OSF.IO/JGT3H",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-07-14",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: documented",
-    "external use: ok"
+    "status: refuted",
+    "external use: caveat"
    ]
   },
   {
@@ -15154,18 +15154,18 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-osf.prereg-jgt3h-2026-04-22",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22",
    "identifier": "osf.prereg-jgt3h-2026-04-22",
-   "text": "OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication).",
+   "text": "Refuted: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study (claim record: OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication))",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-osf"
    },
-   "citation": "https://osf.io/jgt3h",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: stated",
+    "status: refuted",
     "external use: caveat"
    ]
   },

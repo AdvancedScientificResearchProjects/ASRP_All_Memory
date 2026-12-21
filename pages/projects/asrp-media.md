@@ -78,7 +78,7 @@ the 16 medical claims is supported. See the public claims register ([`views/clai
 ## Leads to
 - School and bot (call-to-action) [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles); school landing returns the favour [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media).
 - The forecasting idea, earliest media text [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06) (hypothesis, weak link to GFS).
-- The journal: listed as a channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel), no article link [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
+- The journal: listed as a channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel), linked once in one interview, no journal DOI cited [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).
 - The public claims register [[public-claims]]: what the media said, checked against ASRP's own evidence.
 
 ## Honest status

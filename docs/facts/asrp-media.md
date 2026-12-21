@@ -336,12 +336,13 @@ Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media,
 
 ### `asrp-media.no-journal-links`
 
-None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's journal-creator mention).
+At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot.
 
-- **Status:** open · **as of** 2026-11-20 · checked 2026-11-20 · external: no
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** No documented media-to-journal link exists.
-- **Говорить (RU):** Документированной связи медиа—журнал нет.
+- **Status:** open · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7
+- **Say (EN):** In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI.
+- **Говорить (RU):** В 31 английском тексте медиа, проверенном 2026-12-21, сайт журнала назван и дан ссылкой один раз, в одном интервью; ни одна статья не ссылается на DOI журнала.
+- **Replaces:** `asrp-media.no-journal-links@2026-11-20`
 
 <a id="asrp-media.ot-temnoj-2025-08-10"></a>
 

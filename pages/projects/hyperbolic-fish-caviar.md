@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field fish caviar study**
 
-> Neuron `hyperbolic-fish-caviar` · kind `project` · 2 public facts (2 documented, 0 stated, 0 open, 0 refuted) in [`brain/facts/hyperbolic-fish-caviar.yaml`](../../brain/facts/hyperbolic-fish-caviar.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-fish-caviar` · kind `project` · 2 public facts (1 documented, 0 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-fish-caviar.yaml`](../../brain/facts/hyperbolic-fish-caviar.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
