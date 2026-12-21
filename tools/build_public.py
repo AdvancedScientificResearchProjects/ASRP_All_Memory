@@ -1588,13 +1588,14 @@ def validate(files: dict[Path, str]) -> list[str]:
             if t not in known and t not in dirs:
                 errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
+    refuted_prefix = quotations.verdict({"status": "refuted"})
     for n in json.loads(ld_text)["@graph"]:  # `text` must not state a refuted / not-for-outside thesis bare
         if n.get("@type") != "Claim":
             continue
         kw, t = n.get("keywords", []), str(n.get("text", ""))
-        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith("Refuted"):
+        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith(refuted_prefix):
             errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
-        elif "external use: no" in kw and not t.startswith(("Refuted", "Not for outside use")):
+        elif "external use: no" in kw and not t.startswith((refuted_prefix, "Not for outside use")):
             errs.append(f"JSON-LD external:no Claim {n['identifier']}: text states the thesis without the caveat")
     try:
         import rdflib  # noqa: F401

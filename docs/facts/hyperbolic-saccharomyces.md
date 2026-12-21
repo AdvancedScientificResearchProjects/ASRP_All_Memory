@@ -23,13 +23,13 @@ Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JP
 
 ### `hyperbolic-saccharomyces.c20-claim`
 
-Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+Original claim refuted. Correction — The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
 
 - **Status:** refuted · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388
-- **Say (EN):** Refuted: The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
-- **Говорить (RU):** Опровергнуто: +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
+- **Say (EN):** Original claim refuted. Correction — The +83% is a preliminary cell-count result, not a fermentation-kinetics effect; kinetics were not measured.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — +83% - предварительный счёт клеток, а не эффект на кинетику ферментации; кинетика не измерялась.
 
 <a id="f-hyperbolic-saccharomyces.c20-flip"></a>
 <a id="hyperbolic-saccharomyces.c20-flip"></a>

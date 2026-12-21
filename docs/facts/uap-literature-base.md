@@ -46,26 +46,26 @@ Not for outside use (status: open): Do not say IUPAC accepted element 115 becaus
 
 ### `uap-literature-base.half-life-range-sentence`
 
-Refuted: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
+Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
 
 - **Status:** refuted · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L65
-- **Say (EN):** Refuted: No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
-- **Говорить (RU):** Опровергнуто: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд.
+- **Say (EN):** Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд.
 
 <a id="f-uap-literature-base.iupac-credit-sentence"></a>
 <a id="uap-literature-base.iupac-credit-sentence"></a>
 
 ### `uap-literature-base.iupac-credit-sentence`
 
-Refuted: IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
+Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
 
 - **Status:** refuted · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L44
-- **Say (EN):** Refuted: IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
-- **Говорить (RU):** Опровергнуто: ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.
+- **Say (EN):** Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.
 
 <a id="f-uap-literature-base.moscovium-half-lives"></a>
 <a id="uap-literature-base.moscovium-half-lives"></a>
@@ -98,13 +98,13 @@ NASA's UAP Independent Study Team report (14 Sep 2023) states: "At this point th
 
 ### `uap-literature-base.non-trivial-prediction-sentence`
 
-Refuted: The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
+Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
 
 - **Status:** refuted · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55
-- **Say (EN):** Refuted: The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
-- **Говорить (RU):** Опровергнуто: Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями.
+- **Say (EN):** Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями.
 
 <a id="f-uap-literature-base.odni-report-counts"></a>
 <a id="uap-literature-base.odni-report-counts"></a>
