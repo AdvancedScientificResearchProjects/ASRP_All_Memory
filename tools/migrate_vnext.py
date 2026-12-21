@@ -34,6 +34,7 @@ class Loader(yaml.SafeLoader):
         return super().compose_node(parent, index)
 
     def construct_mapping(self, node, deep=False):
+        require(isinstance(node, yaml.MappingNode))
         result = {}
         for key_node, value_node in node.value:
             require(key_node.tag == "tag:yaml.org,2002:str")
@@ -72,8 +73,12 @@ def load(data):
     return obj
 
 
+def str_unescaped(obj):
+    return json.dumps(typed(obj), ensure_ascii=False)
+
+
 def dump(obj):
-    return yaml.safe_dump(obj, allow_unicode=True, sort_keys=False, width=120).encode("utf-8")
+    return yaml.safe_dump(obj, allow_unicode="\x85" not in str_unescaped(obj), sort_keys=False, width=120).encode("utf-8")
 
 
 def text(value):
@@ -86,15 +91,15 @@ def reference(locator, sources):
     require(text(locator))
     key = "s-" + digest(locator)
     sources[key] = locator
-    return {"source_id": key, "relation": "cited", "level": "LEVEL_U"}
+    return {"source_id": key, "relation": "cited", "support": "unknown", "availability": "unknown", "inferred": None, "level": "LEVEL_U"}
 
 
 def project(fact, sources, entity):
     require(isinstance(fact, dict) and text(fact.get("id")) and text(fact.get("claim")))
     require(fact.get("visibility", "public") == "public")
-    require(fact.get("status") in ("proven", "stated", "open", "refuted"))
+    require(fact.get("status") in ("proven", "documented", "stated", "open", "refuted"))
     require(fact.get("external") in ("ok", "caveat", "no"))
-    require(fact["status"] != "proven" or text(fact.get("source")))
+    require(fact["status"] not in ("proven", "documented") or text(fact.get("source")))
     rest = deepcopy(fact)
     statement = {"id": rest.pop("id"), "revision": digest([entity, fact]), "order": list(fact)}
     for group, keys in GROUPS.items():

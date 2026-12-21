@@ -176,7 +176,7 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
   numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY` (no key: V5 skipped, owner decision 2026-12-21) · V7 no closed source path or link in a public fact, neuron or link) · `--selftest`. Blocking once
   `rules/visibility.yaml: enforce: true`.
 
-## 10. Модель фактов v-next (ADR-0014, draft)
+## 10. Модель фактов v-next (ADR-0014, accepted)
 
 Профиль обмена `asrp.memory/v-next-1`. Действующая схема § 2 сохраняется.
 Область действия — один заранее отобранный документ с явным `visibility: public`.
@@ -193,7 +193,7 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 | Утверждение | `id` → `metadata.entity` (1) | В документе идентификатор уникален. Текст и статус относятся к редакции |
 | Версия | `(id, revision)` → `assertion` (1), `qualifiers` (1), `provenance` (1) | Документ содержит одну редакцию каждого представленного утверждения. Старые версии хранятся отдельно |
 | Источник | `sources[source_id]` → локатор (1) | Равенство строк. Общее происхождение разных локаторов не выводится |
-| Свидетельство | редакция × слот × позиция → `{source_id, relation, level}` | Слот `source` (?) или `also` (*). В проекции только `cited` и `LEVEL_U`. Повторные вхождения сохраняются |
+| Свидетельство | редакция × слот × позиция → `{source_id, relation, level}` | Слот `source` (?) или `also` (*). В проекции `cited`, `LEVEL_U`, `support: unknown`, `availability: unknown`, `inferred: null`. Повторные вхождения сохраняются |
 | Измерение | редакция → `measurement.{value?, unit?}` | Пустой объект означает отсутствие полей. Единица и способ получения числа не выводятся |
 | Повторение | `repetitions[*]` → `{target, outcome, source_id}` | Предлагаемое расширение. Цель — другая редакция, исход — `replicated / not_replicated / inconclusive`. Отдельный источник обязателен |
 | Ранг | редакция → `rank` (?) | `null` означает отсутствие назначения. Возможные назначения — `normal / preferred / deprecated`. Статус и ранг независимы |
@@ -251,3 +251,42 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 | [PROV-O](https://www.w3.org/TR/prov-o/#wasRevisionOf) | Редакция и источник → `prov:Entity`, подтверждённая переработка → `prov:wasRevisionOf`, установленная зависимость → `prov:wasDerivedFrom` | Строка `supersedes` требует разрешения. Цитирование не доказывает зависимость и первичность |
 
 Это соответствия понятий. Конвертер создаёт локальный YAML и не выполняет экспорт RDF.
+
+## 11. История доказательств
+
+Каноническая история — `brain/evidence-events.jsonl`. Одна строка на событие.
+Ключ `id` уникален. `claim` связывает события утверждения, `revision` идентифицирует
+редакцию. Начальный импорт использует SHA источника. Ссылка `link` ведёт на
+закреплённую запись с исходными локаторами. `source` содержит файл и строку,
+`by` — роль, зафиксировавшую событие. `date` — дата события, `recorded` — когда
+о нём узнала память. Для исходного среза documented датирован по as_of,
+reviewed по checked. Это не даты публикации. Новые строки только в конце,
+по неубыванию recorded. Для новой редакции добавить revised с target на старую.
+
+| События | Вычисление |
+|---|---|
+| claimed, documented | Заявление E0 и документ E1. Переименование proven → documented в конвертере допускается как синоним с сохранением исходного написания. Событие из статуса не создаётся |
+| data_published, preregistered | Для E2 обязательны поддержка и проверяемый анализ. Для E3 нужны подтверждение регистрации до данных, публикация данных и совпавший пересчёт. Проект OSF недостаточен |
+| reproduced_by_memory, reproduction_failed | E2r и E2f характеризуют пересчёт. Расхождение сохраняется независимо от рецензирования |
+| peer_reviewed, independent_replication, replication_failed | Рецензия отмечается отдельно. Только независимый повтор без нерешённого отрицательного результата даёт E4 |
+| reviewed, disputed, refuted | Связь с источником получает support (supports, partial, not_supported), availability (available, unavailable, pointer_off), inferred отдельно. Неполная или смешанная опора не даёт preferred. Спор и опровержение явные |
+| corrected, retracted, withdrawn, superseded | Первые два адресуют событие target, его опора исключается. Отзыв тезиса и замена редакции не стирают прошлое |
+
+Каждая ось допускает unknown и not_applicable. Для рода `kinds` — список из
+fact, measurement, plan, hypothesis, opinion, marketing, prediction, definition.
+Несколько значений дают mixed. Период valid_from…until и historical определяют
+current, future, expired, historical. Замена даёт superseded. Свежесть определяется
+по review_due на дату среза (fresh, due, overdue, never_checked). Без срока
+после проверки — unknown, у исторической записи — not_applicable.
+
+Допуск определяется до ранга. Нужны открытая карточка и разрешение ok или caveat
+как в истории, так и в текущей записи. no, embargo, legal_review и неопределённость
+блокируют выдачу. Для preferred нужны явный выбор редактора на проверенной связи,
+supports, доступный источник, current, fresh и отсутствие нерешённых возражений.
+Устаревшие, отозванные и опровергнутые значения получают deprecated, остальные normal.
+Состояние не записывается в журнал.
+
+Для проверки сравнить с предыдущим журналом через `python3 tools/evolution.py --base OLD.jsonl`.
+Добавить пару (длина файла в байтах, SHA-256) к CHECKPOINTS, сохранив предыдущие пары.
+Генератор проверяет каждую принятую часть. Для реконструкции использовать
+`python3 tools/evolution.py --at YYYY-MM-DD`. CLI без текущего допуска не назначает ранг.

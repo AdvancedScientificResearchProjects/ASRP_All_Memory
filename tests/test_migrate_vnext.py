@@ -180,5 +180,16 @@ class Migration(unittest.TestCase):
             self.assertNotIn(b"marker", result.stderr)
 
 
+    def test_bad_maps(self):
+        for payload in (b'!!map []', b'!!map ""'):
+            with self.assertRaises(m.Invalid):
+                m.load(b"extra: " + payload)
+
+    def test_next_line_and_alias(self):
+        self.fact["claim"] = "A\x85B"
+        self.fact["status"] = "documented"
+        self.cycle()
+
+
 if __name__ == "__main__":
     unittest.main()
