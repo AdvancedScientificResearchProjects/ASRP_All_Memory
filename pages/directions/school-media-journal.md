@@ -16,6 +16,8 @@ visibility: public
 
 > Neuron `school-media-journal` · kind `direction` · 1 public facts (0 documented, 0 stated, 1 open, 0 refuted) in [`brain/facts/school-media-journal.yaml`](../../brain/facts/school-media-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#school-media-and-journal-direction--school-media-journal)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Open question (do not cite externally)](../../docs/facts/school-media-journal.md#school-media-journal.flows-evidence) 2026-11-20
 
 <!-- /build_public:nav -->

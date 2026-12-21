@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp-media` · kind `project` · 44 public facts (8 documented, 35 stated, 1 open, 0 refuted) in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpmedia--asrp-media) · [chronology](../chronology.md) (3 dated events)
+
 <!-- /build_public:nav -->
 
 # ASRP.media

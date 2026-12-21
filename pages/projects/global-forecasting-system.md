@@ -16,6 +16,8 @@ visibility: public
 
 > Neuron `global-forecasting-system` · kind `study` · 1 public facts (0 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/global-forecasting-system.yaml`](../../brain/facts/global-forecasting-system.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#gfs-study--global-forecasting-system)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Stated claim (do not cite externally)](../../docs/facts/global-forecasting-system.md#global-forecasting-system.k-only-test-null) 2026-12-07
 
 <!-- /build_public:nav -->
