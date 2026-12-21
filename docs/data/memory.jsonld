@@ -360,26 +360,11 @@
   },
   {
    "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-exp-001",
-   "identifier": "asrpart-exp-001",
-   "name": "ASRPART-EXP-001",
-   "additionalType": "event",
-   "alternateName": "Эксперимент ASRPART-EXP-001"
-  },
-  {
-   "@type": "Thing",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-interview-2024-12",
    "identifier": "asrpart-interview-2024-12",
    "name": "ASRPART interview, 2024-12-18 (earliest located \"mental object\")",
    "additionalType": "work",
    "alternateName": "Интервью ASRPART, 2024-12-18"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrppromos-bot",
-   "identifier": "asrppromos-bot",
-   "name": "ASRPROMOS bot",
-   "additionalType": "channel"
   },
   {
    "@type": "Thing",
@@ -940,27 +925,6 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-asrp-llc",
    "identifier": "linkedin-asrp-llc",
    "name": "LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-asrp-second-company",
-   "identifier": "linkedin-asrp-second-company",
-   "name": "LinkedIn — ASRP (second company)",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-group-asrp-art",
-   "identifier": "linkedin-group-asrp-art",
-   "name": "LinkedIn group — ASRP.art",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-group-asrp-science",
-   "identifier": "linkedin-group-asrp-science",
-   "name": "LinkedIn group — ASRP.science",
    "additionalType": "channel"
   },
   {
