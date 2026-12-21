@@ -42,7 +42,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 5 | active |
+| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 6 | active |
 
 ## concept (8)
 
