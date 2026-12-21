@@ -230,13 +230,13 @@ No fact documents independent replication.
 
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
-- The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+- Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
-- osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+- Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -346,19 +346,19 @@ No fact documents independent replication.
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Original claim refuted. Correction — The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
 
-- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
 
-- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -469,7 +469,7 @@ No fact documents independent replication.
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+- Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
@@ -699,11 +699,11 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>UAP study literature base and references graph layer (references/, 20 Nov 2026)</b> (7)</summary>
 
-- No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
-- IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
+- Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds. (caveat) <sub>[uap-literature-base.half-life-range-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory. (caveat) <sub>[uap-literature-base.iupac-credit-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
 - Every known isotope of element 115 decays in under about one second; no stable isotope has been observed. (caveat) <sub>[uap-literature-base.moscovium-half-lives](../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
 - NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35). (caveat) <sub>[uap-literature-base.nasa-2023-no-et-source](../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source)</sub>
-- The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement. (caveat) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 - US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane. (caveat) <sub>[uap-literature-base.odni-report-counts](../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
 - The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed. (caveat) <sub>[uap-literature-base.ubatuba-precedent](../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)</sub>
 
