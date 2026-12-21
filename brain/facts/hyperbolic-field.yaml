@@ -6,7 +6,7 @@ facts:
     the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter
     is proprietary so external replication is not possible.
   status: proven
-  source: sources/research-hub/journal/documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  source: closed ASRP materials
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: ok
@@ -27,42 +27,6 @@ facts:
   external: caveat
   say_en: The yeast study takes its channel hypotheses from the plasma study as hypotheses, not as evidence.
   say_ru: Исследование дрожжей берёт гипотезы о каналах из исследования плазмы как гипотезы, не как доказательства.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-- id: hyperbolic-field.plants-vs-agricultural
-  claim: The platform family table lists a planned 'Hyperbolic Field Plants Study' (germination and growth kinetics, no repository)
-    while the active agricultural repo covers seed germination and plant growth; whether Plants is a second trial or a renamed
-    first one is not stated in any file.
-  status: open
-  source: sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:28
-  also:
-  - sources/research-hub/studies/hyperbolic-agricultural/README.md:9
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: caveat
-  say_en: A separate plants study is planned; the running agricultural study already covers germination and growth.
-  say_ru: Отдельное исследование растений запланировано; идущее агро-исследование уже охватывает прорастание и рост.
-  supersedes: null
-  origin: fill:G2
-  verified_by: provenance-auditor
-  note: 'Owner asked 2026-11-20: does not know either. Stays open; ask the study authors.'
-- id: hyperbolic-field.osf-jgt3h-attribution
-  claim: osf.io/Jgt3h is labelled 'preregistration of the yeast study' in ecosystem-map README.ru.md, while the yeast repo
-    itself gives osf.io/vxkum and v1 memory assigned Jgt3h to the plants and fish-caviar studies; the 2026-04-22 announcement
-    says registration is 'TO VERIFY'. The ROADMAP notes the page answered HTTP 200, which proves existence only, not what
-    is registered.
-  status: open
-  source: sources/ecosystem-map/README.ru.md:346
-  also:
-  - sources/ecosystem-map/docs/ROADMAP.ru.md:64
-  - sources/research-hub/studies/hyperbolic-platform/guide/FAMILY.md:32
-  - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:20
-  as_of: 2026-11-19
-  checked: '2026-11-20'
-  external: 'no'
-  say_en: Which OSF registration belongs to which study is being verified.
-  say_ru: Какая регистрация OSF относится к какому исследованию - сверяется.
   supersedes: null
   origin: fill:G2
   verified_by: provenance-auditor
@@ -96,5 +60,5 @@ facts:
   external: 'no'
   say_en: Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
   say_ru: Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
-  supersedes: hyperbolic-field.osf-jgt3h-attribution@2026-11-19
+  supersedes: null
   origin: agent:2026-11-20

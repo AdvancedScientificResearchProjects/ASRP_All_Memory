@@ -64,7 +64,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `hyperbolic-field` | Гиперболическое поле (направление исследований) | 6 | active |
+| `hyperbolic-field` | Гиперболическое поле (направление исследований) | 4 | active |
 | `uap` | Направление UAP (неопознанные аномальные явления) | 0 | active |
 | `consciousness-dreams` | [Направление «сознание и сновидения»](../../pages/directions/consciousness-dreams.md) | 0 | active |
 | `school-media-journal` | Направление: школа, медиа, журнал | 1 | active |
@@ -85,7 +85,7 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | unknown |
-| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 3 | unknown |
+| `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | unknown |
 | `gitex-ai-central-asia-2026` | GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы) | 0 | unknown |
 | `nswc-ihd-outreach` | NSWC IHD — LinkedIn engagement | 0 | unknown |
 | `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 1 | unknown |
@@ -106,7 +106,7 @@
 | `research-to-journal` | [Поток: исследования — статьи журнала](../../pages/flows/research-to-journal.md) | 0 | active |
 | `media-to-journal` | [Поток: медиа — журнал](../../pages/flows/media-to-journal.md) | 0 | unknown |
 | `media-to-school-to-journal` | [Поток: один аккаунт для медиа, школы и журнала (заявление)](../../pages/flows/media-to-school-to-journal.md) | 1 | unknown |
-| `public-claims` | Поток: публичные заявления ASRP (реестр) | 52 | active |
+| `public-claims` | Поток: публичные заявления ASRP (реестр) | 50 | active |
 | `school-to-research-participants` | Поток: школа — участники исследований и данные | 3 | unknown |
 
 ## idea (14)
@@ -156,7 +156,7 @@
 | `dohoo` | DOHOO — multi-platform publisher class | 0 | unknown |
 | `pinterest-hourly-automation` | Pinterest hourly-automation — SEO discovery class | 0 | unknown |
 | `vidrush` | Vidrush — AI production class | 1 | unknown |
-| `study-toolchain` | Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр… | 4 | active |
+| `study-toolchain` | Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр… | 2 | active |
 
 ## organization (12)
 
@@ -205,9 +205,9 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 8 | unknown |
-| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | unknown |
-| `asrp-art` | ASRP.art — нейрофизиологическая оценка искусства | 2 | unknown |
-| `asrp-drift` | ASRP.drift (PlayOne) — нейроинтеграция | 1 | unknown |
+| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 2 | unknown |
+| `asrp-art` | ASRP.art — нейрофизиологическая оценка искусства | 1 | unknown |
+| `asrp-drift` | ASRP.drift (PlayOne) — нейроинтеграция | 0 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 0 | unknown |
 | `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
 | `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 44 | unknown |
@@ -217,20 +217,20 @@
 | `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 10 | unknown |
 | `body-food-system` | Body Food System — персональное питание по генетике | 2 | unknown |
 | `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 1 | unknown |
-| `gfs` | GFS — Глобальная система прогнозирования | 9 | unknown |
-| `gms` | Global Mental System (GMS) — мета-кластер | 3 | unknown |
+| `gfs` | GFS — Глобальная система прогнозирования | 7 | unknown |
+| `gms` | Global Mental System (GMS) — мета-кластер | 2 | unknown |
 | `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study — икра рыбы (OSF) | 2 | unknown |
 | `hyperbolic-plants` | Hyperbolic Field Plants Study — растения (OSF) | 2 | unknown |
 | `hyperbolic-agricultural` | Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) | 33 | unknown |
 | `hyperbolic-blood-plasma` | Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле) | 39 | unknown |
-| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла | 3 | planned |
+| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла | 2 | planned |
 | `hyperbolic-saccharomyces` | Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи | 45 | unknown |
 | `inspira-x` | Inspira-X — двухканальный пневмограф + ЭКГ | 3 | unknown |
-| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 2 | unknown |
+| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 1 | unknown |
 | `qtdsa` | QTDSA — массив датчиков отклонения времени | 24 | unknown |
 | `uap-reverse-engineering` | UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом | 31 | unknown |
-| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 10 | active |
-| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 17 | active |
+| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
+| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 16 | active |
 
 ## study (2)
 
@@ -305,13 +305,13 @@
 | `security-ssh-debugging` | Безопасность, SSH и отладка | 1 | active |
 | `asrp-media-you-have-match-interview-2024` | Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06) | 7 | active |
 | `pub-banchenko-business-model` | Бизнес-модель Банченко (NFT-финансирование) | 3 | unknown |
-| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 2 | active |
+| `body-building` | Бодибилдинг: биомеханика, техника и тренировочный процесс | 1 | active |
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
 | `pub-grivtsova-stress` | Гривцова — диагностика и управление стрессом | 7 | unknown |
 | `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
 | `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 0 | active |
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
-| `breathing-practices` | Дыхательные практики | 2 | active |
+| `breathing-practices` | Дыхательные практики | 1 | active |
 | `ai-agents` | ИИ-агенты — от теории к живым системам | 1 | active |
 | `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | active |
 | `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | active |
@@ -333,9 +333,9 @@
 | `press-2021-08-10-aif-neurorevolution` | Куцина М., «Кто возглавит нейрореволюцию? Денис Банченко о космосе и психокинетике», АиФ-Самара, 2021-08-10 | 5 | active |
 | `uap-literature-base` | Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026) | 12 | active |
 | `pub-dream-synchronisation` | Метод мнемонической синхронизации сновидений Банченко | 14 | unknown |
-| `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 19 | unknown |
-| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 1 | active |
-| `microelectronics` | Основы микроэлектроники и цифровой логики | 2 | active |
+| `pub-lucid-dreaming-induction` | Методы инициации осознанных сновидений (алгоритм Банченко) | 18 | unknown |
+| `extrasensory` | Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга | 0 | active |
+| `microelectronics` | Основы микроэлектроники и цифровой логики | 1 | active |
 | `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 0 | unknown |
 | `astanahub-asrp-blog-posts` | Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования») | 1 | unknown |
 | `creative-awakening-article-2024` | Пробуждение искусства: творчество через осознанные сны и новые технологии (Русская галерея XXI век, 6/2024) | 0 | active |
@@ -346,6 +346,6 @@
 | `robotics` | Робототехника | 1 | active |
 | `asrp-media-dubna-interview-2025` | Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09) | 6 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи) | 10 | active |
-| `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 5 | unknown |
-| `finsler-geometry` | Финслерова геометрия | 2 | active |
+| `pub-bci-neural-review` | Технический обзор BCI и нейроинтерфейсов (отчёт ASRP) | 4 | unknown |
+| `finsler-geometry` | Финслерова геометрия | 1 | active |
 | `pub-chrono-regulatory` | Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях | 16 | unknown |

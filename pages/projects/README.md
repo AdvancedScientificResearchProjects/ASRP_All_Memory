@@ -24,12 +24,12 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Neuron | Facts | By status |
 |---|--:|---|
-| Arcanum12th BOT<br>`unknown` | 3 | ■ 1 · □ 1 · ┄ 0 · ✕ 1 |
+| Arcanum12th BOT<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Arcanum12th.education<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
-| ASRP project portfolio<br>`active` | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
-| ASRP research hub<br>`active` | 17 | ■ 1 · □ 16 · ┄ 0 · ✕ 0 |
-| ASRP.art<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.drift (PlayOne)<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| ASRP project portfolio<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
+| ASRP research hub<br>`active` | 16 | ■ 0 · □ 16 · ┄ 0 · ✕ 0 |
+| ASRP.art<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.drift (PlayOne)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | [ASRP.media](asrp-media.md)<br>`unknown` | 44 | ■ 8 · □ 35 · ┄ 1 · ✕ 0 |
@@ -39,16 +39,16 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | [Banchenko Dream Research Study](banchenko-dream-research.md)<br>`unknown` | 10 | ■ 7 · □ 3 · ┄ 0 · ✕ 0 |
 | Body Food System<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| GFS — Global Forecasting System (project)<br>`unknown` | 9 | ■ 6 · □ 2 · ┄ 0 · ✕ 1 |
-| Global Mental System<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
+| GFS — Global Forecasting System (project)<br>`unknown` | 7 | ■ 4 · □ 2 · ┄ 0 · ✕ 1 |
+| Global Mental System<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Agricultural Study<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
 | Hyperbolic Field BloodPlasma Study<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
-| Hyperbolic Field DAAT Crystal Study<br>`planned` | 3 | ■ 1 · □ 1 · ┄ 1 · ✕ 0 |
+| Hyperbolic Field DAAT Crystal Study<br>`planned` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Fish Caviar Study<br>`unknown` | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Plants Study<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field SaccharomycesCerevisiae Study<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
 | Inspira-X<br>`unknown` | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
-| Kapusta.money<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
+| Kapusta.money<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | QTDSA — Quantum-Grade Time Deviation Sensor Array<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
 | UAP Reverse Engineering Study<br>`unknown` | 31 | ■ 13 · □ 13 · ┄ 5 · ✕ 0 |
 

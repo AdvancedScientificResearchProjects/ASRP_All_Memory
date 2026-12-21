@@ -103,7 +103,7 @@ facts:
   claim: The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial board, author instructions, issue
     archive or contacts page.
   status: proven
-  source: sources/website-content/science/README.md:17-27
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: caveat

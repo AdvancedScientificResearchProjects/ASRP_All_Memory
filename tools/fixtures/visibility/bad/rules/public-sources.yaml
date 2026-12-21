@@ -1,0 +1,5 @@
+checked: '2026-12-21'
+public:
+- path: sources/open-hub
+  nested: [studies/*]
+- path: sources/open-hub/studies/open-study

@@ -2376,25 +2376,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-bot.kapusta-balance-predates-bot-code",
-   "identifier": "arcanum12th-bot.kapusta-balance-predates-bot-code",
-   "text": "The Kapusta points balance (migration 2021-06-23) is two years older than the first dated commit of the original bot repository (2023-07-18) and of the 2023 media statement that the bot was released; whether a dream-journal bot ran in 2021 is not documented (the study repo ties the balance to a dream-journal bot stack).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-bot"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: refuted",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-bot.media-chain",
    "identifier": "arcanum12th-bot.media-chain",
    "text": "Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article, which ends with a step \"Go to the Arcanum12th bot\".",
@@ -4086,25 +4067,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-art.kaplan-2024-not-a-paper",
-   "identifier": "asrp-art.kaplan-2024-not-a-paper",
-   "text": "Kaplan 2024 in the axionetic-art reference DB is not a scientific paper but the YouTube podcast 'Flow' (2024), 'Kaplan, A. — What game are we playing?'; it has no DOI and none should be assigned (earlier 'not found' note withdrawn; candidate 10.1016/j.neubiorev.2024.105621 about birds' social play is unrelated).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-art"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: ok"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-art.printed-mention-2024",
    "identifier": "asrp-art.printed-mention-2024",
    "text": "First print mention of ASRP.art: article 'Awakening of art: creativity through lucid dreams...' in the magazine 'Russkaya Galereya XXI' no. 6/2024, pp. 67-69 (panor.ru).",
@@ -4119,25 +4081,6 @@
    },
    "keywords": [
     "status: stated",
-    "external use: caveat"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-drift.bci-review-pdf-in-memory",
-   "identifier": "asrp-drift.bci-review-pdf-in-memory",
-   "text": "The BCI technical review is present in the memory sources as a PDF of 184 pages (8,943,327 bytes; page count read from the file on 2026-11-20). Its metadata record: title 'A Technological Review of BCI Systems and Neural Interfaces', technical report no. 1, dated 2025-10, no DOI. The drift study itself has not summarised its content.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2025-10-31",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
     "external use: caveat"
    ]
   },
@@ -8912,25 +8855,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-body-building.catalogue-card-health-hormones",
-   "identifier": "body-building.catalogue-card-health-hormones",
-   "text": "The public catalogue card 'Bodybuilding for Women: A Comprehensive Approach' promises to 'enhance overall health' and focuses on 'hormone balance'; the repo course says it is not a medical, physiotherapy or rehabilitation service and that the science it cites does not support universal result promises; no repo lesson teaches hormone balance.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-building"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-body-food-system.first-appearance",
    "identifier": "body-food-system.first-appearance",
    "text": "Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item \"Nutrition Based on Genetic Code\" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).",
@@ -8972,25 +8896,6 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-breathing-practices.catalogue-card-2026-07-09",
    "identifier": "breathing-practices.catalogue-card-2026-07-09",
    "text": "The public catalogue of arcanum12th.education showed a card \"Breathing Practices\" for this course on 2026-07-09 with 1 lessons and 127 students visible through the public API.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-breathing-practices"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-breathing-practices.catalogue-card-wellbeing",
-   "identifier": "breathing-practices.catalogue-card-wellbeing",
-   "text": "The public catalogue card says the course 'will enable you to learn deep control over breathing, which will help improve physical and emotional well-being'; it showed 1 lesson and 127 students. The repo course describes itself as 'without medical promises'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-breathing-practices"
    },
@@ -9691,25 +9596,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ecp-2026-04-04-session.c28-dataset",
-   "identifier": "ecp-2026-04-04-session.c28-dataset",
-   "text": "Claim: the ECP-2026-04-04 session produced the plasma-study dataset. The plasma repo collected data 2026-01-24..02-07 (101 photos) with no 'ECP' label, so it cannot come from a 2026-04-04 session; the UAP repo describes ECP-2026-04-04 as a completed ECP session (protocol v2.0) on artifact UAP-FRAG-001. One label is used for two different things; not reconciled, owner question.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ecp-2026-04-04-session"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ecp-2026-04-04-session.definition",
    "identifier": "ecp-2026-04-04-session.definition",
    "text": "ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article 10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).",
@@ -9995,25 +9881,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-extrasensory.catalogue-card-predict-events",
-   "identifier": "extrasensory.catalogue-card-predict-events",
-   "text": "The public catalogue card (crawl 2026-07-09) says the course 'will open up amazing possibilities for expanding your consciousness and intuition. You will learn to perceive the subtlest energetic vibrations, read auras, and predict events'; it showed 1 lesson and 5 students. The course's own register forbids 'foresight of the future is proven' (CLAIM-009) and lesson 1.1 says practical ESP is not proven.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-extrasensory"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-facebook-asrp-tech.crosspost",
    "identifier": "facebook-asrp-tech.crosspost",
    "text": "Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.",
@@ -10048,25 +9915,6 @@
    "keywords": [
     "status: documented",
     "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-finsler-geometry.catalogue-card-pavlov-physics",
-   "identifier": "finsler-geometry.catalogue-card-pavlov-physics",
-   "text": "The public catalogue card (RU only) is titled 'Fundamentals of Finsler geometry and its applications in physics' and says the course is 'based on the research of Dmitry Pavlov' with hypercomplex numbers and new symmetries 'beyond classical relativity'. The repo course text mentions neither Pavlov nor hypercomplex numbers; it is a standard mathematics course.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-finsler-geometry"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: caveat"
    ]
   },
   {
@@ -10318,25 +10166,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gfs.papers-no-consent-statement",
-   "identifier": "gfs.papers-no-consent-statement",
-   "text": "A text search of the 2024 forecasting paper (15 pages) and of the 2024 dream-synchronisation paper (18 pages) finds no consent or ethics statement; the 2023 lucid-dreaming induction paper has one (p. 4: all subjects consented to data processing and publication of results).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gfs.publication-chain-cites",
    "identifier": "gfs.publication-chain-cites",
    "text": "The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract calls itself 'a logical continuation of our previous work [1]' and ref 1 is the 2023 Banchenko-Market paper.",
@@ -10352,25 +10181,6 @@
    "keywords": [
     "status: documented",
     "external use: ok"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gfs.windows-origin-twelve-cases",
-   "identifier": "gfs.windows-origin-twelve-cases",
-   "text": "The verification windows trace to the 2024 forecasting paper: p. 9 counts 12 cases (day 1: 3, day 3: 5, day 7: 1, day 21: 3) and p. 8 gives the interval sequence '1, 3, 7, 21, 35 days', called 'very close (but not identical)' to the Fibonacci numbers. The study's source note says the origin of T+35 is unlocated; the p. 8 sentence supplies it, though no case at day 35 is counted on p. 9.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2024-07-04",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: caveat"
    ]
   },
   {
@@ -10428,25 +10238,6 @@
    "keywords": [
     "status: stated",
     "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.redefined-rights-registrar",
-   "identifier": "gms.redefined-rights-registrar",
-   "text": "The design step of 2026-08-12 redefines GMS as a rights registrar: it registers authorship of any object produced in the ecosystem (course, article, artwork, dream) and grants of rights to third parties; registry only, not custodial (R2, R3); a forecast derived from a dream is registered as its own object with a derivation edge to its source (R12).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-08-12",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: caveat"
    ]
   },
   {
@@ -11876,25 +11667,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20",
-   "identifier": "hyperbolic-daat-crystal.osf-m9h6g-live-2026-11-20",
-   "text": "Live check of the public OSF API on 2026-11-20: the identifier m9h6g resolves to an OSF user account (type 'users', created 2026-03-28), not to a registration or project; that account shows 0 public registrations and 2 public projects (jgt3h, yeast; azn5k, UAP study), none about the DAAT crystal. The study repo calls osf.io/m9h6g the registered protocol v1.3 on fourteen lines of four files. An embargoed or private registration cannot be excluded from outside.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal"
-   },
-   "citation": "https://api.osf.io/v2/guids/m9h6g/",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-field-theory.definition",
    "identifier": "hyperbolic-field-theory.definition",
    "text": "Hyperbolic field (H-field): a non-ionising field whose action ASRP's small experiments study (plasma, yeast, plants); the effect is not proven nor independently reproduced; field parameters are not disclosed.",
@@ -11952,25 +11724,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-field.osf-jgt3h-attribution",
-   "identifier": "hyperbolic-field.osf-jgt3h-attribution",
-   "text": "osf.io/Jgt3h is labelled 'preregistration of the yeast study' in ecosystem-map README.ru.md, while the yeast repo itself gives osf.io/vxkum and v1 memory assigned Jgt3h to the plants and fish-caviar studies; the 2026-04-22 announcement says registration is 'TO VERIFY'. The ROADMAP notes the page answered HTTP 200, which proves existence only, not what is registered.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-field.osf-jgt3h-live-2026-11-20",
    "identifier": "hyperbolic-field.osf-jgt3h-live-2026-11-20",
    "text": "Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose record is not publicly readable (authentication required); m9h6g, cited as the DAAT protocol, is the user account that owns jgt3h. So jgt3h belongs to the yeast study, not to plants or fish caviar, and none of the three identifiers shows a publicly readable registration.",
@@ -11986,25 +11739,6 @@
    "keywords": [
     "status: open",
     "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-field.plants-vs-agricultural",
-   "identifier": "hyperbolic-field.plants-vs-agricultural",
-   "text": "The platform family table lists a planned 'Hyperbolic Field Plants Study' (germination and growth kinetics, no repository) while the active agricultural repo covers seed germination and plant growth; whether Plants is a second trial or a renamed first one is not stated in any file.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: caveat"
    ]
   },
   {
@@ -13206,25 +12940,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kapusta-money.first-appearance",
-   "identifier": "kapusta-money.first-appearance",
-   "text": "The earliest trace of \"Kapusta\" is a Postgres integer points balance in the asrp.tech API (migration file named 2021-06-23) used by a dream-journal bot stack; the currency \"Kapusta\" is first described in a publication on 2024-07-04 (forecasting paper p5); the study repo suspects the name was later put on the older points system.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kapusta-money"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2021-06-23",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: refuted",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-kapustin-dream-match-search.definition",
    "identifier": "kapustin-dream-match-search.definition",
    "text": "Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).",
@@ -14023,25 +13738,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-microelectronics.catalogue-card-biomedical-scope",
-   "identifier": "microelectronics.catalogue-card-biomedical-scope",
-   "text": "The public catalogue card describes the course as embedded systems and microelectronics 'in the context of biomedical device development' with biosensors and biosignal transmission; the repo course is a low-voltage breadboard course on components, digital logic, timers, interfaces and debugging, with no biomedical module. Lesson 1.1 states the integration trend as roughly doubling of components per chip every ~1-2 years (Moore's observation).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-microelectronics"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: caveat"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-mnemonic-dream-synchronization.definition",
    "identifier": "mnemonic-dream-synchronization.definition",
    "text": "Banchenko Dream Synchronization Mnemonics: mnemonic method for synchronising dreams (publication #6, OSF mgpxn).",
@@ -14289,25 +13985,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-portfolio.exchange-private-repos-only",
-   "identifier": "portfolio.exchange-private-repos-only",
-   "text": "For ASRP.exchange no study or document shows a working exchange; the reconciliation study, which surveyed the organisation's repositories, found no code implementing the Mental-Object/QRL/Kapusta-token design.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-portfolio"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: stated",
-    "external use: caveat"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-portfolio.fashion-listing-only",
    "identifier": "portfolio.fashion-listing-only",
    "text": "ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grown ... under hyperbolic + quantum field exposure' under Active Development; no experiment, prototype or product document for it is in the sources, and its base is the hyperbolic platform family.",
@@ -14323,25 +14000,6 @@
    "keywords": [
     "status: stated",
     "external use: caveat"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-portfolio.honest-status-summary",
-   "identifier": "portfolio.honest-status-summary",
-   "text": "Memory's reading of the 18 listed projects: none has independent validation; five are research studies with preliminary self-published or protocol-only results; six are specifications or concepts with no working code (GMS, ASRP.drift, ASRP.art, ASRP.exchange, ASRP.dance, ASRP.fashion); the other seven (GFS, ASRP.media, Arcanum12th, Kapusta.money, ASRP.science, Body Food System, Inspira-X) are channels, courses, a journal, a copyright record or code bases with limited function.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-portfolio"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: stated",
-    "external use: no"
    ]
   },
   {
@@ -15980,25 +15638,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-bci-neural-review.duplicate-copy-art-study",
-   "identifier": "pub-bci-neural-review.duplicate-copy-art-study",
-   "text": "The same PDF (byte-identical extracted text, 184 pages) is also stored in the axionetic-art study's docs folder under a 2026-dated file name, while the report metadata dates it October 2025.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-bci-neural-review"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-bci-neural-review.no-doi",
    "identifier": "pub-bci-neural-review.no-doi",
    "text": "The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGate id 396126506.",
@@ -17557,25 +17196,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-lucid-dreaming-induction.rg-370913525-disputed",
-   "identifier": "pub-lucid-dreaming-induction.rg-370913525-disputed",
-   "text": "ResearchGate id 370913525 is DISPUTED: flagged fabricated on 2026-07-11 (0 occurrences in sources/ then), but present in sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml while the study repo says 'removed: fabricated — 0 occurrences'; live RG check impossible (403); owner decision. Registry key is the DOI.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-lucid-dreaming-induction.routine-components",
    "identifier": "pub-lucid-dreaming-induction.routine-components",
    "text": "The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio.",
@@ -18203,25 +17823,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-public-claims.gfs-inputs-defcon-2025",
-   "identifier": "public-claims.gfs-inputs-defcon-2025",
-   "text": "Public claim (Habr report, 2025-09-17): GFS matches dream content with news flows, stock quotes, abnormal animal behaviour and the DEFCON level.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
-   },
-   "citation": "https://habr.com/ru/articles/947040/",
-   "dateCreated": "2025-09-17",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-public-claims.gfs-presented-hackathon-2025",
    "identifier": "public-claims.gfs-presented-hackathon-2025",
    "text": "Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon in Berlin on 11 September 2025.",
@@ -18388,25 +17989,6 @@
    },
    "keywords": [
     "status: open",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-public-claims.investor-return-1-5-2x",
-   "identifier": "public-claims.investor-return-1-5-2x",
-   "text": "Public claim (asrp.tech investors page, crawl 2026-07-09): \"Investor Benefits: 1.5–2x return plus priority access to all products\".",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: stated",
     "external use: no"
    ]
   },
@@ -20673,25 +20255,6 @@
   },
   {
    "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.induction-paper-stored-twice",
-   "identifier": "research-hub.induction-paper-stored-twice",
-   "text": "The hub stores the text of one ASRP paper (the 2023 lucid-dreaming induction paper) twice, as knowledge/files/banchenko-lucid-dreaming-induction/paper.txt and studies/banchenko-dream-research/knowledge/files/asrp2023induction/paper.txt: 758 lines each, identical except one header line where one copy has the contact address removed. The three findings that support hub claim c-red-light-restores-pineal-melatonin all quote this one paper (two from the first copy, one from the second), while the claim's note speaks of 'two papers read by two corners'.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-12-12",
-   "dateModified": "2026-12-12",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: no"
-   ]
-  },
-  {
-   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.k-context",
    "identifier": "research-hub.k-context",
    "text": "Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation, the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme's own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.",
@@ -21847,44 +21410,6 @@
    "keywords": [
     "status: documented",
     "external use: ok"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-study-toolchain.svgkit-identical",
-   "identifier": "study-toolchain.svgkit-identical",
-   "text": "tools/svgkit.py is byte-identical (md5 ea283f8b...) in five study repos (agricultural, blood-plasma, emitter-programs, platform, saccharomyces); verify_no_loss.py exists in all five and differs per study (five md5s). A fix in one repo does not reach the others.",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-toolchain"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: ok"
-   ]
-  },
-  {
-   "@type": "Claim",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-study-toolchain.svgkit-spread",
-   "identifier": "study-toolchain.svgkit-spread",
-   "text": "tools/svgkit.py has the same md5 (ea283f8b) in 12 repos, not 5: the four hyperbolic studies already listed, emitter-programs, platform, and also the journal repo and the studies of dream research, drift, GFS, Inspira-X and UAP; GMS and ASRP.art carry separate variants (three other md5s).",
-   "about": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-toolchain"
-   },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-20",
-   "isPartOf": {
-    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
-   },
-   "keywords": [
-    "status: documented",
-    "external use: caveat"
    ]
   },
   {

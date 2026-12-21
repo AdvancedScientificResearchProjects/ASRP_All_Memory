@@ -159,8 +159,11 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 - A public page or fact points to a non-public fact only as `[f:private]` (no id, text or number; ADR-0008 A14 form).
 - Defaults for new writes (ADR-0009 D6): public source + non-sensitive topic + no text leak + not a `person` → `public`;
   otherwise `internal`; money, contracts, company identifiers, grants, private persons → `closed`, written in `private/` only.
+- A public record never names a closed source (ADR-0009 D9): a path or link outside `rules/public-sources.yaml` /
+  `rules/public-repos.yaml` is written `closed ASRP materials`; the exact one is in `private/brain/closed-sources.yaml`
+  (`tools/mask_closed_sources.py`). If the claim itself reveals closed material, the fact moves to `private/`.
 - A public amount needs `amount_public: true` on its fact; on a page, the line carries `<!-- vis:ok <fact-id> -->`.
 - Check: `python3 tools/check_visibility.py` (V1 field = public in the public tree · V2 page refs public · V3 link and
   usage ends public · V4 leak patterns: identifiers, IBAN, cards, phones, e-mails except `info@asrp.tech`, contract
-  numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY`) · `--selftest`. Blocking once
+  numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY` · V7 no closed source path or link in a public fact, neuron or link) · `--selftest`. Blocking once
   `rules/visibility.yaml: enforce: true`.

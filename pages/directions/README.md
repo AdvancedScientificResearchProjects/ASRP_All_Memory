@@ -21,17 +21,17 @@ generated: tools/build_public.py
 | Direction | Tagged neurons | Facts |
 |---|--:|--:|
 | [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 86 |
-| Hyperbolic field | 8 | 24 |
-| School, media and journal direction | 14 | 194 |
+| Hyperbolic field | 8 | 21 |
+| School, media and journal direction | 14 | 192 |
 | UAP direction | 1 | 12 |
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1111 facts by direction: 405 documented, 599 stated, 80 open, 27 refuted; 2026-12-20"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1086 facts by direction: 391 documented, 596 stated, 74 open, 25 refuted; 2026-12-20"></picture>
 
 <details><summary>Figure description</summary>
 
-1111 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 405 documented · 599 stated · 80 open · 27 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 70 stated · 0 open · 0 refuted; Hyperbolic field: 13 documented · 9 stated · 1 open · 1 refuted; School, media and journal direction: 14 documented · 137 stated · 35 open · 8 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 1 documented · 38 stated · 0 open · 1 refuted; tag: commerce: 4 documented · 4 stated · 0 open · 1 refuted; tag: consciousness: 5 documented · 6 stated · 0 open · 0 refuted; tag: education: 76 documented · 31 stated · 0 open · 2 refuted; tag: media: 15 documented · 47 stated · 1 open · 0 refuted; tag: rnd: 103 documented · 114 stated · 27 open · 7 refuted; tag: science: 20 documented · 17 stated · 3 open · 0 refuted; no direction tag: 131 documented · 126 stated · 11 open · 4 refuted.
+1086 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 391 documented · 596 stated · 74 open · 25 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 70 stated · 0 open · 0 refuted; Hyperbolic field: 11 documented · 9 stated · 0 open · 1 refuted; School, media and journal direction: 14 documented · 136 stated · 34 open · 8 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 1 documented · 38 stated · 0 open · 1 refuted; tag: commerce: 4 documented · 4 stated · 0 open · 0 refuted; tag: consciousness: 2 documented · 6 stated · 0 open · 0 refuted; tag: education: 71 documented · 31 stated · 0 open · 1 refuted; tag: media: 15 documented · 47 stated · 1 open · 0 refuted; tag: rnd: 101 documented · 114 stated · 26 open · 7 refuted; tag: science: 20 documented · 17 stated · 3 open · 0 refuted; no direction tag: 129 documented · 124 stated · 8 open · 4 refuted.
 
 </details>
 
@@ -40,17 +40,17 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Tag | Neurons | By status |
 |---|--:|---|
 | Consciousness and dreams direction | 19 | ■ 16 · □ 70 · ┄ 0 · ✕ 0 |
-| Hyperbolic field | 8 | ■ 13 · □ 9 · ┄ 1 · ✕ 1 |
-| School, media and journal direction | 14 | ■ 14 · □ 137 · ┄ 35 · ✕ 8 |
+| Hyperbolic field | 8 | ■ 11 · □ 9 · ┄ 0 · ✕ 1 |
+| School, media and journal direction | 14 | ■ 14 · □ 136 · ┄ 34 · ✕ 8 |
 | UAP direction | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
 | tag: business-ip | 2 | ■ 1 · □ 38 · ┄ 0 · ✕ 1 |
-| tag: commerce | 10 | ■ 4 · □ 4 · ┄ 0 · ✕ 1 |
-| tag: consciousness | 10 | ■ 5 · □ 6 · ┄ 0 · ✕ 0 |
-| tag: education | 31 | ■ 76 · □ 31 · ┄ 0 · ✕ 2 |
+| tag: commerce | 10 | ■ 4 · □ 4 · ┄ 0 · ✕ 0 |
+| tag: consciousness | 10 | ■ 2 · □ 6 · ┄ 0 · ✕ 0 |
+| tag: education | 31 | ■ 71 · □ 31 · ┄ 0 · ✕ 1 |
 | tag: media | 28 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
-| tag: rnd | 33 | ■ 103 · □ 114 · ┄ 27 · ✕ 7 |
+| tag: rnd | 33 | ■ 101 · □ 114 · ┄ 26 · ✕ 7 |
 | tag: science | 16 | ■ 20 · □ 17 · ┄ 3 · ✕ 0 |
-| no direction tag | 80 | ■ 131 · □ 126 · ┄ 11 · ✕ 4 |
+| no direction tag | 80 | ■ 129 · □ 124 · ┄ 8 · ✕ 4 |
 
 ## Flows between directions
 
@@ -58,7 +58,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 | Flow | Facts |
 |---|--:|
-| Flow: ASRP's public claims to outside audiences | 52 |
+| Flow: ASRP's public claims to outside audiences | 50 |
 | [Flow: media to journal](../flows/media-to-journal.md) | 0 |
 | [Flow: one account across media, school and journal](../flows/media-to-school-to-journal.md) | 1 |
 | Flow: school to research participants and data | 3 |

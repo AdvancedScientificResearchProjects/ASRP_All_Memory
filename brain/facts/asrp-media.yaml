@@ -184,7 +184,7 @@ facts:
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
   also:
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - closed ASRP materials
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   as_of: '2023-03-10'
   checked: '2026-11-20'
@@ -200,7 +200,7 @@ facts:
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   also:
-  - sources/research-hub/studies/axionetic-art/docs/2023-Moscow-Economic-Journal_No8_Banchenko-Market_Funding-Fundamental-Science-Blockchain-Lucid-Dreams-EN_RU.pdf:p23
+  - closed ASRP materials
   as_of: '2024-07-04'
   checked: '2026-11-20'
   external: caveat
@@ -212,9 +212,9 @@ facts:
   claim: The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ articles / 13 languages' claim; it
     appears only in the school landing's cross-promo block.
   status: proven
-  source: sources/website-content/media/pages/landing/content.en.md:52
+  source: closed ASRP materials
   also:
-  - sources/website-content/media/README.md:40
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: caveat
@@ -229,8 +229,7 @@ facts:
   status: proven
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   also:
-  - sources/website-content/media/README.md:30-32
-  - sources/website-content/media/migration-skipped.md:12-20
+  - closed ASRP materials
   as_of: '2026-12-13'
   checked: '2026-12-13'
   external: ok
@@ -286,7 +285,7 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:180
   also:
-  - sources/website-content/tech/pages/about/content.en.md:28-30
+  - closed ASRP materials
   as_of: '2026-11-17'
   checked: '2026-11-20'
   external: caveat
@@ -499,7 +498,7 @@ facts:
     Research" / "Medical Scientific Articles on Brain Research"; the 29 migrated articles contain no medical research articles:
     they are interviews and explainers on dreams, UAP, physics and art.'
   status: proven
-  source: sources/website-content/media/pages/landing/content.en.md:9-18
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -515,7 +514,7 @@ facts:
     parallel worlds, higher and extraterrestrial civilizations, time travel", and says "We closely collaborate with leading
     scientists and research groups".
   status: proven
-  source: sources/website-content/media/pages/about/content.en.md:20-35
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -530,7 +529,7 @@ facts:
   claim: 'The asrp.media landing has a "Support the Media" block: support "to ensure regular interviews with leading scientists"
     in return for an internal currency that "can be spent on subscriptions and other projects".'
   status: proven
-  source: sources/website-content/media/pages/landing/content.en.md:38-42
+  source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21

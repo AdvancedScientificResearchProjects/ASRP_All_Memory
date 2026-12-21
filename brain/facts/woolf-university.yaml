@@ -5,7 +5,7 @@ facts:
   claim: Woolf University (education / accreditation) is listed as a partner on the collaborations page; the repo 'woolf'
     is a dump of vendored external projects (code) and is NOT part of memory; the partnership is recorded here.
   status: stated
-  source: sources/website-content/tech/pages/collaborations/content.en.md:30
+  source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat

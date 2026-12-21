@@ -16,7 +16,7 @@ facts:
   origin: v1:materials/claims-ledger.md:46
   also:
   - sources/ecosystem-map/docs/FUNDING.md:74
-  - sources/website-content/tech/pages/patrons/content.en.md:15
+  - closed ASRP materials
   note: 'self-description: owner 2026-11-20 - the figure is published on the company site (asrp.tech patrons page), may be
     said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). FUNDING.md:74 only re-adds
     the listed patron amounts ($164.1k, 22 names) from the public page table; no bank statement or third-party payment confirmation.'
