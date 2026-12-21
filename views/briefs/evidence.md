@@ -36,7 +36,7 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | consciousness | 5 | 2 | 0 | 0 | 0 | 0 |
 | consciousness-dreams | 43 | 16 | 0 | 0 | 0 | 0 |
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
-| hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
+| hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
@@ -218,19 +218,25 @@ No fact documents independent replication.
 8 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (7)
+### claimed (stated) (6)
 
-7 facts; see the neuron pages and the role briefs for the lines.
+6 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
 
 
-### Refuted claims - correction shown (1)
+### Refuted claims - correction shown (2)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
 - The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -510,7 +516,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Copper sulphate crystals are centrosymmetric (Beevers and Lipson, 1934), so they cannot be piezoelectric. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Copper sulphate pentahydrate (CuSO4·5H2O) is triclinic and centrosymmetric (class -1; structure by Beevers and Lipson, 1934), so by symmetry it has no bulk linear piezoelectric or pyroelectric effect. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570. (caveat) <sub>[ref-beevers-lipson-1934-cuso4.record](../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -532,7 +538,7 @@ Studies by others that the memory records; not rated on the ladder.
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
 - In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher & Stumbrys, 2020). (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
-- Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
+- Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
 </details>
@@ -599,8 +605,8 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
-- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
+- The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -717,7 +723,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 124 facts, not rated.
+Neurons without a direction: 125 facts, not rated.
 
 ## Does the calculation reproduce?
 

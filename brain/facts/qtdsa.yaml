@@ -5,18 +5,23 @@ facts:
   claim: 'Claim: QTDSA is the biochronal sensor line of the hyperbolic platform. The repo describes a metrology hardware concept,
     an instability detector for an oscillator array; the word ''biochronal'' does not occur.'
   status: refuted
-  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:5
   also:
-  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:56-71
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:98
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: QTDSA is a metrology concept, not a biochronal sensor line of the hyperbolic platform.
-  say_ru: QTDSA - метрологическая концепция, а не биохрональная сенсорная линия гиперболической платформы.
+  say_en: The archived QTDSA README describes a metrology concept, an instability detector for an oscillator array, and not
+    a biochronal sensor line of the hyperbolic platform.
+  say_ru: В архивном README QTDSA описана метрологическая концепция детектора нестабильности массива осцилляторов, а не биохрональная
+    сенсорная линия гиперболической платформы.
   ledger: C24
-  supersedes: null
+  supersedes: qtdsa.c24-biochronal@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): say limited to the archived README (the conclusion is about
+    that document only); pointer: README lines 5, 56-71, 98.'
 - id: qtdsa.c24-readme-only
   claim: The repo is a single README (409 lines of spec); no hardware, firmware, data, patent, DOI or OSF; it does not tie
     to any ASRP Kazpatent filing.
@@ -277,17 +282,21 @@ facts:
   claim: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
     E0–E1; core 20 (15 on the source''s own text); 10 failed the strict check.'
   status: stated
-  source: sources/research-hub/studies/qtdsa/knowledge/findings.yaml:1
+  source: sources/research-hub/studies/qtdsa/knowledge/findings.yaml:3-2576
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only
     on E0–E1; core 20 (15 on the source''s own text); 10 failed the strict check.'
   say_ru: 'Уголок знаний qtdsa: 49 выводов (E0 17, E1 32, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только
     на E0–E1; ядро 20 (на тексте источника 15); строгую проверку не прошли 10.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  note: 'All semantic checks are agent-made; human spot check pending (ADR-0006 D8). pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/qtdsa/knowledge/findings.yaml:1
+    -> sources/research-hub/studies/qtdsa/knowledge/findings.yaml:3-2576 [also sources/research-hub/studies/qtdsa/knowledge/argument.yaml:23-157].
+    Recount 2026-12-07/2026-12-21 matches.'
   supersedes: null
   origin: corner:qtdsa
+  also:
+  - sources/research-hub/studies/qtdsa/knowledge/argument.yaml:23-157
 - id: qtdsa.k-principle
   claim: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators,
     so the instrument is an instability detector and not a clock.
@@ -364,8 +373,7 @@ facts:
   external: 'no'
   say_en: The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports
     no hardware, firmware or measurement data.
-  say_ru: В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании,
-    прошивке и данные измерений отсутствуют.
+  say_ru: "QTDSA представлен как концепция и спецификация. Числа обозначают проектные цели. Согласно описанию, оборудование не изготовлено, прошивка не разработана, данных измерений нет."
   note: 'Global id qtdsa:p-concept-stage; supports: qtdsa:f-spec-concept-stage-no-hardware, qtdsa:f-spec-structure-only-readme,
     qtdsa:f-spec-no-validated-result, qtdsa:f-guides-not-a-measured-result, qtdsa:f-spec-roadmap-none-started, qtdsa:f-guides-no-binary-files-in-history,
     qtdsa:f-guides-roadmap-four-phases-plan. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead

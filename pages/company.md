@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../README.md) › **ASRP — the company as a whole**
 
-> Neuron `asrp` · kind `company` · 5 public facts (0 documented, 5 stated, 0 open, 0 refuted) in [`brain/facts/asrp.yaml`](../brain/facts/asrp.yaml) · Russian views: [`views/ru/`](../views/ru/catalog.md)
+> Neuron `asrp` · kind `company` · 6 public facts (0 documented, 5 stated, 1 open, 0 refuted) in [`brain/facts/asrp.yaml`](../brain/facts/asrp.yaml) · Russian views: [`views/ru/`](../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

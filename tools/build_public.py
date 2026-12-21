@@ -1280,7 +1280,7 @@ authors:
 identifiers:
   - type: url
     value: "{ROR}"
-    description: "ROR of the rights holder, Advanced Scientific Research Projects LLC (Florida, USA)"
+    description: "ROR record of ASRP; ROR lists the organisation in Kazakhstan (Baikonur)"
 repository-code: "{GH}"
 url: "{GH}"
 license:

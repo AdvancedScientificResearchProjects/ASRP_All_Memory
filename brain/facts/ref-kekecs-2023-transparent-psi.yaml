@@ -8,11 +8,16 @@ facts:
   status: stated
   source: https://doi.org/10.1098/rsos.191375
   as_of: '2023'
-  checked: '2026-12-12'
+  checked: '2026-12-21'
   external: 'no'
   say_en: A large registered 2023 replication found guessing at chance level (49.89% against 50%).
   say_ru: Крупная зарегистрированная репликация 2023 года показала угадывание на уровне случайности (49,89% против 50%).
-  note: Read from the copy stored in the GFS study corner at research-hub 6a51575. Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'Read from the copy stored in the GFS study corner at research-hub 6a51575. Re-sourced 2026-12-19 to the public record
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer fixed 2026-12-21
+    (round 4): https://doi.org/10.1098/rsos.191375 -> https://doi.org/10.1098/rsos.191375 [also https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/].
+    Results, primary analysis: 49.89 % successful guesses in 37 836 trials against 50 % chance (checked in the PMC full text
+    2026-12-21).'
   supersedes: null
   origin: agent:2026-12-12
+  also:
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/
