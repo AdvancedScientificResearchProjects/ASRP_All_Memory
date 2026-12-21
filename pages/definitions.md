@@ -168,9 +168,9 @@ Type: project · State: ASRP states a system concept; the forecasting routes are
 ASRP states that GFS is a concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. [f:gfs.definition](../docs/facts/gfs.md#gfs.definition) The 2024 forecasting paper analysed 158 dreams, 16 of them classed as relating to the near future; its three groups sum to 136. [f:gfs.paper-2024-dream-count-breakdown](../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) The paper itself reads dream-event coincidences as most likely extremely unlikely coincidences, and its own regression on ten rows shows no significant effect. [f:gfs.paper-2024-self-critique](../docs/facts/gfs.md#gfs.paper-2024-self-critique) The events page lists a GFS demonstration at a Berlin hackathon on 2025-09-11, with no award listed. [f:asrp-tech.events-page-gfs-hackathon-demonstration](../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)
 
 ### School, media and journal direction — [[school-media-journal]]
-Type: direction · State: not documented in public facts
+Type: direction · [Fact cards and citation limits](../docs/facts/school-media-journal.md)
 
-No public facts are recorded for this entity. The ecosystem map claims that the sub-products reinforce each other; this is ASRP's own picture of how the parts should connect. [f:media-to-school-to-journal.reinforce-claim](../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)
+The ecosystem map claims that the sub-products reinforce each other; this is ASRP's own picture of how the parts should connect. [f:media-to-school-to-journal.reinforce-claim](../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)
 
 ### Lucid-dreaming induction paper (Banchenko Algorithm) — [[pub-lucid-dreaming-induction]]
 Type: work · State: published; the year, 2022 or 2023, is unresolved [f:pub-lucid-dreaming-induction.date-2023-vs-2022](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)
@@ -203,9 +203,9 @@ Type: work · State: the README lists 4 services as live [f:asrp-ecosystem-map.c
 The map presents ASRP as six clusters, among them Education, Science, Media and R&D / Deep Tech. [f:asrp-ecosystem-map.six-clusters](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters) Its README lists 4 public services as live, 12 components in "active development" and 3 as planned; the lists are the project's own. [f:asrp-ecosystem-map.components-live-4](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4) [f:asrp-ecosystem-map.components-active-development-12](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12) [f:asrp-ecosystem-map.components-planned-3](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-planned-3) By the project's own label, "active development" is not the same as a shipped product. [f:asrp-ecosystem-map.components-active-development-12](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12)
 
 ### ASRP.media documents — [[media-documents]]
-Type: work · State: not documented in public facts
+Type: work · [Fact cards and citation limits](../docs/facts/media-documents.md)
 
-No public facts are recorded for this entity.
+[View the collection](projects/media-documents.md)
 
 ### Reincarnation article (ASRP.science 002) — [[pub-reincarnation]]
 Type: work · State: self-published, dated 2026-05-17 [f:pub-reincarnation.published-2026-05-17](../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17)
@@ -248,14 +248,14 @@ Type: work · State: self-published, live on asrp.science since 2026-07-19 [f:pu
 The article is a combined report on three experimental studies by 4 authors, with self-published DOI 10.66082/asrp-2026-003; it went live on asrp.science on 2026-07-19. [f:pub-chrono-regulatory.doi-first-hyperbolic-pub](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) [f:pub-chrono-regulatory.published-2026-07-19](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19) Its authors call the result a signal, not proof. [f:pub-chrono-regulatory.self-verdict-not-proof](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof) The single p = 0.027 (plasma, 11 of 19) does not survive multiplicity correction, and the yeast effect of CH17 (+83 %) holds in 2 of 3 cycles. [f:pub-chrono-regulatory.caveat-p-0.027-multiplicity](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity) [f:pub-chrono-regulatory.caveat-yeast-ch17](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17) The plant experiment was not carried out, and the article reports no ethical approval or donor consent. [f:pub-chrono-regulatory.caveat-plants-rct-empty](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty) [f:pub-chrono-regulatory.caveat-no-ethics](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)
 
 ### Register of ASRP public claims — [[public-claims]]
-Type: flow · State: not documented in public facts
+Type: flow · [Fact cards and citation limits](../docs/facts/public-claims.md)
 
-No public facts are recorded for this entity. The claim that the induction study is published (Brain and Nerves, DOI 10.15761/JBN.1000134) is supported as a publication record; its year, 2022 in Crossref or 2023 in the PDF, is open. [f:public-claims.induction-paper-doi](../docs/facts/public-claims.md#public-claims.induction-paper-doi)
+The claim that the induction study is published (Brain and Nerves, DOI 10.15761/JBN.1000134) is supported as a publication record; its year, 2022 in Crossref or 2023 in the PDF, is open. [f:public-claims.induction-paper-doi](../docs/facts/public-claims.md#public-claims.induction-paper-doi)
 
 ### Press corpus about ASRP — [[asrp-press]]
-Type: work · State: not documented in public facts
+Type: work · [Fact cards and citation limits](../docs/facts/asrp-press.md)
 
-No public facts are recorded for this entity. The asrp.tech press index lists 29 third-party mentions for 2021-2024; this is ASRP's own claim and is overstated, since independent reporting on ASRP's research is absent. [f:public-claims.press-third-party-mentions](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
+The asrp.tech press index lists 29 third-party mentions for 2021-2024; this is ASRP's own claim and is overstated, since independent reporting on ASRP's research is absent. [f:public-claims.press-third-party-mentions](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
 
 ### Press-mentions archive, minor items 2021-2024 — [[press-mentions-archive-2021-2024]]
 Type: work · State: 28 of 29 items opened; 23 had an outside URL marked live on 2026-07-10, 2 of them as probable matches only [f:press-mentions-archive-2021-2024.live-count-by-reading](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading)
