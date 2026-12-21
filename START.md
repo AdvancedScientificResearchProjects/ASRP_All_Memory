@@ -40,6 +40,7 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 |---|---|
 | `pages/company.md` | the whole picture: 3 idea cores, entities, people, eras 2017→2026, money, directions |
 | `pages/directions/` | direction pages + generated index (`README.md`) |
+| [Research agenda](pages/research-agenda.md) · [RU](pages/research-agenda.ru.md) | Proposed thresholds, aggregate checks and [registration drafts](docs/preregistration/README.md) |
 | `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
 | `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
 | `brain/facts/<id>.yaml` | all checkable facts, one home each |

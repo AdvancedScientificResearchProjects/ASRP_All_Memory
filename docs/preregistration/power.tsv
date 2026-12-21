@@ -1,0 +1,3 @@
+bound_pct	low_pct	high_pct	n	below_max	above_min	power_down	power_up	tail_budget	cards
+60	50	70	333	174	226	0.809687	0.818653	0.002500	daat,synchrony,induction,inspira,gfs,ecp
+65	55	75	318	182	231	0.804031	0.849775	0.002500	gms,art,neuro,qtdsa
