@@ -32,3 +32,13 @@ class Tables(unittest.TestCase):
         for change in [dict(result="results.tsv:39"), dict(verdict="reproduces")]:
             with self.assertRaisesRegex(ValueError, "Wrong result"):
                 checked(dict(id="control", reproduction=record | change))
+
+    def test_comparison_link(self):
+        from tools.reproduction_links import checked
+        record = dict(code="tools/reproductions/yeast/reproduce.py", result="mix.tsv:4",
+                      metric="ABC/19", comparison_metric="ABC/0", verdict="depends_on_choice")
+        _, _, link = checked(dict(id="pair", reproduction=record))
+        self.assertTrue(link.endswith("mix.tsv#L2-L4"))
+        for other in ("ABC/19", "missing"):
+            with self.assertRaisesRegex(ValueError, "comparison"):
+                checked(dict(id="pair", reproduction=dict(record, comparison_metric=other)))

@@ -68,7 +68,7 @@ def quotation_errors(path, text, fact_ids=()):
                     yield f"{path}:{line_no}: missing verdict in claim cell"
             for column, cell in enumerate(cells[1:], 1):
                 # A stable fact ID can contain obsolete wording such as "prereg-jgt3h".
-                if (str(path) == "llms.txt" and column == 1 and len(cells) == 6
+                if (str(path) == "llms.txt" and column == 1 and len(cells) == 7
                         and not cells[-1] and cell in fact_ids):
                     continue
                 if unsafe(cell):

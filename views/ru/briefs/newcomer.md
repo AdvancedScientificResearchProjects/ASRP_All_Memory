@@ -410,7 +410,7 @@
 
 <details><summary><b>Архитектурная статья GMS / GFS</b> (3)</summary>
 
-- DOI журнала 10.33140/JIBF.03.01.03. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
@@ -426,7 +426,7 @@
 <details><summary><b>Гривцова — диагностика и управление стрессом</b> (4)</summary>
 
 - Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9. (с оговоркой) <sub>[pub-grivtsova-stress.dates-and-pages](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages)</sub>
-- DOI журнала 10.58372/2835-6276.1206. (с оговоркой) <sub>[pub-grivtsova-stress.doi](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
+- Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD. (с оговоркой) <sub>[pub-grivtsova-stress.doi](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi)</sub>
 - Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206). (с оговоркой) <sub>[pub-grivtsova-stress.published-2024](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024)</sub>
 - Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ. (с оговоркой) <sub>[pub-grivtsova-stress.venue-status-2026-11-20](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20)</sub>
 
@@ -755,7 +755,7 @@
 - На живой платформе почти все уроки — в двух курсах (осознанные сны, Таро). (с оговоркой) <sub>[arcanum12th-education.catalogue-lessons-62-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-lessons-62-of-14)</sub>
 - На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-15-courses-2026-12-21](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-15-courses-2026-12-21)</sub>
 - В открытых описаниях курсов нет цен и числа студентов, а ссылка на исследование ASRP не подтверждает утверждений курса. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-editorial-rules](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-editorial-rules)</sub>
-- Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-frames](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
+- Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-frames](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-frames)</sub>
 - Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
 - Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-groups](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
@@ -1251,7 +1251,7 @@
 
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>[uap-reverse-engineering.control-test-numbers](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
-- Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026). (с оговоркой) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
+- Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами. (с оговоркой) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
 - В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста). (с оговоркой) <sub>[uap-reverse-engineering.own-experiment-inventory](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. (с оговоркой) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску. (с оговоркой) <sub>[uap-reverse-engineering.pursue-disk-counts](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>

@@ -18,7 +18,7 @@ visibility: public
 ## What ASRP states
 - ASRP reports one ECP session (a perception-session protocol in ASRP's UAP study) with 3 percipients and one object: 7 exact matches, 2 partial and 1 miss out of 10 parameters, described as descriptive only; the report does not treat the matches as independent convergence [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 - The same ASRP report states that blinding was broken for 2 of the 3 percipients, that the first percipient had seen the object earlier, and that there was no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
-- ASRP's own UAP experiment consists of one group session, one image-classifier control test and no laboratory measurement [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
+- The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory measurement of the object is in it (the hardware folder is empty) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
 - A repeat session with individual blinding, a chance baseline and a registration on the Open Science Framework are recorded as not done [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 
 ## What published research reports

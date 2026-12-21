@@ -7,7 +7,7 @@ facts:
   status: proven
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: ok
@@ -16,14 +16,14 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.date-2023-vs-2022
   claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled.
   status: open
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
@@ -32,8 +32,8 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.published-2023
   claim: 'Publication #8 ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, date 2023-03 in the
     hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12);
@@ -42,7 +42,7 @@ facts:
   status: open
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/metadata.yaml:12
   as_of: '2023-03-24'
   checked: '2026-12-21'
@@ -56,14 +56,15 @@ facts:
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say no longer states 2023 as fact; Crossref read on 2026-12-21.
-    Review fixes (PR #89): registry date corrected (2023-03 at metadata.yaml:579); the 2023-03-24 date is in the report metadata.'
+    Review fixes (PR #89): registry date corrected (2023-03 at metadata.yaml:579); the 2023-03-24 date is in the report metadata.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.submit-accept-publish-2023
   claim: Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain and Nerves (OAText) vol. 8, pp. 1-8.
   status: stated
   provenance: {"author": "Banchenko D Y; Burilova T V; Saveliev L V; Shishkin L K", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -71,8 +72,8 @@ facts:
   say_ru: Статья о люцидных снах получена 10 марта, принята 21 марта и опубликована 24 марта 2023.
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: pub-lucid-dreaming-induction.sample-and-dropout
   claim: The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day
     course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
