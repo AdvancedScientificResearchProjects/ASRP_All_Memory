@@ -140,7 +140,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)</b> (12)</summary>
 
-- DOI 10.33140/IIMJ.02.01.06. <sub>[pub-dream-synchronisation.doi](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
+- Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified. <sub>[pub-dream-synchronisation.doi](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.doi)</sub>
 - Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative dreams. (caveat) <sub>[pub-dream-synchronisation.emotion-reporting-fell](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.emotion-reporting-fell)</sub>
 - The paper states that it received no funding and that its main limit is the small number of participants. (caveat) <sub>[pub-dream-synchronisation.funding-coi-limitation](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.funding-coi-limitation)</sub>
 - The 2024 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>[pub-dream-synchronisation.licence-cc-by](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.licence-cc-by)</sub>
@@ -492,7 +492,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
-- GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
+- GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
 - The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 

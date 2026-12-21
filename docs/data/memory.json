@@ -20260,7 +20260,7 @@
    "as_of": "2026-11-19",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-dream-synchronisation.doi",
    "checked": "2026-11-20",
-   "claim": "Dream-synchronisation DOI is 10.33140/IIMJ.02.01.06 (Opast, Intl Internal Medicine J, Crossref 2024); OSF 10.31219/osf.io/mgpxn; ResearchGate 378492219.",
+   "claim": "Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10.31219/osf.io/mgpxn are listed under the same topic. Crossref links the preprint to 10.17605/OSF.IO/BKFHX via is-preprint-of. This relation does not identify the journal article as the published version. ResearchGate 378492219.",
    "derived_from": [
     "doi:10.33140/iimj.02.01.06"
    ],
@@ -20271,8 +20271,8 @@
    "neuron": "pub-dream-synchronisation",
    "next_review_at": "2027-11-20",
    "review_status": "current",
-   "say_en": "DOI 10.33140/IIMJ.02.01.06.",
-   "say_ru": "DOI 10.33140/IIMJ.02.01.06.",
+   "say_en": "Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified.",
+   "say_ru": "Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF 10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.",
    "short_id": "asrp:fact/pub-dream-synchronisation.doi",
    "source": "https://doi.org/10.33140/iimj.02.01.06",
    "source_url": "https://doi.org/10.33140/iimj.02.01.06",
@@ -21007,7 +21007,7 @@
    "as_of": "2026-07-14",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.doi",
    "checked": "2026-11-20",
-   "claim": "GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); OSF preprint 10.31219/osf.io/yq5wt; ResearchGate 388438082.",
+   "claim": "GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.",
    "derived_from": [
     "doi:10.33140/jibf.03.01.03"
    ],
@@ -21023,8 +21023,8 @@
     "publisher": "Opast Group LLC"
    },
    "review_status": "current",
-   "say_en": "GMS/GFS journal DOI 10.33140/JIBF.03.01.03. OSF preprint DOI 10.31219/osf.io/yq5wt.",
-   "say_ru": "DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. DOI препринта OSF — 10.31219/osf.io/yq5wt.",
+   "say_en": "GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified.",
+   "say_ru": "DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.",
    "short_id": "asrp:fact/pub-gms-gfs-whitepaper.doi",
    "source": "https://doi.org/10.33140/JIBF.03.01.03",
    "source_url": "https://doi.org/10.33140/JIBF.03.01.03",
