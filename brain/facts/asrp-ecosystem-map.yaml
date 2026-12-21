@@ -6,6 +6,7 @@ facts:
     15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10) and the pages
     carry the note ''as of 2026-Q2, stated by the project''.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
   also:
   - sources/ecosystem-map/docs/TRACK_RECORD.md
@@ -41,6 +42,7 @@ facts:
   claim: The map's 22 named patron amounts re-add to about 164.1 thousand USD (rounded to about 165 thousand); that the patrons
     actually paid is STATED only, with no payment records in the repository.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/FUNDING.md:21
   also:
   - sources/ecosystem-map/docs/FUNDING.md:95
@@ -73,6 +75,7 @@ facts:
     studies, forecasting, neurointerfaces, biomed, AI); Consciousness Technology (ASRP.art, ASRP.drift, Global Mental System,
     ASRP.dance); Commerce & Lifestyle (ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:39
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:44
@@ -89,6 +92,7 @@ facts:
     publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate;
     its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:64
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:74
@@ -106,6 +110,7 @@ facts:
   claim: The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal stack (crystal + Inspira-X + neurointerface)
     and as an ASRP.drift module; the DAAT study does not combine them.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:112
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:115
@@ -122,6 +127,7 @@ facts:
   claim: The map defines Global Mental System as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money
     into a single consciousness-economy layer, and lists the Mental Objects database as a planned /stock subdomain.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:23
@@ -138,6 +144,7 @@ facts:
   claim: The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence
     table marks this NOT VERIFIED.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:159
@@ -154,6 +161,7 @@ facts:
     record status proven 120, stated 100, open 15; basis own-text 135, study-text 100), 50 sources (resolved 15, probable
     34, unresolved 1; 52 before merging duplicates), 5 run records.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/knowledge/manifest.yaml:4
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -175,6 +183,7 @@ facts:
     grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint. The same
     list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ROADMAP.md:93
   also:
   - sources/ecosystem-map/docs/ROADMAP.md:26
@@ -194,6 +203,7 @@ facts:
     record status proven 120, stated 109, open 15; basis own-text 135, study-text 109), 50 sources (resolved 15, probable
     34, unresolved 1; 52 before merging duplicates), 5 run records.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/knowledge/manifest.yaml:4
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -215,6 +225,7 @@ facts:
   claim: 'Findings of ecosystem-map by evidence level: E0 107, E1 137; core 66 by level E0 30, E1 36, by basis own-text 39,
     study-text 27. In a content hub `proven` on own-text means only that the document says it.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/knowledge/README.md:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -235,6 +246,7 @@ facts:
     13, not_comparable 4, consistent 3, not_checked 3 (standard 1.2 A11). Money and legal-entity statements of the repository
     are not recorded.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/knowledge/README.md:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -266,6 +278,7 @@ facts:
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -281,6 +294,7 @@ facts:
     27. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -303,6 +317,7 @@ facts:
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -321,6 +336,7 @@ facts:
     юрлицах не записаны.'
   note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -336,6 +352,7 @@ facts:
     (остаются open); в памяти фактами — 20, владельцу — 0 (коммерция, деньги, ИС, юридическое, люди).'
   note: Open (failed) claims are leads, not findings; they are never imported.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -355,6 +372,7 @@ facts:
   note: Hub claim ecosystem-map:c-three-grade-evidence-scale (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -374,6 +392,7 @@ facts:
   note: Hub claim ecosystem-map:c-verified-defined-two-ways (5 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -393,6 +412,7 @@ facts:
   note: Hub claim ecosystem-map:c-one-cross-linked-system (6 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -418,6 +438,7 @@ facts:
   note: Hub claim ecosystem-map:c-gms-exchange-listed-active-design-only (10 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -440,6 +461,7 @@ facts:
   note: Hub claim ecosystem-map:c-science-journal-framing-beyond-record (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -463,6 +485,7 @@ facts:
   note: Hub claim ecosystem-map:c-study-stages-stronger-than-studies (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -483,6 +506,7 @@ facts:
   note: Hub claim ecosystem-map:c-gfs-forecast-match-without-accuracy (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -505,6 +529,7 @@ facts:
   note: Hub claim ecosystem-map:c-uap-line-beyond-checks (6 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -524,6 +549,7 @@ facts:
   note: Hub claim ecosystem-map:c-darpa-tesla-stated-and-graded (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -543,6 +569,7 @@ facts:
   note: Hub claim ecosystem-map:c-en-ru-versions-differ (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -563,6 +590,7 @@ facts:
   note: Hub claim ecosystem-map:c-grounded-in-own-publications (6 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -585,6 +613,7 @@ facts:
   note: Hub claim ecosystem-map:c-publication-list-stated-not-opened (6 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -607,6 +636,7 @@ facts:
   note: Hub claim ecosystem-map:c-gmsgfs-paper-dates-shared-doi-osf (5 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -629,6 +659,7 @@ facts:
   note: Hub claim ecosystem-map:c-market-work-contradicts-own-figures (7 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -649,6 +680,7 @@ facts:
   note: Hub claim ecosystem-map:c-presented-as-sourced-does-not-hold (10 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -668,6 +700,7 @@ facts:
   note: Hub claim ecosystem-map:c-40m-claim-graded-two-ways (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -691,6 +724,7 @@ facts:
   note: Hub claim ecosystem-map:c-market-pages-grade-outside-figures (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -710,6 +744,7 @@ facts:
   note: Hub claim ecosystem-map:c-reach-figures-small-against-ladder (5 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -730,6 +765,7 @@ facts:
   note: Hub claim ecosystem-map:c-pages-limit-their-own-claims (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -739,6 +775,7 @@ facts:
   claim: The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the
     lists are the project's own, dated 2026-Q2.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:93
   as_of: '2026-06-30'
   checked: '2026-12-21'
@@ -753,6 +790,7 @@ facts:
   claim: The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection
     or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:93
   as_of: '2026-06-30'
   checked: '2026-12-21'
@@ -766,6 +804,7 @@ facts:
 - id: asrp-ecosystem-map.components-planned-3
   claim: The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:269
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -785,6 +824,7 @@ facts:
     the Research Hub''. At 957c07f the README counted 7 studies (4 open repositories, 1 private, 2 planned preregistration)
     including Plants and Fish Caviar and excluding QTDSA.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/README.md:269
   also:
   - sources/ecosystem-map/README.md:337
@@ -804,6 +844,7 @@ facts:
   claim: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated
     chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:45
   also:
   - sources/ecosystem-map/README.md:644
@@ -822,6 +863,7 @@ facts:
   claim: The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals
     x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:32
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -842,6 +884,7 @@ facts:
     the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly
     measured in that run). This is a cost estimate, not a market value.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:30
   as_of: '2026-12-01'
   checked: '2026-12-21'
@@ -857,6 +900,7 @@ facts:
   claim: 'Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)
     are valued at 140.7 thousand USD from measured content plus platform analogies.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:31
   as_of: '2026-12-01'
   checked: '2026-12-21'
@@ -873,6 +917,7 @@ facts:
     is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories'' valuation models of
     2026-12-01.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:29
   as_of: '2026-12-01'
   checked: '2026-12-21'
@@ -890,6 +935,7 @@ facts:
     ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million
     USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:34
   as_of: '2026-12-01'
   checked: '2026-12-21'
@@ -903,6 +949,7 @@ facts:
   claim: 'Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents
     are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/VALUATION.md:35
   as_of: '2026-12-01'
   checked: '2026-12-21'

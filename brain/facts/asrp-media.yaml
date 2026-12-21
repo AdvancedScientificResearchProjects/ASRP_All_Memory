@@ -19,6 +19,7 @@ facts:
 - id: asrp-media.articles-2023-cluster
   claim: 20 of 29 article folders carry publication_date in 2023 (lucid-dreams-only content); 3 are dated 2024 and 6 in 2025.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -32,6 +33,7 @@ facts:
   claim: 'Article ''you-have-match'' (publication_date 2024-10-06) describes a pattern where employees'' dreams show intentions
     before a decision: the earliest GFS-precursor idea text in media.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   as_of: '2024-10-06'
   checked: '2026-12-21'
@@ -52,6 +54,7 @@ facts:
   claim: ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS whitepaper and says a large-scale study is being
     prepared.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
   as_of: '2024-12-18'
   checked: '2026-11-20'
@@ -68,6 +71,7 @@ facts:
   claim: Pavlov interview 'hyperbolic fields and pyramids of Giza' (publication_date 2025-03-12) is the plain-language media
     source on the hyperbolic field.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
   as_of: '2025-03-12'
   checked: '2026-11-20'
@@ -80,6 +84,7 @@ facts:
 - id: asrp-media.ot-temnoj-2025-08-10
   claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
   as_of: '2025-08-10'
   checked: '2026-11-20'
@@ -92,6 +97,7 @@ facts:
 - id: asrp-media.blockjam-2025-09-10
   claim: BlockJam 2025 interview (publication_date 2025-09-10) is the blockchain-event strand of the media archive.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11
   as_of: '2025-09-10'
   checked: '2026-11-20'
@@ -104,6 +110,7 @@ facts:
 - id: asrp-media.dubna-2025-12-09
   claim: Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest dated deep-tech piece.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
   as_of: '2025-12-09'
   checked: '2026-11-20'
@@ -117,6 +124,7 @@ facts:
   claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show real-looking
     times, so month-level chronology is approximate.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -131,6 +139,7 @@ facts:
   claim: The Banchenko UAP interview introduces him as 'creator of the scientific journal ASRP.science' (a self-description
     inside ASRP's own media).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -160,6 +169,7 @@ facts:
 - id: asrp-media.journal-listed-as-channel
   claim: The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style articles'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:84
   as_of: '2026-11-20'
   checked: '2026-12-21'
@@ -175,6 +185,7 @@ facts:
   claim: The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engineering UAP technologies'; unchecked
     statements inside an interview.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-264
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -247,6 +258,7 @@ facts:
   claim: The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not
     found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/README.md:77-82
   as_of: '2026-07-10'
   checked: '2026-11-20'
@@ -260,6 +272,7 @@ facts:
     YouTube gives depth, short-form brings scale, bot plus school convert attention into revenue; the map''s own page states
     these figures and statuses are unverified.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:15-25
   as_of: '2026-11-20'
   checked: '2026-11-20'
@@ -273,6 +286,7 @@ facts:
     (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase
     with an affiliate commission, with no amount or receipt.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:77
   also:
   - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:87-93
@@ -290,6 +304,7 @@ facts:
     table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
     served from the press archive.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223
   also:
   - closed ASRP materials
@@ -306,6 +321,7 @@ facts:
     co-author; it says ASRP.art was first mentioned in the founder''s article "Awakening of Art: Creativity through Lucid
     Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -324,6 +340,7 @@ facts:
     She "created three paintings that reproduced not only what she saw in her dream but also the state of consciousness that
     remained in memory".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65-111
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -340,6 +357,7 @@ facts:
     film everything, hang the painting in a gallery and record visitors'' EEG while they look; "This concept is currently
     in the implementation stage" and "we are preparing for a large-scale study". No viewer data are reported in the interview.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53-59
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -359,6 +377,7 @@ facts:
     "resistant to hacking by quantum computers" and an NFT platform; each of the three canvases carries an "initial estimated
     value" stated in the text.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -376,6 +395,7 @@ facts:
     and psychophysiologist Alexander Kaplan (Moscow State University) as a researcher of Tibetan meditation practices. They
     are mentioned, not partners.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-31
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -391,6 +411,7 @@ facts:
   claim: The interview shows a partner-logo strip of a neurointerface maker with the ASRP logo and says the project uses that
     company's portable neurointerfaces; the partnership is not documented here beyond the logo strip.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
   as_of: '2024-12-18'
   checked: '2026-11-21'
@@ -422,6 +443,7 @@ facts:
     in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and
     dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
   as_of: '2025-03-12'
   checked: '2026-11-21'
@@ -439,6 +461,7 @@ facts:
     time, we have only built separate bricks)"; "We cannot boast that we have an equivalent level of Maxwell''s equation for
     the electromagnetic field"; the cosmology results come from a "two-dimensional toy model"; "we lack some empirical data".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31-139
   as_of: '2025-03-12'
   checked: '2026-11-21'
@@ -456,6 +479,7 @@ facts:
     prophetic dreams: "I find it difficult to answer. According to the equations - it is possible, but as a fact - experiments
     need to be conducted."'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37-53
   as_of: '2025-03-12'
   checked: '2026-11-21'
@@ -473,6 +497,7 @@ facts:
     serious fiction". He nevertheless asserts that the pyramids are an engineering device of an earlier advanced civilisation
     that acted remotely.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-67
   as_of: '2025-03-12'
   checked: '2026-11-21'
@@ -489,6 +514,7 @@ facts:
     construction remotely; "There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic";
     thrust "without having a gram of useful mass on the device"; a drop experiment from 12 metres offered as evidence.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-161
   as_of: '2025-03-12'
   checked: '2026-11-21'
@@ -554,6 +580,7 @@ facts:
     cautious than the framing around it; none of the texts contains a statement of support for ASRP''s own methods by an outside
     researcher.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
   also:
   - sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
@@ -577,6 +604,7 @@ facts:
     counters inconsistent (one item shows 2,212 views in one place and 0 reads in the listing); footer credits Advanced Scientific
     Research Projects LLC and a media licence. No item dated after 2025-12-09 is visible.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "asrp.media", "archive": "unknown"}
   source: https://asrp.media/
   also:
   - https://asrp.media/en/researches
@@ -595,6 +623,7 @@ facts:
     web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in Russian-language
     outlets; ASRP.media is EN/RU. No outside item after 2025-09-17 was found.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/README.md:5
   as_of: '2026-11-21'
   checked: '2026-11-21'
@@ -611,6 +640,7 @@ facts:
     Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym
     ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
   status: stated
+  provenance: {"author": "unknown", "publisher": "habr.com", "archive": "unknown"}
   source: https://habr.com/ru/articles/947040/
   as_of: '2026-11-21'
   checked: '2026-11-21'
@@ -628,6 +658,7 @@ facts:
     explainer; the 2022-01-18 announcement and the 2022-01-25 and 2022-02-22 texts tell the same RAS-laboratory project; the
     2024-06-10 AiF interview restates the 2023 market paper and the shared-dream preprint.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "tproger.ru", "archive": "unknown"}
   source: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
   also:
   - sources/press/press-mentions/README.md:5
@@ -648,6 +679,7 @@ facts:
     among other experts, 4 interviews with the founder (AiF Samara x3, Moskovskaya Pravda), no broadcast, and one unidentified
     podcast embed on asrp.tech.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/README.md:5
   also:
   - https://habr.com/ru/articles/947040/
@@ -668,6 +700,7 @@ facts:
     crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements. Covered and
     researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/README.md:5
   as_of: '2026-11-21'
   checked: '2026-11-21'
@@ -686,6 +719,7 @@ facts:
     careful researcher interviews (2023) to assertive programme statements (2025 UAP and Dubna pieces). The only critical
     outside texts are two short digests of ASRP papers kept in ASRP''s own archive.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/README.md:5
   as_of: '2026-11-21'
   checked: '2026-11-21'
@@ -699,6 +733,7 @@ facts:
   claim: 'The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications;
     link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/README.md:11
   as_of: '2026-12-14'
   checked: '2026-12-21'

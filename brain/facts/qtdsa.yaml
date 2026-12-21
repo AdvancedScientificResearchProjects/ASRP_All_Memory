@@ -42,6 +42,7 @@ facts:
   claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
     says hardware is not built, firmware not written, data not collected.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -60,6 +61,7 @@ facts:
   claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
     last. Design targets without hardware or measurements; formula not validated; no phase started.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -73,6 +75,7 @@ facts:
 - id: qtdsa.s-qtd-3
   claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:1
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -156,6 +159,7 @@ facts:
   claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
     array; NOT a ''biochronal sensor line'' and not part of the hyperbolic family (C24).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'
@@ -265,6 +269,7 @@ facts:
     from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector
     of instability, not a clock, and all its numbers are design targets, not results.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -282,6 +287,7 @@ facts:
   claim: 'Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on
     E0–E1; core 20 (15 on the source''s own text); 10 failed the strict check.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/findings.yaml:3-2576
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -301,6 +307,7 @@ facts:
   claim: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators,
     so the instrument is an instability detector and not a clock.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:24
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -317,6 +324,7 @@ facts:
   claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
     a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -333,6 +341,7 @@ facts:
   claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator
     instability.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -350,6 +359,7 @@ facts:
   claim: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution
     of 10-50 ps and report standard stability metrics.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -367,6 +377,7 @@ facts:
   claim: 'QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification
     is a design target and not a result.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -384,6 +395,7 @@ facts:
   claim: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation
     fidelity: matches 3); follow-up: none.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -404,6 +416,7 @@ facts:
     the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
     was used up), so it is a sample of preprints, not a systematic review.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -429,6 +442,7 @@ facts:
   claim: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
     checked against readings.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
   as_of: '2026-12-21'
   checked: '2026-12-21'

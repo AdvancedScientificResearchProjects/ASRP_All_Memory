@@ -5,6 +5,7 @@ facts:
   claim: 'ECP: perception-session protocol in the UAP repo (label ECP-2026-04-04); result 7 exact / 2 partial / 1 miss of
     10 parameters, with no random baseline.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'

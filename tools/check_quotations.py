@@ -56,7 +56,7 @@ def verdict(fact, ru=False):
     return ""
 
 
-def quotation_errors(path, text):
+def quotation_errors(path, text, fact_ids=()):
     for line_no, line in enumerate(text.splitlines(), 1):
         line = line.lstrip()
         if line.startswith("|"):
@@ -68,6 +68,10 @@ def quotation_errors(path, text):
                                (cells[5] and not cells[5].startswith(prefix))):
                     yield f"{path}:{line_no}: missing verdict in claim cell"
             for column, cell in enumerate(cells[1:], 1):
+                # A stable fact ID can contain obsolete wording such as "prereg-jgt3h".
+                if (str(path) == "llms.txt" and column == 1 and len(cells) == 6
+                        and not cells[-1] and cell in fact_ids):
+                    continue
                 if unsafe(cell):
                     yield f"{path}:{line_no}: cell {column}: unsafe quotation"
         elif unsafe(line.partition("<sub>")[0] if "/briefs/" in str(path) else line):
@@ -108,6 +112,7 @@ def check(root):
     paths = [root / name for name in ("llms.txt", "views/claims.md", "views/ru/claims.md")]
     for folder in ("views/briefs", "views/ru/briefs"):
         paths.extend(sorted((root / folder).glob("*.md")))
+    fact_ids = {x["id"] for x in facts}
     for path in paths:
-        errors.extend(quotation_errors(path.relative_to(root), path.read_text()))
+        errors.extend(quotation_errors(path.relative_to(root), path.read_text(), fact_ids))
     return errors

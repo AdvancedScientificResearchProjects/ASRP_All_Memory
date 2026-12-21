@@ -20,6 +20,7 @@ facts:
 - id: pub-banchenko-market.published-2023-08
   claim: 'Publication #7 ''Banchenko-Market'', Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414, 2023-08.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
   as_of: 2023-08
   checked: '2026-12-20'
@@ -191,6 +192,7 @@ facts:
     activity is a 'notable example utilizing NFTs for partial project financing'. The article gives no amount, token, contract
     or date for it.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
   also:
   - sources/research-hub/metadata.yaml:565

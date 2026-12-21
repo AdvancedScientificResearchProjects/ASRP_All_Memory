@@ -4,6 +4,7 @@ facts:
 - id: inspira-x.k-2
   claim: The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001).
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:473-490
@@ -28,6 +29,7 @@ facts:
   claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that
     the device works; the hub judges the validation claim overstated.
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478

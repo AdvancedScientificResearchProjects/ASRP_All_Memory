@@ -4,6 +4,7 @@ facts:
 - id: neurointerface.definition
   claim: 'Neurointerface (deliberately NOT ''BCI''): transfer of states of consciousness between biological subjects.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-19'

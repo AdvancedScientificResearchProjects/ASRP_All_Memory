@@ -27,6 +27,7 @@ facts:
     maps (Bridge, Arena, Eternal City and others) and portal techniques. In both the English and the Russian text all three
     answers are labelled with a different person''s name (the interviewee of another article), an editing or migration error.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:5-27
   as_of: '2023-05-18'
   checked: '2026-11-21'
@@ -46,6 +47,7 @@ facts:
     lucid dream triggered by blurring text, personal dream signs, and that "crossing the barrier of self-awareness in a dream
     was quite challenging"; a long dream narrative ends with an artist''s image of the dreamed place offered as an NFT.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7-30
   as_of: '2023-05-28'
   checked: '2026-11-21'
@@ -64,6 +66,7 @@ facts:
     to work best, and name the main obstacle: "the difficulty in inducing lucid dreams and maintaining lucidity, which limits
     the size of our sample". The headline promise ("prescribed as medicine") does not appear in their answers.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7-88
   as_of: '2023-06-01'
   checked: '2026-11-21'
@@ -102,6 +105,7 @@ facts:
     and says the method needs no prior training and can be combined with everyday duties; it ends with "benefits for your
     physical and psychological well-being" and the title says "positive impact on health".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1-17
   as_of: '2023-09-15'
   checked: '2026-11-21'
@@ -119,6 +123,7 @@ facts:
     and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access publisher's
     journal; "prestigious" is the article's own adjective.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
   also:
   - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:29
@@ -139,6 +144,7 @@ facts:
     to 2023 and lists it ninth after masks, EEG headbands, audio devices, apps, trackers, smart masks, VR and "dream manipulation
     devices".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6-25
   also:
   - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
@@ -157,6 +163,7 @@ facts:
     NFTs and IP-NFTs as research funding, a review of lucid dreaming, the "Banchenko Market" (medicines, devices, herbal products,
     cocoa, essential oils, pillows, diets) and four NFT business models.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:1-53
   as_of: '2023-10-04'
   checked: '2026-11-21'
@@ -174,6 +181,7 @@ facts:
     The LaBerge piece says his experiments showed that participants could "communicate with researchers from a state of lucid
     dreaming", which matches the eye-signal studies.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5-17
   also:
   - sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3-7
@@ -224,6 +232,7 @@ facts:
     with one general sentence each and no references; it ends "in the future, dreams may be prescribed as medicine". The six-life-hacks
     piece (2023-10-09) repeats its first section twice and recommends reality checks, MILD, meditation and reminder devices.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/lucid-dreams-neurophysiological-research-methods/content.en.md:1-27
   also:
   - sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:1-25

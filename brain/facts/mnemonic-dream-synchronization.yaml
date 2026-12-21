@@ -4,6 +4,7 @@ facts:
 - id: mnemonic-dream-synchronization.definition
   claim: 'Banchenko Dream Synchronization Mnemonics: mnemonic method for synchronising dreams (publication #6, OSF mgpxn).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "osf.io", "archive": "unknown"}
   source: https://osf.io/mgpxn
   as_of: '2026-11-19'
   checked: '2026-12-20'

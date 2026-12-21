@@ -5,6 +5,7 @@ facts:
   claim: 'Banchenko-Market: a concept of a market for lucid dreaming and other transcendental states of consciousness, proposed
     in the article (Moscow Economic Journal, 2023).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
   as_of: '2026-11-19'
   checked: '2026-12-21'

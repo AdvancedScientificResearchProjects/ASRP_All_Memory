@@ -22,6 +22,9 @@ import subprocess, sys
 from pathlib import Path
 import yaml
 
+from fact_metadata import SCHEMA_VERSION, fact_aliases, fact_errors
+from gen_views import has_card
+
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
     import yaml as _y
@@ -170,10 +173,10 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
             continue  # unknown id is reported by the existence check
         if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}.md").resolve():
             out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}.md")
-        if anchor != r:
-            out.append(f"{rel}: [f:{r}] link anchor #{anchor} != #{r}")
+        if anchor not in (r, f"f-{r}"):
+            out.append(f"{rel}: [f:{r}] link anchor #{anchor} must be #{r} or #f-{r}")
         card = ROOT / "docs/facts" / f"{want}.md"
-        if not card.exists() or f'<a id="{r}">' not in card.read_text(encoding="utf-8"):
+        if not card.exists() or f'<a id="{anchor}">' not in card.read_text(encoding="utf-8"):
             out.append(f"{rel}: [f:{r}] has no anchor in docs/facts/{want}.md (no public card)")
     return out
 
@@ -183,6 +186,7 @@ def schema():
     err, warn = check_quotations.check(ROOT), []
     ents = ld(ROOT / "brain/entities.yaml") or []
     ids = set()
+    entities = {e.get("id"): e for e in ents}
     for e in ents:
         i = e.get("id")
         if not i or not re.fullmatch(r"[a-z0-9][a-z0-9\-\.]*", str(i)):
@@ -200,7 +204,11 @@ def schema():
         err.append("rules/id-aliases.yaml: top level must be a list")
         al = []
     retired = set()
+    fact_rows = []
     for n, a in enumerate(al, 1):
+        if isinstance(a, dict) and a.get("kind") == "fact":
+            fact_rows.append(a)
+            continue
         old, canon = (a.get("id"), a.get("folded_into")) if isinstance(a, dict) else (None, None)
         if not (isinstance(old, str) and old and isinstance(canon, str) and canon):
             err.append(f"rules/id-aliases.yaml: row {n} needs string `id` and `folded_into`")
@@ -215,6 +223,7 @@ def schema():
         elif old not in (next(e for e in ents if e.get("id") == canon).get("folded") or []):
             err.append(f"rules/id-aliases.yaml: {old} is not in `folded` of {canon}")
     fids = set()
+    facts = {}
     fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
@@ -222,8 +231,15 @@ def schema():
         eid = d.get("entity", f.stem)
         if eid not in ids:
             err.append(f"{f.name}: entity {eid} not in brain/entities.yaml")
+        version = d.get("schema_version")
+        if version is not None and str(version) not in {"2.0", SCHEMA_VERSION}:
+            err.append(f"{f.name}: unsupported schema_version")
+        strict = str(version) == SCHEMA_VERSION
         for x in d.get("facts") or []:
             fid = x.get("id")
+            facts[fid] = x
+            public = has_card(entities.get(eid), d, x)
+            err.extend(f"{f.name}:{fid}: {msg}" for msg in fact_errors(x, public=public, strict=strict))
             if fid in fids:
                 err.append(f"{f.name}: duplicate fact id {fid}")
             for key in ("say_en", "say_ru"):
@@ -259,10 +275,12 @@ def schema():
                 err.append(f"{f.name}:{fid}: source points into a data dump")
             if not x.get("origin"):
                 warn.append(f"{f.name}:{fid}: no origin")
-            blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru"))
+            blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru", "provenance"))
             for m in PII.finditer(blob):
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
+    aliases, alias_errors = fact_aliases(fact_rows, facts)
+    err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             for k in ("from", "to"):
@@ -280,6 +298,9 @@ def schema():
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     import check_osf_pages
     err.extend(check_osf_pages.check(ROOT))
+    for old, target in aliases.items():
+        fent[old] = fent[target]
+        fext[old] = fext[target]
     pages = 0
     for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
@@ -299,7 +320,7 @@ def schema():
                     if re.search(r"\bTODO\b|\bTBD\b|lorem ipsum|\{\{", t):
                         err.append(f"{rel}: placeholder text")
                 for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
-                    if r not in fids and r != "private":
+                    if r not in fent and r != "private":
                         err.append(f"{rel}: fact ref [f:{r}] does not exist")
                 err += page_ref_links(f, t, fent)
                 continue
@@ -308,7 +329,7 @@ def schema():
             if not m or m.group(1) not in ids:
                 err.append(f"{rel}: frontmatter id missing or unknown")
             for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
-                if r not in fids and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
+                if r not in fent and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
                     err.append(f"{rel}: fact ref [f:{r}] does not exist")
             err += page_ref_links(f, t, fent)
             for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
@@ -321,6 +342,9 @@ def schema():
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
     if not err:
+        if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                           "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
+            err.append("ADR-0010 fact metadata checks failed")
         run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
                               "-p", "test_migrate_vnext_corpus.py"], cwd=ROOT)
         if run.returncode:

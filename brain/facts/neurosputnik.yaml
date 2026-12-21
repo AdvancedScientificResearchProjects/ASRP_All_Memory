@@ -5,6 +5,7 @@ facts:
   claim: NeuroSputnik (neurotechnology lab) is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive
     interfaces, collective intelligence) on the collaborations page; no repo docs.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-20'

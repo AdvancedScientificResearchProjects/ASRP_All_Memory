@@ -50,3 +50,4 @@
   facts: 0
   reason: empty node without demand; owner decision, round 4
   as_of: '2026-12-21'
+# Fact rename rows use {kind: fact, id: <retired-fact-id>, superseded_by: <live-fact-id>}.
