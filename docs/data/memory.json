@@ -7415,8 +7415,8 @@
     "publisher": "unknown"
    },
    "review_status": "unverifiable",
-   "say_en": "The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.",
-   "say_ru": "Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.",
+   "say_en": "The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.",
+   "say_ru": "Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены.",
    "short_id": "asrp:fact/asrp-media.press-archive-61-entries-2026-12-14",
    "source": "sources/press/README.md:11",
    "source_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/README.md#L11",
