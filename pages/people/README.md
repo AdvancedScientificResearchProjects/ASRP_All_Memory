@@ -21,13 +21,13 @@ generated: tools/build_public.py
 | Name | Public role | Facts |
 |---|---|--:|
 | Bob Lazar | external public figure; no role at ASRP | 5 |
-| [Denis Y. Banchenko](denis-banchenko.md) | Denis Banchenko is the Founder & CEO of ASRP (stated) [f:denis-banchenko.role-founder-ceo] | 12 |
+| [Denis Y. Banchenko](denis-banchenko.md) | Denis Banchenko is the Founder & CEO of ASRP (stated) [[f:denis-banchenko.role-founder-ceo]](../../docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) | 12 |
 | Dr. Garry Nolan | external public figure; no role at ASRP | 0 |
 | Ilya S. Blokhin | external public figure; no role at ASRP | 0 |
 | Irina V. Grivtsova | team member and co-author (link-based; no role fact yet) | 0 |
-| [Mykhailo M. Kapustin](mykhailo-kapustin.md) | Mykhailo Kapustin is co-founder and CTO of ASRP (stated) [f:mykhailo-kapustin.role-cto] | 3 |
+| [Mykhailo M. Kapustin](mykhailo-kapustin.md) | Mykhailo Kapustin is co-founder and CTO of ASRP (stated) [[f:mykhailo-kapustin.role-cto]](../../docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) | 3 |
 | Vadim Chernobrov | external public figure; no role at ASRP | 1 |
-| [Valeria A. Ovseannicova](valeria-ovseannicova.md) | Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE) (stated) [f:valeria-ovseannicova.role-founder-cbe] | 1 |
+| [Valeria A. Ovseannicova](valeria-ovseannicova.md) | Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (CBE) (stated) [[f:valeria-ovseannicova.role-founder-cbe]](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) | 1 |
 
 ---
 

@@ -444,8 +444,11 @@ def alt_main(D: dict, lang: str, what: str | None = None) -> str:
             f"открыто {n['open']}, опровергнуто {n['refuted']}); связей {n['strong']}, гипотез {n['weak']}; {D['as_of']}")
 
 
-def fref(x) -> str:
-    return f" [f:{x['id']}]" if x else ""
+def fref(x, frm: str) -> str:
+    """` [f:<id>]` as a link to the fact card docs/facts/<neuron>.md#<id> (relative to the file `frm`; only public facts reach here)."""
+    if not x:
+        return ""
+    return f" [[f:{x['id']}]]({rel(frm, 'docs/facts/' + x['_e'] + '.md#' + x['id'])})"
 
 
 def page_link(frm: str, e: dict, lang: str, full: bool = False) -> str:
@@ -462,13 +465,13 @@ def full_name(e: dict, ru: bool = False) -> str:
     return re.sub(r"\s*\([^)]*\)$", "", s).replace("_", " ")
 
 
-def role_of(p: dict, lang: str, plain: bool = False) -> str:
+def role_of(p: dict, lang: str, plain: bool = False, frm: str = "README.md") -> str:
     """Public role in plain words, never contact data or legal detail. A role fact gives the wording (say_en/say_ru)
     and its ref; without one, the role is marked as link-based. External people have no ASRP role."""
     en = lang == "en"
     if p["fact"]:
         say = str(p["fact"].get("say_en" if en else "say_ru") or p["fact"]["claim"]).rstrip(".")
-        return esc(say) if plain else f"{esc(say)} ({SW(lang, p['fact']['status'])}){fref(p['fact'])}"
+        return esc(say) if plain else f"{esc(say)} ({SW(lang, p['fact']['status'])}){fref(p['fact'], frm)}"
     if "external" in p["type"]:
         return ("external public figure; no role at ASRP" if en else "внешняя публичная фигура; роли в ASRP нет")
     co = [l for l in p["links"] if l["type"] == "role"]
@@ -634,7 +637,7 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## People in public roles", "## Люди в публичных ролях"), "", T("| Name | Public role |", "| Имя | Публичная роль |"), "|---|---|"]
     for p in D["people"]:
         e = E[p["id"]]
-        out.append(f"| {page_link(frm, e, lang)} | {role_of(p, lang)} |")
+        out.append(f"| {page_link(frm, e, lang)} | {role_of(p, lang, frm=frm)} |")
     out += ["", T("Names and roles only: no contact details, no portraits, no private persons (ADR-0009).",
                   "Только имена и роли: без контактов, без портретов, без частных лиц (ADR-0009)."), ""]
     # Evidence
@@ -740,8 +743,8 @@ def readme(D: dict, lang: str) -> str:
         "", "<details><summary>BibTeX</summary>", "", "```bibtex", bibtex(D), "```", "", "</details>", ""]
     # Contact
     out += [T("## Contact", "## Контакты"), "", T(
-        f"Advanced Scientific Research Projects (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52){fref(D['F'].get('asrp.ror-id'))}",
-        f"ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52){fref(D['F'].get('asrp.ror-id'))}"), ""]
+        f"Advanced Scientific Research Projects (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52){fref(D['F'].get('asrp.ror-id'), frm)}",
+        f"ПНИР — Перспективные научно-исследовательские разработки (ASRP) · [asrp.tech](https://asrp.tech) · info@asrp.tech · ROR [03v7hjb52](https://ror.org/03v7hjb52){fref(D['F'].get('asrp.ror-id'), frm)}"), ""]
     # Disclaimer
     out += [T("## Disclaimer", "## Отказ от ответственности"), "", T(
         "This is a memory map, not a publication: it records what documents say and how strongly, and does not review "
@@ -856,7 +859,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   f"В публичной памяти людей: {len(D['people'])}; только имя и публичная роль (ADR-0009): без контактов и портретов."),
                 "", T("| Name | Public role | Facts |", "| Имя | Публичная роль | Фактов |"), "|---|---|--:|"]
         for p in D["people"]:
-            out.append(f"| {page_link(frm, E[p['id']], lang)} | {role_of(p, lang)} | {E[p['id']]['nf']} |")
+            out.append(f"| {page_link(frm, E[p['id']], lang)} | {role_of(p, lang, frm=frm)} | {E[p['id']]['nf']} |")
     elif key == "publications":
         gw = {"own": T("ASRP's own imprint (asrp.science)", "собственный импринт ASRP (asrp.science)"),
               "doi": T("journal DOI", "DOI журнала"), "preprint": T("preprint (not peer-reviewed)", "препринт (без рецензирования)")}
@@ -876,8 +879,8 @@ def index_page(D: dict, key: str, lang: str) -> str:
             e = E[p["id"]]
             cav = T(" — title of the work, not a clinical validation", " — название работы, а не клиническая валидация") \
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
-            meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'])}" if p["year"] else "",
-                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])}") if x)
+            meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
+                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
             out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
@@ -889,7 +892,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
             e = E[p["id"]]
             sf = next((x for x in p["facts"] if re.search(r"stage|status|filed|подан", x["id"] + " " + str(x["claim"]), re.I)), None)
             stage = (f"{esc(sf.get('say_en' if en else 'say_ru') or sf['claim'])} ({T('as of', 'на')} {sf.get('as_of')}; "
-                     + T(f"not confirmed after {sf.get('checked')}", f"после {sf.get('checked')} не подтверждено") + f"){fref(sf)}"
+                     + T(f"not confirmed after {sf.get('checked')}", f"после {sf.get('checked')} не подтверждено") + f"){fref(sf, frm)}"
                      if sf else T(f"application; stage not documented publicly; not confirmed after {D['as_of']}",
                                   f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
             num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
@@ -899,8 +902,8 @@ def index_page(D: dict, key: str, lang: str) -> str:
                   "Работы других авторов, на которые ссылаются тексты и исследования ASRP; перечислены, чтобы по ссылкам можно было пройти."), "",
                 T("| Work |", "| Работа |"), "|---|"]
         for p in refs:
-            meta = " · ".join(x for x in (f"{p['year']}{fref(p['yfact'])}" if p["year"] else "",
-                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'])}") if x)
+            meta = " · ".join(x for x in (f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
+                                          f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
             out.append(f"| {esc(short_name(E[p['id']], not en, 90))}<br>{meta} |")
     elif key == "linkmap":
         n = D["n"]
@@ -1108,7 +1111,7 @@ def memory_jsonld(D: dict) -> dict:
             node["name"] = short_name(e) if len(e["name"]) > 90 else e["name"]
         g.append(node)
     for x in sorted(D["facts"], key=lambda x: x["id"]):
-        g.append({"@type": "Claim", "@id": f"{GH}#f-{x['id']}", "identifier": x["id"], "text": open_text(x.get("claim")),
+        g.append({"@type": "Claim", "@id": f"{GH}#f-{x['id']}", "url": fact_url(x), "identifier": x["id"], "text": open_text(x.get("claim")),
                   "about": {"@id": nid(x["_e"])}, "citation": public_cite(x.get("source")),
                   "dateCreated": str(x.get("as_of")), "dateModified": str(x.get("checked")),
                   "isPartOf": {"@id": f"{GH}#memory-map"},
@@ -1394,6 +1397,23 @@ def validate(files: dict[Path, str]) -> list[str]:
             errs.append(f"viewer edge not in memory.json: {k}")
             break
         ep[k] -= 1
+    # every Claim url, and every fact link in a generated page, ends in an anchor that fact_pages() wrote as <a id="...">
+    anchors = {p: set(re.findall(r'<a id="([^"]+)"></a>', t)) for p, t in files.items() if p.parent == ROOT / "docs/facts"}
+    claims = [n for n in doc["@graph"] if n.get("@type") == "Claim"]
+    for n in claims:
+        path, _, anc = n.get("url", "").partition("#")
+        if not path.startswith(BLOB + "docs/facts/") or anc not in anchors.get(ROOT / path[len(BLOB):], set()):
+            errs.append(f"Claim {n.get('identifier')}: url anchor not on the fact card: {n.get('url')}")
+        if n.get("@id") != f"{GH}#f-{n.get('identifier')}":
+            errs.append(f"Claim {n.get('identifier')}: @id changed")
+    for p, text in files.items():
+        if p.suffix != ".md":
+            continue
+        for fid, to in re.findall(r"\[\[f:([^\]]+)\]\]\(([^)\s]+)\)", text):
+            path, _, anc = to.partition("#")
+            t = ROOT / os.path.normpath(os.path.join(str(p.parent.relative_to(ROOT)), path))
+            if anc != fid or anc not in anchors.get(t, set()):
+                errs.append(f"fact link in {p.relative_to(ROOT)}: {to} has no anchor {fid}")
     # llms.txt links resolve to files of this tree
     for url in re.findall(r"\((https://github\.com/[^)]+)\)", files[ROOT / "llms.txt"]):
         if url.startswith(BLOB):
