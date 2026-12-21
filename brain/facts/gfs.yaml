@@ -54,7 +54,7 @@ facts:
   origin: fill:G3
   verified_by: provenance-auditor
   note: 'New version 2026-12-21 (ADR-0013): the old claim dated the first GFS filing 2024-11-27 ("by 52 days"), a date from
-    the marketing chronology; the Patents Hub card gives 2025-11-08 and lists no filing before 2025-06-20.'
+    the marketing chronology; the Patents Hub card gives 2025-11-08; the hub README table lists no filing before 2025-06-20.'
 - id: gfs.media-precursor-2024-06-10
   claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
     and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"

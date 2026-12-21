@@ -77,7 +77,7 @@
 | `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 9 | closed |
 | `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | unknown |
 | `era-2024-kz` | Era 2024: Kazakhstan entity, media licence | 0 | unknown |
-| `era-2025-patents` | Era 2025: first patent filings, accreditations, LLC reinstatement | 0 | unknown |
+| `era-2025-patents` | Era 2025: patent filings, accreditations, LLC reinstatement | 0 | unknown |
 | `era-2026-studies` | Era 2026: hyperbolic-field studies, self-published journal | 0 | unknown |
 
 ## event (13)

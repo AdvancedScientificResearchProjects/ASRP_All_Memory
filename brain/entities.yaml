@@ -899,8 +899,8 @@
   origin: closed ASRP materials
   visibility: public
 - id: era-2025-patents
-  name: 'Era 2025: first patent filings, accreditations, LLC reinstatement'
-  name_ru: 'Эра 2025: первые патентные подачи, аккредитации, восстановление LLC'
+  name: 'Era 2025: patent filings, accreditations, LLC reinstatement'
+  name_ru: 'Эра 2025: патентные подачи, аккредитации, восстановление LLC'
   kind: era
   status: unknown
   since: '2025'

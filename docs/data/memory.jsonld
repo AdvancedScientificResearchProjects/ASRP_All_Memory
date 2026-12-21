@@ -654,9 +654,9 @@
    "@type": "Thing",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2025-patents",
    "identifier": "era-2025-patents",
-   "name": "Era 2025: first patent filings, accreditations, LLC reinstatement",
+   "name": "Era 2025: patent filings, accreditations, LLC reinstatement",
    "additionalType": "era",
-   "alternateName": "Эра 2025: первые патентные подачи, аккредитации, восстановление LLC"
+   "alternateName": "Эра 2025: патентные подачи, аккредитации, восстановление LLC"
   },
   {
    "@type": "Thing",
