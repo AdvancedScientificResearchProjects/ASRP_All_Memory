@@ -562,8 +562,8 @@ The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/README.md#L11
-- **Say (EN):** The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.
-- **Говорить (RU):** Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.
+- **Say (EN):** The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.
+- **Говорить (RU):** Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены.
 - **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-11-20`
 
 <a id="f-asrp-media.repetition-pattern-2026-11-21"></a>

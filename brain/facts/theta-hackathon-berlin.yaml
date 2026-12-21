@@ -14,7 +14,6 @@ facts:
   say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
   ledger: C12
   supersedes: null
-  origin: closed ASRP materials
   note: no primary source found
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).
@@ -27,4 +26,3 @@ facts:
   say_en: GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025.
   say_ru: GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г.
   supersedes: null
-  origin: closed ASRP materials

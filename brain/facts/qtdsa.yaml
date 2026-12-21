@@ -18,7 +18,6 @@ facts:
     сенсорная линия гиперболической платформы.
   ledger: C24
   supersedes: qtdsa.c24-biochronal@2026-11-20
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'New version 2026-12-21 (round 4 not_supported recheck): say limited to the archived README (the conclusion is about
     that document only); pointer: README lines 5, 56-71, 98.'
@@ -36,7 +35,6 @@ facts:
   say_ru: QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
   ledger: C24
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: qtdsa.s-qtd-1
   claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
@@ -52,7 +50,6 @@ facts:
     железо не построено, прошивка не написана, данные не собраны'
   ledger: S-QTD-1
   supersedes: null
-  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
   verified_by: provenance-auditor
@@ -70,7 +67,6 @@ facts:
   say_ru: Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата
   ledger: S-QTD-2
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: qtdsa.s-qtd-3
   claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
@@ -84,7 +80,6 @@ facts:
   say_ru: В тексте не определён
   ledger: S-QTD-3
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: qtdsa.s-qtd-4
   claim: 'Not done: status ''concept and design stage''; planned structure (hardware/firmware/software/docs) not created;
@@ -103,7 +98,6 @@ facts:
     не опубликован.
   ledger: S-QTD-4
   supersedes: qtdsa.s-qtd-4@2026-11-20
-  origin: closed ASRP materials
   note: 'pointer fixed 2026-12-21 (round 3 verify): source unchanged; also (none) -> README_2026-11-19_pre-showcase.md:41,
     :44 New version 2026-12-21 (round 4 narrowing): say_ru was a fragment ("the README''s own status lines"); both languages
     now state the claim.'
@@ -121,7 +115,6 @@ facts:
     против «≤50 пс»; атомные часы Фазы 4 против эталонов GPSDO/рубидий/OCXO'
   ledger: QTD-1
   supersedes: null
-  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
@@ -139,7 +132,6 @@ facts:
     команды («TBD»); контакт для инвестиций («pending», без URL)
   ledger: QTD-2
   supersedes: null
-  origin: closed ASRP materials
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
@@ -157,7 +149,6 @@ facts:
     OPEN/FIGURES-страниц в репо нет (есть только EVIDENCE)
   ledger: QTD-3
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
 - id: qtdsa.definition
   claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
@@ -171,7 +162,6 @@ facts:
   say_en: QTDSA is a specification for a time-deviation sensor array, not a biological sensor.
   say_ru: QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор.
   supersedes: null
-  origin: closed ASRP materials
 - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
   claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public;
     role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.'
@@ -183,7 +173,6 @@ facts:
   say_en: The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.
   say_ru: Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.
   supersedes: null
-  origin: closed ASRP materials
   also:
   - closed ASRP materials
   verified_by: provenance-auditor

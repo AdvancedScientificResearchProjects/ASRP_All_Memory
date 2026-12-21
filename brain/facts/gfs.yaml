@@ -17,7 +17,6 @@ facts:
   say_ru: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
   ledger: MF-stale
   supersedes: null
-  origin: closed ASRP materials
 - id: gfs.definition
   claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate
     Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
@@ -33,7 +32,6 @@ facts:
     in the product.
   say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
   supersedes: null
-  origin: closed ASRP materials
 - id: gfs.idea-first-text-2024-10-06
   claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
     Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
