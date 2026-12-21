@@ -141,7 +141,8 @@
    "identifier": "asrp-art",
    "name": "ASRP.art",
    "additionalType": "project",
-   "alternateName": "ASRP.art — нейрофизиологическая оценка искусства"
+   "alternateName": "ASRP.art — нейрофизиологическая оценка искусства",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/asrp-art.md"
   },
   {
    "@type": "Thing",
@@ -149,7 +150,8 @@
    "identifier": "asrp-drift",
    "name": "ASRP.drift (PlayOne)",
    "additionalType": "project",
-   "alternateName": "ASRP.drift (PlayOne) — нейроинтеграция"
+   "alternateName": "ASRP.drift (PlayOne) — нейроинтеграция",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/asrp-drift.md"
   },
   {
    "@type": "Thing",
@@ -727,7 +729,8 @@
    "identifier": "global-forecasting-system",
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "additionalType": "study",
-   "alternateName": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ"
+   "alternateName": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/global-forecasting-system.md"
   },
   {
    "@type": "Thing",
@@ -735,7 +738,8 @@
    "identifier": "gms",
    "name": "Global Mental System (GMS)",
    "additionalType": "project",
-   "alternateName": "Global Mental System (GMS) — мета-кластер"
+   "alternateName": "Global Mental System (GMS) — мета-кластер",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/gms.md"
   },
   {
    "@type": "Thing",
@@ -751,7 +755,8 @@
    "identifier": "hyperbolic-agricultural",
    "name": "Hyperbolic_Field_Agricultural_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)"
+   "alternateName": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-agricultural.md"
   },
   {
    "@type": "Thing",
@@ -759,7 +764,8 @@
    "identifier": "hyperbolic-blood-plasma",
    "name": "Hyperbolic_Field_BloodPlasma_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)"
+   "alternateName": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-blood-plasma.md"
   },
   {
    "@type": "Thing",
@@ -767,7 +773,8 @@
    "identifier": "hyperbolic-daat-crystal",
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла"
+   "alternateName": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-daat-crystal.md"
   },
   {
    "@type": "Thing",
@@ -775,7 +782,8 @@
    "identifier": "hyperbolic-field",
    "name": "Hyperbolic field (research direction)",
    "additionalType": "direction",
-   "alternateName": "Гиперболическое поле (направление исследований)"
+   "alternateName": "Гиперболическое поле (направление исследований)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/hyperbolic-field.md"
   },
   {
    "@type": "Thing",
@@ -791,7 +799,8 @@
    "identifier": "hyperbolic-fish-caviar",
    "name": "Hyperbolic Field Fish Caviar Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)"
+   "alternateName": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-fish-caviar.md"
   },
   {
    "@type": "Thing",
@@ -799,7 +808,8 @@
    "identifier": "hyperbolic-plants",
    "name": "Hyperbolic Field Plants Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic Field Plants Study — растения (OSF)"
+   "alternateName": "Hyperbolic Field Plants Study — растения (OSF)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-plants.md"
   },
   {
    "@type": "Thing",
@@ -807,7 +817,8 @@
    "identifier": "hyperbolic-platform",
    "name": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
    "additionalType": "study",
-   "alternateName": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей"
+   "alternateName": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-platform.md"
   },
   {
    "@type": "Thing",
@@ -815,7 +826,8 @@
    "identifier": "hyperbolic-saccharomyces",
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи"
+   "alternateName": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-saccharomyces.md"
   },
   {
    "@type": "Thing",
@@ -849,7 +861,8 @@
    "identifier": "inspira-x",
    "name": "Inspira-X",
    "additionalType": "project",
-   "alternateName": "Inspira-X — двухканальный пневмограф + ЭКГ"
+   "alternateName": "Inspira-X — двухканальный пневмограф + ЭКГ",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/inspira-x.md"
   },
   {
    "@type": "Thing",
@@ -1226,6 +1239,7 @@
    "name": "Banchenko-Market — Funding for Fundamental Science via Blockchain",
    "additionalType": "work",
    "alternateName": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-banchenko-market.md",
    "sameAs": "https://doi.org/10.55186/2413046X_2023_8_8_414"
   },
   {
@@ -1250,6 +1264,7 @@
    "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
    "additionalType": "work",
    "alternateName": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-chrono-regulatory.md",
    "sameAs": "https://doi.org/10.66082/asrp-2026-003",
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
@@ -1318,6 +1333,7 @@
    "name": "Grivtsova stress diagnostics & management",
    "additionalType": "work",
    "alternateName": "Гривцова — диагностика и управление стрессом",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-grivtsova-stress.md",
    "sameAs": "https://doi.org/10.58372/2835-6276.1206"
   },
   {
@@ -1370,6 +1386,7 @@
    "name": "Reincarnation as an Object of Interdisciplinary Research",
    "additionalType": "work",
    "alternateName": "Реинкарнация как объект междисциплинарного исследования",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-reincarnation.md",
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
@@ -1390,7 +1407,8 @@
    "identifier": "qtdsa",
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
    "additionalType": "project",
-   "alternateName": "QTDSA — массив датчиков отклонения времени"
+   "alternateName": "QTDSA — массив датчиков отклонения времени",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/qtdsa.md"
   },
   {
    "@type": "Thing",
@@ -1948,7 +1966,8 @@
    "identifier": "school-media-journal",
    "name": "School, media and journal direction",
    "additionalType": "direction",
-   "alternateName": "Направление: школа, медиа, журнал"
+   "alternateName": "Направление: школа, медиа, журнал",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/school-media-journal.md"
   },
   {
    "@type": "Thing",
@@ -2175,7 +2194,8 @@
    "identifier": "uap",
    "name": "UAP direction (unidentified aerial phenomena)",
    "additionalType": "direction",
-   "alternateName": "Направление UAP (неопознанные аномальные явления)"
+   "alternateName": "Направление UAP (неопознанные аномальные явления)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/uap.md"
   },
   {
    "@type": "Thing",
@@ -2208,7 +2228,8 @@
    "identifier": "uap-reverse-engineering",
    "name": "UAP_Reverse_Engineering_Study",
    "additionalType": "project",
-   "alternateName": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом"
+   "alternateName": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/uap-reverse-engineering.md"
   },
   {
    "@type": "Thing",

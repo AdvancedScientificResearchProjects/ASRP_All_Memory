@@ -489,13 +489,19 @@ def _viz_links(c, x, y, w, s, T, M):
 def _viz_pages(c, x, y, w, s, T, M):
     rows = [(k if k.endswith(".md") else k + "/", n) for k, n in s["page_dirs"]]
     lab_w = max(text_w(l, M["body"], mono=True) for l, _ in rows) + 14
+    # one sheet per page; when the longest row would not fit, all rows shrink by the same step (rows stay comparable)
+    mx = max((n for _, n in rows), default=0) or 1
+    num_w = text_w(str(mx), M["body"], True) + 8
+    step = min(18.0, (w - lab_w - num_w) / mx)
+    if step < 4:
+        raise LayoutError(f"page rows do not fit: {mx} pages in {w - lab_w - num_w:.0f}px")
+    tw, cut = (13, 4) if step >= 18 else (round(max(2.0, step * 0.72), 1), round(min(4.0, step * 0.25), 1))
     for lbl, n in rows:
         c.text(x, y, lbl, M["body"], mono=True, maxw=lab_w)
-        tw, gap = 13, 5
         for k in range(n):
-            tx = x + lab_w + k * (tw + gap)
-            c.add(f'<path d="M{tx} {y - 14}h{tw - 4}l4 4v14h{-tw}z" class="f-ac"/>')
-        end = x + lab_w + max(n, 0) * (tw + gap)
+            tx = round(x + lab_w + k * step, 1)
+            c.add(f'<path d="M{tx:g} {y - 14}h{tw - cut:g}l{cut:g} {cut:g}v{18 - cut:g}h{-tw:g}z" class="f-ac"/>')
+        end = x + lab_w + max(n, 0) * step
         c.text(end + 4, y, str(n), M["body"], weight=700, maxw=x + w - end - 4)
         y += M["lh"] + 4
     return y - M["lh"] - 4
