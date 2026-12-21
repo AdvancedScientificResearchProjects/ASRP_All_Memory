@@ -301,6 +301,12 @@ def schema():
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
+    if not err:
+        import check_constraints
+        try:
+            err.extend(check_constraints.check(*check_constraints.load()))
+        except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
+            err.append(f"constraint input: {exc}")
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
