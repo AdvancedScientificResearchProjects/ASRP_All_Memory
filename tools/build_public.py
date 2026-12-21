@@ -1123,6 +1123,8 @@ def also_line(path: str, i: str) -> str:
         out.append(f"[chronology]({rel(path, 'pages/chronology.md')}) ({n} dated event{'s' if n != 1 else ''})")
     if x["ctx"].get(i):
         out.append("research context: " + ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
+    elif re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
+        out.append("[research context](#research-context)")  # the page has its own hand-written section
     return "> Also: " + " · ".join(out) if out else ""
 
 
@@ -1603,6 +1605,8 @@ def viewer(D: dict, mj: dict) -> str:
 def render(review_as_of=None) -> dict[Path, str]:
     D = load(review_as_of)
     _E_REF.clear()
+    global _XREF
+    _XREF = None
     _E_REF.update(D["E"])
     out: dict[Path, str] = {}
     vis = ROOT / "docs/assets/visuals"

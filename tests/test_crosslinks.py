@@ -17,6 +17,10 @@ class CrossLinksTest(unittest.TestCase):
         self.assertTrue(x["def"])
         self.assertTrue(set(x["def"].values()) <= slugs)
         self.assertEqual(len(set(x["def"].values())), len(x["def"]))  # one anchor per neuron, no collisions
+        every = [b.gh_slug(h) for h in re.findall(r"^#{1,6} (.*)$", text, re.M)]
+        self.assertEqual(len(every), len(set(every)))  # GitHub would add -1 to a repeated heading
+        for h in re.findall(r"^### (.*)$", text, re.M):
+            self.assertFalse(re.search(r"`|\*|\]\(", h), h)  # inline markup would change the anchor
 
     def test_also_line_targets_exist_and_are_english_reference_pages(self):
         x = b.cross_refs()

@@ -14,7 +14,7 @@ visibility: public
 
 > Neuron `uap` · kind `direction` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
-> Also: [definition](../definitions.md#uap-direction--uap)
+> Also: [definition](../definitions.md#uap-direction--uap) · [research context](#research-context)
 
 <!-- /build_public:nav -->
 
