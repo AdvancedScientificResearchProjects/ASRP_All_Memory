@@ -1211,17 +1211,17 @@ def memory_json(D: dict) -> dict:
 
 
 FACT_FIELDS = {
-    "id": "stable fact id <neuron>.<slug>; a new version keeps the id and names the old one in `supersedes` (id@as_of)",
+    "id": "stable fact id <neuron>.<slug>. Cite a Git commit with the id for exact wording.",
     "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
-    "as_of": "date the claim is true for", "checked": "legacy alias for last_verified_at",
+    "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
     "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
     "review_status": "scheduling state at meta.review_as_of. Unverifiable includes records without an applicable schedule.", "canonical_id": "permanent fact IRI",
     "short_id": "compact fact identifier", "provenance": "documented author, publisher and archive",
     "external": "ok | caveat | no — may it be said outside, and how", "say_en": "honest public wording", "say_ru": "the same in Russian",
     "value": "headline number of the claim, if any (number)", "unit": "unit of `value` (USD, count, families, …)",
-    "amount_public": "true when a money amount may be shown", "supersedes": "fact version this one replaces, id@as_of",
+    "amount_public": "true when a money amount may be shown", "supersedes": "predecessor reference (id@as_of or a retired id). The date alone cannot identify a revision or establish edit order.",
     "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
     "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
