@@ -86,6 +86,7 @@
 - [ADR-0013](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0013-owner-hub-of-a-property.md): Owner hub of a property: dates and stages come from the profile hub (accepted; in Russian)
 - [ADR-0014](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0014-facts-v-next.md): Reversible fact projection v-next (unknown; in Russian)
 - [ADR-0015](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0015-evidence-provenance.md): Evidence provenance in the public map (proposed; in Russian)
+- [ADR-0017](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0017-properties-by-type.md): Properties by entity type: applications, courses, studies (proposed; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications
