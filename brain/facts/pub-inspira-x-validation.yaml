@@ -6,6 +6,8 @@ facts:
     has self-published DOI 10.66082/asrp-2026-001 (article header ''Sept. 13, 2025'', journal DB record 2026-04-11; title
     checked against Crossref).'
   status: stated
+  derived_from: [doi:10.66082/asrp-2026-001]
+  independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478
@@ -52,6 +54,8 @@ facts:
     randomisation, blinding and statistical tests are not described; ''statistically significant'' with no p-value; no ethics
     or conflict-of-interest sections; self-published under ASRP''s own prefix.'
   status: proven
+  derived_from: [series:before-after]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478
@@ -70,6 +74,8 @@ facts:
   claim: 5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the
     Inspira-X row of table 4 differs from tables 1-2.
   status: proven
+  derived_from: [pub-inspira-x-validation.c18-design]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478
@@ -124,6 +130,8 @@ facts:
     or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments, and
     the article does not name those instruments or who measured.'
   status: proven
+  derived_from: [pub-inspira-x-validation.c18-design]
+  independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:478
@@ -176,6 +184,8 @@ facts:
   claim: The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the
     year 2026.
   status: stated
+  derived_from: [pub-inspira-x-validation.doi]
+  independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: '2026-04-11'
   checked: '2026-12-20'

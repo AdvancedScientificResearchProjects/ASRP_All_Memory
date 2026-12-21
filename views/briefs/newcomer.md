@@ -1162,21 +1162,19 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
 
 - The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
 
-- A pre-registration exists on OSF (10.17605/OSF.IO/JGT3H); it is not a publication. <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 - The only plant data so far belong to the agricultural study's pilot. (caveat) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study</b> (18)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study</b> (23)</summary>
 
 - The agricultural study has no quantitative results and makes no separate IP claim. <sub>[hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Agricultural pilot reports are not proof of a treatment effect. <sub>[hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
@@ -1189,6 +1187,11 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy. (caveat) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
 - The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026. (caveat) <sub>[hyperbolic-agricultural.photo-window-2026](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
 - One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference. (caveat) <sub>[hyperbolic-agricultural.radish-frame-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. (caveat) <sub>[hyperbolic-agricultural.reanalysis-area](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area)</sub>
+- The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. (caveat) <sub>[hyperbolic-agricultural.reanalysis-classifier](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier)</sub>
+- The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials. (caveat) <sub>[hyperbolic-agricultural.reanalysis-coherence](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence)</sub>
+- The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect. (caveat) <sub>[hyperbolic-agricultural.reanalysis-density](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density)</sub>
+- The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs. (caveat) <sub>[hyperbolic-agricultural.reanalysis-panel](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel)</sub>
 - The agricultural study has no quantitative RCT results; the stated target ranges are plans. (caveat) <sub>[hyperbolic-agricultural.s-agr-1](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-1)</sub>
 - A blind-LLM preference for the treated radish side was seen in one frame; it is descriptive and not confirmed by pixel metrics. <sub>[hyperbolic-agricultural.s-agr-2](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2)</sub>
 - Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. <sub>[hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)</sub>
@@ -1199,7 +1202,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (20)</summary>
+<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (22)</summary>
 
 - The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
 - The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. (caveat) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
@@ -1214,6 +1217,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - The plasma study repository is public on GitHub. (caveat) <sub>[hyperbolic-blood-plasma.live-repo-2026-11-20](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.live-repo-2026-11-20)</sub>
 - A 26 Feb 2026 LLM analysis of plasma photos was done; the study itself rejects the computer-vision clot detector as unreliable. <sub>[hyperbolic-blood-plasma.llm-report-2026-02-26](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.llm-report-2026-02-26)</sub>
 - The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). (caveat) <sub>[hyperbolic-blood-plasma.osf-prereg-8q42f](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)</sub>
+- For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect. (caveat) <sub>[hyperbolic-blood-plasma.reanalysis-selection](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection)</sub>
+- The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements. (caveat) <sub>[hyperbolic-blood-plasma.reanalysis-tail](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail)</sub>
 - The plasma dataset (7 participants, 101 photos) exists as described in its README. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-1](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
 - The 11-of-19 result is one model run and cannot be separated from position preference. <sub>[hyperbolic-blood-plasma.s-blp-2](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2)</sub>
 - Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict. <sub>[hyperbolic-blood-plasma.s-blp-3](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3)</sub>
@@ -1224,18 +1229,18 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (30)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (33)</summary>
 
 - The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
-- The yeast +83% rests on two cycles only. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
+- The reported +83% is a two-cycle image count contrast sensitive to label matching. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - The yeast preregistration file was committed after the data, so it is not a prospective preregistration. <sub>[hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3. (caveat) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures. (caveat) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - The pilot had 48 dishes: four per condition in each of three cycles. (caveat) <sub>[hyperbolic-saccharomyces.dishes-48](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
-- The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
+- The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Yeast imaging took place 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - The yeast study repository is public on GitHub. (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
@@ -1249,6 +1254,9 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood. (caveat) <sub>[hyperbolic-saccharomyces.protocol-exposure-conditions](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-exposure-conditions)</sub>
 - The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are not written down. (caveat) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
 - Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point. (caveat) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
+- The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-correlation](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation)</sub>
+- The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
+- The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
 - Yeast cell density at 100x in cycles 2-3 was +83 % for CH17; this is preliminary. <sub>[hyperbolic-saccharomyces.s-sac-1](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
 - Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - Fermentation kinetics were not measured; the study contains only cell-density data. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-3](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
@@ -1280,11 +1288,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (8)</summary>
+<details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (9)</summary>
 
 - QTDSA exists only as a specification; it is not tied to any ASRP patent filing. <sub>[qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only)</sub>
 - QTDSA is a specification for a time-deviation sensor array, not a biological sensor. (caveat) <sub>[qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition)</sub>
 - QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. (caveat) <sub>[qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components)</sub>
+- The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. (caveat) <sub>[qtdsa.reanalysis-readout](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout)</sub>
 - QTDSA is a concept document only: no hardware, firmware, data or patent application. (caveat) <sub>[qtdsa.s-qtd-1](../../docs/facts/qtdsa.md#qtdsa.s-qtd-1)</sub>
 - QTDSA specifications are design targets with no hardware or measurements. (caveat) <sub>[qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2)</sub>
 - 'Quantum-Grade' in the QTDSA name is not defined in the document. (caveat) <sub>[qtdsa.s-qtd-3](../../docs/facts/qtdsa.md#qtdsa.s-qtd-3)</sub>
@@ -1313,7 +1322,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study</b> (17)</summary>
+<details><summary><b>UAP Reverse Engineering Study</b> (19)</summary>
 
 - An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>[uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
@@ -1324,6 +1333,8 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source. (caveat) <sub>[uap-reverse-engineering.pursue-r01-163-files-161-records](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records)</sub>
 - Release 2 adds 64 records, mostly video, with three agencies not present in Release 1. (caveat) <sub>[uap-reverse-engineering.pursue-r02-composition](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition)</sub>
 - The archive draws on records of seven US agencies across two releases (225 records). (caveat) <sub>[uap-reverse-engineering.pursue-seven-agencies](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies)</sub>
+- The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin. (caveat) <sub>[uap-reverse-engineering.reanalysis-score](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score)</sub>
+- The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention. (caveat) <sub>[uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd)</sub>
 - The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken. <sub>[uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
 - The AI control test neither confirms nor excludes an anomalous origin of the artifact. <sub>[uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - The UAP CV pipeline exists but cannot be reproduced: the source photo is missing. <sub>[uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
@@ -1438,7 +1449,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - The 2023 induction paper states that all participants consented to data processing and publication of results. (caveat) <sub>[banchenko-dream-research.induction-paper-consent-line](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not raise lucidity. <sub>[banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
-- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator. <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - The 2023 pilot linked participants in six countries across time zones. (caveat) <sub>[banchenko-dream-research.sync-map-figure](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
 - In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 - The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates. (caveat) <sub>[banchenko-dream-research.sync-viewing-dates-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)</sub>
@@ -1463,12 +1474,6 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 <details><summary><b>Mnemonic Dream Synchronization Method (Banchenko)</b> (1)</summary>
 
 - A mnemonic method for synchronising dreams between participants, described in publication #6. (caveat) <sub>[mnemonic-dream-synchronization.definition](../../docs/facts/mnemonic-dream-synchronization.md#mnemonic-dream-synchronization.definition)</sub>
-
-</details>
-
-<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
-
-- osf.io/Jgt3h is an OSF pre-registration dated 22 April 2026, not a publication. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 

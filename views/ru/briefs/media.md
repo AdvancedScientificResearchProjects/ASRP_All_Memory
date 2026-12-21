@@ -898,21 +898,19 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
 
 - Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан. (с оговоркой) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
-- На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (2)</summary>
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
 
-- На OSF есть предрегистрация (10.17605/OSF.IO/JGT3H); это не публикация. <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 - Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования. (с оговоркой) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (18)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (23)</summary>
 
 - В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет. <sub>[hyperbolic-agricultural.c21-no-results](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Пилотные отчёты по агро не доказывают эффекта обработки. <sub>[hyperbolic-agricultural.c21-pilot](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
@@ -925,6 +923,11 @@
 - Есть только одна подписанная пара фото «облучённые/контроль», и контрольный лоток в ней покрыт плесенью. (с оговоркой) <sub>[hyperbolic-agricultural.photo-set-labelled-pair](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-set-labelled-pair)</sub>
 - Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля 2026. (с оговоркой) <sub>[hyperbolic-agricultural.photo-window-2026](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026)</sub>
 - На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли. (с оговоркой) <sub>[hyperbolic-agricultural.radish-frame-design](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.radish-frame-design)</sub>
+- Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-area](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area)</sub>
+- Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-classifier](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier)</sub>
+- Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-coherence](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence)</sub>
+- Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-density](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density)</sub>
+- Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять. (с оговоркой) <sub>[hyperbolic-agricultural.reanalysis-panel](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel)</sub>
 - Количественных результатов RCT нет; целевые диапазоны (T50 −20–40 %, всхожесть +10–20 %) — планы, не данные - Прямо в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-1](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-1)</sub>
 - Редис: 10 из 10 прогонов слепой LLM выбрали обработанную сторону; пиксельные метрики не подтвердили - Один модельный ряд на одном кадре, прогоны не независимы; p — только описательный <sub>[hyperbolic-agricultural.s-agr-2](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-2)</sub>
 - Паттерн-анализ 52 кадров (34 контроль/18 обработка): balanced accuracy 0.921, perm. p=0.001; слепая LLM-панель 51 % (шанс) - Кадровый уровень с утечкой (признано отчётом); вывод отчёта — «distinguishable, но не доказательство эффекта» (pseudoreplication); greenness 02.07 не воспроизвелась (g_chroma 0.514 vs 0.517) <sub>[hyperbolic-agricultural.s-agr-3](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)</sub>
@@ -935,7 +938,7 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (20)</summary>
+<details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (22)</summary>
 
 - Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
 - Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено. (с оговоркой) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
@@ -950,6 +953,8 @@
 - Репозиторий исследования плазмы открыт на GitHub. (с оговоркой) <sub>[hyperbolic-blood-plasma.live-repo-2026-11-20](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.live-repo-2026-11-20)</sub>
 - 26 февраля 2026 г. выполнен LLM-анализ фото плазмы; само исследование отвергает CV-детектор сгустков как ненадёжный. <sub>[hyperbolic-blood-plasma.llm-report-2026-02-26](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.llm-report-2026-02-26)</sub>
 - У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E). (с оговоркой) <sub>[hyperbolic-blood-plasma.osf-prereg-8q42f](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)</sub>
+- Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен. (с оговоркой) <sub>[hyperbolic-blood-plasma.reanalysis-selection](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection)</sub>
+- Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. (с оговоркой) <sub>[hyperbolic-blood-plasma.reanalysis-tail](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail)</sub>
 - Набор данных по плазме (7 участников, 101 фото) существует как описан в его README. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-1](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-1)</sub>
 - Один слепой прогон Gemini выбрал канал 19 в 11 из 19 триплетов (B=11, A=5, C=3) - Не отделим от предпочтения позиции: метки фиксированного порядка A контроль / B ch19 / C ch21, shuffle нет <sub>[hyperbolic-blood-plasma.s-blp-2](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2)</sub>
 - CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462) <sub>[hyperbolic-blood-plasma.s-blp-3](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-3)</sub>
@@ -960,18 +965,18 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (30)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (33)</summary>
 
 - В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - Один из трёх циклов по дрожжам противоречит результату. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
-- +83% по дрожжам основано всего на двух циклах. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
+- Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация. <sub>[hyperbolic-saccharomyces.c20-prereg](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128. (с оговоркой) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3. (с оговоркой) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом цифры. (с оговоркой) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов. (с оговоркой) <sub>[hyperbolic-saccharomyces.dishes-48](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - Клетки реально подсчитаны на 398 из 972 снимков; остальные показатели охватывают больше снимков. (с оговоркой) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
-- Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
+- Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Съёмка дрожжей проведена 19-22 апреля 2026 г. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. (с оговоркой) <sub>[hyperbolic-saccharomyces.literature-base-40](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - Репозиторий исследования дрожжей открыт на GitHub. (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
@@ -985,6 +990,9 @@
 - Чашки облучали 80 минут в тёмном подвале при 10 C; где стояли контрольные чашки, в протоколе не сказано. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-exposure-conditions](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-exposure-conditions)</sub>
 - В пилоте использованы обычные сухие пекарские дрожжи из магазина в двух средах (нейтральной и питательной); состав сред не записан. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
 - Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента времени. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
+- Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-correlation](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation)</sub>
+- Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
+- Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
 - Плотность клеток на поле 100×, циклы 2–3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (−21 %); пересчитано из CSV, равно отчёту - Предварительно; ранг CH17=1, CH21=4 в обоих циклах с данными 100× <sub>[hyperbolic-saccharomyces.s-sac-1](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
 - Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно ≥5 циклов в одном протоколе съёмки <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-3](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
@@ -1001,11 +1009,12 @@
 
 </details>
 
-<details><summary><b>QTDSA — массив датчиков отклонения времени</b> (8)</summary>
+<details><summary><b>QTDSA — массив датчиков отклонения времени</b> (9)</summary>
 
 - QTDSA существует только как спецификация и не связан с патентными заявками ASRP. <sub>[qtdsa.c24-readme-only](../../../docs/facts/qtdsa.md#qtdsa.c24-readme-only)</sub>
 - QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор. (с оговоркой) <sub>[qtdsa.definition](../../../docs/facts/qtdsa.md#qtdsa.definition)</sub>
 - QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено. (с оговоркой) <sub>[qtdsa.design-components](../../../docs/facts/qtdsa.md#qtdsa.design-components)</sub>
+- В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно. (с оговоркой) <sub>[qtdsa.reanalysis-readout](../../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout)</sub>
 - Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам: железо не построено, прошивка не написана, данные не собраны (с оговоркой) <sub>[qtdsa.s-qtd-1](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-1)</sub>
 - Цели дизайна без аппаратуры и измерений; формула не валидирована; ни одна фаза не начата (с оговоркой) <sub>[qtdsa.s-qtd-2](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-2)</sub>
 - В тексте не определён (с оговоркой) <sub>[qtdsa.s-qtd-3](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-3)</sub>
@@ -1022,7 +1031,7 @@
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (17)</summary>
+<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (19)</summary>
 
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>[uap-reverse-engineering.control-test-numbers](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
@@ -1033,6 +1042,8 @@
 - Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике. (с оговоркой) <sub>[uap-reverse-engineering.pursue-r01-163-files-161-records](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r01-163-files-161-records)</sub>
 - Второй выпуск добавляет 64 записи, в основном видео, и три ведомства, которых не было в первом. (с оговоркой) <sub>[uap-reverse-engineering.pursue-r02-composition](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-r02-composition)</sub>
 - Архив опирается на записи семи ведомств США в двух выпусках (225 записей). (с оговоркой) <sub>[uap-reverse-engineering.pursue-seven-agencies](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-seven-agencies)</sub>
+- По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение. (с оговоркой) <sub>[uap-reverse-engineering.reanalysis-score](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score)</sub>
+- Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения. (с оговоркой) <sub>[uap-reverse-engineering.reanalysis-sd](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd)</sub>
 - ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет <sub>[uap-reverse-engineering.s-uap-1](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
 - ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - 10-стадийный CV-пайплайн существует как код, выходы стадий закоммичены; OSINT-метод к Лазару: проходит только Element 115 как стандартная физика - Исходное фото `data/raw/UAP-FRAG-001.jpg` отсутствует (Issue #4) — пайплайн из клона не воспроизвести <sub>[uap-reverse-engineering.s-uap-3](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
@@ -1171,7 +1182,7 @@
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. (с оговоркой) <sub>[banchenko-dream-research.induction-paper-consent-line](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - Трек 2: 366 снов 2023-05-05…2023-07-30; 164 до и 202 после синхронизации (+23 %); люцидные 62 → 48 - Статья сама: синхронизация не повышает люцидность; авторы признают малую выборку; финансирования не было <sub>[banchenko-dream-research.s-drm-1](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
-- Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - Пилот 2023 года связал участников из шести стран в разных часовых поясах. (с оговоркой) <sub>[banchenko-dream-research.sync-map-figure](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-map-figure)</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>[banchenko-dream-research.sync-pilot-adherence](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 - Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами. (с оговоркой) <sub>[banchenko-dream-research.sync-viewing-dates-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023)</sub>

@@ -140,8 +140,8 @@ The earliest text that describes processing blood plasma in hyperbolically modul
 
 The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers the timing question with 'Registration prior to creation of data', while the plasma data README dates the first session 2026-01-24; the two records disagree by one day. One answer field still holds the unedited OSF template example (cane sugar, 'brownie enjoyment index').
 
-- **Status:** proven · **as of** 2026-11-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: no
+- **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration of the results reported later.
 - **Говорить (RU):** Рамочная регистрация OSF по плазме и первая сессия сбора данных разнесены на один день; это не предрегистрация позднее описанных результатов.
 
@@ -151,10 +151,11 @@ The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-0
 
 The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection, and it is a single run mixing model variants.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L108
-- **Say (EN):** Critical premise; strongest support E1 (9 supporting, 5 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 5 выводов).
+- **Say (EN):** The plasma study record describes its strongest image-rating result as a single run that pooled model variants. A fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
+- **Говорить (RU):** В записи исследования плазмы самый сильный результат оценки изображений получен в одном запуске, объединившем варианты модели. Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает эффект воздействия на плазму.
+- **Replaces:** `hyperbolic-blood-plasma.k-best-llm-run-confounded@2026-12-07`
 
 <a id="hyperbolic-blood-plasma.k-context"></a>
 
@@ -173,10 +174,11 @@ No independent literature exists on hyperbolic-field emitters, "time acceleratio
 
 No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect is judged only from photographs.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L46
-- **Say (EN):** Critical premise; strongest support E1 (6 supporting, 2 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 2 выводов).
+- **Say (EN):** The plasma study record says coagulation was assessed solely from photographs. It reports no direct coagulation measurements.
+- **Говорить (RU):** Согласно записи исследования плазмы, свёртывание оценивали только по фотографиям. Прямых измерений свёртывания в записи нет.
+- **Replaces:** `hyperbolic-blood-plasma.k-direct-measurement-absent@2026-12-07`
 
 <a id="hyperbolic-blood-plasma.k-evidence"></a>
 
@@ -195,10 +197,11 @@ Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 
 
 The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects its own detector), photo angles are not standardised, and the LLM rater was not blinded.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L224
-- **Say (EN):** Critical premise; strongest support E1 (16 supporting, 12 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 16, подрывают 12 выводов).
+- **Say (EN):** The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons do not establish a treatment effect.
+- **Говорить (RU):** Запись исследования плазмы характеризует различия на изображениях как описательные. Независимыми единицами являются доноры. В записи указано, что проверки статистической значимости и валидации сегментации не было, ракурсы различались, а оценку проводили без ослепления. Сравнения не устанавливают эффект воздействия.
+- **Replaces:** `hyperbolic-blood-plasma.k-image-metrics-not-a-test@2026-12-07`
 
 <a id="hyperbolic-blood-plasma.k-other-models-at-chance"></a>
 
@@ -206,10 +209,11 @@ The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one p
 
 The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of 19, "suggestive but inconclusive", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution or on tube-context cues.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L152
-- **Say (EN):** Critical premise; strongest support E1 (14 supporting, 11 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 14, подрывают 11 выводов).
+- **Say (EN):** The plasma study record places the other blinded language-model results and all computer-vision and machine-learning results at or below chance. It describes the strongest computer-vision result as suggestive but inconclusive.
+- **Говорить (RU):** В записи исследования плазмы результаты остальных языковых моделей при слепой оценке и всех моделей компьютерного зрения и машинного обучения находятся на случайном уровне или ниже. Лучший результат компьютерного зрения охарактеризован как указание на возможную закономерность без убедительного подтверждения.
+- **Replaces:** `hyperbolic-blood-plasma.k-other-models-at-chance@2026-12-07`
 
 <a id="hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured"></a>
 
@@ -217,10 +221,11 @@ The other blinded LLM providers and every CV/ML model are at or below chance (be
 
 The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were never measured, and the registration was made after the first donor session.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L76
-- **Say (EN):** Critical premise; strongest support E1 (6 supporting, 1 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 6, подрывают 1 выводов).
+- **Say (EN):** According to the plasma study record, registration followed the first donor session and the registered primary outcomes were never measured. The study did not verify the live registry entry against its local copy.
+- **Говорить (RU):** Согласно записи исследования плазмы, регистрация состоялась после первой сессии с донором, а зарегистрированные первичные исходы не измерялись. Авторы исследования не сверяли действующую запись реестра с её локальной копией.
+- **Replaces:** `hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured@2026-12-07`
 
 <a id="hyperbolic-blood-plasma.k-sources"></a>
 
@@ -250,8 +255,8 @@ An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into 
 
 On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data file or report changed.
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/6f4f4b695fd7a26796eb9503bc2f215ab5f899f2/guide/EVIDENCE.md#L48
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
 - **Say (EN):** The plasma study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий исследования плазмы открыт на GitHub.
 
@@ -283,8 +288,8 @@ Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min
 
 Clocks: photo EXIF times and protocol times mismatch for several donors (photos before or within the irradiation window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date 25.01.2026 vs an earlier donor log.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/data/
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше/вместе с окном облучения у четырёх; сдвиг ≈3 ч согласовал бы, но не задокументирован) — ось времени свёртывания построить нельзя; дата OSF 25.01.2026 против более раннего лога донора
 
@@ -305,8 +310,8 @@ Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 'samples', 
 
 Within reports: the 02-25 report says ch19 has highest lysis but its table gives ch21 higher (0.626 vs 0.595); 03-12 ranks ch19 > ch21 > control though Gemini's row has control 26.3 % above ch21 15.8 %; issue 5 fibrinogen 'In Progress' yet r=0.72; PT/APTT 'Complete' with 'planned' folders; '8 LLM+CV models' vs 4 provider families.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/reports/
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21 > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72; PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров
 
@@ -342,6 +347,30 @@ Since the README rewrite of 2026-11-19 the study front page says there is no clo
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L78
 - **Say (EN):** The plasma study itself says clotting was never measured and that it only generates hypotheses.
 - **Говорить (RU):** Исследование плазмы само пишет, что свёртываемость не измерялась и что оно только порождает гипотезы.
+
+<a id="hyperbolic-blood-plasma.reanalysis-selection"></a>
+
+### `hyperbolic-blood-plasma.reanalysis-selection`
+
+For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/diagnostics.tsv#L2)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
+- **Say (EN):** For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
+- **Говорить (RU):** Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен.
+
+<a id="hyperbolic-blood-plasma.reanalysis-tail"></a>
+
+### `hyperbolic-blood-plasma.reanalysis-tail`
+
+The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** no · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L8)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
+- **Say (EN):** The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
+- **Говорить (RU):** Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
 
 <a id="hyperbolic-blood-plasma.s-blp-1"></a>
 

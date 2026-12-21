@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field plants study**
 
-> Neuron `hyperbolic-plants` · kind `project` · 2 public facts (1 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/hyperbolic-plants.yaml`](../../brain/facts/hyperbolic-plants.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-plants` · kind `project` · 2 public facts (0 documented, 1 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-plants.yaml`](../../brain/facts/hyperbolic-plants.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -29,7 +29,7 @@ The plants study is named in ASRP's hyperbolic-field study family. The only plan
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| Pre-registration | A pre-registration is declared for this study in memory [f:hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h). Which OSF record the declared identifier resolves to, and whether it was made before or after data, is not documented in public facts; the identifier is therefore not repeated here. |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) is an OSF project on yeast, not a registration. It does not establish pre-registration of this study. |
 | Raw data public | The plant material found in memory sits in the agricultural study repository [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural). |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
@@ -43,14 +43,14 @@ The plants study is named in ASRP's hyperbolic-field study family. The only plan
 
 ## Known problems recorded in memory
 - Unresolved: whether the plants study and the agricultural study are one study [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
-- The declared pre-registration is described as "not a publication" [f:hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h); its target record is not confirmed in public facts.
+- A project DOI alone does not verify registration or timing relative to data collection.
 
 ## What it does not show
 - Any result: the only plant data so far belong to the agricultural study's pilot [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
 
 ## Not documented
 - Hypothesis, design, sample, intervention and outcomes.
-- Which OSF record the declared pre-registration refers to.
+- A dated registration record for the plant study.
 
 ## Built on
 - Not documented.

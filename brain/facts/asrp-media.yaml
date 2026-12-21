@@ -143,18 +143,22 @@ facts:
   - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:7
   verified_by: provenance-auditor
 - id: asrp-media.no-journal-links
-  claim: None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's
-    journal-creator mention).
+  claim: 'At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none
+    carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its
+    interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot.'
   status: open
-  source: sources/knowledge/media-documents/documents/
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3-7
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: No documented media-to-journal link exists.
-  say_ru: Документированной связи медиа—журнал нет.
-  supersedes: null
+  say_en: In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview;
+    no article cites a journal DOI.
+  say_ru: В 31 английском тексте медиа, проверенном 2026-12-21, сайт журнала назван и дан ссылкой один раз, в одном интервью; ни одна статья
+    не ссылается на DOI журнала.
+  supersedes: asrp-media.no-journal-links@2026-11-20
   origin: fill:G4
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (round 3 verify, top-5 #5): dated and sized; source pointed at the lines instead of the folder.'
 - id: asrp-media.journal-listed-as-channel
   claim: The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style articles'.
   status: stated
@@ -238,8 +242,8 @@ facts:
   as_of: '2026-12-13'
   checked: '2026-12-13'
   external: ok
-  say_en: The media archive holds 29 articles in English and Russian.
-  say_ru: В медиа-архиве 29 статей на английском и русском.
+  say_en: As of 2026-12-13 the media archive held 29 articles in English and Russian.
+  say_ru: На 2026-12-13 в медиа-архиве было 29 статей на английском и русском.
   origin: agent:2026-12-13
   note: 'Source form: schema allows a URL source for proven only when the fact id contains ".repo-" (check.py); the rename
     is visible via gh api repos/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents -q .full_name (returns the new
@@ -275,14 +279,18 @@ facts:
     (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase
     with an affiliate commission, with no amount or receipt.
   status: stated
-  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:67-84
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:77
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:87-93
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:98
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Banner cross-promotion is a design; one affiliate sale is claimed without records.
   say_ru: Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
   supersedes: null
   origin: agent:whole-2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): PATHS_TO_MONEY_PRODUCTS.md:67-84 -> PATHS_TO_MONEY_PRODUCTS.md:77"
 - id: asrp-media.about-us-seven-topics-stated
   claim: The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence
     table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
@@ -697,13 +705,12 @@ facts:
   claim: 'The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications;
     link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.'
   status: stated
-  source: sources/press/README.md:10
+  source: sources/press/README.md:11
   as_of: '2026-12-14'
-  checked: '2026-12-19'
+  checked: '2026-12-21'
   external: caveat
   say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.'
   say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.'
   supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
   origin: agent:2026-12-19
-  note: Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older.
-    The earlier count (29 mentions to 2024-06-10) was right for its as_of.
+  note: "Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older. The earlier count (29 mentions to 2024-06-10) was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11"

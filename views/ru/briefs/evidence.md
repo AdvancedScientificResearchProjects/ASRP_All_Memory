@@ -9,9 +9,23 @@
 
 Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.
 
-Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md).
+## [Карта доказательств](../evidence-map.md)
 
-Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только proven-факты и только без отрицания в тексте. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются.
+Учитываются только отобранные публичные факты. Серии считаются по исходным данным, включая косвенные и отрицательные результаты. Количество серий не показывает, сколько раз подтверждён эффект. Для внешнего повтора нужна отдельная проверка того же исхода. Ноль означает, что в выборке такой проверки нет.
+
+| Тема | Факты | Серии | Внешние повторы | Эхо в прессе |
+|---|---:|---:|---:|---:|
+| Гиперболическое поле | 25 | 3 | 0 | 0 |
+| Синхронизация снов | 8 | 1 | 0 | 2 |
+| Inspira-X | 5 | 1 | 0 | 0 |
+| GFS / GMS | 8 | 1 | 0 | 1 |
+| Кристалл Даат · контекст | 4 | 0 | 0 | 0 |
+| UAP | 5 | 1 | 0 | 0 |
+| **Всего** | 55 | 7 | 0 | 3 |
+
+## Все направления
+
+Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (факт описывает измерение или набор данных с числами; определено по формулировке, может ошибаться) -> повторено (независимо воспроизведено). До «измерено» и «повторено» доходят только proven-факты с приоритетом проверенного внешнего повтора. При оценке по тексту исключаются отрицания. Ступени выводятся по правилу; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт. Внешняя литература (не работа ASRP) и нейроны без направления не оцениваются.
 
 | направление | заявлено | задокументировано | измерено | повторено | открыто | опровергнуто |
 |---|---|---|---|---|---|---|
@@ -22,9 +36,9 @@
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 52 | 88 | 5 | 0 | 5 | 1 |
+| rnd | 65 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
-| science | 14 | 17 | 4 | 0 | 0 | 0 |
+| science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
 
@@ -277,14 +291,14 @@
 </details>
 
 
-### задокументировано (88)
+### задокументировано (86)
 
-Фактов: 88; строки — на страницах нейронов и в справках по ролям.
+Фактов: 86; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (52)
+### заявлено (65)
 
-Фактов: 52; строки — на страницах нейронов и в справках по ролям.
+Фактов: 65; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (5)
@@ -320,11 +334,23 @@
 </details>
 
 
-### Опровергнутые утверждения - дана поправка (1)
+### Опровергнутые утверждения - дана поправка (3)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -402,12 +428,11 @@
 Ни один факт не документирует независимое повторение.
 
 
-### измерено (4)
+### измерено (3)
 
-<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (3)</summary>
+<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (2)</summary>
 
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
-- Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1 <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>[banchenko-dream-research.sync-pilot-adherence](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 
 </details>
@@ -419,20 +444,26 @@
 </details>
 
 
-### задокументировано (17)
+### задокументировано (18)
 
-Фактов: 17; строки — на страницах нейронов и в справках по ролям.
+Фактов: 18; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (14)
+### заявлено (13)
 
-Фактов: 14; строки — на страницах нейронов и в справках по ролям.
+Фактов: 13; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (0)
 
 
-### Опровергнутые утверждения - дана поправка (0)
+### Опровергнутые утверждения - дана поправка (1)
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
 
 
 ### Сырые данные: что говорят факты
@@ -685,3 +716,21 @@
 
 
 Нейроны без направления: фактов 124, не оцениваются.
+
+## Воспроизводится ли расчёт?
+
+Сверка опубликованных чисел. Совпадение не подтверждает эффект независимо.
+
+- **[зависит от расчёта](../../../tools/reproductions/agro/sensitivity.tsv#L2)** · Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. [`hyperbolic-agricultural.reanalysis-area`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [код](../../../tools/reproductions/agro/reproduce.py)
+- **[недостаточно данных](../../../tools/reproductions/agro/results.tsv#L41)** · Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921. [`hyperbolic-agricultural.reanalysis-classifier`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [код](../../../tools/reproductions/agro/reproduce.py)
+- **[нет](../../../tools/reproductions/agro/results.tsv#L38)** · Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами. [`hyperbolic-agricultural.reanalysis-coherence`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence) · [код](../../../tools/reproductions/agro/reproduce.py)
+- **[да](../../../tools/reproductions/agro/sensitivity.tsv#L3)** · Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений. [`hyperbolic-agricultural.reanalysis-density`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density) · [код](../../../tools/reproductions/agro/reproduce.py)
+- **[да](../../../tools/reproductions/agro/results.tsv#L4)** · Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять. [`hyperbolic-agricultural.reanalysis-panel`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel) · [код](../../../tools/reproductions/agro/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/aggregate/diagnostics.tsv#L2)** · Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен. [`hyperbolic-blood-plasma.reanalysis-selection`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [код](../../../tools/reproductions/aggregate/reproduce.py)
+- **[нет](../../../tools/reproductions/aggregate/results.tsv#L8)** · Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. [`hyperbolic-blood-plasma.reanalysis-tail`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [код](../../../tools/reproductions/aggregate/reproduce.py)
+- **[да](../../../tools/reproductions/yeast/dependence.tsv#L3)** · Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [код](../../../tools/reproductions/yeast/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/yeast/results.tsv#L19)** · Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. [`hyperbolic-saccharomyces.reanalysis-count`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [код](../../../tools/reproductions/yeast/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/yeast/mix.tsv#L4)** · Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. [`hyperbolic-saccharomyces.reanalysis-mix`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [код](../../../tools/reproductions/yeast/reproduce.py)
+- **[недостаточно данных](../../../tools/reproductions/qtdsa/results.tsv#L20)** · В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно. [`qtdsa.reanalysis-readout`](../../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [код](../../../tools/reproductions/qtdsa/reproduce.py)
+- **[да](../../../tools/reproductions/aggregate/results.tsv#L34)** · По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение. [`uap-reverse-engineering.reanalysis-score`](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [код](../../../tools/reproductions/aggregate/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/aggregate/results.tsv#L39)** · Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения. [`uap-reverse-engineering.reanalysis-sd`](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [код](../../../tools/reproductions/aggregate/reproduce.py)

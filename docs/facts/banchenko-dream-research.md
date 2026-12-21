@@ -30,10 +30,11 @@ The 2023 induction paper states (p. 4) that all experimental procedures complied
 
 In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21 to 55 and total dreams from 164 to 202.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 3 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 3 выводов).
+- **Say (EN):** The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
+- **Говорить (RU):** В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
+- **Replaces:** `banchenko-dream-research.k-content-change@2026-12-07`
 
 <a id="banchenko-dream-research.k-lucid-not-raised"></a>
 
@@ -41,10 +42,11 @@ In the pilot, dream content changed after the waking-state synchronization: grou
 
 In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+- **Say (EN):** The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
+- **Говорить (RU):** По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные сновидения.
+- **Replaces:** `banchenko-dream-research.k-lucid-not-raised@2026-12-07`
 
 <a id="banchenko-dream-research.k-pilot-small-uncontrolled"></a>
 
@@ -52,10 +54,11 @@ In the pilot, synchronization did not raise the number of lucid dreams: it fell 
 
 The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that synchronization caused the change.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** Critical premise; strongest support E1 (4 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 0 выводов).
+- **Say (EN):** The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
+- **Говорить (RU):** В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.
+- **Replaces:** `banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07`
 
 <a id="banchenko-dream-research.s-drm-1"></a>
 
@@ -72,12 +75,13 @@ Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisa
 
 ### `banchenko-dream-research.s-drm-2`
 
-Track 1: 18 volunteers, 11 remained, 7 completed; 90 %/10 % are shares of this small self-report group (in the Track 1 PDF).
+Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining 11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated denominator.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
-- **Source:** https://doi.org/10.15761/JBN.1000134
-- **Say (EN):** Track 1 is a small self-report group (18 started, 7 completed).
-- **Говорить (RU):** Трек 1 — 18 добровольцев, остались 11, завершили 7; 90 %/10 % — доли этой малой группы, самоотчёт - В PDF Трека 1
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
+- **Say (EN):** Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator.
+- **Говорить (RU):** Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель.
+- **Replaces:** `banchenko-dream-research.s-drm-2@2026-11-19`
 
 <a id="banchenko-dream-research.sync-map-figure"></a>
 

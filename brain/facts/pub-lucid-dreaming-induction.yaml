@@ -263,18 +263,16 @@ facts:
     7 completed the project'. 18 minus 11 leaves 7, so 'remaining 11' is a misprint; the paper's other numbers (11 out, 7
     completed) agree with each other.
   status: proven
-  source: sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:449
+  source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   also:
-  - sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:351
-  - sources/research-hub/knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:370
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   as_of: '2023-03-24'
-  checked: '2026-12-12'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'The induction paper has a counting slip: it says ''the remaining 11'' where 7 remained (18 started, 11 dropped
     out).'
   say_ru: 'В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).'
-  note: Lines read at research-hub 6a51575 (deep study 2026-12-12, chains group, verified). Adds to sample-and-dropout; does
-    not change it.
+  note: "Lines read at research-hub 6a51575 (deep study 2026-12-12, chains group, verified). Adds to sample-and-dropout; does not change it; pointer fixed 2026-12-21 (round 3 verify): paper.txt:449 -> banchenko-lucid-dreaming-induction.pdf:p5; also paper.txt:351, :370 -> pdf:p4 (paper.txt is an LFS pointer)"
   supersedes: null
   origin: agent:2026-12-12
 - id: pub-lucid-dreaming-induction.volume-and-year-records-differ

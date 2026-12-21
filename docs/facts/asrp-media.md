@@ -162,8 +162,8 @@ Agent comparison of topics: research with no outside coverage found - the DAAT c
 
 The map says every article, interview, video and course carries a banner to an own product or an affiliate partner (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase with an affiliate commission, with no amount or receipt.
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_PRODUCTS.md#L67-L84
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_PRODUCTS.md#L77
 - **Say (EN):** Banner cross-promotion is a design; one affiliate sale is claimed without records.
 - **Говорить (RU):** Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
 
@@ -336,12 +336,13 @@ Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media,
 
 ### `asrp-media.no-journal-links`
 
-None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's journal-creator mention).
+At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot.
 
-- **Status:** open · **as of** 2026-11-20 · checked 2026-11-20 · external: no
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** No documented media-to-journal link exists.
-- **Говорить (RU):** Документированной связи медиа—журнал нет.
+- **Status:** open · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7
+- **Say (EN):** In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI.
+- **Говорить (RU):** В 31 английском тексте медиа, проверенном 2026-12-21, сайт журнала назван и дан ссылкой один раз, в одном интервью; ни одна статья не ссылается на DOI журнала.
+- **Replaces:** `asrp-media.no-journal-links@2026-11-20`
 
 <a id="asrp-media.ot-temnoj-2025-08-10"></a>
 
@@ -393,8 +394,8 @@ The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full
 
 The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.
 
-- **Status:** stated · **as of** 2026-12-14 · checked 2026-12-19 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** stated · **as of** 2026-12-14 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L11
 - **Say (EN):** The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.
 - **Говорить (RU):** Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.
 - **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-11-20`

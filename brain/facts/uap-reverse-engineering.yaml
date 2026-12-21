@@ -6,6 +6,8 @@ facts:
     independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object
     earlier; no chance baseline.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -27,6 +29,8 @@ facts:
     classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin;
     lab analysis needed.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -177,6 +181,8 @@ facts:
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
     double.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md
   as_of: '2026-04-09'
   checked: '2026-11-20'
@@ -231,6 +237,8 @@ facts:
     files (184 text extracts and 100 metadata files) and a master synthesis of 9306 lines. The archive README still gives
     the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and ''6 new cards'' for Release 02.'
   status: proven
+  derived_from: [doc:archive]
+  independent_sources: 0
   source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:17
   also:
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:40
@@ -311,23 +319,28 @@ facts:
     pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware
     folder is empty; there is no laboratory measurement of the object.'
   status: proven
-  source: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:20
+  source: sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:19
   also:
+  - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:13
+  - sources/research-hub/studies/uap-reverse-engineering/data/raw/percipient-sketches/INVENTORY.md:21
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
   say_ru: Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного
     лабораторного измерения.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): INVENTORY.md:20 -> INVENTORY.md:19"
 - id: uap-reverse-engineering.control-test-numbers
   claim: 'Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0.8912 on the ''bio/organic'' prompt;
     the five comparable echinoid fossils score 0.4441-0.9870 (mean 0.7320, standard deviation 0.1738), which puts the fragment
     at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped
     image.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
   as_of: '2026-04-09'
   checked: '2026-11-20'
@@ -485,12 +498,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:86
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (1 supporting, 3 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 1, подрывают 3 выводов).
-  note: 'Global id uap-reverse-engineering:p-ecp-matches-descriptive; supports: uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive'
-  supersedes: null
+  say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed
+    disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+  say_ru: Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер,
+    поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а
+    ослепление было нарушено.
+  note: 'Global id uap-reverse-engineering:p-ecp-matches-descriptive; supports: uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
   origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
 - id: uap-reverse-engineering.k-vision-no-discrimination
   claim: 'The machine-vision result does not separate the object from ordinary echinoid fossils: the headline SigLIP2 score
@@ -499,13 +516,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:120
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (3 supporting, 1 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 1 выводов).
+  say_en: In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within
+    the range for ordinary echinoid fossils, leaving the object's origin unresolved.
+  say_ru: В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл
+    полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
   note: 'Global id uap-reverse-engineering:p-vision-no-discrimination; supports: uap-reverse-engineering:f-track1-experiment-ai-siglip-full-photo-0-89,
-    uap-reverse-engineering:f-track1-experiment-ai-control-within-fossil-range, uap-reverse-engineering:f-track1-experiment-ai-control-neither-confirms-nor-excludes'
-  supersedes: null
+    uap-reverse-engineering:f-track1-experiment-ai-control-within-fossil-range, uap-reverse-engineering:f-track1-experiment-ai-control-neither-confirms-nor-excludes.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: uap-reverse-engineering.k-vision-no-discrimination@2026-12-07
   origin: corner:uap-reverse-engineering:p-vision-no-discrimination
 - id: uap-reverse-engineering.k-no-validation
   claim: 'The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis,
@@ -513,14 +533,17 @@ facts:
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:150
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (4 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 4, подрывают 0 выводов).
+  say_en: The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration,
+    patent filing or laboratory analysis for this study and provides no validation.
+  say_ru: Исследование UAP ограничивает применение описательных результатов КП (ECP) выдвижением гипотез. Для этого исследования
+    в записи не указаны предрегистрация, патентная заявка или лабораторный анализ, а валидация не представлена.
   note: 'Global id uap-reverse-engineering:p-no-validation; supports: uap-reverse-engineering:f-track1-experiment-prereg-none,
     uap-reverse-engineering:f-track1-experiment-no-patent-for-study, uap-reverse-engineering:f-track1-experiment-ai-lab-analysis-not-done,
-    uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only'
-  supersedes: null
+    uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only. New version 2026-12-21 (round 3 verify): say_en/say_ru
+    state the verdict instead of the "Critical premise" template.'
+  supersedes: uap-reverse-engineering.k-no-validation@2026-12-07
   origin: corner:uap-reverse-engineering:p-no-validation
 - id: uap-reverse-engineering.k-archives-record-not-validate
   claim: 'The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims without
@@ -529,14 +552,19 @@ facts:
   status: stated
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  say_en: The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence,
+    reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released
+    materials.
+  say_ru: Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по
+    открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат
+    данных датчиков или оборудования.
   note: 'Global id uap-reverse-engineering:p-archives-record-not-validate; supports: uap-reverse-engineering:f-lazar-chernobrov-core-lazar-honest-assessment-consistency,
     uap-reverse-engineering:f-lazar-chernobrov-core-lazar-unfalsifiable-with-public-evidence, uap-reverse-engineering:f-lazar-chernobrov-core-lazar-no-public-replication-of-mechanisms,
-    uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware, uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed'
-  supersedes: null
+    uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware, uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: uap-reverse-engineering.k-archives-record-not-validate@2026-12-07
   origin: corner:uap-reverse-engineering:p-archives-record-not-validate
 - id: uap-reverse-engineering.k-sources
   claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19; source
@@ -597,3 +625,43 @@ facts:
   say_ru: Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
   origin: agent:2026-12-21
   supersedes: null
+- id: uap-reverse-engineering.reanalysis-score
+  claim: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  say_ru: По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного
+    диапазона и не определяет происхождение.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: reproduces
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:34
+    metric: U05
+- id: uap-reverse-engineering.reanalysis-sd
+  claim: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range
+    and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the
+    convention.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported
+    range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify
+    the convention.
+  say_ru: Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего
+    следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: depends_on_choice
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:39
+    metric: U10

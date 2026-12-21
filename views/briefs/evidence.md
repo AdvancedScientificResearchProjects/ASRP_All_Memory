@@ -9,9 +9,23 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).
+## [Evidence map](../evidence-map.md)
 
-Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and only when the wording has no negation. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
+Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
+
+| Topic | Facts | Series | External repeats | Press echoes |
+|---|---:|---:|---:|---:|
+| Hyperbolic field | 25 | 3 | 0 | 0 |
+| Dream synchronisation | 8 | 1 | 0 | 2 |
+| Inspira-X | 5 | 1 | 0 | 0 |
+| GFS / GMS | 8 | 1 | 0 | 1 |
+| DAAT crystal · background | 4 | 0 | 0 | 0 |
+| UAP | 5 | 1 | 0 | 0 |
+| **Total** | 55 | 7 | 0 | 3 |
+
+## All directions
+
+Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
 
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
@@ -22,9 +36,9 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 7 | 8 | 0 | 0 | 0 | 1 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 52 | 88 | 5 | 0 | 5 | 1 |
+| rnd | 65 | 86 | 5 | 0 | 5 | 3 |
 | school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
-| science | 14 | 17 | 4 | 0 | 0 | 0 |
+| science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
 
@@ -277,14 +291,14 @@ No fact documents independent replication.
 </details>
 
 
-### documented (88)
+### documented (86)
 
-88 facts; see the neuron pages and the role briefs for the lines.
+86 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (52)
+### claimed (stated) (65)
 
-52 facts; see the neuron pages and the role briefs for the lines.
+65 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (5)
@@ -320,11 +334,23 @@ No fact documents independent replication.
 </details>
 
 
-### Refuted claims - correction shown (1)
+### Refuted claims - correction shown (3)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
+
+- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -402,7 +428,7 @@ public raw data: not documented
 No fact documents independent replication.
 
 
-### measured (4)
+### measured (3)
 
 <details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
@@ -410,29 +436,34 @@ No fact documents independent replication.
 
 </details>
 
-<details><summary><b>Banchenko Dream Research Study</b> (3)</summary>
+<details><summary><b>Banchenko Dream Research Study</b> (2)</summary>
 
 - A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
-- Track 1 is a small self-report group (18 started, 7 completed). <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 - In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55. (caveat) <sub>[banchenko-dream-research.sync-pilot-adherence](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence)</sub>
 
 </details>
 
 
-### documented (17)
+### documented (18)
 
-17 facts; see the neuron pages and the role briefs for the lines.
+18 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (14)
+### claimed (stated) (13)
 
-14 facts; see the neuron pages and the role briefs for the lines.
+13 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
 
 
-### Refuted claims - correction shown (0)
+### Refuted claims - correction shown (1)
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
 
 
 ### Raw data: what the facts say
@@ -685,3 +716,21 @@ Studies by others that the memory records; not rated on the ladder.
 
 
 Neurons without a direction: 124 facts, not rated.
+
+## Does the calculation reproduce?
+
+Arithmetic checks on published numbers. Agreement is not independent replication.
+
+- **[depends on the analysis](../../tools/reproductions/agro/sensitivity.tsv#L2)** · The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. [`hyperbolic-agricultural.reanalysis-area`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [code](../../tools/reproductions/agro/reproduce.py)
+- **[insufficient data](../../tools/reproductions/agro/results.tsv#L41)** · The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. [`hyperbolic-agricultural.reanalysis-classifier`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [code](../../tools/reproductions/agro/reproduce.py)
+- **[no](../../tools/reproductions/agro/results.tsv#L38)** · The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials. [`hyperbolic-agricultural.reanalysis-coherence`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-coherence) · [code](../../tools/reproductions/agro/reproduce.py)
+- **[yes](../../tools/reproductions/agro/sensitivity.tsv#L3)** · The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect. [`hyperbolic-agricultural.reanalysis-density`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-density) · [code](../../tools/reproductions/agro/reproduce.py)
+- **[yes](../../tools/reproductions/agro/results.tsv#L4)** · The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs. [`hyperbolic-agricultural.reanalysis-panel`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-panel) · [code](../../tools/reproductions/agro/reproduce.py)
+- **[depends on the analysis](../../tools/reproductions/aggregate/diagnostics.tsv#L2)** · For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect. [`hyperbolic-blood-plasma.reanalysis-selection`](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **[no](../../tools/reproductions/aggregate/results.tsv#L8)** · The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements. [`hyperbolic-blood-plasma.reanalysis-tail`](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **[yes](../../tools/reproductions/yeast/dependence.tsv#L3)** · The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **[depends on the analysis](../../tools/reproductions/yeast/results.tsv#L19)** · The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement. [`hyperbolic-saccharomyces.reanalysis-count`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **[depends on the analysis](../../tools/reproductions/yeast/mix.tsv#L4)** · The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition. [`hyperbolic-saccharomyces.reanalysis-mix`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **[insufficient data](../../tools/reproductions/qtdsa/results.tsv#L20)** · The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. [`qtdsa.reanalysis-readout`](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [code](../../tools/reproductions/qtdsa/reproduce.py)
+- **[yes](../../tools/reproductions/aggregate/results.tsv#L34)** · The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin. [`uap-reverse-engineering.reanalysis-score`](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **[depends on the analysis](../../tools/reproductions/aggregate/results.tsv#L39)** · The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention. [`uap-reverse-engineering.reanalysis-sd`](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [code](../../tools/reproductions/aggregate/reproduce.py)

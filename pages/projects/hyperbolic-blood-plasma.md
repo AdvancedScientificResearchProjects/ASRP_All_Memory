@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field blood plasma study**
 
-> Neuron `hyperbolic-blood-plasma` · kind `project` · 39 public facts (17 documented, 15 stated, 6 open, 1 refuted) in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-blood-plasma` · kind `project` · 41 public facts (17 documented, 17 stated, 6 open, 1 refuted) in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -20,6 +20,13 @@ visibility: public
 
 ## What it is
 The plasma study is an exploratory pilot of whether ASRP's hyperbolic-field emitter changes plasma clotting, judged mainly from photographs of tubes. The dataset has 7 participants, 101 photographs and 33 samples, collected 24 January - 7 February 2026 [f:hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data). The March 2026 comparison is labelled exploratory, not confirmatory [f:hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12). Clotting time, the predeclared primary outcome, was not measured [f:hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8).
+
+## Recalculation of published numbers
+
+Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
+
+- **No.** The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements. [f:hyperbolic-blood-plasma.reanalysis-tail](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **Depends on the analysis.** For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect. [f:hyperbolic-blood-plasma.reanalysis-selection](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [code](../../tools/reproductions/aggregate/reproduce.py)
 
 ## Study card
 | Field | Value |

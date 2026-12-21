@@ -74,10 +74,11 @@ Independent literature on a "hyperbolic field" and plants was searched in OpenAl
 
 The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the identity of the crystal are not in the repository.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L107
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+- **Say (EN):** The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol and supporting technical documentation as absent from the repository.
+- **Говорить (RU):** В записи аграрного исследования описаны запланированные группы испытания и показатели. В той же записи указано, что полного протокола и сопроводительной технической документации в репозитории нет.
+- **Replaces:** `hyperbolic-agricultural.k-design@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-evidence"></a>
 
@@ -96,10 +97,11 @@ Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 
 
 No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and no claim in the repository is confirmatory. Exp29, the one laid-down germination experiment, has no growth-stage result.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L142
-- **Say (EN):** Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+- **Say (EN):** The agricultural study record reports empty group folders, no measurements from the planned randomised trial, and no growth-stage result from the separate germination experiment.
+- **Говорить (RU):** В записи аграрного исследования указано, что папки групп пусты, измерений запланированного рандомизированного испытания нет и результаты отдельного опыта по проращиванию на стадии роста отсутствуют.
+- **Replaces:** `hyperbolic-agricultural.k-no-rct-data@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-pilot-preliminary"></a>
 
@@ -107,10 +109,11 @@ No randomized-trial data exist: all 13 group bins are empty, none of the planned
 
 The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability of 52 micrographs and a 10 of 10 blind LLM preference on one radish frame; the study itself rejects both as proof of a treatment effect, and its earlier greenness signal did not replicate.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L179
-- **Say (EN):** Critical premise; strongest support E2 (3 supporting, 10 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E2 (поддерживают 3, подрывают 10 выводов).
+- **Say (EN):** The agricultural study record treats the pilot image findings as preliminary and reports that an earlier greenness finding did not replicate. The pilot findings do not establish a treatment effect.
+- **Говорить (RU):** В записи аграрного исследования выводы пилота по изображениям названы предварительными и указано, что прежний результат по интенсивности зелёной окраски не воспроизвёлся. Выводы пилота не устанавливают эффект воздействия.
+- **Replaces:** `hyperbolic-agricultural.k-pilot-preliminary@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-sources"></a>
 
@@ -266,6 +269,66 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 - **Say (EN):** One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference.
 - **Говорить (RU):** На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли.
 
+<a id="hyperbolic-agricultural.reanalysis-area"></a>
+
+### `hyperbolic-agricultural.reanalysis-area`
+
+The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/sensitivity.tsv#L2)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
+- **Say (EN):** The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+- **Говорить (RU):** Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок.
+
+<a id="hyperbolic-agricultural.reanalysis-classifier"></a>
+
+### `hyperbolic-agricultural.reanalysis-classifier`
+
+The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** insufficient data · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L41)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+- **Say (EN):** The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.
+- **Говорить (RU):** Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921.
+
+<a id="hyperbolic-agricultural.reanalysis-coherence"></a>
+
+### `hyperbolic-agricultural.reanalysis-coherence`
+
+The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** no · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L38)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57
+- **Say (EN):** The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.
+- **Говорить (RU):** Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами.
+
+<a id="hyperbolic-agricultural.reanalysis-density"></a>
+
+### `hyperbolic-agricultural.reanalysis-density`
+
+The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/sensitivity.tsv#L3)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
+- **Say (EN):** The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.
+- **Говорить (RU):** Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений.
+
+<a id="hyperbolic-agricultural.reanalysis-panel"></a>
+
+### `hyperbolic-agricultural.reanalysis-panel`
+
+The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L4)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
+- **Say (EN):** The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
+- **Говорить (RU):** Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
+
 <a id="hyperbolic-agricultural.report-own-limits-and-fix"></a>
 
 ### `hyperbolic-agricultural.report-own-limits-and-fix`
@@ -360,7 +423,7 @@ Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issu
 
 The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil, Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has been run.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L41
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L17
 - **Say (EN):** The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
 - **Говорить (RU):** В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.
