@@ -1108,12 +1108,26 @@ def memory_jsonld(D: dict) -> dict:
             node["name"] = short_name(e) if len(e["name"]) > 90 else e["name"]
         g.append(node)
     for x in sorted(D["facts"], key=lambda x: x["id"]):
-        g.append({"@type": "Claim", "@id": f"{GH}#f-{x['id']}", "identifier": x["id"], "text": open_text(x.get("claim")),
+        g.append({"@type": "Claim", "@id": f"{GH}#f-{x['id']}", "identifier": x["id"], "text": claim_text(x),
                   "about": {"@id": nid(x["_e"])}, "citation": public_cite(x.get("source")),
                   "dateCreated": str(x.get("as_of")), "dateModified": str(x.get("checked")),
                   "isPartOf": {"@id": f"{GH}#memory-map"},
                   "keywords": [f"status: {SW('en', x.get('status'))}", f"external use: {x.get('external')}"]})
     return {"@context": "https://schema.org", "@graph": g}
+
+
+def claim_text(x: dict):
+    """JSON-LD `text` of a fact. `claim` is raw data: a refuted fact keeps the false wording there (rules/schema.md) and an
+    `external: no` fact keeps a thesis that is not for outside use, so a reader of `text` alone would take it as an
+    assertion. For those two the verdict stays in the text itself; every other fact keeps its claim unchanged."""
+    claim = open_text(x.get("claim"))
+    refuted, internal = x.get("status") == "refuted", x.get("external") == "no"
+    if not (refuted or internal):
+        return claim
+    say = open_text(x.get("say_en"))
+    claim = re.sub(r"^Claim:\s*", "", str(claim)).rstrip()
+    head = "verdict: refuted" if refuted else f"status: {SW('en', x.get('status'))}; external use: no"
+    return f"Claim: {claim}; {head}" + (f" \u2014 {say}" if say else "")
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
@@ -1355,6 +1369,10 @@ def validate(files: dict[Path, str]) -> list[str]:
             if t not in known and t not in dirs:
                 errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
+    for n in json.loads(ld_text)["@graph"]:  # a refuted Claim must not state its false thesis bare in `text`
+        if n.get("@type") == "Claim" and f"status: {SW('en', 'refuted')}" in n.get("keywords", []):
+            if not str(n.get("text", "")).startswith("Claim: ") or "verdict: refuted" not in n["text"]:
+                errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
     try:
         import rdflib  # noqa: F401
         g = __import__("rdflib").Graph()
