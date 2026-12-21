@@ -8,8 +8,28 @@ PROVENANCE_KEYS = ("author", "publisher", "archive")
 FACT_ID = re.compile(r"[a-z0-9][a-z0-9.-]*\.[a-z0-9][a-z0-9.-]*")
 
 
+def valid_period(value):
+    """Validate at the supplied precision without changing the stored date."""
+    text = str(value)
+    if not re.fullmatch(r"[0-9]{4}(?:-[0-9]{2}){0,2}", text):
+        return False
+    return iso_day(text + "-01" * (2 - text.count("-"))) is not None
+
+
+def valid_predecessor(value):
+    """An alias is checked against the live target separately in fact_aliases."""
+    if not isinstance(value, str):
+        return False
+    key, separator, period = value.partition("@")
+    return bool(FACT_ID.fullmatch(key)) and (not separator or valid_period(period))
+
+
 def fact_errors(fact, *, public, strict):
     errors = []
+    if "as_of" in fact and not valid_period(fact["as_of"]):
+        errors.append("as_of must be a calendar year, month or day")
+    if fact.get("supersedes") is not None and not valid_predecessor(fact["supersedes"]):
+        errors.append("supersedes must be a retired fact ID or id@as_of")
     for key in ("last_verified_at", "checked"):
         if key in fact and (strict or key != "checked") and iso_day(fact[key]) is None:
             errors.append(f"{key} must be an ISO calendar date")
