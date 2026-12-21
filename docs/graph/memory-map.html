@@ -78,7 +78,7 @@
           lead: (n, e, w) => n + ' neurons (those with public facts, plus the patent applications) · ' + (e - w) + ' curated links + ' + w + ' hypotheses between them, as on the static map. Click a neuron (or search and press Enter) for its facts and neighbours.',
           honest: 'documented = a document says so (path:line), not that the claim is true (stored as proven). Dashed grey = hypothesis, never evidence. Patent entries are applications, not grants.',
           asof: 'As of ', q: 'Search neurons', weak: 'Hypotheses', on: 'on', off: 'off', lang: 'Русский', facts: 'public facts', kind: 'kind', page: 'story page',
-          file: 'facts file', nb: 'linked to', none: 'Click a neuron.', skip: 'Skip to the neuron panel', all: 'All data:', static: 'the static map and its description:',
+          cards: 'Fact cards and citation limits', file: 'facts file', nb: 'linked to', none: 'Click a neuron.', skip: 'Skip to the neuron panel', all: 'All data:', static: 'the static map and its description:',
           alt: 'Keyboard: Tab to the graph, then arrow keys move from neuron to neuron and Enter opens its panel; or search a neuron by name and press Enter. Tab then moves through its neighbours.',
           legend: [['page', 'neuron with a story page'], ['nopage', 'neuron without a page'], ['own', "ASRP's own imprint"],
                    ['doi', 'journal DOI'], ['preprint', 'preprint (not peer-reviewed)'], ['patent', 'application — not granted'],
@@ -88,7 +88,7 @@
           lead: (n, e, w) => 'Нейронов: ' + n + ' (с публичными фактами и патентные заявки) · курируемых связей ' + (e - w) + ' + гипотез ' + w + ', как на статичной карте. Нажмите на нейрон (или найдите его и нажмите Enter), чтобы увидеть его факты и соседей.',
           honest: 'задокументировано = так написано в документе (путь:строка), а не «это правда» (в данных — proven). Серый пунктир — гипотеза, не доказательство. Патентные записи — заявки, патенты не выданы.',
           asof: 'Данные на ', q: 'Поиск нейронов', weak: 'Гипотезы', on: 'вкл.', off: 'выкл.', lang: 'English', facts: 'публичных фактов', kind: 'вид', page: 'страница',
-          file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.', skip: 'К панели нейрона', all: 'Все данные:', static: 'статичная карта и её описание:',
+          cards: 'Карточки и условия цитирования', file: 'файл фактов', nb: 'связан с', none: 'Нажмите на нейрон.', skip: 'К панели нейрона', all: 'Все данные:', static: 'статичная карта и её описание:',
           alt: 'Клавиатура: Tab — на граф, стрелки переходят от нейрона к нейрону, Enter открывает его панель; или найдите нейрон по имени и нажмите Enter. Дальше Tab идёт по его соседям.',
           legend: [['page', 'нейрон со страницей'], ['nopage', 'нейрон без страницы'], ['own', 'собственный импринт ASRP'],
                    ['doi', 'DOI журнала'], ['preprint', 'препринт (без рецензирования)'], ['patent', 'заявка — патент не выдан'],
@@ -177,7 +177,10 @@
     ['proven', 'stated', 'open', 'refuted'].forEach(s => { h += '<span class="st">' + stGlyph(s) + n.facts[s] + ' ' + esc(t.st[s].split(' — ')[0]) + '</span>'; });
     h += '</p>';
     if (n.home) h += '<p><a href="../../' + esc(n.home) + '">' + t.page + '</a></p>';
-    h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
+    if (total > 0) {
+      h += '<p><a href="../facts/' + esc(n.id) + '.md">' + t.cards + '</a></p>';
+      h += '<p><a href="../../brain/facts/' + esc(n.id) + '.yaml">' + t.file + '</a></p>';
+    }
     if (n.doi) h += '<p>DOI <a href="https://doi.org/' + esc(n.doi) + '">' + esc(n.doi) + '</a></p>';
     const seen = new Map();  // one entry per neighbour; a curated link wins over a hypothesis to the same neuron
     node.connectedEdges().forEach(e => { const o = e.source().id() === id ? e.target() : e.source();
