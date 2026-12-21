@@ -13,7 +13,6 @@ facts:
   say_ru: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию,
     версию или дату протокола.
   supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-12-20
-  origin: closed ASRP materials
   note: 'New version 2026-12-21 (round 4 not_supported recheck): status stated -> refuted; OSF API guids/m9h6g redirects to
     /v2/users/m9h6g/ (type users), so the identifier is a user account, not a DAAT Crystal protocol, registration, version
     or date. See hyperbolic-field.osf-jgt3h-live-2026-11-20.'

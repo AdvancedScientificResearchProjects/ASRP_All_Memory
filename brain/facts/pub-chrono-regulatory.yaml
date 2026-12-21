@@ -18,7 +18,6 @@ facts:
   say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
   say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
@@ -36,7 +35,6 @@ facts:
   say_en: The authors are affiliated with the patent applicants; independent replication is not possible.
   say_ru: Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
   supersedes: null
-  origin: closed ASRP materials
   note: 'l.149 confirms author affiliation/COI and l.29,137 the closed emitter; "independent replication excluded" is an inference
     (authors call for independent verification). NB l.149 calls ASRP LLP the "rights holder" - conflicts with owner decision
     2026-11-19 (applicants are individuals). Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository
@@ -58,7 +56,6 @@ facts:
   say_en: The plasma result is exploratory and not corrected for multiple comparisons.
   say_ru: Результат по плазме — предварительный, без поправки на множественные сравнения.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
@@ -76,7 +73,6 @@ facts:
   say_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
   say_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
@@ -94,7 +90,6 @@ facts:
   say_en: The plant experiment has not been carried out.
   say_ru: Эксперимент на растениях не проведён.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
@@ -111,7 +106,6 @@ facts:
     journal.
   say_ru: Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
   supersedes: null
-  origin: closed ASRP materials
 - id: pub-chrono-regulatory.self-verdict-not-proof
   claim: 'The article''s own verdict, in the abstract and again in the conclusion: ''This is a reproducible but preliminary
     cross-system signal, not proof'' and ''This is not proof but a signal requiring an expanded sample, unified imaging protocols,
@@ -310,5 +304,4 @@ facts:
   say_en: No ethical approval or donor consent is documented.
   say_ru: Этическое одобрение и согласие доноров не задокументированы.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor

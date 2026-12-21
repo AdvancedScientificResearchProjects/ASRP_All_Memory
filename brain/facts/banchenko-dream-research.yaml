@@ -17,7 +17,6 @@ facts:
     не повышает осознанность.
   ledger: S-DRM-1
   supersedes: banchenko-dream-research.s-drm-1@2026-11-19
-  origin: closed ASRP materials
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (extra dates and percentages
     stay in the claim). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
@@ -41,7 +40,6 @@ facts:
     знаменатель.'
   ledger: S-DRM-2
   supersedes: banchenko-dream-research.s-drm-2@2026-11-19
-  origin: closed ASRP materials
   note: 'New version 2026-12-21 (round 3 verify, top-5 #1): old claim "11 remained, 7 completed" and "shares of this small group"
     are not what the PDF shows; re-sourced to the public PDF in the research hub (pp. 4, 5, 7). pointer moved with repin 2026-12-21:
     sources/research-hub/metadata.yaml:577 -> 589'
@@ -59,7 +57,6 @@ facts:
   say_en: A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
   say_ru: 'В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.'
   supersedes: null
-  origin: closed ASRP materials
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.sync-viewing-dates-2023
@@ -76,7 +73,6 @@ facts:
     dates.
   say_ru: Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
   supersedes: null
-  origin: closed ASRP materials ; closed ASRP materials
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: banchenko-dream-research.sync-pilot-adherence

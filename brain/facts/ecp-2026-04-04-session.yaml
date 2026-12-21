@@ -12,7 +12,6 @@ facts:
   say_en: The ECP-2026-04-04 label is used inconsistently across sources.
   say_ru: 'Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.'
   supersedes: null
-  origin: closed ASRP materials
 - id: ecp-2026-04-04-session.definition
   claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
     10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
@@ -25,4 +24,3 @@ facts:
   say_en: The label is used inconsistently.
   say_ru: 'Внутреннее: метка используется непоследовательно.'
   supersedes: null
-  origin: closed ASRP materials

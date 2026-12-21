@@ -18,7 +18,6 @@ facts:
   say_en: ASRP has a LinkedIn company page with about 50+ followers.
   say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
   supersedes: null
-  origin: closed ASRP materials
   note: Source (l.111, l.174) gives highest-yield claim and "50+ followers", marked NOT VERIFIED; "8 employees", "St. Petersburg
     FL" and "50-65" not found in this file.
   verified_by: provenance-auditor

@@ -14,7 +14,6 @@ facts:
   say_ru: 'Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964,
     DOI 10.1017/S0140525X00574020.'
   supersedes: ref-laberge-2000-lucid-dreaming.doi@2026-11-20
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   also:
   - https://api.crossref.org/works/10.1017/S0140525X00574020
