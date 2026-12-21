@@ -178,6 +178,80 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
     return out
 
 
+CONFLICT_STATUS = {"open", "resolved:A", "resolved:B", "resolved:A+B"}
+CONFLICT_FINDING = {"documented_disagreement", "open_question"}
+# local folders of a working machine: never in public data (ADR-0016 D3); written in parts so that this file itself holds none
+LOCAL_PATHS = ("memory-" + "quality/", "/Us" + "ers/", "GE" + "O/", "priv" + "ate/")
+GH_PIN = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/[^/]+/(?:blob|tree)/([^/#?]+)/")
+REGISTER_ROW = re.compile(r"^round-2 register, row \d+$")
+
+
+def conflicts(fids):
+    """brain/conflicts.yaml (ADR-0016): the registry of contradictions and open questions."""
+    p = ROOT / "brain/conflicts.yaml"
+    if not p.exists():
+        return [], 0
+    err = []
+    doc = ld(p) or {}
+    entries = doc.get("entries")
+    if not isinstance(entries, list):
+        return ["conflicts: `entries` must be a list"], 0
+    for sha in ("source_sha", "legacy_sha"):
+        if not re.fullmatch(r"[0-9a-f]{40}", str(doc.get(sha, ""))):
+            err.append(f"conflicts: {sha} must be a full 40-hex SHA")
+    seen = set()
+
+    def text_ok(where, t):
+        for bad in LOCAL_PATHS:
+            if bad in t:
+                err.append(f"conflicts:{where}: local path {bad!r} in public data")
+
+    for n, e in enumerate(entries, 1):
+        i = e.get("id") if isinstance(e, dict) else None
+        w = i or f"#{n}"
+        if not isinstance(e, dict) or not i:
+            err.append(f"conflicts: entry {n} has no id")
+            continue
+        if i in seen:
+            err.append(f"conflicts: duplicate id {i}")
+        seen.add(i)
+        st = e.get("status")
+        if st not in CONFLICT_STATUS:
+            err.append(f"conflicts:{w}: status {st!r} not in {sorted(CONFLICT_STATUS)}")
+        if str(st).startswith("resolved:") and not (e.get("resolution") and e.get("resolution_basis")):
+            err.append(f"conflicts:{w}: {st} needs `resolution` and `resolution_basis`")
+        if e.get("finding") is not None and e["finding"] not in CONFLICT_FINDING:
+            err.append(f"conflicts:{w}: finding {e['finding']!r} not in {sorted(CONFLICT_FINDING)}")
+        if e.get("register_row") is not None and not REGISTER_ROW.match(str(e["register_row"])):
+            err.append(f"conflicts:{w}: register_row must be 'round-2 register, row N'")
+        sides = e.get("sides")
+        if not isinstance(sides, list) or [s.get("label") if isinstance(s, dict) else None for s in sides] != ["A", "B"]:
+            err.append(f"conflicts:{w}: sides must be labelled A then B")
+            sides = [s for s in sides or [] if isinstance(s, dict)]
+        srcs = [(f"{w}/{s.get('label')}", x) for s in sides for x in s.get("sources") or []]
+        srcs += [(f"{w}/review", x) for x in e.get("review_sources") or []]
+        for s in sides:
+            if s.get("withheld") and set(s) != {"label", "withheld"}:
+                err.append(f"conflicts:{w}/{s.get('label')}: a withheld side keeps only label and withheld")
+            for f in s.get("facts") or []:
+                if f not in fids:
+                    err.append(f"conflicts:{w}/{s.get('label')}: fact {f} does not exist")
+        for where, x in srcs:
+            a = str(x.get("source_address", ""))
+            m = GH_PIN.match(a)
+            if a.startswith("https://github.com/"):
+                if not m or not re.fullmatch(r"[0-9a-f]{40}", m.group(1)):
+                    err.append(f"conflicts:{where}: GitHub address without a full 40-hex SHA: {a}")
+                elif x.get("source_pin") and x["source_pin"] != m.group(1):
+                    err.append(f"conflicts:{where}: source_pin differs from the SHA in {a}")
+            elif x.get("source_kind") == "register-only":
+                if not REGISTER_ROW.match(a):
+                    err.append(f"conflicts:{where}: register-only address must be 'round-2 register, row N'")
+        text_ok(w, yaml.safe_dump(e, allow_unicode=True))
+    text_ok("file", yaml.safe_dump({k: v for k, v in doc.items() if k != "entries"}, allow_unicode=True))
+    return err, len(entries)
+
+
 def schema():
     err, warn = [], []
     ents = ld(ROOT / "brain/entities.yaml") or []
@@ -316,6 +390,8 @@ def schema():
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
+    cerr, ncon = conflicts(fids)
+    err.extend(cerr)
     if not err:
         import check_constraints
         try:
@@ -325,7 +401,7 @@ def schema():
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")
-    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
+    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
     for w in warn[:15]:

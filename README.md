@@ -56,7 +56,7 @@ ASRP memory map. Who ASRP is, what it did and where each fact comes from. 248 ne
 | <img src="docs/assets/visuals/icons/project.svg" width="44" height="44" align="left" alt=""> **[Projects](pages/projects/README.md)**<br>Projects, products, studies and channels with their fact counts |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" align="left" alt=""> **[Publications](publications/README.md)**<br>Works with a DOI: ASRP's own imprint, journals, preprints; patent applications (not grants) |
 | <img src="docs/assets/visuals/icons/team.svg" width="44" height="44" align="left" alt=""> **[People in public roles](pages/people/README.md)**<br>Name and public role only |
-| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
+| <img src="docs/assets/visuals/icons/views.svg" width="44" height="44" align="left" alt=""> **[Views](views/catalog.md)**<br>Generated views: <a href="views/catalog.md">catalog</a>, <a href="views/claims.md">claims</a>, <a href="views/open-questions.md">open questions</a>, <a href="views/conflicts.md">conflicts</a>, <a href="views/timeline.md">timeline</a>, <a href="views/briefs/media.md">briefs</a> |
 | <img src="docs/assets/visuals/icons/graph.svg" width="44" height="44" align="left" alt=""> **[Link map](docs/graph/README.md)**<br>The public graph: static SVG and an offline viewer (keyboard and screen-reader path) |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" align="left" alt=""> **[Patent applications](publications/README.md#patent-applications)**<br>Applications, not granted patents; applicants are individuals |
 | <img src="docs/assets/visuals/icons/standard.svg" width="44" height="44" align="left" alt=""> **[Standard](#the-memory-standard)**<br>Schema, visibility, speech rules and the decisions (ADRs) |
@@ -188,6 +188,7 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Owner hub of a property: dates and stages come from the profile hub | `accepted` 2026-12-21 |
 | [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Reversible fact projection v-next | `unknown` |
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Evidence provenance in the public map | `proposed` |
+| [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Registry of contradictions and open questions in memory | `proposed` 2026-12-21 |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 

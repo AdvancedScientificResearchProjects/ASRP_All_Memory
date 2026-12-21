@@ -566,9 +566,9 @@ def readme(D: dict, lang: str) -> str:
          T("Name and public role only", "Только имя и публичная роль")),
         ("views", L[lang]["views"], S("views"),
          T("Generated views: <a href=\"views/catalog.md\">catalog</a>, <a href=\"views/claims.md\">claims</a>, "
-           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/media.md\">briefs</a>",
+           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/conflicts.md\">conflicts</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/media.md\">briefs</a>",
            "Генерируемые представления: <a href=\"views/ru/catalog.md\">каталог</a>, <a href=\"views/ru/claims.md\">утверждения</a>, "
-           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/timeline.md\">хронология</a>, <a href=\"views/ru/briefs/media.md\">справки</a>")),
+           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/conflicts.md\">противоречия</a>, <a href=\"views/ru/timeline.md\">хронология</a>, <a href=\"views/ru/briefs/media.md\">справки</a>")),
         ("graph", L[lang]["linkmap"], S("linkmap"),
          T("The public graph: static SVG and an offline viewer (keyboard and screen-reader path)",
            "Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора)")),

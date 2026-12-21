@@ -7,7 +7,7 @@
 
 # Catalog of neurons (248)
 
-[Evidence history](evolution.md)
+[Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)
 
 ## channel (24)
 
