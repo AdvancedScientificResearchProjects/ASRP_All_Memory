@@ -168,9 +168,9 @@ ASRP.science — собственный журнал ASRP с префиксом 
 ASRP заявляет, что GFS — концепция прогнозирования по данным снов и биосенсоров; маршруты прогнозирования в продукте недоступны. [f:gfs.definition](../docs/facts/gfs.md#gfs.definition) Прогностическая статья 2024 года проанализировала 158 снов, 16 из них отнесены к ближайшему будущему; три группы в сумме дают 136. [f:gfs.paper-2024-dream-count-breakdown](../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) Сама статья трактует совпадения снов и событий как, скорее всего, крайне маловероятные совпадения, а её регрессия на десяти строках не показывает значимого эффекта. [f:gfs.paper-2024-self-critique](../docs/facts/gfs.md#gfs.paper-2024-self-critique) Страница событий указывает демонстрацию GFS на хакатоне в Берлине 2025-09-11 без указания награды. [f:asrp-tech.events-page-gfs-hackathon-demonstration](../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)
 
 ### Направление «школа, медиа, журнал» — [[school-media-journal]]
-Тип: направление · Состояние: в публичных фактах не документировано
+Тип: направление · [Карточки фактов и ограничения на цитирование](../docs/facts/school-media-journal.md)
 
-Публичных фактов по этой сущности не записано. Карта экосистемы утверждает, что подпродукты усиливают друг друга; это собственная картина ASRP того, как части должны быть связаны. [f:media-to-school-to-journal.reinforce-claim](../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)
+Карта экосистемы утверждает, что подпродукты усиливают друг друга; это собственная картина ASRP того, как части должны быть связаны. [f:media-to-school-to-journal.reinforce-claim](../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)
 
 ### Статья об индукции осознанных снов (алгоритм Банченко) — [[pub-lucid-dreaming-induction]]
 Тип: работа · Состояние: опубликована; год, 2022 или 2023, не установлен [f:pub-lucid-dreaming-induction.date-2023-vs-2022](../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)
@@ -203,9 +203,9 @@ ASRP заявляет, что гиперболическое поле — неи
 Карта представляет ASRP как шесть кластеров, среди них Education, Science, Media и R&D / Deep Tech. [f:asrp-ecosystem-map.six-clusters](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters) Её README перечисляет 4 публичных сервиса как работающие, 12 компонентов «в активной разработке» и 3 как запланированные; списки — собственные списки проекта. [f:asrp-ecosystem-map.components-live-4](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4) [f:asrp-ecosystem-map.components-active-development-12](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12) [f:asrp-ecosystem-map.components-planned-3](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-planned-3) По собственной метке проекта, «активная разработка» — не то же самое, что выпущенный продукт. [f:asrp-ecosystem-map.components-active-development-12](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12)
 
 ### Документы ASRP.media — [[media-documents]]
-Тип: работа · Состояние: в публичных фактах не документировано
+Тип: работа · [Карточки фактов и ограничения на цитирование](../docs/facts/media-documents.md)
 
-Публичных фактов по этой сущности не записано.
+[Открыть описание коллекции](projects/media-documents.md)
 
 ### Статья о реинкарнации (ASRP.science 002) — [[pub-reincarnation]]
 Тип: работа · Состояние: самоиздана, датирована 2026-05-17 [f:pub-reincarnation.published-2026-05-17](../docs/facts/pub-reincarnation.md#pub-reincarnation.published-2026-05-17)
@@ -248,14 +248,14 @@ README экосистемы указывает исследование UAP reve
 Статья — сводный отчёт о трёх экспериментальных исследованиях 4 авторов с самоизданным DOI 10.66082/asrp-2026-003; на asrp.science она появилась 2026-07-19. [f:pub-chrono-regulatory.doi-first-hyperbolic-pub](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub) [f:pub-chrono-regulatory.published-2026-07-19](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19) Её авторы называют результат сигналом, а не доказательством. [f:pub-chrono-regulatory.self-verdict-not-proof](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof) Единственное p = 0,027 (плазма, 11 из 19) не выдерживает поправку на множественность, а эффект CH17 на дрожжах (+83 %) держится в 2 из 3 циклов. [f:pub-chrono-regulatory.caveat-p-0.027-multiplicity](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity) [f:pub-chrono-regulatory.caveat-yeast-ch17](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17) Опыт на растениях не проводился, а статья не сообщает об этическом одобрении и согласии доноров. [f:pub-chrono-regulatory.caveat-plants-rct-empty](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty) [f:pub-chrono-regulatory.caveat-no-ethics](../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)
 
 ### Реестр публичных заявлений ASRP — [[public-claims]]
-Тип: поток · Состояние: в публичных фактах не документировано
+Тип: поток · [Карточки фактов и ограничения на цитирование](../docs/facts/public-claims.md)
 
-Публичных фактов по этой сущности не записано. Заявление, что исследование индукции опубликовано (Brain and Nerves, DOI 10.15761/JBN.1000134), подтверждено как запись о публикации; год — 2022 в Crossref или 2023 в PDF — остаётся открытым. [f:public-claims.induction-paper-doi](../docs/facts/public-claims.md#public-claims.induction-paper-doi)
+Заявление, что исследование индукции опубликовано (Brain and Nerves, DOI 10.15761/JBN.1000134), подтверждено как запись о публикации; год — 2022 в Crossref или 2023 в PDF — остаётся открытым. [f:public-claims.induction-paper-doi](../docs/facts/public-claims.md#public-claims.induction-paper-doi)
 
 ### Корпус прессы об ASRP — [[asrp-press]]
-Тип: работа · Состояние: в публичных фактах не документировано
+Тип: работа · [Карточки фактов и ограничения на цитирование](../docs/facts/asrp-press.md)
 
-Публичных фактов по этой сущности не записано. Пресс-индекс asrp.tech перечисляет 29 упоминаний третьими сторонами за 2021-2024; это собственное заявление ASRP, и оно преувеличено: независимых репортажей об исследованиях ASRP нет. [f:public-claims.press-third-party-mentions](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
+Пресс-индекс asrp.tech перечисляет 29 упоминаний третьими сторонами за 2021-2024; это собственное заявление ASRP, и оно преувеличено: независимых репортажей об исследованиях ASRP нет. [f:public-claims.press-third-party-mentions](../docs/facts/public-claims.md#public-claims.press-third-party-mentions)
 
 ### Архив упоминаний в прессе, малые материалы 2021-2024 — [[press-mentions-archive-2021-2024]]
 Тип: работа · Состояние: открыто 28 из 29 материалов; у 23 внешний URL помечен рабочим на 2026-07-10, у 2 из них — лишь вероятное совпадение [f:press-mentions-archive-2021-2024.live-count-by-reading](../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.live-count-by-reading)
