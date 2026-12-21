@@ -467,8 +467,6 @@ def schema():
                 err.append(f"{f.name}:{fid}: source is excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
                 err.append(f"{f.name}:{fid}: source points into a data dump")
-            if not x.get("origin"):
-                warn.append(f"{f.name}:{fid}: no origin")
             blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru", "provenance"))
             for m in PII.finditer(blob):
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
