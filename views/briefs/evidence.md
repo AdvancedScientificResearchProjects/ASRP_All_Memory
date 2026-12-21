@@ -9,7 +9,23 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and only when the wording has no negation. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
+## [Evidence map](../evidence-map.md)
+
+Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
+
+| Topic | Facts | Series | External repeats | Press echoes |
+|---|---:|---:|---:|---:|
+| Hyperbolic field | 25 | 3 | 0 | 0 |
+| Dream synchronisation | 8 | 1 | 0 | 2 |
+| Inspira-X | 5 | 1 | 0 | 0 |
+| GFS / GMS | 8 | 1 | 0 | 1 |
+| DAAT crystal · background | 4 | 0 | 0 | 0 |
+| UAP | 5 | 1 | 0 | 0 |
+| **Total** | 55 | 7 | 0 | 3 |
+
+## All directions
+
+Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
 
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
