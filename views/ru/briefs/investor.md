@@ -7,7 +7,7 @@
 
 # Бриф для инвестора
 
-Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.
+Записи с пометкой external ok или caveat. При цитировании сохраняйте оговорки.
 
 **Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов.
 
@@ -68,7 +68,7 @@
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- ASRP аккредитована в бизнес-программе Tesla; это аккредитация, не контракт. (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP сообщает об аккредитации в бизнес-программе Tesla на 22 августа 2025 года. Это не подтверждает наличие коммерческого договора. (с оговоркой) <sub>[tesla-business-program.accreditation](../../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
 - ASRP сообщает об аккредитации в Tesla Business Program в августе 2025 г. (с оговоркой) <sub>[tesla-business-program.accredited-2025-08-22](../../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>

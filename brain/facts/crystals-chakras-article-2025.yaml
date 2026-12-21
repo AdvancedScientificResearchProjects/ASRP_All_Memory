@@ -39,6 +39,8 @@ facts:
     modes of tissue), and crystals as a physical model of resonant structures that could couple to tissue through piezoelectricity,
     electromagnetic resonance and possibly quantum coherence.
   status: stated
+  derived_from: [doc:crystals]
+  independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:83
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
@@ -114,6 +116,8 @@ facts:
     calibration questions that "prevent unambiguous conclusions"; claims of complex information fields with quantum coherence
     "remain disputed".'
   status: stated
+  derived_from: [doc:crystals]
+  independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:103
   as_of: '2025-09-29'
   checked: '2026-11-21'
@@ -129,6 +133,8 @@ facts:
     the same line links the asrp.media article on hyperbolic fields and the Giza pyramids. The line is damaged in the hub
     (an HTML title attribute with a PMC8981232 abstract leaked into the text).
   status: proven
+  derived_from: [doc:crystals]
+  independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105
   as_of: '2025-09-29'
   checked: '2026-11-21'
@@ -232,6 +238,8 @@ facts:
   claim: The article ends with the comparison of the two cited studies and has no conclusions section; it never names DAAT,
     a product, a growth method or any ASRP experiment of its own.
   status: proven
+  derived_from: [doc:crystals]
+  independent_sources: 0
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:139
   as_of: '2025-09-29'
   checked: '2026-11-21'

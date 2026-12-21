@@ -1,0 +1,242 @@
+{
+  "hub": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+  "qtdsa": "df2be4b88955a92d80228e1badf597e897c7d40c",
+  "tree": {
+    ".gitattributes": "8a0f70ca8084686cea3226410c82ade704913aad",
+    ".gitignore": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+    "README.md": "7a65c563412cbb97e636dc8737c89d2a183412fa",
+    "README.ru.md": "bc5b6ef64a1c4793695a30adced40bd66b056c8a",
+    "archive/README_2026-11-19_pre-showcase.md": "2799c444fc4a802ef04c7c47a796a737a2e05380",
+    "guide/DESIGN.md": "eb232eeca88f32704387a76a7e039b6f200368e7",
+    "guide/DESIGN.ru.md": "b8ec32006c1a42b0197f9f8a19382cab712ded24",
+    "guide/ECOSYSTEM.md": "0729e17c2711390286642f4e282fa2e636c00876",
+    "guide/ECOSYSTEM.ru.md": "0bd0210c5116699c595228e233f9f468f4b377b8",
+    "guide/EVIDENCE.md": "3aef1167683b7379f09e2560206a1622161c3937",
+    "guide/EVIDENCE.ru.md": "a271c0081bae84708d418f304c11f2c2e050d04b",
+    "guide/STUDY.md": "4c517329317886a9c18dee6e51d35bbdca50223b",
+    "guide/STUDY.ru.md": "ada9310f27a434db822d50b1ea7d2f9e8a839ed1",
+    "guide/assets/banner/hero-banner.en.svg": "be8d835c57e1b59484f36a2f7413c7da820f6486",
+    "guide/assets/banner/hero-banner.ru.svg": "b841cd4ca37e51df1a0266f0edc19415ea25734e",
+    "guide/assets/diagrams/claimed-vs-shown.en.svg": "b0859040ef780c345284effe354d9fad3de32429",
+    "guide/assets/diagrams/claimed-vs-shown.ru.svg": "bc7a916ae215d9c22dea245266779f1971b7c2ed",
+    "guide/assets/diagrams/measurement-chain.en.svg": "9a18d139f8c0df7da04a808f5292d48ba33111d2",
+    "guide/assets/diagrams/measurement-chain.ru.svg": "c49367acc345cd7b284b36f8dc81cf502ab256c5",
+    "knowledge/argument.yaml": "3bb578e76a467f7e2cb8bc126bc5799fe46e92f1",
+    "knowledge/findings.yaml": "e90573c08b2e6a147c5e6176cef11c4051a2278b",
+    "knowledge/runs/run-qtdsa-0001.yaml": "e9ecf28d242387dca71ad42f9ae8884410639aa8",
+    "knowledge/runs/run-qtdsa-0003.yaml": "cf415bcb8c681164d0f9aa9a04f8bb7fd22e8702",
+    "knowledge/runs/run-qtdsa-0005.yaml": "844f47eb304847128d59d235d2012eae2014076e",
+    "knowledge/runs/run-qtdsa-0101.yaml": "2db254b67670c7094a2fb3a391120a8175118679",
+    "knowledge/runs/run-qtdsa-0102.yaml": "7d476f54d89f83c2a4c280a5f59508fb7b8d5345",
+    "knowledge/runs/run-qtdsa-0201.yaml": "cf2810464344b1708e07a540b2a796a8eda494e7",
+    "knowledge/runs/run-qtdsa-0202.yaml": "902b9de7133b269c0e34584a396f04b417caade1",
+    "knowledge/runs/run-qtdsa-0601.yaml": "191792c6c6a89559f4494868c42121d357748785",
+    "knowledge/runs/run-qtdsa-0801.yaml": "3bd4d1798cf6859d07cb8c46fc1ed4fa954141d1",
+    "knowledge/runs/run-qtdsa-0802.yaml": "7c1b5ba8d3c05439a9ba0eff2290e876c6e3400e",
+    "knowledge/runs/run-qtdsa-0901.yaml": "1880e56f2d2ff41f9ff8550430bf7a75d752e2d9",
+    "knowledge/signoff-queue.md": "587821c28ddee7442680bd123a5e8dd19a59c2ad",
+    "knowledge/sources.yaml": "abc0e4f61fc8db79b3c232568ae50944f080d9fe",
+    "knowledge/spot-check.md": "419242f7cdd00bf10cfbdf2e586654789707a1c4",
+    "tests/test_no_loss.py": "64fd21cd8c09ebc95d80ed590490ff1fe2179087",
+    "tools/build_visuals.py": "4dbbbba3a8237ec25402646362836547a07d4ca2",
+    "tools/facts.py": "6eec38b425beec268ca1937f19ed38ca91584587",
+    "tools/inventory.py": "bea5891665efa3ffcac511cf677afb53f84fde38",
+    "tools/verify_no_loss.py": "8979b4b8aafc6494cf032faef1cd4fffe0620857",
+    "tools/waivers.json": "382670afd07a3d4843ebe0d5457a20514b9b3a6a"
+  },
+  "sources": {
+    "archive/README_2026-11-19_pre-showcase.md": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "2799c444fc4a802ef04c7c47a796a737a2e05380",
+      "lines": {
+        "63": "specification, architecture, and roadmap only — no hardware has been built, no firmware",
+        "64": "written, and no measurement data collected yet. Nothing below should be read as a",
+        "65": "validated result; it is a design document for a system that is planned but not yet",
+        "83": "прошивка не написана, измерительные данные не собраны. Ничего ниже не следует",
+        "116": "- Quartz resonators (32 kHz – 50 MHz) / Кварцевые резонаторы (32 кГц – 50 МГц)",
+        "126": "- Minimum / Минимум: 8 channels / каналов",
+        "127": "- Target / Цель: 16–64 channels / каналов",
+        "134": "- Resolution / Разрешение: ≤ 10–50 ps / пс",
+        "148": "− T_cable − T_hw − T_comm",
+        "153": "- ",
+        "154": "- ",
+        "155": "- ",
+        "156": "- ",
+        "175": "- Δf / f",
+        "176": "- Δφ(t)",
+        "177": "- Allan deviation σ_y(τ)",
+        "183": "- Scale down to nanoseconds / Масштаб до наносекунд",
+        "218": "Фаза 1** | 4–8 channels / 4–8 каналов",
+        "219": "Фаза 2** | 16+ channels",
+        "220": "Фаза 3",
+        "221": "Фаза 4",
+        "223": "None of these phases have started yet — see [Overview](#overview--обзор).",
+        "224": "Ни одна из фаз ещё не начата — см. [Обзор](#overview--обзор).",
+        "275": "- Support ≥ 8 channels",
+        "276": "- Phase resolution ≤ 50 ps",
+        "292": "- ≥ 8 каналов",
+        "293": "- Разрешение ≤ 50 пс",
+        "301": "- Тестирование на одинаковом сигнале"
+      }
+    },
+    "README.ru.md": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "bc5b6ef64a1c4793695a30adced40bd66b056c8a",
+      "lines": {
+        "24": "> Числа — проектные цели и значения технического задания, если страница не говорит иного; см. [Заявлено и показано](#заявлено-и-показано).",
+        "48": "0 из 4 начато",
+        "73": "измерительные данные не собраны",
+        "84": "минимум 8 каналов при цели 16–64 канала; разрешение 10–50 пс",
+        "85": "32 кГц до 50 МГц",
+        "94": "4–8 каналов; 16+ каналов",
+        "108": "не менее 8 каналов, разрешение фазы 50 пс или лучше"
+      }
+    },
+    "guide/DESIGN.ru.md": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "b8ec32006c1a42b0197f9f8a19382cab712ded24",
+      "lines": {
+        "29": "- Кварцевые резонаторы, 32 кГц – 50 МГц",
+        "38": "- Минимум: 8 каналов",
+        "39": "- Цель: 16–64 каналов",
+        "46": "- Разрешение: ≤ 10–50 пс (проектная цель)",
+        "63": "Модель — формула в техническом задании и не проверена",
+        "75": "**Метрики:** Δf / f, Δφ(t), девиация Аллана σ_y(τ).",
+        "79": "масштаб до наносекунд",
+        "106": "Фаза 1 | 4–8 каналов",
+        "107": "Фаза 2 | 16+ каналов",
+        "111": "**Ни одна из этих фаз ещё не начата.** Фазы — план, а не график.",
+        "146": "- ≥ 8 каналов",
+        "147": "- Разрешение ≤ 50 пс"
+      }
+    },
+    "knowledge/findings.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "e90573c08b2e6a147c5e6176cef11c4051a2278b",
+      "lines": {
+        "200": "claim_ru: Исследование заявляет, что ничего в спецификации не следует воспринимать как подтверждённый результат; числа - проектные цели.",
+        "566": "claim_ru: Фаза 1 дорожной карты планирует 4-8 каналов, тогда как раздел топологии задаёт минимум 8 каналов, поэтому первая фаза может оказаться ниже заявленного минимума.",
+        "676": "claim_ru: Ни одна из четырёх фаз дорожной карты не начата.",
+        "848": "claim_ru: 'Цель по разрешению сформулирована по-разному: «≤ 10-50 пс» в спецификации и «≤ 50 пс» в шаблоне задачи; README повторяет её как «10-50 пс» без знака неравенства.'",
+        "1072": "четыре пункта (кабели, разъёмы, задержка FPGA, связь), а модель - три слагаемых",
+        "1186": "claim_ru: ПО должно выдавать относительное отклонение частоты (Δf/f), отклонение фазы Δφ(t) и девиацию Аллана σ_y(τ).",
+        "1246": "claim_ru: Интерфейс должен масштабироваться до наносекунд, хотя измерительное ядро нацелено на разрешение в пикосекундах."
+      }
+    },
+    "guide/EVIDENCE.ru.md": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "a271c0081bae84708d418f304c11f2c2e050d04b",
+      "lines": {
+        "10": "Ничто здесь не является измеренным результатом.",
+        "28": "Минимум 8 каналов, цель 16–64",
+        "29": "Разрешение 10–50 пс",
+        "32": "Четыре фазы",
+        "34": "разрешение фазы 50 пс или лучше",
+        "41": "Ни одна из четырёх фаз дорожной карты не начата",
+        "50": "минимум 8 каналов (строка 126). Фаза 1 дорожной карты: 4–8 каналов",
+        "52": "≤ 10–50 пс» (строка 134); шаблон задачи: «≤ 50 пс"
+      }
+    },
+    "metadata.yaml": {
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "blob": "e9467ce9e65a9a82a9c27f91e897cae68bc92279",
+      "lines": {
+        "322": "спецификация и дорожная карта, оборудование не построено, прошивки и измерительных данных нет.",
+        "323": "Приведённые числа — проектные цели, а не измерения."
+      }
+    },
+    "docs/studies/qtdsa.ru.md": {
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "blob": "68d2013564b6f3453c376f77dcd2dd217c421feb",
+      "lines": {
+        "34": "измерительных данных нет. Приведённые числа — проектные цели, а не измерения.",
+        "38": "Выводы пока не записаны."
+      }
+    },
+    ".gitmodules": {
+      "commit": "2f71a5c708d8b7a1c205d2a1375c4303eda0971a",
+      "blob": "971ccba8a6ef58b03e0ae06e717f4be020fa750a",
+      "lines": {
+        "14": "path = studies/qtdsa",
+        "15": "url = ../ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA.git"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0001.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "e9ecf28d242387dca71ad42f9ae8884410639aa8",
+      "lines": {
+        "5": "step: sources"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0003.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "cf415bcb8c681164d0f9aa9a04f8bb7fd22e8702",
+      "lines": {
+        "5": "step: argument"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0005.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "844f47eb304847128d59d235d2012eae2014076e",
+      "lines": {
+        "5": "step: spot-check"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0101.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "2db254b67670c7094a2fb3a391120a8175118679",
+      "lines": {
+        "5": "step: extract"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0102.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "7d476f54d89f83c2a4c280a5f59508fb7b8d5345",
+      "lines": {
+        "5": "step: extract"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0201.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "cf2810464344b1708e07a540b2a796a8eda494e7",
+      "lines": {
+        "5": "step: semantic"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0202.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "902b9de7133b269c0e34584a396f04b417caade1",
+      "lines": {
+        "5": "step: semantic"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0601.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "191792c6c6a89559f4494868c42121d357748785",
+      "lines": {
+        "5": "step: semantic"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0801.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "3bd4d1798cf6859d07cb8c46fc1ed4fa954141d1",
+      "lines": {
+        "5": "step: sources"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0802.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "7c1b5ba8d3c05439a9ba0eff2290e876c6e3400e",
+      "lines": {
+        "5": "step: semantic"
+      }
+    },
+    "knowledge/runs/run-qtdsa-0901.yaml": {
+      "commit": "df2be4b88955a92d80228e1badf597e897c7d40c",
+      "blob": "1880e56f2d2ff41f9ff8550430bf7a75d752e2d9",
+      "lines": {
+        "5": "step: semantic"
+      }
+    }
+  }
+}

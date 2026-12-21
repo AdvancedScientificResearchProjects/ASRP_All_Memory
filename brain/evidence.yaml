@@ -1,0 +1,75 @@
+# Public provenance vocabulary for annotated facts. Source locations stay on the facts.
+# Each series is one observational origin. A repeat needs a distinct reviewed series.
+families:
+  field:
+    en: Hyperbolic field
+    ru: Гиперболическое поле
+    entities: [hyperbolic-blood-plasma, hyperbolic-saccharomyces, hyperbolic-agricultural, hyperbolic-plants, pub-chrono-regulatory]
+    series: [plasma, yeast, plants]
+    note_en: The combined report covers different outcomes. Each study series counts once across all analyses.
+    note_ru: Сводная статья объединяет разные исходы. Все разборы одной серии считаются вместе.
+  dreams:
+    en: Dream synchronisation
+    ru: Синхронизация снов
+    entities: [pub-dream-synchronisation, press-2023-06-16-tproger-ai-lucid-dreams]
+    series: [dreams]
+    note_en: Content, lucidity and model assessments share the same pilot. The preprint and journal article describe the same work.
+    note_ru: Содержание снов, осознанность и оценка модели относятся к одному пилоту. Препринт и статья описывают одну работу.
+  inspira:
+    en: Inspira-X
+    ru: Inspira-X
+    entities: [pub-inspira-x-validation]
+    series: [before-after]
+    note_en: The before-and-after report lacks device output. The title alone cannot establish clinical validation.
+    note_ru: В публикации о сравнении до и после нет показаний самого устройства. Заголовок статьи не подтверждает клиническую валидацию.
+  forecasting:
+    en: GFS / GMS
+    ru: GFS / GMS
+    entities: [pub-forecasting-banchenko-technology, gfs, pub-gms-gfs-whitepaper, press-2025-09-17-habr-gfs-hackathon]
+    series: [events]
+    note_en: The regressions reuse an event table. The architecture paper and press coverage add no independent forecast test.
+    note_ru: Регрессии используют одну таблицу событий. Описание архитектуры и публикации в прессе не добавляют независимой проверки прогноза.
+  crystals:
+    en: DAAT crystal · background
+    ru: Кристалл Даат · контекст
+    entities: [crystals-chakras-article-2025]
+    series: []
+    reference: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/docs/studies/hyperbolic-daat-crystal.md#L34
+    note_en: The selected article discusses crystals in general. The Research Hub lists no DAAT result.
+    note_ru: Отобранная статья обсуждает кристаллы в целом. В карточке Research Hub нет результата испытания Даат.
+  uap:
+    en: UAP
+    ru: UAP
+    entities: [uap-reverse-engineering]
+    series: [object]
+    note_en: Different assessments of the same object count together. An archive inventory cannot establish its origin.
+    note_ru: Оценки одного объекта учитываются вместе. Перечень архивных материалов не устанавливает его происхождение.
+
+# All document keys below are non-empirical. The fact's source is the actual locator.
+documents:
+  crystals: crystals
+  archive: uap
+  model: dreams
+  column: forecasting
+
+# A separate series and a source for the same outcome are needed to add a repeat.
+external_repeats: []
+
+# Public index entries only. Direction follows the earlier publication.
+press_commit: 1aa61544d2181ec407008081e7dbb4c769d4b545
+press:
+  - document: my-ai-blockchain-berlin-hackathon-global-forecasting-system
+    line: 32
+    relation: probable_reprint
+    derived_from: [press-2025-09-17-habr-gfs-hackathon.what]
+    independent_sources: 0
+  - document: how-ai-helps-study-lucid-dreams
+    line: 28
+    relation: possible_reprint
+    derived_from: [press-2023-06-16-tproger-ai-lucid-dreams.what]
+    independent_sources: 0
+  - document: will-brainwave-synchronization-allow-for-shared-dreaming
+    line: 66
+    relation: retelling
+    derived_from: [pub-dream-synchronisation.published-2024]
+    independent_sources: 0

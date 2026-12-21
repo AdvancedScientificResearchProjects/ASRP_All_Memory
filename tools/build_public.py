@@ -35,6 +35,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
+import research_agenda  # noqa: E402
 import source_links  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
@@ -95,6 +96,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Investor / patron", "[Investor brief](views/briefs/investor.md)", "cleared facts on entities and IP; **awaits legal review**", "[Patent brief](views/briefs/patents.md)"),
         ("Grant maker / institute", "[Grant brief](views/briefs/grant.md)", "cleared facts on studies and methods", "[Evidence brief](views/briefs/evidence.md)"),
         ("Sceptical scientist", "[Evidence brief](views/briefs/evidence.md)", "claimed, documented, measured, replicated, by direction", "[Claims](views/claims.md)"),
+        ("Research reviewer", "[Research agenda](pages/research-agenda.md)", "predictions, aggregate checks and evidence gaps", "[Registration drafts](docs/preregistration/README.md)"),
         ("Fact-checker", "[Fact-check brief](views/briefs/factcheck.md)", "refuted and open claims; how to report an error", "[Open questions](views/open-questions.md)"),
         ("Student / course buyer", "[Student brief](views/briefs/student.md)", "courses and status; no health promises", "[Directions](pages/directions/README.md)"),
         ("Patent specialist", "[Patent brief](views/briefs/patents.md)", "numbers, stages, dates from the Patents Hub", "[Publications](publications/README.md)"),
@@ -118,6 +120,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
         ("Инвестор / меценат", "[Справка для инвестора](views/ru/briefs/investor.md)", "допущенные факты о юрлицах и ИС; **ждёт юриста**", "[Патентная справка](views/ru/briefs/patents.md)"),
         ("Грантодатель / институт", "[Справка для грантов](views/ru/briefs/grant.md)", "допущенные факты об исследованиях и методах", "[Справка о доказательствах](views/ru/briefs/evidence.md)"),
         ("Учёный-скептик", "[Справка о доказательствах](views/ru/briefs/evidence.md)", "заявлено, задокументировано, измерено, повторено, по направлениям", "[Утверждения](views/ru/claims.md)"),
+        ("Рецензент исследований", "[Исследовательская повестка](pages/research-agenda.ru.md)", "предсказания, сверки сводных данных и ограничения", "[Черновики предрегистрации](docs/preregistration/README.ru.md)"),
         ("Фактчекер", "[Справка для фактчекера](views/ru/briefs/factcheck.md)", "опровергнутое и открытое; как сообщить об ошибке", "[Открытые вопросы](views/ru/open-questions.md)"),
         ("Студент / покупатель курса", "[Справка для студента](views/ru/briefs/student.md)", "курсы и статус; без обещаний о здоровье", "[Направления](pages/directions/README.ru.md)"),
         ("Патентный специалист", "[Патентная справка](views/ru/briefs/patents.md)", "номера, стадии, даты из Patents Hub", "[Публикации](publications/README.ru.md)"),
@@ -408,7 +411,7 @@ def view_head(path: str, ru: bool) -> str:
     ru_p = path if ru else path.replace("views/", "views/ru/", 1)
     other = ROOT / (en_p if ru else ru_p)
     sw = ((f"**[English]({rel(path, en_p)}) | Русский**" if ru else f"**English | [Русский]({rel(path, ru_p)})**")
-          if other.exists() else ("**Русский**" if ru else "**English** (no Russian view yet)"))
+          if other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
     return sw + "\n\n" + nav(path, "ru" if ru else "en", "views")
 
 
@@ -1016,7 +1019,13 @@ def memory_json(D: dict) -> dict:
               "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
+              **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
+    # The same annotations are validated by gen_views.render() before any file is written.
+    for fact in facts:
+        original = D["F"][fact["id"]]
+        if "derived_from" in original and original.get("external") in gen_views.CLEARED:
+            fact.update({k: original[k] for k in gen_views.evidence_map.FIELDS})
     return {"meta": {"name": "ASRP memory map", "as_of": D["as_of"], "version": version(D), "generator": "tools/build_public.py",
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
@@ -1037,6 +1046,8 @@ FACT_FIELDS = {
     "external": "ok | caveat | no — may it be said outside, and how", "say_en": "honest public wording", "say_ru": "the same in Russian",
     "value": "headline number of the claim, if any (number)", "unit": "unit of `value` (USD, count, families, …)",
     "amount_public": "true when a money amount may be shown", "supersedes": "fact version this one replaces, id@as_of",
+    "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
+    "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
 
 
@@ -1068,6 +1079,10 @@ def fact_pages(D: dict) -> dict:
                   f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x.get('checked')} · external: {x.get('external')}"]
             if x.get("value") is not None:
                 L.append(f"- **Value:** {x.get('value')} {x.get('unit') or ''}".rstrip())
+            if x.get("reproduction"):
+                import reproduction_links
+                labels, code, result = reproduction_links.checked(x)
+                L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
             if x.get("say_en"):
                 L.append(f"- **Say (EN):** {open_text(x.get('say_en'))}")
@@ -1376,6 +1391,7 @@ def render() -> dict[Path, str]:
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
     out.update(fact_pages(D))
+    out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
     out[ROOT / "llms.txt"] = llms(D, {"json": mb(out[ROOT / "docs/data/memory.json"]),
                                       "jsonld": mb(out[ROOT / "docs/data/memory.jsonld"])})

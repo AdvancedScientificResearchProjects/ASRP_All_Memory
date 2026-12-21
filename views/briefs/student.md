@@ -7,7 +7,7 @@
 
 # Student and course-buyer brief
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+These records are marked external ok or caveat. Keep the caveats when quoting them.
 
 This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 12 facts with health wording are left out.
 

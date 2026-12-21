@@ -6,6 +6,8 @@ facts:
     independent convergence. Blinding was broken for 2 of 3 percipients (group call); the first percipient saw the object
     earlier; no chance baseline.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -27,6 +29,8 @@ facts:
     classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin;
     lab analysis needed.'
   status: proven
+  derived_from: [series:object]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   as_of: 2026-11-19
   checked: '2026-11-20'
@@ -177,6 +181,8 @@ facts:
   claim: '2026-04-09 AI control of the UAP artefact: the visual classifier does not distinguish the fossil from a non-biological
     double.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md
   as_of: '2026-04-09'
   checked: '2026-11-20'
@@ -231,6 +237,8 @@ facts:
     files (184 text extracts and 100 metadata files) and a master synthesis of 9306 lines. The archive README still gives
     the Release 01 figures (158 cards, 7 syntheses, 162 transcripts) and ''6 new cards'' for Release 02.'
   status: proven
+  derived_from: [doc:archive]
+  independent_sources: 0
   source: sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:17
   also:
   - sources/research-hub/studies/uap-reverse-engineering/war-gov-pursue-archive/README.md:40
@@ -331,6 +339,8 @@ facts:
     at z = 0.916; the best negative control scores 0.2093, rusty metal 0.0001. The earlier 0.98 was obtained on a cropped
     image.'
   status: proven
+  derived_from: [uap-reverse-engineering.s-uap-2]
+  independent_sources: 1
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:71
   as_of: '2026-04-09'
   checked: '2026-11-20'
@@ -615,3 +625,43 @@ facts:
   say_ru: Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
   origin: agent:2026-12-21
   supersedes: null
+- id: uap-reverse-engineering.reanalysis-score
+  claim: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  say_ru: По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного
+    диапазона и не определяет происхождение.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: reproduces
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:34
+    metric: U05
+- id: uap-reverse-engineering.reanalysis-sd
+  claim: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range
+    and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the
+    convention.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported
+    range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify
+    the convention.
+  say_ru: Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего
+    следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: depends_on_choice
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:39
+    metric: U10
