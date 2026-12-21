@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `hyperbolic-daat-crystal` · kind `project` · 2 public facts (1 documented, 0 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-daat-crystal.yaml`](../../brain/facts/hyperbolic-daat-crystal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#daat-crystal-study--hyperbolic-daat-crystal) · [chronology](../chronology.md) (1 dated event)
+
 <!-- /build_public:nav -->
 
 # DAAT Crystal study

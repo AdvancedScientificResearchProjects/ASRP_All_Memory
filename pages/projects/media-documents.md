@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted) in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpmedia-documents--media-documents)
+
 <!-- /build_public:nav -->
 
 # ASRP.media documents (knowledge corner `media-documents`)

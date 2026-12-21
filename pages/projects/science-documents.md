@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `science-documents` · kind `work` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpscience-documents--science-documents)
+
 <!-- /build_public:nav -->
 
 # ASRP.science documents (knowledge corner `science-documents`)

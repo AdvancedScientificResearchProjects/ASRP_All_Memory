@@ -1076,6 +1076,58 @@ def fact_dates(D: dict, path: str, fm: dict) -> str:
     return f"> {heading} " + " · ".join(entries)
 
 
+def gh_slug(heading: str) -> str:
+    """GitHub's anchor for a Markdown heading: lower case, punctuation dropped, each space a hyphen."""
+    return re.sub(r"[^\w\- ]", "", heading.strip().lower()).replace(" ", "-")
+
+
+_XREF = None
+
+
+def cross_refs() -> dict:
+    """neuron id -> where the reference layers speak about it: definition anchor, chronology rows, research-context pages.
+    Read from the reference pages themselves (headings and `[[id]]` marks, `[f:<id>.…]` refs), so it cannot drift from them."""
+    global _XREF
+    if _XREF is None:
+        x = {"def": {}, "chron": Counter(), "ctx": defaultdict(list)}
+        d = ROOT / "pages/definitions.md"
+        if d.exists():
+            for h, i in re.findall(r"^### (.*\[\[([a-z0-9-]+)\]\].*)$", d.read_text(encoding="utf-8"), re.M):
+                x["def"].setdefault(i, gh_slug(h))
+        c = ROOT / "pages/chronology.md"
+        if c.exists():
+            for row in c.read_text(encoding="utf-8").splitlines():
+                if row.startswith("|"):
+                    for i in set(re.findall(r"\[\[([a-z0-9-]+)\]\]", row)):
+                        x["chron"][i] += 1
+        for f in sorted((ROOT / "pages/context").glob("*.md")):
+            if f.name.startswith("README") or f.name.endswith(".ru.md"):
+                continue
+            text = f.read_text(encoding="utf-8")
+            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
+            title = (m.group(1) if m else f.stem).replace('\\"', '"').split(":")[0]
+            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
+            for i in sorted(i for i, n in per.items() if n >= 2):  # one stray citation does not make the topic about the neuron
+                x["ctx"][i].append((title, f"pages/context/{f.name}"))
+        _XREF = x
+    return _XREF
+
+
+def also_line(path: str, i: str) -> str:
+    """One generated line on a story page: the same neuron in the definitions, the chronology and the research context."""
+    x, out = cross_refs(), []
+    if i in x["def"]:
+        out.append(f"[definition]({rel(path, 'pages/definitions.md')}#{x['def'][i]})")
+    if x["chron"][i]:
+        n = x["chron"][i]
+        out.append(f"[chronology]({rel(path, 'pages/chronology.md')}) ({n} dated event{'s' if n != 1 else ''})")
+    if x["ctx"].get(i):
+        out.append("research context: " + ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
+    elif (ROOT / path).exists() and re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
+        out.append("[research context](#research-context)")  # the page has its own hand-written section
+    return "> Also: " + " · ".join(out) if out else ""
+
+
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
@@ -1090,6 +1142,10 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
+    if e:
+        also = also_line(path, i)
+        if also:
+            lines.extend([also, ""])
     dates = fact_dates(D, path, fm)
     if dates:
         lines.extend([dates, ""])
@@ -1549,6 +1605,8 @@ def viewer(D: dict, mj: dict) -> str:
 def render(review_as_of=None) -> dict[Path, str]:
     D = load(review_as_of)
     _E_REF.clear()
+    global _XREF
+    _XREF = None
     _E_REF.update(D["E"])
     out: dict[Path, str] = {}
     vis = ROOT / "docs/assets/visuals"

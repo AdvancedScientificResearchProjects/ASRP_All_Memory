@@ -18,6 +18,8 @@ visibility: public
 
 > Neuron `banchenko-dream-research` · kind `project` · 10 public facts (7 documented, 3 stated, 0 open, 0 refuted) in [`brain/facts/banchenko-dream-research.yaml`](../../brain/facts/banchenko-dream-research.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#dream-research-study--banchenko-dream-research) · [chronology](../chronology.md) (1 dated event) · research context: [Dream synchronisation](../context/dream-synchronisation.md)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Experiment](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Dream imagery](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Lucid dream count](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->
