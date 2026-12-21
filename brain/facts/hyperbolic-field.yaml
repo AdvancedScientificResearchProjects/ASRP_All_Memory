@@ -25,30 +25,38 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: caveat
-  say_en: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the
-    plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not
-    of evidence.
-  say_ru: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README
-    плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а
-    не доказательств.
+  say_en: 'The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while
+    the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency,
+    not a code import.'
+  say_ru: 'README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README
+    плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость
+    по концепции, а не импорт кода.'
   supersedes: hyperbolic-field.plasma-yeast-dependency@2026-11-20
   origin: fill:G2
   verified_by: provenance-auditor
   note: 'New version 2026-12-21 (round 4 narrowing): say names the discrepancy between the two READMEs instead of presenting
-    it as resolved.'
+    it as resolved. Review fixes (PR #89): EN/RU use the claim contrast (concept dependency, not code import); "independent"
+    dropped.'
 - id: hyperbolic-field.zafar-doi-not-asrp
-  claim: DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection',
-    Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.
+  claim: 'DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, ''Evaluating Hyperbolic Dispersion Materials for Cancer Detection'',
+    Biosensors 13(6), 2023) is NOT an ASRP work; Crossref 2026-12-21: title and authors match, both authors are affiliated
+    with Adam Mickiewicz University, Poznan.'
   status: stated
   source: https://doi.org/10.3390/bios13060595
-  as_of: '2026-07-14'
-  checked: '2026-12-20'
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: caveat
   say_en: The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
   say_ru: Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература,
     не публикация ASRP.
-  supersedes: null
+  supersedes: hyperbolic-field.zafar-doi-not-asrp@2026-12-20
   origin: closed ASRP materials
+  also:
+  - https://api.crossref.org/works/10.3390/bios13060595
+  - https://pubmed.ncbi.nlm.nih.gov/37366960/
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented ''Crossref-checked 2026-07-14'';
+    on 2026-12-21 Crossref title and authors match and both authors list Adam Mickiewicz University (Poznan); PubMed record
+    added.'
 - id: hyperbolic-field.osf-jgt3h-live-2026-11-20
   claim: 'Live check of the public OSF API on 2026-11-20: jgt3h is a public OSF project (not a registration) titled as the
     yeast fermentation study, created 2026-03-28, with 0 registrations attached; vxkum is a registration identifier whose

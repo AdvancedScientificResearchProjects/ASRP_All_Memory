@@ -151,10 +151,8 @@ facts:
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: 'no'
-  say_en: In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview;
-    no article cites a journal DOI.
-  say_ru: В 31 английском тексте медиа, проверенном 2026-12-21, сайт журнала назван и дан ссылкой один раз, в одном интервью; ни одна статья
-    не ссылается на DOI журнала.
+  say_en: "Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found."
+  say_ru: "Из 31 англоязычного текста, проверенного 21 декабря 2026 года, одно интервью содержит ссылки на ASRP.science. DOI с префиксом 10.66082 не найдены."
   supersedes: asrp-media.no-journal-links@2026-11-20
   origin: fill:G4
   verified_by: provenance-auditor
@@ -232,23 +230,19 @@ facts:
   supersedes: null
   origin: agent:whole-2026-11-20
 - id: asrp-media.repo-migrated-documents-29-en-ru-only-v2
-  claim: Media articles were migrated into the asrp.media-documents repo as 29 documents with content.en.md, content.ru.md
-    and metadata.yaml each, EN and RU only; the 'About us' mention pages are kept separately in the GitHub repository ASRP_ASRP.press_Documents
-    (renamed on 2026-12-13 from asrp.press; the submodule path stays sources/press).
+  claim: The English and Russian media catalogue lists 29 migrated documents. The press archive is a separate repository.
   status: proven
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/README.md#L7-L35
   also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   - closed ASRP materials
-  as_of: '2026-12-13'
-  checked: '2026-12-13'
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
   external: ok
-  say_en: As of 2026-12-13 the media archive held 29 articles in English and Russian.
-  say_ru: На 2026-12-13 в медиа-архиве было 29 статей на английском и русском.
+  say_en: The media catalogue checked on 21 December 2026 lists 29 documents in English and Russian.
+  say_ru: В каталоге медиаархива, проверенном 21 декабря 2026 года, указаны 29 документов на английском и русском языках.
   origin: agent:2026-12-13
-  note: 'Source form: schema allows a URL source for proven only when the fact id contains ".repo-" (check.py); the rename
-    is visible via gh api repos/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents -q .full_name (returns the new
-    name; old name redirects). Counts (29, EN/RU only) are unchanged from the superseded fact and come from the README in
-    also.'
+  note: The count is for entries in the migration catalogue. Other files in the repository are outside this count.
 - id: asrp-media.press-archive-24-live-5-not-found
   claim: The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full text, 6 metadata-only) and 5 not
     found by the 2026-07-10 web-search pass; outlet names and dates come from the original articles.
@@ -717,7 +711,7 @@ facts:
   say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.'
   supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
   origin: agent:2026-12-19
-  note: 'Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older.
-    The earlier count (29 mentions to 2024-06-10) was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10
-    -> README.md:11 New version 2026-12-21 (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11
-    (the id keeps its original date).'
+  note: 'Read from the press repository README as of 2026-12-19 (commit 874b695). The earlier count (29 mentions to 2024-06-10)
+    was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11 New version 2026-12-21
+    (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
+    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'

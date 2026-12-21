@@ -42,7 +42,7 @@
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (3)</summary>
 
-- Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>[asrp.ror-id](../../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц. (с оговоркой) <sub>[asrp.ror-id](../../../docs/facts/asrp.md#asrp.ror-id)</sub>
 - Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта). (с оговоркой) <sub>[asrp.team-cbe-cofounder](../../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
 - ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>[asrp.three-cores](../../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
@@ -148,10 +148,9 @@
 
 ## hyperbolic-field
 
-<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (2)</summary>
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
 - Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года. (с оговоркой) <sub>[hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras)</sub>
-- Протокол DAAT Crystal зарегистрирован на OSF (osf.io/m9h6g). (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -284,7 +283,7 @@
 - Детектор сгустков отвергнут (ложных срабатываний более 95 %); один снимок из 101 показывает лизис. <sub>[hyperbolic-blood-plasma.s-blp-4](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-4)</sub>
 - За ними — неслепой CV/LLM без inferential-теста; точный односторонний биномиальный тест для 11/19 при 1/3 = 0.024 (метод 0.027 не указан, скрипта статистики нет); −37 %/−42 % без теста (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-5](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-5)</sub>
 - Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-6](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-6)</sub>
-- Воспроизводимого сигнала между моделями не показано; набор данных остаётся фотографиями; KZ 2025/1095.1 - заявка. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
+- Воспроизводимого сигнала между моделями не показано; набор данных - статичные фотографии; KZ 2025/1095.1 - заявка. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-7](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-7)</sub>
 
 </details>
 
@@ -302,7 +301,7 @@
 - Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - Съёмка дрожжей проведена 19-22 апреля 2026 г. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. (с оговоркой) <sub>[hyperbolic-saccharomyces.literature-base-40](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
-- Репозиторий исследования дрожжей открыт на GitHub. (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
+- Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026). (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - Слепая оценка ИИ дала тот же порядок, что и счётчик клеток, но оба метода смотрели на одни и те же снимки. (с оговоркой) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
 - Клетки во всех трёх облучённых группах были чуть меньше контрольных, поэтому размер клеток не выделяет ни один канал. (с оговоркой) <sub>[hyperbolic-saccharomyces.morphometry-area](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.morphometry-area)</sub>
 - Текст пререгистрации по дрожжам закоммичен после сбора данных; не называть его пререгистрацией до данных. (с оговоркой) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
@@ -315,7 +314,7 @@
 - Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента времени. (с оговоркой) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
 - Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-correlation](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation)</sub>
 - Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
-- Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
+- Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. (с оговоркой) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
 - Плотность клеток на поле 100×, циклы 2–3: CH0 112, CH17 205 (+83 %), CH19 118, CH21 88 (−21 %); пересчитано из CSV, равно отчёту - Предварительно; ранг CH17=1, CH21=4 в обоих циклах с данными 100× <sub>[hyperbolic-saccharomyces.s-sac-1](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
 - Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно ≥5 циклов в одном протоколе съёмки <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - Ни ферментации, ни газа, ни OD600, ни кинетики в репо нет; LME не запускался (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-3](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-3)</sub>
@@ -366,7 +365,7 @@
 - По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение. (с оговоркой) <sub>[uap-reverse-engineering.reanalysis-score](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score)</sub>
 - Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения. (с оговоркой) <sub>[uap-reverse-engineering.reanalysis-sd](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd)</sub>
 - ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет <sub>[uap-reverse-engineering.s-uap-1](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1)</sub>
-- ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
+- ИИ-контроль: по отчёту оценка артефакта попала в диапазон пяти ископаемых эхиноидов и превысила отрицательные контроли; по изображению нельзя определить состав и происхождение, поэтому тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ. <sub>[uap-reverse-engineering.s-uap-2](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2)</sub>
 - Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует. <sub>[uap-reverse-engineering.s-uap-3](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3)</sub>
 - Только ссылка на директора программы; нет SEM/XRF/гамма; 0.98 в README — это кроп (0.89 на полном фото); «Supported» в старом README при нарушенной слепоте (с оговоркой) <sub>[uap-reverse-engineering.s-uap-4](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4)</sub>
 - Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет (с оговоркой) <sub>[uap-reverse-engineering.s-uap-5](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5)</sub>

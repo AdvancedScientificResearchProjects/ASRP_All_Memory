@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.
 
-## Опровергнутые утверждения - дана поправка (8)
+## Опровергнутые утверждения - дана поправка (9)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -35,6 +35,12 @@
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- Как на самом деле: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Как на самом деле: osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
@@ -50,7 +56,13 @@
 </details>
 
 
-## открыто (12)
+## открыто (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
+
+- Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
@@ -90,7 +102,7 @@
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а не доказательств. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -103,7 +115,7 @@
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
 - Утверждение (англ.): Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Открыто: Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24 in the hub registry; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -170,7 +182,7 @@
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а не доказательств. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 

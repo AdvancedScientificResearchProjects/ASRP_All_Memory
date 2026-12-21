@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (8)
+## Refuted claims - correction shown (9)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -35,6 +35,12 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- Correct version: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Correct version: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
@@ -50,7 +56,13 @@ These records are marked external ok or caveat. Keep corrections, open questions
 </details>
 
 
-## open (12)
+## open (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
+
+- Claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Open: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update. (caveat) <sub>[asrp.ror-location-review](../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 
@@ -78,7 +90,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not of evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Claim: Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Open: The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
@@ -103,7 +115,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
 - Claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Open: Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24 in the hub registry; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -157,7 +169,7 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
-- The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not of evidence. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 

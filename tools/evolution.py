@@ -5,6 +5,11 @@ import hashlib
 from pathlib import Path
 import re
 
+if __package__:
+    from . import project_events
+else:
+    import project_events
+
 EVENTS = {
     "claimed": "заявление", "documented": "документ", "data_published": "публикация данных",
     "preregistered": "предрегистрация", "reproduced_by_memory": "пересчёт совпал",
@@ -21,7 +26,7 @@ SUPPORT = {"supports", "partial", "not_supported"} | NA
 LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
 FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
           "support", "availability", "inferred", "external", "kinds", "target", "until",
-          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"}
+          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS
 
 
 def require(test, reason):
@@ -54,6 +59,8 @@ def validate(events):
         kinds = e.get("kinds", ["unknown"])
         require(isinstance(kinds, list) and kinds and len(kinds) == len(set(kinds)) and
                 (set(kinds) <= KINDS or (len(kinds) == 1 and kinds[0] in NA)), "kind")
+        if project_events.is_project_event(e):
+            project_events.validate_project(e)
         for flag in ("inferred", "preferred", "registered_before_data", "historical", "analysis_reproducible"):
             if flag in e:
                 require(type(e[flag]) is bool, flag)
@@ -210,6 +217,9 @@ def render(root, facts, public, out, write, tr):
     index = [f"# {title}", "", tr(
         "Dates mark the scope of the record and its check. A source check does not establish the effect.",
         "Даты обозначают срез записи и её проверку. Сверка с источником не доказывает эффект."), ""]
+    project_path = out / "evolution" / "research-projects.md"
+    index.extend([f"[{tr(*project_events.TITLE)}](evolution/research-projects.md)", ""])
+    visible_claims = set()
     for key in sorted({e["claim"] for e in rows}):
         f = items.get(key)
         if not f or f["external"] not in ("ok", "caveat"):
@@ -219,6 +229,7 @@ def render(root, facts, public, out, write, tr):
         if state["rank"] is None or any(e.get("external") not in ("ok", "caveat") for e in group):
             continue
         require(re.fullmatch(r"[a-z0-9.-]+", key), "bad page id")
+        visible_claims.add(key)
         index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
                  tr(f["say_en"], f["say_ru"]), "",
@@ -232,11 +243,15 @@ def render(root, facts, public, out, write, tr):
             action = tr(e["event"].replace("_", " "), EVENTS[e["event"]])
             lines.append(f"| {e['date']} | {action} | [`{key}`]({e['link']}) |")
         write(out / "evolution" / (key + ".md"), "\n".join(lines) + "\n")
+    root_relative = "../" * len(project_path.parent.relative_to(root).parts)
+    write(project_path, project_events.render_project_history(rows, visible_claims, tr, root_relative))
     write(out / "evolution.md", "\n".join(index) + "\n")
 
 # Append a checkpoint for each accepted batch. Older prefixes must still match.
 CHECKPOINTS = [
     (8976, "4c56c3eb5883b1a6241d8bf647fef2395e8533928f523e12eaa4b1b159e81800"),
+    (15987, "f51fed712b767c880d90c35a3419f5f17f37cace8f5c34312c28992e1e33045a"),
+    (21540, "e1ebbafa746c24670c1aa34964209eb8942055f79e5d4ceb21a6d95dec8aef9e"),
 ]
 
 

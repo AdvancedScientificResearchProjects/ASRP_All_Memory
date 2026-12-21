@@ -38,6 +38,7 @@ facts:
     gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry);
     the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
     state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing): RU term aligned
-    with EN: the source calls the document a white paper (claim and publication id), RU said "architecture document".'
+    with EN: the source calls the document a white paper (claim and publication id), RU said "architecture document". Review
+    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
   supersedes: gms.k-3-whitepaper-mechanism@2026-12-07
   origin: corner:gms:p-3-whitepaper-mechanism

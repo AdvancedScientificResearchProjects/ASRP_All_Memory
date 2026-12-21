@@ -13,6 +13,7 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:71
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:41
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:31
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -22,5 +23,7 @@ facts:
   say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка - на сайте школы. Курс
     подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
   origin: agent:2026-12-21
-  supersedes: extrasensory.public-catalog-entry-2026-12-21@2026-12-21
-  note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages.'
+  supersedes: null
+  note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review fixes
+    (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
+    left empty.'

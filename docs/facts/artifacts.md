@@ -88,8 +88,8 @@ The market lecture says the author bought crystals in a shop in Mount Shasta, Ca
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L75
-- **Say (EN):** A school lecture on the hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine".
-- **Говорить (RU):** В лекции школы на сайте (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине».
+- **Say (EN):** A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine".
+- **Говорить (RU):** В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине».
 - **Replaces:** `artifacts.daat-ver-2-origin-story@2026-11-21`
 
 <a id="artifacts.gaia-argument"></a>
@@ -140,7 +140,7 @@ The lecture states that "magic is an advanced science of a higher order studying
 
 ### `artifacts.market-dangerous-claims`
 
-The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses"; a "Complete Regeneration" spell said to heal "injuries or diseases of any severity"; a "Complete Invulnerability" thought-form said to protect for ten Earth hours against all weapons, including nuclear; IBM, CERN, Los Alamos and EG&G captioned as participants of the third level of the market, with IONS and the Monroe Institute shown with encyclopedic captions among its second-level examples (those two captions do not say "participant"); "body parts, internal organs of humans and animals, and even people" listed as payment units, sold "through smuggling"; the sentence that practically any global war is fought for access to the third level.
+The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses"; a "Complete Regeneration" spell said to heal "injuries or diseases of any severity"; a "Complete Invulnerability" thought-form said to protect for ten Earth hours against all weapons, including nuclear; IBM, CERN, Los Alamos and EG&G captioned as participants of the third level of the market, with IONS and the Monroe Institute shown with encyclopedic captions among its second-level examples (those two captions do not say "participant"); "regenerative tablets" offered by "Extraterrestrial or Higher Civilizations", said to revive a recently deceased person (:171); "body parts, internal organs of humans and animals, and even people" listed as payment units, sold "through smuggling"; the sentence that practically any global war is fought for access to the third level.
 
 - **Status:** proven · **as of** 2020-10-21 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L245

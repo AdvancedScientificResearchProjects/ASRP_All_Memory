@@ -29,20 +29,29 @@ facts:
     classifier cannot separate fossil from a non-biological lookalike. The test neither confirms nor excludes anomalous origin;
     lab analysis needed.'
   status: proven
-  derived_from: [series:object]
+  derived_from:
+  - series:object
   independent_sources: 1
-  source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
+  source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234-241
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: ok
-  say_en: The AI control test neither confirms nor excludes an anomalous origin of the artifact.
-  say_ru: 'ИИ-контроль: артефакт визуально внутри диапазона эхиноидных окаменелостей (n=5) и выше негативных контролей; классификатор
-    не отличает окаменелость от небиологического двойника - Тест не подтверждает и не исключает аномальное происхождение;
-    нужен лабораторный анализ'
+  say_en: 'AI control test: by the report, the artifact''s score falls within the range of five echinoid fossils and above
+    the negative controls; an image cannot establish composition or origin, so the test neither confirms nor excludes an anomalous
+    origin; laboratory analysis is needed.'
+  say_ru: 'ИИ-контроль: по отчёту оценка артефакта попала в диапазон пяти ископаемых эхиноидов и превысила отрицательные контроли;
+    по изображению нельзя определить состав и происхождение, поэтому тест не подтверждает и не исключает аномальное происхождение;
+    нужен лабораторный анализ.'
   ledger: S-UAP-2
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-2@2026-11-20
   origin: closed ASRP materials
   verified_by: provenance-auditor
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:94-96
+  - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:141-157
+  note: 'New version 2026-12-21 (round 4 not_supported recheck): say_en and say_ru aligned with the report: score inside the
+    range of five echinoid fossils and above negative controls; the image cannot give composition or origin; laboratory analysis
+    needed. Pointer: report lines 234-241 [also 94-96, 141-157].'
 - id: uap-reverse-engineering.s-uap-3
   claim: 'A 10-stage CV pipeline exists as code with stage outputs committed; the OSINT method on Lazar passes only Element
     115 as standard physics. The source photo data/raw/UAP-FRAG-001.jpg is absent (Issue #4), so the pipeline cannot be reproduced
@@ -489,17 +498,21 @@ facts:
   claim: 'Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises,
     4 of them rest only on E0–E1; core 23 (6 on the source''s own text); 12 failed the strict check.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:1
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:3-27661
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises,
     4 of them rest only on E0–E1; core 23 (6 on the source''s own text); 12 failed the strict check.'
   say_ru: 'Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из
     них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 12.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  note: 'All semantic checks are agent-made; human spot check pending (ADR-0006 D8). pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:1
+    -> sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:3-27661 [also sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210].
+    Recount 2026-12-07/2026-12-21 matches.'
   supersedes: null
   origin: corner:uap-reverse-engineering
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210
 - id: uap-reverse-engineering.k-ecp-matches-descriptive
   claim: 'The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only:
     the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised
@@ -512,12 +525,14 @@ facts:
   say_en: The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference
     was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
   say_ru: Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер,
-    поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения,
-    а ослепление было нарушено.
+    поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление
+    было нарушено.
   note: 'Global id uap-reverse-engineering:p-ecp-matches-descriptive; supports: uap-reverse-engineering:f-track1-experiment-ecp-counts-descriptive.
     New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
     version 2026-12-21 (round 4 narrowing): EN now says "the reference was scored after disclosure" as the source premise
-    (claim_en/claim_ru in argument.yaml) does; RU "эталона" is the source wording.'
+    (claim_en/claim_ru in argument.yaml) does; RU follows the source wording (argument.yaml:91, «эталон оценивался после раскрытия»).
+    Review fixes (PR #89): RU aligned with EN and source. Review fixes (PR #89): same-day re-edit: the existing supersedes
+    chain is kept.'
   supersedes: uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07
   origin: corner:uap-reverse-engineering:p-ecp-matches-descriptive
 - id: uap-reverse-engineering.k-vision-no-discrimination
@@ -581,18 +596,23 @@ facts:
   claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19; source
     level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.'
   status: stated
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:1
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:4711-24248
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19;
     source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.'
   say_ru: 'Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text
     19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown
     1.'
-  note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+  note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. pointer fixed 2026-12-21 (round
+    4): sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:1 -> sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:4711-24248
+    [also sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951]. Recount 2026-12-07/2026-12-21
+    matches when sources are selected by the core findings'' references.'
   supersedes: null
   origin: corner:uap-reverse-engineering
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951
 - id: uap-reverse-engineering.k-context
   claim: 'Independent literature on the study''s narrow, self-limiting thesis is thin: the supporting works are general methods
     and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science),

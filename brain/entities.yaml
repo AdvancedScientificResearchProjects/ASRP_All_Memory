@@ -5,7 +5,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/ai-agents.md
   v1_status: draft
   visibility: public
 - id: arcanum12th-bot
@@ -21,7 +20,6 @@
   v1_type: project
   direction: education
   status: unknown
-  v1: maps/entities/arcanum12th-bot.md
   v1_status: verified
   visibility: public
 - id: arcanum12th-documents
@@ -52,7 +50,6 @@
   v1_type: project
   direction: education
   status: unknown
-  v1: maps/entities/arcanum12th-education.md
   v1_status: verified
   folded:
   - school
@@ -84,7 +81,6 @@
   direction: education
   status: active
   since: 2020-09-30
-  v1: maps/courses/artifacts.md
   v1_status: draft
   visibility: public
 - id: artifacts-lecture-2020-03-22
@@ -121,7 +117,6 @@
   v1_type: project
   direction: consciousness
   status: unknown
-  v1: maps/entities/asrp-art.md
   v1_status: verified
   folded:
   - axionetic-art
@@ -143,7 +138,6 @@
   v1_type: project
   direction: consciousness
   status: unknown
-  v1: maps/entities/asrp-drift.md
   v1_status: verified
   v1_extra:
   - maps/studies/asrp-drift.md
@@ -171,7 +165,6 @@
   v1_type: project
   direction: commerce
   status: unknown
-  v1: maps/entities/asrp-exchange.md
   v1_status: verified
   visibility: public
 - id: asrp-fashion
@@ -184,7 +177,6 @@
   v1_type: project
   direction: commerce
   status: unknown
-  v1: maps/entities/asrp-fashion.md
   v1_status: verified
   visibility: public
 - id: asrp-journal-first-record-2026-04
@@ -207,7 +199,6 @@
   status: unknown
   ids:
     registry_url: https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC
-  v1: maps/entities/asrp-llc-florida.md
   v1_status: verified
   visibility: public
 - id: asrp-media
@@ -222,7 +213,6 @@
   v1_type: project
   direction: media
   status: unknown
-  v1: maps/entities/asrp-media.md
   v1_status: verified
   home: pages/projects/asrp-media.md
   folded:
@@ -382,7 +372,6 @@
   v1_type: project
   direction: science
   status: unknown
-  v1: maps/entities/asrp-science.md
   v1_status: verified
   folded:
   - asrp-science-journal
@@ -402,7 +391,6 @@
   v1_type: project
   direction: commerce
   status: unknown
-  v1: maps/entities/asrp-shop.md
   v1_status: verified
   visibility: public
 - id: asrp-tech
@@ -414,7 +402,6 @@
   v1_type: project
   direction: media
   status: unknown
-  v1: maps/entities/asrp-tech.md
   v1_status: verified
   visibility: public
 - id: asrp-too-pnir-kazakhstan
@@ -428,7 +415,6 @@
   v1_type: legal-entity
   status: unknown
   ids: {}
-  v1: maps/entities/asrp-too-pnir-kazakhstan.md
   v1_status: verified
   visibility: public
 - id: asrp-trademark-kz-94456
@@ -442,7 +428,6 @@
   v1_type: legal-disclosure
   direction: commerce
   status: unknown
-  v1: maps/entities/asrp-trademark-kz-94456.md
   v1_status: draft
   visibility: public
 - id: asrp-uk-entity
@@ -453,7 +438,6 @@
   v1_type: legal-entity
   status: unknown
   ids: {}
-  v1: maps/entities/asrp-uk-entity.md
   v1_status: verified
   visibility: public
 - id: asrpart-interview-2024-12
@@ -501,7 +485,6 @@
   v1_type: theory-anchor
   direction: science
   status: unknown
-  v1: maps/entities/banchenko-algorithm.md
   v1_status: draft
   visibility: public
 - id: banchenko-dream-research
@@ -514,7 +497,6 @@
   v1_type: project
   direction: science
   status: unknown
-  v1: maps/entities/banchenko-dream-research.md
   v1_status: draft
   v1_extra:
   - maps/studies/banchenko-dream-research.md
@@ -549,7 +531,6 @@
   status: unknown
   ids:
     us_copyright: TXu002122428
-  v1: maps/entities/banchenko-tarot-copyright.md
   v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
@@ -567,7 +548,6 @@
   v1_type: theory-anchor
   direction: science
   status: unknown
-  v1: maps/entities/blokhin-dreaming-cell.md
   v1_status: draft
   visibility: public
 - id: bob-lazar
@@ -581,7 +561,6 @@
   v1_type: person·external
   direction: rnd
   status: unknown
-  v1: maps/entities/bob-lazar.md
   v1_status: verified
   visibility: public
 - id: body-building
@@ -594,7 +573,6 @@
   direction: education
   status: active
   since: 2026-06-27
-  v1: maps/courses/body-building.md
   v1_status: draft
   visibility: public
 - id: body-food-system
@@ -614,7 +592,6 @@
   v1_type: project
   direction: commerce
   status: unknown
-  v1: maps/entities/body-food-system.md
   v1_status: verified
   folded:
   - body-food-patent
@@ -642,7 +619,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/breathing-practices.md
   v1_status: draft
   visibility: public
 - id: channel-19-21-taxonomy
@@ -659,7 +635,6 @@
   v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1: maps/entities/channel-19-21-taxonomy.md
   v1_status: verified
   visibility: public
 - id: communication-protocols
@@ -669,7 +644,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/communication-protocols.md
   v1_status: draft
   visibility: public
 - id: consciousness-dreams
@@ -752,7 +726,6 @@
   v1_type: project
   direction: consciousness
   status: unknown
-  v1: maps/entities/daat-crystal.md
   v1_status: external-unverified
   visibility: public
 - id: denis-banchenko
@@ -765,7 +738,6 @@
   status: unknown
   ids:
     orcid: 0000-0002-1286-2981
-  v1: maps/entities/denis-banchenko.md
   v1_status: verified
   home: pages/people/denis-banchenko.md
   visibility: public
@@ -775,7 +747,6 @@
   v1_type: funding-source
   direction: commerce
   status: unknown
-  v1: maps/entities/direct-sales-daat.md
   v1_status: verified
   visibility: public
 - id: doe-los-alamos
@@ -784,7 +755,6 @@
   v1_type: outreach
   direction: rnd
   status: unknown
-  v1: maps/entities/doe-los-alamos.md
   v1_status: external-unverified
   visibility: public
 - id: dohoo
@@ -793,7 +763,6 @@
   v1_type: tooling-class
   direction: media
   status: unknown
-  v1: maps/entities/dohoo.md
   v1_status: verified
   visibility: public
 - id: drift-patent
@@ -804,7 +773,6 @@
   v1_type: patent
   direction: rnd
   status: unknown
-  v1: maps/entities/drift-patent.md
   v1_status: verified
   folded:
   - drift
@@ -818,7 +786,6 @@
   v1_type: event
   direction: rnd
   status: unknown
-  v1: maps/entities/ecp-2026-04-04-session.md
   v1_status: external-unverified
   visibility: public
 - id: ecp-protocol
@@ -836,7 +803,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/embedded-systems.md
   v1_status: draft
   visibility: public
 - id: era-2017-founding
@@ -913,7 +879,6 @@
   direction: education
   status: active
   since: 2026-06-23
-  v1: maps/courses/extrasensory.md
   v1_status: draft
   visibility: public
 - id: facebook-asrp-tech
@@ -922,7 +887,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/facebook-asrp-tech.md
   v1_status: verified
   visibility: public
 - id: finsler-geometry
@@ -932,7 +896,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/finsler-geometry.md
   v1_status: draft
   visibility: public
 - id: garry-nolan
@@ -945,7 +908,6 @@
   kind: person
   v1_type: person·external
   status: unknown
-  v1: maps/entities/garry-nolan.md
   v1_status: verified
   visibility: public
 - id: genetic-bracelet-episode
@@ -971,7 +933,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/gfs.md
   v1_status: verified
   v1_extra:
   - maps/patents/gfs.md
@@ -986,7 +947,6 @@
   status: unknown
   ids:
     kz_patent: KZ 2025/1096.1
-  v1: maps/entities/gfs-patent.md
   v1_status: verified
   visibility: public
 - id: gitex-ai-central-asia-2026
@@ -999,7 +959,6 @@
   v1_type: event
   direction: media
   status: unknown
-  v1: maps/entities/gitex-ai-central-asia-2026.md
   v1_status: draft
   visibility: public
 - id: global-forecasting-system
@@ -1007,7 +966,6 @@
   name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
   kind: study
   status: unknown
-  v1: maps/studies/global-forecasting-system.md
   v1_status: draft
   home: pages/projects/global-forecasting-system.md
   visibility: public
@@ -1023,7 +981,6 @@
   v1_type: project
   direction: consciousness
   status: unknown
-  v1: maps/entities/gms.md
   v1_status: verified
   v1_extra:
   - maps/studies/gms.md
@@ -1043,7 +1000,6 @@
   v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1: maps/entities/grivtsova-method.md
   v1_status: draft
   visibility: public
 - id: hyperbolic-agricultural
@@ -1057,7 +1013,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-agricultural.md
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-agricultural.md
@@ -1075,7 +1030,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-blood-plasma.md
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-blood-plasma.md
@@ -1090,7 +1044,6 @@
   v1_type: project
   direction: hyperbolic-field
   status: planned
-  v1: maps/entities/hyperbolic-daat-crystal.md
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-daat-crystal.md
@@ -1125,7 +1078,6 @@
   v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-field-theory.md
   v1_status: draft
   visibility: public
 - id: hyperbolic-fish-caviar
@@ -1138,7 +1090,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-fish-caviar.md
   v1_status: verified
   home: pages/projects/hyperbolic-fish-caviar.md
   visibility: public
@@ -1151,7 +1102,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-plants.md
   v1_status: verified
   home: pages/projects/hyperbolic-plants.md
   visibility: public
@@ -1160,7 +1110,6 @@
   name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
   kind: study
   status: unknown
-  v1: maps/studies/hyperbolic-platform.md
   v1_status: draft
   aliases:
   - Hyperbolic Field Platform
@@ -1187,7 +1136,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/hyperbolic-saccharomyces.md
   v1_status: draft
   v1_extra:
   - maps/studies/hyperbolic-saccharomyces.md
@@ -1217,7 +1165,6 @@
   v1_type: institution
   direction: science
   status: unknown
-  v1: maps/entities/ihna-ras.md
   v1_status: draft
   visibility: public
 - id: ilya-blokhin
@@ -1233,7 +1180,6 @@
   v1_type: person·external
   direction: science
   status: unknown
-  v1: maps/entities/ilya-blokhin.md
   v1_status: draft
   visibility: public
 - id: inspira-x
@@ -1248,7 +1194,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/inspira-x.md
   v1_status: verified
   v1_extra:
   - maps/studies/inspira-x.md
@@ -1261,7 +1206,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/instagram-asrp-media.md
   v1_status: verified
   visibility: public
 - id: irina-grivtsova
@@ -1273,7 +1217,6 @@
   kind: person
   v1_type: person·team
   status: unknown
-  v1: maps/entities/irina-grivtsova.md
   v1_status: verified
   visibility: public
 - id: jambyl-childhood-encounter
@@ -1298,7 +1241,6 @@
   v1_type: institution
   direction: rnd
   status: unknown
-  v1: maps/entities/jinr-dubna.md
   v1_status: verified
   visibility: public
 - id: kapusta-money
@@ -1312,7 +1254,6 @@
   v1_type: project
   direction: commerce
   status: unknown
-  v1: maps/entities/kapusta-money.md
   v1_status: verified
   visibility: public
 - id: kapustin-dream-match-search
@@ -1332,7 +1273,6 @@
   v1_type: institution
   direction: science
   status: unknown
-  v1: maps/entities/kazpatent.md
   v1_status: verified
   visibility: public
 - id: kokarev-pavlov-book
@@ -1357,7 +1297,6 @@
   v1_type: legal-disclosure
   direction: commerce
   status: unknown
-  v1: maps/entities/kz-media-license.md
   v1_status: draft
   visibility: public
 - id: linkedin-asrp-llc
@@ -1366,7 +1305,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/linkedin-asrp-llc.md
   v1_status: verified
   visibility: public
   folded:
@@ -1377,7 +1315,6 @@
   kind: work
   direction: education
   status: unknown
-  v1: maps/courses/lucid-dreams.md
   v1_status: draft
   visibility: public
 - id: market-of-magic-lecture-2020
@@ -1445,7 +1382,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/medium-planned.md
   v1_status: verified
   visibility: public
 - id: mental-object
@@ -1460,7 +1396,6 @@
   v1_type: theory-anchor
   direction: consciousness
   status: unknown
-  v1: maps/entities/mental-object.md
   v1_status: draft
   visibility: public
 - id: microelectronics
@@ -1470,7 +1405,6 @@
   direction: education
   status: active
   since: 2026-06-27
-  v1: maps/courses/microelectronics.md
   v1_status: draft
   visibility: public
 - id: mnemonic-dream-synchronization
@@ -1485,7 +1419,6 @@
   v1_type: theory-anchor
   direction: science
   status: unknown
-  v1: maps/entities/mnemonic-dream-synchronization.md
   v1_status: draft
   home: pages/ideas/mnemonic-dream-synchronization.md
   visibility: public
@@ -1499,7 +1432,6 @@
   status: unknown
   ids:
     orcid: 0009-0004-6680-7349
-  v1: maps/entities/mykhailo-kapustin.md
   v1_status: verified
   home: pages/people/mykhailo-kapustin.md
   visibility: public
@@ -1527,7 +1459,6 @@
   v1_type: outreach
   direction: rnd
   status: unknown
-  v1: maps/entities/nswc-ihd-outreach.md
   v1_status: external-unverified
   visibility: public
 - id: osf
@@ -1539,7 +1470,6 @@
   v1_type: institution
   direction: science
   status: unknown
-  v1: maps/entities/osf.md
   v1_status: verified
   visibility: public
 - id: patrons
@@ -1548,7 +1478,6 @@
   v1_type: funding-source
   direction: commerce
   status: unknown
-  v1: maps/entities/patrons.md
   v1_status: verified
   visibility: public
 - id: pavlov-hyperbolic-fields-interview-2025
@@ -1573,7 +1502,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/pinterest-boards-planned.md
   v1_status: verified
   visibility: public
 - id: pinterest-hourly-automation
@@ -1582,7 +1510,6 @@
   v1_type: tooling-class
   direction: media
   status: unknown
-  v1: maps/entities/pinterest-hourly-automation.md
   v1_status: verified
   visibility: public
 - id: portfolio
@@ -1735,7 +1662,6 @@
   status: unknown
   ids:
     doi: 10.31219/osf.io/3k7tn
-  v1: maps/entities/pub-banchenko-business-model.md
   v1_status: draft
   visibility: public
 - id: pub-banchenko-market
@@ -1754,7 +1680,6 @@
   ids:
     doi: 10.55186/2413046X_2023_8_8_414
     registry_url: https://www.researchgate.net/publication/378492156
-  v1: maps/entities/pub-banchenko-market.md
   v1_status: verified
   home: pages/projects/pub-banchenko-market.md
   visibility: public
@@ -1771,7 +1696,6 @@
   status: unknown
   ids:
     registry_url: https://www.researchgate.net/publication/396126506
-  v1: maps/entities/pub-bci-neural-review.md
   v1_status: verified
   visibility: public
 - id: pub-chrono-regulatory
@@ -1787,7 +1711,6 @@
   status: unknown
   ids:
     doi: 10.66082/asrp-2026-003
-  v1: maps/entities/pub-chrono-regulatory.md
   v1_status: draft
   home: pages/projects/pub-chrono-regulatory.md
   visibility: public
@@ -1808,7 +1731,6 @@
   ids:
     doi: 10.33140/IIMJ.02.01.06
     registry_url: https://www.researchgate.net/publication/378492219
-  v1: maps/entities/pub-dream-synchronisation.md
   v1_status: verified
   visibility: public
 - id: pub-forecasting-banchenko-technology
@@ -1826,7 +1748,6 @@
   ids:
     doi: 10.33425/2690-8077.1119
     registry_url: https://www.researchgate.net/publication/381995064
-  v1: maps/entities/pub-forecasting-banchenko-technology.md
   v1_status: verified
   visibility: public
 - id: pub-gms-gfs-whitepaper
@@ -1842,7 +1763,6 @@
   ids:
     doi: 10.33140/JIBF.03.01.03
     registry_url: https://www.researchgate.net/publication/388438082
-  v1: maps/entities/pub-gms-gfs-whitepaper.md
   v1_status: verified
   visibility: public
 - id: pub-grivtsova-stress
@@ -1859,7 +1779,6 @@
   ids:
     doi: 10.58372/2835-6276.1206
     registry_url: https://www.researchgate.net/publication/394039715
-  v1: maps/entities/pub-grivtsova-stress.md
   v1_status: verified
   home: pages/projects/pub-grivtsova-stress.md
   visibility: public
@@ -1875,7 +1794,6 @@
   ids:
     doi: 10.66082/asrp-2026-001
     registry_url: https://www.researchgate.net/publication/404163473
-  v1: maps/entities/pub-inspira-x-validation.md
   v1_status: verified
   visibility: public
 - id: pub-lucid-dreaming-induction
@@ -1892,7 +1810,6 @@
   ids:
     doi: 10.15761/JBN.1000134
     registry_url: https://www.researchgate.net/publication/370913525
-  v1: maps/entities/pub-lucid-dreaming-induction.md
   v1_status: verified
   visibility: public
 - id: pub-reincarnation
@@ -1907,7 +1824,6 @@
   status: unknown
   ids:
     doi: 10.66082/asrp-2026-002
-  v1: maps/entities/pub-reincarnation.md
   v1_status: draft
   home: pages/projects/pub-reincarnation.md
   visibility: public
@@ -1935,7 +1851,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/qtdsa.md
   v1_status: draft
   v1_extra:
   - maps/studies/qtdsa.md
@@ -1952,7 +1867,6 @@
   v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1: maps/entities/quantum-resistant-ledger.md
   v1_status: verified
   visibility: public
 - id: rebis
@@ -1966,7 +1880,6 @@
   v1_type: institution
   direction: rnd
   status: unknown
-  v1: maps/entities/rebis.md
   v1_status: draft
   visibility: public
 - id: ref-aspy-2020-ildis
@@ -2348,7 +2261,6 @@
   v1_type: channel
   direction: science
   status: unknown
-  v1: maps/entities/researchgate-lab.md
   v1_status: verified
   visibility: public
 - id: robotics
@@ -2358,7 +2270,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/robotics.md
   v1_status: draft
   visibility: public
 - id: rtos-embedded-os
@@ -2368,7 +2279,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/rtos-embedded-os.md
   v1_status: draft
   visibility: public
 - id: school-essays-magic-worldview-2020-2023
@@ -2447,7 +2357,6 @@
   direction: education
   status: active
   since: 2026-06-28
-  v1: maps/courses/security-ssh-debugging.md
   v1_status: draft
   visibility: public
 - id: sixth-channel-tarot-spread-article-2020
@@ -2475,7 +2384,6 @@
   v1_type: theory-anchor
   direction: consciousness
   status: unknown
-  v1: maps/entities/spr-sensing-platform.md
   v1_status: draft
   visibility: public
 - id: stanford-nolan
@@ -2484,7 +2392,6 @@
   v1_type: outreach
   direction: rnd
   status: unknown
-  v1: maps/entities/stanford-nolan.md
   v1_status: external-unverified
   visibility: public
 - id: strategy-medical-center
@@ -2502,7 +2409,6 @@
   v1_type: institution
   direction: rnd
   status: unknown
-  v1: maps/entities/strategy-medical-center.md
   v1_status: draft
   visibility: public
 - id: study-hub
@@ -2561,7 +2467,6 @@
   kind: work
   direction: education
   status: active
-  v1: maps/courses/tarot.md
   v1_status: draft
   visibility: public
 - id: telegram-asrpmedia
@@ -2579,7 +2484,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/telegram-asrptech.md
   v1_status: verified
   visibility: public
 - id: telegram-electronics-md
@@ -2588,7 +2492,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/telegram-electronics-md.md
   v1_status: verified
   visibility: public
 - id: temporal-desynchronization
@@ -2602,7 +2505,6 @@
   v1_type: theory-anchor
   direction: rnd
   status: unknown
-  v1: maps/entities/temporal-desynchronization.md
   v1_status: verified
   visibility: public
 - id: tesla-business-program
@@ -2610,7 +2512,6 @@
   kind: ip-record
   v1_type: accreditation
   status: unknown
-  v1: maps/entities/tesla-business-program.md
   v1_status: verified
   visibility: public
 - id: theta-hackathon-berlin
@@ -2623,7 +2524,6 @@
   v1_type: event
   direction: rnd
   status: unknown
-  v1: maps/entities/theta-hackathon-berlin.md
   v1_status: verified
   visibility: public
 - id: three-dimensional-time
@@ -2640,7 +2540,6 @@
   status: unknown
   ids:
     doi: 10.1142/S2424942425500045
-  v1: maps/entities/three-dimensional-time.md
   v1_status: verified
   visibility: public
 - id: tiktok-arcanum12th
@@ -2649,7 +2548,6 @@
   v1_type: channel
   direction: education
   status: unknown
-  v1: maps/entities/tiktok-arcanum12th.md
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-art
@@ -2658,7 +2556,6 @@
   v1_type: channel
   direction: consciousness
   status: unknown
-  v1: maps/entities/tiktok-asrp-art.md
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-media
@@ -2667,7 +2564,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/tiktok-asrp-media.md
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-science
@@ -2676,7 +2572,6 @@
   v1_type: channel
   direction: science
   status: unknown
-  v1: maps/entities/tiktok-asrp-science.md
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-tech
@@ -2685,7 +2580,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/tiktok-asrp-tech.md
   v1_status: verified
   visibility: public
 - id: time-as-medicine-article-2026
@@ -2706,7 +2600,6 @@
   v1_type: event
   direction: media
   status: unknown
-  v1: maps/entities/traktor-camp-6.md
   v1_status: draft
   visibility: public
 - id: uap
@@ -2755,7 +2648,6 @@
   v1_type: event
   direction: media
   status: unknown
-  v1: maps/entities/uap-proof-of-concept-berlin-2026.md
   v1_status: draft
   visibility: public
 - id: uap-reverse-engineering
@@ -2770,7 +2662,6 @@
   v1_type: project
   direction: rnd
   status: unknown
-  v1: maps/entities/uap-reverse-engineering.md
   v1_status: draft
   v1_extra:
   - maps/studies/uap-reverse-engineering.md
@@ -2806,7 +2697,6 @@
   v1_type: institution
   direction: science
   status: unknown
-  v1: maps/entities/uspto-copyright-office.md
   v1_status: verified
   visibility: public
 - id: vadim-chernobrov
@@ -2820,7 +2710,6 @@
   v1_type: person·external
   direction: rnd
   status: unknown
-  v1: maps/entities/vadim-chernobrov.md
   v1_status: verified
   visibility: public
 - id: valeria-ovseannicova
@@ -2835,7 +2724,6 @@
   kind: person
   v1_type: person·team
   status: unknown
-  v1: maps/entities/valeria-ovseannicova.md
   v1_status: verified
   home: pages/people/valeria-ovseannicova.md
   visibility: public
@@ -2845,7 +2733,6 @@
   v1_type: tooling-class
   direction: media
   status: unknown
-  v1: maps/entities/vidrush.md
   v1_status: verified
   visibility: public
 - id: vk-planned
@@ -2854,7 +2741,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/vk-planned.md
   v1_status: verified
   visibility: public
 - id: waverox
@@ -2887,7 +2773,6 @@
   v1_type: institution
   direction: education
   status: unknown
-  v1: maps/entities/woolf-university.md
   v1_status: draft
   visibility: public
 - id: x-asrptech
@@ -2896,7 +2781,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/x-asrptech.md
   v1_status: verified
   visibility: public
 - id: youtube-arcanum12th
@@ -2905,7 +2789,6 @@
   v1_type: channel
   direction: education
   status: unknown
-  v1: maps/entities/youtube-arcanum12th.md
   v1_status: verified
   visibility: public
 - id: youtube-asrpart
@@ -2914,7 +2797,6 @@
   v1_type: channel
   direction: consciousness
   status: unknown
-  v1: maps/entities/youtube-asrpart.md
   v1_status: verified
   visibility: public
 - id: youtube-asrpfashion
@@ -2923,7 +2805,6 @@
   v1_type: channel
   direction: commerce
   status: unknown
-  v1: maps/entities/youtube-asrpfashion.md
   v1_status: verified
   visibility: public
 - id: youtube-asrpmedia
@@ -2932,7 +2813,6 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/youtube-asrpmedia.md
   v1_status: verified
   visibility: public
 - id: youtube-asrptech
@@ -2941,6 +2821,5 @@
   v1_type: channel
   direction: media
   status: unknown
-  v1: maps/entities/youtube-asrptech.md
   v1_status: verified
   visibility: public

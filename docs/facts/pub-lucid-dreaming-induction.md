@@ -105,7 +105,7 @@ Table 1 and Table 2 of the published paper print participants' full names next t
 
 ### `pub-lucid-dreaming-induction.published-2023`
 
-Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, canon date 2023-03-24 in the hub registry; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.
+Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled.
 
 - **Status:** open · **as of** 2023-03-24 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134

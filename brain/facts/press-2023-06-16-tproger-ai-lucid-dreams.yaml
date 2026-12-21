@@ -7,7 +7,6 @@ facts:
   status: proven
   derived_from: [doc:model]
   independent_sources: 0
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:11
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:97
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:5

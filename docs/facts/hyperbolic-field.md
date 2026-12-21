@@ -32,17 +32,18 @@ Wording differs: yeast README says it depends on the plasma study for the meanin
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
-- **Say (EN):** The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the two are siblings with no code or data imported; both can hold as a dependency of hypotheses, not of evidence.
-- **Говорить (RU):** README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что они независимые «сёстры» без общего кода и данных; оба текста могут быть верны как зависимость гипотез, а не доказательств.
+- **Say (EN):** The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import.
+- **Говорить (RU):** README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода.
 - **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-20`
 
 <a id="hyperbolic-field.zafar-doi-not-asrp"></a>
 
 ### `hyperbolic-field.zafar-doi-not-asrp`
 
-DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.
+DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref 2026-12-21: title and authors match, both authors are affiliated with Adam Mickiewicz University, Poznan.
 
-- **Status:** stated · **as of** 2026-07-14 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.3390/bios13060595
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
 - **Говорить (RU):** Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.
+- **Replaces:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`

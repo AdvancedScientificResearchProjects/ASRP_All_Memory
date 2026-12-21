@@ -119,11 +119,11 @@ facts:
     date, course id).'
 - id: school-essays-magic-worldview-2020-2023.evp-2020
   claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic
-    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), George Meek''s "Spiricom", ending with Tesla and Crookes.
+    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and Crookes.
     Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the 2021 "Magical technologies -
     part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic "defence towers"
     of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in the
-    hands of others; it also presents I.V. Smirnov''s "psychoecology".'
+    hands of others, whose aim, it says, is to suppress and control people; it also presents I.V. Smirnov''s "psychoecology".'
   status: stated
   source: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:19
   also:
@@ -134,6 +134,7 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:121
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:125
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:135
+  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:88
   as_of: '2020-11-03'
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -145,9 +146,9 @@ facts:
   supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:20 -> content.en.md:19 New version 2026-12-21 (round 4 narrowing):
-    "first of a series" replaced by the author''s "I continue a series" (part one: "I begin a series"); "Bacci" removed (not
-    in the text); the TV-tower argument restated as the text has it and re-pointed to part one RU :71/:121/:125 (old also
-    :249, Stalin/Hitler/Gurdjieff, unrelated, dropped).'
+    "first of a series" replaced by the author''s "I continue a series" (part one: "I begin a series"); the TV-tower argument
+    restated as the text has it and re-pointed to part one RU :71/:121/:125 (old also :249, Stalin/Hitler/Gurdjieff, unrelated,
+    dropped). Review fixes (PR #89): Bacci restored (EVP essay :88); part-one :125 added to the claim.'
 - id: school-essays-magic-worldview-2020-2023.caste-series-2020
   claim: 'Four 2020 texts set out the "caste" doctrine: three castes of people (workers, merchants, warriors) and a fourth
     of magi, each tied to the position of the assembly point at a chakra and, the texts claim, to physical differences in

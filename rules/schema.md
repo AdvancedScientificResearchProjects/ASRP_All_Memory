@@ -57,7 +57,7 @@ facts:
     say_en: "Patent applications are filed by the inventors as individuals."
     say_ru: "Заявки поданы изобретателями как физическими лицами."
     supersedes: null                     # id@date of the replaced version (history kept)
-    origin: v1:materials/identifiers.md  # where the fact came from (migration audit)
+    origin: document review             # where the fact came from
     value: 2                             # optional (ADR-0012): headline number of the claim
     unit: applications                   # optional (ADR-0012): unit of value (USD, count, families, …)
 ```
@@ -298,6 +298,18 @@ current, future, expired, historical. Замена даёт superseded. Свеж
 supports, доступный источник, current, fresh и отсутствие нерешённых возражений.
 Устаревшие, отозванные и опровергнутые значения получают deprecated, остальные normal.
 Состояние не записывается в журнал.
+
+Документальные события проектов имеют отдельный ключ `claim` с префиксом
+`project.`, тип `documented`, допуск `caveat`, список публичных карточек `projects`
+и метку `milestone`. Один документальный факт может относиться к нескольким карточкам.
+Дата берётся из указанной строки документа с точностью до дня. Ссылка закрепляет
+SHA публичного снимка и номер строки, отражённые в `revision` и `source`.
+Для `preregistration-plan` указанная дата означает срок из заявленного плана,
+а для `osf-interpretation-corrected` — дату исправления трактовки записи OSF.
+Оба события имеют тип `documented`. Для плана разрешены закреплённые строки
+страницы семейства исследований в публичном Research Hub.
+Страницы проектов показывают хронологию и ссылки на доступную историю утверждений.
+Событие проекта не изменяет состояние связанного исследовательского утверждения.
 
 Для проверки сравнить с предыдущим журналом через `python3 tools/evolution.py --base OLD.jsonl`.
 Добавить пару (длина файла в байтах, SHA-256) к CHECKPOINTS, сохранив предыдущие пары.

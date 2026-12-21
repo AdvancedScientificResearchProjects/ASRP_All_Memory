@@ -24,7 +24,6 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7
 - **Say (EN):** The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents.
 - **Говорить (RU):** Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты.
-- **Replaces:** `kazpatent.hub-7-applications-6-families@2026-12-21`
 
 <a id="kazpatent.no-grant-documented"></a>
 

@@ -18,11 +18,12 @@ facts:
   say_ru: 'Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT,
     которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты.'
   origin: agent:2026-12-21
-  supersedes: kazpatent.hub-7-applications-6-families@2026-12-21
+  supersedes: null
   also:
   - sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34
   note: 'New version 2026-12-21 (round 4 narrowing): tense and PCT stage: the PCT application is recorded as deemed withdrawn
-    since 2026-05-12 (Patents Hub card line 34), not as a live application; ownership untouched.'
+    since 2026-05-12 (Patents Hub card line 34), not as a live application; ownership untouched. Review fixes (PR #89): same-day
+    re-edit of a version already checked 2026-12-21: supersedes left empty.'
 - id: kazpatent.pct-deemed-withdrawn-2026-05-12
   claim: PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3),
     per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.
