@@ -42,7 +42,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `asrp` | [ASRP - Advanced Scientific Research Projects (the company as a whole)](../pages/company.md) | 5 | active |
+| `asrp` | [ASRP - Advanced Scientific Research Projects (the company as a whole)](../pages/company.md) | 6 | active |
 
 ## concept (8)
 
