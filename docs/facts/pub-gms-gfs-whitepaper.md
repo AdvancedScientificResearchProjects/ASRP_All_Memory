@@ -55,16 +55,17 @@ Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF r
 
 ### `pub-gms-gfs-whitepaper.published-2025-01`
 
-Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.
+The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.
 
-- **Status:** stated · **as of** 2025-01 · checked 2026-12-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-12-20
+- **Status:** stated · **as of** 2025-01 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
-- **Say (EN):** The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03).
-- **Говорить (RU):** Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
+- **Say (EN):** The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03).
+- **Говорить (RU):** Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
+- **Replaces:** `pub-gms-gfs-whitepaper.published-2025-01@2025-01`
 
 <a id="f-pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>
 <a id="pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>

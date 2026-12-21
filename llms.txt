@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1147 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1148 facts
 > with source (path:line) and status, 441 curated links and 229 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
@@ -532,6 +532,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | direct-sales-daat.c6-realised | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | direct-sales-daat.stated-10-units-prepaid | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | doe-los-alamos.c22-first-reader | 2026-11-19 | 2026-11-20 | — | current |
+| drift-patent.application-number | 2026-07-14 | 2026-12-21 | — | unverifiable |
 | ecp-2026-04-04-session.definition | 2026-11-19 | 2026-12-20 | — | current |
 | ecp-2026-04-04-session.session-2026-04-04 | 2026-04-04 | 2026-11-19 | — | current |
 | ecp-protocol.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
@@ -920,13 +921,13 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-gms-gfs-whitepaper.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
 | pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
-| pub-gms-gfs-whitepaper.published-2025-01 | 2025-01 | 2026-12-20 | 2027-12-20 | current |
+| pub-gms-gfs-whitepaper.published-2025-01 | 2025-01 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.submit-accept-2024-12 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
 | pub-grivtsova-stress.dates-and-pages | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-grivtsova-stress.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
+| pub-grivtsova-stress.doi | 2026-07-14 | 2026-12-21 | 2027-12-21 | current |
 | pub-grivtsova-stress.no-group-statistics | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-grivtsova-stress.osf-trbq5-dead | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
-| pub-grivtsova-stress.published-2024 | 2024 | 2026-12-20 | 2027-12-20 | current |
+| pub-grivtsova-stress.published-2024 | 2024 | 2026-12-21 | 2027-12-21 | current |
 | pub-grivtsova-stress.state-transfer-not-tested | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-grivtsova-stress.venue-status-2026-11-20 | 2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-inspira-x-validation.c18-design | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
@@ -985,7 +986,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.first-media-interviews-2023 | 2023-03-10 | 2026-11-21 | — | unverifiable |
 | public-claims.gfs-beats-aladdin-2025 | 2025-09-17 | 2026-11-21 | — | unverifiable |
 | public-claims.gfs-hackathon-win | 2025-09 | 2026-11-21 | — | unverifiable |
-| public-claims.gfs-presented-hackathon-2025 | 2025-09-11 | 2026-11-21 | — | unverifiable |
+| public-claims.gfs-presented-hackathon-2025 | 2025-09-11 | 2026-12-21 | — | unverifiable |
 | public-claims.group-baikonur-kennedy-2025 | 2025-09-17 | 2026-11-21 | — | unverifiable |
 | public-claims.hr-systems-used-2024 | 2024-12-05 | 2026-11-21 | — | unverifiable |
 | public-claims.hyperbolic-no-dark-matter-2025 | 2025-03-12 | 2026-11-21 | — | unverifiable |
@@ -1193,7 +1194,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | tesla-business-program.accreditation | 2025-08-22 | 2026-11-20 | — | unverifiable |
 | tesla-business-program.accredited-2025-08-22 | 2025-08-22 | 2026-11-19 | — | unverifiable |
 | theta-hackathon-berlin.c12-win | 2026-08-11 | 2026-08-11 | — | current |
-| theta-hackathon-berlin.gfs-presented-2025-09-11 | 2025-09-11 | 2026-12-20 | — | current |
+| theta-hackathon-berlin.gfs-presented-2025-09-11 | 2025-09-11 | 2026-12-21 | — | current |
 | three-dimensional-time.definition | 2026-11-19 | 2026-12-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-doi | 2026-07-14 | 2026-11-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-reception | 2026-11-20 | 2026-11-21 | — | unverifiable |

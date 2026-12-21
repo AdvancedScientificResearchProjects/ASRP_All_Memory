@@ -773,7 +773,9 @@
   - drift
   v1_extra:
   - maps/patents/drift.md
-  name_ru: Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ…
+  name_ru: Патентная заявка ASRP.drift (Казахстан)
+  ids:
+    kz_patent: KZ 2026/0347.1
   visibility: public
 - id: ecp-2026-04-04-session
   name: ECP-2026-04-04 session

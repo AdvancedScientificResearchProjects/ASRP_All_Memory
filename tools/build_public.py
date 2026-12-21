@@ -404,6 +404,8 @@ def derive(D: dict) -> None:
         doi = e["_doi"]
         dfact = next((x for x in D["by_e"].get(i, []) if doi.lower() in str(x["claim"]).lower()), None)
         yfact = next((x for x in sorted(D["by_e"].get(i, []), key=lambda x: x["id"]) if "published" in x["id"]), None)
+        if yfact and yfact.get("status") in ("proven", "stated") and yfact.get("external") in ("ok", "caveat") and yfact.get("venue"):
+            e["_venue"] = yfact["venue"]
         year = str(yfact["as_of"])[:4] if yfact else (str(e.get("since"))[:4] if e.get("since") else "")
         pubs.append({"id": i, "doi": doi, "glyph": e["_glyph"], "asrp": i.startswith("pub-"), "dfact": dfact,
                      "yfact": yfact, "year": year})
@@ -998,7 +1000,10 @@ def index_page(D: dict, key: str, lang: str) -> str:
             meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
             meta += related_osf_record(p['dfact'], lang)
-            out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
+            work = page_link(frm, e, lang, full=bool(e.get("_venue")))
+            if e.get("_venue"):
+                work = T("Work: ", "Работа: ") + work + "<br>" + T("Journal: ", "Журнал: ") + esc(e["_venue"])
+            out.append(f"| {gg[p['glyph']]} | {work}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
                 T("## Patent applications", "## Патентные заявки"), "",
@@ -1010,10 +1015,12 @@ def index_page(D: dict, key: str, lang: str) -> str:
             sf = next((x for x in p["facts"] if re.search(r"stage|status|filed|подан", x["id"] + " " + str(x["claim"]), re.I)), None)
             stage = (f"{esc(sf.get('say_en' if en else 'say_ru') or sf['claim'])} ({T('as of', 'на')} {sf.get('as_of')}; "
                      + T(f"not confirmed after {sf.get('last_verified_at')}", f"после {sf.get('last_verified_at')} не подтверждено") + f"){fref(sf, frm)}"
-                     if sf else T(f"application; stage not documented publicly; not confirmed after {D['as_of']}",
-                                  f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
-            num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
-            out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T(f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
+                     if sf else T(f"application; stage not recorded here; not confirmed after {D['as_of']}",
+                                  f"заявка; стадия здесь не указана; после {D['as_of']} не подтверждено"))
+            nf = next((x for x in p["facts"] if p["num"] and p["num"] in x["claim"]
+                       and x.get("external") in ("ok", "caveat") and x.get("status") == "proven"), None)
+            num = f"`{p['num']}`{fref(nf, frm)}" if p["num"] else T("number not recorded here", "номер здесь не указан")
+            out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T("1 fact" if e["nf"] == 1 else f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
         hub = D["F"].get("kazpatent.hub-7-applications-6-families")
         if hub and hub.get("external") in ("ok", "caveat"):  # the table lists neurons; the registry count lives in one fact
             out += ["", T(f"This table lists only the applications that have a neuron of their own in this memory ({len(D['patents'])}). "
@@ -1355,6 +1362,8 @@ def memory_jsonld(D: dict) -> dict:
                 node["sameAs"] = f"https://orcid.org/{p['orcid']}"
         elif e["_doi"]:
             node["@type"] = "ScholarlyArticle"
+            if e.get("_venue"):
+                node["isPartOf"] = {"@type": "Periodical", "name": e["_venue"]}
             node["sameAs"] = f"https://doi.org/{e['_doi']}"
             node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "DOI", "value": e["_doi"]}]
             if e["_glyph"] == "own":
@@ -1365,7 +1374,7 @@ def memory_jsonld(D: dict) -> dict:
             node["additionalType"] = "patent application"
             kz = (e.get("ids") or {}).get("kz_patent")
             node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "KZ patent application", "value": kz}] if kz else [i]
-            node["description"] = f"Patent application, not a granted patent; stage not documented publicly; not confirmed after {D['as_of']}."
+            node["description"] = f"Patent application, not a granted patent; stage not recorded here; not confirmed after {D['as_of']}."
         elif e["kind"] in ("company",):
             node["sameAs"] = ROR
         if "name" in node:

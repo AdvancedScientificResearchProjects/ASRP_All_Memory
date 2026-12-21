@@ -140,7 +140,7 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 ### GMS/GFS whitepaper — [[pub-gms-gfs-whitepaper]]
 Type: work · State: published in January 2025 [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)
 
-The GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03) was submitted on 2024-12-11, accepted on 2025-01-13 and published in January 2025. [f:pub-gms-gfs-whitepaper.doi](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12) [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) The term Mental Objects first appears among ASRP's papers in this paper, published 2025-01-23. [f:mental-object.first-in-papers](../docs/facts/mental-object.md#mental-object.first-in-papers) A Mental Object is a design concept and is not implemented. [f:mental-object.definition](../docs/facts/mental-object.md#mental-object.definition)
+The GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03) was submitted on 2024-12-11, accepted on 2025-01-13 and published in Journal of Investment, Banking and Finance in January 2025. [f:pub-gms-gfs-whitepaper.doi](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12) [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) The term Mental Objects first appears among ASRP's papers in this paper, published 2025-01-23. [f:mental-object.first-in-papers](../docs/facts/mental-object.md#mental-object.first-in-papers) A Mental Object is a design concept and is not implemented. [f:mental-object.definition](../docs/facts/mental-object.md#mental-object.definition)
 
 ### Shared study toolchain — [[study-toolchain]]
 Type: method · State: described in the studies' documents [f:study-toolchain.provider-layer-lineage](../docs/facts/study-toolchain.md#study-toolchain.provider-layer-lineage)
@@ -270,7 +270,7 @@ Four lessons on the school hub carry the course id, dated from 2020 to 2025. [f:
 ### ASRP.drift patent application (Kazakhstan) — [[drift-patent]]
 Type: patent-application · State: an application, not a granted patent [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
 
-No public facts are recorded for this entity. The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are applications, not patents. [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
+The ASRP Patents Hub lists KZ 2026/0347.1 as the application number for ASRP.drift. [f:drift-patent.application-number](../docs/facts/drift-patent.md#drift-patent.application-number) The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are applications, not patents. [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
 
 ### GFS patent application (Kazpatent) — [[gfs-patent]]
 Type: patent-application · State: an application, not a granted patent [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)

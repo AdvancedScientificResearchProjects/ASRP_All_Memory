@@ -5,22 +5,25 @@ facts:
   claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
     ResearchGate 394039715.
   status: stated
-  provenance: {"author": "Denis Yurievich Banchenko", "publisher": "American Journal of Medical and Clinical Research & Reviews", "archive": "unknown"}
+  provenance: {"author": "Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak", "publisher": "American Journal of Medical and Clinical Research & Reviews", "archive": "unknown"}
   source: https://doi.org/10.58372/2835-6276.1206
   also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
   - https://api.osf.io/v2/registrations/jgubd/
   - https://api.datacite.org/dois/10.17605/osf.io/jgubd
   - sources/research-hub/metadata.yaml:531
   as_of: '2026-07-14'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
   say_ru: Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
-  supersedes: null
-  verified_by: provenance-auditor
+  supersedes: pub-grivtsova-stress.doi@2026-07-14
+  origin: agent:2026-12-21
   note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). Secondary DOI pointer corrected from line 519 to 531 at hub pin 353b63e.
+    (ADR-0009 D4, A14). Secondary DOI pointer corrected from line 519 to 531 at hub pin 353b63e. The author field follows the five-author byline on PDF page 1.
+    The suggested citation lists only the first author. The Research Hub summary at
+    docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.osf-trbq5-dead
   claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite
     on 2026-12-21).'
@@ -41,14 +44,20 @@ facts:
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
   status: stated
-  provenance: {"author": "Denis Yurievich Banchenko", "publisher": "American Journal of Medical and Clinical Research & Reviews", "archive": "unknown"}
+  provenance: {"author": "Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak", "publisher": "American Journal of Medical and Clinical Research & Reviews", "archive": "unknown"}
   source: https://doi.org/10.58372/2835-6276.1206
+  also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
   as_of: '2024'
-  checked: '2026-12-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
   say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
-  supersedes: null
+  supersedes: pub-grivtsova-stress.published-2024@2024
+  origin: agent:2026-12-21
+  note: The author field follows the five-author byline on PDF page 1.
+    The suggested citation lists only the first author. The Research Hub summary at
+    docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.no-group-statistics
   claim: The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the
     availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an

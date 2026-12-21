@@ -271,13 +271,17 @@ Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr r
 
 ### `public-claims.gfs-presented-hackathon-2025`
 
-Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon in Berlin on 11 September 2025.
+ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
 
-- **Status:** proven · **as of** 2025-09-11 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **as of** 2025-09-11 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** Supported: presentation, not a win.
-- **Говорить (RU):** Подтверждено: выступление, не победа.
+- **Author:** ASRP team member (first-person report)
+- **Publisher:** habr.com
+- **Archive:** unknown
+- **Source:** https://habr.com/ru/articles/947040/
+- **Say (EN):** ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
+- **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
+- **Replaces:** `public-claims.gfs-presented-hackathon-2025@2025-09-11`
 
 <a id="f-public-claims.group-baikonur-kennedy-2025"></a>
 <a id="public-claims.group-baikonur-kennedy-2025"></a>

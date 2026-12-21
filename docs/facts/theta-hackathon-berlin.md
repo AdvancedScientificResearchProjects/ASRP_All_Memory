@@ -22,13 +22,14 @@ Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 ha
 
 ### `theta-hackathon-berlin.gfs-presented-2025-09-11`
 
-GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).
+ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
 
-- **Status:** stated · **as of** 2025-09-11 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **as of** 2025-09-11 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** current · next —
-- **Author:** unknown
+- **Author:** ASRP team member (first-person report)
 - **Publisher:** habr.com
 - **Archive:** unknown
 - **Source:** https://habr.com/ru/articles/947040/
-- **Say (EN):** GFS was presented at the Theta Network Hackathon in Berlin on 11 September 2025.
-- **Говорить (RU):** GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г.
+- **Say (EN):** ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
+- **Говорить (RU):** По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
+- **Replaces:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`

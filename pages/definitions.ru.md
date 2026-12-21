@@ -140,7 +140,7 @@ ASRP.science — собственный журнал ASRP с префиксом 
 ### Белая книга GMS/GFS — [[pub-gms-gfs-whitepaper]]
 Тип: работа · Состояние: опубликована в январе 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)
 
-Белая книга GMS/GFS (DOI 10.33140/JIBF.03.01.03) подана 2024-12-11, принята 2025-01-13 и опубликована в январе 2025 года. [f:pub-gms-gfs-whitepaper.doi](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12) [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) Термин «ментальные объекты» среди статей ASRP впервые появляется в этой статье, опубликованной 2025-01-23. [f:mental-object.first-in-papers](../docs/facts/mental-object.md#mental-object.first-in-papers) Ментальный объект — проектная идея, она не реализована. [f:mental-object.definition](../docs/facts/mental-object.md#mental-object.definition)
+Белая книга GMS/GFS (DOI 10.33140/JIBF.03.01.03) подана 2024-12-11, принята 2025-01-13 и опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 года. [f:pub-gms-gfs-whitepaper.doi](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12) [f:pub-gms-gfs-whitepaper.published-2025-01](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) Термин «ментальные объекты» среди статей ASRP впервые появляется в этой статье, опубликованной 2025-01-23. [f:mental-object.first-in-papers](../docs/facts/mental-object.md#mental-object.first-in-papers) Ментальный объект — проектная идея, она не реализована. [f:mental-object.definition](../docs/facts/mental-object.md#mental-object.definition)
 
 ### Общий инструментарий исследований — [[study-toolchain]]
 Тип: метод · Состояние: описан в документах исследований [f:study-toolchain.provider-layer-lineage](../docs/facts/study-toolchain.md#study-toolchain.provider-layer-lineage)
@@ -270,7 +270,7 @@ README экосистемы указывает исследование UAP reve
 ### Патентная заявка ASRP.drift (Казахстан) — [[drift-patent]]
 Тип: патентная заявка · Состояние: заявка, а не выданный патент [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
 
-Публичных фактов по этой сущности не записано. Хаб патентов ASRP не документирует выдачи ни по одной из 7 перечисленных заявок; это заявки, а не патенты. [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
+В хабе патентов ASRP для ASRP.drift указан номер заявки KZ 2026/0347.1. [f:drift-patent.application-number](../docs/facts/drift-patent.md#drift-patent.application-number) Хаб патентов ASRP не документирует выдачи ни по одной из 7 перечисленных заявок; это заявки, а не патенты. [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
 
 ### Патентная заявка GFS (Kazpatent) — [[gfs-patent]]
 Тип: патентная заявка · Состояние: заявка, а не выданный патент [f:kazpatent.no-grant-documented](../docs/facts/kazpatent.md#kazpatent.no-grant-documented)
