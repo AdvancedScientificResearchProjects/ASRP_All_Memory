@@ -28,7 +28,7 @@ In the study's summary of the 2024 forecasting paper the Kapustin Markers Algori
 - **Status:** stated · **as of** 2024-07-04 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity index.

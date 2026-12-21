@@ -25,7 +25,7 @@ The paper concerns collective optical (superradiant) states of tryptophan networ
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
 - **Author:** N. S. Babcock; G. Montes-Cabrera; K. E. Oberhofer; M. Chergui; G. L. Celardo; P. Kurian
-- **Publisher:** unknown
+- **Publisher:** American Chemical Society (ACS)
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1021/acs.jpcb.3c07936
 - **Say (EN):** Babcock et al. 2024 is about collective optics in tryptophan networks, not about consciousness.

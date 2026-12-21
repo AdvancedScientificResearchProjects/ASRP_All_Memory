@@ -133,7 +133,7 @@ facts:
   claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21
     to 55 and total dreams from 164 to 202.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:553
@@ -156,7 +156,7 @@ facts:
   claim: 'In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams
     among group-featuring dreams fell from 20 of 21 to 10 of 55.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:553
@@ -180,7 +180,7 @@ facts:
   claim: The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that
     synchronization caused the change.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:553

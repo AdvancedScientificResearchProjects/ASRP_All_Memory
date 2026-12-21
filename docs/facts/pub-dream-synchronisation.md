@@ -132,7 +132,7 @@ Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; Interna
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024.

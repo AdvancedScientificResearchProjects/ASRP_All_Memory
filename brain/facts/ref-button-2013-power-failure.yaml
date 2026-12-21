@@ -19,7 +19,7 @@ facts:
   claim: The review shows that low statistical power in small neuroscience studies inflates effect estimates and lowers the
     chance that a significant result reflects a true effect. It applies to any small pilot, ASRP's own included.
   status: stated
-  provenance: {"author": "Katherine S. Button; John P. A. Ioannidis; Claire Mokrysz; Brian A. Nosek; Jonathan Flint; Emma S. J. Robinson; Marcus R. Munafò", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Katherine S. Button; John P. A. Ioannidis; Claire Mokrysz; Brian A. Nosek; Jonathan Flint; Emma S. J. Robinson; Marcus R. Munafò", "publisher": "Springer Science and Business Media LLC", "archive": "unknown"}
   source: https://doi.org/10.1038/nrn3475
   as_of: '2026-12-20'
   checked: '2026-12-20'

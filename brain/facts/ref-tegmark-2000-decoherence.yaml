@@ -38,7 +38,7 @@ facts:
   claim: 'A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901);
     the dispute should be shown from both sides.'
   status: stated
-  provenance: {"author": "Max Tegmark", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Max Tegmark", "publisher": "American Physical Society (APS)", "archive": "unknown"}
   source: https://doi.org/10.1103/PhysRevE.61.4194
   also:
   - https://doi.org/10.1103/PhysRevE.65.061901

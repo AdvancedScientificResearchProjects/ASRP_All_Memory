@@ -21,7 +21,7 @@ facts:
     cite LaBerge 2000 and Voss 2009 for that sentence, which are a commentary and a later EEG study. The 1981 paper is the
     better citation for the eye-signal method.
   status: stated
-  provenance: {"author": "Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone", "publisher": "SAGE Publications", "archive": "unknown"}
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
   checked: '2026-11-21'

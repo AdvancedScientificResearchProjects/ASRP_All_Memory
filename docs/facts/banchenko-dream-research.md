@@ -38,7 +38,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
@@ -55,7 +55,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
@@ -72,7 +72,7 @@ Not for outside use (status: stated): The dream study reports a pilot with eight
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
 - **Author:** unknown
-- **Publisher:** unknown
+- **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** Not for outside use (status: stated): The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
