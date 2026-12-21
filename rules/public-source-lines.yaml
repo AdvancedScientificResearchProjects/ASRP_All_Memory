@@ -472,10 +472,6 @@ files:
     scripts/llm_analysis/run_blind_panel.py:
       blank: 4,16,20,28,32,41-42,49-50,62-63
       n: 70
-  ASRP_Hyperbolic_Field_BloodPlasma_Study@6f4f4b695fd7a26796eb9503bc2f215ab5f899f2:
-    guide/EVIDENCE.md:
-      blank: 2,4,6,8,10,12,16,18,20,33,35,51,53,62,64
-      n: 67
   ASRP_Hyperbolic_Field_BloodPlasma_Study@ded36517f8a183cbd6ae678f7f79256fb402de7b:
     OSF_PREREGISTRATION.md:
       blank: 2,5,7,21,23,25,27,36,38,46

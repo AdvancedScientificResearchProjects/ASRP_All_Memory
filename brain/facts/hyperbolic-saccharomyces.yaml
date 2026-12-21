@@ -530,6 +530,7 @@ facts:
   also:
   - https://api.osf.io/v2/registrations/gwa9e/
   - https://api.datacite.org/dois/10.17605/osf.io/gwa9e
+  - sources/research-hub/studies/hyperbolic-saccharomyces/guide/DESIGN.md:46
   as_of: '2026-11-21'
   checked: '2026-12-21'
   external: caveat
@@ -537,7 +538,7 @@ facts:
   say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
   supersedes: null
   origin: agent:2026-11-21
-  note: "pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E"
+  note: "pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E; also + DESIGN.md:46 (yeast-side attribution). The reading note asrp2026chrono_osf.md is not in the repository at the pin or on main; the sentence about it awaits the claim-narrowing PR."
   basis: registration text (public OSF API) plus ASRP documents
 - id: hyperbolic-saccharomyces.literature-base-40
   claim: 'The yeast study''s literature base (references/sources.json, 2026-11-20) has 40 sources, 38 verified against Crossref,

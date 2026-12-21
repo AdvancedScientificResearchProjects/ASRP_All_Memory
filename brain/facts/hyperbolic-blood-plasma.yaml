@@ -260,6 +260,9 @@ facts:
     yet r=0.72; PT/APTT ''Complete'' with ''planned'' folders; ''8 LLM+CV models'' vs 4 provider families.'
   status: open
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L96
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L99
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: 'no'
@@ -270,7 +273,7 @@ facts:
   ledger: BLP-4
   supersedes: null
   origin: closed ASRP materials
-  note: "pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...riginal_research/reports/ -> https://github.com/Advanc...original_research/reports"
+  note: "pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...riginal_research/reports/ -> https://github.com/Advanc...original_research/reports; also + report_en.md#L96, #L99 (02-25 lysis row and ch19 sentence)"
 - id: hyperbolic-blood-plasma.oq-blp-7
   claim: The mirror README (423 lines) differs from the root README (504 in the earlier version); issues 4, 7, 9 exist only
     as table rows.
