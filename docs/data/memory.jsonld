@@ -17245,7 +17245,7 @@
    "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.marketing-date-oct-2024",
    "identifier": "pub-gms-gfs-whitepaper.marketing-date-oct-2024",
-   "text": "The marketing hub's credentials timeline dates the GMS/GFS whitepaper \"Oct 2024\"; the Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13. The memory follows the Research Hub and the DOI record.",
+   "text": "Not for outside use (status: stated): The marketing hub's credentials timeline dates the GMS/GFS whitepaper \"Oct 2024\"; the Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13. The memory follows the Research Hub and the DOI record — The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an \"October 2024\" date in the marketing timeline is not supported by the Research Hub or the DOI record",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
