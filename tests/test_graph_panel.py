@@ -76,3 +76,46 @@ assert.equal(searchHits("mixed")[0].id, "example");
 assert.equal(bestHit("РАЗНОЕ"), "long-example");
 """
         subprocess.run(["node", "-"], input=fields + search + harness, text=True, check=True)
+
+    @unittest.skipUnless(shutil.which("node"), "Node required for keyboard navigation")
+    def test_filtered_keyboard_selection(self):
+        source = VIEWER.read_text()
+        keyboard = source[source.index("  // keyboard path:"):source.index("  // phone mode")]
+        setup = """
+const qtxt=n=>n.id;
+let lang='en', selected=null, opened=null;
+let active="graph", label="Graph";
+const handlers={}, el={addEventListener:(type,cb)=>{handlers[type]=cb},
+  setAttribute:(k,v)=>{label=v},getAttribute:()=>label,focus(){active="graph"},value:""};
+const panel={addEventListener:(type,cb)=>{handlers.panel=cb},focus(){handlers.blur();active="panel"}};
+const live={}, query={value:"",focus(){active="search"}};
+const document={getElementById:id=>({panel,klive:live,q:query}[id]||el)};
+const S={en:{facts:'facts'},ru:{facts:'факты'}},reduce=true;
+const focus=id=>{opened=id},short=n=>n.id;
+const deg=['alpha','bravo','charlie'].map((id,i)=>({id,size:3-i,name:id,label_en:id,label_ru:id,facts:{open:1,refuted:0,stated:0,proven:0}}));
+const nodes=deg.map(n=>({id:()=>n.id,style:()=>'element',data:key=>key==='n'?n:n[key],select:()=>{selected=n.id},addClass(){},removeClass(){}}));
+nodes.removeClass=()=>{};
+const cy={nodes:()=>nodes,getElementById:id=>nodes.find(n=>n.id()===id),$:()=>({unselect(){selected=null}}),center(){}};
+
+"""
+        actions = """
+const key=k=>handlers.keydown({key:k,preventDefault(){}});
+const assert = require("node:assert/strict");
+const row = (test, actual, expected) => assert.equal(actual, expected, test);
+key('ArrowLeft');key('Enter');row('start_backwards',opened,'charlie');
+assert.equal(active,"panel");
+assert.equal(label,"Graph");
+assert.equal(live.textContent,"");
+handlers.panel({key:"Escape",preventDefault(){}});
+assert.equal(active,"graph");
+row('selection_after_esc',selected,null);
+query.value='bravo';key('ArrowDown');key('Enter');row('filter_enter',opened,'bravo');
+key('Escape');query.value='missing';key('ArrowDown');key('Enter');row('no_results',opened,null);
+key('Escape');query.value='';key('ArrowDown');handlers.blur();opened=null;key('Enter');row('blur_then_enter',opened,null);
+key('Escape');key('ArrowDown');lang='ru';key('Enter');row('locale_change',opened,'alpha');
+el.hidden=true;
+handlers.panel({key:"Escape",preventDefault(){}});
+assert.equal(active,"search");
+assert.equal(opened,null);
+"""
+        subprocess.run(["node", "-"], input=setup + keyboard + actions, text=True, check=True)

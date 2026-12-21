@@ -241,14 +241,29 @@
   };
   // keyboard path: arrows walk the neurons (largest first), Enter opens the panel, Escape clears
   const order = cy.nodes().sort((a, b) => (b.data('size') - a.data('size')) || (a.id() < b.id() ? -1 : 1));
-  let ki = -1;
+  let keyboardId = null;
   const cyEl = document.getElementById('cy');
-  function kmove(d) {
-    const vis = order.filter(nd => nd.style('display') !== 'none');
-    if (!vis.length) return;
-    ki = (ki + d + vis.length) % vis.length;
+  const graphLabel = cyEl.getAttribute('aria-label');
+  function clearCursor() {
+    keyboardId = null;
+    cyEl.setAttribute('aria-label', graphLabel);
+    document.getElementById('klive').textContent = '';
     cy.nodes().removeClass('kbd');
-    const nd = vis[ki]; nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
+  }
+  function keyboardHits() {
+    const q = document.getElementById('q').value.trim();
+    const nodes = q ? searchHits(q).map(n => cy.getElementById(n.id)) : Array.from(order);
+    return nodes.filter(nd => nd.style('display') !== 'none');
+  }
+  function kmove(d) {
+    const vis = keyboardHits();
+    const previous = vis.findIndex(nd => nd.id() === keyboardId);
+    clearCursor();
+    if (!vis.length) return;
+    const ki = previous < 0 ? (d < 0 ? vis.length - 1 : 0) : (previous + d + vis.length) % vis.length;
+    const nd = vis[ki];
+    keyboardId = nd.id();
+    nd.data('full', short(nd.data('n'))); nd.addClass('kbd');
     const f = nd.data('n').facts;
     const msg = short(nd.data('n')) + ': ' + (f.proven + f.stated + f.open + f.refuted) + ' ' + S[lang].facts + ' (' + (ki + 1) + '/' + vis.length + ')';
     cyEl.setAttribute('aria-label', msg); document.getElementById('klive').textContent = msg;
@@ -257,11 +272,22 @@
   cyEl.addEventListener('keydown', ev => {
     if (['ArrowRight', 'ArrowDown'].includes(ev.key)) { ev.preventDefault(); kmove(1); }
     else if (['ArrowLeft', 'ArrowUp'].includes(ev.key)) { ev.preventDefault(); kmove(-1); }
-    else if (ev.key === 'Enter' && ki >= 0) { ev.preventDefault(); const nd = order.filter(n => n.style('display') !== 'none')[ki];
-      cy.$(':selected').unselect(); nd.select(); focus(nd.id()); document.getElementById('panel').focus(); }
-    else if (ev.key === 'Escape') { cy.nodes().removeClass('kbd'); ki = -1; focus(null); }
+    else if (ev.key === 'Enter' && keyboardId !== null) {
+      ev.preventDefault();
+      const nd = keyboardHits().find(n => n.id() === keyboardId);
+      if (!nd) { clearCursor(); return; }
+      cy.$(':selected').unselect(); nd.select(); focus(nd.id()); document.getElementById('panel').focus();
+    } else if (ev.key === 'Escape') {
+      clearCursor(); cy.$(':selected').unselect(); focus(null);
+    }
   });
-  cyEl.addEventListener('blur', () => cy.nodes().removeClass('kbd'));
+  cyEl.addEventListener('blur', clearCursor);
+  document.getElementById('panel').addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    ev.preventDefault();
+    clearCursor(); cy.$(':selected').unselect(); focus(null);
+    (cyEl.hidden ? document.getElementById('q') : cyEl).focus();
+  });
   function searchHits(query) {
     const q = query.trim().toLowerCase();
     if (!q) return deg;
