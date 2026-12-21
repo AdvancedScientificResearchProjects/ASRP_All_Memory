@@ -22,8 +22,8 @@ media, journal, patents and business, as **neurons** (things), **facts** (checka
 3. **Exact wording / deep detail** → open the fact's `source` (`sources/...` = submodule — if the folder is empty:
    `git submodule update --init --checkout --depth 1 sources/<x>`; `ext/<repo>/...` = NOT a folder here: the GitHub repo github.com/AdvancedScientificResearchProjects/<repo> (`gh`/clone to read),
    the patent registry is public: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub),
-   submodule `sources/legal/patents-hub` — 7 applications in 6 families, see `brain/facts/kazpatent.yaml`; only its
-   closed parts are not linked).
+   submodule `sources/legal/patents-hub` — patent applications (not patents) filed by researchers as individuals; counts
+   and stages: `brain/facts/kazpatent.yaml`; closed material is kept in a separate private repository and is not linked).
 
 **Search tips.** Search the brain, not the whole tree: `grep -ril "<term>" brain/facts/ pages/company.md pages/directions/ pages/ideas/
 pages/projects/ pages/flows/ pages/people/ brain/entities.yaml`. `sources/` is large — grep them only on a known path.
