@@ -5,7 +5,7 @@
 
 [ASRP memory map](../README.md) › **Views**
 
-# Catalog of neurons (252)
+# Catalog of neurons (253)
 
 
 ## channel (28)
@@ -182,7 +182,7 @@
 | `drift-patent` | ASRP.drift patent application (Kazakhstan) | 0 | unknown |
 | `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | unknown |
 
-## person (7)
+## person (8)
 
 | id | name | facts | status |
 |---|---|---|---|
@@ -193,6 +193,7 @@
 | `irina-grivtsova` | Irina V. Grivtsova | 0 | unknown |
 | `mykhailo-kapustin` | [Mykhailo M. Kapustin](../pages/people/mykhailo-kapustin.md) | 3 | unknown |
 | `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
+| `valeria-ovseannicova` | [Valeria A. Ovseannicova](../pages/people/valeria-ovseannicova.md) | 1 | unknown |
 
 ## product (1)
 

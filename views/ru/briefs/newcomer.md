@@ -383,6 +383,12 @@
 
 </details>
 
+<details><summary><b>Valeria A. Ovseannicova</b> (1)</summary>
+
+- Валерия Овсянникова — сооснователь ASRP и главный биомедицинский инженер (CBE). (с оговоркой) <sub>valeria-ovseannicova.role-founder-cbe</sub>
+
+</details>
+
 <details><summary><b>Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009</b> (1)</summary>
 
 - Внешняя работа: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. <sub>ref-voss-2009-lucid-dreaming.doi</sub>

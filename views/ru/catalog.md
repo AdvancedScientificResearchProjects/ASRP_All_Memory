@@ -5,7 +5,7 @@
 
 [Карта памяти ASRP](../../README.ru.md) › **Представления**
 
-# Каталог нейронов (252)
+# Каталог нейронов (253)
 
 
 ## channel (28)
@@ -182,7 +182,7 @@
 | `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | unknown |
 | `drift-patent` | Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ… | 0 | unknown |
 
-## person (7)
+## person (8)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
@@ -192,6 +192,7 @@
 | `irina-grivtsova` | Irina V. Grivtsova | 0 | unknown |
 | `mykhailo-kapustin` | [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) | 3 | unknown |
 | `vadim-chernobrov` | Vadim Chernobrov | 1 | unknown |
+| `valeria-ovseannicova` | [Valeria A. Ovseannicova](../../pages/people/valeria-ovseannicova.md) | 1 | unknown |
 | `ilya-blokhin` | Илья С. Блохин | 0 | unknown |
 
 ## product (1)

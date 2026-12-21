@@ -2844,6 +2844,22 @@
   v1: maps/entities/vadim-chernobrov.md
   v1_status: verified
   visibility: public
+- id: valeria-ovseannicova
+  name: Valeria A. Ovseannicova
+  aliases:
+  - Ovseannicova
+  - Ovseannikova
+  - Ovsyannicova
+  - Ovsyannikova
+  - Овсянникова
+  - Овсянниковой
+  kind: person
+  v1_type: person·team
+  status: unknown
+  v1: maps/entities/valeria-ovseannicova.md
+  v1_status: verified
+  home: pages/people/valeria-ovseannicova.md
+  visibility: public
 - id: vidrush
   name: Vidrush — AI production class
   kind: method

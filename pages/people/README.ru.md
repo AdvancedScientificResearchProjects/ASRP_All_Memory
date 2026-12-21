@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Люди в публичных ролях
 
-В публичной памяти людей: 7; только имя и публичная роль (ADR-0009): без контактов и портретов.
+В публичной памяти людей: 8; только имя и публичная роль (ADR-0009): без контактов и портретов.
 
 | Имя | Публичная роль | Фактов |
 |---|---|--:|
@@ -27,6 +27,7 @@ generated: tools/build_public.py
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) | 0 |
 | [Mykhailo M. Kapustin](mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [f:mykhailo-kapustin.role-cto] | 3 |
 | Vadim Chernobrov | внешняя публичная фигура; роли в ASRP нет | 1 |
+| [Valeria A. Ovseannicova](valeria-ovseannicova.md) (EN) | Валерия Овсянникова — сооснователь ASRP и главный биомедицинский инженер (CBE) (заявлено) [f:valeria-ovseannicova.role-founder-cbe] | 1 |
 
 ---
 
