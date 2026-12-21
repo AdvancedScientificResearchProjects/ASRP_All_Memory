@@ -1761,6 +1761,60 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-06-30",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.components-active-development-12",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "12 components are in development by the project's own label (not shipped products).",
+   "say_ru": "12 компонентов в разработке по метке самого проекта (это не готовые продукты).",
+   "source": "sources/ecosystem-map/README.md:45",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12",
+   "value": 12
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-06-30",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.components-live-4",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "4 ASRP services are live online (the project's own list).",
+   "say_ru": "4 сервиса ASRP работают онлайн (по собственному списку проекта).",
+   "source": "sources/ecosystem-map/README.md:45",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4",
+   "value": 4
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-06-30",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.components-planned-3",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "3 components are planned.",
+   "say_ru": "3 компонента запланированы.",
+   "source": "sources/ecosystem-map/README.md:46",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-planned-3",
+   "value": 3
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-11-20",
    "checked": "2026-12-21",
    "claim": "The map says Arcanum12th courses and the bot's dream-and-biosensor stream feed an analytical layer that produces publications, GFS forecasts and GMS consciousness-state tokens, and that Kapusta closes the loop as a rating substrate; its own evidence table marks both the student raw-data claim and the Kapusta mechanism NOT VERIFIED.",
@@ -2318,6 +2372,96 @@
    "value": null
   },
   {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.model-asset-core-1-28m",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M).",
+   "say_ru": "Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн).",
+   "source": "sources/ecosystem-map/docs/VALUATION.md:29",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "USD",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-asset-core-1-28m",
+   "value": 1280000
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.model-base-scenario-4-6m",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.",
+   "say_ru": "Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.",
+   "source": "sources/ecosystem-map/docs/VALUATION.md:34",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-base-scenario-4-6m",
+   "value": null
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.model-repo-portfolio-1-81m",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).",
+   "say_ru": "Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).",
+   "source": "sources/ecosystem-map/docs/VALUATION.md:30",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "USD",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m",
+   "value": 1810000
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.model-upside-scenario-10-22m",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.",
+   "say_ru": "Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.",
+   "source": "sources/ecosystem-map/docs/VALUATION.md:35",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-upside-scenario-10-22m",
+   "value": null
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education) are valued at 140.7 thousand USD from measured content plus platform analogies.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.model-web-properties-140-7k",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "An estimate puts the four websites at about $141k (content measurement and analogies).",
+   "say_ru": "Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии).",
+   "source": "sources/ecosystem-map/docs/VALUATION.md:31",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "USD",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-web-properties-140-7k",
+   "value": 140700
+  },
+  {
    "amount_public": false,
    "as_of": "2026-11-20",
    "checked": "2026-12-21",
@@ -2388,6 +2532,60 @@
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters",
    "value": null
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.stated-chocolate-60-bars",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).",
+   "say_ru": "По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).",
+   "source": "sources/ecosystem-map/README.md:130",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-chocolate-60-bars",
+   "value": 60
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.stated-product-revenue-38240",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified.",
+   "say_ru": "По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.",
+   "source": "sources/ecosystem-map/README.md:117",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "USD",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-product-revenue-38240",
+   "value": 38240
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-06-30",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal, Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.",
+   "external": "caveat",
+   "id": "asrp-ecosystem-map.studies-seven-stated",
+   "neuron": "asrp-ecosystem-map",
+   "say_en": "The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2).",
+   "say_ru": "На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2).",
+   "source": "sources/ecosystem-map/README.md:46",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.studies-seven-stated",
+   "value": 7
   },
   {
    "amount_public": false,
@@ -5795,6 +5993,24 @@
    "amount_public": false,
    "as_of": "2026-11-17",
    "checked": "2026-12-21",
+   "claim": "The ecosystem team table lists Valeria Ovseannicova as Co-Founder and CBE (Chief Biomedical Engineer); the README names the founders as Denis Banchenko (CEO), Valeria Ovseannicova and Mykhailo Kapustin.",
+   "external": "caveat",
+   "id": "asrp.team-cbe-cofounder",
+   "neuron": "asrp",
+   "say_en": "Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page).",
+   "say_ru": "Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта).",
+   "source": "sources/ecosystem-map/docs/TEAM.md:25",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-11-17",
+   "checked": "2026-12-21",
    "claim": "The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page and was not compared with it.",
    "external": "no",
    "id": "asrp.team-roles-stated",
@@ -6924,6 +7140,24 @@
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.c6-realised",
    "value": null
+  },
+  {
+   "amount_public": true,
+   "as_of": "2026-12-01",
+   "checked": "2026-12-21",
+   "claim": "The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 10 DAAT crystals at 3,500 USD (35,000 USD) are booked as contracts or prepayments with shipment pending, 3 of the 10 below full price or on prepayment terms.",
+   "external": "caveat",
+   "id": "direct-sales-daat.stated-10-units-prepaid",
+   "neuron": "direct-sales-daat",
+   "say_en": "The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified.",
+   "say_ru": "По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.",
+   "source": "sources/ecosystem-map/README.md:129",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid",
+   "value": 10
   },
   {
    "amount_public": false,
@@ -10145,6 +10379,78 @@
    "supersedes": null,
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kapustin-dream-match-search.md#kapustin-dream-match-search.stage4-in-2024-paper",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-06-06",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment of the applications to the company is documented (as of 2026-06-06).",
+   "external": "caveat",
+   "id": "kazpatent.filed-by-individuals-no-assignment",
+   "neuron": "kazpatent",
+   "say_en": "The applications were filed by ASRP researchers as individuals; no transfer to the company is documented.",
+   "say_ru": "Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована.",
+   "source": "sources/legal/patents-hub/README.md:23",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment",
+   "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-07-14",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpatent - 6 national KZ applications (2025/1095.1, 2025/1096.1, 2025/1097.1, 2025/0592.1, 2025/0914.1, 2026/0347.1) and 1 PCT application (PCT/KZ2026/000010) filed through Kazpatent as receiving office.",
+   "external": "caveat",
+   "id": "kazpatent.hub-7-applications-6-families",
+   "neuron": "kazpatent",
+   "say_en": "7 patent applications in 6 families (6 national in Kazakhstan, 1 PCT); applications, not patents.",
+   "say_ru": "7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты.",
+   "source": "sources/legal/patents-hub/README.md:7",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "applications",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families",
+   "value": 7
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-07-14",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents (as of each card's source date, latest stage date 2026-07-14).",
+   "external": "caveat",
+   "id": "kazpatent.no-grant-documented",
+   "neuron": "kazpatent",
+   "say_en": "No grant is documented for any of them; all are applications, not patents.",
+   "say_ru": "Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты.",
+   "source": "sources/legal/patents-hub/README.md:22",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "grants",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.no-grant-documented",
+   "value": 0
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-05-12",
+   "checked": "2026-12-21",
+   "claim": "PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 2026-05-12 under PCT Art. 14(3), per the office notice of 2026-05-12; the Kazpatent cabinet of 2026-07-14 still showed 'Registration'.",
+   "external": "caveat",
+   "id": "kazpatent.pct-deemed-withdrawn-2026-05-12",
+   "neuron": "kazpatent",
+   "say_en": "The PCT application PCT/KZ2026/000010 is deemed withdrawn since 12 May 2026.",
+   "say_ru": "Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года.",
+   "source": "sources/legal/patents-hub/docs/applications/pct-kz2026-000010.md:34",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12",
    "value": null
   },
   {
@@ -17331,6 +17637,78 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-19",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI - 3 under ASRP's own prefix 10.66082 (ASRP Science, Crossref type dataset), 1 OSF preprint and 6 with outside publishers (4 typed journal-article, 2 typed proposal); the BCI technical review has no DOI.",
+   "external": "caveat",
+   "id": "research-hub.registry-10-dois",
+   "neuron": "research-hub",
+   "say_en": "The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint.",
+   "say_ru": "В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт.",
+   "source": "sources/research-hub/metadata.yaml:472",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-10-dois",
+   "value": 10
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-19",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.",
+   "external": "caveat",
+   "id": "research-hub.registry-14-studies",
+   "neuron": "research-hub",
+   "say_en": "The ASRP Research Hub lists 14 studies.",
+   "say_ru": "В научном хабе ASRP перечислено 14 исследований.",
+   "source": "sources/research-hub/metadata.yaml:180",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-14-studies",
+   "value": 14
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-19",
+   "checked": "2026-12-21",
+   "claim": "Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (agricultural, blood plasma, yeast, UAP reverse engineering, QTDSA) and 9 private.",
+   "external": "caveat",
+   "id": "research-hub.registry-5-public-studies",
+   "neuron": "research-hub",
+   "say_en": "5 of the 14 studies have public repositories (as of 2026-12-19).",
+   "say_ru": "У 5 из 14 исследований публичные репозитории (на 2026-12-19).",
+   "source": "sources/research-hub/metadata.yaml:180",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-5-public-studies",
+   "value": 5
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-19",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).",
+   "external": "caveat",
+   "id": "research-hub.registry-8-families",
+   "neuron": "research-hub",
+   "say_en": "The studies fall into 8 study families.",
+   "say_ru": "Исследования сгруппированы в 8 семейств.",
+   "source": "sources/research-hub/metadata.yaml:84",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "families",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-8-families",
+   "value": 8
+  },
+  {
+   "amount_public": false,
    "as_of": "2026-11-19",
    "checked": "2026-12-21",
    "claim": "ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsova (academic; identifiers in identifiers.md); the page returned 403 to automated checks (not verified).",
@@ -19272,6 +19650,24 @@
    "unit": null,
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/us-copyrights.md#us-copyrights.four-registrations",
    "value": null
+  },
+  {
+   "amount_public": false,
+   "as_of": "2026-12-21",
+   "checked": "2026-12-21",
+   "claim": "The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.",
+   "external": "caveat",
+   "id": "us-copyrights.hub-three-related",
+   "neuron": "us-copyrights",
+   "say_en": "3 related US copyright registrations - records of works, not patents.",
+   "say_ru": "3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.",
+   "source": "sources/legal/patents-hub/docs/copyrights/README.md:11",
+   "source_url": "source held in a closed ASRP repository",
+   "status": "proven",
+   "supersedes": null,
+   "unit": "count",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/us-copyrights.md#us-copyrights.hub-three-related",
+   "value": 3
   },
   {
    "amount_public": false,
@@ -24977,13 +25373,13 @@
  "meta": {
   "as_of": "2026-12-21",
   "counts": {
-   "facts": 1086,
+   "facts": 1108,
    "neurons": 252,
    "open": 74,
    "pages": 17,
-   "proven": 391,
+   "proven": 399,
    "refuted": 25,
-   "stated": 596,
+   "stated": 610,
    "strong": 438,
    "weak": 229
   },
@@ -25006,7 +25402,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "6d14b7380932",
+  "fingerprint": "251bb8cf54d0",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -25185,7 +25581,7 @@
     "open": 0,
     "proven": 0,
     "refuted": 0,
-    "stated": 4
+    "stated": 5
    },
    "home": "pages/company.md",
    "id": "asrp",
@@ -25245,7 +25641,7 @@
     "open": 0,
     "proven": 1,
     "refuted": 1,
-    "stated": 36
+    "stated": 47
    },
    "home": null,
    "id": "asrp-ecosystem-map",
@@ -26285,7 +26681,7 @@
     "open": 0,
     "proven": 0,
     "refuted": 0,
-    "stated": 1
+    "stated": 2
    },
    "home": null,
    "id": "direct-sales-daat",
@@ -27143,9 +27539,9 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 0,
+    "proven": 3,
     "refuted": 0,
-    "stated": 0
+    "stated": 1
    },
    "home": null,
    "id": "kazpatent",
@@ -27153,8 +27549,8 @@
    "name": "Kazpatent",
    "name_ru": null,
    "status": "unknown",
-   "x": null,
-   "y": null
+   "x": 274,
+   "y": 748
   },
   {
    "cluster": "works",
@@ -27613,7 +28009,7 @@
    "name": "Patrons",
    "name_ru": null,
    "status": "unknown",
-   "x": 274,
+   "x": 300,
    "y": 748
   },
   {
@@ -27673,7 +28069,7 @@
    "name": "Pinterest boards (planned)",
    "name_ru": null,
    "status": "unknown",
-   "x": 300,
+   "x": 326,
    "y": 748
   },
   {
@@ -27773,7 +28169,7 @@
    "name": "Kutsina, \"Keys to the Subconscious. What are Lucid Dreams and What Are They For?\", AiF Samara, 2021-11-17",
    "name_ru": "Куцина М., «Ключи к подсознанию. Что такое осознанные сновидения и для чего они нужны?», АиФ-Самара, 2021-11-17",
    "status": "active",
-   "x": 326,
+   "x": 352,
    "y": 748
   },
   {
@@ -27833,7 +28229,7 @@
    "name": "Bodrienko, \"Sleep in a Winter Night, or How to Beat Insomnia\" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21",
    "name_ru": "Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21",
    "status": "active",
-   "x": 352,
+   "x": 378,
    "y": 748
   },
   {
@@ -28273,7 +28669,7 @@
    "name": "Rebis",
    "name_ru": "Rebis",
    "status": "unknown",
-   "x": 378,
+   "x": 404,
    "y": 748
   },
   {
@@ -28293,7 +28689,7 @@
    "name": "Aspy (record name: Adventure-Heart), \"Findings From the International Lucid Dream Induction Study\", Front. Psychol. 11:1746, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 404,
+   "x": 430,
    "y": 748
   },
   {
@@ -28393,7 +28789,7 @@
    "name": "Erlacher & Stumbrys, \"Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study\", Front. Psychol. 11:1383, 2020",
    "name_ru": null,
    "status": "active",
-   "x": 430,
+   "x": 456,
    "y": 748
   },
   {
@@ -28553,7 +28949,7 @@
    "name": "Kekecs et al., \"Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project\", R. Soc. Open Sci. 10:191375, 2023",
    "name_ru": null,
    "status": "active",
-   "x": 456,
+   "x": 482,
    "y": 748
   },
   {
@@ -28593,7 +28989,7 @@
    "name": "Konkoly et al., \"Real-time dialogue between experimenters and dreamers during REM sleep\", Curr. Biol. 31(7):1417-1427, 2021",
    "name_ru": null,
    "status": "active",
-   "x": 482,
+   "x": 508,
    "y": 748
   },
   {
@@ -28613,7 +29009,7 @@
    "name": "LaBerge, Nagel, Dement & Zarcone, \"Lucid Dreaming Verified by Volitional Communication during REM Sleep\", Percept. Mot. Skills 52(3):727-732, 1981",
    "name_ru": null,
    "status": "active",
-   "x": 508,
+   "x": 534,
    "y": 748
   },
   {
@@ -28633,7 +29029,7 @@
    "name": "LaBerge, \"Lucid dreaming: Evidence and methodology\", Behav. Brain Sci. 23(6), 2000",
    "name_ru": null,
    "status": "active",
-   "x": 534,
+   "x": 560,
    "y": 748
   },
   {
@@ -28753,7 +29149,7 @@
    "name": "Ritchie, Wiseman & French, \"Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect\", PLoS ONE 7(3): e33423, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 560,
+   "x": 586,
    "y": 748
   },
   {
@@ -28793,7 +29189,7 @@
    "name": "Saunders, Roe, Smith & Clegg, \"Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research\", Conscious. Cogn. 43:197-215, 2016",
    "name_ru": null,
    "status": "active",
-   "x": 586,
+   "x": 612,
    "y": 748
   },
   {
@@ -28813,7 +29209,7 @@
    "name": "Storm et al., \"On the correspondence between dream content and target material under laboratory conditions: a meta-analysis of dream-ESP studies, 1966-2016\", Int. J. Dream Res. 10(2), 2017",
    "name_ru": null,
    "status": "active",
-   "x": 612,
+   "x": 638,
    "y": 748
   },
   {
@@ -28833,7 +29229,7 @@
    "name": "Stumbrys, Erlacher, Schädlich & Schredl, \"Induction of lucid dreams: A systematic review of evidence\", Conscious. Cogn. 21(3):1456-1475, 2012",
    "name_ru": null,
    "status": "active",
-   "x": 638,
+   "x": 664,
    "y": 748
   },
   {
@@ -28893,7 +29289,7 @@
    "name": "Tononi, \"Consciousness as Integrated Information: a Provisional Manifesto\", Biol. Bull.,…",
    "name_ru": null,
    "status": "active",
-   "x": 664,
+   "x": 690,
    "y": 748
   },
   {
@@ -28913,7 +29309,7 @@
    "name": "Voss et al., \"Lucid Dreaming: a State of Consciousness...\", Sleep 32(9), 2009",
    "name_ru": null,
    "status": "active",
-   "x": 690,
+   "x": 716,
    "y": 748
   },
   {
@@ -28943,7 +29339,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 0,
+    "proven": 4,
     "refuted": 0,
     "stated": 16
    },
@@ -28993,7 +29389,7 @@
    "name": "ResearchGate Lab",
    "name_ru": null,
    "status": "unknown",
-   "x": 716,
+   "x": 742,
    "y": 748
   },
   {
@@ -29213,7 +29609,7 @@
    "name": "SPR — Sensing Platform of Reactions",
    "name_ru": "SPR — платформа считывания реакций",
    "status": "unknown",
-   "x": 742,
+   "x": 768,
    "y": 748
   },
   {
@@ -29473,7 +29869,7 @@
    "name": "Tesla Business Program accreditation",
    "name_ru": null,
    "status": "unknown",
-   "x": 768,
+   "x": 794,
    "y": 748
   },
   {
@@ -29733,7 +30129,7 @@
    "name": "UAP Proof of Concept session (21 May 2026, Berlin)",
    "name_ru": "Сессия UAP Proof of Concept (21 мая 2026, Берлин)",
    "status": "unknown",
-   "x": 794,
+   "x": 820,
    "y": 748
   },
   {
@@ -29783,7 +30179,7 @@
    "doi": null,
    "facts": {
     "open": 0,
-    "proven": 0,
+    "proven": 1,
     "refuted": 0,
     "stated": 2
    },
@@ -29793,7 +30189,7 @@
    "name": "US copyright registrations",
    "name_ru": "US-копирайты",
    "status": "active",
-   "x": 820,
+   "x": 846,
    "y": 748
   },
   {
@@ -29853,7 +30249,7 @@
    "name": "Vidrush — AI production class",
    "name_ru": null,
    "status": "unknown",
-   "x": 846,
+   "x": 872,
    "y": 748
   },
   {

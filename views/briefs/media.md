@@ -11,12 +11,23 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 ## business-ip
 
-<details><summary><b>ASRP Ecosystem map (self-portrait repository)</b> (4)</summary>
+<details><summary><b>ASRP Ecosystem map (self-portrait repository)</b> (15)</summary>
 
+- 12 components are in development by the project's own label (not shipped products). (caveat) <sub>asrp-ecosystem-map.components-active-development-12</sub>
+- 4 ASRP services are live online (the project's own list). (caveat) <sub>asrp-ecosystem-map.components-live-4</sub>
+- 3 components are planned. (caveat) <sub>asrp-ecosystem-map.components-planned-3</sub>
 - The data flow from school and bot into forecasts is a design, not a documented working pipeline. (caveat) <sub>asrp-ecosystem-map.designed-data-flow</sub>
 - GMS is the umbrella concept that ties five projects together on paper. (caveat) <sub>asrp-ecosystem-map.gms-meta-cluster</sub>
 - Inspira-X is planned as the breathing sensor of a DAAT bundle; the bundle is not documented as built. (caveat) <sub>asrp-ecosystem-map.inspira-in-daat-stack</sub>
+- A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M). (caveat) <sub>asrp-ecosystem-map.model-asset-core-1-28m</sub> <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
+- The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal. (caveat) <sub>asrp-ecosystem-map.model-base-scenario-4-6m</sub> <!-- vis:ok asrp-ecosystem-map.model-base-scenario-4-6m -->
+- A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value). (caveat) <sub>asrp-ecosystem-map.model-repo-portfolio-1-81m</sub> <!-- vis:ok asrp-ecosystem-map.model-repo-portfolio-1-81m -->
+- An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast. (caveat) <sub>asrp-ecosystem-map.model-upside-scenario-10-22m</sub> <!-- vis:ok asrp-ecosystem-map.model-upside-scenario-10-22m -->
+- An estimate puts the four websites at about $141k (content measurement and analogies). (caveat) <sub>asrp-ecosystem-map.model-web-properties-140-7k</sub> <!-- vis:ok asrp-ecosystem-map.model-web-properties-140-7k -->
 - ASRP describes itself as six clusters. (caveat) <sub>asrp-ecosystem-map.six-clusters</sub>
+- The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified). (caveat) <sub>asrp-ecosystem-map.stated-chocolate-60-bars</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
+- The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. (caveat) <sub>asrp-ecosystem-map.stated-product-revenue-38240</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
+- The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2). (caveat) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
 
 </details>
 
@@ -47,9 +58,10 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
-<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (2)</summary>
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
 - ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>asrp.ror-id</sub>
+- Valeria Ovseannicova is a co-founder and Chief Biomedical Engineer of ASRP (the project's own team page). (caveat) <sub>asrp.team-cbe-cofounder</sub>
 - ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>asrp.three-cores</sub>
 
 </details>
@@ -64,6 +76,15 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - Nine of the 18 projects have no status label on the site. (caveat) <sub>portfolio.site-no-label-nine</sub>
 - The site lists 13 products or platforms first and then five research studies. <sub>portfolio.site-order-products-then-studies</sub>
 - The site marks seven programmes 'Active' and two 'Development'. (caveat) <sub>portfolio.site-status-labels-nine</sub>
+
+</details>
+
+<details><summary><b>ASRP research hub (studies + reports)</b> (4)</summary>
+
+- The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>research-hub.registry-10-dois</sub>
+- The ASRP Research Hub lists 14 studies. (caveat) <sub>research-hub.registry-14-studies</sub>
+- 5 of the 14 studies have public repositories (as of 2026-12-19). (caveat) <sub>research-hub.registry-5-public-studies</sub>
+- The studies fall into 8 study families. (caveat) <sub>research-hub.registry-8-families</sub>
 
 </details>
 

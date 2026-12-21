@@ -45,7 +45,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `asrp` | [ASRP - Advanced Scientific Research Projects (the company as a whole)](../pages/company.md) | 4 | active |
+| `asrp` | [ASRP - Advanced Scientific Research Projects (the company as a whole)](../pages/company.md) | 5 | active |
 
 ## concept (8)
 
@@ -136,7 +136,7 @@
 | `banchenko-tarot-copyright` | Banchenko tarot book/course copyright TXu 2-122-428 | 1 | unknown |
 | `kz-media-license` | KZ media license KZ20VPY00087939 (2024-02-21) | 0 | unknown |
 | `tesla-business-program` | Tesla Business Program accreditation | 2 | unknown |
-| `us-copyrights` | US copyright registrations | 2 | active |
+| `us-copyrights` | US copyright registrations | 3 | active |
 | `copyright-txu002114560` | US Copyright TXu002114560 - Global Foresight System | 1 | active |
 | `copyright-txu002116250` | US Copyright TXu002116250 - Body Food System | 1 | active |
 | `copyright-vau001586295` | US Copyright VAu001586295 - Bearer of Souls (painting) | 1 | active |
@@ -162,10 +162,10 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `direct-sales-daat` | Direct sales (DAAT crystals) | 1 | unknown |
+| `direct-sales-daat` | Direct sales (DAAT crystals) | 2 | unknown |
 | `ihna-ras` | Institute of Higher Nervous Activity and Neurophysiology RAS (IHNA RAS) | 0 | unknown |
 | `jinr-dubna` | JINR Dubna | 0 | unknown |
-| `kazpatent` | Kazpatent | 0 | unknown |
+| `kazpatent` | Kazpatent | 4 | unknown |
 | `strategy-medical-center` | Medical Center / Stress Relief Center «Strategy» | 1 | unknown |
 | `neurosputnik` | NeuroSputnik | 1 | unknown |
 | `osf` | Open Science Framework (OSF) | 1 | unknown |
@@ -207,7 +207,7 @@
 | `arcanum12th-education` | Arcanum12th.education | 8 | unknown |
 | `arcanum12th-bot` | Arcanum12th_BOT | 2 | unknown |
 | `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 8 | active |
-| `research-hub` | ASRP research hub (studies + reports) | 16 | active |
+| `research-hub` | ASRP research hub (studies + reports) | 20 | active |
 | `asrp-art` | ASRP.art | 1 | unknown |
 | `asrp-drift` | ASRP.drift (PlayOne) | 0 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 0 | unknown |
@@ -254,7 +254,7 @@
 | `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 17 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
-| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 38 | active |
+| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 49 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
 | `asrp-media-dubna-interview-2025` | ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09) | 6 | active |
 | `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 7 | active |

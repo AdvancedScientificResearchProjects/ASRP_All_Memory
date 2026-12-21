@@ -27,7 +27,7 @@ generated: tools/build_public.py
 | Arcanum12th BOT — дневник снов<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Arcanum12th.education — образовательная платформа<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
 | Портфолио проектов ASRP<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
-| Хаб исследований ASRP<br>`active` | 16 | ■ 0 · □ 16 · ┄ 0 · ✕ 0 |
+| Хаб исследований ASRP<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
 | ASRP.art — нейрофизиологическая оценка искусства<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP.drift (PlayOne)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |

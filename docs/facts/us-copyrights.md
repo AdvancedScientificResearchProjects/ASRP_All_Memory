@@ -13,6 +13,18 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 - **Say (EN):** Four ASRP-related works have US copyright registrations; they are copyrights, not patents.
 - **Говорить (RU):** Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.
 
+<a id="us-copyrights.hub-three-related"></a>
+
+### `us-copyrights.hub-three-related`
+
+The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work, not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course), which the hub does not link to a family.
+
+- **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Value:** 3 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** 3 related US copyright registrations - records of works, not patents.
+- **Говорить (RU):** 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
+
 <a id="us-copyrights.not-a-patent"></a>
 
 ### `us-copyrights.not-a-patent`

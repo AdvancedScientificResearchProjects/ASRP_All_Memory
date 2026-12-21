@@ -735,3 +735,167 @@ facts:
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+- id: asrp-ecosystem-map.components-live-4
+  claim: The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the
+    lists are the project's own, dated 2026-Q2.
+  status: stated
+  source: sources/ecosystem-map/README.md:45
+  as_of: '2026-06-30'
+  checked: '2026-12-21'
+  external: caveat
+  value: 4
+  unit: count
+  say_en: 4 ASRP services are live online (the project's own list).
+  say_ru: 4 сервиса ASRP работают онлайн (по собственному списку проекта).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.components-active-development-12
+  claim: The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection
+    or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
+  status: stated
+  source: sources/ecosystem-map/README.md:45
+  as_of: '2026-06-30'
+  checked: '2026-12-21'
+  external: caveat
+  value: 12
+  unit: count
+  say_en: 12 components are in development by the project's own label (not shipped products).
+  say_ru: 12 компонентов в разработке по метке самого проекта (это не готовые продукты).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.components-planned-3
+  claim: The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
+  status: stated
+  source: sources/ecosystem-map/README.md:46
+  as_of: '2026-06-30'
+  checked: '2026-12-21'
+  external: caveat
+  value: 3
+  unit: count
+  say_en: 3 components are planned.
+  say_ru: 3 компонента запланированы.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.studies-seven-stated
+  claim: The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at
+    the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal,
+    Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and
+    Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.
+  status: stated
+  source: sources/ecosystem-map/README.md:46
+  as_of: '2026-06-30'
+  checked: '2026-12-21'
+  external: caveat
+  value: 7
+  unit: count
+  say_en: The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2).
+  say_ru: На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.stated-chocolate-60-bars
+  claim: The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate
+    (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
+  status: stated
+  source: sources/ecosystem-map/README.md:130
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 60
+  unit: count
+  amount_public: true
+  say_en: The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).
+  say_ru: По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.stated-product-revenue-38240
+  claim: The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500
+    USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+  status: stated
+  source: sources/ecosystem-map/README.md:117
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 38240
+  unit: USD
+  amount_public: true
+  say_en: The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus
+    about $3.2k of chocolate sales; not independently verified.
+  say_ru: По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT
+    (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.model-repo-portfolio-1-81m
+  claim: 'Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus
+    the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly
+    measured in that run). This is a cost estimate, not a market value.'
+  status: stated
+  source: sources/ecosystem-map/docs/VALUATION.md:30
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 1810000
+  unit: USD
+  amount_public: true
+  say_en: A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).
+  say_ru: Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.model-web-properties-140-7k
+  claim: 'Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)
+    are valued at 140.7 thousand USD from measured content plus platform analogies.'
+  status: stated
+  source: sources/ecosystem-map/docs/VALUATION.md:31
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 140700
+  unit: USD
+  amount_public: true
+  say_en: An estimate puts the four websites at about $141k (content measurement and analogies).
+  say_ru: Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.model-asset-core-1-28m
+  claim: 'Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets)
+    is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories'' valuation models of
+    2026-12-01.'
+  status: stated
+  source: sources/ecosystem-map/docs/VALUATION.md:29
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  value: 1280000
+  unit: USD
+  amount_public: true
+  say_en: A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M).
+  say_ru: Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн).
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.model-base-scenario-4-6m
+  claim: 'Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard
+    mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement
+    ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million
+    USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.'
+  status: stated
+  source: sources/ecosystem-map/docs/VALUATION.md:34
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  amount_public: true
+  say_en: The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.
+  say_ru: Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.
+  origin: agent:2026-12-21
+  supersedes: null
+- id: asrp-ecosystem-map.model-upside-scenario-10-22m
+  claim: 'Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents
+    are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.'
+  status: stated
+  source: sources/ecosystem-map/docs/VALUATION.md:35
+  as_of: '2026-12-01'
+  checked: '2026-12-21'
+  external: caveat
+  amount_public: true
+  say_en: An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.
+  say_ru: Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.
+  origin: agent:2026-12-21
+  supersedes: null

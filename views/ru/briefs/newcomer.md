@@ -11,19 +11,31 @@
 
 ## business-ip
 
-<details><summary><b>US-копирайты</b> (2)</summary>
+<details><summary><b>US-копирайты</b> (3)</summary>
 
 - Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты. (с оговоркой) <sub>us-copyrights.four-registrations</sub>
+- 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты. (с оговоркой) <sub>us-copyrights.hub-three-related</sub>
 - TXu002116250 — US-копирайт на произведение, не патент. (с оговоркой) <sub>us-copyrights.not-a-patent</sub>
 
 </details>
 
-<details><summary><b>Карта экосистемы ASRP</b> (4)</summary>
+<details><summary><b>Карта экосистемы ASRP</b> (15)</summary>
 
+- 12 компонентов в разработке по метке самого проекта (это не готовые продукты). (с оговоркой) <sub>asrp-ecosystem-map.components-active-development-12</sub>
+- 4 сервиса ASRP работают онлайн (по собственному списку проекта). (с оговоркой) <sub>asrp-ecosystem-map.components-live-4</sub>
+- 3 компонента запланированы. (с оговоркой) <sub>asrp-ecosystem-map.components-planned-3</sub>
 - Поток данных из школы и бота в прогнозы — замысел, а не подтверждённый конвейер. (с оговоркой) <sub>asrp-ecosystem-map.designed-data-flow</sub>
 - GMS — зонтичная концепция, связывающая пять проектов на бумаге. (с оговоркой) <sub>asrp-ecosystem-map.gms-meta-cluster</sub>
 - Inspira-X задуман как датчик дыхания комплекта DAAT; комплект не задокументирован как собранный. (с оговоркой) <sub>asrp-ecosystem-map.inspira-in-daat-stack</sub>
+- Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн). (с оговоркой) <sub>asrp-ecosystem-map.model-asset-core-1-28m</sub> <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
+- Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка. (с оговоркой) <sub>asrp-ecosystem-map.model-base-scenario-4-6m</sub> <!-- vis:ok asrp-ecosystem-map.model-base-scenario-4-6m -->
+- Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена). (с оговоркой) <sub>asrp-ecosystem-map.model-repo-portfolio-1-81m</sub> <!-- vis:ok asrp-ecosystem-map.model-repo-portfolio-1-81m -->
+- Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз. (с оговоркой) <sub>asrp-ecosystem-map.model-upside-scenario-10-22m</sub> <!-- vis:ok asrp-ecosystem-map.model-upside-scenario-10-22m -->
+- Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии). (с оговоркой) <sub>asrp-ecosystem-map.model-web-properties-140-7k</sub> <!-- vis:ok asrp-ecosystem-map.model-web-properties-140-7k -->
 - ASRP описывает себя как шесть кластеров. (с оговоркой) <sub>asrp-ecosystem-map.six-clusters</sub>
+- По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено). (с оговоркой) <sub>asrp-ecosystem-map.stated-chocolate-60-bars</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
+- По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. (с оговоркой) <sub>asrp-ecosystem-map.stated-product-revenue-38240</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
+- На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2). (с оговоркой) <sub>asrp-ecosystem-map.studies-seven-stated</sub>
 
 </details>
 
@@ -34,6 +46,12 @@
 
 - Body Food System датируется 2018 годом, публично описана в 2021. (с оговоркой) <sub>body-food-system.first-appearance</sub>
 - Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. (с оговоркой) <sub>body-food-system.origin-answers-open-question</sub>
+
+</details>
+
+<details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
+
+- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (с оговоркой) <sub>direct-sales-daat.stated-10-units-prepaid</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
@@ -67,9 +85,10 @@
 
 </details>
 
-<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (2)</summary>
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (3)</summary>
 
 - Идентификатор ASRP в ROR — 03v7hjb52 (https://ror.org/03v7hjb52). (с оговоркой) <sub>asrp.ror-id</sub>
+- Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта). (с оговоркой) <sub>asrp.team-cbe-cofounder</sub>
 - ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы. (с оговоркой) <sub>asrp.three-cores</sub>
 
 </details>
@@ -513,6 +532,15 @@
 - Обзор по BCI датирован октябрём 2025 г. (с оговоркой) <sub>pub-bci-neural-review.dated-2025-10</sub>
 - Технический отчёт без DOI. (с оговоркой) <sub>pub-bci-neural-review.no-doi</sub>
 - Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей. (с оговоркой) <sub>pub-bci-neural-review.what-it-is</sub>
+
+</details>
+
+<details><summary><b>Хаб исследований ASRP (исследования + отчёты)</b> (4)</summary>
+
+- В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт. (с оговоркой) <sub>research-hub.registry-10-dois</sub>
+- В научном хабе ASRP перечислено 14 исследований. (с оговоркой) <sub>research-hub.registry-14-studies</sub>
+- У 5 из 14 исследований публичные репозитории (на 2026-12-19). (с оговоркой) <sub>research-hub.registry-5-public-studies</sub>
+- Исследования сгруппированы в 8 семейств. (с оговоркой) <sub>research-hub.registry-8-families</sub>
 
 </details>
 
@@ -1301,6 +1329,15 @@
 - Пилот 2023 года связал участников из шести стран в разных часовых поясах. (с оговоркой) <sub>banchenko-dream-research.sync-map-figure</sub>
 - В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55. (с оговоркой) <sub>banchenko-dream-research.sync-pilot-adherence</sub>
 - Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами. (с оговоркой) <sub>banchenko-dream-research.sync-viewing-dates-2023</sub>
+
+</details>
+
+<details><summary><b>Kazpatent</b> (4)</summary>
+
+- Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. (с оговоркой) <sub>kazpatent.filed-by-individuals-no-assignment</sub>
+- 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. (с оговоркой) <sub>kazpatent.hub-7-applications-6-families</sub>
+- Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. (с оговоркой) <sub>kazpatent.no-grant-documented</sub>
+- Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. (с оговоркой) <sub>kazpatent.pct-deemed-withdrawn-2026-05-12</sub>
 
 </details>
 

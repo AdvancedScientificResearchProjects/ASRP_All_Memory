@@ -27,7 +27,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Arcanum12th BOT<br>`unknown` | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Arcanum12th.education<br>`unknown` | 8 | ■ 8 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP project portfolio<br>`active` | 8 | ■ 6 · □ 2 · ┄ 0 · ✕ 0 |
-| ASRP research hub<br>`active` | 16 | ■ 0 · □ 16 · ┄ 0 · ✕ 0 |
+| ASRP research hub<br>`active` | 20 | ■ 4 · □ 16 · ┄ 0 · ✕ 0 |
 | ASRP.art<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | ASRP.drift (PlayOne)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |

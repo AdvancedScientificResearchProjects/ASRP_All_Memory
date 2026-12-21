@@ -8,6 +8,7 @@ public:
 - path: sources/ecosystem-map
 - path: sources/knowledge/arcanum12th-documents
 - path: sources/knowledge/media-documents
+- path: sources/legal/patents-hub   # ASRP_Patents_Hub, public since 2026-12-21 (closed parts in ASRP_Patents_Hub_Sensitive)
 - path: sources/press
 - path: sources/research-hub
   nested: [studies/*, journal/documents]

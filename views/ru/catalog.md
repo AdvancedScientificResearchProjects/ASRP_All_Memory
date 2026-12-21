@@ -45,7 +45,7 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 4 | active |
+| `asrp` | [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) | 5 | active |
 
 ## concept (8)
 
@@ -136,7 +136,7 @@
 | `copyright-txu002114560` | US Copyright TXu002114560 - Global Foresight System | 1 | active |
 | `copyright-txu002116250` | US Copyright TXu002116250 - Body Food System | 1 | active |
 | `copyright-vau001586295` | US Copyright VAu001586295 - Bearer of Souls (painting) | 1 | active |
-| `us-copyrights` | US-копирайты | 2 | active |
+| `us-copyrights` | US-копирайты | 3 | active |
 | `banchenko-tarot-copyright` | Авторское право US на курс/книгу по Таро (TXu 2-122-428) | 1 | unknown |
 | `kz-media-license` | Медиа-лицензия РК KZ20VPY00087939 | 0 | unknown |
 | `asrp-trademark-kz-94456` | Товарный знак ASRP, свидетельство РК № 94456 | 1 | unknown |
@@ -162,9 +162,9 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `direct-sales-daat` | Direct sales (DAAT crystals) | 1 | unknown |
+| `direct-sales-daat` | Direct sales (DAAT crystals) | 2 | unknown |
 | `jinr-dubna` | JINR Dubna | 0 | unknown |
-| `kazpatent` | Kazpatent | 0 | unknown |
+| `kazpatent` | Kazpatent | 4 | unknown |
 | `neurosputnik` | NeuroSputnik | 1 | unknown |
 | `osf` | Open Science Framework (OSF) | 1 | unknown |
 | `patrons` | Patrons | 3 | unknown |
@@ -230,7 +230,7 @@
 | `qtdsa` | QTDSA — массив датчиков отклонения времени | 24 | unknown |
 | `uap-reverse-engineering` | UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом | 31 | unknown |
 | `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
-| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 16 | active |
+| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 20 | active |
 
 ## study (2)
 
@@ -325,7 +325,7 @@
 | `asrp-media-interview-2023-gorelik` | Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25) | 6 | active |
 | `asrpart-interview-2024-12` | Интервью ASRPART, 2024-12-18 | 0 | active |
 | `way-home-series` | Как я нашёл дорогу домой | 13 | dormant |
-| `asrp-ecosystem-map` | Карта экосистемы ASRP | 38 | active |
+| `asrp-ecosystem-map` | Карта экосистемы ASRP | 49 | active |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр | 0 | active |
 | `asrp-press` | [Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)](../../pages/projects/asrp-press.md) | 30 | active |
 | `tarot` | Курс по технологии взаимодействия и синергии в системе Таро как области исследования | 1 | active |

@@ -3,9 +3,9 @@
 
 [Компания (EN)](../../pages/company.md) · [Направления](../../pages/directions/README.ru.md) · [Идеи](../../pages/ideas/README.ru.md) · [Проекты](../../pages/projects/README.ru.md) · [Публикации](../../publications/README.ru.md) · [Люди](../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (565 датированных фактов)**
+[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (576 датированных фактов)**
 
-# Хронология (565 датированных фактов)
+# Хронология (576 датированных фактов)
 
 
 ## 1996
@@ -438,9 +438,11 @@
 - **2026-04-22** · Open Science Framework (OSF) — osf.io/Jgt3h — пререгистрация на OSF от 22 апреля 2026 г., не публикация. _(stated)_ `osf.prereg-jgt3h-2026-04-22`
 - **2026-04-30** · [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) — Данные по дрожжам собрала группа при школе; внешней лаборатории нет. _(stated)_ `asrp-science.003-uses-school-cohort`
 - **2026-05-08** · UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом — Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике. _(proven)_ `uap-reverse-engineering.pursue-r01-163-files-161-records`
+- **2026-05-12** · Kazpatent — Заявка PCT/KZ2026/000010 считается отозванной с 12 мая 2026 года. _(proven)_ `kazpatent.pct-deemed-withdrawn-2026-05-12`
 - **2026-05-17** · Реинкарнация как объект междисциплинарного исследования — Теоретическая статья, опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-002). _(stated)_ `pub-reincarnation.doi`
 - **2026-05-17** · Реинкарнация как объект междисциплинарного исследования — Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самиздат, без независимого рецензирования). _(stated)_ `pub-reincarnation.published-2026-05-17`
 - **2026-05-22** · UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом — Второй выпуск добавляет 64 записи, в основном видео, и три ведомства, которых не было в первом. _(proven)_ `uap-reverse-engineering.pursue-r02-composition`
+- **2026-06-06** · Kazpatent — Заявки поданы исследователями ASRP как физическими лицами; передача прав компании не задокументирована. _(stated)_ `kazpatent.filed-by-individuals-no-assignment`
 - **2026-06-09** · Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи — Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом цифры. _(proven)_ `hyperbolic-saccharomyces.density-analysis-2026-06-09`
 - **2026-06-09** · Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи — В пилоте использованы обычные сухие пекарские дрожжи из магазина в двух средах (нейтральной и питательной); состав сред не записан. _(proven)_ `hyperbolic-saccharomyces.protocol-organism-batch`
 - **2026-06-09** · Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи — Чашки облучали 80 минут в тёмном подвале при 10 C; где стояли контрольные чашки, в протоколе не сказано. _(proven)_ `hyperbolic-saccharomyces.protocol-exposure-conditions`
@@ -456,6 +458,10 @@
 - **2026-06-16** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили. _(proven)_ `hyperbolic-agricultural.llm-blind-panel-2026-06-16`
 - **2026-06-16** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли. _(proven)_ `hyperbolic-agricultural.radish-frame-design`
 - **2026-06-29** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан. _(proven)_ `hyperbolic-agricultural.exp29-design`
+- **2026-06-30** · Карта экосистемы ASRP — 4 сервиса ASRP работают онлайн (по собственному списку проекта). _(stated)_ `asrp-ecosystem-map.components-live-4`
+- **2026-06-30** · Карта экосистемы ASRP — 12 компонентов в разработке по метке самого проекта (это не готовые продукты). _(stated)_ `asrp-ecosystem-map.components-active-development-12`
+- **2026-06-30** · Карта экосистемы ASRP — 3 компонента запланированы. _(stated)_ `asrp-ecosystem-map.components-planned-3`
+- **2026-06-30** · Карта экосистемы ASRP — На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2). _(stated)_ `asrp-ecosystem-map.studies-seven-stated`
 - **2026-06-30** · TikTok @asrp.tech — Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2). _(stated)_ `tiktok-asrp-tech.main-reach`
 - **2026-06-30** · YouTube @ASRPtech — Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2). _(stated)_ `youtube-asrptech.main-reach`
 - **2026-07-03** · Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+) — Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку завышенной. _(proven)_ `hyperbolic-agricultural.pattern-embedding-2026-07-03`
@@ -523,6 +529,8 @@
 - **2026-07-14** · Direct sales (DAAT crystals) — Продажи DAAT-кристаллов заявлены основателем; независимого подтверждения нет. _(stated)_ `direct-sales-daat.c6-realised`
 - **2026-07-14** · GFS — Глобальная система прогнозирования — Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название. _(refuted)_ `gfs.mf59-title`
 - **2026-07-14** · Гиперболическое поле (направление исследований) — Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP. _(stated)_ `hyperbolic-field.zafar-doi-not-asrp`
+- **2026-07-14** · Kazpatent — 7 патентных заявок в 6 семействах (6 национальных в Казахстане, 1 PCT); это заявки, а не патенты. _(proven)_ `kazpatent.hub-7-applications-6-families`
+- **2026-07-14** · Kazpatent — Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты. _(proven)_ `kazpatent.no-grant-documented`
 - **2026-07-14** · [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) — ORCID: 0009-0004-6680-7349. _(proven)_ `mykhailo-kapustin.orcid`
 - **2026-07-14** · Patrons — Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено. _(stated)_ `patrons.c4-165k` <!-- vis:ok patrons.c4-165k -->
 - **2026-07-14** · Архитектурная статья GMS / GFS — DOI журнала 10.33140/JIBF.03.01.03. _(stated)_ `pub-gms-gfs-whitepaper.doi`
@@ -541,6 +549,7 @@
 - **2026-11-17** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий. _(stated)_ `asrp-media.about-us-seven-topics-stated`
 - **2026-11-17** · [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) — Публичная страница команды называет основателей и пятерых ведущих специалистов. _(stated)_ `asrp.team-roles-stated`
 - **2026-11-17** · [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) — У флагманского whitepaper семь указанных авторов, не только основатели. _(stated)_ `asrp.whitepaper-seven-coauthors`
+- **2026-11-17** · [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) — Valeria Ovseannicova - сооснователь и главный биомедицинский инженер ASRP (по странице команды проекта). _(stated)_ `asrp.team-cbe-cofounder`
 - **2026-11-17** · [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) — Михаил Капустин - сооснователь и CTO ASRP. _(stated)_ `mykhailo-kapustin.role-cto`
 - **2026-11-17** · Patrons — Цифра по патронам - сумма публичного списка. _(proven)_ `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 - **2026-11-17** · Patrons — Взносы патронов раскрыты основателем; платёжных документов в корпусе нет. _(stated)_ `patrons.payments-not-documented`
@@ -605,6 +614,8 @@
 - **2026-11-21** · Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи — Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. _(proven)_ `hyperbolic-saccharomyces.literature-base-40`
 - **2026-11-21** · Поток: публичные заявления ASRP (реестр) — Опровергнуто: издание публикует интервью и популярные тексты, не медицинские исследования. _(refuted)_ `public-claims.media-medical-title`
 - **2026-11-21** · Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 — Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково с настоящим и поддельным камнем. _(proven)_ `ref-escola-gascon-2025-crystal-placebo.not-described-blinded`
+- **2026-12-01** · Карта экосистемы ASRP — По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. _(stated)_ `asrp-ecosystem-map.stated-product-revenue-38240` <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
+- **2026-12-01** · Карта экосистемы ASRP — Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн). _(stated)_ `asrp-ecosystem-map.model-asset-core-1-28m` <!-- vis:ok asrp-ecosystem-map.model-asset-core-1-28m -->
 - **2026-12-12** · Методы инициации осознанных сновидений (алгоритм Банченко) — В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение. _(proven)_ `pub-lucid-dreaming-induction.volume-and-year-records-differ`
 - **2026-12-14** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. _(stated)_ `asrp-media.press-archive-61-entries-2026-12-14`
 - **2026-12-21** · [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) — Денис Банченко — основатель и генеральный директор (CEO) ASRP. _(stated)_ `denis-banchenko.role-founder-ceo`

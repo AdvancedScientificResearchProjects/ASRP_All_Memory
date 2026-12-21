@@ -24,6 +24,42 @@ Thirteen detail pages each end with an evidence-status table; 121 rows are marke
 - **Say (EN):** The ecosystem map is a self-portrait; 121 of its evidence rows are not verified.
 - **Говорить (RU):** Карта экосистемы — автопортрет; 121 строка её таблиц доказательств не подтверждена.
 
+<a id="asrp-ecosystem-map.components-active-development-12"></a>
+
+### `asrp-ecosystem-map.components-active-development-12`
+
+The ecosystem README lists 12 components as 'active development' - its own label for a working prototype, IP protection or an active pilot, which includes a YouTube channel and research-stage programmes and is not the same as a shipped product.
+
+- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Value:** 12 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** 12 components are in development by the project's own label (not shipped products).
+- **Говорить (RU):** 12 компонентов в разработке по метке самого проекта (это не готовые продукты).
+
+<a id="asrp-ecosystem-map.components-live-4"></a>
+
+### `asrp-ecosystem-map.components-live-4`
+
+The ecosystem README lists 4 public services as live (Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech); the lists are the project's own, dated 2026-Q2.
+
+- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Value:** 4 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** 4 ASRP services are live online (the project's own list).
+- **Говорить (RU):** 4 сервиса ASRP работают онлайн (по собственному списку проекта).
+
+<a id="asrp-ecosystem-map.components-planned-3"></a>
+
+### `asrp-ecosystem-map.components-planned-3`
+
+The ecosystem README lists 3 components as planned (ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding).
+
+- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Value:** 3 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** 3 components are planned.
+- **Говорить (RU):** 3 компонента запланированы.
+
 <a id="asrp-ecosystem-map.designed-data-flow"></a>
 
 ### `asrp-ecosystem-map.designed-data-flow`
@@ -369,6 +405,64 @@ The repository defines VERIFIED in two ways: the README legend says checked by a
 - **Say (EN):** The repository defines VERIFIED in two ways: the README legend says checked by an automated request, while the detail pages say confirmed by an automated request or a file in the repository; the README's own graph row is graded VERIFIED by counting a file.
 - **Говорить (RU):** Репозиторий определяет VERIFIED двумя способами: легенда README говорит «проверено автоматическим запросом», а подробные страницы — «подтверждено автоматическим запросом или файлом в репозитории»; строка README о графе оценена как VERIFIED по подсчёту файла.
 
+<a id="asrp-ecosystem-map.model-asset-core-1-28m"></a>
+
+### `asrp-ecosystem-map.model-asset-core-1-28m`
+
+Model estimate in the ecosystem valuation page: the computed asset core (Agents Hierarchy, AION and 4 smaller assets) is 1.28 million USD at P50, range 0.49-2.22 million USD at P10-P90, from the sibling repositories' valuation models of 2026-12-01.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 1280000 USD
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** A model estimates the core software assets at about $1.28M (median; range $0.49M-$2.22M).
+- **Говорить (RU):** Модель оценивает основные программные активы примерно в $1,28 млн (медиана; диапазон $0,49-2,22 млн).
+
+<a id="asrp-ecosystem-map.model-base-scenario-4-6m"></a>
+
+### `asrp-ecosystem-map.model-base-scenario-4-6m`
+
+Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD (scorecard mid plus measured portfolio plus patron validation); the page itself grades the aggregate scenarios MODEL - judgement ranges. The same README is internally inconsistent: its dashboard text description gives the base scenario as 3-5 million USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.
+- **Говорить (RU):** Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.
+
+<a id="asrp-ecosystem-map.model-repo-portfolio-1-81m"></a>
+
+### `asrp-ecosystem-map.model-repo-portfolio-1-81m`
+
+Model estimate in the ecosystem valuation page: the measured repository portfolio (17 sibling repositories plus the ecosystem repo) has a cost basis of 1.81 million USD (cost approach, tools/ecosystem_valuation.py; 1.03 million newly measured in that run). This is a cost estimate, not a market value.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 1810000 USD
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** A cost-basis model estimates the code repositories at about $1.81M (an estimate of build cost, not a market value).
+- **Говорить (RU):** Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена).
+
+<a id="asrp-ecosystem-map.model-upside-scenario-10-22m"></a>
+
+### `asrp-ecosystem-map.model-upside-scenario-10-22m`
+
+Conditional model scenario in the ecosystem valuation page: an upside aggregate of 10-22 million USD only if patents are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.
+- **Говорить (RU):** Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.
+
+<a id="asrp-ecosystem-map.model-web-properties-140-7k"></a>
+
+### `asrp-ecosystem-map.model-web-properties-140-7k`
+
+Estimate in the ecosystem valuation page: the web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education) are valued at 140.7 thousand USD from measured content plus platform analogies.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 140700 USD
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** An estimate puts the four websites at about $141k (content measurement and analogies).
+- **Говорить (RU):** Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии).
+
 <a id="asrp-ecosystem-map.one-account-claim"></a>
 
 ### `asrp-ecosystem-map.one-account-claim`
@@ -412,6 +506,42 @@ The ecosystem map names six core clusters: Education (Arcanum12th platform, Tele
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP describes itself as six clusters.
 - **Говорить (RU):** ASRP описывает себя как шесть кластеров.
+
+<a id="asrp-ecosystem-map.stated-chocolate-60-bars"></a>
+
+### `asrp-ecosystem-map.stated-chocolate-60-bars`
+
+The ecosystem README states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 60 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The owner reports 60 chocolate bars sold at EUR 50 each (not independently verified).
+- **Говорить (RU):** По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено).
+
+<a id="asrp-ecosystem-map.stated-product-revenue-38240"></a>
+
+### `asrp-ecosystem-map.stated-product-revenue-38240`
+
+The ecosystem README gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+
+- **Status:** stated · **as of** 2026-12-01 · checked 2026-12-21 · external: caveat
+- **Value:** 38240 USD
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified.
+- **Говорить (RU):** По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+
+<a id="asrp-ecosystem-map.studies-seven-stated"></a>
+
+### `asrp-ecosystem-map.studies-seven-stated`
+
+The ecosystem README counts 7 research studies - 4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration stage; the list (UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal, Plants, Fish Caviar) only partly overlaps the Research Hub registry (research-hub.registry-14-studies) - the Plants and Fish Caviar studies are not in the registry, and the registry's public QTDSA study is not in this list.
+
+- **Status:** stated · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Value:** 7 count
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** The ecosystem page names 7 research studies, 4 of them in public repositories (the project's own list, 2026-Q2).
+- **Говорить (RU):** На странице экосистемы названо 7 исследований, 4 из них в публичных репозиториях (собственный список проекта, 2026-Q2).
 
 <a id="asrp-ecosystem-map.uk-reinstatement-claim"></a>
 

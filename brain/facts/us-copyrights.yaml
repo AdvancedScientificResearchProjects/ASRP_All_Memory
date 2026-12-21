@@ -32,3 +32,19 @@ facts:
   supersedes: null
   origin: fill:G5
   note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
+- id: us-copyrights.hub-three-related
+  claim: The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families (TXu002114560
+    Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls) and says each registers a work,
+    not a patent or patent application; memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course),
+    which the hub does not link to a family.
+  status: proven
+  source: sources/legal/patents-hub/docs/copyrights/README.md:11
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  value: 3
+  unit: count
+  say_en: 3 related US copyright registrations - records of works, not patents.
+  say_ru: 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
+  origin: agent:2026-12-21
+  supersedes: null
