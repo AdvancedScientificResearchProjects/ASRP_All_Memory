@@ -140,10 +140,10 @@ facts:
   - ext/ASRP_Courses_Catalog/metadata.yaml:12
   - ext/ASRP_Courses_Catalog/metadata.yaml:14
   - ext/ASRP_Courses_Catalog/metadata.yaml:37
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:22
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:30
   - ext/ASRP_Courses_Catalog/metadata.yaml:13
   - ext/ASRP_Courses_Catalog/metadata.yaml:38
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:13
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:21
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -153,17 +153,19 @@ facts:
     ведёт на сайт школы.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:22 -> 30; ext/ASRP_Courses_Catalog/CHANGELOG.md:13
+    -> 21'
 - id: arcanum12th-education.courses-catalog-from-courses-hub
   claim: Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public
     course catalog; the course repositories, internal documents and tooling moved to a closed module private/ that a public
     clone does not fetch. The repository became public on 2026-12-21 (release 1.1.0).
   status: proven
-  source: ext/ASRP_Courses_Catalog/CHANGELOG.md:36
+  source: ext/ASRP_Courses_Catalog/CHANGELOG.md:44
   also:
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:33
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:37
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:19
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:22
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:41
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:45
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:27
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:30
   - ext/ASRP_Courses_Catalog/.gitmodules:3
   - ext/ASRP_Courses_Catalog/AGENTS.md:11
   as_of: '2026-12-21'
@@ -173,6 +175,9 @@ facts:
   say_ru: Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:36 -> 44; ext/ASRP_Courses_Catalog/CHANGELOG.md:33
+    -> 41; ext/ASRP_Courses_Catalog/CHANGELOG.md:37 -> 45; ext/ASRP_Courses_Catalog/CHANGELOG.md:19 -> 27; ext/ASRP_Courses_Catalog/CHANGELOG.md:22
+    -> 30'
 - id: arcanum12th-education.courses-catalog-licence
   claim: ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and its code in tools/ and tests/ under
     MIT, with Advanced Scientific Research Projects LLC (Florida, USA) as the copyright holder; the courses themselves are
@@ -201,7 +206,7 @@ facts:
   also:
   - ext/ASRP_Courses_Catalog/metadata.yaml:21
   - ext/ASRP_Courses_Catalog/metadata.yaml:22
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -212,6 +217,7 @@ facts:
   say_ru: На 21.12.2026 школа продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
 - id: arcanum12th-education.courses-catalog-groups
   claim: 'The catalog groups the 15 courses into six groups: engineering stack 6 (microelectronics, embedded systems, RTOS,
     communication protocols, robotics, security/SSH/debugging; suggested order: microelectronics, embedded systems, RTOS,
@@ -219,14 +225,14 @@ facts:
     body and health practice 2 (breathing practices, bodybuilding), consciousness and practice 4 (lucid dreams, tarot, extrasensory,
     artifacts), UAP studies 1 (UAP reverse engineering).'
   status: proven
-  source: ext/ASRP_Courses_Catalog/metadata.yaml:91
+  source: ext/ASRP_Courses_Catalog/metadata.yaml:96
   also:
-  - ext/ASRP_Courses_Catalog/metadata.yaml:95
-  - ext/ASRP_Courses_Catalog/metadata.yaml:104
+  - ext/ASRP_Courses_Catalog/metadata.yaml:100
   - ext/ASRP_Courses_Catalog/metadata.yaml:109
   - ext/ASRP_Courses_Catalog/metadata.yaml:114
-  - ext/ASRP_Courses_Catalog/metadata.yaml:120
-  - ext/ASRP_Courses_Catalog/metadata.yaml:128
+  - ext/ASRP_Courses_Catalog/metadata.yaml:119
+  - ext/ASRP_Courses_Catalog/metadata.yaml:125
+  - ext/ASRP_Courses_Catalog/metadata.yaml:133
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -238,6 +244,9 @@ facts:
     UAP.'
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/metadata.yaml:91 -> 96; ext/ASRP_Courses_Catalog/metadata.yaml:95
+    -> 100; ext/ASRP_Courses_Catalog/metadata.yaml:104 -> 109; ext/ASRP_Courses_Catalog/metadata.yaml:109 -> 114; ext/ASRP_Courses_Catalog/metadata.yaml:114
+    -> 119; ext/ASRP_Courses_Catalog/metadata.yaml:120 -> 125; ext/ASRP_Courses_Catalog/metadata.yaml:128 -> 133'
 - id: arcanum12th-education.courses-catalog-frames
   claim: 'Every catalog card carries a frame under its title: esoteric = practice, tradition and the school''s author''s approach,
     not a scientifically confirmed method, no ability, prediction or health effect presented as confirmed; health = educational
@@ -247,8 +256,8 @@ facts:
   source: ext/ASRP_Courses_Catalog/metadata.yaml:77
   also:
   - ext/ASRP_Courses_Catalog/metadata.yaml:82
-  - ext/ASRP_Courses_Catalog/metadata.yaml:87
-  - ext/ASRP_Courses_Catalog/AGENTS.md:33
+  - ext/ASRP_Courses_Catalog/metadata.yaml:92
+  - ext/ASRP_Courses_Catalog/AGENTS.md:36
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -258,6 +267,8 @@ facts:
     не медицинская рекомендация.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/metadata.yaml:87 -> 92; ext/ASRP_Courses_Catalog/AGENTS.md:33
+    -> 36'
 - id: arcanum12th-education.courses-catalog-editorial-rules
   claim: 'The catalog''s rules: no prices, currency, student counts, reviews, ratings or internal platform ids; course titles
     are quoted as the school publishes them and what a title promises is not confirmed; ASRP research is linked as explains
@@ -265,15 +276,15 @@ facts:
     lecture text are never quoted or linked; generated pages are tested to contain neither the spelling "Arcanum 12th" nor
     the honorific "Lord".'
   status: proven
-  source: ext/ASRP_Courses_Catalog/AGENTS.md:35
+  source: ext/ASRP_Courses_Catalog/AGENTS.md:40
   also:
-  - ext/ASRP_Courses_Catalog/AGENTS.md:36
-  - ext/ASRP_Courses_Catalog/AGENTS.md:38
-  - ext/ASRP_Courses_Catalog/AGENTS.md:39
+  - ext/ASRP_Courses_Catalog/AGENTS.md:41
+  - ext/ASRP_Courses_Catalog/AGENTS.md:43
+  - ext/ASRP_Courses_Catalog/AGENTS.md:44
   - ext/ASRP_Courses_Catalog/AGENTS.md:41
   - ext/ASRP_Courses_Catalog/README.md:114
   - ext/ASRP_Courses_Catalog/tests/test_typography.py:106
-  - ext/ASRP_Courses_Catalog/tests/test_catalog.py:134
+  - ext/ASRP_Courses_Catalog/tests/test_catalog.py:135
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -283,6 +294,9 @@ facts:
     курса.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/AGENTS.md:35 -> 40; ext/ASRP_Courses_Catalog/AGENTS.md:36
+    -> 41; ext/ASRP_Courses_Catalog/AGENTS.md:38 -> 43; ext/ASRP_Courses_Catalog/AGENTS.md:39 -> 44; ext/ASRP_Courses_Catalog/tests/test_catalog.py:134
+    -> 135'
 - id: arcanum12th-education.courses-catalog-open-gaps
   claim: 'ASRP_Courses_Catalog records four open gaps against the ASRP repository standard: no CI workflow runs its checks
     (run by hand), no docs/agents/READING.md, no docs/agents/MAINTAINING.md, and its knowledge locators cannot be checked

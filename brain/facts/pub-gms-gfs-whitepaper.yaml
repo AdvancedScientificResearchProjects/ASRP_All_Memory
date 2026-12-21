@@ -8,7 +8,7 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: caveat
@@ -17,9 +17,9 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
+  note: 'DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   claim: 'Internal READMEs claimed DOI 10.17605/OSF.IO/P9KHU as the GMS/GFS article DOI (false wording): it is an OSF-project
     DOI, not a Crossref article.'
@@ -53,7 +53,7 @@ facts:
   status: stated
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -61,8 +61,8 @@ facts:
   say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
   supersedes: null
   origin: closed ASRP materials
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
 - id: pub-gms-gfs-whitepaper.marketing-date-oct-2024
   claim: The marketing hub's credentials timeline dates the GMS/GFS whitepaper "Oct 2024"; the Research Hub registry, which
     owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13.
@@ -70,7 +70,7 @@ facts:
   status: stated
   source: sources/ecosystem-map/README.md:475
   also:
-  - sources/research-hub/metadata.yaml:509
+  - sources/research-hub/metadata.yaml:521
   - https://doi.org/10.33140/JIBF.03.01.03
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -81,3 +81,4 @@ facts:
     маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
   supersedes: null
   origin: agent:2026-12-21
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:509 -> 521'

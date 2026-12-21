@@ -277,7 +277,7 @@ facts:
   status: open
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
@@ -290,14 +290,14 @@ facts:
   area: medical
   refs:
   - pub-inspira-x-validation.c18-design
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.inspira-x-rr-25-percent-2026
   claim: 'Public claim (ASRP.science Inspira-X article, results text): respiratory rate fell "by more than 25%".'
   status: refuted
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
@@ -311,8 +311,8 @@ facts:
   refs:
   - pub-inspira-x-validation.text-table-mismatches
   - pub-inspira-x-validation.c18-percent
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
   claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
     hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
@@ -546,7 +546,7 @@ facts:
   status: stated
   source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/metadata.yaml:603
+  - sources/research-hub/metadata.yaml:615
   as_of: '2026-07-19'
   checked: '2026-11-21'
   external: caveat
@@ -561,8 +561,8 @@ facts:
   refs:
   - pub-chrono-regulatory.caveat-p-0.027-multiplicity
   - pub-chrono-regulatory.percipient-at-chance
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: public-claims.journal-peer-reviewed
   claim: 'Public claim (asrp.tech projects page, crawl 2026-07-09): "ASRP.science — Peer-reviewed scientific journal and research
     platform".'
@@ -931,7 +931,7 @@ facts:
   status: proven
   source: https://doi.org/10.15761/JBN.1000134
   also:
-  - sources/research-hub/metadata.yaml:577
+  - sources/research-hub/metadata.yaml:589
   as_of: '2023-06-16'
   checked: '2026-11-21'
   external: caveat
@@ -945,8 +945,8 @@ facts:
   refs:
   - pub-lucid-dreaming-induction.doi
   - pub-lucid-dreaming-induction.venue-status-2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:577 -> 589'
 - id: public-claims.dream-matching-stack-2023
   claim: 'Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.'
   status: stated

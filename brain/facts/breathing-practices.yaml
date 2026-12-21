@@ -29,7 +29,7 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:32
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:35
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:26
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:149
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:4
   as_of: '2026-12-21'
@@ -41,3 +41,4 @@ facts:
     материал, не медицинская рекомендация.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

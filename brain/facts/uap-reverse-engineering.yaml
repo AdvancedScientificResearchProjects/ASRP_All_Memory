@@ -615,7 +615,7 @@ facts:
   also:
   - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:9
   - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:14
-  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:33
+  - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:31
   - ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:8
   - ext/ASRP_Courses_Catalog/metadata.yaml:22
   as_of: '2026-12-21'
@@ -625,6 +625,7 @@ facts:
   say_ru: Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:33 -> 31'
 - id: uap-reverse-engineering.reanalysis-score
   claim: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
     range and cannot establish origin.

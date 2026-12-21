@@ -31,6 +31,7 @@ facts:
   supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-11-19
   origin: agent:2026-12-21
   also:
-  - sources/research-hub/metadata.yaml:96
+  - sources/research-hub/metadata.yaml:108
   note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to the
-    family page (old: README listed ''pre-registration on OSF declared for 2026-04-22'').'
+    family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:96 -> 108'

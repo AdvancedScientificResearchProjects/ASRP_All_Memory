@@ -6,7 +6,7 @@ facts:
   status: stated
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -14,7 +14,8 @@ facts:
   say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
   note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
     inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
-    registry); the study repository that held the copy is private (ADR-0009 D4, A14).'
+    registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478
+    -> 490'
   supersedes: null
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
@@ -23,7 +24,7 @@ facts:
   status: stated
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -32,7 +33,8 @@ facts:
   note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
     inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
-    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
   supersedes: inspira-x.k-3@2026-12-07
   origin: corner:inspira-x:p-3
 - id: inspira-x.kz-2025-0914-1-filing-open
@@ -45,7 +47,7 @@ facts:
   - sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:27
   - sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:33
   - sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:35
-  - sources/research-hub/metadata.yaml:655
+  - sources/research-hub/metadata.yaml:667
   as_of: '2025-12-17'
   checked: '2026-12-21'
   external: caveat
@@ -55,3 +57,4 @@ facts:
     2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.
   supersedes: inspira-x.kz-2025-0914-1-filing-open@2026-12-19
   origin: agent:2026-12-21
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'

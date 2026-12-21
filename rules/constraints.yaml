@@ -1,7 +1,7 @@
 # Closed snapshots, not permanent limits. Reconcile new pins explicitly.
 # ASRP_Courses_Catalog data/courses/<slug>.yaml: program.items, program_note_en,
 # format.lessons.value, group. Count omitted items separately from visible items.
-catalog_pin: b7cfa3f5f03e03a25151ca4517703d8473f6e718
+catalog_pin: d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84
 catalog_date: '2026-12-21'
 groups:
   engineering-stack: engineering stack

@@ -20,7 +20,7 @@ facts:
   status: stated
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:506
+  - sources/research-hub/metadata.yaml:518
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
@@ -37,6 +37,7 @@ facts:
     gms:f-p1-whitepaper-fig5-buyer-flow-sequence, gms:f-p1-whitepaper-fig5-exchange-initiates-transfer, gms:f-p1-whitepaper-fig5-exchange-own-database,
     gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry); the
     study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
-    state the verdict instead of the "Critical premise" template.'
+    state the verdict instead of the "Critical premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506
+    -> 518'
   supersedes: gms.k-3-whitepaper-mechanism@2026-12-07
   origin: corner:gms:p-3-whitepaper-mechanism

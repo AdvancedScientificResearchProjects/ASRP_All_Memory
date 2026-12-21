@@ -190,7 +190,7 @@ The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI
 
 - **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 10 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L472
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L484
 - **Say (EN):** The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint.
 - **Говорить (RU):** В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт.
 
@@ -202,7 +202,7 @@ The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entr
 
 - **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 14 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L180
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L192
 - **Say (EN):** The ASRP Research Hub lists 14 studies.
 - **Говорить (RU):** В научном хабе ASRP перечислено 14 исследований.
 
@@ -214,7 +214,7 @@ Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (
 
 - **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 5 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L180
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L192
 - **Say (EN):** 5 of the 14 studies have public repositories (as of 2026-12-19).
 - **Говорить (RU):** У 5 из 14 исследований публичные репозитории (на 2026-12-19).
 
@@ -226,6 +226,6 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 
 - **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 8 families
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L84
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/metadata.yaml#L96
 - **Say (EN):** The studies fall into 8 study families.
 - **Говорить (RU):** Исследования сгруппированы в 8 семейств.

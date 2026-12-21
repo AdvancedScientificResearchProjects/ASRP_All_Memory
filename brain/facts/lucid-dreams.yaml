@@ -12,7 +12,7 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:59
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:62
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:39
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -22,3 +22,4 @@ facts:
     подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
   origin: agent:2026-12-21
   supersedes: null
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

@@ -117,7 +117,7 @@ facts:
   status: stated
   source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/metadata.yaml:603
+  - sources/research-hub/metadata.yaml:615
   as_of: '2026-04-30'
   checked: '2026-11-20'
   external: caveat
@@ -126,15 +126,15 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.003-patent-holder-wording
   claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
     ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
   status: stated
   source: https://doi.org/10.66082/asrp-2026-003
   also:
-  - sources/research-hub/metadata.yaml:603
+  - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
@@ -143,15 +143,15 @@ facts:
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.header-date-2025-09-13
   claim: The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13),
     although the journal record is dated 2026-04-11.
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: caveat
@@ -159,16 +159,16 @@ facts:
   say_ru: В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
   supersedes: null
   origin: fill:pagefix
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: asrp-science.three-doi-articles
   claim: The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation)
     and -003 (chrono-regulatory hyperbolic field).
   status: proven
-  source: sources/research-hub/metadata.yaml:478
+  source: sources/research-hub/metadata.yaml:490
   also:
-  - sources/research-hub/metadata.yaml:588
-  - sources/research-hub/metadata.yaml:603
+  - sources/research-hub/metadata.yaml:600
+  - sources/research-hub/metadata.yaml:615
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -176,8 +176,9 @@ facts:
   say_ru: В журнале три статьи с DOI под собственным префиксом ASRP.
   supersedes: null
   origin: fill:pagefix
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490; sources/research-hub/metadata.yaml:588
+    -> 600; sources/research-hub/metadata.yaml:603 -> 615'
 - id: asrp-science.crossref-records-typed-dataset
   claim: 'Web check 2026-11-20: Crossref prefix 10.66082 belongs to member ''Advanced Scientific Research Projects LLC'' (member
     id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title ''ASRP Science'',
