@@ -20511,7 +20511,7 @@
    "kind": "lineage",
    "to": "gfs",
    "weight": 0.35,
-   "why": "A 2024-10-06 media interview describes a pattern from employee dream data (decisions foreshadowed in dreams) six weeks before the first GFS patent filing on 2024-11-27, so the media layer may be the earliest public statement of core 3."
+   "why": "A 2024-10-06 media interview describes a pattern from employee dream data (decisions foreshadowed in dreams) about a year before the GFS patent application (filed 2025-11-08 per the Patents Hub), so the media layer may be the earliest public statement of core 3."
   },
   {
    "confidence": "medium",
@@ -20567,7 +20567,7 @@
    "kind": "lineage",
    "to": "gfs",
    "weight": 0.5,
-   "why": "Idea of predicting decisions from employees' dreams voiced in media 2024-10-06, 52 days before the first GFS filing; the code does not reuse the dream-study algorithm."
+   "why": "Idea of predicting decisions from employees' dreams voiced in media 2024-10-06, about a year before the GFS filing (2025-11-08 per the Patents Hub); the code does not reuse the dream-study algorithm."
   },
   {
    "confidence": "low",
@@ -20591,7 +20591,7 @@
    "kind": "lineage",
    "to": "gfs",
    "weight": 0.4,
-   "why": "A media article dated 2024-10-06 states the 'dreams show the decision before it is made' pattern 51 days before the first Kazpatent GFS filing (2024-11-27); the idea may have been tested in media first."
+   "why": "A media article dated 2024-10-06 states the 'dreams show the decision before it is made' pattern about a year before the Kazpatent GFS filing (2025-11-08 per the Patents Hub); the idea may have been tested in media first."
   },
   {
    "confidence": "medium",
