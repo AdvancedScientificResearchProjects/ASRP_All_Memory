@@ -262,6 +262,6 @@ The study guide lists seven inconsistencies inside its own repository (minimum c
 Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount at head 791127a; the writer counted 25) (README in two languages, guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four diagrams, tools, tests, the archived README) and still no hardware, firmware, software or data; the live head is 791127a (2026-11-20), whose change only rewords 'holds only README.md today' to refer to the pre-showcase tag.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/EVIDENCE.md#L18
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf/guide/EVIDENCE.md#L18
 - **Say (EN):** The public QTDSA repository contains documentation only.
 - **Говорить (RU):** Публичный репозиторий QTDSA содержит только документацию.

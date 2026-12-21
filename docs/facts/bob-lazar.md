@@ -53,6 +53,6 @@ The series reports Lazar's claims: work at site S-4 near Area 51, nine disc craf
 Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel ("115 is strictly an extraterrestrial material"); the claim rests on his testimony alone. Every measured isotope of element 115 decays in under about one second and no stable isotope has been observed.
 
 - **Status:** refuted · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144
 - **Say (EN):** The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
 - **Говорить (RU):** Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.

@@ -11,8 +11,8 @@
 - [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~1.8 MB, raw file)
-- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.4 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~1.9 MB, raw file)
+- [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~1.6 MB, raw file)
 
 ## Topic pages
 - [Directions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/README.md): research directions, direction tags, flows

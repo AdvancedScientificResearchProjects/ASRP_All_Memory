@@ -141,7 +141,7 @@ The study is the design of a planned, still unexecuted 13-group randomized trial
 On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (895b26d): pull request 32 changed wording on the README and two guide pages (protocol v8.3 'complete as the previous README states; its text is not in this repository') and build tools; no data or report changed.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/STUDY.md#L15
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/12be42c3b5a4eb26778757d0af58c2113c9732fc/guide/STUDY.md#L15
 - **Say (EN):** The agricultural study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий сельскохозяйственного исследования открыт на GitHub.
 

@@ -42,7 +42,7 @@ The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales 
 Banchenko says his team presented a report on body rhythms and early disease diagnosis at the international SPCN 2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases and even prevent them".
 
 - **Status:** stated · **as of** 2022-12-21 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L31
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
 - **Говорить (RU):** Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
 

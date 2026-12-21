@@ -394,7 +394,7 @@ The press archive of 29 mentions (2021-2024) has 24 confirmed live (18 with full
 The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications; link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.
 
 - **Status:** stated · **as of** 2026-12-14 · checked 2026-12-19 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/README.md#L10
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.
 - **Говорить (RU):** Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.
 - **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-11-20`

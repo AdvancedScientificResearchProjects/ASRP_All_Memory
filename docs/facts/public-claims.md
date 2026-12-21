@@ -526,7 +526,7 @@ Public claim (digital-report.ru essay by the founder, 2022-01-25): a joint lucid
 Public claim (Moskovskaya Pravda, 2022-12-21, ASRP founder): the team reported at SPCN 2022 that monitoring body rhythms "allows ... to predict the appearance of many diseases and even prevent them". Not supported by clinical evidence.
 
 - **Status:** open · **as of** 2022-12-21 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L31
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: neither the conference report nor any disease-prediction data is in memory.
 - **Говорить (RU):** Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: ни доклада, ни данных о прогнозе болезней в памяти нет.
 

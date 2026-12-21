@@ -36,6 +36,16 @@ def parse(src: str):
     return m.group("path"), (int(a) if a else None), (int(b) if b else (int(a) if a else None))
 
 
+def blank_set(spec) -> set:
+    """'1,3,5-7' -> {1,3,5,6,7} (line numbers of blank lines, as stored in the cache)."""
+    out = set()
+    for part in str(spec or "").split(","):
+        if part:
+            lo, _, hi = part.partition("-")
+            out.update(range(int(lo), int(hi or lo) + 1))
+    return out
+
+
 def gitlinks(root: Path, paths) -> dict:
     """{submodule path: sha} from the tree of HEAD (no checkout, no network)."""
     if not paths:
@@ -86,12 +96,14 @@ class Links:
     def resolve(self, path: str):
         """(repo, sha, path inside repo) for a public path, else None."""
         public = {r.lower(): r for r in self.closed_repos()}
+        if ".." in path.split("/"):
+            return None
         if path.startswith("sources/"):
             if not self.closed.path_is_public(path):
                 return None
             for p, v in sorted(self.modules.items(), key=lambda kv: -len(kv[0])):
                 if path.startswith(p + "/"):
-                    return v["repo"], v["sha"], path[len(p) + 1:]
+                    return (v["repo"], v["sha"], path[len(p) + 1:]) if v["repo"].lower() in public else None
             for p in sorted(self.mods, key=len, reverse=True):
                 if path.startswith(p + "/") and p in self.sha:
                     repo = self.mods[p]
@@ -117,10 +129,15 @@ class Links:
             self.stale.add(str(src))
             return None, "not in line cache"
         n = files[rel]
+        blank = set()
+        if isinstance(n, dict):
+            n, blank = n["n"], blank_set(n.get("blank"))
         if n is None:
             return None, "file missing at commit"
         if a is not None and not (1 <= a <= b <= n):
             return None, f"line beyond EOF ({b} > {n})" if b > n else "bad line range"
+        if a is not None and all(i in blank for i in range(a, b + 1)):
+            return None, "cited line(s) blank"
         url = f"https://github.com/{ORG}/{repo}/blob/{sha}/{rel}"
         if a is not None:
             url += f"#L{a}" + (f"-L{b}" if b != a else "")

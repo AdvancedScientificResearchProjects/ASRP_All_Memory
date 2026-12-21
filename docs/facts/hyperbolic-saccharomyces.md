@@ -240,7 +240,7 @@ Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against
 The yeast study's literature base (references/sources.json, 2026-11-20) has 40 sources, 38 verified against Crossref, PubMed or DataCite; only 7 are named by the study itself, whose texts cite four outside papers in one paragraph of the density report and have no reference list. Verdicts in the reading notes: the plasma precedent misreported; Schmidt-Glenewinkel and Barkai 2014, August 2019 and Cellpose3 overstated; the method sources behind the campaign's corrections match.
 
 - **Status:** proven · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/references/sources.json#L17
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L17
 - **Say (EN):** The yeast pilot cited almost no literature; a literature base was built afterwards.
 - **Говорить (RU):** Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже.
 
@@ -251,7 +251,7 @@ The yeast study's literature base (references/sources.json, 2026-11-20) has 40 s
 On 2026-11-20 the live GitHub repository is public and its main branch is 2 commits ahead of the memory snapshot (8230757): pull request 3 changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/tools/waivers.json#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/tools/waivers.json#L1
 - **Say (EN):** The yeast study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий исследования дрожжей открыт на GitHub.
 

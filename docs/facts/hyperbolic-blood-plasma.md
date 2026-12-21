@@ -251,7 +251,7 @@ An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into 
 On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data file or report changed.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/EVIDENCE.md#L48
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/6f4f4b695fd7a26796eb9503bc2f215ab5f899f2/guide/EVIDENCE.md#L48
 - **Say (EN):** The plasma study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий исследования плазмы открыт на GitHub.
 
@@ -273,7 +273,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min windows in logs); tubes and centrifuge (EDTA, 3000 rpm, 10 min in issue 3 vs no anticoagulant in issues 1-2 and 2000 rpm, 5 min in logs); anticoagulant type NOT VERIFIED.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/experiment_protocol_en.md
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Протоколы расходятся: время экспозиции (≈1 ч 12 мин / 35–40 / 30 мин / окна 68–94 мин в логах); пробирки и центрифуга (EDTA, 3000 об/мин, 10 мин в issue 3 против без антикоагулянта в issue 1 и 2000 об/мин, 5 мин в логах); **тип антикоагулянта NOT VERIFIED**
 

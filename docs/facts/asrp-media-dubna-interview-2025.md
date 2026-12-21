@@ -53,7 +53,7 @@ The interviewee's statements: elements 114 to 118 were discovered at JINR in exp
 The study repeats the interviewee's figure "approximately 70 atoms in 40 days" for the first Superheavy Element Factory run. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; the 40 days could not be checked from the abstract.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/dubna-element-115-analysis/analysis/superheavy-factory-2020.md#L37
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/superheavy-factory-2020.md#L37
 - **Say (EN):** Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains.
 - **Говорить (RU):** Приводить цифру из интервью как слова собеседника либо опубликованные 55 + 6 цепочек распада.
 

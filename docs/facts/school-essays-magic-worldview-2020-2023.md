@@ -20,7 +20,7 @@ Four 2020 texts set out the "caste" doctrine: three castes of people (workers, m
 "What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that breathing practices from the dreaming course made "the immune system react much faster". These are personal health claims of the author.
 
 - **Status:** proven · **as of** 2020-10-09 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L132
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The 2020 Covid essay contains personal health claims about a crystal artifact and breathing; none may be used in the crystals campaign.
 - **Говорить (RU):** Эссе о ковиде 2020 года содержит личные утверждения о здоровье, связанные с кристаллом-артефактом и дыханием; в кампании кристаллов их использовать нельзя.
 
@@ -42,7 +42,7 @@ Four 2020 texts set out the "caste" doctrine: three castes of people (workers, m
 "How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek's "Spiricom", ending with Tesla and Crookes; it is the first of a series on "magical technologies", continued in 2021 by "Magical technologies - part one", which argues that TV towers were used to influence behaviour and cites I.V. Smirnov's "psychoecology".
 
 - **Status:** stated · **as of** 2020-11-03 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L20
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Two 2020-2021 essays survey fringe "technologies" (electronic voices, behaviour-control towers); they are archive only.
 - **Говорить (RU):** Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни управления поведением); это только архив.
 
@@ -119,7 +119,7 @@ Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a pai
 "Totem or magical animal of power" (2021-03-13, Artifacts course id) says everything "has an informational nature", animals of one species share a super-consciousness called a totem, and "magical civilizations" made idols or animal figurines "of a specific material" as an "access terminal" to it. It includes personal stories (a teacher with shamanic roots, an owl the author raised, an earthquake in childhood).
 
 - **Status:** stated · **as of** 2021-03-13 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/totem-or-magical-animal-of-power/content.en.md#L110
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state.
 - **Говорить (RU):** В уроке 2021 года предмет из подобранного материала назван «терминалом доступа» - образ школы для связи изготовленного предмета с состоянием.
 

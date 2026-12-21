@@ -31,7 +31,7 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/c8c4bd8cf74e9486ab8836e25ae2967f0b3dcb1d/data/courses/uap-reverse-engineering.yaml#L6
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/b7cfa3f5f03e03a25151ca4517703d8473f6e718/data/courses/uap-reverse-engineering.yaml#L6
 - **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).
 - **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
 
@@ -141,7 +141,7 @@ The machine-vision result does not separate the object from ordinary echinoid fo
 The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, 'fix/accept-2026-11'); against the memory snapshot dbb3d69 it changes wording only: 'the course is not live' became 'the repository does not claim the course is live (in development, pending course-page confirmation)'. No record, experiment or measurement was added.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L48
 - **Say (EN):** The 20 Nov 2026 update of the UAP study repository is a wording correction only.
 - **Говорить (RU):** Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
 
@@ -185,7 +185,7 @@ Russian text of the old README: 'all ten tracks available, Track 10 reserved' vs
 Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan), 3 percipient reports from one group session, 3 AI reports, 14 images (13 controls and the fragment picture), 11 processed JSON outputs of the 10-stage pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware folder is empty; there is no laboratory measurement of the object.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/data/raw/percipient-sketches/INVENTORY.md#L20
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
 - **Говорить (RU):** Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного лабораторного измерения.
 
@@ -196,7 +196,7 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers"; investment link "pending") and states a commercialisation loop: research, repository, a UAP reverse-engineering course on the Arcanum-12 platform (in development, pending course-page confirmation), an engineering-education licence, then patron and investment income. The page itself calls the loop a stated model, not a result.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L218
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218
 - **Say (EN):** The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
 - **Говорить (RU):** Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
 
@@ -350,6 +350,6 @@ UAP study timeline: ECP-2026-04-04 session and ECP v2.0 protocol 2026-04-06; tax
 The front page lists 11 tracks and 1517 tracked files: 1 artefact investigation (the only experiment); archives of outside material on Bob Lazar (interviews 1989-2026), Vadim Chernobrov (Kosmopoisk 1988-2017), Dubna / element 115 (ASRP.media JINR interview), Mikhail Gershtein (about 62 interviews) and the PURSUE declassified records; analysis layers for OSINT method, people (an 11-scientists cluster), corporate genealogy (EG&G to Amentum) and cross-archive synthesis; and a catalogue of UAP scientific publications.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L100
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L100
 - **Say (EN):** The UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material.
 - **Говорить (RU):** Исследование UAP — хаб из 11 треков; один — собственный небольшой эксперимент ASRP, десять собирают и разбирают публичные материалы.

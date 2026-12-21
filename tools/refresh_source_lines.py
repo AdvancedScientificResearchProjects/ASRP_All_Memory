@@ -34,11 +34,30 @@ ROOT = SL.ROOT
 def gh(path, raw=False):
     cmd = ["gh", "api", path] + (["-H", "Accept: application/vnd.github.raw"] if raw else [])
     r = subprocess.run(cmd, capture_output=True)
-    return r.stdout if r.returncode == 0 else None
+    if r.returncode == 0:
+        return r.stdout
+    if b"404" in r.stderr or b"Not Found" in r.stderr:
+        return None
+    raise RuntimeError(f"gh api {path}: {r.stderr.decode()[:200]}")   # transient: never cached as 'missing'
 
 
-def count_lines(b: bytes) -> int:
-    return b.count(b"\n") + (1 if b and not b.endswith(b"\n") else 0)
+def count_lines(b: bytes):
+    """Line count, or {n, blank} when some lines are blank (blank = '1,3,5-7'), so a link never lands on an empty line."""
+    ls = b.decode("utf-8", "replace").split("\n")
+    if ls and ls[-1] == "":
+        ls.pop()
+    blank, i = [], 1
+    for i, t in enumerate(ls, 1):
+        if not t.strip():
+            blank.append(i)
+    rng, k = [], 0
+    while k < len(blank):
+        j = k
+        while j + 1 < len(blank) and blank[j + 1] == blank[j] + 1:
+            j += 1
+        rng.append(str(blank[k]) if j == k else f"{blank[k]}-{blank[j]}")
+        k = j + 1
+    return {"n": len(ls), "blank": ",".join(rng)} if rng else len(ls)
 
 
 def sources(root):
@@ -53,7 +72,7 @@ def dump(path, head, data):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--full", action="store_true")
-    ap.add_argument("--repin", action="append", default=[])
+    ap.add_argument("--repin", action="append", default=[], help="repo name or `all`; prints the facts affected")
     ap.add_argument("--report")
     a = ap.parse_args()
     srcs = sources(ROOT)
@@ -64,14 +83,33 @@ def main():
     pins = (pinsd or {}).get("pins") or {}
     L = SL.Links(ROOT)
     pub = {r.lower(): r for r in L.closed_repos()}
-    # 1. ext pins: current default-branch head of every referenced public ext repo (kept once chosen)
-    for repo in sorted({m.group(1) for s in srcs if (m := re.match(r"ext/([A-Za-z0-9._-]+)/", s)) and m.group(1).lower() in pub}):
-        if repo not in pins or repo in a.repin:
-            out = gh(f"repos/{ORG}/{pub[repo.lower()]}/commits?per_page=1")
-            if out:
-                pins[repo] = json.loads(out)[0]["sha"]
-    dump(ROOT / SL.PINS, "# Fixed commit for public `ext/<repo>/...` citations (tools/source_links.py). Chosen: head of the default branch\n"
-         "# when the repo was first cited; move one with `python3 tools/refresh_source_lines.py --repin <repo>`.\n", {"pins": pins})
+    # 1. ext pins: the commit the facts were checked at. Not recorded per fact, so the rule is the newest commit dated
+    #    <= the end of the latest `checked` day of the facts citing the repo; a manual pin (basis: manual ...) wins.
+    facts = json.loads((ROOT / "docs/data/memory.json").read_text(encoding="utf-8"))["facts"]
+    basis = (pinsd or {}).get("basis") or {}
+    cited = {}
+    for f in facts:
+        m = re.match(r"ext/([A-Za-z0-9._-]+)/", str(f.get("source", "")))
+        if m and m.group(1).lower() in pub:
+            cited.setdefault(m.group(1), []).append(f)
+    repin = set(cited) if "all" in a.repin else set(a.repin)
+    for repo, fs in sorted(cited.items()):
+        if repo in pins and repo not in repin:
+            continue
+        if str(basis.get(repo, "")).startswith("manual") and repo not in a.repin:
+            continue
+        last = max(str(f["checked"]) for f in fs)
+        out = gh(f"repos/{ORG}/{pub[repo.lower()]}/commits?per_page=1&until={last}T23:59:59Z")
+        j = json.loads(out) if out else []
+        if j:
+            if repo in pins and pins[repo] != j[0]["sha"]:
+                print(f"repin {repo}: {pins[repo][:7]} -> {j[0]['sha'][:7]}; affects {len(fs)} facts: " + ", ".join(sorted(f["id"] for f in fs)))
+            pins[repo] = j[0]["sha"]
+            basis[repo] = f"rule: newest commit <= end of {last} (latest `checked` of the {len(fs)} facts citing it)"
+    dump(ROOT / SL.PINS, "# Fixed commit for public `ext/<repo>/...` citations (tools/source_links.py): the commit the facts were checked at.\n"
+         "# Derived by tools/refresh_source_lines.py (newest commit dated <= the latest `checked` day of the citing facts) unless `basis`\n"
+         "# says manual. Move one with `python3 tools/refresh_source_lines.py --repin <repo|all>` (prints the facts it affects).\n",
+         {"pins": dict(sorted(pins.items())), "basis": dict(sorted(basis.items()))})
     # 2. nested public gitlinks inside a public submodule (studies of the research hub)
     for r in L.closed.roots:
         top = next((p for p in sorted(L.mods, key=len, reverse=True) if r.startswith(p + "/")), None)
@@ -91,16 +129,13 @@ def main():
             need[(r[0], r[1], r[2])] = 1
     keep = {f"{k[0]}@{k[1]}" for k in need}
     files = {k: v for k, v in files.items() if k in keep}
-    todo = [k for k in need if a.full or k[2] not in (files.get(f"{k[0]}@{k[1]}") or {})]
+    todo = [k for k in need if a.full or (files.get(f"{k[0]}@{k[1]}") or {}).get(k[2]) is None]   # new or null entries
 
     def fetch(k):
         repo, sha, rel = k
         if rel.endswith("/"):   # a folder, not a file
             return k, None
-        for _ in range(3):   # a missing file stays missing; retry only transient failures
-            b = gh(f"repos/{ORG}/{repo}/contents/{rel}?ref={sha}", raw=True)
-            if b is not None:
-                break
+        b = gh(f"repos/{ORG}/{repo}/contents/{rel}?ref={sha}", raw=True)   # None = 404; other errors raise, nothing is cached
         return k, (None if b is None else count_lines(b))
 
     with ThreadPoolExecutor(8) as ex:
