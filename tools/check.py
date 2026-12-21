@@ -156,6 +156,22 @@ def cites():
     return 1 if bad else 0
 
 
+def page_ref_links(f: Path, t: str, fent: dict) -> list:
+    """Page refs come as `[f:id]` or `[f:id](relative/path/docs/facts/<entity>.md#id)`; the link form must point at the fact's own entity page and anchor."""
+    out = []
+    rel = f.relative_to(ROOT)
+    for r, href in re.findall(r"\[f:([^\]\s]+)\]\(([^)\s]*)\)", t):
+        path, _, anchor = href.partition("#")
+        want = fent.get(r)
+        if want is None:
+            continue  # unknown id is reported by the existence check
+        if (f.parent / path).resolve() != (ROOT / "docs/facts" / f"{want}.md").resolve():
+            out.append(f"{rel}: [f:{r}] link path {path!r} is not docs/facts/{want}.md")
+        if anchor != r:
+            out.append(f"{rel}: [f:{r}] link anchor #{anchor} != #{r}")
+    return out
+
+
 def schema():
     err, warn = [], []
     ents = ld(ROOT / "brain/entities.yaml") or []
@@ -172,6 +188,7 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     fids = set()
+    fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         eid = d.get("entity", f.stem)
@@ -182,6 +199,7 @@ def schema():
             if fid in fids:
                 err.append(f"{f.name}: duplicate fact id {fid}")
             fids.add(fid)
+            fent[fid] = eid
             if x.get("status") not in STATUS:
                 err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
             if x.get("external") not in EXTERNAL:
@@ -238,6 +256,7 @@ def schema():
                 for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
                     if r not in fids and r != "private":
                         err.append(f"{rel}: fact ref [f:{r}] does not exist")
+                err += page_ref_links(f, t, fent)
                 continue
             pages += 1
             m = re.search(r"^id:\s*(\S+)", t, re.M)
@@ -246,6 +265,7 @@ def schema():
             for r in set(re.findall(r"\[f:([^\]\s]+)\]", t)):
                 if r not in fids and r != "private":  # [f:private] = stub for a non-public fact (ADR-0009 D4)
                     err.append(f"{rel}: fact ref [f:{r}] does not exist")
+            err += page_ref_links(f, t, fent)
             for r in set(re.findall(r"\[\[([a-z0-9][a-z0-9\-\.]*)\]\]", t)):
                 if r not in ids:
                     warn.append(f"{rel}: [[{r}]] is not a neuron")

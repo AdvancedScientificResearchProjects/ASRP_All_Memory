@@ -19,11 +19,11 @@ visibility: public
 # Valeria Ovseannicova
 
 Founder of ASRP and its CBE (Chief Biomedical Engineer); Denis Banchenko is Founder & CEO
-[f:valeria-ovseannicova.role-founder-cbe]. Public professional role only.
+[f:valeria-ovseannicova.role-founder-cbe](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe). Public professional role only.
 
 ## Role
 - Biomedical engineering at ASRP; listed as Founder of ASRP and CBE in the public research hub team table and in the
-  ecosystem team table [f:valeria-ovseannicova.role-founder-cbe] [f:asrp.team-cbe-cofounder].
+  ecosystem team table [f:valeria-ovseannicova.role-founder-cbe](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) [f:asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder).
 
 ## Co-author of (as printed on the papers)
 - [[pub-inspira-x-validation]] — first author.
@@ -32,7 +32,7 @@ Founder of ASRP and its CBE (Chief Biomedical Engineer); Denis Banchenko is Foun
 - [[pub-gms-gfs-whitepaper]].
 
 ## Honest status
-- Stated: the title, from the owner's ruling and the team tables [f:valeria-ovseannicova.role-founder-cbe].
+- Stated: the title, from the owner's ruling and the team tables [f:valeria-ovseannicova.role-founder-cbe](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe).
 - Authorship: as printed on each paper; who did which part is not documented here.
 
 ## How to say it outside
