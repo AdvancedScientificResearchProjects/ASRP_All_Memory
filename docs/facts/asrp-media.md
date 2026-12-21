@@ -83,23 +83,23 @@ Outside artists named as examples of dream-based art: British artist Dave Green 
 
 ### `asrp-media.asrpart-partner-logo-line`
 
-The interview shows a partner-logo strip of a neurointerface maker with the ASRP logo and says the project uses that company's portable neurointerfaces; the partnership is not documented here beyond the logo strip.
+Not for outside use (status: stated): Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
 
 - **Status:** stated · **as of** 2024-12-18 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35-L41
-- **Say (EN):** Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
-- **Говорить (RU):** Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа.
+- **Say (EN):** Not for outside use (status: stated): Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа.
 
 <a id="asrp-media.asrpart-risky-claims"></a>
 
 ### `asrp-media.asrpart-risky-claims`
 
-Unevidenced statements in the interview: the original "Mona Lisa" impresses differently from reproductions because it "manages to convey the state of the artist"; the author-viewer loop "resembles the effect of quantum entanglement"; the brain as "a quantum processor"; lucid-dream art is in "unprecedented demand"; the induction method is "the leading method in this field"; price would be set by "the impact strength of the work on the consciousness"; a planned own cryptocurrency "resistant to hacking by quantum computers" and an NFT platform; each of the three canvases carries an "initial estimated value" stated in the text.
+Not for outside use (status: stated): Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign.
 
 - **Status:** stated · **as of** 2024-12-18 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123
-- **Say (EN):** Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign.
-- **Говорить (RU):** Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные оценки стоимости холстов. В кампанию с наградами не брать.
+- **Say (EN):** Not for outside use (status: stated): Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные оценки стоимости холстов. В кампанию с наградами не брать.
 
 <a id="asrp-media.asrpart-three-paintings"></a>
 
@@ -160,12 +160,12 @@ Agent comparison of topics: research with no outside coverage found - the DAAT c
 
 ### `asrp-media.cross-promo-banners-claimed`
 
-The map says every article, interview, video and course carries a banner to an own product or an affiliate partner (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase with an affiliate commission, with no amount or receipt.
+Not for outside use (status: stated): Banner cross-promotion is a design; one affiliate sale is claimed without records.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_PRODUCTS.md#L77
-- **Say (EN):** Banner cross-promotion is a design; one affiliate sale is claimed without records.
-- **Говорить (RU):** Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
+- **Say (EN):** Not for outside use (status: stated): Banner cross-promotion is a design; one affiliate sale is claimed without records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
 
 <a id="asrp-media.dubna-2025-12-09"></a>
 
@@ -215,12 +215,12 @@ ASRP's interviewer asks whether pineal "brain sand" could be part of a hyperboli
 
 ### `asrp-media.giza-risky`
 
-Unproven statements in the interview: pyramids as "lenses" for a new field built by a civilisation that directed construction remotely; "There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic"; thrust "without having a gram of useful mass on the device"; a drop experiment from 12 metres offered as evidence.
+Not for outside use (status: stated): Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact.
 
 - **Status:** stated · **as of** 2025-03-12 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29-L161
-- **Say (EN):** Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact.
-- **Говорить (RU):** Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт.
+- **Say (EN):** Not for outside use (status: stated): Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт.
 
 <a id="asrp-media.giza-theory-unfinished"></a>
 
@@ -314,12 +314,12 @@ The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ ar
 
 ### `asrp-media.media-dates-pattern`
 
-24 of 29 media publication_date values share the time tail 25:06.805Z; only ot-temnoj, dubna and blockjam show real-looking times, so month-level chronology is approximate.
+Not for outside use (status: stated): Media dates are real publication dates (owner); the shared time of day is a migration artefact.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/metadata.yaml#L11
-- **Say (EN):** Media dates are real publication dates (owner); the shared time of day is a migration artefact.
-- **Говорить (RU):** Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
+- **Say (EN):** Not for outside use (status: stated): Media dates are real publication dates (owner); the shared time of day is a migration artefact.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
 
 <a id="asrp-media.no-independent-coverage-2026-11-21"></a>
 
@@ -336,12 +336,12 @@ Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media,
 
 ### `asrp-media.no-journal-links`
 
-At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot.
+Not for outside use (status: open): Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
 
 - **Status:** open · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7
-- **Say (EN):** Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
-- **Говорить (RU):** Из 31 англоязычного текста, проверенного 21 декабря 2026 года, одно интервью содержит ссылки на ASRP.science. DOI с префиксом 10.66082 не найдены.
+- **Say (EN):** Not for outside use (status: open): Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Из 31 англоязычного текста, проверенного 21 декабря 2026 года, одно интервью содержит ссылки на ASRP.science. DOI с префиксом 10.66082 не найдены.
 - **Replaces:** `asrp-media.no-journal-links@2026-11-20`
 
 <a id="asrp-media.ot-temnoj-2025-08-10"></a>
@@ -426,12 +426,12 @@ The asrp.media about page calls it "an independent platform for interdisciplinar
 
 ### `asrp-media.site-landing-medical-title`
 
-The asrp.media landing page title and hero (crawl 2026-07-09) read "Scientific Articles on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research"; the 29 migrated articles contain no medical research articles: they are interviews and explainers on dreams, UAP, physics and art.
+Not for outside use (status: documented): Page correction: the asrp.media title promises "medical" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication.
 
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Page correction: the asrp.media title promises "medical" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication.
-- **Говорить (RU):** Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп. Не называть ASRP.media медицинским изданием.
+- **Say (EN):** Not for outside use (status: documented): Page correction: the asrp.media title promises "medical" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп. Не называть ASRP.media медицинским изданием.
 
 <a id="asrp-media.site-live-2026-11-21"></a>
 
@@ -448,12 +448,12 @@ Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Lat
 
 ### `asrp-media.site-support-block`
 
-The asrp.media landing has a "Support the Media" block: support "to ensure regular interviews with leading scientists" in return for an internal currency that "can be spent on subscriptions and other projects".
+Not for outside use (status: documented): ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward.
 
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward.
-- **Говорить (RU):** ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга.
+- **Say (EN):** Not for outside use (status: documented): ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга.
 
 <a id="asrp-media.tone-2026-11-21"></a>
 
@@ -470,12 +470,12 @@ Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokin
 
 ### `asrp-media.uap-lineage-claims`
 
-The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engineering UAP technologies'; unchecked statements inside an interview.
+Not for outside use (status: stated): Interview claim; do not repeat as fact.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L264
-- **Say (EN):** Interview claim; do not repeat as fact.
-- **Говорить (RU):** Утверждение интервью; не повторять как факт.
+- **Say (EN):** Not for outside use (status: stated): Interview claim; do not repeat as fact.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение интервью; не повторять как факт.
 
 <a id="asrp-media.you-have-match-2024-10-06"></a>
 

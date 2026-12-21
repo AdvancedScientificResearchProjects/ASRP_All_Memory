@@ -39,148 +39,148 @@ ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in developmen
 
 ### `uap-reverse-engineering.frag-photo-provenance-open`
 
-The only picture of fragment UAP-FRAG-001 in the repository (data/raw/control-images/artifact-uap-frag-001.jpg, 720x1280) is a studio-style image with a four-pointed star mark in its lower right corner; who took it, with what, and whether it was processed or generated is not documented. The source file the pipeline expects (data/raw/UAP-FRAG-001.jpg) is absent from the repository. All AI scores in the study were computed on this picture, not on the object.
+Not for outside use (status: open): The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/README.md#L32
-- **Say (EN):** The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
-- **Говорить (RU):** Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение, а не сам объект.
+- **Say (EN):** Not for outside use (status: open): The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение, а не сам объект.
 
 <a id="uap-reverse-engineering.k-archives-record-not-validate"></a>
 
 ### `uap-reverse-engineering.k-archives-record-not-validate`
 
-The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims without validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is absent, and the released documents give no sensor data or hardware.
+Not for outside use (status: stated): The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L176
-- **Say (EN):** The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials.
-- **Говорить (RU):** Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат данных датчиков или оборудования.
+- **Say (EN):** Not for outside use (status: stated): The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат данных датчиков или оборудования.
 - **Replaces:** `uap-reverse-engineering.k-archives-record-not-validate@2026-12-07`
 
 <a id="uap-reverse-engineering.k-context"></a>
 
 ### `uap-reverse-engineering.k-context`
 
-Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
+Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L4
-- **Say (EN):** Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
-- **Говорить (RU):** Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.
+- **Say (EN):** Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.
 
 <a id="uap-reverse-engineering.k-ecp-matches-descriptive"></a>
 
 ### `uap-reverse-engineering.k-ecp-matches-descriptive`
 
-The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only: the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised for two of three percipients.
+Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86
-- **Say (EN):** The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.
-- **Говорить (RU):** Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
+- **Say (EN):** Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку оценку проводили после раскрытия эталона, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
 - **Replaces:** `uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07`
 
 <a id="uap-reverse-engineering.k-evidence"></a>
 
 ### `uap-reverse-engineering.k-evidence`
 
-Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
+Not for outside use (status: stated): Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L3-L27661
-- **Say (EN):** Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
-- **Говорить (RU):** Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 12.
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 12.
 
 <a id="uap-reverse-engineering.k-no-validation"></a>
 
 ### `uap-reverse-engineering.k-no-validation`
 
-The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis, and the study itself limits ECP to hypothesis generation.
+Not for outside use (status: stated): The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L150
-- **Say (EN):** The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation.
-- **Говорить (RU):** Исследование UAP ограничивает применение описательных результатов КП (ECP) выдвижением гипотез. Для этого исследования в записи не указаны предрегистрация, патентная заявка или лабораторный анализ, а валидация не представлена.
+- **Say (EN):** Not for outside use (status: stated): The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP ограничивает применение описательных результатов КП (ECP) выдвижением гипотез. Для этого исследования в записи не указаны предрегистрация, патентная заявка или лабораторный анализ, а валидация не представлена.
 - **Replaces:** `uap-reverse-engineering.k-no-validation@2026-12-07`
 
 <a id="uap-reverse-engineering.k-sources"></a>
 
 ### `uap-reverse-engineering.k-sources`
 
-Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
+Not for outside use (status: stated): Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L4711-L24248
-- **Say (EN):** Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
-- **Говорить (RU):** Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text 19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown 1.
+- **Say (EN):** Not for outside use (status: stated): Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text 19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown 1.
 
 <a id="uap-reverse-engineering.k-thesis"></a>
 
 ### `uap-reverse-engineering.k-thesis`
 
-The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.
+Not for outside use (status: stated): The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L4
-- **Say (EN):** The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.
-- **Говорить (RU):** Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать объект UAP-FRAG-001, сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10 эталонных параметров, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2 0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей) и архивы; по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента, лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.
+- **Say (EN):** Not for outside use (status: stated): The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать объект UAP-FRAG-001, сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10 эталонных параметров, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2 0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей) и архивы; по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента, лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.
 
 <a id="uap-reverse-engineering.k-vision-no-discrimination"></a>
 
 ### `uap-reverse-engineering.k-vision-no-discrimination`
 
-The machine-vision result does not separate the object from ordinary echinoid fossils: the headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither confirms nor excludes anomalous origin.
+Not for outside use (status: stated): In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L120
-- **Say (EN):** In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved.
-- **Говорить (RU):** В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
+- **Say (EN):** Not for outside use (status: stated): In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
 - **Replaces:** `uap-reverse-engineering.k-vision-no-discrimination@2026-12-07`
 
 <a id="uap-reverse-engineering.live-repo-2026-11-20"></a>
 
 ### `uap-reverse-engineering.live-repo-2026-11-20`
 
-The live study repository head on 2026-11-20 is commit fa7c3f4 (merge of pull request 9, 'fix/accept-2026-11'); against the memory snapshot dbb3d69 it changes wording only: 'the course is not live' became 'the repository does not claim the course is live (in development, pending course-page confirmation)'. No record, experiment or measurement was added.
+Not for outside use (status: documented): The 20 Nov 2026 update of the UAP study repository is a wording correction only.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L48
-- **Say (EN):** The 20 Nov 2026 update of the UAP study repository is a wording correction only.
-- **Говорить (RU):** Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
+- **Say (EN):** Not for outside use (status: documented): The 20 Nov 2026 update of the UAP study repository is a wording correction only.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
 
 <a id="uap-reverse-engineering.oq-uap-1"></a>
 
 ### `uap-reverse-engineering.oq-uap-1`
 
-Graph stats: graph/README says 275 entities/447 links/64 facts, JSON has 499/896/83; PURSUE: README 164 cards/8 syntheses/6362 MASTER lines, on disk 222/10/9306; Lazar '24 talks' vs '25 + 1 external' transcripts, 26 on disk; '14 reference images' vs 13 controls + the artifact photo.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L57
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Статистика графа: `graph/README.md` 275 сущностей/447 связей/64 факта, JSON — 499/896/83; PURSUE: README 164 карточки/8 синтезов/6362 строки MASTER, на диске 222/10/9306; Lazar: «24 выступления» против «25 + 1 внешний» транскриптов, на диске 26; «14 reference images» против 13 контролей + фото артефакта
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статистика графа: `graph/README.md` 275 сущностей/447 связей/64 факта, JSON — 499/896/83; PURSUE: README 164 карточки/8 синтезов/6362 строки MASTER, на диске 222/10/9306; Lazar: «24 выступления» против «25 + 1 внешний» транскриптов, на диске 26; «14 reference images» против 13 контролей + фото артефакта
 
 <a id="uap-reverse-engineering.oq-uap-2"></a>
 
 ### `uap-reverse-engineering.oq-uap-2`
 
-Blinding is worse than '2 of 3': the first percipient was also partly not blind; the 10 parameters were scored after the reference was revealed; the cross-comparison is a different 14-topic table; the protocol has only a TP/FP template; the AI result (dark echinoid 0.9870) is not reconciled with the 'biometal' reference; 0.98 (crop) vs 0.8912 (full photo).
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L43
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Слепота хуже «2 из 3»: первый перципиент тоже частично не слеп; 10 параметров оценены после раскрытия референса; кросс-сравнение — другая таблица из 14 тем; протокол имеет только TP/FP-шаблон; ИИ-результат (тёмный эхиноид 0.9870) против референса «biometal» не согласован; 0.98 (кроп) против 0.8912 (полное фото)
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Слепота хуже «2 из 3»: первый перципиент тоже частично не слеп; 10 параметров оценены после раскрытия референса; кросс-сравнение — другая таблица из 14 тем; протокол имеет только TP/FP-шаблон; ИИ-результат (тёмный эхиноид 0.9870) против референса «biometal» не согласован; 0.98 (кроп) против 0.8912 (полное фото)
 
 <a id="uap-reverse-engineering.oq-uap-4"></a>
 
 ### `uap-reverse-engineering.oq-uap-4`
 
-Russian text of the old README: 'all ten tracks available, Track 10 reserved' vs a table of 11 and 62 transcripts of Track 10; Track 7 'placeholder' in the graph README; the mermaid/ folder (60 PNG) is not in the README tree; the Dubna interview is archived twice without cross-links; repo named UAP_Reverse_Engineering_Study but folder ASRP_UAP_Reverse_Engineering_Study.
+Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L56
-- **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Русский текст прежнего README: «все десять треков доступны, Трек 10 зарезервирован» против таблицы из 11 и 62 транскриптов Трека 10; Track 7 «placeholder» в README графа; папка `mermaid/` (60 PNG) не в дереве README; интервью Dubna архивировано дважды без перекрёстных ссылок; репо назван `UAP_Reverse_Engineering_Study`, папка — `ASRP_UAP_Reverse_Engineering_Study`
+- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Русский текст прежнего README: «все десять треков доступны, Трек 10 зарезервирован» против таблицы из 11 и 62 транскриптов Трека 10; Track 7 «placeholder» в README графа; папка `mermaid/` (60 PNG) не в дереве README; интервью Dubna архивировано дважды без перекрёстных ссылок; репо назван `UAP_Reverse_Engineering_Study`, папка — `ASRP_UAP_Reverse_Engineering_Study`
 
 <a id="uap-reverse-engineering.own-experiment-inventory"></a>
 
@@ -365,12 +365,12 @@ asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active
 
 ### `uap-reverse-engineering.timeline-2026-04-to-05`
 
-UAP study timeline: ECP-2026-04-04 session and ECP v2.0 protocol 2026-04-06; taxonomy session 2026-04-06; OSINT working notes 2026-04-26; scans of two public Amentum leaders 2026-04-26; FBI consolidation of the 11-scientists case 2026-04-19 (public sources); PURSUE Release 01 2026-05-08 (161 records) and Release 02 2026-05-22 (64 records); JINR interview recorded 2021-09-28, published by ASRP.media 2025-12-09; NSWC-IHD appears as author of an external 2026-05-02 post.
+Not for outside use (status: stated): The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release tracking).
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L148
-- **Say (EN):** The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release tracking).
-- **Говорить (RU):** У UAP-исследования есть документированная рабочая хронология апреля-мая 2026 (сессия ECP, таксономия, OSINT-заметки, учёт публичных релизов).
+- **Say (EN):** Not for outside use (status: stated): The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release tracking).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): У UAP-исследования есть документированная рабочая хронология апреля-мая 2026 (сессия ECP, таксономия, OSINT-заметки, учёт публичных релизов).
 
 <a id="uap-reverse-engineering.tracks-eleven"></a>
 

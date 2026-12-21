@@ -29,23 +29,23 @@ The earliest GFS-precursor text in ASRP media is the interview "You have - match
 
 ### `gfs.media-precursor-2024-06-10`
 
-The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states" and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match" (2024-10-06) that the memory counts as the first predict-from-dreams statement.
+Not for outside use (status: stated): A June 2024 interview already tied dreams to global markets.
 
 - **Status:** stated · **as of** 2024-06-10 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L5
-- **Say (EN):** A June 2024 interview already tied dreams to global markets.
-- **Говорить (RU):** Интервью июня 2024 года уже связывало сны с мировыми рынками.
+- **Say (EN):** Not for outside use (status: stated): A June 2024 interview already tied dreams to global markets.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью июня 2024 года уже связывало сны с мировыми рынками.
 
 <a id="gfs.mf59-title"></a>
 
 ### `gfs.mf59-title`
 
-MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System' (identifiers.md).
+Refuted: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
 
 - **Status:** refuted · **as of** 2026-07-14 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/graph/MONEY_FLOW.md#L67
-- **Say (EN):** The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
-- **Говорить (RU):** Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
+- **Say (EN):** Refuted: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
+- **Говорить (RU):** Опровергнуто: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
 
 <a id="gfs.paper-2024-dream-count-breakdown"></a>
 

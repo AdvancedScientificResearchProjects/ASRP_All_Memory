@@ -17,12 +17,12 @@ The text credits the author of the articles (photo and hashtags) as 'Lord Banche
 
 ### `way-home-series.cited-en-wikipedia-pages-missing`
 
-Four English Wikipedia pages cited in the series (Biogenic_radiation, National_Center_for_Space_Communications, Oleg_Rzhiga, Cosmopoisk) return HTTP 404; the quoted wording exists on Russian-language Wikipedia pages, so the links point to missing English pages.
+Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 
 - **Status:** stated · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13
-- **Say (EN):** Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
-- **Говорить (RU):** Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
+- **Say (EN):** Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
 
 <a id="way-home-series.license"></a>
 
@@ -39,23 +39,23 @@ The metadata marks the material as free public material from the source export, 
 
 ### `way-home-series.moscovium-naming-year`
 
-Part seven says element 115 'in 2015 was named Moscovium'; IUPAC only recognised the discovery on 2015-12-30 (temporary name ununpentium) and approved the name moscovium on 2016-11-28.
+Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 
 - **Status:** stated · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
-- **Say (EN):** Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
-- **Говорить (RU):** Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
+- **Say (EN):** Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
 
 <a id="way-home-series.part10-silicon-mars"></a>
 
 ### `way-home-series.part10-silicon-mars`
 
-In part ten the author argues that silicon-hydrogen life is plausible (citing a 1969 silicon-biology study) and that the international race to Mars suggests Mars is not as uninhabited as many assume.
+Not for outside use (status: stated): Part ten gives the author's view on silicon-based life and Mars.
 
 - **Status:** stated · **as of** 2021-06-30 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L5
-- **Say (EN):** Part ten gives the author's view on silicon-based life and Mars.
-- **Говорить (RU):** В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
+- **Say (EN):** Not for outside use (status: stated): Part ten gives the author's view on silicon-based life and Mars.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
 
 <a id="way-home-series.part10ii-background"></a>
 

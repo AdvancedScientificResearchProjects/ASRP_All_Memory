@@ -1,0 +1,144 @@
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import check_quotations as q
+import build_public
+from gen_views import claim_row
+
+
+class IsolatedQuotes(unittest.TestCase):
+    def test_paired_prompts(self):
+        cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())
+        self.assertEqual(len(cases), 52)
+        self.assertEqual(sum(c["positive_control"] for c in cases), 4)
+        self.assertEqual({c["id"] for c in cases},
+                         {f"{i:02}.{lang}" for i in range(1, 27) for lang in ("EN", "RU")})
+        for c in cases:
+            self.assertTrue(c["expected"] and c["question"] and c["source"]["line"])
+            self.assertRegex(c["source"]["commit"], r"^[a-f0-9]{40}$")
+
+    def test_regressions(self):
+        for text in ("JGT3H registration", "регистрация m9h6g", "Critical premise; E1",
+                     "Критичная посылка; E1", "Refuted: correction (claim record: X)"):
+            self.assertTrue(q.unsafe(text), text)
+        for text in ("JGT3H is an OSF project, not a registration.",
+                     "m9h6g — учётная запись пользователя.", "JGT3H — проект OSF."):
+            self.assertFalse(q.unsafe(text), text)
+
+    def test_osf_qualification_is_local(self):
+        for quote in (
+            "JGT3H is a registered OSF project.",
+            "JGT3H is not a project but a registration.",
+            "JGT3H is an OSF project, not a registration. JGT3H was registered.",
+            "m9h6g is the user account for a registered protocol.",
+            "m9h6g — аккаунт пользователя, протокол зарегистрирован.",
+            "JGT3H — проект OSF, а не регистрация. Предрегистрация JGT3H подтверждена.",
+        ):
+            with self.subTest(quote=quote):
+                self.assertTrue(q.unsafe(quote))
+        for quote in (
+            "The OSF identifier m9h6g identifies a user account. "
+            "It provides no DAAT Crystal protocol registration.",
+            "Идентификатор OSF m9h6g ведёт на учётную запись пользователя. "
+            "Он не подтверждает регистрацию протокола DAAT Crystal.",
+            "JGT3H is a public OSF project (not a registration), with 0 registrations attached.",
+            "No claim here is clinically validated; nothing is medical advice.",
+        ):
+            with self.subTest(quote=quote):
+                self.assertFalse(q.unsafe(quote))
+
+    def test_surfaces_check_each_cell(self):
+        row = r"| title \| subtitle | JGT3H is a registration | JGT3H is a project |"
+        names = ("llms.txt", "views/claims.md", "views/ru/claims.md")
+        with TemporaryDirectory(dir=ROOT) as directory:
+            root = Path(directory)
+            (root / "docs/data").mkdir(parents=True)
+            (root / "docs/data/memory.json").write_text('{"facts": []}')
+            (root / "docs/data/memory.jsonld").write_text('{"@graph": []}')
+            for name in names:
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(f"heading\n{row}\n")
+            self.assertEqual(q.check(root), [
+                f"{name}:2: cell 2: unsafe quotation" for name in names
+            ])
+
+    def test_refuted_cells_carry_the_correction(self):
+        fact = dict(id="fixture", claim="JGT3H is a registration", status="refuted",
+                    external="caveat", say_en="JGT3H is an OSF project.",
+                    say_ru="JGT3H — проект OSF.")
+        for ru, prefix, key in ((False, "Refuted: ", "say_en"),
+                                (True, "Опровергнуто: ", "say_ru")):
+            row = claim_row(fact, "OSF", ru)
+            cells = q.CELL_DIVIDER.split(row)
+            for column in (2, 5):
+                self.assertEqual(cells[column].strip(), prefix + fact[key])
+            self.assertEqual(list(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", row)), [])
+            self.assertNotIn(fact["claim"], row)
+
+    def test_inspira_preserves_evidence_with_verdict(self):
+        import yaml
+        doc = yaml.safe_load((ROOT / "brain/facts/inspira-x.yaml").read_text())
+        fact = next(x for x in doc["facts"] if x["id"] == "inspira-x.k-2")
+        for ru, source, counts in ((False, "own imprint", "3 supporting, 0 undermining"),
+                                   (True, "собственное издание", "3 поддерживающих, 0 подрывающих")):
+            exported = build_public.export_say(fact, ru)
+            cells = q.CELL_DIVIDER.split(claim_row(fact, "Inspira-X", ru))
+            for quote in (exported, cells[2].strip(), cells[5].strip()):
+                self.assertTrue(quote.startswith(q.verdict(fact, ru)))
+                for expected in (source, "10.66082/asrp-2026-001", "E1", counts):
+                    self.assertIn(expected, quote)
+                self.assertNotIn("clinically validated", quote)
+                self.assertFalse(q.unsafe(quote))
+        self.assertEqual(build_public.claim_text(fact), build_public.export_say(fact))
+
+    def test_machine_guard_checks_say_fields_in_isolation(self):
+        en = "Refuted: JGT3H is an OSF project."
+        fact = dict(id="fixture", claim=en, status="refuted", external="caveat",
+                    say_en=en, say_ru="JGT3H — проект OSF.")
+        with TemporaryDirectory(dir=ROOT) as directory:
+            root = Path(directory)
+            data = root / "docs/data"
+            data.mkdir(parents=True)
+            (data / "memory.json").write_text(json.dumps({"facts": [fact]}))
+            graph = {"@graph": [{"@type": "Claim", "identifier": "fixture", "text": en}]}
+            (data / "memory.jsonld").write_text(json.dumps(graph))
+            for name in ("llms.txt", "views/claims.md", "views/ru/claims.md"):
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.touch()
+            self.assertEqual(q.check(root), [
+                "fixture.say_ru: missing standalone correction or verdict"
+            ])
+
+    def test_card_body_must_match(self):
+        fact = {"id": "demo.bad", "status": "refuted", "external": "no",
+                "claim": "Refuted: missing data", "neuron": "demo"}
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            for path, value in {
+                    "docs/data/memory.json": json.dumps({"facts": [fact]}),
+                    "docs/data/memory.jsonld": json.dumps({"@graph": [
+                        {"@type": "Claim", "identifier": fact["id"], "text": fact["claim"]}]}),
+                    "docs/facts/demo.md": "### `demo.bad`\n\nRefuted: wrong body\n\n- **Status:** refuted",
+                    "llms.txt": "", "views/claims.md": "", "views/ru/claims.md": ""}.items():
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                (root / path).write_text(value)
+            self.assertEqual(q.check(root), ["demo.bad: missing verdict in fact card"])
+
+    def test_qualified_cell(self):
+        self.assertTrue(q.unsafe("JGT3H prereg"))
+        row = "| a | unqualified | stated | no | unqualified | source |"
+        self.assertTrue(list(q.quotation_errors("views/claims.md", row)))
+
+    def test_published_fields(self):
+        self.assertEqual(q.check(ROOT), [])
+        facts = {x["id"]: x for x in json.loads((ROOT / "docs/data/memory.json").read_text())["facts"]}
+        control = facts["hyperbolic-field.osf-jgt3h-live-2026-11-20"]
+        for field, term in (("claim", "project"), ("say_en", "project"), ("say_ru", "проект")):
+            self.assertIn(term, control[field].lower())

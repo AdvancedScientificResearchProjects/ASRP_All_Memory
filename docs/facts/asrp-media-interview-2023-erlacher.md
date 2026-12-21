@@ -39,12 +39,12 @@ Erlacher: "we conducted several studies on this topic and were able to demonstra
 
 ### `asrp-media-interview-2023-erlacher.natural-ability-doubt`
 
-The interviewer proposes that lucid dreaming is a natural ability lost through industrialisation; Erlacher does not confirm it ("It doesn't seem like it. But maybe we just haven't looked thoroughly enough") although a section heading in the article states the proposition as if it were his finding.
+Not for outside use (status: stated): Do not attribute "lucid dreaming is a natural ability lost to industrialisation" to Erlacher: the heading says it, his answer does not.
 
 - **Status:** stated · **as of** 2023-11-06 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L27-L35
-- **Say (EN):** Do not attribute "lucid dreaming is a natural ability lost to industrialisation" to Erlacher: the heading says it, his answer does not.
-- **Говорить (RU):** Тезис «осознанные сны — утраченная природная способность» нельзя приписывать Эрлахеру: это заголовок, а не его ответ.
+- **Say (EN):** Not for outside use (status: stated): Do not attribute "lucid dreaming is a natural ability lost to industrialisation" to Erlacher: the heading says it, his answer does not.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Тезис «осознанные сны — утраченная природная способность» нельзя приписывать Эрлахеру: это заголовок, а не его ответ.
 
 <a id="asrp-media-interview-2023-erlacher.no-perfect-device"></a>
 

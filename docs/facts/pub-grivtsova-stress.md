@@ -28,23 +28,23 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 ### `pub-grivtsova-stress.no-group-statistics`
 
-The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an average blood-pressure drop 'of 10 units' is given 'without displaying tables and graphs'. The conclusion nevertheless says 'The proposed hypotheses have been confirmed', adding that a larger group and 'rigorous laboratory studies' are needed.
+Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
-- **Say (EN):** The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
-- **Говорить (RU):** В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
+- **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
 
 <a id="pub-grivtsova-stress.osf-trbq5-dead"></a>
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite on 2026-12-21).
+Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
-- **Говорить (RU):** Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
+- **Say (EN):** Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
+- **Говорить (RU):** Опровергнуто: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 
 <a id="pub-grivtsova-stress.published-2024"></a>
@@ -62,12 +62,12 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 
 ### `pub-grivtsova-stress.state-transfer-not-tested`
 
-The title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness' from one person to another within the 'Banchenko-Technology Set' (Figure 2). The study itself plays each person their own EEG-derived track; no donor-to-recipient transfer is tested or measured. The paper also says stress correction prepares a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'.
+Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
-- **Say (EN):** The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
-- **Говорить (RU):** Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
+- **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 
 <a id="pub-grivtsova-stress.venue-status-2026-11-20"></a>
 

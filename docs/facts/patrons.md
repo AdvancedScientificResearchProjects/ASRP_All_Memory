@@ -18,12 +18,12 @@ Founder-disclosed figure: the funding page gives patron community support of abo
 
 ### `patrons.payments-not-documented`
 
-The page evidence table marks "patrons actually paid these amounts" as STATED: no payment records in the repository, and the Russian text says "accumulated" not "confirmed".
+Not for outside use (status: stated): Patron contributions are founder-disclosed; payment records are not in the corpus.
 
 - **Status:** stated · **as of** 2026-11-17 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/FUNDING.md#L96
-- **Say (EN):** Patron contributions are founder-disclosed; payment records are not in the corpus.
-- **Говорить (RU):** Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.
+- **Say (EN):** Not for outside use (status: stated): Patron contributions are founder-disclosed; payment records are not in the corpus.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.
 
 <a id="patrons.table-sums-164k"></a>
 

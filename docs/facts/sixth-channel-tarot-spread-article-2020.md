@@ -17,34 +17,34 @@ The article says "chakras are similar to computer ports, from power ports to var
 
 ### `sixth-channel-tarot-spread-article-2020.magic-over-science`
 
-The article states that science "is essentially just a special case of magic" and that the Gaia hypothesis is for magic "an axiom and an immutable fact".
+Not for outside use (status: documented): The 2020 text places magic above science; this framing is not used outside.
 
 - **Status:** proven · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L75
-- **Say (EN):** The 2020 text places magic above science; this framing is not used outside.
-- **Говорить (RU):** Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
+- **Say (EN):** Not for outside use (status: documented): The 2020 text places magic above science; this framing is not used outside.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
 
 <a id="sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim"></a>
 
 ### `sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim`
 
-The article claims the periodic law was "deliberately and universally falsified by academic science" after 1907 by removing an element lighter than hydrogen ("Newtonium", ether) from Mendeleev's 1906 table, and cites V.A. Atsyukovsky for ether theory. Mendeleev did propose such elements in 1902-1906; the falsification story is a conspiracy claim.
+Not for outside use (status: stated): The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
 
 - **Status:** stated · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L191
-- **Say (EN):** The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
-- **Говорить (RU):** Фрагмент об эфире и «фальсификации таблицы» - конспирологическое утверждение, в кампании не выносить.
+- **Say (EN):** Not for outside use (status: stated): The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагмент об эфире и «фальсификации таблицы» - конспирологическое утверждение, в кампании не выносить.
 
 <a id="sixth-channel-tarot-spread-article-2020.service-price-line"></a>
 
 ### `sixth-channel-tarot-spread-article-2020.service-price-line`
 
-The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it shows the spread was offered as a service in 2020. The amount is not recorded here.
+Not for outside use (status: documented): In 2020 the spread was also offered as a paid reading.
 
 - **Status:** proven · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L278
-- **Say (EN):** In 2020 the spread was also offered as a paid reading.
-- **Говорить (RU):** В 2020 году расклад предлагался и как платная услуга.
+- **Say (EN):** Not for outside use (status: documented): In 2020 the spread was also offered as a paid reading.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В 2020 году расклад предлагался и как платная услуга.
 
 <a id="sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel"></a>
 
@@ -83,12 +83,12 @@ Reading rule: the layout scheme is taken from the picture of card VI of the Ride
 
 ### `sixth-channel-tarot-spread-article-2020.thesis`
 
-The article says that planetary gravity and emotional attraction between people "have the same nature": attraction is "the action of gravitational forces between subtle bodies of individuals having mass", decreasing with the square of distance and computable "using the same formulas" as gravity between planets. This is the author's doctrine, stated without measurement.
+Not for outside use (status: stated): The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor of the school.
 
 - **Status:** stated · **as of** 2020-09-23 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L175
-- **Say (EN):** The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor of the school.
-- **Говорить (RU):** Статья описывает влечение между людьми через образ гравитации; наружу это можно подавать только как метафору школы.
+- **Say (EN):** Not for outside use (status: stated): The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor of the school.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья описывает влечение между людьми через образ гравитации; наружу это можно подавать только как метафору школы.
 
 <a id="sixth-channel-tarot-spread-article-2020.tree-time-columns"></a>
 

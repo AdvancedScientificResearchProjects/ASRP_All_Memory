@@ -28,36 +28,36 @@ The 2023 induction paper states (p. 4) that all experimental procedures complied
 
 ### `banchenko-dream-research.k-content-change`
 
-In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21 to 55 and total dreams from 164 to 202.
+Not for outside use (status: stated): The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
-- **Говорить (RU):** В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
+- **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
 - **Replaces:** `banchenko-dream-research.k-content-change@2026-12-07`
 
 <a id="banchenko-dream-research.k-lucid-not-raised"></a>
 
 ### `banchenko-dream-research.k-lucid-not-raised`
 
-In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55.
+Not for outside use (status: stated): The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
-- **Говорить (RU):** По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные сновидения.
+- **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные сновидения.
 - **Replaces:** `banchenko-dream-research.k-lucid-not-raised@2026-12-07`
 
 <a id="banchenko-dream-research.k-pilot-small-uncontrolled"></a>
 
 ### `banchenko-dream-research.k-pilot-small-uncontrolled`
 
-The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that synchronization caused the change.
+Not for outside use (status: stated): The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
-- **Говорить (RU):** В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.
+- **Say (EN):** Not for outside use (status: stated): The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.
 - **Replaces:** `banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07`
 
 <a id="banchenko-dream-research.s-drm-1"></a>

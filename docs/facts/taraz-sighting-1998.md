@@ -28,31 +28,31 @@ The author reports that on April 21-22, 1998 he and a friend saw an unusual obje
 
 ### `taraz-sighting-1998.object-behaviour`
 
-He describes a bubble-shaped object at about two kilometres altitude that crossed the sky in 10-20 seconds, paused and rotated 360 degrees, and matches it to type 'L2' of the shape classifier.
+Not for outside use (status: stated): He describes a fast bubble-shaped object that paused and rotated.
 
 - **Status:** stated · **as of** 1998-04-21 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L11
-- **Say (EN):** He describes a fast bubble-shaped object that paused and rotated.
-- **Говорить (RU):** Он описывает быстрый пузыреобразный объект, который останавливался и вращался.
+- **Say (EN):** Not for outside use (status: stated): He describes a fast bubble-shaped object that paused and rotated.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает быстрый пузыреобразный объект, который останавливался и вращался.
 
 <a id="taraz-sighting-1998.secondhand-army-account"></a>
 
 ### `taraz-sighting-1998.secondhand-army-account`
 
-The author relays a second-hand account from an acquaintance of an encounter during Soviet army service in Kazakhstan with a craft the acquaintance entered; the author finds it identical to Lazar's description and concludes ancient craft were being studied in the Kazakh SSR.
+Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 
 - **Status:** stated · **as of** 2021-06-22 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
-- **Say (EN):** The author relays a second-hand account that he links to Lazar's.
-- **Говорить (RU):** Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
+- **Say (EN):** Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
 
 <a id="taraz-sighting-1998.soviet-discs-claim"></a>
 
 ### `taraz-sighting-1998.soviet-discs-claim`
 
-Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that the USSR built disc-shaped aircraft with factories concentrated in the Kazakh SSR and help from a captured German engineer.
+Not for outside use (status: stated): The article repeats press claims about Soviet disc aircraft.
 
 - **Status:** stated · **as of** 2021-06-22 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L43
-- **Say (EN):** The article repeats press claims about Soviet disc aircraft.
-- **Говорить (RU):** Статья повторяет газетные утверждения о советских дисколётах.
+- **Say (EN):** Not for outside use (status: stated): The article repeats press claims about Soviet disc aircraft.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья повторяет газетные утверждения о советских дисколётах.

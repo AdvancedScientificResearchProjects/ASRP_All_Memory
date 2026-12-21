@@ -50,12 +50,12 @@ The asrp.tech about page says ASRP "unites alternative media, research institute
 
 ### `asrp-tech.site-collaborations-listed`
 
-The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring), the Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, a further company, and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of 2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content.
+Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 
 - **Status:** stated · **as of** 2026-07-09 · checked 2026-12-20 · external: no
 - **Source:** https://asrp.tech/en/collaborations
-- **Say (EN):** Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
-- **Говорить (RU):** Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии документа или его согласия.
+- **Say (EN):** Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии документа или его согласия.
 
 <a id="asrp-tech.site-events-2025-2026"></a>
 
@@ -72,20 +72,20 @@ Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin
 
 ### `asrp-tech.site-gfs-two-descriptions`
 
-The asrp.tech projects page describes the Global Foresight (Forecasting) System as "Monitoring and optimization of energy flows for sustainable development", while the patents page of the same site describes it as a system for "prediction of social, geopolitical, and economic events based on dream analysis, group mnemonic synchronization, and AI algorithms".
+Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
 
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
-- **Говорить (RU):** Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).
+- **Say (EN):** Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).
 
 <a id="asrp-tech.site-journal-called-peer-reviewed"></a>
 
 ### `asrp-tech.site-journal-called-peer-reviewed`
 
-The asrp.tech projects page (crawl 2026-07-09) lists "ASRP.science - Peer-reviewed scientific journal and research platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
+Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".
 
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".
-- **Говорить (RU):** Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал».
+- **Say (EN):** Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал».
