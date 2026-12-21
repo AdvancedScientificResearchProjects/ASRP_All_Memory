@@ -26,6 +26,7 @@ facts:
     of similar dreams, an OpenAI GPT-3.5 language service for analysing dream texts, TypeScript microservices in Docker, exposed
     through an API.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:25-27
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:35
@@ -46,6 +47,7 @@ facts:
     dreams" and that dream analysis "facilitates the healing process"; it also calls the dream database "extensive" without
     a number.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   also:
   - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
@@ -54,16 +56,19 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
-  say_ru: Формулировки о терапии и исцелении в статье tproger 2023 года ничем не подтверждены; не повторять. Размер базы снов
-    не указан.
-  supersedes: null
+  say_en: The 2023 tproger article says the model can be useful in therapy; no therapeutic test is in memory; do not repeat.
+    The database is called "extensive"; its size is not stated.
+  say_ru: В статье tproger 2023 года сказано, что модель может быть полезна в терапии; терапевтической проверки в памяти нет;
+    не повторять. База снов названа «обширной», её размер не указан.
+  supersedes: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49 New version 2026-12-21 (round
+    4 narrowing): "not evidenced" restated as "no test in memory"; both say fields now quote the article''s wording.'
 - id: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
   claim: The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream
     market for exchanging research, data and creative ideas.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65-79
   as_of: '2023-06-16'
   checked: '2026-11-21'

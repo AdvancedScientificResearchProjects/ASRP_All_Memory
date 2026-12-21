@@ -21,6 +21,7 @@ facts:
     from his own funds", and that the launch "will be accompanied by the release of" an NFT token; the archive links it to
     the same AiF URL only as a PROBABLE match needing manual check.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13
   also:
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
@@ -29,10 +30,11 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: A January 2022 item announced a privately funded joint experiment with a RAS laboratory; outcome not documented,
-    original URL only a probable match.
-  say_ru: Заметка января 2022 года объявляла о совместном эксперименте с лабораторией РАН на личные средства; результат не
-    задокументирован, исходный URL — лишь вероятное совпадение.
-  supersedes: null
+  say_en: A January 2022 item reports that a RAS laboratory head and Banchenko "agreed" on a joint experiment funded by Banchenko;
+    this is the item's statement only, the outcome is not documented and the original URL is only a probable match.
+  say_ru: Заметка января 2022 года сообщает, что руководитель лаборатории РАН и Банченко «договорились» о совместном эксперименте
+    на средства Банченко; это только утверждение заметки, результат не задокументирован, исходный URL - лишь вероятное совпадение.
+  supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2026-11-21
   origin: agent:2026-11-20
-  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13"
+  note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13 New version 2026-12-21 (round
+    4 narrowing): say marked as the item''s own statement.'

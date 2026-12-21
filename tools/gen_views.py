@@ -22,8 +22,9 @@ from pathlib import Path
 import yaml
 
 if __package__:
-    from . import evidence_map
+    from . import check_quotations as quotations, evidence_map
 else:
+    import check_quotations as quotations
     import evidence_map
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -84,6 +85,31 @@ def card(x, out, text=None):
 
 def esc(s):
     return str(s or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def index_card(x, out, ru=False):
+    label = ("Карточка факта" if ru else "Fact record") if quotations.unsafe(x["id"]) else None
+    return card(x, out, label)
+
+
+def index_text(x, ru=False):
+    claim = x.get("claim")
+    if quotations.unsafe(claim):
+        correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
+        return quotations.verdict(x, ru) + correction
+    return (x.get("say_ru") if ru else None) or claim
+
+
+def claim_row(x, entity, ru=False):
+    say = quotations.say_text(x, ru=ru)
+    prefix = quotations.verdict(x, ru=ru)
+    correction = prefix + say if say else ""
+    claim = x.get("claim")
+    if prefix or quotations.unsafe(claim):
+        fallback = "См. источник записи." if ru else "See the linked record."
+        claim = correction or prefix + fallback
+    return (f"| {esc(entity)} | {esc(claim)} | {x['status']} | {x['external']} | "
+            f"{esc(correction)} | `{esc(x.get('source'))}` |{vis(x)}")
 
 
 def vis(x):
@@ -230,8 +256,8 @@ def render(*, check_export=False):
             if y != year:
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
-            txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {card(x, out)}{vis(x)}")
+            txt = index_text(x, ru)
+            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -241,8 +267,7 @@ def render(*, check_export=False):
         for x in sorted(facts, key=lambda x: (x.get("status") != "refuted", x["_e"])):
             if x.get("status") in ("stated", "refuted"):
                 e = ents.get(x["_e"], {"id": x["_e"]})
-                say = x.get("say_ru") if ru else x.get("say_en")
-                lines.append(f"| {esc(link(e, ru))} | {esc(x.get('claim'))} | {x.get('status')} | {x.get('external')} | {esc(say)} | `{esc(x.get('source'))}` |{vis(x)}")
+                lines.append(claim_row(x, link(e, ru), ru))
         write(out / "claims.md", "\n".join(lines) + "\n")
         # open questions
         lines = [f"# {T('Open questions', 'Открытые вопросы')}\n"]
@@ -299,7 +324,7 @@ def render(*, check_export=False):
     for x in facts:
         c = str(x.get("claim", ""))
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
-            lines.append(f"- {card(x, V)} — {esc(c)}")
+            lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 

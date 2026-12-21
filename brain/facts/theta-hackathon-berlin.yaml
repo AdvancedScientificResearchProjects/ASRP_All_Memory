@@ -19,6 +19,7 @@ facts:
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   claim: GFS presented at the Theta Network Hackathon (Berlin) on 2025-09-11 (Habr 947040; the CTO Medium blog).
   status: stated
+  provenance: {"author": "unknown", "publisher": "habr.com", "archive": "unknown"}
   source: https://habr.com/ru/articles/947040/
   as_of: '2025-09-11'
   checked: '2026-12-20'

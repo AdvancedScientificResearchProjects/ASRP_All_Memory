@@ -5,6 +5,7 @@ facts:
   claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer
     review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: '2026-11-19'
   checked: '2026-12-20'
@@ -19,22 +20,25 @@ facts:
     SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not
     recompute from their own before/after.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: caveat
   say_en: Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages
     do not recompute.
-  say_ru: Нет описанного comparison arm, статметода, этики, сырых данных; 5 из 12 процентов в таблицах не пересчитываются
-    из собственных до/после
+  say_ru: У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов
+    не пересчитываются.
   ledger: S-JRN-3
-  supersedes: null
+  supersedes: asrp-science.s-jrn-3@2026-11-19
   origin: closed ASRP materials
+  note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
   claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
     says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;
     no ethics or donor consent records; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -51,6 +55,7 @@ facts:
   claim: 'Claim: article 002 (reincarnation): a scientific paradigm. The article admits ''absence of unambiguous empirical
     proof''; the fifth aspect is self-declared speculative; no experiment; no full English text.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-002
   as_of: 2026-11-19
   checked: 2026-11-19
@@ -115,6 +120,7 @@ facts:
 - id: asrp-science.003-uses-school-cohort
   claim: Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12th.education, the April 2026 cohort'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603
@@ -132,6 +138,7 @@ facts:
   claim: 'Article 003 s.11 discloses a conflict of interest: FBHFS is protected by patent application KZ 2025/1095.1 with
     ''rights holder ASRP LLP''; applicants are individuals, so the wording contradicts the registry documents.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - sources/research-hub/metadata.yaml:603

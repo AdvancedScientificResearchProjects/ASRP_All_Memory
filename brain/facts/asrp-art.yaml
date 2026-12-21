@@ -5,6 +5,7 @@ facts:
   claim: 'First print mention of ASRP.art: article ''Awakening of art: creativity through lucid dreams...'' in the magazine
     ''Russkaya Galereya XXI'' no. 6/2024, pp. 67-69 (panor.ru).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2024'
   checked: '2026-11-19'

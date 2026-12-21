@@ -5,6 +5,7 @@ facts:
   claim: Waverox (neurointerface / cognitive analytics) is co-mentioned with another neurointerface maker on the collaborations
     page (neurophysiological studies); no repo docs.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
   checked: '2026-11-20'

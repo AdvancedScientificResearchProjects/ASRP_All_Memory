@@ -5,6 +5,7 @@ facts:
   claim: ASRP is accredited in the Tesla Business Program (2025-08-22), listed as 'Tesla for Business' on the collaborations
     page; it is an accreditation, not a contract.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2025-08-22'
   checked: '2026-11-20'
@@ -17,6 +18,7 @@ facts:
 - id: tesla-business-program.accredited-2025-08-22
   claim: Tesla Business Program accreditation dated 2025-08-22.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2025-08-22'
   checked: '2026-11-19'

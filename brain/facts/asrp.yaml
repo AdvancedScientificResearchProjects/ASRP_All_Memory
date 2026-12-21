@@ -7,6 +7,7 @@ facts:
     three-dimensional time, (3) dreams as a signal of the future (GFS/GMS); the GFS publication guide lists "the brain as
     an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   also:
   - 'owner: 2026-11-19 overview review (overall picture confirmed)'
@@ -25,6 +26,7 @@ facts:
     lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
     and was not compared with it.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:25
   also:
   - sources/ecosystem-map/docs/TEAM.md:42
@@ -40,6 +42,7 @@ facts:
   claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
     preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:21
   as_of: '2026-11-17'
   checked: '2026-11-20'
@@ -52,10 +55,11 @@ facts:
 - id: asrp.ror-id
   claim: ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.
   status: stated
+  provenance: {"author": "unknown", "publisher": "ROR", "archive": "unknown"}
   source: https://api.ror.org/v2/organizations/03v7hjb52
   also:
   - https://ror.org/03v7hjb52
-  - ext/ASRP_Research_Hub/docs/data/registry.jsonld:21
+  - sources/research-hub/docs/data/registry.jsonld:16
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
@@ -81,6 +85,7 @@ facts:
   claim: The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the
     owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:25
   also:
   - sources/ecosystem-map/docs/TEAM.md:43

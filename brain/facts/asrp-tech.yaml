@@ -61,6 +61,7 @@ facts:
     and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of
     2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "asrp.tech", "archive": "unknown"}
   source: https://asrp.tech/en/collaborations
   as_of: '2026-07-09'
   checked: '2026-12-20'
@@ -111,6 +112,7 @@ facts:
   claim: The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode
     title, outlet or date visible; no "They talk about us" press block is rendered on the page.
   status: stated
+  provenance: {"author": "unknown", "publisher": "asrp.tech", "archive": "unknown"}
   source: https://asrp.tech/en/about
   also:
   - closed ASRP materials
