@@ -35,6 +35,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
+import source_links  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1137,6 +1138,7 @@ def claim_text(x: dict):
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
 CLOSED = "source held in a closed ASRP repository"
+LINKS = source_links.Links(ROOT)   # public sources/ext paths -> link at a pinned commit (tools/source_links.py)
 
 
 def open_text(s):
@@ -1155,10 +1157,12 @@ def public_cite(src) -> str:
     s = str(src or "")
     if re.match(r"https?://", s):
         return s if open_text(s) == s else CLOSED
+    if s.startswith(("sources/", "ext/")):
+        return LINKS.url(s) or CLOSED
     path = s.split(":")[0]
     if path and not path.startswith(("sources/", "ext/", "v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
         return BLOB + s.replace(":", "#L", 1) if ":" in s else BLOB + s
-    return "source held in a closed ASRP repository"
+    return CLOSED
 
 
 def mb(text: str) -> str:
@@ -1475,6 +1479,7 @@ def main() -> int:
                     p.unlink()
                     print("removed extra", p.relative_to(ROOT))
         print(f"build_public: wrote {len(files)} files (as of {D_asof(files)})")
+        stale_warn()
         return 0
     again = render()
     errs = []
@@ -1488,6 +1493,7 @@ def main() -> int:
     for p in extra:
         print("extra:", p.relative_to(ROOT))
     errs += validate(files)
+    stale_warn()
     for e in errs:
         print("ERROR", e)
     if stale or extra or errs:
@@ -1495,6 +1501,14 @@ def main() -> int:
         return 1
     print(f"build_public --check: {len(files)} files up to date, 0 stale, 0 extra, two runs byte-identical")
     return 0
+
+
+def stale_warn() -> None:
+    """Public citations that stay closed only because the line cache has no entry at the current pin (submodule bumped
+    or a new file cited without `tools/refresh_source_lines.py`)."""
+    if LINKS.stale:
+        print(f"WARN {len(LINKS.stale)} public source citations have no entry in rules/public-source-lines.yaml at the "
+              f"current commit pin and keep the closed label: run python3 tools/refresh_source_lines.py")
 
 
 def D_asof(files) -> str:

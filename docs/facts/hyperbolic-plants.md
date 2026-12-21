@@ -20,6 +20,6 @@ OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-ca
 All plant material found in the memory on 2026-11-20 (tray photos, the radish frame, experiment 29, broccoli microscopy) sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names mean one study is recorded as open elsewhere in the memory.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L17
 - **Say (EN):** The only plant data so far belong to the agricultural study's pilot.
 - **Говорить (RU):** Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
