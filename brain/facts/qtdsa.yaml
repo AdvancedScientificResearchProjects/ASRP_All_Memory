@@ -364,8 +364,7 @@ facts:
   external: 'no'
   say_en: The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports
     no hardware, firmware or measurement data.
-  say_ru: В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании,
-    прошивке и данные измерений отсутствуют.
+  say_ru: "QTDSA представлен как концепция и спецификация. Числа обозначают проектные цели. Согласно описанию, оборудование не изготовлено, прошивка не разработана, данных измерений нет."
   note: 'Global id qtdsa:p-concept-stage; supports: qtdsa:f-spec-concept-stage-no-hardware, qtdsa:f-spec-structure-only-readme,
     qtdsa:f-spec-no-validated-result, qtdsa:f-guides-not-a-measured-result, qtdsa:f-spec-roadmap-none-started, qtdsa:f-guides-no-binary-files-in-history,
     qtdsa:f-guides-roadmap-four-phases-plan. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead
