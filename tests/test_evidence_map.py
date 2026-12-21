@@ -120,6 +120,11 @@ class EvidenceTest(unittest.TestCase):
             self.assertIn("\n".join(summary), page)
             self.assertIn("\n".join(summary), brief)
             self.assertIn("\n".join(details), page)
-            self.assertIn("(../evidence-map.md)", brief)
+            self.assertIn("(briefs/evidence.md#arithmetic-checks)", page)
+            anchor = '<a id="arithmetic-checks"></a>'
+            self.assertEqual(brief.count(anchor), 1)
+            before, after = brief.split(anchor)
+            self.assertIn("(../evidence-map.md)", before)
+            self.assertIn("(../evidence-map.md)", after)
             self.assertNotIn("closed ASRP materials", page)
             self.assertNotIn("external: no", page)

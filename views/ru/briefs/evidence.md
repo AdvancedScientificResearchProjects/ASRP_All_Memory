@@ -725,9 +725,13 @@
 
 Нейроны без направления: фактов 125, не оцениваются.
 
+<a id="arithmetic-checks"></a>
+
 ## Воспроизводится ли расчёт?
 
 Сверка опубликованных чисел. Совпадение не подтверждает эффект независимо.
+
+[Карта доказательств](../evidence-map.md) показывает, какие записи опираются на одни и те же данные.
 
 - **[зависит от расчёта](../../../tools/reproductions/agro/sensitivity.tsv#L2)** · Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. [`hyperbolic-agricultural.reanalysis-area`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [код](../../../tools/reproductions/agro/reproduce.py)
 - **[недостаточно данных](../../../tools/reproductions/agro/results.tsv#L41)** · Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921. [`hyperbolic-agricultural.reanalysis-classifier`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [код](../../../tools/reproductions/agro/reproduce.py)
