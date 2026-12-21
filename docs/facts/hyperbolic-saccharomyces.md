@@ -43,8 +43,8 @@ Cycle 1 flips the order (CH21 densest, +74 %): '2 of 3 cycles support... 1 of 3 
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111
-- **Say (EN):** The yeast +83% rests on two cycles only.
-- **Говорить (RU):** +83% по дрожжам основано всего на двух циклах.
+- **Say (EN):** The reported +83% is a two-cycle image count contrast sensitive to label matching.
+- **Говорить (RU):** Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.
 
 <a id="hyperbolic-saccharomyces.c20-prereg"></a>
 
@@ -131,8 +131,8 @@ Regen-protection: 'stat. group-2 superiority' was replaced by 'CH17 +83% cell co
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106
-- **Say (EN):** The yeast result is a preliminary CH17 +83% cell-count effect in cycles 2-3.
-- **Говорить (RU):** Результат по дрожжам — предварительный эффект CH17 +83% по числу клеток в циклах 2-3.
+- **Say (EN):** The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
+- **Говорить (RU):** Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
 
 <a id="hyperbolic-saccharomyces.imaging-2026-04-19"></a>
 
@@ -232,8 +232,8 @@ The result is a preliminary directional signal, not a reproducible effect; ferme
 
 Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L4
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L5-L9
 - **Say (EN):** Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
 - **Говорить (RU):** Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля CH0) может менять деление и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
 
@@ -377,8 +377,8 @@ osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401)
 
 The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
 
-- **Status:** proven · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
+- **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
 - **Говорить (RU):** Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
 
@@ -425,6 +425,42 @@ The protocol's observation schedule has seven time points (before, right after a
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L47
 - **Say (EN):** Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point.
 - **Говорить (RU):** Планировалось семь моментов наблюдения; проанализированные снимки — одиночные конечные кадры без записанного момента времени.
+
+<a id="hyperbolic-saccharomyces.reanalysis-correlation"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-correlation`
+
+The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/dependence.tsv#L3)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
+- **Say (EN):** The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation.
+- **Говорить (RU):** Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения.
+
+<a id="hyperbolic-saccharomyces.reanalysis-count"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-count`
+
+The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/results.tsv#L19)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
+- **Say (EN):** The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement.
+- **Говорить (RU):** Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась.
+
+<a id="hyperbolic-saccharomyces.reanalysis-mix"></a>
+
+### `hyperbolic-saccharomyces.reanalysis-mix`
+
+The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/mix.tsv#L4)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
+- **Say (EN):** The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition.
+- **Говорить (RU):** Для групп 19 и 0 разность медиан оценок изображений меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава.
 
 <a id="hyperbolic-saccharomyces.s-sac-1"></a>
 

@@ -7,7 +7,7 @@
 
 # Investor brief
 
-Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
+These records are marked external ok or caveat. Keep the caveats when quoting them.
 
 **Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.
 
@@ -68,7 +68,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 <details><summary><b>Tesla Business Program accreditation</b> (2)</summary>
 
-- ASRP holds an accreditation in Tesla's business partner programme; it is not a commercial contract. (caveat) <sub>[tesla-business-program.accreditation](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
+- ASRP reports accreditation in Tesla’s business partner programme as of 22 August 2025. This does not establish a commercial contract. (caveat) <sub>[tesla-business-program.accreditation](../../docs/facts/tesla-business-program.md#tesla-business-program.accreditation)</sub>
 - ASRP reports accreditation in the Tesla Business Program in August 2025. (caveat) <sub>[tesla-business-program.accredited-2025-08-22](../../docs/facts/tesla-business-program.md#tesla-business-program.accredited-2025-08-22)</sub>
 
 </details>

@@ -41,16 +41,16 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | DAAT Crystal<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | GFS — Global Forecasting System (project)<br>`unknown` | 7 | ■ 4 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md)<br>`unknown` | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>`unknown` | 33 | ■ 15 · □ 13 · ┄ 4 · ✕ 1 |
-| [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>`unknown` | 39 | ■ 17 · □ 15 · ┄ 6 · ✕ 1 |
+| [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>`unknown` | 38 | ■ 15 · □ 18 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>`unknown` | 41 | ■ 17 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study](hyperbolic-daat-crystal.md)<br>`planned` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md)<br>`unknown` | 2 | ■ 1 · □ 0 · ┄ 0 · ✕ 1 |
 | [Hyperbolic Field Plants Study](hyperbolic-plants.md)<br>`unknown` | 2 | ■ 0 · □ 1 · ┄ 0 · ✕ 1 |
-| [Hyperbolic Field SaccharomycesCerevisiae Study](hyperbolic-saccharomyces.md)<br>`unknown` | 45 | ■ 21 · □ 19 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field SaccharomycesCerevisiae Study](hyperbolic-saccharomyces.md)<br>`unknown` | 48 | ■ 21 · □ 22 · ┄ 4 · ✕ 1 |
 | [Inspira-X](inspira-x.md)<br>`unknown` | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| [QTDSA — Quantum-Grade Time Deviation Sensor Array](qtdsa.md)<br>`unknown` | 24 | ■ 6 · □ 13 · ┄ 4 · ✕ 1 |
-| [UAP Reverse Engineering Study](uap-reverse-engineering.md)<br>`unknown` | 32 | ■ 14 · □ 13 · ┄ 5 · ✕ 0 |
+| [QTDSA — Quantum-Grade Time Deviation Sensor Array](qtdsa.md)<br>`unknown` | 25 | ■ 6 · □ 14 · ┄ 4 · ✕ 1 |
+| [UAP Reverse Engineering Study](uap-reverse-engineering.md)<br>`unknown` | 34 | ■ 14 · □ 15 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
 

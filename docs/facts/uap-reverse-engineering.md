@@ -188,8 +188,8 @@ Russian text of the old README: 'all ten tracks available, Track 10 reserved' vs
 
 Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan), 3 percipient reports from one group session, 3 AI reports, 14 images (13 controls and the fragment picture), 11 processed JSON outputs of the 10-stage pipeline, and 1 percipient sketch that its inventory forbids reproducing outside the study without consent. The hardware folder is empty; there is no laboratory measurement of the object.
 
-- **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/data/raw/percipient-sketches/INVENTORY.md#L19
 - **Say (EN):** ASRP's own UAP experiment is one group session, one image-classifier control test and no laboratory measurement.
 - **Говорить (RU):** Собственный опыт ASRP по UAP — одна групповая сессия, один контрольный тест классификатора изображений и ни одного лабораторного измерения.
 
@@ -247,6 +247,30 @@ The figure of 7 contributing agencies is: Department of War, FBI, NASA and State
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/war-gov-pursue-archive/README.md#L6
 - **Say (EN):** The archive draws on records of seven US agencies across two releases (225 records).
 - **Говорить (RU):** Архив опирается на записи семи ведомств США в двух выпусках (225 записей).
+
+<a id="uap-reverse-engineering.reanalysis-score"></a>
+
+### `uap-reverse-engineering.reanalysis-score`
+
+The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** yes · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L34)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
+- **Say (EN):** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
+- **Говорить (RU):** По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение.
+
+<a id="uap-reverse-engineering.reanalysis-sd"></a>
+
+### `uap-reverse-engineering.reanalysis-sd`
+
+The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
+
+- **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L39)
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+- **Say (EN):** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
+- **Говорить (RU):** Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
 
 <a id="uap-reverse-engineering.s-uap-1"></a>
 

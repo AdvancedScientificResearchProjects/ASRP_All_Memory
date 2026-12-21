@@ -110,8 +110,8 @@ Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the 
 
 In 2020 Banchenko personally ran an online course "The Art of Dreaming - The First Gates" and a course "Artifacts | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the ASRP platform existed.
 
-- **Status:** proven · **as of** 2020-10-09 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2020-10-09 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L75
 - **Say (EN):** Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020.
 - **Говорить (RU):** До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году.
 

@@ -9,6 +9,8 @@ facts:
     level; cites the 2024 Banchenko-Technology paper. No advertising label. Live 2026-11-21. The only ASRP-topic article among
     the author''s ten Habr publications (the rest are engineering how-tos).'
   status: stated
+  derived_from: [doc:column]
+  independent_sources: 0
   source: https://habr.com/ru/articles/947040/
   as_of: '2025-09-17'
   checked: '2026-11-21'
