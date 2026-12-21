@@ -11,6 +11,7 @@ claims       — what ASRP says vs what documents show (stated / refuted / open)
 open-questions — open facts (what does not add up / waits for the owner)
 briefs/<role> — external-safe facts only (external ok|caveat) grouped by direction, in say_en / say_ru:
                 investor · grant · media · newcomer · partner
+                (role briefs); evidence · factcheck · student · patents · data (who-you-are briefs, see EXTRA)
 """
 import re
 from collections import defaultdict
@@ -167,6 +168,7 @@ def render():
                         lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{x['id']}</sub>{vis(x)}")
                     lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
+    EXTRA_FN(ents, facts)
     # identifiers (EN only; input of tools/verify-freshness.py)
     lines = ["# External identifiers (for tools/verify-freshness.py)\n", "| neuron | key | value |", "|---|---|---|"]
     for e in sorted(ents.values(), key=lambda e: e["id"]):
@@ -181,6 +183,183 @@ def render():
             lines.append(f"- `{x['id']}` — {esc(c)}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
+
+
+# ---------------------------------------------------------------- who-you-are briefs (owner decision, BRIEF-DEV stream 8)
+REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
+RAW = "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data"
+CLEARED = ("ok", "caveat")
+NEG = re.compile(r"\b(not|no|never|cannot|without|nobody|nothing|neither|impossible|lacks?)\b|нет|не |нельзя|без |никто", re.I)
+HEALTH = re.compile(r"health|medical|medicine|cure|heal|therap|treat|disease|symptom|anxiety|clinical|здоров|медиц|лечен|терап|болезн|тревож", re.I)
+REPLICATED = re.compile(r"independent(ly)? replicat|replicated", re.I)
+MEASURED = re.compile(r"measur|dataset|recorded|recording|\bsamples?\b|photograph|photos?\b", re.I)
+RAWDATA = re.compile(r"raw data|dataset|public data|сырые данные|набор данных", re.I)
+LANGW = re.compile(r"\b(language|English|Russian|Kazakh|bilingual)\b|язык|русск|англ", re.I)
+STATUS_LAB = {"claimed": ("claimed (stated)", "заявлено"), "documented": ("documented (proven)", "задокументировано"),
+              "measured": ("measured", "измерено"), "replicated": ("replicated", "повторено"),
+              "open": ("open", "открыто"), "refuted": ("refuted", "опровергнуто")}
+
+
+def _cleared(facts, ents, statuses=None):
+    for x in facts:
+        e = ents.get(x["_e"])
+        if e and x.get("external") in CLEARED and (statuses is None or x.get("status") in statuses):
+            yield e, x
+
+
+def _say(x, ru):
+    return (x.get("say_ru") if ru else x.get("say_en")) or ""
+
+
+def _rung(x):
+    """Evidence ladder, deterministic: refuted/open as given; else replicated > measured > documented (proven) > claimed (stated)."""
+    st = x.get("status")
+    if st in ("refuted", "open"):
+        return st
+    txt = f"{x.get('claim', '')} {x.get('say_en', '')}"
+    if REPLICATED.search(txt) and not NEG.search(x.get("say_en") or ""):
+        return "replicated"
+    if MEASURED.search(txt) and st == "proven":
+        return "measured"
+    return "documented" if st == "proven" else "claimed"
+
+
+def _fact_block(lines, items, ru, T, label=None):
+    """items [(entity, fact, say)] -> one folded block per neuron, same machinery as the role briefs."""
+    by_n = defaultdict(list)
+    for e, x, say in items:
+        by_n[e["id"]].append((e, x, say))
+    cav = T(" (caveat)", " (с оговоркой)")
+    for _, rows in sorted(by_n.items(), key=lambda kv: nm(kv[1][0][0], ru).lower()):
+        name = nm(rows[0][0], ru).replace("_", " ")
+        lines.append(f"<details><summary><b>{esc(name)}</b> ({len(rows)})</summary>\n")
+        for e, x, say in sorted(rows, key=lambda t: t[1]["id"]):
+            lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{x['id']}</sub>{vis(x)}")
+        lines.append("\n</details>\n")
+
+
+def _intro(T):
+    return T("Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.",
+             "Только факты, разрешённые наружу (external ok/caveat). Формулировки — согласованные; оговорки обязательны.")
+
+
+def extra_views(ents, facts):
+    for ru in (False, True):
+        out = V / "ru" if ru else V
+        T = (lambda en, r: r if ru else en)
+        up = "../../../" if ru else "../../"
+        stats = {}
+        # ---- evidence: per direction, ladder claimed -> documented -> measured -> replicated
+        groups = defaultdict(lambda: defaultdict(list))
+        for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted")):
+            say = _say(x, ru)
+            if say:
+                groups[e.get("direction") or "company"][_rung(x)].append((e, x, say))
+        n = sum(len(v) for g in groups.values() for v in g.values())
+        stats["evidence"] = n
+        lines = [f"# {T('Evidence brief (for a sceptical scientist)', 'Справка о доказательствах (для учёного-скептика)')}\n", _intro(T),
+                 "\n" + T("Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (a dataset or recording is described) -> replicated (independently repeated). Rungs are derived by rule from fact status and wording; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict.",
+                           "Лестница: заявлено (так кто-то говорит) -> задокументировано (первичный документ это показывает) -> измерено (описан набор данных или запись) -> повторено (независимо воспроизведено). Ступени выводятся по правилу из статуса и текста факта; опровергнутое и открытое — отдельно. Ступень — помощь в сортировке, не вердикт."),
+                 f"\n| {T('direction', 'направление')} | " + " | ".join(T(*STATUS_LAB[k]) for k in STATUS_LAB) + " |", "|---|" + "---|" * len(STATUS_LAB)]
+        for g in sorted(groups):
+            lines.append(f"| {g} | " + " | ".join(str(len(groups[g].get(k, []))) for k in STATUS_LAB) + " |")
+        for g in sorted(groups):
+            lines.append(f"\n## {g}\n")
+            for k in ("replicated", "measured", "documented", "claimed", "open", "refuted"):
+                items = groups[g].get(k, [])
+                lines.append(f"\n### {T(*STATUS_LAB[k])} ({len(items)})\n")
+                if k in ("documented", "claimed") and items:
+                    lines.append(T(f"{len(items)} facts; see the neuron pages and the role briefs for the lines.", f"Фактов: {len(items)}; строки — на страницах нейронов и в справках по ролям.") + "\n")
+                elif items:
+                    _fact_block(lines, items, ru, T)
+                elif k == "replicated":
+                    lines.append(T("No fact documents independent replication.", "Ни один факт не документирует независимое повторение.") + "\n")
+            raw = [(e, x, s) for k in groups[g] for e, x, s in groups[g][k] if RAWDATA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
+            lines.append(f"\n### {T('Public raw data', 'Публичные сырые данные')}\n")
+            if raw:
+                lines.append(T("What facts say about datasets and raw data (a fact that says data exist does not say they are public):", "Что говорят факты о наборах и сырых данных (факт о существовании данных не означает, что они публичны):") + "\n")
+                _fact_block(lines, raw, ru, T)
+            else:
+                lines.append(T("not documented", "не задокументировано") + "\n")
+        write(out / "briefs" / "evidence.md", "\n".join(lines) + "\n")
+        # ---- factcheck: refuted and open claims
+        items = {"refuted": [], "open": []}
+        for e, x in _cleared(facts, ents, ("refuted", "open")):
+            say = _say(x, ru)
+            if say:
+                items[x["status"]].append((e, x, say))
+        stats["factcheck"] = sum(map(len, items.values()))
+        lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n", _intro(T)]
+        for k in ("refuted", "open"):
+            lines.append(f"\n## {T(*STATUS_LAB[k])} ({len(items[k])})\n")
+            _fact_block(lines, items[k], ru, T)
+        lines += [f"\n## {T('How to report an error', 'Как сообщить об ошибке')}\n",
+                  T(f"Open an issue: [{REPO_URL}/issues]({REPO_URL}/issues). Name the fact id (the grey id under each line), what is wrong and a document that shows it. Facts are corrected in `brain/facts/`; this page is regenerated.",
+                    f"Создайте обращение: [{REPO_URL}/issues]({REPO_URL}/issues). Назовите id факта (серый id под строкой), что неверно, и документ, который это показывает. Факты исправляются в `brain/facts/`; эта страница пересобирается.")]
+        write(out / "briefs" / "factcheck.md", "\n".join(lines) + "\n")
+        # ---- student: courses and education
+        def is_course(e):
+            return e.get("direction") == "education" or e["id"].startswith("arcanum12th")
+        its = defaultdict(list)
+        excl = 0
+        for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted")):
+            if e.get("kind") not in ("work", "project", "organization", "channel") or not is_course(e):
+                continue
+            say = _say(x, ru)
+            if not say:
+                continue
+            if HEALTH.search(f"{x.get('claim', '')} {x.get('say_en', '')} {say}") and x["status"] != "refuted" and not (x.get("external") == "caveat" and NEG.search(x.get("say_en") or "")):
+                excl += 1
+                continue
+            its["lang" if LANGW.search(f"{x.get('say_en', '')} {say}") else "main"].append((e, x, say))
+        stats["student"] = len(its["main"]) + len(its["lang"])
+        lines = [f"# {T('Student and course-buyer brief', 'Справка для студента и покупателя курса')}\n", _intro(T),
+                 "\n" + T("This is information, not advice: no course promises a medical or health result, and nothing here does. Facts with health or medical claims are left out unless refuted or worded with a caveat.",
+                           "Это информация, а не совет: ни один курс не обещает медицинского или оздоровительного результата, и эта справка тоже. Факты о здоровье и медицине исключены, если они не опровергнуты и не даны с оговоркой."),
+                 f"\n## {T('Courses and status', 'Курсы и статус')} ({len(its['main'])})\n"]
+        _fact_block(lines, its["main"], ru, T)
+        lines.append(f"\n## {T('Language', 'Язык')} ({len(its['lang'])})\n")
+        if its["lang"]:
+            _fact_block(lines, its["lang"], ru, T)
+        else:
+            lines.append(T("not documented", "не задокументировано") + "\n")
+        cat = [(e, x, s) for e, x, s in its["main"] if "catalog" in x["id"]]
+        lines.append(f"\n## {T('Catalog', 'Каталог')}\n")
+        lines.append(T("The public course catalog is described by the `arcanum12th-education.courses-catalog-*` facts above (courses themselves stay closed).",
+                       "Публичный каталог курсов описан фактами `arcanum12th-education.courses-catalog-*` выше (сами курсы закрыты).") if cat else T("not documented", "не задокументировано"))
+        write(out / "briefs" / "student.md", "\n".join(lines) + "\n")
+        # ---- patents: only facts sourced to the Patents Hub
+        its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
+        fixed = {x["id"]: x for _, x, _ in its}
+        stats["patents"] = len(its)
+        lines = [f"# {T('Patent specialist brief', 'Справка для патентного специалиста')}\n", _intro(T),
+                 "\n" + T("Numbers, stages and dates below come only from facts sourced to the ASRP Patents Hub (`sources/legal/patents-hub`).",
+                           "Номера, стадии и даты ниже — только из фактов с источником в ASRP Patents Hub (`sources/legal/patents-hub`).") + "\n"]
+        for fid, en, r in (("kazpatent.filed-by-individuals-no-assignment", "No company rights are documented; applicants are individuals.", "Права компании не задокументированы; заявители — физические лица."),
+                           ("kazpatent.no-grant-documented", "No patents granted.", "Патентов не выдано.")):
+            if fid in fixed:
+                lines.append(f"- **{T(en, r)}** <sub>{fid}</sub>")
+        lines.append("")
+        _fact_block(lines, its, ru, T)
+        write(out / "briefs" / "patents.md", "\n".join(lines) + "\n")
+        # ---- data: machine-readable files, schema, licence, citation
+        stats["data"] = 0
+        lines = [f"# {T('Data user and developer brief', 'Справка для пользователя данных и разработчика')}\n",
+                 f"## {T('Files', 'Файлы')}\n",
+                 f"- `memory.json` — {T('JSON export of neurons, facts and links', 'JSON-выгрузка нейронов, фактов и связей')}: [{RAW}/memory.json]({RAW}/memory.json) ({T('in repo', 'в репозитории')}: [docs/data/memory.json]({up}docs/data/memory.json))",
+                 f"- `memory.jsonld` — {T('JSON-LD graph', 'граф JSON-LD')}: [{RAW}/memory.jsonld]({RAW}/memory.jsonld) ({T('in repo', 'в репозитории')}: [docs/data/memory.jsonld]({up}docs/data/memory.jsonld))",
+                 f"- `llms.txt` — {T('map for AI agents', 'карта для ИИ-агентов')}: [llms.txt]({up}llms.txt)",
+                 f"\n## {T('Schema', 'Схема')}\n", f"[rules/schema.md]({up}rules/schema.md) — {T('neurons, facts (status proven / stated / open / refuted; external ok / caveat / no), links, visibility', 'нейроны, факты (статус proven / stated / open / refuted; external ok / caveat / no), связи, видимость')}.",
+                 f"\n## {T('Licence', 'Лицензия')}\n",
+                 f"- [LICENSE]({up}LICENSE) — {T('CC BY 4.0: original text, tables, diagrams, metadata and documentation, unless stated otherwise', 'CC BY 4.0: оригинальные тексты, таблицы, схемы, метаданные и документация, если не указано иное')}.",
+                 f"- [LICENSE-CODE]({up}LICENSE-CODE) — {T('MIT: source code in tools/ and the graph viewer', 'MIT: исходный код в tools/ и просмотрщик графа')}.",
+                 f"\n## {T('How to cite', 'Как цитировать')}\n", f"[CITATION.cff]({up}CITATION.cff) — {T('use the reference as given there (GitHub: Cite this repository)', 'используйте ссылку как указано там (GitHub: Cite this repository)')}."]
+        write(out / "briefs" / "data.md", "\n".join(lines) + "\n")
+    EXTRA_STATS.update(stats)
+
+
+EXTRA_STATS = {}
+EXTRA_FN = extra_views
 
 
 def main():

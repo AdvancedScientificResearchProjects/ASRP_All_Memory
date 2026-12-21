@@ -32,9 +32,18 @@
 |---|---|
 | **Журналист** | [Справка для прессы](views/ru/briefs/media.md): только факты, допущенные наружу, утверждённая формулировка, оговорки<br>→ [Корпус прессы (EN)](pages/projects/asrp-press.md) |
 | **Исследователь** | [Публикации](publications/README.ru.md): работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки<br>→ [Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md) |
-| **ИИ-агент** | [`START.md`](START.md): как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)<br>→ [`llms.txt`](llms.txt) · [`memory.jsonld`](docs/data/memory.jsonld) |
+| **ИИ-агент в браузере** | [`llms.txt`](llms.txt): карта одним текстовым файлом<br>→ [`memory.jsonld`](docs/data/memory.jsonld) |
+| **ИИ-агент с терминалом** | [`START.md`](START.md): как ответить за 3–4 чтения; затем контракт [`AGENTS.md`](AGENTS.md)<br>→ [`brain/facts/`](brain/facts/) |
 | **Новичок** | [Справка для новичка](views/ru/briefs/newcomer.md): вводная справка по-русски<br>→ [Компания (EN)](pages/company.md) |
 | **Партнёр** | [Справка для партнёра](views/ru/briefs/partner.md): допущенные факты о продуктах и коммерции<br>→ [хаб экосистемы ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [Контакты](#контакты) |
+| **Инвестор / меценат** | [Справка для инвестора](views/ru/briefs/investor.md): допущенные факты о юрлицах и ИС; **ждёт юриста**<br>→ [Патентная справка](views/ru/briefs/patents.md) |
+| **Грантодатель / институт** | [Справка для грантов](views/ru/briefs/grant.md): допущенные факты об исследованиях и методах<br>→ [Справка о доказательствах](views/ru/briefs/evidence.md) |
+| **Учёный-скептик** | [Справка о доказательствах](views/ru/briefs/evidence.md): заявлено, задокументировано, измерено, повторено, по направлениям<br>→ [Утверждения](views/ru/claims.md) |
+| **Фактчекер** | [Справка для фактчекера](views/ru/briefs/factcheck.md): опровергнутое и открытое; как сообщить об ошибке<br>→ [Открытые вопросы](views/ru/open-questions.md) |
+| **Студент / покупатель курса** | [Справка для студента](views/ru/briefs/student.md): курсы и статус; без обещаний о здоровье<br>→ [Направления](pages/directions/README.ru.md) |
+| **Патентный специалист** | [Патентная справка](views/ru/briefs/patents.md): номера, стадии, даты из Patents Hub<br>→ [Публикации](publications/README.ru.md) |
+| **Пользователь данных / разработчик** | [Справка о данных](views/ru/briefs/data.md): JSON, JSON-LD, схема, лицензия, цитирование<br>→ [`rules/schema.md`](rules/schema.md) |
+| **Участник ASRP** | [Правила публикации](docs/agents/PUBLISHING.ru.md): что куда попадает<br>→ [Статусы фактов](rules/schema.md#2-facts--brainfactsentity-idyaml) |
 
 **Все разделы**
 
