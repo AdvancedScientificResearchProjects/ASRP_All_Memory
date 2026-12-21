@@ -85,7 +85,7 @@ def check(root):
             if path not in cards:
                 cards[path] = path.read_text()
             section = cards[path].partition("### `" + fid + "`")[2].split("\n### `", 1)[0].strip()
-            if not section.startswith(verdict(x)) or any(
+            if section.partition("\n\n- **Status:**")[0].strip() != x["claim"].strip() or any(
                 label + str(x[key]) not in section for key, label in (
                     ("say_en", "- **Say (EN):** "), ("say_ru", "- **Говорить (RU):** "))
                 if x.get(key)):

@@ -116,6 +116,21 @@ class IsolatedQuotes(unittest.TestCase):
                 "fixture.say_ru: missing standalone correction or verdict"
             ])
 
+    def test_card_body_must_match(self):
+        fact = {"id": "demo.bad", "status": "refuted", "external": "no",
+                "claim": "Refuted: missing data", "neuron": "demo"}
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            for path, value in {
+                    "docs/data/memory.json": json.dumps({"facts": [fact]}),
+                    "docs/data/memory.jsonld": json.dumps({"@graph": [
+                        {"@type": "Claim", "identifier": fact["id"], "text": fact["claim"]}]}),
+                    "docs/facts/demo.md": "### `demo.bad`\n\nRefuted: wrong body\n\n- **Status:** refuted",
+                    "llms.txt": "", "views/claims.md": "", "views/ru/claims.md": ""}.items():
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                (root / path).write_text(value)
+            self.assertEqual(q.check(root), ["demo.bad: missing verdict in fact card"])
+
     def test_qualified_cell(self):
         self.assertTrue(q.unsafe("JGT3H prereg"))
         row = "| a | unqualified | stated | no | unqualified | source |"
