@@ -139,10 +139,10 @@ facts:
     ask the corner owner before relying on either count. Counted with tools/import_corners.py content_corner() over press
     corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8). New version
     2026-12-21 (round 4 not_supported recheck): the claim is tied to snapshot 7bfc845 of 2026-12-19; main at 1aa6154 the same
-    day holds research links again (32 by our recount, 34 by astra''s; the count differs by method and is not used here).
+    day holds research links again (34 links in 24 documents, recounted by astra and dev over the 55 knowledge/documents YAML).
     Pointer: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1 -> catalogue tree at
     7bfc845 [also tree at 1aa6154].'
-  supersedes: asrp-press.k-bridges-2026-12-19@2026-12-19
+  supersedes: asrp-press.k-bridges-2026-12-13@2026-12-13
   origin: agent:2026-12-19
   also:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents
@@ -220,7 +220,7 @@ facts:
   as_of: '2026-12-14'
   checked: '2026-12-21'
   external: 'no'
-  supersedes: asrp-press.k-bridges@2026-12-09
+  supersedes: null
   origin: agent:2026-12-09
   also:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/4c0ae33a28c6fa9d5fdf042672dd4c6d2a6223ad/knowledge/documents

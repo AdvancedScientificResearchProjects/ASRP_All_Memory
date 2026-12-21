@@ -10,8 +10,8 @@ The only paper said to validate the device is ASRP's own self-published article 
 
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). According to the Research Hub, it received no independent review. Its uniqueness is not proven.
-- **Говорить (RU):** Статью об Inspira-X выпустило издание ASRP Science (DOI 10.66082/asrp-2026-001). По данным научного хаба, статья не проходила независимого рецензирования. Уникальность не доказана.
+- **Say (EN):** ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001), the only paper cited as validating the device. According to the Research Hub, it received no independent review.
+- **Говорить (RU):** Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001); это единственная работа, на которую ссылаются как на подтверждение устройства. По данным научного хаба, статья не проходила независимого рецензирования.
 - **Replaces:** `inspira-x.k-2@2026-12-07`
 
 <a id="inspira-x.k-3"></a>

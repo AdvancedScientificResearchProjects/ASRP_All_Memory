@@ -30,8 +30,8 @@ facts:
   checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981.
-  say_ru: LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981.
+  say_en: The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
+  say_ru: Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.
   supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21
   origin: agent:2026-11-20
   also:

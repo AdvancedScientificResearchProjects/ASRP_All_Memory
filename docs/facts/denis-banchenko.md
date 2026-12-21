@@ -55,7 +55,7 @@ The author says an acquaintance introduced him to Nikolai Kozyrev's works on the
 
 - **Status:** stated · **as of** 2021-06-22 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L29
-- **Say (EN):** According to the author, he first learned of Kozyrev's work on the nature of time from an acquaintance.
+- **Say (EN):** According to the author, he learned of Kozyrev's work on the nature of time from an acquaintance.
 - **Говорить (RU):** По словам автора, о работах Козырева о природе времени он узнал от знакомого.
 - **Replaces:** `denis-banchenko.kozyrev-introduction@2026-11-20`
 

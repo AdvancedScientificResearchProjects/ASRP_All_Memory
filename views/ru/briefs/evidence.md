@@ -9,6 +9,8 @@
 
 Записи с пометкой external ok или caveat. При цитировании сохраняйте оговорки.
 
+Опубликованные исследования с DOI по каждой теме рядом с тем, что заявляет ASRP: [Научный контекст](../../../pages/context/README.ru.md).
+
 ## [Карта доказательств](../evidence-map.md)
 
 Учитываются только отобранные публичные факты. Серии считаются по исходным данным, включая косвенные и отрицательные результаты. Количество серий не показывает, сколько раз подтверждён эффект. Для внешнего повтора нужна отдельная проверка того же исхода. Ноль означает, что в выборке такой проверки нет.
@@ -514,7 +516,7 @@
 
 <details><summary><b>Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934</b> (2)</summary>
 
-- Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезоэффекта и пироэффекта. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
+- Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезо- и пироэффекта. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.reading](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.reading)</sub>
 - Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A. (с оговоркой) <sub>[ref-beevers-lipson-1934-cuso4.record](../../../docs/facts/ref-beevers-lipson-1934-cuso4.md#ref-beevers-lipson-1934-cuso4.record)</sub>
 
 </details>
@@ -604,7 +606,7 @@
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
 - Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981. (с оговоркой) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -721,7 +723,7 @@
 </details>
 
 
-Нейроны без направления: фактов 124, не оцениваются.
+Нейроны без направления: фактов 125, не оцениваются.
 
 ## Воспроизводится ли расчёт?
 

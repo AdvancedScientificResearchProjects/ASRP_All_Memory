@@ -28,7 +28,7 @@ facts:
   say_en: Copper sulphate pentahydrate (CuSO4·5H2O) is triclinic and centrosymmetric (class -1; structure by Beevers and Lipson,
     1934), so by symmetry it has no bulk linear piezoelectric or pyroelectric effect.
   say_ru: Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934),
-    поэтому по симметрии у него нет объёмного линейного пьезоэффекта и пироэффекта.
+    поэтому по симметрии у него нет объёмного линейного пьезо- и пироэффекта.
   supersedes: ref-beevers-lipson-1934-cuso4.reading@2026-12-20
   origin: agent:2026-12-20
   note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-21

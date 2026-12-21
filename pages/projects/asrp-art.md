@@ -57,6 +57,11 @@ ASRP.art is an ASRP project; ASRP describes its planned method as recording the 
 - Whether any other application belongs to the ASRP.art patent family, and its status.
 - Reviewer records.
 
+## Research context
+What published research with a DOI reports on these topics ([all topics](../context/README.md)):
+- [Biosignals and reactions to art](../context/axionetic-art-biosensing.md) · [RU](../context/axionetic-art-biosensing.ru.md)
+- [SPR (Sensing Platform of Reactions) and surface plasmon resonance](../context/spr-sensing-platform.md) · [RU](../context/spr-sensing-platform.ru.md)
+
 ## Built on
 - [[banchenko-dream-research]], [[drift-patent]], [[kapusta-money]], [[artifacts-lecture-2020-03-22]], [[asrp-tech]]
 

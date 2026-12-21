@@ -279,7 +279,7 @@ Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x 
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
-- **Say (EN):** At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is -8.48 % (agent recount from frames, not in the study report).
+- **Say (EN):** At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
 - **Говорить (RU):** При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
 - **Replaces:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21`
 

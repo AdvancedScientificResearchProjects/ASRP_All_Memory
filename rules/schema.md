@@ -153,6 +153,9 @@ No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
 Reference pages — `pages/glossary.md`, `pages/chronology.md`, `pages/definitions.md` (+ `definitions.ru.md`): front matter
 `type: reference`, no neuron id. They cite only facts with `external: ok | caveat` (check.py enforces), every row or
 sentence carries its `[f:<id>]`, `[[id]]` must be a neuron. They are not counted as story pages.
+Research-context pages — `pages/context/<topic>.md` + `<topic>.ru.md`, `type: reference`: what ASRP states (public facts only),
+what published research reports (peer-reviewed articles with a DOI only, scope as narrow as the source), comparable
+independent work, comparison, limits. Neutral wording; no advice; no verdict words.
 
 ## 7. Speech rules — `rules/speech.yaml`
 `{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
@@ -295,6 +298,18 @@ current, future, expired, historical. Замена даёт superseded. Свеж
 supports, доступный источник, current, fresh и отсутствие нерешённых возражений.
 Устаревшие, отозванные и опровергнутые значения получают deprecated, остальные normal.
 Состояние не записывается в журнал.
+
+Документальные события проектов имеют отдельный ключ `claim` с префиксом
+`project.`, тип `documented`, допуск `caveat`, список публичных карточек `projects`
+и метку `milestone`. Один документальный факт может относиться к нескольким карточкам.
+Дата берётся из указанной строки документа с точностью до дня. Ссылка закрепляет
+SHA публичного снимка и номер строки, отражённые в `revision` и `source`.
+Для `preregistration-plan` указанная дата означает срок из заявленного плана,
+а для `osf-interpretation-corrected` — дату исправления трактовки записи OSF.
+Оба события имеют тип `documented`. Для плана разрешены закреплённые строки
+страницы семейства исследований в публичном Research Hub.
+Страницы проектов показывают хронологию и ссылки на доступную историю утверждений.
+Событие проекта не изменяет состояние связанного исследовательского утверждения.
 
 Для проверки сравнить с предыдущим журналом через `python3 tools/evolution.py --base OLD.jsonl`.
 Добавить пару (длина файла в байтах, SHA-256) к CHECKPOINTS, сохранив предыдущие пары.

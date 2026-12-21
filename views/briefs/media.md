@@ -60,7 +60,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
-- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity. (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
 - Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>[asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
 - ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
@@ -274,7 +274,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
 - External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 

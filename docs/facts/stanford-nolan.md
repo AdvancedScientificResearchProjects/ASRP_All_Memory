@@ -10,6 +10,6 @@ Claim: Stanford/Nolan 'admin handoff'. As of 2026-11-19 the study graph holds se
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L107-L109
-- **Say (EN):** No contact with Stanford/Nolan and no handover of materials is documented; the study graph holds separate records for them (as of 2026-11-19).
-- **Говорить (RU):** Контакт со Stanford/Nolan и передача материалов не задокументированы; в графе исследования есть отдельные записи о них (на 19.11.2026).
+- **Say (EN):** The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19).
+- **Говорить (RU):** Граф исследования утверждает «передачу администрации» Stanford/Nolan (февраль 2026), но переписка и передача материалов не задокументированы (на 19.11.2026).
 - **Replaces:** `stanford-nolan.c22-admin-handoff@2026-11-20`

@@ -9,6 +9,8 @@
 
 These records are marked external ok or caveat. Keep the caveats when quoting them.
 
+Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).
+
 ## [Evidence map](../evidence-map.md)
 
 Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
@@ -604,7 +606,7 @@ Studies by others that the memory records; not rated on the ladder.
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
 - External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 
@@ -721,7 +723,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 124 facts, not rated.
+Neurons without a direction: 125 facts, not rated.
 
 ## Does the calculation reproduce?
 

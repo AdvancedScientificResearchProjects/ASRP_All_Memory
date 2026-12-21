@@ -31,7 +31,7 @@ facts:
   say_ru: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
   supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
   origin: closed ASRP materials
-  note: 'no primary source found New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
+  note: 'no primary source found. New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
     2026-07-14; doi.org and DataCite return HTTP 404 for 10.31219/osf.io/trbq5 on 2026-12-21; JGUBD is a separate live registration
     (OSF API).'
   also:

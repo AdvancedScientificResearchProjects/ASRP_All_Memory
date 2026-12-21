@@ -56,7 +56,13 @@ These records are marked external ok or caveat. Keep corrections, open questions
 </details>
 
 
-## open (12)
+## open (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
+
+- Claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Open: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update. (caveat) <sub>[asrp.ror-location-review](../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")</b> (1)</summary>
 

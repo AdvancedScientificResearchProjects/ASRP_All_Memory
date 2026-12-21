@@ -42,7 +42,7 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-21'
   external: 'no'
-  say_en: The Research Hub registry states that the article is not a clinical validation in the regulatory sense.
+  say_en: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
   say_ru: Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
   ledger: C18
   supersedes: pub-inspira-x-validation.c18-validated@2026-11-20

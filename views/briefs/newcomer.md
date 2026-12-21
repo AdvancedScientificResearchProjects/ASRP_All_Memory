@@ -87,7 +87,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (3)</summary>
 
-- ASRP's ROR identifier is 03v7hjb52 (https://ror.org/03v7hjb52). (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
+- ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity. (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
 - Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>[asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
 - ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
@@ -203,7 +203,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - In the 2021 series his name appears with the title 'Lord' in photo credits and hashtags. (caveat) <sub>[denis-banchenko.byline-lord](../../docs/facts/denis-banchenko.md#denis-banchenko.byline-lord)</sub>
 - By his own account, the events of his childhood took place in Jambyl (now Taraz), Kazakhstan. (caveat) <sub>[denis-banchenko.childhood-jambyl](../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-jambyl)</sub>
 - As a child he read Soviet popular-science magazines and Znanie brochures. (caveat) <sub>[denis-banchenko.childhood-reading](../../docs/facts/denis-banchenko.md#denis-banchenko.childhood-reading)</sub>
-- According to the author, he first learned of Kozyrev's work on the nature of time from an acquaintance. (caveat) <sub>[denis-banchenko.kozyrev-introduction](../../docs/facts/denis-banchenko.md#denis-banchenko.kozyrev-introduction)</sub>
+- According to the author, he learned of Kozyrev's work on the nature of time from an acquaintance. (caveat) <sub>[denis-banchenko.kozyrev-introduction](../../docs/facts/denis-banchenko.md#denis-banchenko.kozyrev-introduction)</sub>
 - He describes a decades-long personal interest in UAP. (caveat) <sub>[denis-banchenko.long-term-uap-interest](../../docs/facts/denis-banchenko.md#denis-banchenko.long-term-uap-interest)</sub>
 - ORCID iD: 0000-0002-1286-2981. <sub>[denis-banchenko.orcid](../../docs/facts/denis-banchenko.md#denis-banchenko.orcid)</sub>
 - The series includes a two-part podcast about higher civilizations. (caveat) <sub>[denis-banchenko.podcast-higher-civilizations](../../docs/facts/denis-banchenko.md#denis-banchenko.podcast-higher-civilizations)</sub>
@@ -367,7 +367,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000</b> (2)</summary>
 
 - External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020. <sub>[ref-laberge-2000-lucid-dreaming.doi](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.doi)</sub>
-- LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
+- The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981. (caveat) <sub>[ref-laberge-2000-lucid-dreaming.what-it-is](../../docs/facts/ref-laberge-2000-lucid-dreaming.md#ref-laberge-2000-lucid-dreaming.what-it-is)</sub>
 
 </details>
 

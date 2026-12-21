@@ -277,7 +277,7 @@ def schema():
     import check_osf_pages
     err.extend(check_osf_pages.check(ROOT))
     pages = 0
-    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md",
+    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
@@ -317,6 +317,10 @@ def schema():
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
     if not err:
+        run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                              "-p", "test_migrate_vnext_corpus.py"], cwd=ROOT)
+        if run.returncode:
+            err.append("ADR-0014 corpus round trip failed")
         import check_constraints
         try:
             err.extend(check_constraints.check(*check_constraints.load()))

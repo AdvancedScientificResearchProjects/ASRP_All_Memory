@@ -9094,18 +9094,38 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-id",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-id",
    "identifier": "asrp.ror-id",
-   "text": "The Research Organization Registry (ROR) lists Advanced Scientific Research Projects under the identifier https://ror.org/03v7hjb52; the ASRP Research Hub uses the same id as its Organization @id.",
+   "text": "ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
    },
-   "citation": "https://ror.org/03v7hjb52",
-   "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-19",
+   "citation": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.ror-location-review",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.ror-location-review",
+   "identifier": "asrp.ror-location-review",
+   "text": "ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record?",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp"
+   },
+   "citation": "https://api.ror.org/v2/organizations/03v7hjb52",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: open",
     "external use: caveat"
    ]
   },
@@ -13554,7 +13574,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.medium-split-recomputed",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.medium-split-recomputed",
    "identifier": "hyperbolic-saccharomyces.medium-split-recomputed",
-   "text": "Not for outside use (status: stated): Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium, which the 2026-06-09 report does not show; mean per field: in neutral medium CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %); in nutrient medium CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0 in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document — At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is -8.48 % (agent recount from frames, not in the study report)",
+   "text": "Not for outside use (status: stated): Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) of the 100x counts of cycles 2-3 split by medium, which the 2026-06-09 report does not show; mean per field: in neutral medium CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %); in nutrient medium CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %). Dish means for CH17: cycle 2 neutral 286 and 350, nutrient 104 and 119; cycle 3 neutral 237 and 269, nutrient 121 and 71. CH17 is above CH0 in both media, far more in the neutral medium; the CH21 deficit sits mainly in the nutrient dishes. Not in any study document — At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
@@ -14034,7 +14054,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-inspira-x.k-2",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.k-2",
    "identifier": "inspira-x.k-2",
-   "text": "Not for outside use (status: stated): The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001) — ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). According to the Research Hub, it received no independent review. Its uniqueness is not proven",
+   "text": "Not for outside use (status: stated): The only paper said to validate the device is ASRP's own self-published article (DOI 10.66082/asrp-2026-001) — ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001), the only paper cited as validating the device. According to the Research Hub, it received no independent review",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
@@ -18474,7 +18494,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-inspira-x-validation.c18-validated",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated",
    "identifier": "pub-inspira-x-validation.c18-validated",
-   "text": "Refuted: The Research Hub registry states that the article is not a clinical validation in the regulatory sense (claim record: 'Inspira-X is clinically validated'; the article validates the respiratory biosensor of the DAAT stack)",
+   "text": "Refuted: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense (claim record: 'Inspira-X is clinically validated'; the article validates the respiratory biosensor of the DAAT stack)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-inspira-x-validation"
    },
@@ -23414,7 +23434,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-stanford-nolan.c22-admin-handoff",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/stanford-nolan.md#stanford-nolan.c22-admin-handoff",
    "identifier": "stanford-nolan.c22-admin-handoff",
-   "text": "Not for outside use (status: stated): Stanford/Nolan 'admin handoff'. As of 2026-11-19 the study graph holds separate records for Nolan (external person p-nolan) and Stanford (institution and outreach track); they do not confirm a contact or a handover of materials, and no correspondence is documented — No contact with Stanford/Nolan and no handover of materials is documented; the study graph holds separate records for them (as of 2026-11-19)",
+   "text": "Not for outside use (status: stated): Stanford/Nolan 'admin handoff'. As of 2026-11-19 the study graph holds separate records for Nolan (external person p-nolan) and Stanford (institution and outreach track); they do not confirm a contact or a handover of materials, and no correspondence is documented — The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-stanford-nolan"
    },

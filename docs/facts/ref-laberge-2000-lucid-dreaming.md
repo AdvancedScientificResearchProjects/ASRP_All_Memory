@@ -22,6 +22,6 @@ The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in B
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.1017/S0140525X00574020
-- **Say (EN):** LaBerge 2000 is a Brief Report; the experiment is LaBerge et al. 1981.
-- **Говорить (RU):** LaBerge 2000 — краткое сообщение (Brief Report); сам эксперимент — LaBerge и др., 1981.
+- **Say (EN):** The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
+- **Говорить (RU):** Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.
 - **Replaces:** `ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21`
