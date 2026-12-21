@@ -279,14 +279,18 @@ facts:
     (media to school upsell, journal to shop); the only 'realised' example is one neurointerface banner click-through purchase
     with an affiliate commission, with no amount or receipt.
   status: stated
-  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:67-84
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:77
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:87-93
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:98
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Banner cross-promotion is a design; one affiliate sale is claimed without records.
   say_ru: Перекрёстные баннеры — это замысел; одна партнёрская продажа заявлена без документов.
   supersedes: null
   origin: agent:whole-2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): PATHS_TO_MONEY_PRODUCTS.md:67-84 -> PATHS_TO_MONEY_PRODUCTS.md:77"
 - id: asrp-media.about-us-seven-topics-stated
   claim: The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence
     table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
@@ -701,13 +705,12 @@ facts:
   claim: 'The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications;
     link check as of 2026-12-14: 51 live, 5 not found, 5 not checked yet.'
   status: stated
-  source: sources/press/README.md:10
+  source: sources/press/README.md:11
   as_of: '2026-12-14'
-  checked: '2026-12-19'
+  checked: '2026-12-21'
   external: caveat
   say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.'
   say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.'
   supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
   origin: agent:2026-12-19
-  note: Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older.
-    The earlier count (29 mentions to 2024-06-10) was right for its as_of.
+  note: "Read from the press repository README as of 2026-12-19 (commit 874b695); the memory pin of sources/press may be older. The earlier count (29 mentions to 2024-06-10) was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11"

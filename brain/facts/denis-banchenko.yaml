@@ -33,16 +33,19 @@ facts:
     | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the
     ASRP platform existed.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
+  source: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:75
   also:
-  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:162
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:137
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:163
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: Before the ASRP school platform, Banchenko taught his own online courses on dreaming and artifacts in 2020.
   say_ru: До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году.
   supersedes: null
   origin: fill:G1
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:134 -> content.en.md:75"
   verified_by: provenance-auditor
 - id: denis-banchenko.wrote-way-home-series
   claim: Banchenko is named as the author of the 'How I found my way home' series (June 2021).

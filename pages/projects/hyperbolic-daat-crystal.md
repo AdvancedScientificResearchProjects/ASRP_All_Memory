@@ -19,7 +19,7 @@ visibility: public
 # DAAT Crystal study
 
 ## What it is
-The DAAT Crystal study is an ASRP study; what it measures is not recorded in public facts. The dated texts the study lists as its ASRP articles are: a 2025 course article on crystals and chakras and a 2026 two-part crystal-biology hypothesis text, with the name DAAT older still [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). ASRP states that osf.io/m9h6g is the DAAT Crystal protocol v1.3 of March 2026; memory has not checked it live [f:hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g). No measurement or result is recorded in public facts.
+The DAAT Crystal study is an ASRP study; what it measures is not recorded in public facts. The dated texts the study lists as its ASRP articles are: a 2025 course article on crystals and chakras and a 2026 two-part crystal-biology hypothesis text, with the name DAAT older still [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). No measurement or result is recorded in public facts.
 
 ## Study card
 | Field | Value |
@@ -29,7 +29,7 @@ The DAAT Crystal study is an ASRP study; what it measures is not recorded in pub
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| Pre-registration | ASRP states osf.io/m9h6g is the protocol v1.3 (March 2026), not live-checked in memory [f:hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g). Whether it is a registration, and whether it predates any data, is not documented in public facts. |
+| OSF record | OSF API, 2026-12-21. The identifier [m9h6g](https://api.osf.io/v2/guids/m9h6g/) identifies a user account. It does not identify a DAAT protocol. |
 | Raw data public | Not documented in public facts. |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
@@ -42,7 +42,7 @@ The DAAT Crystal study is an ASRP study; what it measures is not recorded in pub
 | none | No result number is recorded for this study in public facts | not documented | not documented |
 
 ## Known problems recorded in memory
-- The protocol identifier was not live-checked in memory [f:hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g).
+- The cited OSF identifier cannot establish the protocol version or its date.
 - The DAAT study lists the crystal-and-chakras article and the hypothesis text as its ASRP articles [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras); the study's own methods are not recorded in public facts.
 
 ## What it does not show
@@ -50,7 +50,7 @@ The DAAT Crystal study is an ASRP study; what it measures is not recorded in pub
 
 ## Not documented
 - What the study measures, crystal composition and growth method.
-- Whether the protocol record is publicly readable.
+- A public identifier for a dated protocol or registration.
 
 ## Built on
 - [[hyperbolic-field]], [[hyperbolic-field-theory]], [[study-toolchain]], [[assembly-point-lecture-2020]], [[crystals-chakras-article-2025]], [[era-2020-school]], [[daat-crystal]]

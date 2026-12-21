@@ -211,11 +211,14 @@ facts:
     disclaimer "The use of drugs or plant substances may have side effects and should be agreed upon with a doctor. This article
     does not encourage independent experiments."'
   status: stated
-  source: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:3-17
+  source: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:9-13
   also:
+  - sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:19
+  - sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:21
+  - sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:5-6
   - sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:11
   as_of: '2023-09-22'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical
@@ -224,6 +227,7 @@ facts:
     оговорку; не подавать как совет.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13"
 - id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
   claim: 'tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
     "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions
@@ -283,11 +287,14 @@ facts:
     a first-person account of two failed attempts to fund the Body Food System nutrition concept (word of mouth; then a Finnish
     startup studio), with a registered "vision document".'
   status: stated
-  source: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:20-34
+  source: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:19
   also:
+  - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:28
+  - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:30
+  - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:38
   - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:11
   as_of: '2023-09-15'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party
@@ -296,6 +303,7 @@ facts:
     и слова о третьих лицах — внутреннее.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:20-34 -> article.en.md:19"
 - id: press-mentions-archive-2021-2024.2024-01-10-postnews-sleep
   claim: 'postnews.ru, "How Sleep Quality Affects Health" (archive date 2024-01-10; PROBABLE match, no date on the page):
     Denis Banchenko quoted as head of the research group; cites a cold-virus study of 153 volunteers (those sleeping under

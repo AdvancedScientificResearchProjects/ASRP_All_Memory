@@ -140,8 +140,8 @@ The earliest text that describes processing blood plasma in hyperbolically modul
 
 The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers the timing question with 'Registration prior to creation of data', while the plasma data README dates the first session 2026-01-24; the two records disagree by one day. One answer field still holds the unedited OSF template example (cane sugar, 'brownie enjoyment index').
 
-- **Status:** proven · **as of** 2026-11-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: no
+- **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration of the results reported later.
 - **Говорить (RU):** Рамочная регистрация OSF по плазме и первая сессия сбора данных разнесены на один день; это не предрегистрация позднее описанных результатов.
 
@@ -255,8 +255,8 @@ An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into 
 
 On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data file or report changed.
 
-- **Status:** stated · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/6f4f4b695fd7a26796eb9503bc2f215ab5f899f2/guide/EVIDENCE.md#L48
+- **Status:** stated · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
 - **Say (EN):** The plasma study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий исследования плазмы открыт на GitHub.
 
@@ -288,8 +288,8 @@ Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min
 
 Clocks: photo EXIF times and protocol times mismatch for several donors (photos before or within the irradiation window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date 25.01.2026 vs an earlier donor log.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/data/
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше/вместе с окном облучения у четырёх; сдвиг ≈3 ч согласовал бы, но не задокументирован) — ось времени свёртывания построить нельзя; дата OSF 25.01.2026 против более раннего лога донора
 
@@ -310,8 +310,8 @@ Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 'samples', 
 
 Within reports: the 02-25 report says ch19 has highest lysis but its table gives ch21 higher (0.626 vs 0.595); 03-12 ranks ch19 > ch21 > control though Gemini's row has control 26.3 % above ch21 15.8 %; issue 5 fibrinogen 'In Progress' yet r=0.72; PT/APTT 'Complete' with 'planned' folders; '8 LLM+CV models' vs 4 provider families.
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/reports/
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
 - **Say (EN):** Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21 > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72; PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров
 

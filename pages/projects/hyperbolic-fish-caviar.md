@@ -29,7 +29,7 @@ The fish caviar study is named in ASRP's hyperbolic-field study family. The rese
 | Sample | Not documented in public facts. |
 | Intervention | Not documented in public facts. |
 | Outcome measures | Not documented in public facts. |
-| Pre-registration | A pre-registration is declared in memory as also covering this study [f:hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h). The hub lists it only as a planned registration whose status is not recorded [f:hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared). Which OSF record the declared identifier resolves to, and whether it was made before or after data, is not documented in public facts; the identifier is therefore not repeated here. |
+| OSF record | OSF API, 2026-12-21. [osf.io/jgt3h](https://api.osf.io/v2/nodes/jgt3h/) is an OSF project on yeast, not a registration. It does not establish pre-registration of this study. |
 | Raw data public | Not documented in public facts. |
 | Code public | Not documented in public facts. |
 | Independent replication | None recorded [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). |
@@ -42,14 +42,14 @@ The fish caviar study is named in ASRP's hyperbolic-field study family. The rese
 | none | No number is recorded for this study in public facts | not documented | not documented |
 
 ## Known problems recorded in memory
-- The hub gives the registration only as planned, with status not recorded [f:hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared); memory declares a pre-registration as existing [f:hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h). The two statements are not reconciled in public facts.
+- A project DOI alone does not verify registration or timing relative to data collection.
 
 ## What it does not show
 - Any result: none is claimed or recorded in public facts.
 
 ## Not documented
 - Hypothesis, design, sample, intervention and outcomes.
-- Which OSF record the declared pre-registration refers to.
+- A dated registration record for the fish-caviar study.
 
 ## Built on
 - Not documented.

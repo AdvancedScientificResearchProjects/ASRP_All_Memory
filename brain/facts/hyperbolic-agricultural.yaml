@@ -307,14 +307,17 @@ facts:
     Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has been
     run.'
   status: proven
-  source: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:41
+  source: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:17
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:35-42
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
   say_ru: В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): DESIGN.md:41 -> DESIGN.md:17"
 - id: hyperbolic-agricultural.microscopy-07-03-details
   claim: In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146
     against 0.094 for control (34 frames), and a negative-control classifier on brightness, zoom and colour alone scored 0.418

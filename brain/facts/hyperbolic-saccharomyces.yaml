@@ -540,18 +540,19 @@ facts:
     irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported.
     Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
   status: proven
-  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:27
+  source: https://doi.org/10.17605/OSF.IO/GWA9E
   also:
-  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:12
-  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:23
-  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:25
+  - https://api.osf.io/v2/registrations/gwa9e/
+  - https://api.datacite.org/dois/10.17605/osf.io/gwa9e
+  - sources/research-hub/studies/hyperbolic-saccharomyces/guide/DESIGN.md:46
   as_of: '2026-11-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
   say_en: The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
   say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:27 -> https://doi.org/10.17605/OSF.IO/GWA9E; also + DESIGN.md:46 (yeast-side attribution). The reading note asrp2026chrono_osf.md is not in the repository at the pin or on main; the sentence about it awaits the claim-narrowing PR."
   basis: registration text (public OSF API) plus ASRP documents
 - id: hyperbolic-saccharomyces.literature-base-40
   claim: 'The yeast study''s literature base (references/sources.json, 2026-11-20) has 40 sources, 38 verified against Crossref,
@@ -576,9 +577,9 @@ facts:
     in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and
     the CH19 division-rate hypothesis is not supported.
   status: stated
-  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:5-9
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S.
     cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells
@@ -588,7 +589,7 @@ facts:
     и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх
     при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным
     сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
-  note: Thesis of knowledge corner hyperbolic-saccharomyces (asrp-knowledge/1.0), global id hyperbolic-saccharomyces:t-main.
+  note: "Thesis of knowledge corner hyperbolic-saccharomyces (asrp-knowledge/1.0), global id hyperbolic-saccharomyces:t-main; pointer fixed 2026-12-21 (round 3 verify): argument.yaml:4 -> argument.yaml:5-9"
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
 - id: hyperbolic-saccharomyces.k-evidence

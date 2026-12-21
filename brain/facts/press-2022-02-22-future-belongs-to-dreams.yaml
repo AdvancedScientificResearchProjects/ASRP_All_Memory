@@ -21,11 +21,12 @@ facts:
     from his own funds", and that the launch "will be accompanied by the release of" an NFT token; the archive links it to
     the same AiF URL only as a PROBABLE match needing manual check.
   status: stated
-  source: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:5-9
+  source: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13
   also:
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
+  - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:15
   as_of: '2022-01-18'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A January 2022 item announced a privately funded joint experiment with a RAS laboratory; outcome not documented,
@@ -34,3 +35,4 @@ facts:
     задокументирован, исходный URL — лишь вероятное совпадение.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13"

@@ -232,9 +232,9 @@ facts:
     window for four; a 3 h shift would reconcile but is undocumented), so a clotting-time axis cannot be built; OSF date 25.01.2026
     vs an earlier donor log.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/data/
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: 'Часы: EXIF-метки фото и протокольные времена не совпадают у нескольких доноров (фото раньше/вместе с окном облучения
@@ -243,6 +243,7 @@ facts:
   ledger: BLP-2
   supersedes: null
   origin: closed ASRP materials
+  note: "pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...n/original_research/data/ -> https://github.com/Advanc...7b/original_research/data"
 - id: hyperbolic-blood-plasma.oq-blp-3
   claim: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples'', 19 triplets from 5 donors, ''41
     unique comparison sets''; 24 vs 34 multichannel photos (24+10 reconciles, an inference); p 0.027 vs exact 0.024; the 0.027
@@ -264,9 +265,12 @@ facts:
     ranks ch19 > ch21 > control though Gemini''s row has control 26.3 % above ch21 15.8 %; issue 5 fibrinogen ''In Progress''
     yet r=0.72; PT/APTT ''Complete'' with ''planned'' folders; ''8 LLM+CV models'' vs 4 provider families.'
   status: open
-  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/original_research/reports/
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L96
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-02-25_ai-analysis/report_en.md#L99
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-21'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: 'Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21
@@ -275,6 +279,7 @@ facts:
   ledger: BLP-4
   supersedes: null
   origin: closed ASRP materials
+  note: "pointer fixed 2026-12-21 (round 3 verify): https://github.com/Advanc...riginal_research/reports/ -> https://github.com/Advanc...original_research/reports; also + report_en.md#L96, #L99 (02-25 lysis row and ch19 sentence)"
 - id: hyperbolic-blood-plasma.oq-blp-7
   claim: The mirror README (423 lines) differs from the root README (504 in the earlier version); issues 4, 7, 9 exist only
     as table rows.
@@ -417,27 +422,31 @@ facts:
     (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data
     file or report changed.'
   status: stated
-  source: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/guide/EVIDENCE.md:48
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/pull/13/files
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The plasma study repository is public on GitHub.
   say_ru: Репозиторий исследования плазмы открыт на GitHub.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): EVIDENCE.md:48 -> https://github.com/Advanc...796eb9503bc2f215ab5f899f2"
 - id: hyperbolic-blood-plasma.gwa9e-timing-field
   claim: The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers
     the timing question with 'Registration prior to creation of data', while the plasma data README dates the first session
     2026-01-24; the two records disagree by one day. One answer field still holds the unedited OSF template example (cane
     sugar, 'brownie enjoyment index').
   status: proven
-  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:14
+  source: https://doi.org/10.17605/OSF.IO/GWA9E
   also:
-  - ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/references/notes/asrp2026chrono_osf.md:12
+  - https://api.osf.io/v2/registrations/gwa9e/
+  - https://api.datacite.org/dois/10.17605/osf.io/gwa9e
   - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/data/README.md:24
   as_of: '2026-11-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The plasma OSF framework registration and the first data session are one day apart; it is not a pre-registration
     of the results reported later.
@@ -445,6 +454,7 @@ facts:
     описанных результатов.
   supersedes: null
   origin: agent:2026-11-21
+  note: "pointer fixed 2026-12-21 (round 3 verify): asrp2026chrono_osf.md:14 -> https://doi.org/10.17605/OSF.IO/GWA9E"
   basis: registration text (public OSF API)
 - id: hyperbolic-blood-plasma.readme-no-coagulation-measure
   claim: Since the README rewrite of 2026-11-19 the study front page says there is no clotting-time, fibrinogen, D-dimer,

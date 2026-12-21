@@ -30,8 +30,8 @@ Method as described: EEG diagnostics to find individual frequency characteristic
 
 The sleep-physiology passage contains errors: it calls sleep spindles "alpha waves of 12-14 Hz" (spindles are sigma-band activity), dates Berger's first human EEG to 1928 (recorded 1924, published 1929) and says the brain "functions at a frequency of 20 Hz".
 
-- **Status:** stated · **as of** 2024-12-26 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21-L208
+- **Status:** stated · **as of** 2024-12-26 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21
 - **Say (EN):** Do not reuse the sleep-stage passage of this interview without correction.
 - **Говорить (RU):** Отрывок о стадиях сна из этого интервью без исправления не использовать.
 
