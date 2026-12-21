@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Проекты
 
-Нейронов видов `project`, `product`, `study`, `channel`: 58. Числа — публичные факты по статусам.
+Нейронов видов `project`, `product`, `study`, `channel`: 54. Числа — публичные факты по статусам.
 
 ## `project` (27)
 
@@ -69,19 +69,15 @@ generated: tools/build_public.py
 | Global forecasting system study<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic Field Platform Study<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
-## `channel` (28)
+## `channel` (24)
 
 Статусы: ■ задокументировано · □ заявлено · ┄ открыто · ✕ опровергнуто.
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| ASRPROMOS bot<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Facebook /asrp.tech/<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Instagram @asrp.media<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn group<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| LinkedIn group (собственный импринт ASRP)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| LinkedIn — ASRP<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (CTO engineering blog)<br>`active` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium (planned per-project)<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Medium @lorddenisbanchenko<br>`dormant` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
