@@ -2436,10 +2436,10 @@
 - from: hyperbolic-blood-plasma
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:71
+  source: sources/research-hub/knowledge/claims.yaml:90-102
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …; locator does not support the link at 353b63e; supporting line not found'
+  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …'
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: inspira-x

@@ -34739,8 +34739,8 @@
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:71",
+   "note": "agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …",
+   "source": "sources/research-hub/knowledge/claims.yaml:90-102",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
