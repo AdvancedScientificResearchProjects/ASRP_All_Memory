@@ -233,7 +233,7 @@ Claim: the term 'Quantum-Grade' in the name. It is not defined in the text.
 
 Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines).
 
-- **Status:** open · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** open · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L11
 - **Say (EN):** QTDSA is at concept stage; planned repo structure and team composition are not published.
 - **Говорить (RU):** Собственные статус-строки README

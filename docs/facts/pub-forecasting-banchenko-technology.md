@@ -52,7 +52,7 @@ Methods, as stated: a multilingual 'Dream Diary' web application; a contract wit
 
 Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
 
-- **Status:** stated · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** DOI 10.33425/2690-8077.1119.
 - **Говорить (RU):** DOI 10.33425/2690-8077.1119.

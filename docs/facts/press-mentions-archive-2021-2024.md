@@ -151,8 +151,8 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 
 Digest "Goods and Services on the Lucid Dream Market" (archive date 2023-09-22; live mirror at phasetoday.com, the qje.su original returns 404): a third-party summary of the group's market overview published in August 2023 in Moscow Economic Journal; it lists drugs, herbs, cocoa, essential oils and diet items said to help lucidity and ends with the disclaimer "The use of drugs or plant substances may have side effects and should be agreed upon with a doctor. This article does not encourage independent experiments."
 
-- **Status:** stated · **as of** 2023-09-22 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L3-L17
+- **Status:** stated · **as of** 2023-09-22 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L9-L13
 - **Say (EN):** The market-overview digest lists substances (galantamine and others) only as market items and carries its own medical disclaimer; never present them as advice.
 - **Говорить (RU):** Дайджест обзора рынка перечисляет вещества (галантамин и др.) только как товары рынка и сам содержит медицинскую оговорку; не подавать как совет.
 
@@ -195,8 +195,8 @@ tproger.ru, 2023-09-05, "From Pet Project to Scientific Research", by ASRP's CTO
 
 get-investor.ru, 2023-09-15, "Two Real Cases of Unsuccessful Investment Searches", co-authored by Denis Banchenko: a first-person account of two failed attempts to fund the Body Food System nutrition concept (word of mouth; then a Finnish startup studio), with a registered "vision document".
 
-- **Status:** stated · **as of** 2023-09-15 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L20-L34
+- **Status:** stated · **as of** 2023-09-15 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L19
 - **Say (EN):** A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 - **Говорить (RU):** Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 
