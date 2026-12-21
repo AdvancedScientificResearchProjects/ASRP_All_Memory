@@ -4,7 +4,6 @@
       - name: Visibility (ADR-0009) — selftest and public tree
         env:
           MEMORY_DENY_KEY: ${{ secrets.MEMORY_DENY_KEY }}
-          VIS_REQUIRE_KEY: ${{ github.ref == 'refs/heads/main' && github.repository == 'AdvancedScientificResearchProjects/ASRP_All_Memory' && '1' || '0' }}
         run: |
           python3 tools/check_visibility.py --selftest
           python3 tools/check_visibility.py

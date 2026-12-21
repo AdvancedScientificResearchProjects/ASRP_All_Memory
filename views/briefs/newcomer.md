@@ -1020,7 +1020,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 - ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
 - ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
 - ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious. (caveat) <sub>[asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
-- Early (2024) media text framed the forecasting idea before the first Kazpatent GFS filing. (caveat) <sub>[asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06)</sub>
+- An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025). (caveat) <sub>[asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06)</sub>
 
 </details>
 
@@ -1142,7 +1142,7 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 <details><summary><b>GFS — Global Forecasting System</b> (5)</summary>
 
 - GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. (caveat) <sub>[gfs.definition](../../docs/facts/gfs.md#gfs.definition)</sub>
-- The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent filing; this is a statement of the idea, not a validated result. (caveat) <sub>[gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06)</sub>
+- The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result. (caveat) <sub>[gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06)</sub>
 - The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. (caveat) <sub>[gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown)</sub>
 - The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect. (caveat) <sub>[gfs.paper-2024-self-critique](../../docs/facts/gfs.md#gfs.paper-2024-self-critique)</sub>
 - Each later ASRP paper in the forecasting line cites the earlier ones. <sub>[gfs.publication-chain-cites](../../docs/facts/gfs.md#gfs.publication-chain-cites)</sub>

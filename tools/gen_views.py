@@ -12,6 +12,8 @@ open-questions — open facts (what does not add up / waits for the owner)
 briefs/<role> — external-safe facts only (external ok|caveat) grouped by direction, in say_en / say_ru:
                 investor · grant · media · newcomer · partner
 """
+from __future__ import annotations
+
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -29,7 +31,14 @@ ROLES = {
 }
 
 
-PUBLIC = set()  # (neuron, fact id) of facts that have a card in docs/facts/ (same rule as tools/build_public.py load())
+PUBLIC = set()  # (neuron, fact id) of facts that have a card in docs/facts/
+PRIVATE_INVENTORY = re.compile(r"\.(repo|code)-")  # inventory of a private repository: internal, ADR-0009 D1
+
+
+def has_card(entity: dict | None, file_doc: dict, x: dict) -> bool:
+    """The one rule for "this fact is public and has a card in docs/facts/": used by tools/build_public.py load() and by the views."""
+    return bool(entity and entity.get("visibility") == "public" and file_doc.get("visibility", "public") == "public"
+                and x.get("visibility", "public") == "public" and not PRIVATE_INVENTORY.search(str(x.get("id"))))
 
 
 def load():
@@ -39,11 +48,10 @@ def load():
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = yaml.safe_load(f.read_text()) or {}
         for x in d.get("facts") or []:
-            if (d.get("visibility", "public") == "public" and x.get("visibility", "public") == "public"
-                    and ents.get(d.get("entity", f.stem), {}).get("visibility") == "public"):
+            if has_card(ents.get(d.get("entity", f.stem)), d, x):
                 PUBLIC.add((d.get("entity", f.stem), x.get("id")))
         for x in d.get("facts") or []:
-            if re.search(r"\.(repo|code)-", str(x.get("id"))):
+            if PRIVATE_INVENTORY.search(str(x.get("id"))):
                 continue  # inventory of a private repository (name, push date, contents): internal, ADR-0009 D1
             facts.append(dict(x, _e=d.get("entity", f.stem)))
     return ents, facts
