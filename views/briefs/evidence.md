@@ -725,9 +725,13 @@ Studies by others that the memory records; not rated on the ladder.
 
 Neurons without a direction: 125 facts, not rated.
 
+<a id="arithmetic-checks"></a>
+
 ## Does the calculation reproduce?
 
 Arithmetic checks on published numbers. Agreement is not independent replication.
+
+[The evidence map](../evidence-map.md) shows which records draw on the same data.
 
 - **[depends on the analysis](../../tools/reproductions/agro/sensitivity.tsv#L2)** · The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. [`hyperbolic-agricultural.reanalysis-area`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [code](../../tools/reproductions/agro/reproduce.py)
 - **[insufficient data](../../tools/reproductions/agro/results.tsv#L41)** · The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone. [`hyperbolic-agricultural.reanalysis-classifier`](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [code](../../tools/reproductions/agro/reproduce.py)

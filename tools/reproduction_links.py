@@ -52,7 +52,9 @@ def brief(facts, ru):
     title = 'Воспроизводится ли расчёт?' if ru else 'Does the calculation reproduce?'
     note = ('Сверка опубликованных чисел. Совпадение не подтверждает эффект независимо.'
             if ru else 'Arithmetic checks on published numbers. Agreement is not independent replication.')
-    items = ['## ' + title, '', note, '']
+    mapping = ('[Карта доказательств](../evidence-map.md) показывает, какие записи опираются на одни и те же данные.'
+               if ru else '[The evidence map](../evidence-map.md) shows which records draw on the same data.')
+    items = ['<a id="arithmetic-checks"></a>', '', '## ' + title, '', note, '', mapping, '']
     up = '../../../' if ru else '../../'
     for f in sorted(facts, key=lambda f: f['id']):
         if not f.get('reproduction') or f.get('external') not in ('ok', 'caveat'):
