@@ -1010,7 +1010,7 @@ def memory_json(D: dict) -> dict:
               "note": open_text(l.get("note"))} for l in D["strong"]]
     hyps = [{"from": l["from"], "to": l["to"], "kind": l.get("kind"), "weight": l.get("weight"),
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
-    facts = [{"id": x["id"], "neuron": x["_e"], "claim": open_text(x.get("claim")), "status": x.get("status"),
+    facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
               "source": open_text(x.get("source")),
               "as_of": str(x.get("as_of")), "checked": str(x.get("checked")), "external": x.get("external"),
               "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
@@ -1035,7 +1035,7 @@ def memory_json(D: dict) -> dict:
 
 FACT_FIELDS = {
     "id": "stable fact id <neuron>.<slug>; a new version keeps the id and names the old one in `supersedes` (id@as_of)",
-    "neuron": "id of the neuron the fact is about", "claim": "the checkable statement (EN)",
+    "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
     "as_of": "date the claim is true for", "checked": "last check against the source",
@@ -1150,21 +1150,15 @@ def memory_jsonld(D: dict) -> dict:
 
 
 def claim_text(x: dict):
-    """JSON-LD `text` of a fact. `claim` is raw data: a refuted fact keeps the false wording there (rules/schema.md) and an
-    `external: no` fact keeps a thesis that is not for outside use, so a reader of `text` alone would take it as an
-    assertion. For those two the verdict stays in the text itself; every other fact keeps its claim unchanged."""
-    claim = open_text(x.get("claim"))
-    refuted, internal = x.get("status") == "refuted", x.get("external") == "no"
-    if not (refuted or internal):
-        return claim
-    norm = lambda t: re.sub(r"\s+", " ", re.sub(r"^Claim:\s*", "", str(t or ""))).strip().rstrip(".").strip()
-    claim, say = norm(claim), norm(open_text(x.get("say_en")))
+    """A machine-readable quotation must stand alone. Keep the disputed wording in YAML."""
+    refuted = x.get("status") == "refuted"
+    if not refuted and x.get("external") != "no":
+        return open_text(x.get("claim"))
+    say = re.sub(r"\s+", " ", str(open_text(x.get("say_en")) or "")).strip()
     if refuted:
-        return f"Refuted: {say} (claim record: {claim})" if say else f"Refuted (claim record: {claim})"
-    head = f"Not for outside use (status: {SW('en', x.get('status'))}): {claim}"
-    if not say or say == claim:
-        return head
-    return head + (". " if " \u2014 " in say else " \u2014 ") + say
+        return "Refuted: " + (say or "See the correction in the linked record.")
+    return f"Not for outside use (status: {SW('en', x.get('status'))}): " + (
+        say or "No approved public wording. See the linked record.")
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
