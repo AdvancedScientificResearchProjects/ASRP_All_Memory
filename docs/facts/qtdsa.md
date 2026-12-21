@@ -67,7 +67,7 @@ Not for outside use (status: stated): The QTDSA record describes a concept and s
 - **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L130
 - **Say (EN):** Not for outside use (status: stated): The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports no hardware, firmware or measurement data.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании, прошивке и данные измерений отсутствуют.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): QTDSA представлен как концепция и спецификация. Числа обозначают проектные цели. Согласно описанию, оборудование не изготовлено, прошивка не разработана, данных измерений нет.
 - **Replaces:** `qtdsa.k-concept-stage@2026-12-07`
 
 <a id="qtdsa.k-context"></a>
