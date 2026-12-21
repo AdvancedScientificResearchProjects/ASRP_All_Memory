@@ -23,12 +23,12 @@ facts:
     distance and computable "using the same formulas" as gravity between planets. This is the author''s doctrine, stated without
     measurement.'
   status: stated
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:176
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:175
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:88
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:235
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:241
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The article uses gravity as its picture of attraction between people; outside it can only be presented as a metaphor
@@ -36,16 +36,18 @@ facts:
   say_ru: Статья описывает влечение между людьми через образ гравитации; наружу это можно подавать только как метафору школы.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:176 -> content.en.md:175"
 - id: sixth-channel-tarot-spread-article-2020.spread-purpose
   claim: The spread of the 6th Major Arcanum is "intended for the exploration of newly started or beginning relationships
     between people or social structures, when there is only mutual attraction, affection, or sympathy" and no binding connection
     yet; established deals and bonds are read with the spread of the 15th Major Arcanum.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:248
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:263
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:229
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:262
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the
@@ -54,117 +56,125 @@ facts:
     сложившихся связей.'
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:249 -> content.en.md:248"
 - id: sixth-channel-tarot-spread-article-2020.spread-rule
   claim: 'Reading rule: the layout scheme is taken from the picture of card VI of the Rider-Waite deck; cards on the left
     describe the woman or the querent, cards on the right the man or the person asked about; for other pairs the sides are
     assigned in advance, "the side with less gravitational force" on the left. Each side "retains the ability by an effort
     of will" to break away.'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:269
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:268
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:249
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:255
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:248
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:254
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'The spread is laid out after the picture on the Lovers card: one side of the table for each person.'
   say_ru: 'Расклад выкладывается по рисунку карты «Влюблённые»: по одной стороне стола на каждого человека.'
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:269 -> content.en.md:268"
 - id: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel
   claim: The article places the 6th channel "in the future relative to the physical world" on the Tree of Sephiroth, which
     is why it is called attraction, "not yet a complete interaction"; full interaction "operates in the 15th system channel"
     and is described by the 15th Major Arcanum. Contact through correspondence or "a seen dream" is listed among the ways
     attraction starts.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:230
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:229
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:221
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school teaches attraction (6th arcanum) and bond (15th arcanum) as two different stages.
   say_ru: Школа учит, что притяжение (6-й аркан) и связь (15-й аркан) - две разные стадии.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:230 -> content.en.md:229"
 - id: sixth-channel-tarot-spread-article-2020.tree-time-columns
   claim: 'The article divides the Tree of Sephiroth into three columns by time: Hod, Geburah, Binah as the past; Netzach,
     Chesed, Chokmah as the future; Malkuth, Yesod, Tiferet, Keter as the present; Malkuth is the physical world, Yesod the
     etheric plane, Netzach "the functioning of the subconscious and consciousness in the dream state and collective unconscious".
     The English text says "to the right" for both side columns (a translation slip).'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:222
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:221
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:226
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:225
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's map the dream state has its own place on the Tree, in the column of the future.
   say_ru: На карте школы у состояния сна своё место на Древе - в столбце будущего.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:222 -> content.en.md:221"
 - id: sixth-channel-tarot-spread-article-2020.chakras-as-ports
   claim: The article says "chakras are similar to computer ports, from power ports to various data and video output ports"
     and that what seers describe is their projection on the astral body; what one sees depends on the position of the assembly
     point.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:118
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:117
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:130
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:134
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:129
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:133
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: A 2020 school text compares chakras to ports on a computer.
   say_ru: Текст школы 2020 года сравнивает чакры с портами компьютера.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:118 -> content.en.md:117"
 - id: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
   claim: The article claims the periodic law was "deliberately and universally falsified by academic science" after 1907 by
     removing an element lighter than hydrogen ("Newtonium", ether) from Mendeleev's 1906 table, and cites V.A. Atsyukovsky
     for ether theory. Mendeleev did propose such elements in 1902-1906; the falsification story is a conspiracy claim.
   status: stated
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:192
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:191
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:184
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:206
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:183
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:205
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
   say_ru: Фрагмент об эфире и «фальсификации таблицы» - конспирологическое утверждение, в кампании не выносить.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:192 -> content.en.md:191"
 - id: sixth-channel-tarot-spread-article-2020.magic-over-science
   claim: The article states that science "is essentially just a special case of magic" and that the Gaia hypothesis is for
     magic "an axiom and an immutable fact".
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:76
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:75
   also:
-  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:36
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:35
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 text places magic above science; this framing is not used outside.
   say_ru: Текст 2020 года ставит магию выше науки; наружу эта рамка не используется.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:76 -> content.en.md:75"
 - id: sixth-channel-tarot-spread-article-2020.service-price-line
   claim: The article ends with a paid-reading line (one to two hours of a tarot reader's work, priced in gold units); it shows
     the spread was offered as a service in 2020. The amount is not recorded here.
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:279
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:278
   as_of: '2020-09-23'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: In 2020 the spread was also offered as a paid reading.
   say_ru: В 2020 году расклад предлагался и как платная услуга.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:279 -> content.en.md:278"

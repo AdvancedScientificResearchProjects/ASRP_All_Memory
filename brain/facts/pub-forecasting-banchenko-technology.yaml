@@ -6,18 +6,16 @@ facts:
   status: stated
   source: https://doi.org/10.33425/2690-8077.1119
   also:
-  - sources/research-hub/metadata.yaml:541
+  - sources/research-hub/metadata.yaml:541-542
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: DOI 10.33425/2690-8077.1119.
   say_ru: DOI 10.33425/2690-8077.1119.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: "DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14); pointer fixed 2026-12-21 (round 3 verify): https://doi.org/10.33425/2690-8077.1119 -> https://doi.org/10.33425/2690-8077.1119"
 - id: pub-forecasting-banchenko-technology.bkfhx-citation-error
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).

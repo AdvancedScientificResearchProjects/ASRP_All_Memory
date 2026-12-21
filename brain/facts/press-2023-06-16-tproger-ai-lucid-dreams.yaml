@@ -5,11 +5,12 @@ facts:
   claim: Article "How AI Helps to Study Lucid Dreaming", tproger.ru, 2023-06-16, signed Mikhail Kapustin, CTO, representing
     ASRP; archive status live on 2026-07-10. An authored guest article, not independent coverage.
   status: proven
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:11
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:97
   also:
-  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:93
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:5
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:11
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In June 2023 ASRP's CTO published an article on tproger.ru about an AI model for searching and comparing dream reports.
@@ -17,14 +18,18 @@ facts:
     описаний снов.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): meta.yaml:11 -> article.en.md:97"
 - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture
   claim: 'The article describes the dream-analysis stack: Elasticsearch for storage and indexing, Pinecone for vector search
     of similar dreams, an OpenAI GPT-3.5 language service for analysing dream texts, TypeScript microservices in Docker, exposed
     through an API.'
   status: stated
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:21-37
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:25-27
+  also:
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:35
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:41
   as_of: '2023-06-16'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2023 dream-matching system was described publicly as Elasticsearch + Pinecone vector search + an OpenAI language
@@ -33,14 +38,18 @@ facts:
     OpenAI на микросервисах TypeScript.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:21-37 -> article.en.md:25-27"
 - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
   claim: The article says the model "can be useful in therapy, helping people overcome fears and problems identified in their
     dreams" and that dream analysis "facilitates the healing process"; it also calls the dream database "extensive" without
     a number.
   status: stated
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:45-52
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
+  also:
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:17
   as_of: '2023-06-16'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Therapy and healing wording in the 2023 tproger article is not evidenced; do not repeat. Database size is not stated.
@@ -48,6 +57,7 @@ facts:
     не указан.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49"
 - id: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
   claim: The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream
     market for exchanging research, data and creative ideas.

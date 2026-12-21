@@ -228,8 +228,8 @@ The result is a preliminary directional signal, not a reproducible effect; ferme
 
 Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L4
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L5-L9
 - **Say (EN):** Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis is not supported.
 - **Говорить (RU):** Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля CH0) может менять деление и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
 
@@ -371,8 +371,8 @@ osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401)
 
 The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. The reading note's verdict is misreported. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
 
-- **Status:** proven · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Status:** proven · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
+- **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
 - **Говорить (RU):** Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
 

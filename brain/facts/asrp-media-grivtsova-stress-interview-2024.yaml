@@ -56,12 +56,16 @@ facts:
     activity), dates Berger''s first human EEG to 1928 (recorded 1924, published 1929) and says the brain "functions at a
     frequency of 20 Hz".'
   status: stated
-  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21-208
+  source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+  also:
+  - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198
+  - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:204
   as_of: '2024-12-26'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: Do not reuse the sleep-stage passage of this interview without correction.
   say_ru: Отрывок о стадиях сна из этого интервью без исправления не использовать.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21"

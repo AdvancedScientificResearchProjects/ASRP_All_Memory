@@ -169,32 +169,33 @@ facts:
     and alchemist magi"), third level from 99,000 GBP with no upper limit, said to be trade with "extraterrestrial or higher
     civilizations". Price bands are the lecture''s statements, not records of sales.'
   status: stated
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:90
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:89
   also:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:18
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:148
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:184
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:17
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:147
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:183
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 lecture describes a three-level "market of magic"; it is doctrine of that era and not part of any campaign.
   say_ru: Лекция 2020 года описывает трёхуровневый «рынок магии»; это доктрина той эпохи, в кампаниях не используется.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:90 -> content.en.md:89"
 - id: artifacts.daat-ver-2-origin-story
   claim: 'The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them
     "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT
     Ver. 2.0"; a photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one
     artifact, second level". Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:76
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:75
   also:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:142
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:144
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:146
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:141
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:143
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:145
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: 'A grown crystal called DAAT Ver. 2.0 is already described in a school lecture of October 2020: seed crystals bought
@@ -203,60 +204,66 @@ facts:
     куплены в Маунт-Шасте и выращены в устройстве, которое автор называл «магической машиной».'
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:76 -> content.en.md:75"
 - id: artifacts.assembly-point-fixed-by-artifacts
   claim: The market lecture says "the necessary condition for the development of wizards are artifacts or items of power,
     as well as magical machines, allowing to fix the assembly point at a higher position".
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:86
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:85
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: In the school's 2020 teaching an artifact is a tool for holding a state of attention, not a remedy.
   say_ru: В учении школы 2020 года артефакт - инструмент удержания состояния внимания, а не лекарство.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85"
 - id: artifacts.tarot-as-tuning-glyphs
   claim: Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness
     and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and
     20th Major Arcana; the 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing
     the left and right hemispheres".
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:208
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:207
   also:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:220
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:226
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:244
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:219
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:225
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:243
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The school reads each Major Arcanum as a picture-instruction for tuning attention to one numbered channel.
   say_ru: Школа читает каждый Старший аркан как рисунок-инструкцию для настройки внимания на один нумерованный канал.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:208 -> content.en.md:207"
 - id: artifacts.market-dangerous-claims
   claim: 'The market lecture contains claims that must never be repeated outside: thought-forms for "killing viruses", "complete
     regeneration" healing "diseases of any severity", "complete invulnerability" against nuclear weapons, tablets reviving
     the dead; named organisations (IBM, CERN, Los Alamos, EG&G, IONS, the Monroe Institute) presented as participants of the
     market; people and organs as payment units; wars fought for access to the market.'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:246
+  source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:245
   also:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:210
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:172
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:188
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:192
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:200
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:266
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:209
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:171
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:187
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:191
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:199
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:195
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:179
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:265
   as_of: '2020-10-21'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: The 2020 market lecture is not quotable outside except for the DAAT origin line.
   say_ru: Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT.
   supersedes: null
   origin: agent:2026-11-20
+  note: "pointer fixed 2026-12-21 (round 3 verify): content.en.md:246 -> content.en.md:245"
 - id: artifacts.seven-base-courses
   claim: 'Both the market lecture and "The society of magi" end with the same list of seven base courses of the school: Fundamentals
     of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation
