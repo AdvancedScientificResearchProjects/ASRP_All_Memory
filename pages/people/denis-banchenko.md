@@ -18,7 +18,7 @@ visibility: public
 
 # Denis Banchenko
 
-Founder and CEO of ASRP [f:denis-banchenko.role-founder-ceo]; ORCID record [f:denis-banchenko.orcid]. This page holds only facts from public sources: his professional role, plus his own public account of his life from the 2021 series below.
+Founder & CEO of ASRP [f:denis-banchenko.role-founder-ceo]; ORCID record [f:denis-banchenko.orcid]. This page holds only facts from public sources: his professional role, plus his own public account of his life from the 2021 series below.
 
 ## What he is behind
 - The dreaming method (the "Banchenko Algorithm", paper dated 2023-03-24) and the 2023 dream-synchronisation pilot [f:pub-lucid-dreaming-induction.published-2023] [f:banchenko-dream-research.dream-sync-experiment-2023].
@@ -44,4 +44,4 @@ The series never mentions ASRP, the school, dreaming or DAAT; its link to the la
 - Stated: title "CEO, founder" from the team page [f:asrp.team-roles-stated].
 
 ## How to say it outside
-"Denis Banchenko is the founder and CEO of ASRP and the author of its dreaming method." Do not describe him as patent holder of a company asset; applications are in individuals' names.
+"Denis Banchenko is the Founder & CEO of ASRP and the author of its dreaming method." Do not describe him as patent holder of a company asset; applications are in individuals' names.

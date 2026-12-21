@@ -132,7 +132,7 @@
 - Он описывает многолетний личный интерес к НЛО/НЯВ. (с оговоркой) <sub>denis-banchenko.long-term-uap-interest</sub>
 - ORCID: 0000-0002-1286-2981. <sub>denis-banchenko.orcid</sub>
 - В серию встроен двухчастный подкаст о высших цивилизациях. (с оговоркой) <sub>denis-banchenko.podcast-higher-civilizations</sub>
-- Денис Банченко - основатель и CEO ASRP. (с оговоркой) <sub>denis-banchenko.role-founder-ceo</sub>
+- Денис Банченко — основатель и генеральный директор (CEO) ASRP. (с оговоркой) <sub>denis-banchenko.role-founder-ceo</sub>
 - До платформы школы ASRP Банченко вёл собственные онлайн-курсы по сновидениям и артефактам в 2020 году. (с оговоркой) <sub>denis-banchenko.school-author-2020</sub>
 - Он говорит, что около семи лет жил близко к дикой природе и держал хищных птиц. (с оговоркой) <sub>denis-banchenko.wildlife-years</sub>
 - Банченко — автор серии 2021 года «Как я нашёл дорогу домой». (с оговоркой) <sub>denis-banchenko.wrote-way-home-series</sub>

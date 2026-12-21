@@ -21,7 +21,7 @@ generated: tools/build_public.py
 | Имя | Публичная роль | Фактов |
 |---|---|--:|
 | Bob Lazar | внешняя публичная фигура; роли в ASRP нет | 5 |
-| [Denis Y. Banchenko](denis-banchenko.md) (EN) | Денис Банченко - основатель и CEO ASRP (заявлено) [f:denis-banchenko.role-founder-ceo] | 12 |
+| [Denis Y. Banchenko](denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [f:denis-banchenko.role-founder-ceo] | 12 |
 | Dr. Garry Nolan | внешняя публичная фигура; роли в ASRP нет | 0 |
 | Ilya S. Blokhin | внешняя публичная фигура; роли в ASRP нет | 0 |
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) | 0 |

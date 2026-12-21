@@ -541,7 +541,6 @@
 - **2026-11-17** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий. _(stated)_ `asrp-media.about-us-seven-topics-stated`
 - **2026-11-17** · [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) — Публичная страница команды называет основателей и пятерых ведущих специалистов. _(stated)_ `asrp.team-roles-stated`
 - **2026-11-17** · [ASRP - Advanced Scientific Research Projects (компания целиком)](../../pages/company.md) — У флагманского whitepaper семь указанных авторов, не только основатели. _(stated)_ `asrp.whitepaper-seven-coauthors`
-- **2026-11-17** · [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) — Денис Банченко - основатель и CEO ASRP. _(stated)_ `denis-banchenko.role-founder-ceo`
 - **2026-11-17** · [Mykhailo M. Kapustin](../../pages/people/mykhailo-kapustin.md) — Михаил Капустин - сооснователь и CTO ASRP. _(stated)_ `mykhailo-kapustin.role-cto`
 - **2026-11-17** · Patrons — Цифра по патронам - сумма публичного списка. _(proven)_ `patrons.table-sums-164k` <!-- vis:ok patrons.table-sums-164k -->
 - **2026-11-17** · Patrons — Взносы патронов раскрыты основателем; платёжных документов в корпусе нет. _(stated)_ `patrons.payments-not-documented`
@@ -608,3 +607,4 @@
 - **2026-11-21** · Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 — Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково с настоящим и поддельным камнем. _(proven)_ `ref-escola-gascon-2025-crystal-placebo.not-described-blinded`
 - **2026-12-12** · Методы инициации осознанных сновидений (алгоритм Банченко) — В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение. _(proven)_ `pub-lucid-dreaming-induction.volume-and-year-records-differ`
 - **2026-12-14** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. _(stated)_ `asrp-media.press-archive-61-entries-2026-12-14`
+- **2026-12-21** · [Denis Y. Banchenko](../../pages/people/denis-banchenko.md) — Денис Банченко — основатель и генеральный директор (CEO) ASRP. _(stated)_ `denis-banchenko.role-founder-ceo`

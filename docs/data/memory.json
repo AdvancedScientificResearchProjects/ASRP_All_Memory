@@ -4586,15 +4586,15 @@
    "status": "stated"
   },
   {
-   "as_of": "2026-11-17",
+   "as_of": "2026-12-21",
    "checked": "2026-12-21",
-   "claim": "Banchenko is founder and CEO of ASRP per the team table and the Florida registry listing; his title differs in one study metadata file (see asrp.banchenko-title-conflict).",
+   "claim": "Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO and founder. Valeria Ovseannicova is also a founder (co-founders).",
    "external": "caveat",
    "id": "denis-banchenko.role-founder-ceo",
    "neuron": "denis-banchenko",
-   "say_en": "Denis Banchenko is the founder and CEO of ASRP.",
-   "say_ru": "Денис Банченко - основатель и CEO ASRP.",
-   "source": "sources/ecosystem-map/docs/TEAM.md:31",
+   "say_en": "Denis Banchenko is the Founder & CEO of ASRP.",
+   "say_ru": "Денис Банченко — основатель и генеральный директор (CEO) ASRP.",
+   "source": "owner:2026-12-21",
    "status": "stated"
   },
   {

@@ -13,18 +13,21 @@ facts:
   supersedes: null
   origin: closed ASRP materials
 - id: denis-banchenko.role-founder-ceo
-  claim: Banchenko is founder and CEO of ASRP per the team table and the Florida registry listing; his title differs in one
-    study metadata file (see asrp.banchenko-title-conflict).
+  claim: Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO
+    and founder. Valeria Ovseannicova is also a founder (co-founders).
   status: stated
-  source: sources/ecosystem-map/docs/TEAM.md:31
-  as_of: '2026-11-17'
+  source: owner:2026-12-21
+  as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  say_en: Denis Banchenko is the founder and CEO of ASRP.
-  say_ru: Денис Банченко - основатель и CEO ASRP.
-  supersedes: null
-  origin: fill:G1
-  verified_by: provenance-auditor
+  say_en: Denis Banchenko is the Founder & CEO of ASRP.
+  say_ru: Денис Банченко — основатель и генеральный директор (CEO) ASRP.
+  supersedes: denis-banchenko.role-founder-ceo@2026-11-17
+  origin: owner:2026-12-21
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:31
+  note: 'New version: owner ruling 2026-12-21 fixes the title as "Founder & CEO" (old: founder and CEO per the team table
+    and registry; one study metadata file differs).'
 - id: denis-banchenko.school-author-2020
   claim: In 2020 Banchenko personally ran an online course "The Art of Dreaming - The First Gates" and a course "Artifacts
     | Amulets", announced on his personal Facebook and Medium profiles; this is his personal teaching activity before the
