@@ -24,7 +24,7 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Max Tegmark
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194

@@ -59,7 +59,7 @@ In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he e
 
 - **Status:** stated · **as of** 2021-11-17 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L45

@@ -215,7 +215,7 @@ Not for outside use (status: stated): A 2023 guest article says programmers led 
 
 - **Status:** stated · **as of** 2023-09-02 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15
@@ -231,7 +231,7 @@ Not for outside use (status: stated): Not for citing: the induction paper is not
 
 - **Status:** stated · **as of** 2023-09-03 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md#L5-L29
@@ -247,7 +247,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 - **Status:** stated · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L4-L37

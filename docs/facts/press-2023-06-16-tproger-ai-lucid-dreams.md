@@ -11,7 +11,7 @@ The article describes the dream-analysis stack: Elasticsearch for storage and in
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L25-L27
@@ -43,7 +43,7 @@ Not for outside use (status: stated): The 2023 tproger article says the model ca
 
 - **Status:** stated · **as of** 2023-06-16 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L49

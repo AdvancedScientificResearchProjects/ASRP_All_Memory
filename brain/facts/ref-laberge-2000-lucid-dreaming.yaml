@@ -25,7 +25,7 @@ facts:
     as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981
     (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Stephen LaBerge", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1017/S0140525X00574020
   as_of: '2026-12-21'
   checked: '2026-12-21'
