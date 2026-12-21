@@ -625,3 +625,43 @@ facts:
   say_ru: Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
   origin: agent:2026-12-21
   supersedes: null
+- id: uap-reverse-engineering.reanalysis-score
+  claim: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L326
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
+    range and cannot establish origin.
+  say_ru: По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного
+    диапазона и не определяет происхождение.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: reproduces
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:34
+    metric: U05
+- id: uap-reverse-engineering.reanalysis-sd
+  claim: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range
+    and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the
+    convention.
+  status: stated
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+  as_of: '2026-12-21'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported
+    range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify
+    the convention.
+  say_ru: Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего
+    следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+  origin: agent:2026-12-21
+  supersedes: null
+  reproduction:
+    verdict: depends_on_choice
+    code: tools/reproductions/aggregate/reproduce.py
+    result: results.tsv:39
+    metric: U10
