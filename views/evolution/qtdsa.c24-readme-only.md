@@ -11,7 +11,9 @@
 
 QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
 
-Recorded through 2026-12-21 · E1 · partial · ok · normal
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-21
+
+E1 · partial · ok · normal
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

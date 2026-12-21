@@ -11,7 +11,9 @@
 
 The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.
 
-Recorded through 2026-12-21 · E1 · partial · caveat · normal
+Fact as of (`as_of`) 2024-07-04 · Source checked 2026-11-20 · Journal cutoff 2026-12-21
+
+E1 · partial · caveat · normal
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 
