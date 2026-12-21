@@ -34063,568 +34063,568 @@
   },
   {
    "from": "asrp-drift",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-art",
    "type": "contradicts"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 7 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-patent-application-is-not-validation, c-bci-review-vendor-specs-not-measured, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 7 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-patent-application-is-not-validation, c-bci-review-vendor-specs-not-measured, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "asrp-art",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "disagree on 1 hub claim(s): c-dreams-forecast-events-unproven; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:872",
+   "note": "disagree on 1 hub claim(s): c-dreams-forecast-events-unproven",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-dream-research",
    "type": "contradicts"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-dream-research",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "global-forecasting-system",
    "type": "contradicts"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 6 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 6 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "global-forecasting-system",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 6 hub claim(s): c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:839",
+   "note": "agree on 6 hub claim(s): c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-gfs-patent-row-is-template-boilerplate; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-gfs-patent-row-is-template-boilerplate",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-agricultural",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "contradicts"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "disagree on 3 hub claim(s): c-grivtsova-alpha-method-weak-design, c-dreams-forecast-events-unproven, c-grivtsova-alpha-method-evidence-weak; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:698",
+   "note": "disagree on 3 hub claim(s): c-grivtsova-alpha-method-weak-design, c-dreams-forecast-events-unproven, c-grivtsova-alpha-method-evidence-weak",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "contradicts"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 10 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-grivtsova-alpha-method-weak-design, c-alpha-eeg-audio-normalises-stress, c-alpha-mechanism-no-unified-theory, c-stress-correction-prerequisite-for-lucid-dreaming, c-dreams-forecast-events-unproven, c-uncontrolled-pilots-cannot-attribute-effect, c-bci-review-vendor-specs-not-measured …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 10 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-grivtsova-alpha-method-weak-design, c-alpha-eeg-audio-normalises-stress, c-alpha-mechanism-no-unified-theory, c-stress-correction-prerequisite-for-lucid-dreaming, c-dreams-forecast-events-unproven, c-uncontrolled-pilots-cannot-attribute-effect, c-bci-review-vendor-specs-not-measured …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "asrp-drift",
-   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 4 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:527",
+   "note": "agree on 4 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "banchenko-dream-research",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 3 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-patent-applicants-individuals-not-llp, c-ecosystem-patents-applications-not-granted; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 3 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-patent-applicants-individuals-not-llp, c-ecosystem-patents-applications-not-granted",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "global-forecasting-system",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:662",
+   "note": "disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "contradicts"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ai-agent-reviews-are-not-independent-review; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ai-agent-reviews-are-not-independent-review",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-agricultural",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "contradicts"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "contradicts"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "contradicts"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-no-preregistration-or-ethics, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-no-preregistration-or-ethics, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-percipient-and-psi-style-reports-unestablished; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:662",
+   "note": "disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-percipient-and-psi-style-reports-unestablished",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "contradicts"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 5 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-bci-review-vendor-specs-not-measured, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:527",
+   "note": "agree on 5 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-bci-review-vendor-specs-not-measured, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "asrp-art",
-   "note": "agree on 3 hub claim(s): c-no-preregistration-or-ethics, c-percipient-and-psi-style-reports-unestablished, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1041",
+   "note": "agree on 3 hub claim(s): c-no-preregistration-or-ethics, c-percipient-and-psi-style-reports-unestablished, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-asrp-papers-number-mismatches, c-biosensor-input-to-gfs-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-asrp-papers-number-mismatches, c-biosensor-input-to-gfs-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "global-forecasting-system",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-ecosystem-dataflows-asserted-not-documented, c-dream-market-not-deployed, c-patent-application-is-not-validation, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:553",
+   "note": "agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-ecosystem-dataflows-asserted-not-documented, c-dream-market-not-deployed, c-patent-application-is-not-validation, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-classifier-validation-leaks-or-lacks-holdout; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-classifier-validation-leaks-or-lacks-holdout",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-agricultural",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "contradicts"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 5 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent, c-gfs-paper2-doi-and-attribution; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 5 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent, c-gfs-paper2-doi-and-attribution",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 9 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 9 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "disagree on 5 hub claim(s): c-dream-sync-changes-dream-content, c-dreams-forecast-events-unproven, c-dream-market-not-deployed, c-red-light-restores-pineal-melatonin, c-banchenko-papers-misstate-duane-kline-kox; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:457",
+   "note": "disagree on 5 hub claim(s): c-dream-sync-changes-dream-content, c-dreams-forecast-events-unproven, c-dream-market-not-deployed, c-red-light-restores-pineal-melatonin, c-banchenko-papers-misstate-duane-kline-kox",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "contradicts"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 16 hub claim(s): c-dream-sync-changes-dream-content, c-dream-sync-pilot-confounded-no-control, c-sync-pilot-measured-no-brain-signal, c-em-schumann-mechanism-is-hypothesis, c-banchenko-algorithm-induces-lucid-dreams, c-lucid-dreams-judged-without-eeg, c-ai-dream-matching-unpublished, c-dream-market-not-deployed …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:457",
+   "note": "agree on 16 hub claim(s): c-dream-sync-changes-dream-content, c-dream-sync-pilot-confounded-no-control, c-sync-pilot-measured-no-brain-signal, c-em-schumann-mechanism-is-hypothesis, c-banchenko-algorithm-induces-lucid-dreams, c-lucid-dreams-judged-without-eeg, c-ai-dream-matching-unpublished, c-dream-market-not-deployed …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "banchenko-dream-research",
-   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-classifier-validation-leaks-or-lacks-holdout; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-classifier-validation-leaks-or-lacks-holdout",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "contradicts"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 9 hub claim(s): c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-gms-gfs-single-shared-whitepaper, c-ecosystem-patents-applications-not-granted, c-gfs-patent-depends-on-gms-without-gms-patent, c-kapusta-rating-substrate-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1348",
+   "note": "agree on 9 hub claim(s): c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-gms-gfs-single-shared-whitepaper, c-ecosystem-patents-applications-not-granted, c-gfs-patent-depends-on-gms-without-gms-patent, c-kapusta-rating-substrate-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "gms",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 1 hub claim(s): c-gfs-patent-row-is-template-boilerplate; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1582",
+   "note": "agree on 1 hub claim(s): c-gfs-patent-row-is-template-boilerplate",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-agricultural",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 2 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:2015",
+   "note": "agree on 2 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "disagree on 2 hub claim(s): c-gfs-patent-applicants-individuals-not-llp, c-kletetschka-3d-time-as-asrp-theoretical-support; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 2 hub claim(s): c-gfs-patent-applicants-individuals-not-llp, c-kletetschka-3d-time-as-asrp-theoretical-support",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "contradicts"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 5 hub claim(s): c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-kletetschka-3d-time-as-asrp-theoretical-support, c-gfs-paper2-doi-and-attribution; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1582",
+   "note": "agree on 5 hub claim(s): c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-kletetschka-3d-time-as-asrp-theoretical-support, c-gfs-paper2-doi-and-attribution",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 1 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:2015",
+   "note": "agree on 1 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1467",
+   "note": "disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "contradicts"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 6 hub claim(s): c-asrp-papers-number-mismatches, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1276",
+   "note": "agree on 6 hub claim(s): c-asrp-papers-number-mismatches, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 2 hub claim(s): c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1512",
+   "note": "agree on 2 hub claim(s): c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "global-forecasting-system",
-   "note": "disagree on 6 hub claim(s): c-anomalous-anticipation-psi-effects-contested, c-dream-event-forecasting-shown-by-asrp-paper, c-paper2-fibonacci-beacons-dream-patterns, c-precognition-literature-cited-one-sidedly, c-dream-forecasting-mechanism-hypotheses-untested, c-gms-rests-on-single-shared-whitepaper; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:2153",
+   "note": "disagree on 6 hub claim(s): c-anomalous-anticipation-psi-effects-contested, c-dream-event-forecasting-shown-by-asrp-paper, c-paper2-fibonacci-beacons-dream-patterns, c-precognition-literature-cited-one-sidedly, c-dream-forecasting-mechanism-hypotheses-untested, c-gms-rests-on-single-shared-whitepaper",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "contradicts"
   },
   {
    "from": "global-forecasting-system",
-   "note": "agree on 13 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-forecasting-paper-regression-null, c-forecasting-paper-conclusion-overstated, c-dream-event-intervals-few-cases, c-asrp-papers-number-mismatches, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code …; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:588",
+   "note": "agree on 13 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-forecasting-paper-regression-null, c-forecasting-paper-conclusion-overstated, c-dream-event-intervals-few-cases, c-asrp-papers-number-mismatches, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-agricultural",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "contradicts"
   },
   {
    "from": "gms",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-blood-plasma",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "disagree on 2 hub claim(s): c-dream-market-not-deployed, c-gms-rests-on-single-shared-whitepaper; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:907",
+   "note": "disagree on 2 hub claim(s): c-dream-market-not-deployed, c-gms-rests-on-single-shared-whitepaper",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "contradicts"
   },
   {
    "from": "gms",
-   "note": "agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-eeg-states-of-consciousness-measurable, c-dream-market-not-deployed, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-asrp-self-published-work-is-not-independent-validation, c-gms-rests-on-single-shared-whitepaper; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:553",
+   "note": "agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-eeg-states-of-consciousness-measurable, c-dream-market-not-deployed, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-asrp-self-published-work-is-not-independent-validation, c-gms-rests-on-single-shared-whitepaper",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "gms",
-   "note": "agree on 1 hub claim(s): c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1971",
+   "note": "agree on 1 hub claim(s): c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
@@ -34647,32 +34647,32 @@
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "disagree on 5 hub claim(s): c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-ch17-raises-plant-growth, c-patent-exam-stage-substantive-examination, c-plant-classifier-92-percent-pseudoreplicated; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:139",
+   "note": "disagree on 5 hub claim(s): c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-ch17-raises-plant-growth, c-patent-exam-stage-substantive-examination, c-plant-classifier-92-percent-pseudoreplicated",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-ch17-raises-plant-growth, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect …; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:111",
+   "note": "agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-ch17-raises-plant-growth, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "disagree on 2 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "disagree on 2 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "agree on 7 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:111",
+   "note": "agree on 7 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
@@ -34695,24 +34695,24 @@
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "hyperbolic-agricultural",
-   "note": "agree on 1 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 1 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
@@ -34727,32 +34727,32 @@
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "disagree on 4 hub claim(s): c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini, c-ch19-faster-ch21-slower-direction-transfers-across-studies; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:195",
+   "note": "disagree on 4 hub claim(s): c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini, c-ch19-faster-ch21-slower-direction-transfers-across-studies",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 10 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:71",
+   "note": "agree on 10 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-daat-crystal",
    "type": "supports"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 5 hub claim(s): c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:111",
+   "note": "agree on 5 hub claim(s): c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
@@ -34775,40 +34775,40 @@
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "disagree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "hyperbolic-blood-plasma",
-   "note": "agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1946",
+   "note": "agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
@@ -34823,120 +34823,120 @@
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "disagree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-patent-exam-stage-substantive-examination, c-hyperbolic-field-theory-supports-biological-effect, c-plasma-clotting-ch19-ch21-blinded-gemini; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "disagree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-patent-exam-stage-substantive-examination, c-hyperbolic-field-theory-supports-biological-effect, c-plasma-clotting-ch19-ch21-blinded-gemini",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data …; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:111",
+   "note": "agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-platform",
    "type": "supports"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel19-accelerates-channel21-decelerates, c-yeast-ch17-more-cells, c-ch19-faster-ch21-slower-direction-transfers-across-studies; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel19-accelerates-channel21-decelerates, c-yeast-ch17-more-cells, c-ch19-faster-ch21-slower-direction-transfers-across-studies",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-exam-stage-substantive-examination, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems …; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:71",
+   "note": "agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-exam-stage-substantive-examination, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems …",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-expectancy-and-placebo-explain-crystal-and-biofield-effects, c-asrp-science-self-published-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-expectancy-and-placebo-explain-crystal-and-biofield-effects, c-asrp-science-self-published-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "hyperbolic-daat-crystal",
-   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
   },
   {
    "from": "hyperbolic-platform",
-   "note": "disagree on 3 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-patent-exam-stage-substantive-examination; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "disagree on 3 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-patent-exam-stage-substantive-examination",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "contradicts"
   },
   {
    "from": "hyperbolic-platform",
-   "note": "agree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation; locator does not support the link at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:4",
+   "note": "agree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "hyperbolic-saccharomyces",
    "type": "supports"
   },
   {
    "from": "hyperbolic-platform",
-   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 4 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "hyperbolic-platform",
-   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 3 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "hyperbolic-saccharomyces",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "inspira-x",
    "type": "supports"
   },
   {
    "from": "hyperbolic-saccharomyces",
-   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 1 hub claim(s): c-patent-application-is-not-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "hyperbolic-saccharomyces",
-   "note": "agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1946",
+   "note": "agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
@@ -34951,40 +34951,40 @@
   },
   {
    "from": "inspira-x",
-   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:934",
+   "note": "agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "qtdsa",
    "type": "supports"
   },
   {
    "from": "inspira-x",
-   "note": "agree on 4 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 4 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "research-hub",
    "type": "supports"
   },
   {
    "from": "inspira-x",
-   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-no-preregistration-or-ethics, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-no-preregistration-or-ethics, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
   },
   {
    "from": "research-hub",
-   "note": "disagree on 1 hub claim(s): c-percipient-and-psi-style-reports-unestablished; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1138",
+   "note": "disagree on 1 hub claim(s): c-percipient-and-psi-style-reports-unestablished",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "contradicts"
   },
   {
    "from": "research-hub",
-   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation; locator past end of file at 353b63e; supporting line not found",
-   "source": "sources/research-hub/knowledge/claims.yaml:1002",
+   "note": "agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation",
+   "source": "closed ASRP materials",
    "status": "stated",
    "to": "uap-reverse-engineering",
    "type": "supports"
