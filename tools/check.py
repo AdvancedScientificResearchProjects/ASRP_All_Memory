@@ -281,7 +281,7 @@ def schema():
     import check_osf_pages
     err.extend(check_osf_pages.check(ROOT))
     pages = 0
-    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md",
+    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
