@@ -1124,10 +1124,14 @@ def claim_text(x: dict):
     refuted, internal = x.get("status") == "refuted", x.get("external") == "no"
     if not (refuted or internal):
         return claim
-    say = open_text(x.get("say_en"))
-    claim = re.sub(r"^Claim:\s*", "", str(claim)).rstrip()
-    head = "verdict: refuted" if refuted else f"status: {SW('en', x.get('status'))}; external use: no"
-    return f"Claim: {claim}; {head}" + (f" \u2014 {say}" if say else "")
+    norm = lambda t: re.sub(r"\s+", " ", re.sub(r"^Claim:\s*", "", str(t or ""))).strip().rstrip(".").strip()
+    claim, say = norm(claim), norm(open_text(x.get("say_en")))
+    if refuted:
+        return f"Refuted: {say} (claim record: {claim})" if say else f"Refuted (claim record: {claim})"
+    head = f"Not for outside use (status: {SW('en', x.get('status'))}): {claim}"
+    if not say or say == claim:
+        return head
+    return head + (". " if " \u2014 " in say else " \u2014 ") + say
 
 
 PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
@@ -1369,10 +1373,14 @@ def validate(files: dict[Path, str]) -> list[str]:
             if t not in known and t not in dirs:
                 errs.append(f"broken link in {p.relative_to(ROOT)}: {to}")
     ld_text = files[ROOT / "docs/data/memory.jsonld"]
-    for n in json.loads(ld_text)["@graph"]:  # a refuted Claim must not state its false thesis bare in `text`
-        if n.get("@type") == "Claim" and f"status: {SW('en', 'refuted')}" in n.get("keywords", []):
-            if not str(n.get("text", "")).startswith("Claim: ") or "verdict: refuted" not in n["text"]:
-                errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
+    for n in json.loads(ld_text)["@graph"]:  # `text` must not state a refuted / not-for-outside thesis bare
+        if n.get("@type") != "Claim":
+            continue
+        kw, t = n.get("keywords", []), str(n.get("text", ""))
+        if f"status: {SW('en', 'refuted')}" in kw and not t.startswith("Refuted"):
+            errs.append(f"JSON-LD refuted Claim {n['identifier']}: text does not carry the verdict")
+        elif "external use: no" in kw and not t.startswith(("Refuted", "Not for outside use")):
+            errs.append(f"JSON-LD external:no Claim {n['identifier']}: text states the thesis without the caveat")
     try:
         import rdflib  # noqa: F401
         g = __import__("rdflib").Graph()
