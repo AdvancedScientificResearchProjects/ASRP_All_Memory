@@ -74,10 +74,11 @@ Independent literature on a "hyperbolic field" and plants was searched in OpenAl
 
 The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the identity of the crystal are not in the repository.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L107
-- **Say (EN):** Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+- **Say (EN):** The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol and supporting technical documentation as absent from the repository.
+- **Говорить (RU):** В записи аграрного исследования описаны запланированные группы испытания и показатели. В той же записи указано, что полного протокола и сопроводительной технической документации в репозитории нет.
+- **Replaces:** `hyperbolic-agricultural.k-design@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-evidence"></a>
 
@@ -96,10 +97,11 @@ Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 
 
 No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and no claim in the repository is confirmatory. Exp29, the one laid-down germination experiment, has no growth-stage result.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L142
-- **Say (EN):** Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+- **Say (EN):** The agricultural study record reports empty group folders, no measurements from the planned randomised trial, and no growth-stage result from the separate germination experiment.
+- **Говорить (RU):** В записи аграрного исследования указано, что папки групп пусты, измерений запланированного рандомизированного испытания нет и результаты отдельного опыта по проращиванию на стадии роста отсутствуют.
+- **Replaces:** `hyperbolic-agricultural.k-no-rct-data@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-pilot-preliminary"></a>
 
@@ -107,10 +109,11 @@ No randomized-trial data exist: all 13 group bins are empty, none of the planned
 
 The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability of 52 micrographs and a 10 of 10 blind LLM preference on one radish frame; the study itself rejects both as proof of a treatment effect, and its earlier greenness signal did not replicate.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L179
-- **Say (EN):** Critical premise; strongest support E2 (3 supporting, 10 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E2 (поддерживают 3, подрывают 10 выводов).
+- **Say (EN):** The agricultural study record treats the pilot image findings as preliminary and reports that an earlier greenness finding did not replicate. The pilot findings do not establish a treatment effect.
+- **Говорить (RU):** В записи аграрного исследования выводы пилота по изображениям названы предварительными и указано, что прежний результат по интенсивности зелёной окраски не воспроизвёлся. Выводы пилота не устанавливают эффект воздействия.
+- **Replaces:** `hyperbolic-agricultural.k-pilot-preliminary@2026-12-07`
 
 <a id="hyperbolic-agricultural.k-sources"></a>
 

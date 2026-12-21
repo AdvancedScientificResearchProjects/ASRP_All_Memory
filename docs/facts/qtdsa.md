@@ -63,10 +63,11 @@ The specification lists as design values: sensors (quartz resonators 32 kHz to 5
 
 QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification is a design target and not a result.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L130
-- **Say (EN):** Critical premise; strongest support E1 (7 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 7, подрывают 0 выводов).
+- **Say (EN):** The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports no hardware, firmware or measurement data.
+- **Говорить (RU):** В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании, прошивке и данные измерений отсутствуют.
+- **Replaces:** `qtdsa.k-concept-stage@2026-12-07`
 
 <a id="qtdsa.k-context"></a>
 
@@ -85,10 +86,11 @@ No independent literature tests QTDSA itself or its claims, because it is a conc
 
 Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator instability.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L76
-- **Say (EN):** Critical premise; strongest support E0 (1 supporting, 1 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E0 (поддерживают 1, подрывают 1 выводов).
+- **Say (EN):** The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption.
+- **Говорить (RU):** Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы остаточные вариации времени отражали нестабильность генераторов. В закреплённой записи нет измерений прибора, подтверждающих это допущение.
+- **Replaces:** `qtdsa.k-delay-compensation@2026-12-07`
 
 <a id="qtdsa.k-evidence"></a>
 
@@ -107,10 +109,11 @@ Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical
 
 A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L48
-- **Say (EN):** Critical premise; strongest support E0 (3 supporting, 1 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 1 выводов).
+- **Say (EN):** The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The pinned record supplies no instrument test of that independence.
+- **Говорить (RU):** Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности для оценки отклонения времени. В закреплённой записи нет испытаний прибора, проверяющих эту независимость.
+- **Replaces:** `qtdsa.k-heterogeneous-array@2026-12-07`
 
 <a id="qtdsa.k-measurement-core"></a>
 
@@ -118,10 +121,11 @@ A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillato
 
 An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution of 10-50 ps and report standard stability metrics.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L100
-- **Say (EN):** Critical premise; strongest support E0 (4 supporting, 2 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E0 (поддерживают 4, подрывают 2 выводов).
+- **Say (EN):** The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The pinned record contains no measured performance from a built instrument.
+- **Говорить (RU):** Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных показателей стабильности. В закреплённой записи нет измеренных характеристик собранного прибора.
+- **Replaces:** `qtdsa.k-measurement-core@2026-12-07`
 
 <a id="qtdsa.k-principle"></a>
 
@@ -129,10 +133,11 @@ An FPGA with a time-to-digital converter and synchronous multi-channel processin
 
 Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators, so the instrument is an instability detector and not a clock.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L24
-- **Say (EN):** Critical premise; strongest support E0 (2 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E0 (поддерживают 2, подрывают 0 выводов).
+- **Say (EN):** The QTDSA concept proposes detecting instability and indirectly estimating time deviation from phase and frequency variations across independent oscillators. The reference for time deviation has yet to be defined.
+- **Говорить (RU):** Концепция QTDSA предлагает выявлять нестабильность и косвенно оценивать отклонение времени по вариациям фазы и частоты независимых генераторов. Эталон для определения отклонения времени пока не задан.
+- **Replaces:** `qtdsa.k-principle@2026-12-07`
 
 <a id="qtdsa.k-sources"></a>
 

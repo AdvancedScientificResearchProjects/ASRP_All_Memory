@@ -294,12 +294,15 @@ facts:
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:24
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E0 (2 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 2, подрывают 0 выводов).
-  note: 'Global id qtdsa:p-principle; supports: qtdsa:f-spec-principle-indirect, qtdsa:f-spec-not-a-clock'
-  supersedes: null
+  say_en: The QTDSA concept proposes detecting instability and indirectly estimating time deviation from phase and frequency
+    variations across independent oscillators. The reference for time deviation has yet to be defined.
+  say_ru: Концепция QTDSA предлагает выявлять нестабильность и косвенно оценивать отклонение времени по вариациям фазы и частоты
+    независимых генераторов. Эталон для определения отклонения времени пока не задан.
+  note: 'Global id qtdsa:p-principle; supports: qtdsa:f-spec-principle-indirect, qtdsa:f-spec-not-a-clock. New version 2026-12-21
+    (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: qtdsa.k-principle@2026-12-07
   origin: corner:qtdsa:p-principle
 - id: qtdsa.k-heterogeneous-array
   claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
@@ -307,12 +310,15 @@ facts:
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E0 (3 supporting, 1 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 3, подрывают 1 выводов).
-  note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64'
-  supersedes: null
+  say_en: The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for
+    estimating time deviation. The pinned record supplies no instrument test of that independence.
+  say_ru: Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности
+    для оценки отклонения времени. В закреплённой записи нет испытаний прибора, проверяющих эту независимость.
+  note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: qtdsa.k-heterogeneous-array@2026-12-07
   origin: corner:qtdsa:p-heterogeneous-array
 - id: qtdsa.k-delay-compensation
   claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator
@@ -320,12 +326,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E0 (1 supporting, 1 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 1, подрывают 1 выводов).
-  note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model'
-  supersedes: null
+  say_en: The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining
+    timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption.
+  say_ru: Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы
+    остаточные вариации времени отражали нестабильность генераторов. В закреплённой записи нет измерений прибора, подтверждающих
+    это допущение.
+  note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. New version 2026-12-21 (round 3 verify):
+    say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: qtdsa.k-delay-compensation@2026-12-07
   origin: corner:qtdsa:p-delay-compensation
 - id: qtdsa.k-measurement-core
   claim: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution
@@ -333,13 +343,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E0 (4 supporting, 2 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E0 (поддерживают 4, подрывают 2 выводов).
+  say_en: The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability
+    metrics. The pinned record contains no measured performance from a built instrument.
+  say_ru: Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных
+    показателей стабильности. В закреплённой записи нет измеренных характеристик собранного прибора.
   note: 'Global id qtdsa:p-measurement-core; supports: qtdsa:f-spec-fpga-tdc-core, qtdsa:f-spec-resolution-10-50ps, qtdsa:f-spec-metrics-allan,
-    qtdsa:f-guides-validation-by-identical-signal'
-  supersedes: null
+    qtdsa:f-guides-validation-by-identical-signal. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict
+    instead of the "Critical premise" template.'
+  supersedes: qtdsa.k-measurement-core@2026-12-07
   origin: corner:qtdsa:p-measurement-core
 - id: qtdsa.k-concept-stage
   claim: 'QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification
@@ -347,14 +360,17 @@ facts:
   status: stated
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (7 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 7, подрывают 0 выводов).
+  say_en: The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports
+    no hardware, firmware or measurement data.
+  say_ru: В записи QTDSA представлены концепция и спецификация. Показатели приведены как проектные цели. Сведения об оборудовании,
+    прошивке и данные измерений отсутствуют.
   note: 'Global id qtdsa:p-concept-stage; supports: qtdsa:f-spec-concept-stage-no-hardware, qtdsa:f-spec-structure-only-readme,
     qtdsa:f-spec-no-validated-result, qtdsa:f-guides-not-a-measured-result, qtdsa:f-spec-roadmap-none-started, qtdsa:f-guides-no-binary-files-in-history,
-    qtdsa:f-guides-roadmap-four-phases-plan'
-  supersedes: null
+    qtdsa:f-guides-roadmap-four-phases-plan. New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead
+    of the "Critical premise" template.'
+  supersedes: qtdsa.k-concept-stage@2026-12-07
   origin: corner:qtdsa:p-concept-stage
 - id: qtdsa.k-sources
   claim: 'Core of qtdsa rests on 3 sources, 3 of them ASRP''s own; appraised 3 (read: full-text 3; source level: E0 3; citation

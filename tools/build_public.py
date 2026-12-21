@@ -243,10 +243,12 @@ def load() -> dict:
     disambiguate(E)
     held = sum(1 for f in (ROOT / "brain/facts").glob("*.yaml") for x in ((ld(f) or {}).get("facts") or [])
                if PRIVATE_INVENTORY.search(str(x.get("id"))))
-    pages = {}
+    pages, refpages = {}, {}
     for p in sorted((ROOT / "pages").rglob("*.md")):
         fm = front(p.read_text(encoding="utf-8"))
-        if fm.get("type") != "index" and fm.get("visibility") == "public":
+        if fm.get("type") == "reference" and fm.get("visibility") == "public":
+            refpages[str(p.relative_to(ROOT))] = fm  # glossary, chronology, definitions: no neuron, not counted as story pages
+        elif fm.get("type") != "index" and fm.get("visibility") == "public":
             pages[str(p.relative_to(ROOT))] = fm
     adrs = []
     for p in sorted((ROOT / "decisions").glob("ADR-*.md")):
@@ -265,7 +267,7 @@ def load() -> dict:
                      "date": dm.group(0) if dm else ""})
     changelog = ld(ROOT / "changelog.yaml") or []
     as_of = max([str(x.get("checked") or "")[:10] for x in facts] + [str(r["date"]) for r in changelog])
-    D = {"E": E, "facts": facts, "F": F, "by_e": by_e, "strong": strong, "weak": weak, "cnt": cnt, "pages": pages,
+    D = {"E": E, "facts": facts, "F": F, "by_e": by_e, "strong": strong, "weak": weak, "cnt": cnt, "pages": pages, "refpages": refpages,
          "adrs": adrs, "changelog": changelog, "as_of": as_of, "vis": vis, "end": end, "held": held}
     derive(D)
     return D
@@ -604,7 +606,8 @@ def readme(D: dict, lang: str) -> str:
         f"(name, push date, contents) stay in `brain/facts/` but are not exported, drawn or counted here (ADR-0009 D1).\n"
         f"- **Curated links** ({n['strong']}): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Hypotheses** ({n['weak']}): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.\n"
-        f"- **Story pages** ({n['pages']}): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`.",
+        f"- **Story pages** ({n['pages']}): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. "
+        f"Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md).",
         f"- **Нейроны** ({n['neurons']}): то, о чём знает память, — компания, проекты, работы, люди в публичных ролях, "
         f"идеи, события; по строке в [`brain/entities.yaml`](brain/entities.yaml); у {nf_with} из них есть публичные факты.\n"
         f"- **Факты** ({n['facts']}): проверяемые утверждения, у каждого один дом в [`brain/facts/`](brain/facts), со "
@@ -612,7 +615,8 @@ def readme(D: dict, lang: str) -> str:
         f"репозиториев ({D['held']}: имя, дата push, содержимое) остаются в `brain/facts/`, но не выгружаются, не рисуются и не считаются здесь (ADR-0009 D1).\n"
         f"- **Курируемые связи** ({n['strong']}): типизированные синапсы из закрытого словаря в [`brain/links/strong.yaml`](brain/links/strong.yaml).\n"
         f"- **Гипотезы** ({n['weak']}): слабые связи с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
-        f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`."), ""]
+        f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
+        f"Справочные страницы: [глоссарий (EN)](pages/glossary.md), [хронология (EN)](pages/chronology.md), [определения](pages/definitions.ru.md)."), ""]
     # Directions
     out += [T("## Directions", "## Направления"), ""]
     for i in sorted(i for i, e in E.items() if e["kind"] == "direction"):
@@ -1377,7 +1381,7 @@ def render() -> dict[Path, str]:
                                       "jsonld": mb(out[ROOT / "docs/data/memory.jsonld"])})
     out[ROOT / "CITATION.cff"] = citation(D)
     out[ROOT / ".asrp/project.yaml"] = project_yaml(D)
-    for path, fm in D["pages"].items():
+    for path, fm in list(D["pages"].items()) + list(D["refpages"].items()):
         p = ROOT / path
         out[p] = with_region(p.read_text(encoding="utf-8"), nav_region(D, path, fm))
     gen_views.HEADER = view_head
@@ -1386,7 +1390,8 @@ def render() -> dict[Path, str]:
     return out
 
 
-OWNED = [("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
+OWNED = [("views/evolution", "*.md"), ("views/ru/evolution", "*.md"),
+         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
          ("publications", "*"), ("docs/facts", "*.md")]
 
 

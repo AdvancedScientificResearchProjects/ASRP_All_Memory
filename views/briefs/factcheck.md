@@ -9,7 +9,7 @@
 
 Only facts cleared for outside use (external ok/caveat). The correction and open-question wording is the approved one; caveats are part of it. Lines starting with "Claim:" quote the record's claim field: they are not approved wording for reuse.
 
-## Refuted claims - correction shown (5)
+## Refuted claims - correction shown (8)
 
 <details><summary><b>"Crystals and their possible interaction with the so-called human energy centers…"</b> (1)</summary>
 
@@ -20,6 +20,24 @@ Only facts cleared for outside use (external ok/caveat). The correction and open
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
 - Correct version: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far. (caveat) <sub>[bob-lazar.stable-115-claim](../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
+
+- Correct version: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented. (caveat) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
+
+- Correct version: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented. (caveat) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+
+</details>
+
+<details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
+
+- Correct version: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
@@ -102,13 +120,19 @@ Only facts cleared for outside use (external ok/caveat). The correction and open
 </details>
 
 
-## Contradictions (14)
+## Contradictions (15)
 
 Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
 
 <details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (1)</summary>
 
 - The site's one-line description of GFS differs from what the repositories document. (caveat) <sub>[portfolio.site-gfs-described-as-energy-flows](../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows)</sub>
+
+</details>
+
+<details><summary><b>Banchenko Dream Research Study</b> (1)</summary>
+
+- Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator. <sub>[banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 
 </details>
 

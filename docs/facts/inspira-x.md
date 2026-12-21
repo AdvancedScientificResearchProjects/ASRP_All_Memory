@@ -19,10 +19,11 @@ The only paper said to validate the device is ASRP's own self-published article 
 
 The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that the device works; the hub judges the validation claim overstated.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+- **Say (EN):** The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
+- **Говорить (RU):** Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
+- **Replaces:** `inspira-x.k-3@2026-12-07`
 
 <a id="inspira-x.kz-2025-0914-1-filing-open"></a>
 

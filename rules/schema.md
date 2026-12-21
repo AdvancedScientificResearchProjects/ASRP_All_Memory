@@ -36,6 +36,9 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
 `<corner>:<local-id>`, `home` = the corner's `knowledge/findings.yaml`; memory never edits it — ADR-0006 D1, D3,
 [knowledge standard](knowledge-standard.md) §11). A source stays kind `work`.
 
+Retired ids: a neuron folded into another keeps its id in the parent's `folded` list and in `rules/id-aliases.yaml`
+(`id`, `folded_into`, `name`, `kind`); the id is never reused (ADR-0010 D3; `tools/check.py` verifies).
+
 ## 2. Facts — `brain/facts/<entity-id>.yaml`
 Everything checkable about one neuron. A fact has exactly one home (ADR-0002).
 
@@ -141,6 +144,10 @@ Every page has a `## Built on` and `## Leads to` section (strong links, plus wea
 Flows also have `## Evidence status`: `file` (a document shows the flow) / `self-report` / `claim only`.
 No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
 
+Reference pages — `pages/glossary.md`, `pages/chronology.md`, `pages/definitions.md` (+ `definitions.ru.md`): front matter
+`type: reference`, no neuron id. They cite only facts with `external: ok | caveat` (check.py enforces), every row or
+sentence carries its `[f:<id>]`, `[[id]]` must be a neuron. They are not counted as story pages.
+
 ## 7. Speech rules — `rules/speech.yaml`
 `{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,
 decks before publishing). New rule = new row + source.
@@ -172,3 +179,118 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
   usage ends public · V4 leak patterns: identifiers, IBAN, cards, phones, e-mails except `info@asrp.tech`, contract
   numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY` (no key: V5 skipped, owner decision 2026-12-21) · V7 no closed source path or link in a public fact, neuron or link) · `--selftest`. Blocking once
   `rules/visibility.yaml: enforce: true`.
+
+## 10. Модель фактов v-next (ADR-0014, accepted)
+
+Профиль обмена `asrp.memory/v-next-1`. Действующая схема § 2 сохраняется.
+Область действия — один заранее отобранный документ с явным `visibility: public`.
+Видимость записи наследуется от документа или явно равна `public`. Проверка видимости
+не заменяет отбор входа. Значение `external` сохраняется независимо.
+
+### Логическая модель
+
+Обозначения кратности — `1` обязательно, `?` не более одного, `*` упорядоченный список.
+Ссылка на редакцию имеет вид пары `(id, revision)`.
+
+| Объект | Ключ и связи | Ограничение |
+|---|---|---|
+| Утверждение | `id` → `metadata.entity` (1) | В документе идентификатор уникален. Текст и статус относятся к редакции |
+| Версия | `(id, revision)` → `assertion` (1), `qualifiers` (1), `provenance` (1) | Документ содержит одну редакцию каждого представленного утверждения. Старые версии хранятся отдельно |
+| Источник | `sources[source_id]` → локатор (1) | Равенство строк. Общее происхождение разных локаторов не выводится |
+| Свидетельство | редакция × слот × позиция → `{source_id, relation, level}` | Слот `source` (?) или `also` (*). В проекции `cited`, `LEVEL_U`, `support: unknown`, `availability: unknown`, `inferred: null`. Повторные вхождения сохраняются |
+| Измерение | редакция → `measurement.{value?, unit?}` | Пустой объект означает отсутствие полей. Единица и способ получения числа не выводятся |
+| Повторение | `repetitions[*]` → `{target, outcome, source_id}` | Предлагаемое расширение. Цель — другая редакция, исход — `replicated / not_replicated / inconclusive`. Отдельный источник обязателен |
+| Ранг | редакция → `rank` (?) | `null` означает отсутствие назначения. Возможные назначения — `normal / preferred / deprecated`. Статус и ранг независимы |
+| Спор | `disputes[*]` → `{target, state, source_id}` | Предлагаемое расширение. Цель — другая редакция, состояние — `open / resolved`, основание обязательно |
+
+Расширения описывают будущую разметку. В обратимом профиле `rank: null`,
+`repetitions: []`, `disputes: []` обязательны. Пустые списки означают отсутствие
+перенесённой разметки. Ни `open`, ни `refuted` сами по себе не создают спор.
+Уровень свидетельства относится к оценке основания. Статус v2 переносится дословно.
+
+### Представление и обратное преобразование
+
+Корень YAML содержит `format, metadata, statements, sources, order, checksum`.
+В `metadata` переходят все поля документа, кроме `facts`. Список `statements`
+повторяет порядок `facts`. На обоих уровнях `order` перечисляет исходные ключи.
+
+| v2 | Место в элементе statements |
+|---|---|
+| `id` | `id` |
+| `claim, status, external, visibility, say_en, say_ru` | `assertion`, с теми же ключами |
+| `as_of, checked` | `qualifiers`, отдельно дата применимости и дата сверки |
+| `origin, supersedes, derived_from, independent_sources` | `provenance`, без разрешения ссылок и пересчёта |
+| `source, also` | `evidence`, локаторы заменяются ссылками на `sources` |
+| `value, unit` | `measurement` |
+| Прочие поля | `extensions`, включая одноимённые с новыми полями графа |
+
+Вход требует непустых строк `entity, id, claim`, допустимых `status, external` (§ 2)
+и списка `facts`. Поле `source` содержит непустую строку или `null`. При статусе
+`proven` строка обязательна. В `also` допустимы `null` или список непустых строк. Отсутствие ключа, `null`,
+пустой список и ноль различаются. Строку `"no"` следует заключать в кавычки
+из-за неявного логического типа PyYAML. Дубли ключей, нестроковые ключи, YAML-алиасы,
+слияния, несколько документов, бинарные и неконечные значения отклоняются.
+
+Функция H — SHA-256 от UTF-8 компактного JSON с сортировкой ключей, без ASCII-экранирования.
+Вложенные словари и списки обходятся рекурсивно. Скаляры представлены парами
+`[имя типа Python, значение]`, значения date и datetime — в форме `isoformat()`.
+Эталон — `typed` и `digest` в `tools/migrate_vnext.py`. Ключ источника —
+`s-` + H(локатор), `revision` = H([entity, исходный факт]), `checksum` = H(корень
+без checksum). Изменение только порядка ключей факта не меняет редакцию.
+Контрольная сумма служит для сверки данных, авторство она не удостоверяет.
+
+`reverse` проверяет сумму, разрешает ссылки, собирает поля без пересечений,
+восстанавливает порядок и сверяет повторную проекцию с входным графом.
+Любая непредставимая связь или потеря данных останавливает преобразование.
+Гарантия — равенство данных после разбора YAML. Оформление исходника отдельно
+измеряется через `byte_equal`. `check` выдаёт только метрики. `forward` и
+`reverse` выдают документы в stdout. Вход только через stdin, обхода каталогов нет.
+
+### Соответствия для обмена
+
+| Модель | Проекция | Граница |
+|---|---|---|
+| [schema.org Claim](https://schema.org/Claim) и [QuantitativeValue](https://schema.org/QuantitativeValue) | Редакция → `Claim`, идентификатор → `identifier`, величина → `QuantitativeValue.value / unitText` | Сырой `claim` не служит готовым публичным `text`. Нужна отдельная проверка разрешённой формулировки |
+| [Wikidata / Wikibase RDF](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format#Full_statements) | Редакция → `wikibase:Statement`, назначенный ранг → `wikibase:rank`, даты → квалификаторы `pq:`, ссылки → `prov:wasDerivedFrom` и `pr:` | Полное высказывание сохраняет контекст. Без согласованных свойств не назначать P-идентификаторы и ранг |
+| [PROV-O](https://www.w3.org/TR/prov-o/#wasRevisionOf) | Редакция и источник → `prov:Entity`, подтверждённая переработка → `prov:wasRevisionOf`, установленная зависимость → `prov:wasDerivedFrom` | Строка `supersedes` требует разрешения. Цитирование не доказывает зависимость и первичность |
+
+Это соответствия понятий. Конвертер создаёт локальный YAML и не выполняет экспорт RDF.
+
+## 11. История доказательств
+
+Каноническая история — `brain/evidence-events.jsonl`. Одна строка на событие.
+Ключ `id` уникален. `claim` связывает события утверждения, `revision` идентифицирует
+редакцию. Начальный импорт использует SHA источника. Ссылка `link` ведёт на
+закреплённую запись с исходными локаторами. `source` содержит файл и строку,
+`by` — роль, зафиксировавшую событие. `date` — дата события, `recorded` — когда
+о нём узнала память. Для исходного среза documented датирован по as_of,
+reviewed по checked. Это не даты публикации. Новые строки только в конце,
+по неубыванию recorded. Для новой редакции добавить revised с target на старую.
+
+| События | Вычисление |
+|---|---|
+| claimed, documented | Заявление E0 и документ E1. Переименование proven → documented в конвертере допускается как синоним с сохранением исходного написания. Событие из статуса не создаётся |
+| data_published, preregistered | Для E2 обязательны поддержка и проверяемый анализ. Для E3 нужны подтверждение регистрации до данных, публикация данных и совпавший пересчёт. Проект OSF недостаточен |
+| reproduced_by_memory, reproduction_failed | E2r и E2f характеризуют пересчёт. Расхождение сохраняется независимо от рецензирования |
+| peer_reviewed, independent_replication, replication_failed | Рецензия отмечается отдельно. Только независимый повтор без нерешённого отрицательного результата даёт E4 |
+| reviewed, disputed, refuted | Связь с источником получает support (supports, partial, not_supported), availability (available, unavailable, pointer_off), inferred отдельно. Неполная или смешанная опора не даёт preferred. Спор и опровержение явные |
+| corrected, retracted, withdrawn, superseded | Первые два адресуют событие target, его опора исключается. Отзыв тезиса и замена редакции не стирают прошлое |
+
+Каждая ось допускает unknown и not_applicable. Для рода `kinds` — список из
+fact, measurement, plan, hypothesis, opinion, marketing, prediction, definition.
+Несколько значений дают mixed. Период valid_from…until и historical определяют
+current, future, expired, historical. Замена даёт superseded. Свежесть определяется
+по review_due на дату среза (fresh, due, overdue, never_checked). Без срока
+после проверки — unknown, у исторической записи — not_applicable.
+
+Допуск определяется до ранга. Нужны открытая карточка и разрешение ok или caveat
+как в истории, так и в текущей записи. no, embargo, legal_review и неопределённость
+блокируют выдачу. Для preferred нужны явный выбор редактора на проверенной связи,
+supports, доступный источник, current, fresh и отсутствие нерешённых возражений.
+Устаревшие, отозванные и опровергнутые значения получают deprecated, остальные normal.
+Состояние не записывается в журнал.
+
+Для проверки сравнить с предыдущим журналом через `python3 tools/evolution.py --base OLD.jsonl`.
+Добавить пару (длина файла в байтах, SHA-256) к CHECKPOINTS, сохранив предыдущие пары.
+Генератор проверяет каждую принятую часть. Для реконструкции использовать
+`python3 tools/evolution.py --at YYYY-MM-DD`. CLI без текущего допуска не назначает ранг.

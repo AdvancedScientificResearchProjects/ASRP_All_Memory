@@ -141,7 +141,8 @@
    "identifier": "asrp-art",
    "name": "ASRP.art",
    "additionalType": "project",
-   "alternateName": "ASRP.art — нейрофизиологическая оценка искусства"
+   "alternateName": "ASRP.art — нейрофизиологическая оценка искусства",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/asrp-art.md"
   },
   {
    "@type": "Thing",
@@ -149,7 +150,8 @@
    "identifier": "asrp-drift",
    "name": "ASRP.drift (PlayOne)",
    "additionalType": "project",
-   "alternateName": "ASRP.drift (PlayOne) — нейроинтеграция"
+   "alternateName": "ASRP.drift (PlayOne) — нейроинтеграция",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/asrp-drift.md"
   },
   {
    "@type": "Thing",
@@ -360,26 +362,11 @@
   },
   {
    "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-exp-001",
-   "identifier": "asrpart-exp-001",
-   "name": "ASRPART-EXP-001",
-   "additionalType": "event",
-   "alternateName": "Эксперимент ASRPART-EXP-001"
-  },
-  {
-   "@type": "Thing",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-interview-2024-12",
    "identifier": "asrpart-interview-2024-12",
    "name": "ASRPART interview, 2024-12-18 (earliest located \"mental object\")",
    "additionalType": "work",
    "alternateName": "Интервью ASRPART, 2024-12-18"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrppromos-bot",
-   "identifier": "asrppromos-bot",
-   "name": "ASRPROMOS bot",
-   "additionalType": "channel"
   },
   {
    "@type": "Thing",
@@ -742,7 +729,8 @@
    "identifier": "global-forecasting-system",
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "additionalType": "study",
-   "alternateName": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ"
+   "alternateName": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/global-forecasting-system.md"
   },
   {
    "@type": "Thing",
@@ -750,7 +738,8 @@
    "identifier": "gms",
    "name": "Global Mental System (GMS)",
    "additionalType": "project",
-   "alternateName": "Global Mental System (GMS) — мета-кластер"
+   "alternateName": "Global Mental System (GMS) — мета-кластер",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/gms.md"
   },
   {
    "@type": "Thing",
@@ -766,7 +755,8 @@
    "identifier": "hyperbolic-agricultural",
    "name": "Hyperbolic_Field_Agricultural_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)"
+   "alternateName": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-agricultural.md"
   },
   {
    "@type": "Thing",
@@ -774,7 +764,8 @@
    "identifier": "hyperbolic-blood-plasma",
    "name": "Hyperbolic_Field_BloodPlasma_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)"
+   "alternateName": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-blood-plasma.md"
   },
   {
    "@type": "Thing",
@@ -782,7 +773,8 @@
    "identifier": "hyperbolic-daat-crystal",
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла"
+   "alternateName": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-daat-crystal.md"
   },
   {
    "@type": "Thing",
@@ -790,7 +782,8 @@
    "identifier": "hyperbolic-field",
    "name": "Hyperbolic field (research direction)",
    "additionalType": "direction",
-   "alternateName": "Гиперболическое поле (направление исследований)"
+   "alternateName": "Гиперболическое поле (направление исследований)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/hyperbolic-field.md"
   },
   {
    "@type": "Thing",
@@ -806,7 +799,8 @@
    "identifier": "hyperbolic-fish-caviar",
    "name": "Hyperbolic Field Fish Caviar Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)"
+   "alternateName": "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-fish-caviar.md"
   },
   {
    "@type": "Thing",
@@ -814,7 +808,8 @@
    "identifier": "hyperbolic-plants",
    "name": "Hyperbolic Field Plants Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic Field Plants Study — растения (OSF)"
+   "alternateName": "Hyperbolic Field Plants Study — растения (OSF)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-plants.md"
   },
   {
    "@type": "Thing",
@@ -822,7 +817,8 @@
    "identifier": "hyperbolic-platform",
    "name": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
    "additionalType": "study",
-   "alternateName": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей"
+   "alternateName": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-platform.md"
   },
   {
    "@type": "Thing",
@@ -830,7 +826,8 @@
    "identifier": "hyperbolic-saccharomyces",
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
    "additionalType": "project",
-   "alternateName": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи"
+   "alternateName": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/hyperbolic-saccharomyces.md"
   },
   {
    "@type": "Thing",
@@ -864,7 +861,8 @@
    "identifier": "inspira-x",
    "name": "Inspira-X",
    "additionalType": "project",
-   "alternateName": "Inspira-X — двухканальный пневмограф + ЭКГ"
+   "alternateName": "Inspira-X — двухканальный пневмограф + ЭКГ",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/inspira-x.md"
   },
   {
    "@type": "Thing",
@@ -940,27 +938,6 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-asrp-llc",
    "identifier": "linkedin-asrp-llc",
    "name": "LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-asrp-second-company",
-   "identifier": "linkedin-asrp-second-company",
-   "name": "LinkedIn — ASRP (second company)",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-group-asrp-art",
-   "identifier": "linkedin-group-asrp-art",
-   "name": "LinkedIn group — ASRP.art",
-   "additionalType": "channel"
-  },
-  {
-   "@type": "Thing",
-   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-linkedin-group-asrp-science",
-   "identifier": "linkedin-group-asrp-science",
-   "name": "LinkedIn group — ASRP.science",
    "additionalType": "channel"
   },
   {
@@ -1262,6 +1239,7 @@
    "name": "Banchenko-Market — Funding for Fundamental Science via Blockchain",
    "additionalType": "work",
    "alternateName": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-banchenko-market.md",
    "sameAs": "https://doi.org/10.55186/2413046X_2023_8_8_414"
   },
   {
@@ -1286,6 +1264,7 @@
    "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
    "additionalType": "work",
    "alternateName": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-chrono-regulatory.md",
    "sameAs": "https://doi.org/10.66082/asrp-2026-003",
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
@@ -1354,6 +1333,7 @@
    "name": "Grivtsova stress diagnostics & management",
    "additionalType": "work",
    "alternateName": "Гривцова — диагностика и управление стрессом",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-grivtsova-stress.md",
    "sameAs": "https://doi.org/10.58372/2835-6276.1206"
   },
   {
@@ -1406,6 +1386,7 @@
    "name": "Reincarnation as an Object of Interdisciplinary Research",
    "additionalType": "work",
    "alternateName": "Реинкарнация как объект междисциплинарного исследования",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/pub-reincarnation.md",
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
    "publisher": {
     "@id": "https://ror.org/03v7hjb52"
@@ -1426,7 +1407,8 @@
    "identifier": "qtdsa",
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
    "additionalType": "project",
-   "alternateName": "QTDSA — массив датчиков отклонения времени"
+   "alternateName": "QTDSA — массив датчиков отклонения времени",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/qtdsa.md"
   },
   {
    "@type": "Thing",
@@ -1984,7 +1966,8 @@
    "identifier": "school-media-journal",
    "name": "School, media and journal direction",
    "additionalType": "direction",
-   "alternateName": "Направление: школа, медиа, журнал"
+   "alternateName": "Направление: школа, медиа, журнал",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/school-media-journal.md"
   },
   {
    "@type": "Thing",
@@ -2211,7 +2194,8 @@
    "identifier": "uap",
    "name": "UAP direction (unidentified aerial phenomena)",
    "additionalType": "direction",
-   "alternateName": "Направление UAP (неопознанные аномальные явления)"
+   "alternateName": "Направление UAP (неопознанные аномальные явления)",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/directions/uap.md"
   },
   {
    "@type": "Thing",
@@ -2244,7 +2228,8 @@
    "identifier": "uap-reverse-engineering",
    "name": "UAP_Reverse_Engineering_Study",
    "additionalType": "project",
-   "alternateName": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом"
+   "alternateName": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/uap-reverse-engineering.md"
   },
   {
    "@type": "Thing",
@@ -7749,13 +7734,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.no-journal-links",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.no-journal-links",
    "identifier": "asrp-media.no-journal-links",
-   "text": "Not for outside use (status: open): None of the 29 English article folders contains an asrp.science URL or a 10.66082 DOI (other than the interview's journal-creator mention) — No documented media-to-journal link exists",
+   "text": "Not for outside use (status: open): At the pinned archive (checked 2026-12-21) there are 31 English article texts (documents/*/content.en.md); none carries a 10.66082 DOI, and only one, the ot-temnoj interview, names and links the ASRP.science site (as the journal its interviewee created, lines 3 and 7). The earlier count of 29 folders was a 2026-11-20 snapshot — In the 31 English media texts checked on 2026-12-21, the journal site is named and linked once, in one interview; no article cites a journal DOI",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
-   "citation": "source held in a closed ASRP repository",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-20",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3-L7",
+   "dateCreated": "2026-12-21",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9289,13 +9274,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-dream-research.k-content-change",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.k-content-change",
    "identifier": "banchenko-dream-research.k-content-change",
-   "text": "Not for outside use (status: stated): In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21 to 55 and total dreams from 164 to 202 — Critical premise; strongest support E1 (3 supporting, 3 undermining findings)",
+   "text": "Not for outside use (status: stated): In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21 to 55 and total dreams from 164 to 202 — The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
    "citation": "https://doi.org/10.33140/iimj.02.01.06",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9309,13 +9294,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-dream-research.k-lucid-not-raised",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.k-lucid-not-raised",
    "identifier": "banchenko-dream-research.k-lucid-not-raised",
-   "text": "Not for outside use (status: stated): In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55 — Critical premise; strongest support E1 (3 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55 — The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
    "citation": "https://doi.org/10.33140/iimj.02.01.06",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9329,13 +9314,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-dream-research.k-pilot-small-uncontrolled",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.k-pilot-small-uncontrolled",
    "identifier": "banchenko-dream-research.k-pilot-small-uncontrolled",
-   "text": "Not for outside use (status: stated): The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that synchronization caused the change — Critical premise; strongest support E1 (4 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that synchronization caused the change — The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
    "citation": "https://doi.org/10.33140/iimj.02.01.06",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -9369,13 +9354,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-banchenko-dream-research.s-drm-2",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2",
    "identifier": "banchenko-dream-research.s-drm-2",
-   "text": "Track 1: 18 volunteers, 11 remained, 7 completed; 90 %/10 % are shares of this small self-report group (in the Track 1 PDF).",
+   "text": "Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says \"of the remaining 11 participants, 7 completed\", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated denominator.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research"
    },
-   "citation": "https://doi.org/10.15761/JBN.1000134",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11189,13 +11174,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-global-forecasting-system.k-only-test-null",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/global-forecasting-system.md#global-forecasting-system.k-only-test-null",
    "identifier": "global-forecasting-system.k-only-test-null",
-   "text": "Not for outside use (status: stated): The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in the 2024 paper, and it shows no significant predictor — Critical premise; strongest support E1 (10 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in the 2024 paper, and it shows no significant predictor — The forecasting paper presents a ten-row dataset for a regression. None of the predictors with reported p-values in that model reaches the 5% significance threshold. The paper also presents another regression, and these analyses do not establish predictive ability",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-global-forecasting-system"
    },
    "citation": "https://doi.org/10.33425/2690-8077.1119",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11229,13 +11214,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.k-3-whitepaper-mechanism",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gms.md#gms.k-3-whitepaper-mechanism",
    "identifier": "gms.k-3-whitepaper-mechanism",
-   "text": "Not for outside use (status: stated): The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal and market terms undefined — Critical premise; strongest support E1 (9 supporting, 8 undermining findings)",
+   "text": "Not for outside use (status: stated): The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal and market terms undefined — The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
    },
    "citation": "https://doi.org/10.33140/JIBF.03.01.03",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11389,13 +11374,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.k-design",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.k-design",
    "identifier": "hyperbolic-agricultural.k-design",
-   "text": "Not for outside use (status: stated): The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the identity of the crystal are not in the repository — Critical premise; strongest support E1 (3 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and the identity of the crystal are not in the repository — The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol and supporting technical documentation as absent from the repository",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L107",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11429,13 +11414,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.k-no-rct-data",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.k-no-rct-data",
    "identifier": "hyperbolic-agricultural.k-no-rct-data",
-   "text": "Not for outside use (status: stated): No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and no claim in the repository is confirmatory. Exp29, the one laid-down germination experiment, has no growth-stage result — Critical premise; strongest support E1 (5 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and no claim in the repository is confirmatory. Exp29, the one laid-down germination experiment, has no growth-stage result — The agricultural study record reports empty group folders, no measurements from the planned randomised trial, and no growth-stage result from the separate germination experiment",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L142",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -11449,13 +11434,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.k-pilot-preliminary",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.k-pilot-preliminary",
    "identifier": "hyperbolic-agricultural.k-pilot-preliminary",
-   "text": "Not for outside use (status: stated): The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability of 52 micrographs and a 10 of 10 blind LLM preference on one radish frame; the study itself rejects both as proof of a treatment effect, and its earlier greenness signal did not replicate — Critical premise; strongest support E2 (3 supporting, 10 undermining findings)",
+   "text": "Not for outside use (status: stated): The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability of 52 micrographs and a 10 of 10 blind LLM preference on one radish frame; the study itself rejects both as proof of a treatment effect, and its earlier greenness signal did not replicate — The agricultural study record treats the pilot image findings as preliminary and reports that an earlier greenness finding did not replicate. The pilot findings do not establish a treatment effect",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L179",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12189,13 +12174,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.k-best-llm-run-confounded",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-best-llm-run-confounded",
    "identifier": "hyperbolic-blood-plasma.k-best-llm-run-confounded",
-   "text": "Not for outside use (status: stated): The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection, and it is a single run mixing model variants — Critical premise; strongest support E1 (9 supporting, 5 undermining findings)",
+   "text": "Not for outside use (status: stated): The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection, and it is a single run mixing model variants — The plasma study record describes its strongest image-rating result as a single run that pooled model variants. A fixed answer order could have favoured one position, so the result does not establish an effect on plasma",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L108",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12229,13 +12214,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.k-direct-measurement-absent",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-direct-measurement-absent",
    "identifier": "hyperbolic-blood-plasma.k-direct-measurement-absent",
-   "text": "Not for outside use (status: stated): No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect is judged only from photographs — Critical premise; strongest support E1 (6 supporting, 2 undermining findings)",
+   "text": "Not for outside use (status: stated): No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect is judged only from photographs — The plasma study record says coagulation was assessed solely from photographs. It reports no direct coagulation measurements",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L46",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12269,13 +12254,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.k-image-metrics-not-a-test",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-image-metrics-not-a-test",
    "identifier": "hyperbolic-blood-plasma.k-image-metrics-not-a-test",
-   "text": "Not for outside use (status: stated): The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects its own detector), photo angles are not standardised, and the LLM rater was not blinded — Critical premise; strongest support E1 (16 supporting, 12 undermining findings)",
+   "text": "Not for outside use (status: stated): The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects its own detector), photo angles are not standardised, and the LLM rater was not blinded — The plasma study record treats the image differences as descriptive. Donors are the independent units, and the record reports no significance test or validation of image segmentation, inconsistent photo angles and unblinded ratings. The comparisons do not establish a treatment effect",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L224",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12289,13 +12274,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.k-other-models-at-chance",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-other-models-at-chance",
    "identifier": "hyperbolic-blood-plasma.k-other-models-at-chance",
-   "text": "Not for outside use (status: stated): The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of 19, \"suggestive but inconclusive\", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution or on tube-context cues — Critical premise; strongest support E1 (14 supporting, 11 undermining findings)",
+   "text": "Not for outside use (status: stated): The other blinded LLM providers and every CV/ML model are at or below chance (best CV result: DINOv2 probe 9 of 19, \"suggestive but inconclusive\", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution or on tube-context cues — The plasma study record places the other blinded language-model results and all computer-vision and machine-learning results at or below chance. It describes the strongest computer-vision result as suggestive but inconclusive",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L152",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12309,13 +12294,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured",
    "identifier": "hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured",
-   "text": "Not for outside use (status: stated): The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were never measured, and the registration was made after the first donor session — Critical premise; strongest support E1 (6 supporting, 1 undermining findings)",
+   "text": "Not for outside use (status: stated): The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were never measured, and the registration was made after the first donor session — According to the plasma study record, registration followed the first donor session and the registered primary outcomes were never measured. The study did not verify the live registry entry against its local copy",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L76",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -12889,19 +12874,19 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-fish-caviar.osf-prereg-jgt3h",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h",
    "identifier": "hyperbolic-fish-caviar.osf-prereg-jgt3h",
-   "text": "The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.",
+   "text": "Refuted: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented (claim record: The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study)",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-fish-caviar"
    },
-   "citation": "https://doi.org/10.17605/OSF.IO/JGT3H",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-07-14",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: documented",
-    "external use: ok"
+    "status: refuted",
+    "external use: caveat"
    ]
   },
   {
@@ -12909,19 +12894,19 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-plants.osf-prereg-jgt3h",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h",
    "identifier": "hyperbolic-plants.osf-prereg-jgt3h",
-   "text": "OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14).",
+   "text": "Refuted: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented (claim record: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14))",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-plants"
    },
-   "citation": "https://doi.org/10.17605/OSF.IO/JGT3H",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-07-14",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: documented",
-    "external use: ok"
+    "status: refuted",
+    "external use: caveat"
    ]
   },
   {
@@ -13209,13 +13194,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.k-ch19-division-not-supported",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.k-ch19-division-not-supported",
    "identifier": "hyperbolic-saccharomyces.k-ch19-division-not-supported",
-   "text": "Not for outside use (status: stated): The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch — Critical premise; strongest support E2 (6 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch — The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division and thinner, more elongated cells",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L193",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13249,13 +13234,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.k-density-order",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.k-density-order",
    "identifier": "hyperbolic-saccharomyces.k-density-order",
-   "text": "Not for outside use (status: stated): In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method — Critical premise; strongest support E2 (7 supporting, 3 undermining findings)",
+   "text": "Not for outside use (status: stated): In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method — The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than the control and the other had fewer. The ordering was the same across the analysis methods used",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L92",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13289,13 +13274,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.k-order-reflects-channel",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.k-order-reflects-channel",
    "identifier": "hyperbolic-saccharomyces.k-order-reflects-channel",
-   "text": "Not for outside use (status: stated): The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session or analysis artefact — Critical premise; strongest support E1 (2 supporting, 9 undermining findings)",
+   "text": "Not for outside use (status: stated): The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session or analysis artefact — The yeast study record treats exposure as the proposed cause of the density differences between groups. Ruling out effects of the observation cycle, dish, imaging session or analysis depends on assumptions in the record",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L145",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13329,13 +13314,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.k-status-preliminary",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.k-status-preliminary",
    "identifier": "hyperbolic-saccharomyces.k-status-preliminary",
-   "text": "Not for outside use (status: stated): The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are untested, and the registered programme has not yet produced data — Critical premise; strongest support E1 (8 supporting, 2 undermining findings)",
+   "text": "Not for outside use (status: stated): The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are untested, and the registered programme has not yet produced data — The yeast study record reports a preliminary pattern whose reproducibility has yet to be established. Fermentation kinetics and viability remain untested, and the registered programme has yet to yield data",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L233",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -13869,13 +13854,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-inspira-x.k-3",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/inspira-x.md#inspira-x.k-3",
    "identifier": "inspira-x.k-3",
-   "text": "Not for outside use (status: stated): The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that the device works; the hub judges the validation claim overstated — Critical premise; strongest support E1 (5 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that the device works; the hub judges the validation claim overstated — The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-inspira-x"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -15169,18 +15154,18 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-osf.prereg-jgt3h-2026-04-22",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22",
    "identifier": "osf.prereg-jgt3h-2026-04-22",
-   "text": "OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication).",
+   "text": "Refuted: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study (claim record: OSF pre-registration osf.io/Jgt3h dated 2026-04-22 (a pre-registration, not a publication))",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-osf"
    },
-   "citation": "https://osf.io/jgt3h",
+   "citation": "https://api.osf.io/v2/nodes/jgt3h/",
    "dateCreated": "2026-04-22",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: stated",
+    "status: refuted",
     "external use: caveat"
    ]
   },
@@ -20089,13 +20074,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.k-concept-stage",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-concept-stage",
    "identifier": "qtdsa.k-concept-stage",
-   "text": "Not for outside use (status: stated): QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification is a design target and not a result — Critical premise; strongest support E1 (7 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification is a design target and not a result — The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports no hardware, firmware or measurement data",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L130",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20129,13 +20114,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.k-delay-compensation",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-delay-compensation",
    "identifier": "qtdsa.k-delay-compensation",
-   "text": "Not for outside use (status: stated): Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator instability — Critical premise; strongest support E0 (1 supporting, 1 undermining findings)",
+   "text": "Not for outside use (status: stated): Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator instability — The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The pinned record contains no instrument measurements validating the assumption",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L76",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20169,13 +20154,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.k-heterogeneous-array",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-heterogeneous-array",
    "identifier": "qtdsa.k-heterogeneous-array",
-   "text": "Not for outside use (status: stated): A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and a 16-64 channel target, gives independent instability data from which time deviation can be inferred — Critical premise; strongest support E0 (3 supporting, 1 undermining findings)",
+   "text": "Not for outside use (status: stated): A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and a 16-64 channel target, gives independent instability data from which time deviation can be inferred — The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The pinned record supplies no instrument test of that independence",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L48",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20189,13 +20174,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.k-measurement-core",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-measurement-core",
    "identifier": "qtdsa.k-measurement-core",
-   "text": "Not for outside use (status: stated): An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution of 10-50 ps and report standard stability metrics — Critical premise; strongest support E0 (4 supporting, 2 undermining findings)",
+   "text": "Not for outside use (status: stated): An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution of 10-50 ps and report standard stability metrics — The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The pinned record contains no measured performance from a built instrument",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L100",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -20209,13 +20194,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-qtdsa.k-principle",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.k-principle",
    "identifier": "qtdsa.k-principle",
-   "text": "Not for outside use (status: stated): Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators, so the instrument is an instability detector and not a clock — Critical premise; strongest support E0 (2 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators, so the instrument is an instability detector and not a clock — The QTDSA concept proposes detecting instability and indirectly estimating time deviation from phase and frequency variations across independent oscillators. The reference for time deviation has yet to be defined",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L24",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -21969,13 +21954,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.k-pr-literature-adjacent",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.k-pr-literature-adjacent",
    "identifier": "research-hub.k-pr-literature-adjacent",
-   "text": "Not for outside use (status: stated): The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories, psi reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier study examined the co-presence question it asks — Critical premise; strongest support E1 (10 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories, psi reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier study examined the co-presence question it asks — The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence in dreams",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L155",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -21989,13 +21974,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.k-pr-no-data-above-e1",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.k-pr-no-data-above-e1",
    "identifier": "research-hub.k-pr-no-data-above-e1",
-   "text": "Not for outside use (status: stated): No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement, questionnaire or verification — Critical premise; strongest support E1 (17 supporting, 8 undermining findings)",
+   "text": "Not for outside use (status: stated): No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement, questionnaire or verification — The Research Hub's assessment places the evidence for the programme's dream synchronisation, lucid-dream induction and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or verification",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L211",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -22009,13 +21994,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.k-pr-programme-claims",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.k-pr-programme-claims",
    "identifier": "research-hub.k-pr-programme-claims",
-   "text": "Not for outside use (status: stated): The hub's reports state the Banchenko programme's own claims: dream synchronisation changes dream content, the Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture is feasible, and EEG-derived audio corrects stress states — Critical premise; strongest support E1 (9 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The hub's reports state the Banchenko programme's own claims: dream synchronisation changes dream content, the Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture is feasible, and EEG-derived audio corrects stress states — The Research Hub attributes to the programme claims about changes in dream content through synchronisation, induction of lucid dreams, forecasting from dreams, the feasibility of exchanging states of consciousness and the use of EEG-derived audio to modify stress states",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L87",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -22029,13 +22014,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.k-pr-self-published",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.k-pr-self-published",
    "identifier": "research-hub.k-pr-self-published",
-   "text": "Not for outside use (status: stated): The reports are ASRP's own publications: the study states that they are produced by ASRP, share authors with the programme, and cite prior ASRP work as their basis, so none of them counts as independent validation — Critical premise; strongest support E1 (5 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The reports are ASRP's own publications: the study states that they are produced by ASRP, share authors with the programme, and cite prior ASRP work as their basis, so none of them counts as independent validation — The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and reliance on earlier ASRP work. The Hub does not count them as independent validation",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/knowledge/argument.yaml#L127",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -23989,13 +23974,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.k-archives-record-not-validate",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-archives-record-not-validate",
    "identifier": "uap-reverse-engineering.k-archives-record-not-validate",
-   "text": "Not for outside use (status: stated): The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims without validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is absent, and the released documents give no sensor data or hardware — Critical premise; strongest support E1 (5 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The archive tracks (Lazar, Chernobrov, Dubna/Element 115, Gershtein, PURSUE, people, corporate) record claims without validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is absent, and the released documents give no sensor data or hardware — The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L176",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24029,13 +24014,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.k-ecp-matches-descriptive",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-ecp-matches-descriptive",
    "identifier": "uap-reverse-engineering.k-ecp-matches-descriptive",
-   "text": "Not for outside use (status: stated): The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only: the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised for two of three percipients — Critical premise; strongest support E1 (1 supporting, 3 undermining findings)",
+   "text": "Not for outside use (status: stated): The single ECP session shows 7 of 10 reference parameters matching exactly, but this count is descriptive only: the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised for two of three percipients — The UAP study reports apparent matches from a single ECP session. The tally is descriptive because scoring followed disclosure, some matches lacked a corresponding reference value and blinding was compromised",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L86",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24069,13 +24054,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.k-no-validation",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-no-validation",
    "identifier": "uap-reverse-engineering.k-no-validation",
-   "text": "Not for outside use (status: stated): The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis, and the study itself limits ECP to hypothesis generation — Critical premise; strongest support E1 (4 supporting, 0 undermining findings)",
+   "text": "Not for outside use (status: stated): The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis, and the study itself limits ECP to hypothesis generation — The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L150",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
@@ -24129,13 +24114,13 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-uap-reverse-engineering.k-vision-no-discrimination",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.k-vision-no-discrimination",
    "identifier": "uap-reverse-engineering.k-vision-no-discrimination",
-   "text": "Not for outside use (status: stated): The machine-vision result does not separate the object from ordinary echinoid fossils: the headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither confirms nor excludes anomalous origin — Critical premise; strongest support E1 (3 supporting, 1 undermining findings)",
+   "text": "Not for outside use (status: stated): The machine-vision result does not separate the object from ordinary echinoid fossils: the headline SigLIP2 score of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither confirms nor excludes anomalous origin — In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L120",
    "dateCreated": "2026-12-07",
-   "dateModified": "2026-12-07",
+   "dateModified": "2026-12-21",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },

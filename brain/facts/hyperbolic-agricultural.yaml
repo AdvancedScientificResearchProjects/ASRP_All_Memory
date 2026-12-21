@@ -447,13 +447,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:107
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (3 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 3, подрывают 0 выводов).
+  say_en: The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol
+    and supporting technical documentation as absent from the repository.
+  say_ru: В записи аграрного исследования описаны запланированные группы испытания и показатели. В той же записи указано, что
+    полного протокола и сопроводительной технической документации в репозитории нет.
   note: 'Global id hyperbolic-agricultural:p-design; supports: hyperbolic-agricultural:f-readme-plan-evidence-groups-13, hyperbolic-agricultural:f-readme-plan-evidence-measures-primary,
-    hyperbolic-agricultural:f-microscopy-exp29-data-layout-13-bins'
-  supersedes: null
+    hyperbolic-agricultural:f-microscopy-exp29-data-layout-13-bins. New version 2026-12-21 (round 3 verify): say_en/say_ru state
+    the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-agricultural.k-design@2026-12-07
   origin: corner:hyperbolic-agricultural:p-design
 - id: hyperbolic-agricultural.k-no-rct-data
   claim: 'No randomized-trial data exist: all 13 group bins are empty, none of the planned measurements has been taken, and
@@ -461,14 +464,17 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:142
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  say_en: The agricultural study record reports empty group folders, no measurements from the planned randomised trial, and
+    no growth-stage result from the separate germination experiment.
+  say_ru: В записи аграрного исследования указано, что папки групп пусты, измерений запланированного рандомизированного испытания
+    нет и результаты отдельного опыта по проращиванию на стадии роста отсутствуют.
   note: 'Global id hyperbolic-agricultural:p-no-rct-data; supports: hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results,
     hyperbolic-agricultural:f-readme-plan-evidence-measures-none-done, hyperbolic-agricultural:f-readme-plan-evidence-no-confirmatory-claim,
-    hyperbolic-agricultural:f-microscopy-exp29-exp29-setup-no-effect, hyperbolic-agricultural:f-readme-plan-evidence-pilot-no-rct-data-six-parts'
-  supersedes: null
+    hyperbolic-agricultural:f-microscopy-exp29-exp29-setup-no-effect, hyperbolic-agricultural:f-readme-plan-evidence-pilot-no-rct-data-six-parts.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-agricultural.k-no-rct-data@2026-12-07
   origin: corner:hyperbolic-agricultural:p-no-rct-data
 - id: hyperbolic-agricultural.k-pilot-preliminary
   claim: 'The pilot layer gives only preliminary, non-confirmatory signals: a frame-level separability of 52 micrographs and
@@ -477,13 +483,16 @@ facts:
   status: stated
   source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:179
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E2 (3 supporting, 10 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E2 (поддерживают 3, подрывают 10 выводов).
+  say_en: The agricultural study record treats the pilot image findings as preliminary and reports that an earlier greenness
+    finding did not replicate. The pilot findings do not establish a treatment effect.
+  say_ru: В записи аграрного исследования выводы пилота по изображениям названы предварительными и указано, что прежний результат
+    по интенсивности зелёной окраски не воспроизвёлся. Выводы пилота не устанавливают эффект воздействия.
   note: 'Global id hyperbolic-agricultural:p-pilot-preliminary; supports: hyperbolic-agricultural:f-pattern-embedding-dinov2-classifier-balanced-accuracy,
-    hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni, hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten'
-  supersedes: null
+    hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni, hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: hyperbolic-agricultural.k-pilot-preliminary@2026-12-07
   origin: corner:hyperbolic-agricultural:p-pilot-preliminary
 - id: hyperbolic-agricultural.k-sources
   claim: 'Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP''s own; appraised 15 (read: full-text 15; source
