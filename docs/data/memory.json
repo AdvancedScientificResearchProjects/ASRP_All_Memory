@@ -25866,7 +25866,7 @@
    "facts": 1133,
    "neurons": 253,
    "open": 73,
-   "pages": 18,
+   "pages": 39,
    "proven": 423,
    "refuted": 25,
    "stated": 612,
@@ -26093,7 +26093,7 @@
     "refuted": 0,
     "stated": 1
    },
-   "home": null,
+   "home": "pages/projects/asrp-art.md",
    "id": "asrp-art",
    "kind": "project",
    "name": "ASRP.art",
@@ -26113,7 +26113,7 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/projects/asrp-drift.md",
    "id": "asrp-drift",
    "kind": "project",
    "name": "ASRP.drift (PlayOne)",
@@ -27593,7 +27593,7 @@
     "refuted": 0,
     "stated": 1
    },
-   "home": null,
+   "home": "pages/projects/global-forecasting-system.md",
    "id": "global-forecasting-system",
    "kind": "study",
    "name": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
@@ -27613,7 +27613,7 @@
     "refuted": 0,
     "stated": 2
    },
-   "home": null,
+   "home": "pages/projects/gms.md",
    "id": "gms",
    "kind": "project",
    "name": "Global Mental System (GMS)",
@@ -27653,7 +27653,7 @@
     "refuted": 1,
     "stated": 13
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-agricultural.md",
    "id": "hyperbolic-agricultural",
    "kind": "project",
    "name": "Hyperbolic_Field_Agricultural_Study",
@@ -27673,7 +27673,7 @@
     "refuted": 1,
     "stated": 15
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-blood-plasma.md",
    "id": "hyperbolic-blood-plasma",
    "kind": "project",
    "name": "Hyperbolic_Field_BloodPlasma_Study",
@@ -27693,7 +27693,7 @@
     "refuted": 0,
     "stated": 1
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-daat-crystal.md",
    "id": "hyperbolic-daat-crystal",
    "kind": "project",
    "name": "Hyperbolic_Field_DAAT_Crystal_Study",
@@ -27713,7 +27713,7 @@
     "refuted": 0,
     "stated": 1
    },
-   "home": null,
+   "home": "pages/directions/hyperbolic-field.md",
    "id": "hyperbolic-field",
    "kind": "direction",
    "name": "Hyperbolic field (research direction)",
@@ -27753,7 +27753,7 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-fish-caviar.md",
    "id": "hyperbolic-fish-caviar",
    "kind": "project",
    "name": "Hyperbolic Field Fish Caviar Study",
@@ -27773,7 +27773,7 @@
     "refuted": 0,
     "stated": 1
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-plants.md",
    "id": "hyperbolic-plants",
    "kind": "project",
    "name": "Hyperbolic Field Plants Study",
@@ -27793,7 +27793,7 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-platform.md",
    "id": "hyperbolic-platform",
    "kind": "study",
    "name": "Hyperbolic Field Platform Study / Исследование платформы гиперболических полей",
@@ -27813,7 +27813,7 @@
     "refuted": 1,
     "stated": 19
    },
-   "home": null,
+   "home": "pages/projects/hyperbolic-saccharomyces.md",
    "id": "hyperbolic-saccharomyces",
    "kind": "project",
    "name": "Hyperbolic_Field_SaccharomycesCerevisiae_Study",
@@ -27893,7 +27893,7 @@
     "refuted": 0,
     "stated": 2
    },
-   "home": null,
+   "home": "pages/projects/inspira-x.md",
    "id": "inspira-x",
    "kind": "project",
    "name": "Inspira-X",
@@ -28893,7 +28893,7 @@
     "refuted": 0,
     "stated": 2
    },
-   "home": null,
+   "home": "pages/projects/pub-banchenko-market.md",
    "id": "pub-banchenko-market",
    "kind": "work",
    "name": "Banchenko-Market — Funding for Fundamental Science via Blockchain",
@@ -28933,7 +28933,7 @@
     "refuted": 0,
     "stated": 3
    },
-   "home": null,
+   "home": "pages/projects/pub-chrono-regulatory.md",
    "id": "pub-chrono-regulatory",
    "kind": "work",
    "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
@@ -29013,7 +29013,7 @@
     "refuted": 1,
     "stated": 2
    },
-   "home": null,
+   "home": "pages/projects/pub-grivtsova-stress.md",
    "id": "pub-grivtsova-stress",
    "kind": "work",
    "name": "Grivtsova stress diagnostics & management",
@@ -29073,7 +29073,7 @@
     "refuted": 0,
     "stated": 2
    },
-   "home": null,
+   "home": "pages/projects/pub-reincarnation.md",
    "id": "pub-reincarnation",
    "kind": "work",
    "name": "Reincarnation as an Object of Interdisciplinary Research",
@@ -29113,7 +29113,7 @@
     "refuted": 1,
     "stated": 13
    },
-   "home": null,
+   "home": "pages/projects/qtdsa.md",
    "id": "qtdsa",
    "kind": "project",
    "name": "QTDSA — Quantum-Grade Time Deviation Sensor Array",
@@ -29973,7 +29973,7 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/directions/school-media-journal.md",
    "id": "school-media-journal",
    "kind": "direction",
    "name": "School, media and journal direction",
@@ -30553,7 +30553,7 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/directions/uap.md",
    "id": "uap",
    "kind": "direction",
    "name": "UAP direction (unidentified aerial phenomena)",
@@ -30633,7 +30633,7 @@
     "refuted": 0,
     "stated": 13
    },
-   "home": null,
+   "home": "pages/projects/uap-reverse-engineering.md",
    "id": "uap-reverse-engineering",
    "kind": "project",
    "name": "UAP_Reverse_Engineering_Study",

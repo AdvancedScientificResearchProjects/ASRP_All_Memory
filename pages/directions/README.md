@@ -21,9 +21,9 @@ generated: tools/build_public.py
 | Direction | Tagged neurons | Facts |
 |---|--:|--:|
 | [Consciousness and dreams direction](consciousness-dreams.md) | 19 | 86 |
-| Hyperbolic field | 8 | 21 |
-| School, media and journal direction | 14 | 192 |
-| UAP direction | 1 | 12 |
+| [Hyperbolic field](hyperbolic-field.md) | 8 | 21 |
+| [School, media and journal direction](school-media-journal.md) | 14 | 192 |
+| [UAP direction](uap.md) | 1 | 12 |
 
 ## Facts by direction tag
 

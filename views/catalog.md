@@ -65,9 +65,9 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `consciousness-dreams` | [Consciousness and dreams direction](../pages/directions/consciousness-dreams.md) | 0 | active |
-| `hyperbolic-field` | Hyperbolic field (research direction) | 4 | active |
-| `school-media-journal` | School, media and journal direction | 1 | active |
-| `uap` | UAP direction (unidentified aerial phenomena) | 0 | active |
+| `hyperbolic-field` | [Hyperbolic field (research direction)](../pages/directions/hyperbolic-field.md) | 4 | active |
+| `school-media-journal` | [School, media and journal direction](../pages/directions/school-media-journal.md) | 1 | active |
+| `uap` | [UAP direction (unidentified aerial phenomena)](../pages/directions/uap.md) | 0 | active |
 
 ## era (6)
 
@@ -209,8 +209,8 @@
 | `arcanum12th-bot` | Arcanum12th_BOT | 2 | unknown |
 | `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 8 | active |
 | `research-hub` | ASRP research hub (studies + reports) | 20 | active |
-| `asrp-art` | ASRP.art | 1 | unknown |
-| `asrp-drift` | ASRP.drift (PlayOne) | 0 | unknown |
+| `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 1 | unknown |
+| `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 0 | unknown |
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 0 | unknown |
 | `asrp-fashion` | ASRP.fashion | 0 | unknown |
 | `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 44 | unknown |
@@ -221,24 +221,24 @@
 | `body-food-system` | Body Food System | 2 | unknown |
 | `daat-crystal` | DAAT Crystal | 1 | unknown |
 | `gfs` | GFS — Global Forecasting System | 7 | unknown |
-| `gms` | Global Mental System (GMS) | 2 | unknown |
-| `hyperbolic-fish-caviar` | Hyperbolic Field Fish Caviar Study | 2 | unknown |
-| `hyperbolic-plants` | Hyperbolic Field Plants Study | 2 | unknown |
-| `hyperbolic-agricultural` | Hyperbolic_Field_Agricultural_Study | 33 | unknown |
-| `hyperbolic-blood-plasma` | Hyperbolic_Field_BloodPlasma_Study | 39 | unknown |
-| `hyperbolic-daat-crystal` | Hyperbolic_Field_DAAT_Crystal_Study | 2 | planned |
-| `hyperbolic-saccharomyces` | Hyperbolic_Field_SaccharomycesCerevisiae_Study | 45 | unknown |
-| `inspira-x` | Inspira-X | 3 | unknown |
+| `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 2 | unknown |
+| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study](../pages/projects/hyperbolic-fish-caviar.md) | 2 | unknown |
+| `hyperbolic-plants` | [Hyperbolic Field Plants Study](../pages/projects/hyperbolic-plants.md) | 2 | unknown |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 33 | unknown |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study](../pages/projects/hyperbolic-blood-plasma.md) | 39 | unknown |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study](../pages/projects/hyperbolic-daat-crystal.md) | 2 | planned |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](../pages/projects/hyperbolic-saccharomyces.md) | 45 | unknown |
+| `inspira-x` | [Inspira-X](../pages/projects/inspira-x.md) | 3 | unknown |
 | `kapusta-money` | Kapusta.money | 1 | unknown |
-| `qtdsa` | QTDSA — Quantum-Grade Time Deviation Sensor Array | 24 | unknown |
-| `uap-reverse-engineering` | UAP_Reverse_Engineering_Study | 32 | unknown |
+| `qtdsa` | [QTDSA — Quantum-Grade Time Deviation Sensor Array](../pages/projects/qtdsa.md) | 24 | unknown |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study](../pages/projects/uap-reverse-engineering.md) | 32 | unknown |
 
 ## study (2)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `global-forecasting-system` | GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ | 1 | unknown |
-| `hyperbolic-platform` | Hyperbolic Field Platform Study / Исследование платформы гиперболических полей | 0 | unknown |
+| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../pages/projects/global-forecasting-system.md) | 1 | unknown |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 0 | unknown |
 
 ## work (106)
 
@@ -282,14 +282,14 @@
 | `school-essays-magic-worldview-2020-2023` | Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles) | 12 | closed |
 | `pub-dream-synchronisation` | Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) | 14 | unknown |
 | `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | active |
-| `pub-banchenko-market` | Banchenko-Market — Funding for Fundamental Science via Blockchain | 13 | unknown |
+| `pub-banchenko-market` | [Banchenko-Market — Funding for Fundamental Science via Blockchain](../pages/projects/pub-banchenko-market.md) | 13 | unknown |
 | `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 4 | unknown |
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21 | 5 | active |
 | `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 2 | active |
 | `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 2 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
-| `pub-chrono-regulatory` | Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants | 16 | unknown |
+| `pub-chrono-regulatory` | [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../pages/projects/pub-chrono-regulatory.md) | 16 | unknown |
 | `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 2 | active |
 | `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
 | `creative-awakening-article-2024` | Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024) | 0 | active |
@@ -302,7 +302,7 @@
 | `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | active |
 | `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 2 | active |
 | `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | active |
-| `pub-grivtsova-stress` | Grivtsova stress diagnostics & management | 7 | unknown |
+| `pub-grivtsova-stress` | [Grivtsova stress diagnostics & management](../pages/projects/pub-grivtsova-stress.md) | 7 | unknown |
 | `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | active |
 | `way-home-series` | How I found my way home (article series) | 13 | dormant |
 | `pub-inspira-x-validation` | Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via… | 11 | unknown |
@@ -329,7 +329,7 @@
 | `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |
-| `pub-reincarnation` | Reincarnation as an Object of Interdisciplinary Research | 8 | unknown |
+| `pub-reincarnation` | [Reincarnation as an Object of Interdisciplinary Research](../pages/projects/pub-reincarnation.md) | 8 | unknown |
 | `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 18 | unknown |
 | `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
 | `robotics` | Robotics: systems design of robots (course repo robotics-course, draft) | 2 | active |

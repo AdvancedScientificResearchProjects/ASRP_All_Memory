@@ -128,6 +128,7 @@
   v1_extra:
   - maps/studies/axionetic-art.md
   - pages/projects/axionetic-art.md
+  home: pages/projects/asrp-art.md
   visibility: public
 - id: asrp-drift
   name: ASRP.drift (PlayOne)
@@ -144,6 +145,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/asrp-drift.md
+  home: pages/projects/asrp-drift.md
   visibility: public
 - id: asrp-ecosystem-map
   name: ASRP Ecosystem map (self-portrait repository)
@@ -1024,6 +1026,7 @@
   status: unknown
   v1: maps/studies/global-forecasting-system.md
   v1_status: draft
+  home: pages/projects/global-forecasting-system.md
   visibility: public
 - id: gms
   name: Global Mental System (GMS)
@@ -1041,6 +1044,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/gms.md
+  home: pages/projects/gms.md
   visibility: public
 - id: grivtsova-method
   name: Grivtsova stress diagnosis and correction method
@@ -1074,6 +1078,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-agricultural.md
+  home: pages/projects/hyperbolic-agricultural.md
   visibility: public
 - id: hyperbolic-blood-plasma
   name: Hyperbolic_Field_BloodPlasma_Study
@@ -1091,6 +1096,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-blood-plasma.md
+  home: pages/projects/hyperbolic-blood-plasma.md
   visibility: public
 - id: hyperbolic-daat-crystal
   name: Hyperbolic_Field_DAAT_Crystal_Study
@@ -1105,6 +1111,7 @@
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-daat-crystal.md
+  home: pages/projects/hyperbolic-daat-crystal.md
   visibility: public
 - id: hyperbolic-field
   name: Hyperbolic field (research direction)
@@ -1117,6 +1124,7 @@
   status: active
   since: 2026
   origin: fill:G2
+  home: pages/directions/hyperbolic-field.md
   visibility: public
 - id: hyperbolic-field-theory
   name: Hyperbolic field (H-field) theory
@@ -1149,6 +1157,7 @@
   status: unknown
   v1: maps/entities/hyperbolic-fish-caviar.md
   v1_status: verified
+  home: pages/projects/hyperbolic-fish-caviar.md
   visibility: public
 - id: hyperbolic-plants
   name: Hyperbolic Field Plants Study
@@ -1161,6 +1170,7 @@
   status: unknown
   v1: maps/entities/hyperbolic-plants.md
   v1_status: verified
+  home: pages/projects/hyperbolic-plants.md
   visibility: public
 - id: hyperbolic-platform
   name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
@@ -1180,6 +1190,7 @@
   - maps/entities/hyperbolic-field-platform.md
   v1_type: project
   direction: rnd
+  home: pages/projects/hyperbolic-platform.md
   visibility: public
 - id: hyperbolic-saccharomyces
   name: Hyperbolic_Field_SaccharomycesCerevisiae_Study
@@ -1197,6 +1208,7 @@
   v1_status: draft
   v1_extra:
   - maps/studies/hyperbolic-saccharomyces.md
+  home: pages/projects/hyperbolic-saccharomyces.md
   visibility: public
 - id: hypercomplex-hyperbolic-math
   name: Hypercomplex numbers and hyperbolic fields (maths knowledge base)
@@ -1258,6 +1270,7 @@
   v1_extra:
   - maps/studies/inspira-x.md
   - maps/patents/inspira-x.md
+  home: pages/projects/inspira-x.md
   visibility: public
 - id: instagram-asrp-media
   name: Instagram @asrp.media
@@ -1785,6 +1798,7 @@
     registry_url: https://www.researchgate.net/publication/378492156
   v1: maps/entities/pub-banchenko-market.md
   v1_status: verified
+  home: pages/projects/pub-banchenko-market.md
   visibility: public
 - id: pub-bci-neural-review
   name: BCI Systems and Neural Interfaces — ASRP Research Group Technical Review
@@ -1817,6 +1831,7 @@
     doi: 10.66082/asrp-2026-003
   v1: maps/entities/pub-chrono-regulatory.md
   v1_status: draft
+  home: pages/projects/pub-chrono-regulatory.md
   visibility: public
 - id: pub-dream-synchronisation
   name: Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
@@ -1888,6 +1903,7 @@
     registry_url: https://www.researchgate.net/publication/394039715
   v1: maps/entities/pub-grivtsova-stress.md
   v1_status: verified
+  home: pages/projects/pub-grivtsova-stress.md
   visibility: public
 - id: pub-inspira-x-validation
   name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…
@@ -1935,6 +1951,7 @@
     doi: 10.66082/asrp-2026-002
   v1: maps/entities/pub-reincarnation.md
   v1_status: draft
+  home: pages/projects/pub-reincarnation.md
   visibility: public
 - id: public-claims
   name: 'Flow: ASRP''s public claims to outside audiences (register)'
@@ -1964,6 +1981,7 @@
   v1_status: draft
   v1_extra:
   - maps/studies/qtdsa.md
+  home: pages/projects/qtdsa.md
   visibility: public
 - id: quantum-resistant-ledger
   name: Quantum Resistant Ledger (QRL)
@@ -2428,6 +2446,7 @@
   status: active
   since: 2020
   origin: fill:G4
+  home: pages/directions/school-media-journal.md
   visibility: public
 - id: school-to-research-participants
   name: 'Flow: school to research participants and data'
@@ -2746,6 +2765,7 @@
   ids: {}
   since: 2021
   origin: agent:2026-11-21
+  home: pages/directions/uap.md
   visibility: public
 - id: uap-literature-base
   name: UAP study literature base and references graph layer (references/, 20 Nov 2026)
@@ -2797,6 +2817,7 @@
   v1_extra:
   - maps/studies/uap-reverse-engineering.md
   - maps/courses/uap-reverse-engineering.md
+  home: pages/projects/uap-reverse-engineering.md
   visibility: public
 - id: udemy-denis-banchenko
   name: Udemy instructor profile denis-banchenko
