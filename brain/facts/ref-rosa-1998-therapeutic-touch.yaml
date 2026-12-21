@@ -37,6 +37,7 @@ facts:
   claim: 'The study is a template for a blinded detection check: can a person tell a target from a sham without seeing it?
     PubMed lists twelve published comments and an author reply; no retraction is attached.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1001/jama.279.13.1005
   as_of: '2026-12-20'
   checked: '2026-12-20'

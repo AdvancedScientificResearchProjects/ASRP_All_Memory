@@ -5,6 +5,7 @@ facts:
   claim: The series presents an August 2001 crop formation near the Chilbolton radio telescope (73 rows of 23 points, like
     the 1974 Arecibo message) as a deliberate reply from another civilization.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:49
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:61
@@ -20,6 +21,7 @@ facts:
   claim: The author reads the reply as adding silicon to the list of life elements, giving a creature height of 140 cm, a
     larger population, and three inhabited planets in a system with the same number of objects as ours.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:73
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:79
@@ -35,6 +37,7 @@ facts:
   claim: The author describes a second 2002 formation of a disc with a spiral bit sequence and a creature portrait, whose
     binary ASCII decoding reads as a warning about false gifts and deception.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:15
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:27
@@ -50,6 +53,7 @@ facts:
   claim: The author asserts that high-resolution photos and Wikipedia pages about the reply were removed and that this is
     an information war with real casualties.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:9
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
@@ -64,6 +68,7 @@ facts:
   claim: In part ten the author ties the reply (human-like molecular structure, different DNA spiral) to silicon-based life
     research from 1969.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5

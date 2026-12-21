@@ -74,9 +74,11 @@ personal data — never (rules/memory-policy.md).
 ### ADR-0010 P1–P3
 
 - A fact file may declare `schema_version: "2.1"`. Files without a declaration or explicitly at 2.0 retain
-  legacy compatibility. Every public `stated` fact in a 2.1 file requires
+  legacy compatibility. Every public `stated` fact, including in legacy files, requires
   `provenance: {author, publisher, archive}` with documented, non-empty labels. Use a public role label where
   appropriate and keep closed references and personal data out of the public file.
+  Use `unknown` where the cited record does not establish an attribution. A repository URL
+  identifies the archive only. A DOI resolver is not a publisher. Neither field implies authorship.
 - `last_verified_at` is an ISO calendar date. During compatibility, `checked` is also accepted; when both
   are present they must agree. `next_review_at` and `review_status` are generated against the export
   snapshot date (override with `tools/build_public.py --review-as-of YYYY-MM-DD`).
@@ -175,6 +177,9 @@ No placeholders, no TODO. Unknown → say "not documented" and add an open fact.
 Reference pages — `pages/glossary.md`, `pages/chronology.md`, `pages/definitions.md` (+ `definitions.ru.md`): front matter
 `type: reference`, no neuron id. They cite only facts with `external: ok | caveat` (check.py enforces), every row or
 sentence carries its `[f:<id>]`, `[[id]]` must be a neuron. They are not counted as story pages.
+Research-context pages — `pages/context/<topic>.md` + `<topic>.ru.md`, `type: reference`: what ASRP states (public facts only),
+what published research reports (peer-reviewed articles with a DOI only, scope as narrow as the source), comparable
+independent work, comparison, limits. Neutral wording; no advice; no verdict words.
 
 ## 7. Speech rules — `rules/speech.yaml`
 `{id, pattern, unless, say, source}`; `tools/check.py FILE` flags sentences that break them (sites, articles,

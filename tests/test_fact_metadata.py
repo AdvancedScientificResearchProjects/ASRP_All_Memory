@@ -47,7 +47,7 @@ class FactMetadataTests(unittest.TestCase):
         fact = {"id": "demo.report", "status": "stated"}
         self.assertTrue(fact_errors(fact, public=True, strict=True))
         self.assertFalse(fact_errors(fact, public=False, strict=True))
-        self.assertFalse(fact_errors(fact, public=True, strict=False))
+        self.assertTrue(fact_errors(fact, public=True, strict=False))
         fact["provenance"] = {"author": "Example Organization", "publisher": "Example Press", "archive": "Example Archive"}
         self.assertFalse(fact_errors(fact, public=True, strict=True))
         self.assertTrue(fact_errors(dict(fact, provenance={}), public=True, strict=True))

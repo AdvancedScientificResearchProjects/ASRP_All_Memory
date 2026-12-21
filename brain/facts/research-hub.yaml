@@ -6,6 +6,7 @@ facts:
     and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
     any claim above E1.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -23,6 +24,7 @@ facts:
   claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
     only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -39,6 +41,7 @@ facts:
     Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
     is feasible, and EEG-derived audio corrects stress states.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:87
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -61,6 +64,7 @@ facts:
   claim: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with the
     programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:127
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -79,6 +83,7 @@ facts:
     reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
     study examined the co-presence question it asks.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:155
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -102,6 +107,7 @@ facts:
     results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
     questionnaire or verification.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:211
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -125,6 +131,7 @@ facts:
     1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3,
     unknown 2.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -146,6 +153,7 @@ facts:
     the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
     own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -170,6 +178,7 @@ facts:
   claim: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label position,
     image orientation or prompt content can carry the answer.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:6
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -188,6 +197,7 @@ facts:
   claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
     above-chance results are single runs or single frames.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:35
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -206,6 +216,7 @@ facts:
   claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
     direction, so only blinded runs carry any weight.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:70
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -224,6 +235,7 @@ facts:
   claim: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before
     the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:90
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -244,6 +256,7 @@ facts:
   claim: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale,
     timing), so image differences can come from capture rather than treatment.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:114
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -262,6 +275,7 @@ facts:
   claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
     baseline, so they can only generate hypotheses.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:143
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -280,6 +294,7 @@ facts:
   claim: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and
     cannot be read as inferential tests.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:164
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -297,6 +312,7 @@ facts:
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
   claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/knowledge/claims.yaml:190
   as_of: '2026-12-07'
   checked: '2026-12-07'

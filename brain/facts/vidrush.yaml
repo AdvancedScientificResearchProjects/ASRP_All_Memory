@@ -6,6 +6,7 @@ facts:
     primary content; archive primary sources only: YouTube long-form, LinkedIn posts, the CTO Medium blog; for YouTube keep
     metadata (title/date/URL/description), not the video bytes.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
   also:
   - closed ASRP materials

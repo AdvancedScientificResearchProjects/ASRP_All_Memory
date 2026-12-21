@@ -5,6 +5,7 @@ facts:
   claim: Body Food System is registered with the US Copyright Office as TXu002116250 (a copyright record, not a patent); the
     public record is publicrecords.copyright.gov record 30445851, linked from the 2021 press item on Body Food System.
   status: stated
+  provenance: {"author": "unknown", "publisher": "publicrecords.copyright.gov", "archive": "unknown"}
   source: https://publicrecords.copyright.gov/detailed-record/30445851
   also:
   - sources/press/README.md:169

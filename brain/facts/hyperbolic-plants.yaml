@@ -26,6 +26,7 @@ facts:
     sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names mean
     one study is recorded as open elsewhere in the memory.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"}
   derived_from: [hyperbolic-agricultural.c21-pilot]
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:17

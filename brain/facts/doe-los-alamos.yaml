@@ -6,6 +6,7 @@ facts:
     replies or dates; DoE/LANL appears only as PURSUE records; ''first reader'' is not found anywhere; absence is not refutation
     (LinkedIn correspondence possible).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:112
   as_of: 2026-11-19
   checked: 2026-11-20

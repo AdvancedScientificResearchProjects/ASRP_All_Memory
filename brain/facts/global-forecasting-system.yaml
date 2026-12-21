@@ -5,6 +5,7 @@ facts:
   claim: The only empirical test of the dream-to-event premise recorded anywhere in the corpus is a ten-row regression in
     the 2024 paper, and it shows no significant predictor.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:541

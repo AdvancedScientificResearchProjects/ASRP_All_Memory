@@ -22,6 +22,7 @@ facts:
     researcher Denis Banchenko "is developing successfully" and that a new study of the author's techniques "is being launched";
     no later document in this corpus shows the joint experiment completed or published.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3-17
   as_of: '2022-01-25'
   checked: '2026-11-21'
@@ -37,6 +38,7 @@ facts:
   claim: The essay says buyers of the NFT tokens "become investors in the research" and "can expect that upon completion of
     the series of experiments and publication of scientific findings, the price of the token will increase significantly".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
   as_of: '2022-01-25'
   checked: '2026-11-21'
@@ -55,6 +57,7 @@ facts:
     PLOS ONE 10.1371/journal.pone.0201246 (galantamine; Crossref: LaBerge, LaMarca, Baird, 2018) and Current Biology 10.1016/j.cub.2021.01.026
     (real-time dialogue; Konkoly et al., 2021). The essay gives the two papers as links only; authors and years are from Crossref.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:9-17
   as_of: '2022-01-25'
   checked: '2026-11-21'
@@ -72,6 +75,7 @@ facts:
   claim: The essay says scientific articles describe subjects who after a lucid dream "recounted with remarkable accuracy"
     an adjacent room they had never entered; no reference is given.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:29
   as_of: '2022-01-25'
   checked: '2026-11-21'

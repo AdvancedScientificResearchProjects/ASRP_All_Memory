@@ -5,6 +5,7 @@ facts:
   claim: A thought-leadership article claims pilot tests are 'striking' - tissue synchronisation gives effects unattainable
     by chemistry; no trials or third-party data; the article itself hedges 'requires verification in controlled trials'.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:36
   also:
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74

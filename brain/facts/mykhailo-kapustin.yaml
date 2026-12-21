@@ -18,6 +18,7 @@ facts:
   claim: Kapustin is co-founder and CTO of ASRP per the team table and the Florida registry listing; the dream-matching AI
     model of the dream-research study is attributed to him.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:26
   as_of: '2026-11-17'
   checked: '2026-12-21'
@@ -31,6 +32,7 @@ facts:
   claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between index.json
     and metadata.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-20'
   checked: '2026-11-20'

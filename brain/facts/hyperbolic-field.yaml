@@ -34,6 +34,7 @@ facts:
   claim: DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection',
     Biosensors 13(6), 2023) is NOT an ASRP work; Crossref-checked 2026-07-14.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.3390/bios13060595
   as_of: '2026-07-14'
   checked: '2026-12-20'

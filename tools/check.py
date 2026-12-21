@@ -298,7 +298,7 @@ def schema():
         fent[old] = fent[target]
         fext[old] = fext[target]
     pages = 0
-    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md",
+    for d in ("pages/company.md", "pages/glossary.md", "pages/chronology.md", "pages/definitions.md", "pages/definitions.ru.md", "pages/context",
               "pages/directions", "pages/ideas", "pages/projects", "pages/flows", "pages/people"):
         q = ROOT / d
         for f in ([q] if q.is_file() else sorted(q.glob("*.md")) if q.exists() else []):
@@ -338,6 +338,9 @@ def schema():
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
     if not err:
+        if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                           "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
+            err.append("ADR-0010 fact metadata checks failed")
         import check_constraints
         try:
             err.extend(check_constraints.check(*check_constraints.load()))

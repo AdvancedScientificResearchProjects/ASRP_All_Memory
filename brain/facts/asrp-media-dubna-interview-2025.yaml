@@ -26,6 +26,7 @@ facts:
     "for about a second"; JINR has members from 18 countries; side technologies include radiation testing of electronics,
     medical radioisotopes and track membranes.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21-152
   as_of: '2021-09-28'
   checked: '2026-11-21'
@@ -43,6 +44,7 @@ facts:
     fractions of a second" and "One gram of the substance contains about 10^23 atoms. We only obtain units ... practical application
     is not yet possible."'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-115
   as_of: '2021-09-28'
   checked: '2026-11-21'
@@ -60,6 +62,7 @@ facts:
     of professional or research involvement ... into the topic of reverse engineering of unknown materials"; the interviewee's
     actual answer is a plain denial of practical application. The title links JINR to "the global project on reverse engineering".
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:99-109
   as_of: '2025-12-09'
   checked: '2026-11-21'
@@ -76,6 +79,7 @@ facts:
     synthesis was reported in 2003-2004; 2010 is the year of element 117), calls it "Unaptanium", says Lazar "shocked the
     scientific world", and the body text says "synthesis of the 155th element, Moscovium".'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5-33
   as_of: '2025-12-09'
   checked: '2026-11-21'
@@ -92,6 +96,7 @@ facts:
     run. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; the
     40 days could not be checked from the abstract.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   basis: testimony (2021 interview) compared with an abstract
   source: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/superheavy-factory-2020.md:37
   also:

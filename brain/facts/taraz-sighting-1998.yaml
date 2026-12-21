@@ -5,6 +5,7 @@ facts:
   claim: The author reports that on April 21-22, 1998 he and a friend saw an unusual object in the sky near the main building
     of Taraz State University (Taraz, Kazakhstan).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
@@ -19,6 +20,7 @@ facts:
   claim: He describes a bubble-shaped object at about two kilometres altitude that crossed the sky in 10-20 seconds, paused
     and rotated 360 degrees, and matches it to type 'L2' of the shape classifier.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:11
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:17
@@ -32,6 +34,7 @@ facts:
 - id: taraz-sighting-1998.calculation-next-day
   claim: The next day he and the friend, with an acquaintance, calculated the object's parameters from the observations.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:23
   as_of: '1998-04-22'
   checked: '2026-11-20'
@@ -45,6 +48,7 @@ facts:
     with a craft the acquaintance entered; the author finds it identical to Lazar's description and concludes ancient craft
     were being studied in the Kazakh SSR.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
   as_of: '2021-06-22'
   checked: '2026-11-20'
@@ -57,6 +61,7 @@ facts:
   claim: Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that the USSR built
     disc-shaped aircraft with factories concentrated in the Kazakh SSR and help from a captured German engineer.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:39

@@ -6,6 +6,7 @@ facts:
     TXu002116250 (Body Food System, 2018-09-08), TXu002122428 (short tarot course for beginners, 2018-10-23) and VAu001586295
     (painting Bearer of Souls, 2026-01-04).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "publicrecords.copyright.gov", "archive": "unknown"}
   source: https://publicrecords.copyright.gov/detailed-record/30414706
   also:
   - https://publicrecords.copyright.gov/detailed-record/30445851
@@ -23,6 +24,7 @@ facts:
   claim: A US copyright registration records a work (text, painting, course), not an invention; TXu002116250 (Body Food System)
     is a copyright record, not a patent.
   status: stated
+  provenance: {"author": "unknown", "publisher": "publicrecords.copyright.gov", "archive": "unknown"}
   source: https://publicrecords.copyright.gov/detailed-record/30445851
   as_of: '2026-12-20'
   checked: '2026-12-20'

@@ -5,6 +5,7 @@ facts:
   claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion, kapusta.money, body_food_system, inspira-x;
     Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status planned).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
   also:
   - closed ASRP materials

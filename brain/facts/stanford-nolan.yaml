@@ -5,6 +5,7 @@ facts:
   claim: 'Claim: Stanford/Nolan ''admin handoff''. Nolan appears only as an article author in the literature catalogue; no
     correspondence is documented.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   source: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:108-109
   as_of: 2026-11-19
   checked: '2026-11-20'

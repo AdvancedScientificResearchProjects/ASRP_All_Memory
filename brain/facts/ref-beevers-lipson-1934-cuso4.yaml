@@ -21,6 +21,7 @@ facts:
     and centrosymmetric, and a centrosymmetric crystal cannot be piezoelectric or pyroelectric; a 'piezo' effect of such crystals
     has no physical basis.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1098/rspa.1934.0173
   as_of: '2026-12-20'
   checked: '2026-12-20'

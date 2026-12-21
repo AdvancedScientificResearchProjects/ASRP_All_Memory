@@ -4,6 +4,7 @@ facts:
 - id: hyperbolic-daat-crystal.osf-m9h6g
   claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
   status: stated
+  provenance: {"author": "unknown", "publisher": "osf.io", "archive": "unknown"}
   source: https://osf.io/m9h6g
   as_of: 2026-03
   checked: '2026-12-20'

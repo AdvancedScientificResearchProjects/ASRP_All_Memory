@@ -6,6 +6,7 @@ facts:
     raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources
     (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -26,6 +27,7 @@ facts:
   claim: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis
     study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -60,6 +62,7 @@ facts:
     'is currently proven'; the Wikipedia page it relies on calls it a supposition from 1970 that many scientists find weakly
     supported and does not say it is proven.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -76,6 +79,7 @@ facts:
     et al., Frontiers in Computational Neuroscience) reports about 31,000 neurons and about 8 million connections in a model
     reconstructed from data, and neither '14 thousand recorded' nor '0.3 mm3' appears in it.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -90,6 +94,7 @@ facts:
     the cold-tolerance result; the 2014 PNAS endotoxin study it draws on was run at Radboud University Medical Centre, Nijmegen,
     the Netherlands, as one randomised trial with 12 people per group and 10 days of training.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -104,6 +109,7 @@ facts:
     of the 2018 NeuroImage paper it draws on says brown adipose tissue activation 'was unremarkable'. Only the abstract was
     read.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
   as_of: '2026-12-12'
   checked: '2026-12-12'
@@ -119,6 +125,7 @@ facts:
     raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
     (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -140,6 +147,7 @@ facts:
   claim: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
     study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -159,6 +167,7 @@ facts:
   claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: unconfirmed
     176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
   as_of: '2026-12-13'
   checked: '2026-12-13'
@@ -191,6 +200,7 @@ facts:
     2026-12-19 after the history rewrite; equal to 0e7df17); the generated block in this file is regenerated at the same commit.
     Corner is agent-made and agent-verified (ADR-0006 D8).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-19'
   checked: '2026-12-19'
   external: 'no'
@@ -209,6 +219,7 @@ facts:
     content_corner() over corner main at c7f83ad (re-counted 2026-12-19 after the history rewrite; equal to 0e7df17); the
     generated block in this file is regenerated at the same commit. Corner is agent-made and agent-verified (ADR-0006 D8).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-19'
   checked: '2026-12-19'
   external: 'no'
@@ -228,6 +239,7 @@ facts:
   note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
     and agent-verified (ADR-0006 D8).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -243,6 +255,7 @@ facts:
     309, own-text 306, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -263,6 +276,7 @@ facts:
   note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
     these record-level links stay in the corner.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -280,6 +294,7 @@ facts:
     143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
   note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -293,6 +308,7 @@ facts:
   say_ru: Корпус документов Arcanum12th ведёт реестр из 48 утверждений; 20 проходят смысловую проверку, 28 остаются открытыми.
   note: Open (failed) claims are leads, not findings; they are never imported.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -312,6 +328,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-caste-basis-axiom-vs-anatomy (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -331,6 +348,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-gaia-conscious-planet (10 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -350,6 +368,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-gaia-peer-review-deferred (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -368,6 +387,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-assembly-point-central (8 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -387,6 +407,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-assembly-point-castaneda-plus-chakras (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -406,6 +427,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-assembly-point-gradual-vs-sudden (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -422,6 +444,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-seven-bodies (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -441,6 +464,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-planet-wide-brain-sync (5 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -457,6 +481,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-magic-lead-2000-vs-8000-years (2 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -476,6 +501,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-critics-explained-by-suppression (11 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -495,6 +521,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-mechanisms-deferred-to-own-articles (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -514,6 +541,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-castaneda-most-named-outside-author (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -532,6 +560,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-lazar-reference-point (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -548,6 +577,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-chakra-gland-map (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -567,6 +597,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-asrp-self-description-varies (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -583,6 +614,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-decomposition-without-metric (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -602,6 +634,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -621,6 +654,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-electronics-lessons-unsourced (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'
@@ -637,6 +671,7 @@ facts:
   note: Hub claim arcanum12th-documents:c-totem-earthquake-consistent (2 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
   checked: '2026-12-09'
   external: 'no'

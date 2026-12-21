@@ -22,7 +22,7 @@ def fact_errors(fact, *, public, strict):
     if strict and not FACT_ID.fullmatch(str(fact.get("id"))):
         errors.append("id must be a qualified fact ID")
     provenance = fact.get("provenance")
-    if "provenance" in fact or (strict and public and fact.get("status") == "stated"):
+    if "provenance" in fact or (public and fact.get("status") == "stated"):
         if (not isinstance(provenance, dict) or set(provenance) != set(PROVENANCE_KEYS)
                 or any(not isinstance(v, str) or not v.strip() or "\n" in v or "\r" in v
                        for v in provenance.values())):

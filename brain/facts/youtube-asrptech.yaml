@@ -5,6 +5,7 @@ facts:
   claim: 'YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not
     re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere else.'
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:174
   also:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:215

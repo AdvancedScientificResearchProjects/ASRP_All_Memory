@@ -4,6 +4,7 @@ facts:
 - id: pub-bci-neural-review.no-doi
   claim: The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGate id 396126506.
   status: stated
+  provenance: {"author": "unknown", "publisher": "www.researchgate.net", "archive": "unknown"}
   source: https://www.researchgate.net/publication/396126506
   as_of: '2026-11-19'
   checked: '2026-11-19'
@@ -15,6 +16,7 @@ facts:
 - id: pub-bci-neural-review.dated-2025-10
   claim: BCI report is dated 2025-10 (see maps/publication-lineage.md).
   status: stated
+  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: 2025-10
   checked: '2026-11-19'
