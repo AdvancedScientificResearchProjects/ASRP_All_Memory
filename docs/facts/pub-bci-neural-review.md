@@ -28,12 +28,12 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 
 ### `pub-bci-neural-review.no-own-experiment`
 
-Page 2 says the report 'presents the results of research carried out by' ASRP and sets out 'the analysis of conducted experiments'. A keyword search of the full text finds no ASRP experiment, dataset, method section, conclusion or reference list, and the name ASRP occurs only on page 2. The report is a compilation of public product and patent information.
+Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
-- **Say (EN):** The BCI review is a technology overview; it contains no ASRP experiment.
-- **Говорить (RU):** Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
+- **Say (EN):** Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
 
 <a id="pub-bci-neural-review.what-it-is"></a>
 

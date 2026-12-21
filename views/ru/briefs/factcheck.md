@@ -50,7 +50,13 @@
 </details>
 
 
-## открыто (12)
+## открыто (13)
+
+<details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
+
+- Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+
+</details>
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 

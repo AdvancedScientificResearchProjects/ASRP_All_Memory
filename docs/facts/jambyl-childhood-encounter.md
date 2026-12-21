@@ -17,23 +17,23 @@ Afterwards he ran into the house shouting, found only broken branches in the pop
 
 ### `jambyl-childhood-encounter.classification-p1`
 
-The author matches the object to type 'P1' in a witness-based classifier of reported UFO shapes.
+Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
 
 - **Status:** stated · **as of** 2021-06-18 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
-- **Say (EN):** He classifies the object as type P1 in a published UFO shape chart.
-- **Говорить (RU):** Он относит объект к типу P1 в опубликованной классификации форм НЛО.
+- **Say (EN):** Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он относит объект к типу P1 в опубликованной классификации форм НЛО.
 
 <a id="jambyl-childhood-encounter.lazar-caption"></a>
 
 ### `jambyl-childhood-encounter.lazar-caption`
 
-A figure caption in part five says the object in the photo is identical to the one that flew close to the author and was part of Bob Lazar's project.
+Not for outside use (status: stated): The article equates the childhood object with the craft Lazar describes.
 
 - **Status:** stated · **as of** 2021-06-18 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L3
-- **Say (EN):** The article equates the childhood object with the craft Lazar describes.
-- **Говорить (RU):** Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
+- **Say (EN):** Not for outside use (status: stated): The article equates the childhood object with the craft Lazar describes.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
 
 <a id="jambyl-childhood-encounter.life-divider"></a>
 
@@ -50,12 +50,12 @@ The author says the roughly 15-minute event divided his life into before and aft
 
 ### `jambyl-childhood-encounter.object-description`
 
-He describes a silent silvery object from a few stepped discs, about four metres across and one metre high, that passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
+Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 
 - **Status:** stated · **as of** 2021-06-18 · checked 2026-11-20 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
-- **Say (EN):** He describes a silent silver disc-stack object seen at arm's length.
-- **Говорить (RU):** Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
+- **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
 
 <a id="jambyl-childhood-encounter.rational-explanation-search"></a>
 

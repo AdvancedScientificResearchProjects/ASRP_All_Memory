@@ -17,23 +17,23 @@ He says: "It is precisely by the surviving works of art that we assess how far a
 
 ### `asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar`
 
-He describes ASRP.art as "a systemic platform for integrating earthly civilization into the interstellar economy through the objectification of the cognitive value of works of art", says artworks with "objectified cognitive and energy-information value" may become "an analog of currency", and that "The abnormally high cost of certain works of art is related to their energy-informational component".
+Not for outside use (status: stated): Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how artworks affect viewers and treats art as a record of a civilisation's level.
 
 - **Status:** stated · **as of** 2025-08-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L226-L288
-- **Say (EN):** Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how artworks affect viewers and treats art as a record of a civilisation's level.
-- **Говорить (RU):** Рискованная денежная рамка ASRP.art (искусство как межзвёздная валюта). Для кампании говорить только: ASRP.art изучает воздействие произведений на зрителя и рассматривает искусство как свидетельство уровня цивилизации.
+- **Say (EN):** Not for outside use (status: stated): Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how artworks affect viewers and treats art as a record of a civilisation's level.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная денежная рамка ASRP.art (искусство как межзвёздная валюта). Для кампании говорить только: ASRP.art изучает воздействие произведений на зрителя и рассматривает искусство как свидетельство уровня цивилизации.
 
 <a id="asrp-media-banchenko-uap-interview-2025.et-claims-as-fact"></a>
 
 ### `asrp-media-banchenko-uap-interview-2025.et-claims-as-fact`
 
-The interview states as "an established fact" the existence of highly developed extraterrestrial civilisations, "sanctions" by them against Earth states, hidden bases, a "tertiary market for extraterrestrial artifacts" (the link on "This market" goes to a rarible.com NFT token), implants installed during "uncontrolled captures", control of time-travel knowledge "from the very future", and physical elimination of journalists.
+Not for outside use (status: stated): Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact, with no evidence. Never quote on a campaign page.
 
 - **Status:** stated · **as of** 2025-08-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190-L331
-- **Say (EN):** Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact, with no evidence. Never quote on a campaign page.
-- **Говорить (RU):** Риск: интервью 2025 года подаёт как факт контакт с внеземными цивилизациями, скрытые базы и тайный рынок артефактов — без доказательств. На странице кампании не цитировать.
+- **Say (EN):** Not for outside use (status: stated): Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact, with no evidence. Never quote on a campaign page.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: интервью 2025 года подаёт как факт контакт с внеземными цивилизациями, скрытые базы и тайный рынок артефактов — без доказательств. На странице кампании не цитировать.
 
 <a id="asrp-media-banchenko-uap-interview-2025.gem-physics"></a>
 
@@ -50,23 +50,23 @@ On gravity he presents gravitoelectromagnetism (weak-field GR analogy, frame dra
 
 ### `asrp-media-banchenko-uap-interview-2025.medicine-psionic`
 
-The interview says recognition of "cognitive-psionic abilities" and a "bioinformational model of health" will revise the competence criteria of clinical and evidence-based medicine and that staff "lacking sensory-extrasensory competencies" may be displaced; it links two PubMed/PMC items as support.
+Not for outside use (status: stated): Risky health framing (extrasensory competence in medicine); keep out of campaigns.
 
 - **Status:** stated · **as of** 2025-08-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L129-L136
-- **Say (EN):** Risky health framing (extrasensory competence in medicine); keep out of campaigns.
-- **Говорить (RU):** Рискованная медицинская рамка (экстрасенсорная компетентность в медицине); в кампании не брать.
+- **Say (EN):** Not for outside use (status: stated): Risky health framing (extrasensory competence in medicine); keep out of campaigns.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная медицинская рамка (экстрасенсорная компетентность в медицине); в кампании не брать.
 
 <a id="asrp-media-banchenko-uap-interview-2025.named-companies"></a>
 
 ### `asrp-media-banchenko-uap-interview-2025.named-companies`
 
-It names living companies (PerkinElmer, AECOM, Amentum, JT3, URS, Raytheon Technical Services) as continuing "UAP reverse engineering", partly hedged with "presumably"; the corporate history items (URS bought EG&G Technical Services in 2002; URS joined AECOM in 2014; Amentum spun out in 2020) are ordinary public business history, the reverse-engineering attribution is not evidenced.
+Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
 
 - **Status:** stated · **as of** 2025-08-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
-- **Say (EN):** Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
-- **Говорить (RU):** Не повторять утверждения, что названные компании ведут реверс-инжиниринг UAP; безопасна только публичная корпоративная история EG&G.
+- **Say (EN):** Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не повторять утверждения, что названные компании ведут реверс-инжиниринг UAP; безопасна только публичная корпоративная история EG&G.
 
 <a id="asrp-media-banchenko-uap-interview-2025.own-memes-method"></a>
 
@@ -94,12 +94,12 @@ Checkable public events it cites: the US House Oversight hearing of 2023-07-26 w
 
 ### `asrp-media-banchenko-uap-interview-2025.short-video-claims`
 
-He cites arXiv 2302.03714 and a Brown University student public-health journal page for claims that 15-45 second videos are "ideal timing" for dopamine reward and worsen prospective memory "by ~40%"; the numbers are not checked against those sources here.
+Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory) need checking against the cited sources before any reuse.
 
 - **Status:** stated · **as of** 2025-08-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L46-L60
-- **Say (EN):** Short-video figures (15-45 s, ~40% memory) need checking against the cited sources before any reuse.
-- **Говорить (RU):** Цифры о коротких видео (15–45 с, ~40% памяти) перед использованием нужно проверить по указанным источникам.
+- **Say (EN):** Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory) need checking against the cited sources before any reuse.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Цифры о коротких видео (15–45 с, ~40% памяти) перед использованием нужно проверить по указанным источникам.
 
 <a id="asrp-media-banchenko-uap-interview-2025.what"></a>
 

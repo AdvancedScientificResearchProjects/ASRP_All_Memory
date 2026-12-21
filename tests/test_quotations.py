@@ -78,7 +78,7 @@ class IsolatedQuotes(unittest.TestCase):
             cells = q.CELL_DIVIDER.split(row)
             for column in (2, 5):
                 self.assertEqual(cells[column].strip(), prefix + fact[key])
-            self.assertEqual(list(q.quotation_errors("claims.md", row)), [])
+            self.assertEqual(list(q.quotation_errors("views/ru/claims.md" if ru else "views/claims.md", row)), [])
             self.assertNotIn(fact["claim"], row)
 
     def test_inspira_preserves_evidence_with_verdict(self):
@@ -115,6 +115,11 @@ class IsolatedQuotes(unittest.TestCase):
             self.assertEqual(q.check(root), [
                 "fixture.say_ru: missing standalone correction or verdict"
             ])
+
+    def test_qualified_cell(self):
+        self.assertTrue(q.unsafe("JGT3H prereg"))
+        row = "| a | unqualified | stated | no | unqualified | source |"
+        self.assertTrue(list(q.quotation_errors("views/claims.md", row)))
 
     def test_published_fields(self):
         self.assertEqual(q.check(ROOT), [])

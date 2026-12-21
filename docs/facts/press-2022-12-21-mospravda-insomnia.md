@@ -17,12 +17,12 @@ Banchenko's advice in the interview: night-sleep quality depends on daytime natu
 
 ### `press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin`
 
-The interview says LED and mercury lamps "cause serious damage in terms of melatonin synthesis" and recommends red or incandescent lamps; a 2023 SeverPost item quotes: "The use of pharmaceutical melatonin will reduce the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer"; a 2024 postnews item names pineal calcification as "the main cause of sleep disturbance in relatively healthy elderly people" and calls it a discovery of the research team.
+Not for outside use (status: stated): Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification as main cause of insomnia) are unsupported; never repeat.
 
 - **Status:** stated · **as of** 2022-12-21 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L21
-- **Say (EN):** Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification as main cause of insomnia) are unsupported; never repeat.
-- **Говорить (RU):** Утверждения о здоровье в прессе 2022–2024 годов (вред LED для мелатонина, мелатонин в таблетках ведёт к раку, кальцификация эпифиза как главная причина бессонницы) не подтверждены; не повторять.
+- **Say (EN):** Not for outside use (status: stated): Health claims in 2022-2024 press (LED damage to melatonin, melatonin pills leading to cancer, pineal calcification as main cause of insomnia) are unsupported; never repeat.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения о здоровье в прессе 2022–2024 годов (вред LED для мелатонина, мелатонин в таблетках ведёт к раку, кальцификация эпифиза как главная причина бессонницы) не подтверждены; не повторять.
 
 <a id="press-2022-12-21-mospravda-insomnia.sber-figures"></a>
 
@@ -39,12 +39,12 @@ The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales 
 
 ### `press-2022-12-21-mospravda-insomnia.spcn-2022`
 
-Banchenko says his team presented a report on body rhythms and early disease diagnosis at the international SPCN 2022 conference in St. Petersburg and that monitoring rhythms "allows ... to predict the appearance of many diseases and even prevent them".
+Not for outside use (status: stated): A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
 
 - **Status:** stated · **as of** 2022-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35
-- **Say (EN):** A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
-- **Говорить (RU):** Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
+- **Say (EN):** Not for outside use (status: stated): A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
 
 <a id="press-2022-12-21-mospravda-insomnia.what"></a>
 

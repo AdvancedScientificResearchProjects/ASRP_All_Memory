@@ -17,12 +17,12 @@ In the interview Schredl defines dreams as "a subjective experience that occurs 
 
 ### `asrp-media-interview-2023-schredl.nightmare-methods-wording`
 
-The interview text says "We have developed very effective methods to combat bad dreams and nightmares" and that a 30-minute session "may be sufficient to achieve significant relief from nightmares"; these are the interviewee's clinical statements about his own field, not ASRP results.
+Not for outside use (status: stated): Do not present nightmare-relief wording from this interview as an ASRP claim.
 
 - **Status:** stated · **as of** 2023-03-10 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md#L25-L32
-- **Say (EN):** Do not present nightmare-relief wording from this interview as an ASRP claim.
-- **Говорить (RU):** Формулировки о лечении кошмаров из интервью нельзя подавать как утверждение ASRP.
+- **Say (EN):** Not for outside use (status: stated): Do not present nightmare-relief wording from this interview as an ASRP claim.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Формулировки о лечении кошмаров из интервью нельзя подавать как утверждение ASRP.
 
 <a id="asrp-media-interview-2023-schredl.no-food-substance-advice"></a>
 

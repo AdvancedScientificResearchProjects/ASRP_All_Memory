@@ -17,12 +17,12 @@ Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapus
 
 ### `mykhailo-kapustin.press-titles`
 
-Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between index.json and metadata.
+Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
-- **Говорить (RU):** Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
+- **Say (EN):** Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
 
 <a id="mykhailo-kapustin.role-cto"></a>
 

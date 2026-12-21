@@ -17,7 +17,7 @@ The crystal-and-centres line has dated texts: the Artifacts-course article on cr
 
 ### `hyperbolic-daat-crystal.osf-m9h6g`
 
-DAAT material cites osf.io/m9h6g for a protocol. The identifier resolves to a user account.
+The OSF identifier m9h6g identifies a user account. It provides no DAAT Crystal protocol registration.
 
 - **Status:** stated · **as of** 2026-03 · checked 2026-12-20 · external: caveat
 - **Source:** https://osf.io/m9h6g

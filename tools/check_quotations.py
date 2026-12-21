@@ -3,7 +3,7 @@ import json
 import re
 
 OSF_ID = re.compile(r"\b(?:jgt3h|m9h6g)\b")
-OSF_ASSERTION = re.compile(r"regist(?:er|ration)|регистр|protocol|протокол")
+OSF_ASSERTION = re.compile(r"regist|pre[- ]?reg|регистр|пререг|предрег|protocol|протокол")
 # Remove the locally qualified phrases only. A project or account label elsewhere
 # in the quote cannot cancel a separate assertion about registration.
 OSF_QUALIFIER = re.compile(
@@ -58,7 +58,13 @@ def quotation_errors(path, text):
         line = line.lstrip()
         if line.startswith("|"):
             # Ignore the empty leading segment, preserve empty cells for numbering.
-            for column, cell in enumerate(CELL_DIVIDER.split(line)[1:], 1):
+            cells = [cell.strip() for cell in CELL_DIVIDER.split(line)]
+            if len(cells) >= 7 and cells[3] in ("refuted", "stated"):
+                prefix = verdict({"status": cells[3], "external": cells[4]}, "ru" in str(path).split("/"))
+                if prefix and (not cells[2].startswith(prefix) or
+                               (cells[5] and not cells[5].startswith(prefix))):
+                    yield f"{path}:{line_no}: missing verdict in claim cell"
+            for column, cell in enumerate(cells[1:], 1):
                 if unsafe(cell):
                     yield f"{path}:{line_no}: cell {column}: unsafe quotation"
         elif unsafe(line.partition("<sub>")[0] if "/briefs/" in str(path) else line):
@@ -71,8 +77,19 @@ def check(root):
     facts = json.loads((data / "memory.json").read_text())["facts"]
     graph = json.loads((data / "memory.jsonld").read_text())["@graph"]
     texts = {n["identifier"]: n.get("text") for n in graph if n.get("@type") == "Claim"}
+    cards = {}
     for x in facts:
         fid = x["id"]
+        if verdict(x) and x.get("neuron"):
+            path = root / "docs/facts" / (x["neuron"] + ".md")
+            if path not in cards:
+                cards[path] = path.read_text()
+            section = cards[path].partition("### `" + fid + "`")[2].split("\n### `", 1)[0].strip()
+            if not section.startswith(verdict(x)) or any(
+                label + str(x[key]) not in section for key, label in (
+                    ("say_en", "- **Say (EN):** "), ("say_ru", "- **Говорить (RU):** "))
+                if x.get(key)):
+                errors.append(f"{fid}: missing verdict in fact card")
         for key in ("say_en", "say_ru", "claim"):
             value = x.get(key)
             prefix = verdict(x, ru=key == "say_ru")

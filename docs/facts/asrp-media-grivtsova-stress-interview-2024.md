@@ -17,23 +17,23 @@ She says stress management is part of the extended induction programme because "
 
 ### `asrp-media-grivtsova-stress-interview-2024.method-described`
 
-Method as described: EEG diagnostics to find individual frequency characteristics; manual selection of sinusoidal binaural rhythms to raise alpha power (8-13 Hz) in occipital leads; sessions of 30 minutes, "30 to 60 or more" sessions; she cites R.A. Monroe (1975) as the origin of binaural stimulation and says "A 15-year research period shows that the proposed method ... is effective in reducing anxiety and stress states".
+Not for outside use (status: stated): The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited.
 
 - **Status:** stated · **as of** 2024-12-26 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L272-L280
-- **Say (EN):** The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited.
-- **Говорить (RU):** Метод — индивидуально подобранное аудио с бинауральными ритмами после ЭЭГ, сеансы по 30 минут; эффективность — утверждение автора по собственной практике, контролируемых исследований не приведено.
+- **Say (EN):** Not for outside use (status: stated): The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метод — индивидуально подобранное аудио с бинауральными ритмами после ЭЭГ, сеансы по 30 минут; эффективность — утверждение автора по собственной практике, контролируемых исследований не приведено.
 
 <a id="asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors"></a>
 
 ### `asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors`
 
-The sleep-physiology passage contains errors: it calls sleep spindles "alpha waves of 12-14 Hz" (spindles are sigma-band activity), dates Berger's first human EEG to 1928 (recorded 1924, published 1929) and says the brain "functions at a frequency of 20 Hz".
+Not for outside use (status: stated): Do not reuse the sleep-stage passage of this interview without correction.
 
 - **Status:** stated · **as of** 2024-12-26 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21
-- **Say (EN):** Do not reuse the sleep-stage passage of this interview without correction.
-- **Говорить (RU):** Отрывок о стадиях сна из этого интервью без исправления не использовать.
+- **Say (EN):** Not for outside use (status: stated): Do not reuse the sleep-stage passage of this interview without correction.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отрывок о стадиях сна из этого интервью без исправления не использовать.
 
 <a id="asrp-media-grivtsova-stress-interview-2024.what"></a>
 
