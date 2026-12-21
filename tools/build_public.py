@@ -41,6 +41,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = "ASRP_All_Memory"
 GH = f"https://github.com/AdvancedScientificResearchProjects/{REPO}"
 BLOB = f"{GH}/blob/main/"
+RAW = f"https://raw.githubusercontent.com/AdvancedScientificResearchProjects/{REPO}/main/"
 ROR = "https://ror.org/03v7hjb52"
 OWN_DOI = "10.66082/"          # asrp.science, ASRP's own imprint
 PREPRINT_DOI = ("10.31219/",)  # OSF preprints
@@ -1142,20 +1143,26 @@ def public_cite(src) -> str:
     return "source held in a closed ASRP repository"
 
 
-def llms(D: dict) -> str:
+def mb(text: str) -> str:
+    """Size of a rendered file for llms.txt, one decimal MB (deterministic, coarse so small edits do not churn it)."""
+    return f"~{len(text.encode('utf-8')) / 1e6:.1f} MB"
+
+
+def llms(D: dict, sizes: dict) -> str:
     n = D["n"]
     b = lambda p, lab, d: f"- [{lab}]({BLOB}{p}): {d}"
     out = ["# ASRP memory map", "",
            f"> Public memory map of Advanced Scientific Research Projects LLC (ASRP): {n['neurons']} neurons, {n['facts']} facts",
            f"> with source (path:line) and status, {n['strong']} curated links and {n['weak']} hypotheses. documented means a",
-           f"> document says so, not that the claim is true. Machine-readable data: {BLOB}docs/data/memory.jsonld.", "",
+           f"> document says so, not that the claim is true. Machine-readable data (raw JSON): {RAW}docs/data/memory.json", "",
            "## Read first",
+           f"- [START]({RAW}START.md): small entry point: how to answer a question from this memory in 3–4 reads, before any full dump",
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
-           b("START.md", "START", "how to answer a question from this memory in 3–4 reads"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
-           b("docs/data/memory.jsonld", "Memory as JSON-LD", "schema.org graph: organisation, dataset, neurons, works, claims"),
-           b("docs/data/memory.json", "Memory as JSON", "all public neurons, facts, links and hypotheses"),
+           "", "## Optional",
+           f"- [Memory as JSON]({RAW}docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses ({sizes['json']}, raw file)",
+           f"- [Memory as JSON-LD]({RAW}docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims ({sizes['jsonld']}, raw file)",
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
                  ("ideas", "ideas, concepts, methods"), ("people", "people in public roles (name and role only)"),
@@ -1321,7 +1328,8 @@ def render() -> dict[Path, str]:
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
     out.update(fact_pages(D))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
-    out[ROOT / "llms.txt"] = llms(D)
+    out[ROOT / "llms.txt"] = llms(D, {"json": mb(out[ROOT / "docs/data/memory.json"]),
+                                      "jsonld": mb(out[ROOT / "docs/data/memory.jsonld"])})
     out[ROOT / "CITATION.cff"] = citation(D)
     out[ROOT / ".asrp/project.yaml"] = project_yaml(D)
     for path, fm in D["pages"].items():
@@ -1395,11 +1403,15 @@ def validate(files: dict[Path, str]) -> list[str]:
             break
         ep[k] -= 1
     # llms.txt links resolve to files of this tree
-    for url in re.findall(r"\((https://github\.com/[^)]+)\)", files[ROOT / "llms.txt"]):
-        if url.startswith(BLOB):
-            p = url[len(BLOB):].split("#")[0]
+    eco = {f"https://github.com/AdvancedScientificResearchProjects/{r}" for r, _, _ in ECOSYSTEM}
+    for url in re.findall(r"https://(?:github\.com|raw\.githubusercontent\.com)/[^\s)>\]]+", files[ROOT / "llms.txt"]):
+        url = url.rstrip(".,;:")
+        if url.startswith((BLOB, RAW)):
+            p = url[len(BLOB if url.startswith(BLOB) else RAW):].split("#")[0]
             if not (ROOT / p).exists() and ROOT / p not in files:
                 errs.append(f"llms.txt: {p} does not exist")
+        elif url not in eco:
+            errs.append(f"llms.txt: URL is neither blob/ nor raw of this repo nor an ecosystem repo: {url}")
     return errs
 
 
