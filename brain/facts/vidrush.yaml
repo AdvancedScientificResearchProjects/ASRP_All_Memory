@@ -6,7 +6,7 @@ facts:
     primary content; archive primary sources only: YouTube long-form, LinkedIn posts, the CTO Medium blog; for YouTube keep
     metadata (title/date/URL/description), not the video bytes.'
   status: stated
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:37
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
   also:
   - v1:materials/channels.md:27
   - v1:materials/channels.md:28

@@ -20,7 +20,7 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/TEAM.md:26
   as_of: '2026-11-17'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: Mykhailo Kapustin is co-founder and CTO of ASRP.
   say_ru: Михаил Капустин - сооснователь и CTO ASRP.

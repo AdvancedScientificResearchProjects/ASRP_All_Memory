@@ -5,9 +5,9 @@ facts:
   claim: Ecosystem map claims Arcanum12th courses collect raw biological data from students (genetics, EEG, skin response,
     autonomic metrics) that feeds publications, GFS forecasts and GMS tokens; marked NOT VERIFIED.
   status: open
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:154
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:162
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Do not claim the school collects participants' biodata or that it feeds forecasts.
   say_ru: Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
@@ -17,7 +17,7 @@ facts:
 - id: school-to-research-participants.user-funnel-claim
   claim: PATHS_TO_MONEY_RESEARCH states that the bot and the courses collect dream and biosensor data that GFS ingests.
   status: stated
-  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:80
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:112
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: 'no'
