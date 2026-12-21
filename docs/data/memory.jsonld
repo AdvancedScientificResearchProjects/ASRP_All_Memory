@@ -14975,13 +14975,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree"
    },
    "identifier": "arcanum12th-education.hub-article-counts-disagree",
-   "text": "The documents hub counts its articles three ways: metadata.yaml says 65 active articles (44 EN+RU, 20 RU only, 1 EN only), documents/README.md says 67 (46 EN+RU, 20 RU only), and the documents folder holds 68 article directories with metadata on 2026-11-20. Counted on disk: 47 folders hold both language files (in one of them, \"The society of magi\", the EN file has 50 lines against 116 RU lines), 20 Russian only, 1 English only.",
+   "text": "The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both English and Russian files, 20 only Russian and 1 only English. The catalogue counts 46 bilingual articles, 21 Russian only and 1 English only. One folder with both files is classified as Russian only in its metadata.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L30",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L31-L34",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-21",
    "alternateName": "asrp:fact/arcanum12th-education.hub-article-counts-disagree",
    "sameAs": [],
    "isPartOf": {

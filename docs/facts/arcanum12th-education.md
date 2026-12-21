@@ -157,13 +157,14 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 
 ### `arcanum12th-education.hub-article-counts-disagree`
 
-The documents hub counts its articles three ways: metadata.yaml says 65 active articles (44 EN+RU, 20 RU only, 1 EN only), documents/README.md says 67 (46 EN+RU, 20 RU only), and the documents folder holds 68 article directories with metadata on 2026-11-20. Counted on disk: 47 folders hold both language files (in one of them, "The society of magi", the EN file has 50 lines against 116 RU lines), 20 Russian only, 1 English only.
+The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both English and Russian files, 20 only Russian and 1 only English. The catalogue counts 46 bilingual articles, 21 Russian only and 1 English only. One folder with both files is classified as Russian only in its metadata.
 
-- **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** proven · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L30
-- **Say (EN):** The school's public article archive holds 68 articles.
-- **Говорить (RU):** Публичный архив статей школы содержит 68 статей.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L31-L34
+- **Say (EN):** The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67.
+- **Говорить (RU):** В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67.
+- **Replaces:** `arcanum12th-education.hub-article-counts-disagree@2026-11-20`
 
 <a id="f-arcanum12th-education.hub-layers"></a>
 <a id="arcanum12th-education.hub-layers"></a>
