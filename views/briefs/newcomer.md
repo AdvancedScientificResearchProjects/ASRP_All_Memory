@@ -538,6 +538,12 @@ Only facts cleared for outside use (external ok/caveat). Wording is the approved
 
 </details>
 
+<details><summary><b>Valeria A. Ovseannicova</b> (1)</summary>
+
+- Valeria Ovseannicova is a co-founder of ASRP and its Chief Biomedical Engineer (CBE). (caveat) <sub>valeria-ovseannicova.role-founder-cbe</sub>
+
+</details>
+
 <details><summary><b>Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009</b> (1)</summary>
 
 - External reference: Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009, DOI 10.1093/sleep/32.9.1191. <sub>ref-voss-2009-lucid-dreaming.doi</sub>

@@ -3,9 +3,9 @@
 
 [Company](../pages/company.md) · [Directions](../pages/directions/README.md) · [Ideas](../pages/ideas/README.md) · [Projects](../pages/projects/README.md) · [Publications](../publications/README.md) · [People](../pages/people/README.md) · **Views** · [Link map](../docs/graph/README.md)
 
-[ASRP memory map](../README.md) › [Views](../views/catalog.md) › **Timeline (594 dated facts)**
+[ASRP memory map](../README.md) › [Views](../views/catalog.md) › **Timeline (595 dated facts)**
 
-# Timeline (594 dated facts)
+# Timeline (595 dated facts)
 
 
 ## 1996
@@ -637,3 +637,4 @@
 - **2026-12-21** · RTOS and embedded operating systems (course repo rtos-embedded-os-course, draft) — ASRP_Courses_Catalog lists the course "RTOS and Embedded Operating Systems" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)). _(proven)_ `rtos-embedded-os.public-catalog-entry-2026-12-21`
 - **2026-12-21** · Security, SSH and debugging (course repo security-ssh-debugging-course, draft) — ASRP_Courses_Catalog lists the course "Security, SSH and Debugging" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)). _(proven)_ `security-ssh-debugging.public-catalog-entry-2026-12-21`
 - **2026-12-21** · Tarot course (12th Arcanum school; platform course and repo tarot-course) — ASRP_Courses_Catalog lists the course "Tarot course (semiotics and hermeneutics; full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons). _(proven)_ `tarot.public-catalog-entry-2026-12-21`
+- **2026-12-21** · [Valeria A. Ovseannicova](../pages/people/valeria-ovseannicova.md) — Valeria Ovseannicova is a founder of ASRP and its CBE (Chief Biomedical Engineer), co-founder alongside Denis Banchenko (Founder & CEO), per the owner's ruling of 2026-12-21 and the public research hub team table. _(stated)_ `valeria-ovseannicova.role-founder-cbe`

@@ -2953,3 +2953,38 @@
   status: proven
   origin: agent:2026-12-11
   note: ASRP.art signs in through Tech OIDC (PKCE S256); payment through Tech is coded but off by default; verified by code-verify-art-tech-core
+- from: valeria-ovseannicova
+  type: role
+  to: asrp
+  source: sources/research-hub/README.md:130
+  status: stated
+  origin: owner:2026-12-21
+  note: Founder of ASRP, CBE (Chief Biomedical Engineer); co-founder with Denis Banchenko (Founder & CEO)
+- from: pub-chrono-regulatory
+  type: authored_by
+  to: valeria-ovseannicova
+  source: sources/research-hub/docs/publications/chrono-regulatory-hyperbolic-field.md:22
+  status: proven
+  origin: agent:2026-12-21
+  note: co-author (2 of 4 as printed on the paper); full author list in the source
+- from: pub-gms-gfs-whitepaper
+  type: authored_by
+  to: valeria-ovseannicova
+  source: sources/research-hub/docs/publications/gms-gfs-architectural-whitepaper.md:22
+  status: proven
+  origin: agent:2026-12-21
+  note: co-author (2 of the printed authors as printed on the paper); full author list in the source
+- from: pub-inspira-x-validation
+  type: authored_by
+  to: valeria-ovseannicova
+  source: sources/research-hub/docs/publications/inspira-x-clinical-validation.md:22
+  status: proven
+  origin: agent:2026-12-21
+  note: co-author (1 of 6 as printed on the paper); full author list in the source
+- from: pub-reincarnation
+  type: authored_by
+  to: valeria-ovseannicova
+  source: sources/research-hub/docs/publications/reincarnation-interdisciplinary-research.md:22
+  status: proven
+  origin: agent:2026-12-21
+  note: co-author (2 of 7 as printed on the paper); full author list in the source
