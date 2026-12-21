@@ -5,15 +5,17 @@ facts:
   claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
     ResearchGate 394039715.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Denis Yurievich Banchenko", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.58372/2835-6276.1206
   also:
+  - https://api.osf.io/v2/registrations/jgubd/
+  - https://api.datacite.org/dois/10.17605/osf.io/jgubd
   - sources/research-hub/metadata.yaml:519
   as_of: '2026-07-14'
   checked: '2026-11-20'
   external: caveat
-  say_en: Journal DOI 10.58372/2835-6276.1206.
-  say_ru: DOI журнала 10.58372/2835-6276.1206.
+  say_en: Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
+  say_ru: Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
@@ -28,8 +30,8 @@ facts:
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: 'no'
-  say_en: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
-  say_ru: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
+  say_en: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+  say_ru: При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
   supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
   origin: closed ASRP materials
   note: 'no primary source found. New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
@@ -41,7 +43,7 @@ facts:
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Denis Yurievich Banchenko", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.58372/2835-6276.1206
   as_of: '2024'
   checked: '2026-12-20'

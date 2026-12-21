@@ -20,7 +20,7 @@ facts:
   claim: The Task Force paper is a methods standard for heart-rate-variability measurement (time and frequency domain, short
     5-minute recordings); it says how to measure and supports no crystal or field effect.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance: {"author": "Task Force of the European Society of Cardiology the North A Electrophysiology", "publisher": "unknown", "archive": "unknown"}
   source: https://doi.org/10.1161/01.CIR.93.5.1043
   as_of: '2026-12-20'
   checked: '2026-12-20'

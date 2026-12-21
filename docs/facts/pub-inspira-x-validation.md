@@ -51,7 +51,7 @@ Refuted: The Research Hub registry expressly states that the article is not a cl
 
 - **Status:** stated · **as of** 2026-04-11 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
@@ -67,7 +67,7 @@ The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 
 
 - **Status:** stated · **as of** 2026-04-11 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001

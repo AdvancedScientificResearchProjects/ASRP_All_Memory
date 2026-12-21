@@ -24,12 +24,12 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 - **Status:** stated · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** unknown
+- **Author:** Denis Yurievich Banchenko
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
-- **Say (EN):** Journal DOI 10.58372/2835-6276.1206.
-- **Говорить (RU):** DOI журнала 10.58372/2835-6276.1206.
+- **Say (EN):** Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
+- **Говорить (RU):** Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
 
 <a id="f-pub-grivtsova-stress.no-group-statistics"></a>
 <a id="pub-grivtsova-stress.no-group-statistics"></a>
@@ -49,13 +49,13 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
+Refuted: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** current · next 2027-12-21
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Refuted: Use the live OSF registration 10.17605/OSF.IO/JGUBD, not osf.io/trbq5.
-- **Говорить (RU):** Опровергнуто: Использовать живую OSF-регистрацию 10.17605/OSF.IO/JGUBD, а не osf.io/trbq5.
+- **Say (EN):** Refuted: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+- **Говорить (RU):** Опровергнуто: При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 
 <a id="f-pub-grivtsova-stress.published-2024"></a>
@@ -67,7 +67,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 
 - **Status:** stated · **as of** 2024 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Denis Yurievich Banchenko
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206

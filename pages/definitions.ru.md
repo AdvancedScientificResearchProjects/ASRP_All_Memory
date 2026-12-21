@@ -157,7 +157,12 @@ ASRP.science — собственный журнал ASRP с префиксом 
 
 Серия — 11 документов, опубликованных с 2021-06-07 по 2021-06-30 по метаданным. [f:way-home-series.publication](../docs/facts/way-home-series.md#way-home-series.publication) Она идёт от межзвёздных сообщений через официальные записи об НЛО и собственные наблюдения автора к идеям автора о других цивилизациях. [f:way-home-series.parts-overview](../docs/facts/way-home-series.md#way-home-series.parts-overview) Десятая часть заканчивается словами «To be continued...», более поздних частей нет. [f:way-home-series.unfinished](../docs/facts/way-home-series.md#way-home-series.unfinished) Текст не поясняет, что означает «дом» в названии. [f:way-home-series.title-meaning-open](../docs/facts/way-home-series.md#way-home-series.title-meaning-open)
 
-### GFS (Global Forecasting System) — [[gfs]]
+<a id="gfs-global-forecasting-system--gfs"></a>
+
+### GFS — [[gfs]]
+
+В записи Бюро авторского права США TXu002114560 от 2018-08-27 произведение называется **Global Foresight System**. Дата относится к регистрации авторского права. «Global Forecasting System» — рабочее название проекта. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
+
 Тип: проект · Состояние: ASRP заявляет концепцию системы; маршруты прогнозирования в продукте недоступны [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 
 ASRP заявляет, что GFS — концепция прогнозирования по данным снов и биосенсоров; маршруты прогнозирования в продукте недоступны. [f:gfs.definition](../docs/facts/gfs.md#gfs.definition) Прогностическая статья 2024 года проанализировала 158 снов, 16 из них отнесены к ближайшему будущему; три группы в сумме дают 136. [f:gfs.paper-2024-dream-count-breakdown](../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) Сама статья трактует совпадения снов и событий как, скорее всего, крайне маловероятные совпадения, а её регрессия на десяти строках не показывает значимого эффекта. [f:gfs.paper-2024-self-critique](../docs/facts/gfs.md#gfs.paper-2024-self-critique) Страница событий указывает демонстрацию GFS на хакатоне в Берлине 2025-09-11 без указания награды. [f:asrp-tech.events-page-gfs-hackathon-demonstration](../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)

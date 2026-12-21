@@ -157,7 +157,12 @@ Type: work · State: 11 documents published 2021-06-07 to 2021-06-30; left open-
 
 The series is 11 documents published from 2021-06-07 to 2021-06-30, according to the metadata. [f:way-home-series.publication](../docs/facts/way-home-series.md#way-home-series.publication) It moves from interstellar messages through official UFO records and the author's own sightings to the author's ideas about other civilisations. [f:way-home-series.parts-overview](../docs/facts/way-home-series.md#way-home-series.parts-overview) Part ten ends with "To be continued..." and no later part exists. [f:way-home-series.unfinished](../docs/facts/way-home-series.md#way-home-series.unfinished) The text does not say what "home" refers to in the title. [f:way-home-series.title-meaning-open](../docs/facts/way-home-series.md#way-home-series.title-meaning-open)
 
-### GFS (Global Forecasting System) — [[gfs]]
+<a id="gfs-global-forecasting-system--gfs"></a>
+
+### GFS — [[gfs]]
+
+The US Copyright Office record TXu002114560 lists the work **Global Foresight System** on 2018-08-27. That date concerns copyright registration only. “Global Forecasting System” is the working name used for the project. [f:copyright-txu002114560.registration](../docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration) [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
+
 Type: project · State: ASRP states a system concept; the forecasting routes are not available in the product [f:gfs.definition](../docs/facts/gfs.md#gfs.definition)
 
 ASRP states that GFS is a concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. [f:gfs.definition](../docs/facts/gfs.md#gfs.definition) The 2024 forecasting paper analysed 158 dreams, 16 of them classed as relating to the near future; its three groups sum to 136. [f:gfs.paper-2024-dream-count-breakdown](../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown) The paper itself reads dream-event coincidences as most likely extremely unlikely coincidences, and its own regression on ten rows shows no significant effect. [f:gfs.paper-2024-self-critique](../docs/facts/gfs.md#gfs.paper-2024-self-critique) The events page lists a GFS demonstration at a Berlin hackathon on 2025-09-11, with no award listed. [f:asrp-tech.events-page-gfs-hackathon-demonstration](../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)

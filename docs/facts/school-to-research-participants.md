@@ -40,7 +40,7 @@ Article 003 and the platform synthesis describe the yeast lab study as hosted at
 
 - **Status:** stated · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Author:** unknown
+- **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003

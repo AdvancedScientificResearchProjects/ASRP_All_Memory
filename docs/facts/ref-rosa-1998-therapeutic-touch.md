@@ -24,7 +24,7 @@ The study is a template for a blinded detection check: can a person tell a targe
 
 - **Status:** stated · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** unknown
+- **Author:** Linda Rosa
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1001/jama.279.13.1005
