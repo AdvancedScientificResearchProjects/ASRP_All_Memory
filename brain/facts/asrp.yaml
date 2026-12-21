@@ -29,7 +29,7 @@ facts:
   also:
   - sources/ecosystem-map/docs/TEAM.md:42
   as_of: '2026-11-17'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: The public team page names founders and five lead engineers and scientists.
   say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.

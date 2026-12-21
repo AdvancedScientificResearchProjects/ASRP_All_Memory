@@ -7,7 +7,7 @@ facts:
   status: stated
   source: sources/ecosystem-map/docs/FUNDING.md:21
   as_of: 2026-07-14
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: ok
   say_en: ASRP's site lists about $165k from 22+ patrons; the figure is self-reported by the company.
   say_ru: Около $165k от 22+ патронов - раскрыто основателем, независимо не подтверждено.
@@ -15,7 +15,7 @@ facts:
   supersedes: null
   origin: v1:materials/claims-ledger.md:46
   also:
-  - sources/ecosystem-map/docs/FUNDING.md:74
+  - sources/ecosystem-map/docs/FUNDING.md:76
   - closed ASRP materials
   note: 'self-description: owner 2026-11-20 - the figure is published on the company site (asrp.tech patrons page), may be
     said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). FUNDING.md:74 only re-adds
@@ -26,9 +26,9 @@ facts:
   claim: The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the "about $165k"
     figure is that sum rounded.
   status: proven
-  source: sources/ecosystem-map/docs/FUNDING.md:74
+  source: sources/ecosystem-map/docs/FUNDING.md:76
   as_of: '2026-11-17'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: ok
   say_en: The patron figure is the sum of the public list on the company site.
   say_ru: Цифра по патронам - сумма публичного списка.
@@ -40,11 +40,11 @@ facts:
   claim: 'The page evidence table marks "patrons actually paid these amounts" as STATED: no payment records in the repository,
     and the Russian text says "accumulated" not "confirmed".'
   status: stated
-  source: sources/ecosystem-map/docs/FUNDING.md:75
+  source: sources/ecosystem-map/docs/FUNDING.md:77
   also:
-  - sources/ecosystem-map/docs/FUNDING.md:76
+  - sources/ecosystem-map/docs/FUNDING.md:78
   as_of: '2026-11-17'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: 'no'
   say_en: Patron contributions are founder-disclosed; payment records are not in the corpus.
   say_ru: Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.

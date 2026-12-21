@@ -77,11 +77,11 @@ facts:
   claim: The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while
     the ecosystem map lists DAAT Crystal as its own product component.
   status: proven
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:99
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:115
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
   say_en: On the site DAAT Crystal appears only as a study.
   say_ru: На сайте DAAT Crystal представлен только исследованием.
@@ -91,11 +91,11 @@ facts:
   claim: ASRP.dance is described by the ecosystem map as a research-project stage with no published study; its activation
     target is a target, not a result; the map's own evidence table marks this as stated.
   status: stated
-  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:92
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:108
   also:
-  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:152
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:190
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP.dance is a concept with no published study.
@@ -108,9 +108,9 @@ facts:
     field exposure' under Active Development; no experiment, prototype or product document for it is in the sources, and its
     base is the hyperbolic platform family.
   status: stated
-  source: sources/ecosystem-map/docs/ECOSYSTEM.md:98
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:114
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: ASRP.fashion is a product idea; no prototype is documented.
