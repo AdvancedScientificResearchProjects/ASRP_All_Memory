@@ -19,7 +19,8 @@ GMS - Global Mental System: synchronisation of cognitive processes; analytical m
 
 The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale or licence token, rights assignment, ownership tracking, buyer request through ASRP.exchange) but leaves central legal and market terms undefined.
 
-- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
-- **Say (EN):** Critical premise; strongest support E1 (9 supporting, 8 undermining findings).
-- **Говорить (RU):** Критичная посылка; самая сильная опора E1 (поддерживают 9, подрывают 8 выводов).
+- **Say (EN):** The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
+- **Говорить (RU):** Архитектурный документ GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.
+- **Replaces:** `gms.k-3-whitepaper-mechanism@2026-12-07`

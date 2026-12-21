@@ -25,15 +25,15 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:478
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-21'
   external: 'no'
-  say_en: Critical premise; strongest support E1 (5 supporting, 0 undermining findings).
-  say_ru: Критичная посылка; самая сильная опора E1 (поддерживают 5, подрывают 0 выводов).
+  say_en: The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
+  say_ru: Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
   note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
     inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
-    D4, A14).'
-  supersedes: null
+    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+  supersedes: inspira-x.k-3@2026-12-07
   origin: corner:inspira-x:p-3
 - id: inspira-x.kz-2025-0914-1-filing-open
   claim: Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 and passed formal examination 2025-12-11;
