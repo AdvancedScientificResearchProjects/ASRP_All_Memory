@@ -145,3 +145,41 @@ class Links:
 
     def url(self, src):
         return self.check(src)[0]
+
+
+def export_errors(root, citations):
+    """Check pinned public citations against committed exports before CI regenerates views.
+
+    citations maps public fact IDs to (neuron, source) from the brain, never from
+    the exports under test. Keep paths and quoted material out of diagnostics.
+    """
+    import json
+    from collections import defaultdict
+
+    data = root / "docs/data"
+    facts = json.loads((data / "memory.json").read_text(encoding="utf-8"))["facts"]
+    nodes = json.loads((data / "memory.jsonld").read_text(encoding="utf-8"))["@graph"]
+    urls, refs = defaultdict(list), defaultdict(list)
+    for x in facts:
+        urls[x["id"]].append(x.get("source_url"))
+    for node in nodes:
+        if node.get("@type") == "Claim":
+            refs[node["identifier"]].append(node.get("citation"))
+    links = Links(root)
+    cards = {}
+    for fid, (neuron, src) in citations.items():
+        url = links.url(src)
+        if not url:
+            # Never print the path or interpolate a resolver error into CI output.
+            yield f"{fid}: public citation cannot be verified at committed pin"
+            continue
+        if not re.fullmatch(r"[a-z0-9][a-z0-9.-]*", str(neuron)):
+            yield f"{fid}: invalid citation target"
+            continue
+        if neuron not in cards:
+            path = root / "docs/facts" / (neuron + ".md")
+            cards[neuron] = path.read_text(encoding="utf-8") if path.is_file() else ""
+        section = cards[neuron].partition("### `" + fid + "`\n")[2].split("\n### `", 1)[0]
+        if (urls[fid] != [url] or refs[fid] != [url] or
+                f"- **Source:** {url}" not in section.splitlines()):
+            yield f"{fid}: stale public citation, regenerate exports after committing pins"
