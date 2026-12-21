@@ -36,22 +36,25 @@ facts:
 - id: gfs.idea-first-text-2024-10-06
   claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
     Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
-    has already formed certain intentions", which can be "predicted in advance". It predates the first GFS Kazpatent filing
-    of 2024-11-27 by 52 days.'
+    has already formed certain intentions", which can be "predicted in advance". It predates the GFS Kazpatent application
+    KZ 2025/1096.1, filed 2025-11-08 per the Patents Hub card.'
   status: proven
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   also:
   - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  - sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:33
   as_of: 2024-10-06
-  checked: '2026-11-20'
+  checked: '2026-12-21'
   external: caveat
-  say_en: The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, before the first patent
-    filing; this is a statement of the idea, not a validated result.
-  say_ru: Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, до первой патентной заявки; это
-    высказывание идеи, а не проверенный результат.
-  supersedes: null
+  say_en: The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before
+    the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result.
+  say_ru: Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, примерно за год до патентной
+    заявки GFS (подана в ноябре 2025 года); это высказывание идеи, а не проверенный результат.
+  supersedes: gfs.idea-first-text-2024-10-06@2026-11-20
   origin: fill:G3
   verified_by: provenance-auditor
+  note: 'New version 2026-12-21 (ADR-0013): the old claim dated the first GFS filing 2024-11-27 ("by 52 days"), a date from
+    the marketing chronology; the Patents Hub card gives 2025-11-08; the hub README table lists no filing before 2025-06-20.'
 - id: gfs.media-precursor-2024-06-10
   claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
     and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"

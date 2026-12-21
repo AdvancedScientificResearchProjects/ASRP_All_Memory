@@ -3,14 +3,14 @@ title: "ADR-0012 — Facts cited by other repositories: stable anchors, value an
 title_ru: "ADR-0012 — Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица"
 type: moc
 lang: ru
-status: draft
+status: accepted
 related: ["[[ADR-0005-memory-v2-brain]]", "[[ADR-0009-visibility-public-memory]]", "[[ADR-0011-generated-public-presentation]]"]
 updated: 2026-12-21
 ---
 
 # ADR-0012 — Факты для других репозиториев
 
-**Статус:** proposed 2026-12-21. Основание — решение владельца 2026-12-21: маркетинг (ASRP_Ecosystem_Marketing)
+**Статус:** accepted 2026-12-21 (решение владельца; предложено 2026-12-21). Основание — решение владельца 2026-12-21: маркетинг (ASRP_Ecosystem_Marketing)
 ссылается на факты памяти, сверяет с ними свои числа в CI и позже строит ключевые числа из фактов.
 
 ## Решения
@@ -34,5 +34,5 @@ external, say_en, say_ru, source, source_url, value, unit, amount_public, supers
 - Плюс: маркетинг и другие витрины ссылаются на один дом числа; CI маркетинга ловит расхождения.
 - Минус: переименовать факт теперь дорого: ссылки снаружи. Поэтому id не меняют, только версии.
 
-## Открыто → владельцу
+## Открыто → владельцу (решено: accepted 2026-12-21, решение владельца)
 1. Принять D1–D4?

@@ -170,5 +170,5 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 - A public amount needs `amount_public: true` on its fact; on a page, the line carries `<!-- vis:ok <fact-id> -->`.
 - Check: `python3 tools/check_visibility.py` (V1 field = public in the public tree · V2 page refs public · V3 link and
   usage ends public · V4 leak patterns: identifiers, IBAN, cards, phones, e-mails except `info@asrp.tech`, contract
-  numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY` · V7 no closed source path or link in a public fact, neuron or link) · `--selftest`. Blocking once
+  numbers, amounts · V5 HMAC deny-list of closed terms, key `MEMORY_DENY_KEY` (no key: V5 skipped, owner decision 2026-12-21) · V7 no closed source path or link in a public fact, neuron or link) · `--selftest`. Blocking once
   `rules/visibility.yaml: enforce: true`.

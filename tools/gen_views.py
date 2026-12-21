@@ -13,6 +13,8 @@ briefs/<role> — external-safe facts only (external ok|caveat) grouped by direc
                 investor · grant · media · newcomer · partner
                 (role briefs); evidence · factcheck · student · patents · data (who-you-are briefs, see EXTRA)
 """
+from __future__ import annotations
+
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -30,13 +32,27 @@ ROLES = {
 }
 
 
+PUBLIC = set()  # (neuron, fact id) of facts that have a card in docs/facts/
+PRIVATE_INVENTORY = re.compile(r"\.(repo|code)-")  # inventory of a private repository: internal, ADR-0009 D1
+
+
+def has_card(entity: dict | None, file_doc: dict, x: dict) -> bool:
+    """The one rule for "this fact is public and has a card in docs/facts/": used by tools/build_public.py load() and by the views."""
+    return bool(entity and entity.get("visibility") == "public" and file_doc.get("visibility", "public") == "public"
+                and x.get("visibility", "public") == "public" and not PRIVATE_INVENTORY.search(str(x.get("id"))))
+
+
 def load():
     ents = {e["id"]: e for e in yaml.safe_load((ROOT / "brain/entities.yaml").read_text())}
     facts = []
+    PUBLIC.clear()
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = yaml.safe_load(f.read_text()) or {}
         for x in d.get("facts") or []:
-            if re.search(r"\.(repo|code)-", str(x.get("id"))):
+            if has_card(ents.get(d.get("entity", f.stem)), d, x):
+                PUBLIC.add((d.get("entity", f.stem), x.get("id")))
+        for x in d.get("facts") or []:
+            if PRIVATE_INVENTORY.search(str(x.get("id"))):
                 continue  # inventory of a private repository (name, push date, contents): internal, ADR-0009 D1
             facts.append(dict(x, _e=d.get("entity", f.stem)))
     return ents, facts
@@ -49,6 +65,15 @@ def nm(e, ru=False):
 def link(e, ru=False):
     base = "../../" if ru else "../"
     return f"[{nm(e, ru)}]({base}{e['home']})" if e.get("home") else nm(e, ru)
+
+
+def card(x, out, text=None):
+    """The fact id as a link to its card docs/facts/<neuron>.md#<id> (relative to the view dir `out`); plain if the fact has no public card."""
+    t = text or f"`{x['id']}`"
+    if (x["_e"], x["id"]) not in PUBLIC:
+        return t
+    up = "../" * len(out.resolve().relative_to(ROOT).parts)
+    return f"[{t}]({up}docs/facts/{x['_e']}.md#{x['id']})"
 
 
 def esc(s):
@@ -118,7 +143,7 @@ def render():
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
             txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ `{x['id']}`{vis(x)}")
+            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {card(x, out)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -137,7 +162,7 @@ def render():
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-                lines.append(f"- {link(e, ru)} — {esc(txt)} `{x['id']}` ⟵ `{esc(x.get('source'))}`{vis(x)}")
+                lines.append(f"- {link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}")
         write(out / "open-questions.md", "\n".join(lines) + "\n")
         # briefs
         for role, (en, r, kinds_ok) in ROLES.items():
@@ -165,7 +190,7 @@ def render():
                     name = nm(rows[0][0], ru).replace("_", " ")
                     lines.append(f"<details><summary><b>{esc(name)}</b> ({len(rows)})</summary>\n")
                     for e, x, say in sorted(rows, key=lambda t: t[1]["id"]):
-                        lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{x['id']}</sub>{vis(x)}")
+                        lines.append(f"- {esc(say)}{cav if x.get('external') == 'caveat' else ''} <sub>{card(x, out / 'briefs', x['id'])}</sub>{vis(x)}")
                     lines.append("\n</details>\n")
             write(out / "briefs" / f"{role}.md", "\n".join(lines) + "\n")
     EXTRA_FN(ents, facts)
@@ -180,7 +205,7 @@ def render():
     for x in facts:
         c = str(x.get("claim", ""))
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
-            lines.append(f"- `{x['id']}` — {esc(c)}")
+            lines.append(f"- {card(x, V)} — {esc(c)}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 

@@ -21,13 +21,13 @@ generated: tools/build_public.py
 | Имя | Публичная роль | Фактов |
 |---|---|--:|
 | Bob Lazar | внешняя публичная фигура; роли в ASRP нет | 5 |
-| [Denis Y. Banchenko](denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [f:denis-banchenko.role-founder-ceo] | 12 |
+| [Denis Y. Banchenko](denis-banchenko.md) (EN) | Денис Банченко — основатель и генеральный директор (CEO) ASRP (заявлено) [[f:denis-banchenko.role-founder-ceo]](../../docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo) | 12 |
 | Dr. Garry Nolan | внешняя публичная фигура; роли в ASRP нет | 0 |
 | Ilya S. Blokhin | внешняя публичная фигура; роли в ASRP нет | 0 |
 | Irina V. Grivtsova | член команды и соавтор (по связи; факта о роли пока нет) | 0 |
-| [Mykhailo M. Kapustin](mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [f:mykhailo-kapustin.role-cto] | 3 |
+| [Mykhailo M. Kapustin](mykhailo-kapustin.md) (EN) | Михаил Капустин - сооснователь и CTO ASRP (заявлено) [[f:mykhailo-kapustin.role-cto]](../../docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto) | 3 |
 | Vadim Chernobrov | внешняя публичная фигура; роли в ASRP нет | 1 |
-| [Valeria A. Ovseannicova](valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [f:valeria-ovseannicova.role-founder-cbe] | 1 |
+| [Valeria A. Ovseannicova](valeria-ovseannicova.md) (EN) | Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE) (заявлено) [[f:valeria-ovseannicova.role-founder-cbe]](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) | 1 |
 
 ---
 
