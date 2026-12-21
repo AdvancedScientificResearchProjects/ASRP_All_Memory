@@ -1390,7 +1390,8 @@ def render() -> dict[Path, str]:
     return out
 
 
-OWNED = [("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
+OWNED = [("views/evolution", "*.md"), ("views/ru/evolution", "*.md"),
+         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
          ("publications", "*"), ("docs/facts", "*.md")]
 
 
