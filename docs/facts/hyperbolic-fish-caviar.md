@@ -11,7 +11,7 @@ The research hub's Hyperbolic Field family page lists the fish-caviar study only
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/733df40490679eda9849b0576432205f160f2330/docs/families/hyperbolic-field.md#L43
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The fish-egg study is mentioned only as a planned registration whose status is not recorded.
 - **Говорить (RU):** Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
 - **Replaces:** `hyperbolic-fish-caviar.hub-readme-declared@2026-11-19`

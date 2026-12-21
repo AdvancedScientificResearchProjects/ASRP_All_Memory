@@ -11,7 +11,7 @@ Not for outside use (status: open): Do not claim the school collects participant
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-12-21 · external: no
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/ECOSYSTEM.md#L164
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
 
@@ -27,7 +27,7 @@ Not for outside use (status: stated): Statement of the funnel design; the code i
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/PATHS_TO_MONEY_RESEARCH.md#L112
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Statement of the funnel design; the code ingests free-text dreams only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Описание воронки; код принимает только текст снов.
 

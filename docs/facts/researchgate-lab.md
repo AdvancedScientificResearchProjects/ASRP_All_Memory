@@ -14,6 +14,6 @@ ResearchGate has a Lab profile plus profiles of Banchenko, Kapustin and Grivtsov
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/6b8f78b45186cb1b681bb98e85a3b2ca66ec2cef/docs/MEDIA_AND_CHANNELS.md#L218
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP has a ResearchGate lab profile.
 - **Говорить (RU):** У ASRP есть профиль лаборатории на ResearchGate.

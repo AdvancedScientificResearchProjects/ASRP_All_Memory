@@ -11,7 +11,7 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-04-11'
   checked: '2026-11-20'
   external: caveat
@@ -20,8 +20,9 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+  note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.rg-id
   claim: ResearchGate publication id is 404163473.
   status: stated
@@ -39,7 +40,7 @@ facts:
   status: refuted
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478-490
+  - sources/research-hub/metadata.yaml:490-502
   - https://api.crossref.org/works/10.66082/asrp-2026-001
   as_of: 2026-11-19
   checked: '2026-12-21'
@@ -51,9 +52,9 @@ facts:
   origin: closed ASRP materials
   verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design
-    wording; say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry
-    lines 478-490 and Crossref record named.'
+    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design wording;
+    say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry lines 478-490
+    and Crossref record named. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478-490 -> 490-502'
 - id: pub-inspira-x-validation.c18-design
   claim: 'Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks, recruitment outside a clinic; control,
     randomisation, blinding and statistical tests are not described; ''statistically significant'' with no p-value; no ethics
@@ -63,7 +64,7 @@ facts:
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: ok
@@ -73,8 +74,8 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.c18-percent
   claim: 5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the
     Inspira-X row of table 4 differs from tables 1-2.
@@ -83,7 +84,7 @@ facts:
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: 2026-11-19
   checked: '2026-11-20'
   external: caveat
@@ -93,8 +94,8 @@ facts:
   supersedes: null
   origin: closed ASRP materials
   verified_by: provenance-auditor
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.training-protocol
   claim: 'Protocol of the pilot as the article states it: 4 weeks, 6-7 sessions per week of 10-20 minutes; three modes (static
     diaphragmatic breathing under visual control; slow paced diaphragmatic inhalation and exhalation; structured patterns
@@ -103,7 +104,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: caveat
@@ -111,8 +112,8 @@ facts:
   say_ru: Пилот длился 4 недели, 6–7 коротких занятий в неделю в трёх режимах дыхания, с измерениями до и после.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.sample-composition
   claim: 'Sample as stated: N=77 recruited outside clinical settings: 44 adults (18-64), 28 elderly (65-82) and 5 children
     (10-14); about 48% with chronic or past respiratory conditions. The article has no ethics statement and no consent statement,
@@ -120,7 +121,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: 'no'
@@ -128,8 +129,8 @@ facts:
   say_ru: Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.no-device-signal-in-article
   claim: 'The article reports no output of the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence
     or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments, and
@@ -139,7 +140,7 @@ facts:
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: caveat
@@ -147,8 +148,8 @@ facts:
   say_ru: В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.text-table-mismatches
   claim: 'Further mismatches inside the article beyond the percentage column: the text says respiratory rate fell ''by more
     than 25%'' while Table 1 gives -24.70%; the whole sample gains 3.8 SpO2 points (94.2 to 98.0) while the elderly group,
@@ -157,7 +158,7 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
   checked: '2026-11-20'
   external: 'no'
@@ -165,8 +166,8 @@ facts:
   say_ru: Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
   supersedes: null
   origin: agent:2026-11-20
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.percent-columns-two-formulas
   claim: In the article, Table 1's percent column is the change divided by the before value (SpO2 3.8 / 94.2 = 4.03%), while
     Table 3's percent column is the change divided by the midpoint of before and after (SpO2 3.2 / 95.4 = 3.35%; RR 4.8 /
@@ -174,15 +175,16 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:478
+  - sources/research-hub/metadata.yaml:490
   as_of: '2026-12-12'
   checked: '2026-12-12'
   external: 'no'
   say_en: The article computes its percent changes two different ways in two tables.
   say_ru: В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
-  note: Arithmetic re-done by the writer at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. The Table
+  note: 'Arithmetic re-done by the writer at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. The Table
     4 item of that group was not imported (an inference, not shown by the file). Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
+    sources/research-hub/metadata.yaml:478 -> 490'
   supersedes: null
   origin: agent:2026-12-12
 - id: pub-inspira-x-validation.journal-record-2026-04-11

@@ -33,13 +33,14 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 
 ### `uap-reverse-engineering.course-in-development-2026-12-21`
 
-ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published, and propulsion and material claims are framed as claims to be tested, not established facts (frame: esoteric).
+ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school website, no purchase link); its module topics are not published; the catalog says claims about UAP propulsion, materials and origin are hypotheses, not established facts, and that the course does not confirm that any such technology exists (frame: research).
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/b7cfa3f5f03e03a25151ca4517703d8473f6e718/data/courses/uap-reverse-engineering.yaml#L6
-- **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026).
-- **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026).
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L6
+- **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026); the catalog treats UAP technology claims as hypotheses, not established facts.
+- **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами.
+- **Replaces:** `uap-reverse-engineering.course-in-development-2026-12-21@2026-12-21`
 
 <a id="f-uap-reverse-engineering.frag-photo-provenance-open"></a>
 <a id="uap-reverse-engineering.frag-photo-provenance-open"></a>

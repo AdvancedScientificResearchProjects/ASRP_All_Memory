@@ -12,7 +12,7 @@ facts:
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:68
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:71
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:41
-  - ext/ASRP_Courses_Catalog/CHANGELOG.md:23
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   - ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:31
   as_of: '2026-12-21'
   checked: '2026-12-21'
@@ -26,4 +26,4 @@ facts:
   supersedes: null
   note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review fixes
     (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
-    left empty.'
+    left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'

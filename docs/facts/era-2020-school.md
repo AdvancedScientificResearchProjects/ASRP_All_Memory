@@ -95,7 +95,7 @@ The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (
 
 - **Status:** proven · **as of** 2024-06-10 · checked 2026-11-20 · external: caveat
 - **Review (2026-12-21):** current · next —
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1aa61544d2181ec407008081e7dbb4c769d4b545/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L5
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Press mentions of ASRP and its founders span 2021 to mid-2024.
 - **Говорить (RU):** Упоминания в прессе охватывают период с 2021 до середины 2024 года.
 
