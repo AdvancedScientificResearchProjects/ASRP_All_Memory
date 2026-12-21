@@ -16,6 +16,7 @@
 | `copyright-txu002116250` | us_copyright | TXu002116250 |
 | `copyright-vau001586295` | us_copyright | VAu001586295 |
 | `denis-banchenko` | orcid | 0000-0002-1286-2981 |
+| `drift-patent` | kz_patent | KZ 2026/0347.1 |
 | `gfs-patent` | kz_patent | KZ 2025/1096.1 |
 | `mykhailo-kapustin` | orcid | 0009-0004-6680-7349 |
 | `pub-banchenko-business-model` | doi | 10.31219/osf.io/3k7tn |
@@ -111,7 +112,7 @@
 - [`pub-forecasting-banchenko-technology.published-2024`](../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.published-2024) — Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.
 - [`pub-gms-gfs-whitepaper.doi`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) — GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.
 - [`pub-gms-gfs-whitepaper.p9khu-not-article-doi`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi) — The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect. OSF identifies P9KHU as a registration.
-- [`pub-gms-gfs-whitepaper.published-2025-01`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) — Publication #3 GMS/GFS whitepaper, DOI 10.33140/JIBF.03.01.03, January 2025.
+- [`pub-gms-gfs-whitepaper.published-2025-01`](../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) — The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.
 - [`pub-grivtsova-stress.doi`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi) — Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD; ResearchGate 394039715.
 - [`pub-grivtsova-stress.osf-trbq5-dead`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead) — OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite on 2026-12-21).
 - [`pub-grivtsova-stress.published-2024`](../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.published-2024) — Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.

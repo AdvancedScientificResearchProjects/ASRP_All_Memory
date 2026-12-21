@@ -24,14 +24,15 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 
 Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD; ResearchGate 394039715.
 
-- **Status:** stated · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-11-20
-- **Author:** Denis Yurievich Banchenko
+- **Status:** stated · **as of** 2026-07-14 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
+- **Author:** Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
 - **Говорить (RU):** Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
+- **Replaces:** `pub-grivtsova-stress.doi@2026-07-14`
 
 <a id="f-pub-grivtsova-stress.no-group-statistics"></a>
 <a id="pub-grivtsova-stress.no-group-statistics"></a>
@@ -67,14 +68,15 @@ Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HT
 
 Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.
 
-- **Status:** stated · **as of** 2024 · checked 2026-12-20 · external: caveat
-- **Review (2026-12-21):** current · next 2027-12-20
-- **Author:** Denis Yurievich Banchenko
+- **Status:** stated · **as of** 2024 · checked 2026-12-21 · external: caveat
+- **Review (2026-12-21):** current · next 2027-12-21
+- **Author:** Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
 - **Говорить (RU):** Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
+- **Replaces:** `pub-grivtsova-stress.published-2024@2024`
 
 <a id="f-pub-grivtsova-stress.state-transfer-not-tested"></a>
 <a id="pub-grivtsova-stress.state-transfer-not-tested"></a>

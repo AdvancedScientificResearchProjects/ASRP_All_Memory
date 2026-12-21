@@ -367,7 +367,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
 - GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
-- The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
+- The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
 </details>
@@ -835,15 +835,21 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>asrp.tech</b> (5)</summary>
 
 - The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
-- GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
-- ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
+- The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
 
 </details>
 
 
 ## rnd
+
+<details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
+
+- The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant. (caveat) <sub>[drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+
+</details>
 
 <details><summary><b>ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07)</b> (2)</summary>
 

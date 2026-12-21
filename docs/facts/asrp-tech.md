@@ -30,8 +30,9 @@ The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS d
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-20 · external: ok
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page.
-- **Говорить (RU):** GFS показывали на хакатоне в Берлине; награда не указана.
+- **Say (EN):** The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award.
+- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается.
+- **Replaces:** `asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09`
 
 <a id="f-asrp-tech.public-partner-count"></a>
 <a id="asrp-tech.public-partner-count"></a>
@@ -85,8 +86,9 @@ Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin
 - **Status:** proven · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
 - **Review (2026-12-21):** unverifiable · next —
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025.
-- **Говорить (RU):** ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года.
+- **Say (EN):** The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025.
+- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года.
+- **Replaces:** `asrp-tech.site-events-2025-2026@2026-07-09`
 
 <a id="f-asrp-tech.site-gfs-two-descriptions"></a>
 <a id="asrp-tech.site-gfs-two-descriptions"></a>

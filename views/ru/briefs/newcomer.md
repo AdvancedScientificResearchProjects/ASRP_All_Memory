@@ -411,7 +411,7 @@
 <details><summary><b>Архитектурная статья GMS / GFS</b> (3)</summary>
 
 - DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
-- Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
+- Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
 </details>
@@ -1026,10 +1026,10 @@
 <details><summary><b>asrp.tech — портфолио проектов и патентов</b> (5)</summary>
 
 - На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны. (с оговоркой) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
-- GFS показывали на хакатоне в Берлине; награда не указана. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP указывает девять публичных партнёров на странице сотрудничества. <sub>[asrp-tech.public-partner-count](../../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. (с оговоркой) <sub>[asrp-tech.site-about-scope](../../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
-- ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года. (с оговоркой) <sub>[asrp-tech.site-events-2025-2026](../../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
+- На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года. (с оговоркой) <sub>[asrp-tech.site-events-2025-2026](../../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
 
 </details>
 
@@ -1235,7 +1235,7 @@
 
 <details><summary><b>Theta Network Hackathon — Berlin</b> (1)</summary>
 
-- GFS представлена на хакатоне Theta Network в Берлине 11 сентября 2025 г. (с оговоркой) <sub>[theta-hackathon-berlin.gfs-presented-2025-09-11](../../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11)</sub>
+- По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[theta-hackathon-berlin.gfs-presented-2025-09-11](../../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11)</sub>
 
 </details>
 
@@ -1313,6 +1313,12 @@
 <details><summary><b>Метод диагностики и коррекции стресса Гривцовой</b> (1)</summary>
 
 - Методика диагностики и управления стрессом И. Гривцовой (публикация #4). (с оговоркой) <sub>[grivtsova-method.definition](../../../docs/facts/grivtsova-method.md#grivtsova-method.definition)</sub>
+
+</details>
+
+<details><summary><b>Патентная заявка ASRP.drift (Казахстан)</b> (1)</summary>
+
+- В хабе патентов ASRP для ASRP.drift указана заявка KZ 2026/0347.1. Сам номер заявки не подтверждает выдачу патента. (с оговоркой) <sub>[drift-patent.application-number](../../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
 
 </details>
 
@@ -1398,7 +1404,7 @@
 - Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
 - Только заявлено автором; код не перечитывался. (с оговоркой) <sub>[public-claims.dream-matching-stack-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
-- Подтверждено: выступление, не победа. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
+- По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Факт публикации подтверждён. В Crossref указан 2022 год, в PDF — 2023 год. Расхождение не разрешено. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 - Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет. (с оговоркой) <sub>[public-claims.press-third-party-mentions](../../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Только заявлено (преувеличено): в интервью названы семь человек; в статье 2024 года о синхронизации указаны 8 участников и подсчёты общих элементов снов, контрольной группы нет, а сама статья допускает, что рост числа записанных снов могло объяснить более долгое ведение дневника. (с оговоркой) <sub>[public-claims.seven-person-sync-2024](../../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>

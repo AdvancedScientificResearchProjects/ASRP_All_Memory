@@ -996,22 +996,24 @@ facts:
   refs:
   - press-2023-06-16-tproger-ai-lucid-dreams.architecture
 - id: public-claims.gfs-presented-hackathon-2025
-  claim: 'Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon
-    in Berlin on 11 September 2025.'
-  status: proven
-  source: closed ASRP materials
+  claim: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
+  status: stated
+  provenance: {"author": "ASRP team member (first-person report)", "publisher": "habr.com", "archive": "unknown"}
+  note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
+  source: https://habr.com/ru/articles/947040/
   also:
-  - https://habr.com/ru/articles/947040/
+  - https://asrp.tech/en/chronology
   as_of: '2025-09-11'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
-  say_en: 'Supported: presentation, not a win.'
-  say_ru: 'Подтверждено: выступление, не победа.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: web page
-  support: supported
+  say_en: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
+  say_ru: По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
+  supersedes: public-claims.gfs-presented-hackathon-2025@2025-09-11
+  origin: agent:2026-12-21
+  basis: ASRP team report on Habr
+  support: stated only
   area: status
   refs:
+  - press-2025-09-17-habr-gfs-hackathon.what
   - theta-hackathon-berlin.gfs-presented-2025-09-11
   - asrp-tech.events-page-gfs-hackathon-demonstration

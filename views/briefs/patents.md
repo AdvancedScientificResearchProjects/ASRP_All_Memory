@@ -18,6 +18,12 @@ Numbers, stages and dates below come only from facts sourced to the Patents Hub 
 
 ## All facts
 
+<details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
+
+- The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant. (as of 2026-07-14, Patents Hub) <sub>[drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+
+</details>
+
 <details><summary><b>Inspira-X</b> (1)</summary>
 
 - Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (as of 2025-12-17, Patents Hub) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
