@@ -19,13 +19,13 @@ visibility: public
 # Global Mental System (GMS)
 
 ## What it is
-GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people; it is an analytical meta-cluster of the consciousness economy with dreams plus biosensors as inputs [f:gms.definition](../../docs/facts/gms.md#gms.definition). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper.
+GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people; it is an analytical meta-cluster of the consciousness economy with dreams plus biosensors as inputs [f:gms.definition](../../docs/facts/gms.md#gms.definition). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Study card
 | Field | Value |
 |---|---|
 | Question as stated | Synchronisation of cognitive processes; the whitepaper abstract calls itself "a logical continuation" of the 2023 Banchenko-Market paper [f:gms.definition](../../docs/facts/gms.md#gms.definition) [f:gfs.publication-chain-cites](../../docs/facts/gfs.md#gfs.publication-chain-cites) |
-| Kind | Design spec / proposal (the whitepaper) [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01) |
+| Kind | Whitepaper, January 2025 [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01); study kind not documented in public facts |
 | Design | Not documented in public facts (no groups, control, randomisation or blinding are recorded) |
 | Sample | Not documented in public facts |
 | Intervention | Not documented in public facts |
@@ -34,7 +34,7 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
-| Publication | Whitepaper DOI 10.33140/JIBF.03.01.03 (Opast), submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
+| Publication | Whitepaper DOI 10.33140/JIBF.03.01.03 (Opast) as recorded by ASRP, not independently resolved; submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
 | State | asrp.tech labels GMS Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). Concept stage; whether anything is built: not documented in public facts |
 
 ## Reported numbers

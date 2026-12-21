@@ -19,7 +19,7 @@ visibility: public
 # Inspira-X
 
 ## What it is
-Inspira-X is an ASRP respiratory-biosensing device; the neuron's name describes it as a pneumograph with ECG. The ASRP ecosystem map names it as the respiratory biosensor of the planned DAAT Crystal stack and as an ASRP.drift module; the DAAT study does not combine them [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). Its only study material in public facts is one article that ASRP published itself. The article title uses the words "Clinical Validation"; the record does not support that reading (see below) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi).
+Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph with ECG. The ASRP ecosystem map names it as the respiratory biosensor of the planned DAAT Crystal stack and as an ASRP.drift module; the DAAT study does not combine them [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). Its only study material in public facts is one article that ASRP published itself. The article title uses the words "Clinical Validation"; the record does not support that reading (see below) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi).
 
 ## Study card
 | Field | Value |

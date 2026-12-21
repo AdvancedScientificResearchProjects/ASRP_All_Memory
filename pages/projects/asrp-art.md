@@ -19,7 +19,7 @@ visibility: public
 # ASRP.art
 
 ## What it is
-ASRP.art is ASRP's line on neurophysiological assessment of art. The website calls its method SPR (Sensing Platform of Reactions); the patent-application title is expanded as "Axionetic Sensing Reactions Platform in Art" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition). Its first print mention is the article "Awakening of art: creativity through lucid dreams..." in the magazine "Russkaya Galereya XXI" no. 6, 2024, pp. 67-69 [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024). No result of its own is recorded in public facts; the draft below is built from this fact and from neighbouring media facts.
+ASRP.art is an ASRP project; ASRP describes its planned method as recording the EEG of an artist and of viewers [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan). The website calls its method SPR (Sensing Platform of Reactions); the patent-application title is expanded as "Axionetic Sensing Reactions Platform in Art" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition). ASRP states that its first print mention is the article "Awakening of art: creativity through lucid dreams..." in the magazine "Russkaya Galereya XXI" no. 6, 2024, pp. 67-69 [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024). No result of its own is recorded in public facts; the draft below is built from this fact and from neighbouring media facts.
 
 ## Study card
 | Field | Value |
@@ -54,11 +54,11 @@ ASRP.art is ASRP's line on neurophysiological assessment of art. The website cal
 ## Not documented
 - Any measurement of an artwork, artist or viewer.
 - Sample, design details, instruments and analysis plan.
-- Status of the other ASRP.art patent applications.
+- Whether any other application belongs to the ASRP.art patent family, and its status.
 - Reviewer records.
 
 ## Built on
 - [[banchenko-dream-research]], [[drift-patent]], [[kapusta-money]], [[artifacts-lecture-2020-03-22]], [[asrp-tech]]
 
 ## Leads to
-- [[asrpart-interview-2024-12]], [[linkedin-group-asrp-art]], [[tiktok-asrp-art]], [[youtube-asrpart]]
+- [[asrpart-interview-2024-12]], [[tiktok-asrp-art]], [[youtube-asrpart]]
