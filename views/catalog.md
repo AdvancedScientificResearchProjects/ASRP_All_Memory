@@ -5,20 +5,16 @@
 
 [ASRP memory map](../README.md) › **Views**
 
-# Catalog of neurons (253)
+# Catalog of neurons (248)
 
 
-## channel (28)
+## channel (24)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `asrppromos-bot` | ASRPROMOS bot | 0 | unknown |
 | `facebook-asrp-tech` | Facebook /asrp.tech/ | 1 | unknown |
 | `instagram-asrp-media` | Instagram @asrp.media | 1 | unknown |
-| `linkedin-group-asrp-art` | LinkedIn group — ASRP.art | 0 | unknown |
-| `linkedin-group-asrp-science` | LinkedIn group — ASRP.science | 0 | unknown |
 | `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 1 | unknown |
-| `linkedin-asrp-second-company` | LinkedIn — ASRP (second company) | 0 | unknown |
 | `medium-cto-blog` | Medium (CTO engineering blog) | 0 | active |
 | `medium-planned` | Medium (planned per-project) | 0 | unknown |
 | `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 1 | dormant |
@@ -80,11 +76,10 @@
 | `era-2025-patents` | Era 2025: patent filings, accreditations, LLC reinstatement | 0 | unknown |
 | `era-2026-studies` | Era 2026: hyperbolic-field studies, self-published journal | 0 | unknown |
 
-## event (13)
+## event (12)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `asrpart-exp-001` | ASRPART-EXP-001 | 0 | unknown |
 | `jambyl-childhood-encounter` | Author's childhood UAP encounter in Jambul | 7 | closed |
 | `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | unknown |
 | `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | unknown |

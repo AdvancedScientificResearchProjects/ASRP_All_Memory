@@ -45,11 +45,11 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | UAP direction | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
 | tag: business-ip | 2 | ■ 2 · □ 49 · ┄ 0 · ✕ 1 |
 | tag: commerce | 10 | ■ 4 · □ 5 · ┄ 0 · ✕ 0 |
-| tag: consciousness | 10 | ■ 2 · □ 6 · ┄ 0 · ✕ 0 |
+| tag: consciousness | 9 | ■ 2 · □ 6 · ┄ 0 · ✕ 0 |
 | tag: education | 31 | ■ 93 · □ 31 · ┄ 0 · ✕ 1 |
-| tag: media | 28 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
+| tag: media | 25 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
 | tag: rnd | 33 | ■ 103 · □ 114 · ┄ 25 · ✕ 7 |
-| tag: science | 16 | ■ 23 · □ 18 · ┄ 3 · ✕ 0 |
+| tag: science | 15 | ■ 23 · □ 18 · ┄ 3 · ✕ 0 |
 | no direction tag | 81 | ■ 133 · □ 127 · ┄ 8 · ✕ 4 |
 
 ## Flows between directions

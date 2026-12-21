@@ -107,6 +107,8 @@
   since: 2017
   home: pages/company.md
   visibility: public
+  folded:
+  - linkedin-asrp-second-company
 - id: asrp-art
   name: ASRP.art
   name_ru: ASRP.art — нейрофизиологическая оценка искусства
@@ -125,6 +127,8 @@
   v1_status: verified
   folded:
   - axionetic-art
+  - linkedin-group-asrp-art
+  - asrpart-exp-001
   v1_extra:
   - maps/studies/axionetic-art.md
   - pages/projects/axionetic-art.md
@@ -223,6 +227,7 @@
   home: pages/projects/asrp-media.md
   folded:
   - media
+  - asrppromos-bot
   v1_extra:
   - maps/articles/media.md
   visibility: public
@@ -381,6 +386,7 @@
   v1_status: verified
   folded:
   - asrp-science-journal
+  - linkedin-group-asrp-science
   v1_extra:
   - maps/studies/asrp-science-journal.md
   - pages/projects/asrp-science-journal.md
@@ -450,18 +456,6 @@
   v1: maps/entities/asrp-uk-entity.md
   v1_status: verified
   visibility: public
-- id: asrpart-exp-001
-  name: ASRPART-EXP-001
-  name_ru: Эксперимент ASRPART-EXP-001
-  aliases:
-  - ASRPART-EXP-001
-  kind: event
-  v1_type: event
-  direction: media
-  status: unknown
-  v1: maps/entities/asrpart-exp-001.md
-  v1_status: draft
-  visibility: public
 - id: asrpart-interview-2024-12
   name: ASRPART interview, 2024-12-18 (earliest located "mental object")
   name_ru: Интервью ASRPART, 2024-12-18
@@ -474,15 +468,6 @@
   home: null
   origin: sleep:B2
   note: Media piece that cites the GMS/GFS whitepaper and describes a mental object attached to a physical carrier (canvas).
-  visibility: public
-- id: asrppromos-bot
-  name: ASRPROMOS bot
-  kind: channel
-  direction: media
-  status: unknown
-  ids: {}
-  since: null
-  origin: closed ASRP materials
   visibility: public
 - id: assembly-point-lecture-2020
   name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
@@ -1371,33 +1356,6 @@
   direction: media
   status: unknown
   v1: maps/entities/linkedin-asrp-llc.md
-  v1_status: verified
-  visibility: public
-- id: linkedin-asrp-second-company
-  name: LinkedIn — ASRP (second company)
-  kind: channel
-  v1_type: channel
-  direction: media
-  status: unknown
-  v1: maps/entities/linkedin-asrp-second-company.md
-  v1_status: verified
-  visibility: public
-- id: linkedin-group-asrp-art
-  name: LinkedIn group — ASRP.art
-  kind: channel
-  v1_type: channel
-  direction: consciousness
-  status: unknown
-  v1: maps/entities/linkedin-group-asrp-art.md
-  v1_status: verified
-  visibility: public
-- id: linkedin-group-asrp-science
-  name: LinkedIn group — ASRP.science
-  kind: channel
-  v1_type: channel
-  direction: science
-  status: unknown
-  v1: maps/entities/linkedin-group-asrp-science.md
   v1_status: verified
   visibility: public
 - id: lucid-dreams
