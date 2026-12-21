@@ -9,9 +9,9 @@
 
 Only facts cleared for outside use (external ok/caveat). Wording is the approved one; caveats are part of it.
 
-This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
+This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 12 facts with health wording are left out.
 
-## Courses and status (62)
+## Courses and status (60)
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 
@@ -59,22 +59,20 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
-<details><summary><b>Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)</b> (6)</summary>
+<details><summary><b>Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23)</b> (5)</summary>
 
 - A 2020 school text compares chakras to ports on a computer. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.chakras-as-ports](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.chakras-as-ports)</sub>
 - The school teaches attraction (6th arcanum) and bond (15th arcanum) as two different stages. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel)</sub>
 - In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the 15th is for bonds already formed. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.spread-purpose](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-purpose)</sub>
 - The spread is laid out after the picture on the Lovers card: one side of the table for each person. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.spread-rule](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.spread-rule)</sub>
-- In the school's map the dream state has its own place on the Tree, in the column of the future. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.tree-time-columns](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.tree-time-columns)</sub>
 - The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020. (caveat) <sub>[sixth-channel-tarot-spread-article-2020.what-it-is](../../docs/facts/sixth-channel-tarot-spread-article-2020.md#sixth-channel-tarot-spread-article-2020.what-it-is)</sub>
 
 </details>
 
-<details><summary><b>Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)</b> (6)</summary>
+<details><summary><b>Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles)</b> (5)</summary>
 
 - The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope. (caveat) <sub>[school-essays-magic-worldview-2020-2023.does-magic-exist-2023](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.does-magic-exist-2023)</sub>
 - The founder's interest in dreaming began with Castaneda's book "The Art of Dreaming", as he tells it himself. (caveat) <sub>[school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces)</sub>
-- The school taught that a dream diary is not only a record: rereading it brings back the state of the dream. (caveat) <sub>[school-essays-magic-worldview-2020-2023.secret-spell-dream-diary](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.secret-spell-dream-diary)</sub>
 - In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work. (caveat) <sub>[school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact)</sub>
 - In a 2021 lesson an object of chosen material is described as an "access terminal" - the school's image for how a made object relates to a state. (caveat) <sub>[school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021)</sub>
 - About twenty essays from the 2020-2023 school years are kept on the school site as an archive. (caveat) <sub>[school-essays-magic-worldview-2020-2023.what-it-is](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.what-it-is)</sub>

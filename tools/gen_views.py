@@ -249,10 +249,15 @@ def _short(t, n=300):
     return t if cut == t[:n] or cut.count('"') % 2 else cut + "."
 
 
+IDS = defaultdict(lambda: {False: set(), True: set()})  # brief -> language -> fact ids shown
+CUR = [None]
+
+
 def _cleared(facts, ents, statuses=None):
+    """One decision per fact for both languages: a fact is shown only if it has say_en and say_ru."""
     for x in facts:
         e = ents.get(x["_e"])
-        if e and x.get("external") in CLEARED and (statuses is None or x.get("status") in statuses):
+        if e and x.get("say_en") and x.get("say_ru") and x.get("external") in CLEARED and (statuses is None or x.get("status") in statuses):
             yield e, x
 
 
@@ -278,6 +283,7 @@ def _fact_block(lines, items, ru, T, out, fmt=None):
     by_n = defaultdict(list)
     for e, x, say in items:
         by_n[e["id"]].append((e, x, say))
+        IDS[CUR[0]][ru].add(x["id"])
     cav = T(" (caveat)", " (с оговоркой)")
     for _, rows in sorted(by_n.items(), key=lambda kv: nm(kv[1][0][0], ru).lower()):
         name = nm(rows[0][0], ru).replace("_", " ")
@@ -296,11 +302,13 @@ def _intro(T):
 
 
 def extra_views(ents, facts):
+    IDS.clear()
     for ru in (False, True):
         out = V / "ru" if ru else V
         T = (lambda en, r: r if ru else en)
         up = "../../../" if ru else "../../"
         stats = {}
+        CUR[0] = "evidence"
         # ---- evidence: per direction, ladder claimed -> documented -> measured -> replicated
         groups = defaultdict(lambda: defaultdict(list))
         outside, nodir = [], 0
@@ -347,6 +355,7 @@ def extra_views(ents, facts):
         lines.append(T(f"\nNeurons without a direction: {nodir} facts, not rated.", f"\nНейроны без направления: фактов {nodir}, не оцениваются."))
         stats["evidence"] += len(outside)
         write(out / "briefs" / "evidence.md", "\n".join(lines) + "\n")
+        CUR[0] = "factcheck"
         # ---- factcheck: refuted and open claims
         items = {"refuted": [], "open": []}
         for e, x in _cleared(facts, ents, ("refuted", "open")):
@@ -370,6 +379,7 @@ def extra_views(ents, facts):
                   T(f"Open an issue: [{REPO_URL}/issues]({REPO_URL}/issues). Name the fact id (the grey id under each line), what is wrong and a document that shows it. Facts are corrected in `brain/facts/`; this page is regenerated.",
                     f"Создайте обращение: [{REPO_URL}/issues]({REPO_URL}/issues). Назовите id факта (серый id под строкой), что неверно, и документ, который это показывает. Факты исправляются в `brain/facts/`; эта страница пересобирается.")]
         write(out / "briefs" / "factcheck.md", "\n".join(lines) + "\n")
+        CUR[0] = "student"
         # ---- student: courses and education
         def is_course(e):
             return e.get("direction") == "education" or e["id"].startswith("arcanum12th")
@@ -381,7 +391,7 @@ def extra_views(ents, facts):
             say = _say(x, ru)
             if not say:
                 continue
-            if HEALTH.search(f"{x.get('claim', '')} {x.get('say_en', '')} {say}") and not (
+            if HEALTH.search(f"{x.get('claim', '')} {x.get('say_en', '')} {x.get('say_ru', '')}") and not (
                     x["status"] != "refuted" and DISCLAIMER_EN.search(x.get("say_en") or "") and DISCLAIMER_RU.search(x.get("say_ru") or "")):
                 excl += 1
                 continue
@@ -403,6 +413,7 @@ def extra_views(ents, facts):
         lines.append(T("The public course catalog is described by the `arcanum12th-education.courses-catalog-*` facts above (courses themselves stay closed).",
                        "Публичный каталог курсов описан фактами `arcanum12th-education.courses-catalog-*` выше (сами курсы закрыты).") if cat else T("not documented", "не задокументировано"))
         write(out / "briefs" / "student.md", "\n".join(lines) + "\n")
+        CUR[0] = "patents"
         # ---- patents: only facts sourced to the Patents Hub
         its = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents) if str(x.get("source", "")).startswith("sources/legal/patents-hub") and _say(x, ru)]
         fixed = {x["id"]: x for _, x, _ in its}
@@ -436,6 +447,8 @@ def extra_views(ents, facts):
                                                     "не входит в эту лицензию: git-подмодули в sources/ (свои лицензии); цитируемые работы, названия, аннотации, DOI и библиографические данные (права остаются у авторов и издателей); подмодуль private/; названия, логотипы и товарные знаки; сторонние JavaScript-библиотеки в graph/libs/."),
                  f"\n## {T('How to cite', 'Как цитировать')}\n", f"[CITATION.cff]({up}CITATION.cff) — {T('use the reference as given there (GitHub: Cite this repository)', 'используйте ссылку как указано там (GitHub: Cite this repository)')}."]
         write(out / "briefs" / "data.md", "\n".join(lines) + "\n")
+    for b, d in IDS.items():
+        assert d[False] == d[True], f"brief {b}: EN and RU fact sets differ: {sorted(d[False] ^ d[True])[:5]}"
     EXTRA_STATS.update(stats)
 
 
