@@ -297,7 +297,10 @@ def _cleared(facts, ents, statuses=None):
 
 
 def _say(x, ru):
-    return (x.get("say_ru") if ru else x.get("say_en")) or ""
+    say = quotations.say_text(x, ru) or ""
+    if say and x.get("status") == "refuted":
+        return quotations.verdict(x, ru) + say
+    return say
 
 
 def _rung(x, replicated=frozenset()):
@@ -417,8 +420,7 @@ def extra_views(ents, facts):
                 items[x["status"]].append((e, x, say))
         stats["factcheck"] = sum(map(len, items.values()))
         cav_ = T(" (caveat)", " (с оговоркой)")
-        FMT = {"refuted": lambda e, x, say: f"{T('Correct version:', 'Как на самом деле:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}",
-               "open": lambda e, x, say: f"{T('Claim', 'Утверждение (англ.)')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
+        FMT = {"open": lambda e, x, say: f"{T('Claim', 'Утверждение (англ.)')}: {esc(_short(x.get('claim')))} - {T('Open:', 'Открыто:')} {esc(say)}{cav_ if x.get('external') == 'caveat' else ''}"}
         contra = [(e, x, _say(x, ru)) for e, x in _cleared(facts, ents, ("proven", "stated", "open", "refuted"))
                   if _say(x, ru) and CONTRA.search(f"{x.get('claim', '')} {x.get('say_en', '')}")]
         lines = [f"# {T('Fact-checker brief', 'Справка для фактчекера')}\n",
@@ -426,7 +428,7 @@ def extra_views(ents, facts):
                    "Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.")]
         for k in ("refuted", "open"):
             lines.append(f"\n## {T(*SEC_LAB[k])} ({len(items[k])})\n")
-            _fact_block(lines, items[k], ru, T, out, FMT[k])
+            _fact_block(lines, items[k], ru, T, out, FMT.get(k))
         lines.append(f"\n## {T('Contradictions', 'Противоречия')} ({len(contra)})\n")
         lines.append(T("Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).", "Факты, в тексте которых сказано, что источники расходятся, противоречат друг другу или не сведены (отобраны по формулировке).") + "\n")
         _fact_block(lines, contra, ru, T, out)
