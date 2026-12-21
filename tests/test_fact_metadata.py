@@ -94,6 +94,14 @@ class FactMetadataTests(unittest.TestCase):
             self.assertTrue(fact_aliases(rows, facts)[1])
 
 
+    def test_omitted_alias_targets_stay_out_of_the_export(self):
+        links = [{"id": "demo.first", "superseded_by": "demo.second"},
+                 {"id": "demo.second", "superseded_by": "demo.omitted"}]
+        self.assertEqual(fact_aliases(links, {}, omitted_ids={"demo.omitted"}), ({}, []))
+        self.assertTrue(fact_aliases(links, {}, omitted_ids={"demo.unrelated"})[1])
+        self.assertTrue(fact_aliases(links, {}, omitted_ids={"demo.first", "demo.omitted"})[1])
+
+
 class ExportTests(unittest.TestCase):
     def test_synthetic_generation(self):
         fact = {"id": "demo.stage", "claim": "The example is in review.", "status": "stated",
@@ -110,6 +118,13 @@ class ExportTests(unittest.TestCase):
         }
         with TemporaryDirectory() as tmp, patch.object(build_public.PF, "layout", return_value={}):
             self.check_generation(Path(tmp), documents, fact)
+            for invalid in ({}, False, 0, None, [None], ["invalid"]):
+                with self.subTest(registry=invalid), self.assertRaisesRegex(ValueError, "Invalid fact aliases"):
+                    self.check_generation(Path(tmp), {**documents, "rules/id-aliases.yaml": invalid}, fact)
+            # A later revision cannot silently drop a previously published anchor.
+            fact["supersedes"] = "demo.stage@2024-11"
+            with self.assertRaisesRegex(ValueError, "Invalid fact aliases"):
+                self.check_generation(Path(tmp), documents, fact)
 
     def check_generation(self, root, documents, fact):
         with patch.object(build_public, "ROOT", root):
