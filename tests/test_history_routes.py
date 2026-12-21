@@ -1,5 +1,6 @@
 """Public history routes, including checks that run in a shallow checkout."""
 import csv
+import json
 import re
 from pathlib import Path
 import unittest
@@ -51,6 +52,25 @@ class HistoryRoutes(unittest.TestCase):
                 agenda_history.histories(ROOT, [r | update if r is row else r for r in self.rows])
         with self.assertRaisesRegex(ValueError, "missing agenda history"):
             agenda_history.histories(ROOT, [r for r in self.rows if r["claim"] != row["claim"]])
+
+    def test_event_identity_includes_card_and_revision(self):
+        x, y = (self.groups[key][0] for key in ("density", "motifs"))
+        swapped = {x["id"]: y["id"], y["id"]: x["id"]}
+        for ids in (swapped, {x["id"]: x["claim"] + ".000000000000"}):
+            rows = [dict(row, id=ids.get(row["id"], row["id"])) for row in self.rows]
+            with self.assertRaisesRegex(ValueError, "event ID"):
+                agenda_history.histories(ROOT, rows)
+
+    def test_current_draft_must_match_pinned_content_in_shallow_checkout(self):
+        formatted = json.dumps(self.cards, sort_keys=True, indent=4)
+        with patch.object(Path, "read_text", return_value=formatted):
+            self.assertEqual(agenda_history.histories(ROOT, self.rows)[0], self.cards)
+        for lang in ("en", "ru"):
+            changed = json.loads(formatted)
+            changed["field"][lang]["title"] += "?"
+            with self.subTest(lang=lang), patch.object(Path, "read_text", return_value=json.dumps(changed)):
+                with self.assertRaisesRegex(ValueError, "unrecorded agenda change"):
+                    agenda_history.histories(ROOT, self.rows)
 
     def test_matching_url_and_source_must_still_point_to_the_card(self):
         row = next(iter(self.groups.values()))[0]

@@ -1,5 +1,6 @@
 """Index editorial records separately from evidence about a prediction."""
 import csv
+import hashlib
 import json
 import re
 from collections import defaultdict
@@ -28,8 +29,20 @@ REVISIONS = {
 }
 
 
+# Canonical content at the last revision. Full-history tests compare it to
+# Git. The schema job also needs to detect unrecorded edits in shallow clones.
+LATEST_CARDS_SHA256 = "013796c93ef625ba98855dde491210e94e1c426e947ac9179bec55d6c1d50e93"
+
+
+def cards_digest(cards):
+    data = json.dumps(cards, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(data.encode("utf-8")).hexdigest()
+
+
 def histories(root, rows):
     cards = json.loads((root / SOURCE).read_text(encoding="utf-8"))
+    if cards_digest(cards) != LATEST_CARDS_SHA256:
+        raise ValueError("unrecorded agenda change: pin the revision, append its events and update LATEST_CARDS_SHA256")
     grouped = {key: [] for key in cards}
     for row in rows:
         if not row["claim"].startswith("agenda."):
@@ -39,6 +52,8 @@ def histories(root, rows):
             raise ValueError("unknown agenda card")
         group = grouped[key]
         revision = row["revision"]
+        if row["id"] != f"agenda.{key}.{revision[:12]}":
+            raise ValueError("agenda event ID must match the card and revision")
         source, _, line = row["source"].rpartition(":")
         day, locations = REVISIONS.get(revision, (None, {}))
         if (day != row["date"] or source != SOURCE or key not in locations
