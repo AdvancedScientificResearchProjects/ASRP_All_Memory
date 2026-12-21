@@ -17,7 +17,7 @@ Writes:
   the marked region <!-- build_public:nav --> … <!-- /build_public:nav --> at the top of every story page in pages/**
   views/** (wraps tools/gen_views.py)
 Every count is computed here; a number taken from a fact carries [f:<fact-id>]. One as_of is used everywhere:
-the latest of the facts' `checked` dates and the changelog release dates.
+the latest of the facts' verification dates and the changelog release dates.
 """
 from __future__ import annotations
 
@@ -36,6 +36,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import source_links  # noqa: E402
+from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors  # noqa: E402
+from verify_freshness import iso_day, review_metadata, verified_at  # noqa: E402
 from svg_engine import C, FONTS, icons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -214,7 +216,7 @@ def disambiguate(E: dict) -> None:
                 E[i][key] = lab if kinds[k] == 1 else f"{lab} {n[k]}"
 
 
-def load() -> dict:
+def load(review_as_of=None) -> dict:
     vis = ld(ROOT / "rules/visibility.yaml") or {}
     ents = [e for e in ld(ROOT / "brain/entities.yaml") or [] if e.get("visibility") == "public"]
     E = {e["id"]: dict(e) for e in ents}
@@ -223,7 +225,10 @@ def load() -> dict:
         d = ld(f) or {}
         for x in d.get("facts") or []:
             if gen_views.has_card(E.get(d.get("entity", f.stem)), d, x):
-                facts.append(dict(x, _e=d.get("entity", f.stem)))
+                errors = fact_errors(x, public=True, strict=str(d.get("schema_version")) == SCHEMA_VERSION)
+                if errors:
+                    raise ValueError(f"{f.name}:{x['id']}: {'; '.join(errors)}")
+                facts.append(dict(x, _e=d.get("entity", f.stem), _fact_file=f.name))
     F = {x["id"]: x for x in facts}
     by_e = defaultdict(list)
     for x in facts:
@@ -266,9 +271,20 @@ def load() -> dict:
         adrs.append({"num": num, "path": f"decisions/{p.name}", "title": title, "title_ru": title_ru, "status": st,
                      "date": dm.group(0) if dm else ""})
     changelog = ld(ROOT / "changelog.yaml") or []
-    as_of = max([str(x.get("checked") or "")[:10] for x in facts] + [str(r["date"]) for r in changelog])
+    dates = [d.isoformat() for x in facts if (d := verified_at(x))]
+    as_of = max(dates + [str(r["date"]) for r in changelog])
+    review_as_of = review_as_of or iso_day(as_of)
+    for x in facts:
+        x.update(review_metadata(x, E[x["_e"]], review_as_of))
+    alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
+    aliases = {row["id"]: row["superseded_by"] for row in alias_rows
+               if row.get("kind") == "fact" and row.get("superseded_by") in F}
+    aliases_by_fact = defaultdict(list)
+    for old, target in sorted(aliases.items()):
+        aliases_by_fact[target].append(old)
     D = {"E": E, "facts": facts, "F": F, "by_e": by_e, "strong": strong, "weak": weak, "cnt": cnt, "pages": pages, "refpages": refpages,
-         "adrs": adrs, "changelog": changelog, "as_of": as_of, "vis": vis, "end": end, "held": held}
+         "adrs": adrs, "changelog": changelog, "as_of": as_of, "vis": vis, "end": end, "held": held, "review_as_of": review_as_of.isoformat(),
+         "fact_aliases": aliases, "aliases_by_fact": aliases_by_fact}
     derive(D)
     return D
 
@@ -915,7 +931,7 @@ def index_page(D: dict, key: str, lang: str) -> str:
             e = E[p["id"]]
             sf = next((x for x in p["facts"] if re.search(r"stage|status|filed|подан", x["id"] + " " + str(x["claim"]), re.I)), None)
             stage = (f"{esc(sf.get('say_en' if en else 'say_ru') or sf['claim'])} ({T('as of', 'на')} {sf.get('as_of')}; "
-                     + T(f"not confirmed after {sf.get('checked')}", f"после {sf.get('checked')} не подтверждено") + f"){fref(sf, frm)}"
+                     + T(f"not confirmed after {sf.get('last_verified_at')}", f"после {sf.get('last_verified_at')} не подтверждено") + f"){fref(sf, frm)}"
                      if sf else T(f"application; stage not documented publicly; not confirmed after {D['as_of']}",
                                   f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
             num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
@@ -1012,12 +1028,16 @@ def memory_json(D: dict) -> dict:
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
     facts = [{"id": x["id"], "neuron": x["_e"], "claim": open_text(x.get("claim")), "status": x.get("status"),
               "source": open_text(x.get("source")),
-              "as_of": str(x.get("as_of")), "checked": str(x.get("checked")), "external": x.get("external"),
+              "as_of": str(x.get("as_of")), "checked": x["last_verified_at"], "external": x.get("external"),
+              "last_verified_at": x["last_verified_at"], "next_review_at": x["next_review_at"],
+              "review_status": x["review_status"], "canonical_id": canonical_fact_id(x["id"]),
+              "short_id": f"asrp:fact/{x['id']}", **exported_provenance(x),
               "say_en": open_text(x.get("say_en")), "say_ru": open_text(x.get("say_ru")),
               "url": fact_url(x), "source_url": source_label(x.get("source")),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
     return {"meta": {"name": "ASRP memory map", "as_of": D["as_of"], "version": version(D), "generator": "tools/build_public.py",
+                     "schema_version": SCHEMA_VERSION, "review_as_of": D["review_as_of"],
                      "licence": "CC-BY-4.0", "url": GH, "visibility": "public", "fingerprint": D["fp"],
                      "counts": D["n"], "note": "status `proven` is shown as 'documented': a document says so (path:line), not "
                                                "that the claim is true; hypotheses are weak links, never evidence; patents are "
@@ -1025,7 +1045,8 @@ def memory_json(D: dict) -> dict:
                      "fact_url": BLOB + "docs/facts/<neuron>.md#<fact-id>",
                      "fact_fields": FACT_FIELDS},
             "clusters": [{k: c[k] for k in ("id", "kinds", "short_en", "short_ru", "name_en", "name_ru")} for c in D["clusters"]],
-            "neurons": neurons, "links": links, "hypotheses": hyps, "facts": facts}
+            "neurons": neurons, "links": links, "hypotheses": hyps, "facts": facts,
+            "fact_aliases": D["fact_aliases"]}
 
 
 FACT_FIELDS = {
@@ -1033,7 +1054,10 @@ FACT_FIELDS = {
     "neuron": "id of the neuron the fact is about", "claim": "the checkable statement (EN)",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
-    "as_of": "date the claim is true for", "checked": "last check against the source",
+    "as_of": "date the claim is true for", "checked": "legacy alias for last_verified_at",
+    "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
+    "review_status": "review state at meta.review_as_of", "canonical_id": "permanent fact IRI",
+    "short_id": "compact fact identifier", "provenance": "documented author, publisher and archive",
     "external": "ok | caveat | no — may it be said outside, and how", "say_en": "honest public wording", "say_ru": "the same in Russian",
     "value": "headline number of the claim, if any (number)", "unit": "unit of `value` (USD, count, families, …)",
     "amount_public": "true when a money amount may be shown", "supersedes": "fact version this one replaces, id@as_of",
@@ -1046,6 +1070,17 @@ def source_label(src) -> str:
     if s.startswith("owner:"):
         return "owner ruling " + s[len("owner:"):].split()[0]
     return public_cite(s)
+
+
+def canonical_fact_id(id_: str) -> str:
+    return f"{GH}#f-{id_}"
+
+
+def exported_provenance(x):
+    if "provenance" not in x:
+        return {}
+    return {"provenance": {key: CLOSED if LINKS.closed.refs(x["provenance"][key]) else x["provenance"][key]
+                           for key in PROVENANCE_KEYS}}
 
 
 def fact_url(x) -> str:
@@ -1064,8 +1099,15 @@ def fact_pages(D: dict) -> dict:
              f"Generated by `tools/build_public.py` from `brain/facts/{i}.yaml`; do not edit. Each fact keeps its anchor "
              f"`#<fact-id>` across versions. Status `proven` means a document shows it, not that the claim is true.", ""]
         for x in fs:
+            for alias in [x["id"], *D["aliases_by_fact"].get(x["id"], [])]:
+                L.append(f'<a id="f-{alias}"></a>')
+                if alias != x["id"]:
+                    L.append(f'<a id="{alias}"></a>')
             L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(open_text(x.get("claim")) or "").strip(), "",
-                  f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x.get('checked')} · external: {x.get('external')}"]
+                  f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}",
+                  f"- **Review ({D['review_as_of']}):** {x['review_status']} · next {x['next_review_at'] or '—'}"]
+            for field, value in exported_provenance(x).get("provenance", {}).items():
+                L.append(f"- **{field.title()}:** {value}")
             if x.get("value") is not None:
                 L.append(f"- **Value:** {x.get('value')} {x.get('unit') or ''}".rstrip())
             L.append(f"- **Source:** {source_label(x.get('source'))}")
@@ -1133,10 +1175,22 @@ def memory_jsonld(D: dict) -> dict:
         if "name" in node:
             node["name"] = short_name(e) if len(e["name"]) > 90 else e["name"]
         g.append(node)
+    g[1]["additionalProperty"] = [
+        {"@type": "PropertyValue", "propertyID": "review_as_of", "value": D["review_as_of"]}
+    ]
     for x in sorted(D["facts"], key=lambda x: x["id"]):
-        g.append({"@type": "Claim", "@id": f"{GH}#f-{x['id']}", "url": fact_url(x), "identifier": x["id"], "text": claim_text(x),
+        iri = canonical_fact_id(x["id"])
+        for key in ("review_status", "next_review_at"):
+            if x[key] is not None:
+                g[1]["additionalProperty"].append(
+                    {"@type": "PropertyValue", "propertyID": key, "valueReference": {"@id": iri}, "value": x[key]})
+        g.append({"@type": "Claim", "@id": iri, "url": f"{BLOB}brain/facts/{x['_fact_file']}",
+                  "subjectOf": {"@type": "WebPage", "@id": fact_url(x)}, "identifier": x["id"], "text": claim_text(x),
                   "about": {"@id": nid(x["_e"])}, "citation": public_cite(x.get("source")),
-                  "dateCreated": str(x.get("as_of")), "dateModified": str(x.get("checked")),
+                  "dateCreated": str(x.get("as_of")),
+                  **({"dateModified": x["last_verified_at"]} if x["last_verified_at"] else {}),
+                  "alternateName": f"asrp:fact/{x['id']}",
+                  "sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"].get(x["id"], [])],
                   "isPartOf": {"@id": f"{GH}#memory-map"},
                   "keywords": [f"status: {SW('en', x.get('status'))}", f"external use: {x.get('external')}"]})
     return {"@context": "https://schema.org", "@graph": g}
@@ -1250,7 +1304,11 @@ def llms(D: dict, sizes: dict) -> str:
             "- No claim here is clinically validated; nothing is medical advice.",
             "- License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.",
             f"- Last updated: {D['as_of']}.", ""]
-    return "\n".join(out)
+    out += ["## Fact review dates", "", f"Review snapshot: {D['review_as_of']}.", "",
+            "| Fact ID | Last verified | Next review | Review status |", "|---|---|---|---|"]
+    for x in sorted(D["facts"], key=lambda x: x["id"]):
+        out.append(f"| {x['id']} | {x['last_verified_at'] or '—'} | {x['next_review_at'] or '—'} | {x['review_status']} |")
+    return "\n".join(out + [""])
 
 
 def citation(D: dict) -> str:
@@ -1354,8 +1412,8 @@ def viewer(D: dict, mj: dict) -> str:
 
 
 # ====================================================================================== driver
-def render() -> dict[Path, str]:
-    D = load()
+def render(review_as_of=None) -> dict[Path, str]:
+    D = load(review_as_of)
     _E_REF.clear()
     _E_REF.update(D["E"])
     out: dict[Path, str] = {}
@@ -1460,13 +1518,13 @@ def validate(files: dict[Path, str]) -> list[str]:
             errs.append(f"viewer edge not in memory.json: {k}")
             break
         ep[k] -= 1
-    # every Claim url, and every fact link in a generated page, ends in an anchor that fact_pages() wrote as <a id="...">
+    # every Claim card link, and every fact link in a generated page, ends in an anchor that fact_pages() wrote as <a id="...">
     anchors = {p: set(re.findall(r'<a id="([^"]+)"></a>', t)) for p, t in files.items() if p.parent == ROOT / "docs/facts"}
     claims = [n for n in doc["@graph"] if n.get("@type") == "Claim"]
     for n in claims:
-        path, _, anc = n.get("url", "").partition("#")
+        path, _, anc = n.get("subjectOf", {}).get("@id", "").partition("#")
         if not path.startswith(BLOB + "docs/facts/") or anc not in anchors.get(ROOT / path[len(BLOB):], set()):
-            errs.append(f"Claim {n.get('identifier')}: url anchor not on the fact card: {n.get('url')}")
+            errs.append(f"Claim {n.get('identifier')}: anchor not on the fact card: {n.get('subjectOf')}")
         if n.get("@id") != f"{GH}#f-{n.get('identifier')}":
             errs.append(f"Claim {n.get('identifier')}: @id changed")
     for p, text in files.items():
@@ -1493,8 +1551,12 @@ def validate(files: dict[Path, str]) -> list[str]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--review-as-of", metavar="YYYY-MM-DD", help="override the review snapshot date")
     a = ap.parse_args()
-    files = render()
+    review_as_of = iso_day(a.review_as_of)
+    if a.review_as_of is not None and review_as_of is None:
+        ap.error("--review-as-of must be an ISO calendar date")
+    files = render(review_as_of)
     if not a.check:
         for p, s in files.items():
             p.parent.mkdir(parents=True, exist_ok=True)
@@ -1509,7 +1571,7 @@ def main() -> int:
         print(f"build_public: wrote {len(files)} files (as of {D_asof(files)})")
         stale_warn()
         return 0
-    again = render()
+    again = render(review_as_of)
     errs = []
     if again != files:
         errs.append("two runs differ: " + ", ".join(str(p.relative_to(ROOT)) for p in files if again.get(p) != files[p])[:300])

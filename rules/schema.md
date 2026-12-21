@@ -8,7 +8,7 @@ updated: 2026-12-07
 related: ["[[ADR-0005-memory-v2-brain]]", "[[ADR-0006-knowledge-corners]]"]
 ---
 
-# Memory v2 schema (ADR-0005 D1–D2; phase 2 — finalised after the coverage inventory)
+# Memory v2.1 schema (ADR-0005 D1–D2; phase 2 — finalised after the coverage inventory)
 
 Machine-checked by `tools/check.py --schema`. YAML everywhere; EN canon; RU only in `*_ru` / `say_ru` fields.
 
@@ -64,6 +64,28 @@ facts:
 Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. Students' data, biodata, counterparty
 personal data — never (rules/memory-policy.md).
+
+### ADR-0010 P1–P3
+
+- A fact file may declare `schema_version: "2.1"`. Files without a declaration or explicitly at 2.0 retain
+  legacy compatibility. Every public `stated` fact in a 2.1 file requires
+  `provenance: {author, publisher, archive}` with documented, non-empty labels. Use a public role label where
+  appropriate and keep closed references and personal data out of the public file.
+- `last_verified_at` is an ISO calendar date. During compatibility, `checked` is also accepted; when both
+  are present they must agree. `next_review_at` and `review_status` are generated against the export
+  snapshot date (override with `tools/build_public.py --review-as-of YYYY-MM-DD`).
+- `review_policy` may specify `status` (180 days), `publication` (365 days), or `historical` (no date).
+  Defaults are historical for event/era neurons, status for a `status` or `stage` token in the fact key,
+  and publication for a work with a DOI. Records with no applicable policy, missing verification or
+  verification after the snapshot are `unverifiable`. On the deadline a fact is `due`, after it
+  `overdue`, and otherwise `current` when verifiable.
+- The canonical IRI is `https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-<fact-id>`
+  and the compact ID is `asrp:fact/<fact-id>`. Fact cards provide `#f-<fact-id>` alongside the original
+  card anchors. For a rename set `supersedes` to the retired fact ID and add
+  `{kind: fact, id: <retired-fact-id>, superseded_by: <live-fact-id>}` in `rules/id-aliases.yaml`.
+  Keep alias targets current. The export resolves public aliases through `fact_aliases` in JSON and
+  `sameAs` in JSON-LD, and provides the retired ID anchor on the current fact card. Keep `id@as_of`
+  in `supersedes` for a version of the same fact.
 
 ## 3. Strong synapses — `brain/links/strong.yaml` (canon, curated)
 ```yaml
