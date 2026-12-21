@@ -251,6 +251,7 @@ def render(root, facts, public, out, write, tr):
 CHECKPOINTS = [
     (8976, "4c56c3eb5883b1a6241d8bf647fef2395e8533928f523e12eaa4b1b159e81800"),
     (15987, "f51fed712b767c880d90c35a3419f5f17f37cace8f5c34312c28992e1e33045a"),
+    (21540, "e1ebbafa746c24670c1aa34964209eb8942055f79e5d4ceb21a6d95dec8aef9e"),
 ]
 
 

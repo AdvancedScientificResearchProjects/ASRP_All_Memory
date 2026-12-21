@@ -31,6 +31,10 @@ Project card · [`global-forecasting-system`](../../pages/projects/global-foreca
 
 | Date | Documentary event | Source |
 |---|---|---|
+| 2024-06-21 | Forecasting paper received | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-06-30 | Forecasting paper accepted | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-07-04 | Forecasting paper published | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-10-06 | Interview containing an early formulation of GFS published | [`brain/facts/gfs.yaml:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/brain/facts/gfs.yaml#L37) |
 | 2024-12-11 | Whitepaper submission reported | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 | 2025-01-13 | Whitepaper acceptance reported | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 
@@ -62,6 +66,7 @@ Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat
 
 | Date | Documentary event | Source |
 |---|---|---|
+| 2020-10-09 | Reported mention of the name DAAT | [`pages/projects/hyperbolic-daat-crystal.md:36`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-daat-crystal.md#L36) |
 | 2025-09-29 | Related article dated | [`brain/facts/hyperbolic-daat-crystal.yaml:16`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L16) |
 | 2026-01-11 | Related hypothesis text dated | [`brain/facts/hyperbolic-daat-crystal.yaml:17`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L17) |
 
@@ -69,13 +74,19 @@ Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat
 
 Project card · [`hyperbolic-fish-caviar`](../../pages/projects/hyperbolic-fish-caviar.md)
 
-No eligible event with a full date in the checked sources.
+| Date | Documentary event | Source |
+|---|---|---|
+| 2026-04-22 | Target date in the stated OSF preregistration plan; status unrecorded | [`docs/families/hyperbolic-field.md:43`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L43) |
+| 2026-12-21 | OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed. | [`pages/projects/hyperbolic-fish-caviar.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-fish-caviar.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
 ## hyperbolic-plants
 
 Project card · [`hyperbolic-plants`](../../pages/projects/hyperbolic-plants.md)
 
-No eligible event with a full date in the checked sources.
+| Date | Documentary event | Source |
+|---|---|---|
+| 2026-04-22 | Target date in the stated OSF preregistration plan; status unrecorded | [`docs/families/hyperbolic-field.md:42`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L42) |
+| 2026-12-21 | OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed. | [`pages/projects/hyperbolic-plants.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-plants.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
 Related project · [`hyperbolic-agricultural`](#hyperbolic-agricultural)
 

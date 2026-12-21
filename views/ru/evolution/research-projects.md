@@ -31,6 +31,10 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
+| 2024-06-21 | Получена статья по прогнозированию | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-06-30 | Принята статья по прогнозированию | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-07-04 | Опубликована статья по прогнозированию | [`pages/projects/global-forecasting-system.md:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/global-forecasting-system.md#L37) |
+| 2024-10-06 | Опубликовано интервью с ранней формулировкой идеи GFS | [`brain/facts/gfs.yaml:37`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/brain/facts/gfs.yaml#L37) |
 | 2024-12-11 | Указана подача программной статьи | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 | 2025-01-13 | Указано принятие программной статьи | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 
@@ -62,6 +66,7 @@
 
 | Дата | Документальное событие | Источник |
 |---|---|---|
+| 2020-10-09 | Указано упоминание названия DAAT | [`pages/projects/hyperbolic-daat-crystal.md:36`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-daat-crystal.md#L36) |
 | 2025-09-29 | Датирована связанная статья | [`brain/facts/hyperbolic-daat-crystal.yaml:16`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L16) |
 | 2026-01-11 | Датирован связанный текст гипотезы | [`brain/facts/hyperbolic-daat-crystal.yaml:17`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/hyperbolic-daat-crystal.yaml#L17) |
 
@@ -69,13 +74,19 @@
 
 Карточка проекта · [`hyperbolic-fish-caviar`](../../../pages/projects/hyperbolic-fish-caviar.md)
 
-В проверенных источниках нет подходящего события с полной датой.
+| Дата | Документальное событие | Источник |
+|---|---|---|
+| 2026-04-22 | Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован | [`docs/families/hyperbolic-field.md:43`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L43) |
+| 2026-12-21 | Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена. | [`pages/projects/hyperbolic-fish-caviar.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-fish-caviar.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
 ## hyperbolic-plants
 
 Карточка проекта · [`hyperbolic-plants`](../../../pages/projects/hyperbolic-plants.md)
 
-В проверенных источниках нет подходящего события с полной датой.
+| Дата | Документальное событие | Источник |
+|---|---|---|
+| 2026-04-22 | Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован | [`docs/families/hyperbolic-field.md:42`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L42) |
+| 2026-12-21 | Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена. | [`pages/projects/hyperbolic-plants.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-plants.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
 Связанный проект · [`hyperbolic-agricultural`](#hyperbolic-agricultural)
 

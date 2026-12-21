@@ -26,6 +26,16 @@ PROJECTS = {
 
 TITLE = ("Research project history", "Хронология исследований")
 MILESTONES = {
+    "forecasting-paper-received": ("Forecasting paper received", "Получена статья по прогнозированию"),
+    "forecasting-paper-accepted": ("Forecasting paper accepted", "Принята статья по прогнозированию"),
+    "forecasting-paper-published": ("Forecasting paper published", "Опубликована статья по прогнозированию"),
+    "forecasting-precursor-interview": ("Interview containing an early formulation of GFS published",
+                                        "Опубликовано интервью с ранней формулировкой идеи GFS"),
+    "daat-name-mentioned": ("Reported mention of the name DAAT", "Указано упоминание названия DAAT"),
+    "preregistration-plan": ("Target date in the stated OSF preregistration plan; status unrecorded",
+                             "Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован"),
+    "osf-interpretation-corrected": ("OSF interpretation corrected: JGT3H is a yeast project. Fish and plant registrations remain unconfirmed.",
+                                     "Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена."),
     "media-interview": ("Dated media interview", "Датированное интервью"),
     "whitepaper-submitted": ("Whitepaper submission reported", "Указана подача программной статьи"),
     "whitepaper-accepted": ("Whitepaper acceptance reported", "Указано принятие программной статьи"),
@@ -45,6 +55,12 @@ REQUIRED = PROJECT_FIELDS | {
 IDENTITY = re.compile(r"[a-z0-9.-]+")
 SOURCE = re.compile(r"(?:brain/facts/[a-z0-9.-]+\.yaml|pages/projects/[a-z0-9.-]+\.md):[1-9][0-9]*")
 MEMORY = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/"
+RESEARCH_HUB = "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/"
+PLAN_SOURCES = {
+    ("hyperbolic-plants",): "docs/families/hyperbolic-field.md:42",
+    ("hyperbolic-fish-caviar",): "docs/families/hyperbolic-field.md:43",
+}
+OSF_RECORD = "https://api.osf.io/v2/nodes/jgt3h/"
 
 
 def is_project_event(row):
@@ -64,10 +80,16 @@ def validate_project(row):
             or row["id"] != row["claim"] or not IDENTITY.fullmatch(row["claim"])
             or not row["claim"].startswith("project.")):
         raise ValueError("invalid project milestone")
-    if not re.fullmatch(r"[a-f0-9]{40}", row["revision"]) or not SOURCE.fullmatch(row["source"]):
+    if row["milestone"] == "preregistration-plan":
+        origin = RESEARCH_HUB
+        valid_source = PLAN_SOURCES.get(tuple(projects)) == row["source"]
+    else:
+        origin = MEMORY
+        valid_source = SOURCE.fullmatch(row["source"])
+    if not re.fullmatch(r"[a-f0-9]{40}", row["revision"]) or not valid_source:
         raise ValueError("invalid project source locator")
     path, line = row["source"].rsplit(":", 1)
-    if row["link"] != f"{MEMORY}{row['revision']}/{path}#L{line}":
+    if row["link"] != f"{origin}{row['revision']}/{path}#L{line}":
         raise ValueError("project source link disagrees with locator")
     if path.startswith("pages/projects/") and path.split("/")[-1][:-3] not in projects:
         raise ValueError("source card is not associated with the event")
@@ -99,7 +121,10 @@ def render_project_history(rows, visible_claims, tr, root_relative):
                           "|---|---|---|"])
             for row in sorted(group, key=lambda row: (date.fromisoformat(row["date"]), row["id"])):
                 event = tr(*MILESTONES[row["milestone"]])
-                lines.append(f"| {row['date']} | {event} | [`{row['source']}`]({row['link']}) |")
+                source = f"[`{row['source']}`]({row['link']})"
+                if row["milestone"] == "osf-interpretation-corrected":
+                    source += f" · [OSF JGT3H]({OSF_RECORD})"
+                lines.append(f"| {row['date']} | {event} | {source} |")
         else:
             lines.append(tr("No eligible event with a full date in the checked sources.",
                             "В проверенных источниках нет подходящего события с полной датой."))
