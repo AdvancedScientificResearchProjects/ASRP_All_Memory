@@ -417,6 +417,7 @@ def schema():
     fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
     fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
+    hub_lines = source_links.Links(ROOT)
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         eid = d.get("entity", f.stem)
@@ -459,6 +460,13 @@ def schema():
             elif st == "proven" and SRC.match(src) and not re.match(r"(sources|ext)/", src) and src != MASK and ".repo-" not in fid \
                     and not re.match(r"https://(doi\.org|pub\.orcid\.org|orcid\.org|osf\.io)", src):
                 err.append(f"{f.name}:{fid}: proven needs a sources/ or ext/ path:line, got {src[:50]!r}")
+            if public and fid.startswith("research-hub.kc-") and src.startswith(source_links.HUB_CLAIMS):
+                hf = ROOT / source_links.HUB_CLAIMS   # content check only when the public submodule is checked out
+                n_lines = (hub_lines.files.get("%s@%s" % (hub_lines.mods.get("sources/research-hub"), hub_lines.sha.get("sources/research-hub"))) or {}).get("knowledge/claims.yaml")
+                n_lines = n_lines["n"] if isinstance(n_lines, dict) else n_lines
+                why = source_links.kc_source_error(fid, src, hf.read_text(encoding="utf-8") if hf.exists() else None, n_lines)
+                if why:
+                    err.append(f"{f.name}:{fid}: {why}")
             if st == "stated" and x.get("external") == "ok" and "self-description" not in str(x.get("note", "")):
                 err.append(f"{f.name}:{fid}: stated facts must be external caveat/no (or note self-description)")
             if st == "proven" and re.search(r"not located|not found|cannot be proven", str(x.get("note", "")), re.I):
@@ -474,7 +482,6 @@ def schema():
     err.extend(source_links.export_errors(ROOT, citations))
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
-    hub_lines = source_links.Links(ROOT)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             for k in ("from", "to"):

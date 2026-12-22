@@ -232,3 +232,23 @@ def export_errors(root, citations):
         if (urls[fid] != [url] or refs[fid] != [url] or
                 f"- **Source:** {url}" not in section.splitlines()):
             yield f"{fid}: stale public citation, regenerate exports after committing pins"
+
+
+def kc_source_error(fid, source, text=None, n_lines=None):
+    """Why a `research-hub.kc-<slug>` fact's source is wrong, else None. The source must be `claims.yaml:<line>` holding
+    `- id: c-<slug>`; `text` (the public file, when checked out) enables the content check, else only `n_lines` (past EOF)."""
+    m = re.fullmatch(re.escape(HUB_CLAIMS) + r":(\d+)", str(source or ""))
+    if not m:
+        return f"source {source!r} is not {HUB_CLAIMS}:<line>"
+    n = int(m.group(1))
+    ls = text.splitlines() if text is not None else None
+    if ls is not None:
+        n_lines = len(ls)
+    if n_lines is not None and n > n_lines:
+        return f"line {n} is past the end of the public claims.yaml ({n_lines} lines)"
+    want = "c-" + fid.split(".kc-", 1)[1]
+    if ls is not None:
+        mm = _REC.match(ls[n - 1])
+        if not mm or not (mm.group(1) == want or (len(fid) >= 120 and mm.group(1).startswith(want))):
+            return f"line {n} does not hold `- id: {want}`"
+    return None
