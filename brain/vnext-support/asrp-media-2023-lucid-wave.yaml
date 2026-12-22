@@ -115,7 +115,7 @@ rows:
   revision: 0a1f4e6f69c3af23c95ae291be51eb4e9801cc13b4072f2ecfe296c18f985861
   source_id: s-7d05c412caea0574bf6b13fa71b3f6c3e523234e51e11e8060f3135b84a00a79
   support: partial
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
   judged_at: '2026-12-22'
