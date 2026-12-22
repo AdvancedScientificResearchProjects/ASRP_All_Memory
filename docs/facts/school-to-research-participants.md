@@ -15,7 +15,7 @@ Not for outside use (status: open): Do not claim the school collects participant
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/ECOSYSTEM.md#L164
 - **Say (EN):** Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.user-funnel-claim"></a>
 <a id="school-to-research-participants.user-funnel-claim"></a>
@@ -31,7 +31,7 @@ Not for outside use (status: stated): Statement of the funnel design; the code i
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/PATHS_TO_MONEY_RESEARCH.md#L112
 - **Say (EN):** Not for outside use (status: stated): Statement of the funnel design; the code ingests free-text dreams only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Описание воронки; код принимает только текст снов.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.yeast-cohort-at-school"></a>
 <a id="school-to-research-participants.yeast-cohort-at-school"></a>
@@ -47,4 +47,4 @@ Article 003 and the platform synthesis describe the yeast lab study as hosted at
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The only documented school-to-study flow is one small April 2026 yeast cohort.
 - **Говорить (RU):** Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

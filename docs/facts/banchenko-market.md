@@ -19,7 +19,7 @@ Banchenko-Market: a concept of a market for lucid dreaming and other transcenden
 - **Say (EN):** Banchenko-Market is ASRP's concept of a market for lucid dreams and other transcendental states of consciousness (concept, not an operating market).
 - **Говорить (RU):** Banchenko-Market — концепция ASRP рынка осознанных сновидений и других трансцендентных состояний сознания (концепция, не работающий рынок).
 - **Replaces:** `banchenko-market.definition@2026-12-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-market.first-appearance"></a>
 <a id="banchenko-market.first-appearance"></a>
@@ -32,4 +32,4 @@ The earliest dated text in the archive on the funding-of-lucid-dream-research th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L5
 - **Say (EN):** The market idea has a printed trail from January 2022.
 - **Говорить (RU):** У идеи рынка есть печатный след с января 2022 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

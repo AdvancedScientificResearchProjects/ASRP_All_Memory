@@ -15,7 +15,7 @@ Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/metadata.yaml#L11
 - **Say (EN):** ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024.
 - **Говорить (RU):** Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-era-2023-dream-publications.media-wave-2023"></a>
 <a id="era-2023-dream-publications.media-wave-2023"></a>
@@ -28,4 +28,4 @@ Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
 - **Say (EN):** In 2023 ASRP media published a wave of lucid-dreaming articles.
 - **Говорить (RU):** В 2023 году медиа ASRP опубликовало волну статей об осознанных сновидениях.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —

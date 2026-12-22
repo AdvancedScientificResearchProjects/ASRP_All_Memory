@@ -18,7 +18,7 @@ The paper introduces two one-sided tests (TOST) for equivalence, which let a stu
 - **Source:** https://doi.org/10.1177/1948550617697177
 - **Say (EN):** Equivalence tests (Lakens, 2017) let a null result be stated as a finding.
 - **Говорить (RU):** Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-lakens-2017-equivalence-tests.record"></a>
 <a id="ref-lakens-2017-equivalence-tests.record"></a>
@@ -31,4 +31,4 @@ Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2
 - **Source:** https://doi.org/10.1177/1948550617697177
 - **Say (EN):** External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.
 - **Говорить (RU):** Внешняя работа: Lakens, 2017.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

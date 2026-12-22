@@ -15,7 +15,7 @@ The abstract reports a two-group, three-week randomised trial at one centre with
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
 - **Say (EN):** In a trial of 80 patients, pills openly labelled as placebo still improved symptoms compared with no treatment (Kaptchuk et al., 2010).
 - **Говорить (RU):** В исследовании с 80 пациентами таблетки, открыто названные плацебо, всё равно улучшали симптомы по сравнению с отсутствием лечения (Kaptchuk и др., 2010).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-kaptchuk-2010-open-label-placebo.reading"></a>
 <a id="ref-kaptchuk-2010-open-label-placebo.reading"></a>
@@ -31,7 +31,7 @@ The trial was run at one centre with 80 patients with irritable bowel syndrome o
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
 - **Say (EN):** Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises.
 - **Говорить (RU):** Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание для обещаний здоровья.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-kaptchuk-2010-open-label-placebo.record"></a>
 <a id="ref-kaptchuk-2010-open-label-placebo.record"></a>
@@ -44,4 +44,4 @@ Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registe
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
 - **Say (EN):** External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.
 - **Говорить (RU):** Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

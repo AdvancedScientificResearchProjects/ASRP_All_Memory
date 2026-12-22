@@ -18,7 +18,7 @@ Listed in the course reading list per the dreams dossier (dreams-A-science.md:10
 - **Source:** https://pubmed.ncbi.nlm.nih.gov/33607035/
 - **Say (EN):** It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact.
 - **Говорить (RU):** Показана связь спящего с экспериментатором, а не двух спящих между собой.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-konkoly-2021-dream-dialogue.finding"></a>
 <a id="ref-konkoly-2021-dream-dialogue.finding"></a>
@@ -31,7 +31,7 @@ The abstract reports two-way communication during polysomnographically verified 
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
 - **Say (EN):** Four laboratories showed that a person in a verified lucid dream can hear a question and answer it with agreed eye signals (Konkoly et al., 2021, 36 participants).
 - **Говорить (RU):** Четыре лаборатории показали, что человек в подтверждённом осознанном сне может услышать вопрос и ответить условными сигналами глаз (Konkoly и др., 2021, 36 участников).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-konkoly-2021-dream-dialogue.record"></a>
 <a id="ref-konkoly-2021-dream-dialogue.record"></a>
@@ -44,4 +44,4 @@ Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
 - **Say (EN):** External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
 - **Говорить (RU):** Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

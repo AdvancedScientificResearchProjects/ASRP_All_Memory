@@ -18,4 +18,4 @@ Not for outside use (status: stated): ECP is a perception protocol whose result 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: ECP — протокол восприятия, результат без случайного baseline.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

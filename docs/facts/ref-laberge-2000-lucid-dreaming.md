@@ -16,7 +16,7 @@ LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 20
 - **Say (EN):** External reference: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, DOI 10.1017/S0140525X00574020.
 - **Говорить (RU):** Внешняя работа: LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, с. 962–964, DOI 10.1017/S0140525X00574020.
 - **Replaces:** `ref-laberge-2000-lucid-dreaming.doi@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 
 <a id="f-ref-laberge-2000-lucid-dreaming.what-it-is"></a>
 <a id="ref-laberge-2000-lucid-dreaming.what-it-is"></a>
@@ -33,4 +33,4 @@ The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in B
 - **Say (EN):** The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
 - **Говорить (RU):** Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.
 - **Replaces:** `ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21

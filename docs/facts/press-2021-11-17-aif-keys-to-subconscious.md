@@ -19,7 +19,7 @@ Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory r
 - **Say (EN):** Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence for it is in memory; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки 2021 года (омоложение, восстановление памяти, все сны вещие) - собственные высказывания Банченко; подтверждений в памяти нет; не повторять.
 - **Replaces:** `press-2021-11-17-aif-keys-to-subconscious.banchenko-claims@2026-11-21`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-11-17-aif-keys-to-subconscious.dali-pushkin"></a>
 <a id="press-2021-11-17-aif-keys-to-subconscious.dali-pushkin"></a>
@@ -35,7 +35,7 @@ The RAS laboratory head's comment retells Salvador Dalí's spoon-and-basin nap m
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L51-L53
 - **Say (EN):** The article retells the Dalí spoon-and-basin nap anecdote as an example of dreams feeding art.
 - **Говорить (RU):** Статья пересказывает историю о Дали, ложке и медном тазе как пример того, что сны питают искусство.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-11-17-aif-keys-to-subconscious.polyakov-caution"></a>
 <a id="press-2021-11-17-aif-keys-to-subconscious.polyakov-caution"></a>
@@ -51,7 +51,7 @@ The psychotherapist's comment: lucid-dream techniques are used in the USA agains
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L57-L59
 - **Say (EN):** An independent psychotherapist and sleep specialist quoted beside ASRP in 2021 warned that deliberate lucid dreaming is not fully studied and may be unsuitable for people with unstable mental health.
 - **Говорить (RU):** Независимый сомнолог, процитированный рядом с ASRP в 2021 году, предупреждал: намеренные осознанные сны изучены не до конца и могут не подходить людям с неустойчивой психикой.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-11-17-aif-keys-to-subconscious.what"></a>
 <a id="press-2021-11-17-aif-keys-to-subconscious.what"></a>
@@ -64,4 +64,4 @@ AiF Samara article of 2021-11-17 by Marina Kutsina: an interview with Denis Banc
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/meta.yaml#L11
 - **Say (EN):** In November 2021 AiF Samara published an article on lucid dreams with Denis Banchenko and two independent sleep specialists.
 - **Говорить (RU):** В ноябре 2021 года «АиФ-Самара» опубликовала статью об осознанных снах с Денисом Банченко и двумя независимыми специалистами по сну.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

@@ -15,7 +15,7 @@ Not for outside use (status: open): The AARO quotation in the UAP study is unche
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/uap-scientific-publications/analysis/government-reports-uap.md#L61
 - **Say (EN):** Not for outside use (status: open): The AARO quotation in the UAP study is unchecked; quote it only with a page after reading the report.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Цитата AARO в исследовании UAP не проверена; приводить её только со страницей после чтения отчёта.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.graph-layer"></a>
 <a id="uap-literature-base.graph-layer"></a>
@@ -28,7 +28,7 @@ Not for outside use (status: documented): The UAP study graph has a new, unpubli
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/graph/REFERENCES-LAYER.md#L31
 - **Say (EN):** Not for outside use (status: documented): The UAP study graph has a new, unpublished layer linking claims to outside sources and experiments.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У графа исследования UAP есть новый неопубликованный слой, связывающий утверждения с внешними источниками и экспериментами.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.gsi-cause-overstated"></a>
 <a id="uap-literature-base.gsi-cause-overstated"></a>
@@ -41,7 +41,7 @@ Not for outside use (status: open): Do not say IUPAC accepted element 115 becaus
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
 - **Say (EN):** Not for outside use (status: open): Do not say IUPAC accepted element 115 because of the GSI replication; say it was recognised on 30 December 2015.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не писать, что ИЮПАК признал 115-й элемент из-за повторения в GSI; писать, что он признан 30 декабря 2015 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.half-life-range-sentence"></a>
 <a id="uap-literature-base.half-life-range-sentence"></a>
@@ -54,7 +54,7 @@ Original claim refuted. Correction — No isotope of element 115 lives longer th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L65
 - **Say (EN):** Original claim refuted. Correction — No isotope of element 115 lives longer than about one second; some neighbouring superheavy nuclei live a few seconds.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.iupac-credit-sentence"></a>
 <a id="uap-literature-base.iupac-credit-sentence"></a>
@@ -67,7 +67,7 @@ Original claim refuted. Correction — IUPAC recognised element 115 on 30 Decemb
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L44
 - **Say (EN):** Original claim refuted. Correction — IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.moscovium-half-lives"></a>
 <a id="uap-literature-base.moscovium-half-lives"></a>
@@ -80,7 +80,7 @@ Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measur
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L54
 - **Say (EN):** Every known isotope of element 115 decays in under about one second; no stable isotope has been observed.
 - **Говорить (RU):** Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.nasa-2023-no-et-source"></a>
 <a id="uap-literature-base.nasa-2023-no-et-source"></a>
@@ -93,7 +93,7 @@ NASA's UAP Independent Study Team report (14 Sep 2023) states: "At this point th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16
 - **Say (EN):** NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).
 - **Говорить (RU):** NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.non-trivial-prediction-sentence"></a>
 <a id="uap-literature-base.non-trivial-prediction-sentence"></a>
@@ -106,7 +106,7 @@ Original claim refuted. Correction — The 1989 claim repeated an expectation pu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55
 - **Say (EN):** Original claim refuted. Correction — The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.odni-report-counts"></a>
 <a id="uap-literature-base.odni-report-counts"></a>
@@ -119,7 +119,7 @@ ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US governme
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/odni2021.md#L15
 - **Say (EN):** US intelligence counted 144 UAP reports in 2021 and 510 by August 2022; most it could characterise were mundane.
 - **Говорить (RU):** Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных оказались обыденными.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.track9-card-errors"></a>
 <a id="uap-literature-base.track9-card-errors"></a>
@@ -132,7 +132,7 @@ Not for outside use (status: documented): Several catalogue cards of the UAP stu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/szydagis2025.md#L27
 - **Say (EN):** Not for outside use (status: documented): Several catalogue cards of the UAP study have wrong authors or DOIs and must be corrected before citation.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В нескольких карточках каталога исследования UAP неверны авторы или DOI; их надо исправить до цитирования.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.ubatuba-precedent"></a>
 <a id="uap-literature-base.ubatuba-precedent"></a>
@@ -145,7 +145,7 @@ The one published precedent of a laboratory test of an alleged UAP fragment that
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L15
 - **Say (EN):** The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs are needed.
 - **Говорить (RU):** Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-literature-base.verdict-totals"></a>
 <a id="uap-literature-base.verdict-totals"></a>
@@ -158,4 +158,4 @@ Not for outside use (status: documented): Of the outside sources the UAP study c
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L38
 - **Say (EN):** Not for outside use (status: documented): Of the outside sources the UAP study cites, 15 are cited correctly, 2 are overstated and 8 are misreported.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Из внешних источников, на которые ссылается исследование UAP, 15 процитированы верно, 2 преувеличены, 8 переданы неверно.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
