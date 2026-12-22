@@ -66,3 +66,20 @@ class Closed:
 _DEFAULT = Closed()
 path_is_public = _DEFAULT.path_is_public
 closed_refs = _DEFAULT.refs
+
+
+MAP_HEAD = ("# Exact closed references behind `closed ASRP materials` in the public tree (ADR-0009 D9).\n"
+            "# Written by tools/mask_closed_sources.py; keys: fact id, or <strong|weak>:<from>|<type>|<to>.\n")
+
+
+def read_map(path=None) -> dict:
+    cmap = _ld(Path(path or MAP)) or {}
+    cmap.setdefault("facts", {})
+    cmap.setdefault("links", {})
+    return cmap
+
+
+def write_map(cmap: dict, path=None) -> None:
+    path = Path(path or MAP)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(MAP_HEAD + yaml.safe_dump(cmap, allow_unicode=True, sort_keys=False, width=120))
