@@ -34362,7 +34362,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi"
    },
    "identifier": "pub-gms-gfs-whitepaper.p9khu-not-article-doi",
-   "text": "Original claim refuted. Correction — The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.",
+   "text": "Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
@@ -34518,7 +34518,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead"
    },
    "identifier": "pub-grivtsova-stress.osf-trbq5-dead",
-   "text": "Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.",
+   "text": "Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
    },
@@ -34532,7 +34532,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: caveat"
+    "external use: no"
    ]
   },
   {
@@ -35844,13 +35844,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023"
    },
    "identifier": "public-claims.dream-sync-confirmed-2023",
-   "text": "Original claim refuted. Correction — In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only.",
+   "text": "Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41",
    "dateCreated": "2023-09-05",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/public-claims.dream-sync-confirmed-2023",
    "sameAs": [],
    "isPartOf": {
@@ -36052,7 +36052,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.gfs-hackathon-win"
    },
    "identifier": "public-claims.gfs-hackathon-win",
-   "text": "Original claim refuted. Correction — A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP's CTO describes a presentation and names no prize.",
+   "text": "Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36066,7 +36066,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: caveat"
+    "external use: no"
    ]
   },
   {
@@ -36234,7 +36234,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026"
    },
    "identifier": "public-claims.inspira-x-clinical-validation-2026",
-   "text": "Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after pilot observation outside a clinic and no comparison group.",
+   "text": "Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36260,7 +36260,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026"
    },
    "identifier": "public-claims.inspira-x-rr-25-percent-2026",
-   "text": "Original claim refuted. Correction — ASRP's Inspira-X article states that respiratory rate fell 'by more than 25%'; by the article's own Table 1 this is not so: the table gives -24.70 %.",
+   "text": "Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36442,7 +36442,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.media-13-languages-100-articles"
    },
    "identifier": "public-claims.media-13-languages-100-articles",
-   "text": "Original claim refuted. Correction — The figures '13 languages, 100+ articles, 23+ authors' for ASRP.media do not match the site: on 2026-11-21 it showed 31 articles and 12 writers, English only.",
+   "text": "Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36456,7 +36456,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: caveat"
+    "external use: no"
    ]
   },
   {
@@ -36468,7 +36468,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.media-medical-title"
    },
    "identifier": "public-claims.media-medical-title",
-   "text": "Original claim refuted. Correction — ASRP.media's landing title read 'Scientific Articles on the Latest Medical Brain Research'; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.",
+   "text": "Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36482,7 +36482,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: caveat"
+    "external use: no"
    ]
   },
   {

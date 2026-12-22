@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.
 
-## Опровергнутые утверждения - дана поправка (17)
+## Опровергнутые утверждения - дана поправка (13)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -49,13 +49,7 @@
 
 <details><summary><b>Архитектурная статья GMS / GFS</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — DOI 10.17605/OSF.IO/P9KHU приписывали журнальной статье; по данным OSF и DataCite это регистрация OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
-
-</details>
-
-<details><summary><b>Гривцова — диагностика и управление стрессом</b> (1)</summary>
-
-- Исходное утверждение опровергнуто. Поправка — Для статьи о диагностике стресса указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP 404 на doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD. (с оговоркой) <sub>[pub-grivtsova-stress.osf-trbq5-dead](../../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead)</sub>
+- Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
 
 </details>
 
@@ -67,14 +61,11 @@
 
 </details>
 
-<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (6)</summary>
+<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (3)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — В гостевой статье 2023 года автор ASRP писал, что синхронизация снов подтверждена, включая случаи осознанных снов; собственная статья ASRP сообщает, что осознанных снов больше не стало, а механизм — только гипотеза. (с оговоркой) <sub>[public-claims.dream-sync-confirmed-2023](../../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
-- Исходное утверждение опровергнуто. Поправка — Утверждение, что GFS победил на хакатоне Theta EuroCon 2025, не подтверждается: отчёт технического директора ASRP на Habr говорит о выступлении и не называет награды. (с оговоркой) <sub>[public-claims.gfs-hackathon-win](../../../docs/facts/public-claims.md#public-claims.gfs-hackathon-win)</sub>
-- Исходное утверждение опровергнуто. Поправка — ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; сама статья описывает пилотное наблюдение до и после вне клиники, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
-- Исходное утверждение опровергнуто. Поправка — В статье ASRP об Inspira-X сказано, что частота дыхания снизилась «более чем на 25 %»; по таблице 1 самой статьи это не так: в таблице -24,70 %. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
-- Исходное утверждение опровергнуто. Поправка — Цифры «13 языков, 100+ статей, 23+ автора» для ASRP.media не совпадают с сайтом: 2026-11-21 он показывал 31 статью и 12 авторов, только английский. (с оговоркой) <sub>[public-claims.media-13-languages-100-articles](../../../docs/facts/public-claims.md#public-claims.media-13-languages-100-articles)</sub>
-- Исходное утверждение опровергнуто. Поправка — Заголовок лендинга ASRP.media гласил «Scientific Articles on the Latest Medical Brain Research»; по содержанию самого сайта это не так: издание публикует интервью и популярные тексты о снах, НЛО, физике и искусстве, не медицинские исследования. (с оговоркой) <sub>[public-claims.media-medical-title](../../../docs/facts/public-claims.md#public-claims.media-medical-title)</sub>
+- Исходное утверждение опровергнуто. Поправка — Гостевая статья автора ASRP 2023 года подаёт осознанные сны как часть подтверждённого результата; собственная статья ASRP сообщает, что осознанных снов больше не стало, и называет механизм гипотезой. Более широких выводов о синхронизации снов эта статья не устанавливает. (с оговоркой) <sub>[public-claims.dream-sync-confirmed-2023](../../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 

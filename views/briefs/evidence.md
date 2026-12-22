@@ -39,7 +39,7 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 6 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 3 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -420,16 +420,13 @@ No fact documents independent replication.
 </details>
 
 
-### Refuted claims - correction shown (6)
+### Refuted claims - correction shown (3)
 
-<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (6)</summary>
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (3)</summary>
 
-- Original claim refuted. Correction — In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only. (caveat) <sub>[public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
-- Original claim refuted. Correction — A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP's CTO describes a presentation and names no prize. (caveat) <sub>[public-claims.gfs-hackathon-win](../../docs/facts/public-claims.md#public-claims.gfs-hackathon-win)</sub>
-- Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after pilot observation outside a clinic and no comparison group. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
-- Original claim refuted. Correction — ASRP's Inspira-X article states that respiratory rate fell 'by more than 25%'; by the article's own Table 1 this is not so: the table gives -24.70 %. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
-- Original claim refuted. Correction — The figures '13 languages, 100+ articles, 23+ authors' for ASRP.media do not match the site: on 2026-11-21 it showed 31 articles and 12 writers, English only. (caveat) <sub>[public-claims.media-13-languages-100-articles](../../docs/facts/public-claims.md#public-claims.media-13-languages-100-articles)</sub>
-- Original claim refuted. Correction — ASRP.media's landing title read 'Scientific Articles on the Latest Medical Brain Research'; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research. (caveat) <sub>[public-claims.media-medical-title](../../docs/facts/public-claims.md#public-claims.media-medical-title)</sub>
+- Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation. (caveat) <sub>[public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
+- Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 
@@ -734,7 +731,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 127 facts, not rated.
+Neurons without a direction: 126 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 

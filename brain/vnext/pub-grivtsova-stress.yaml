@@ -103,7 +103,7 @@ statements:
       follows the five-author byline on PDF page 1. The suggested citation lists only the first author. The Research Hub summary
       at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.osf-trbq5-dead
-  revision: 912cb654893e41fe84f3e598b470470a5627ee9967c8e38fdf296b68bbb35c5d
+  revision: 75148b0106a72f3ee752d88654dd6147ec967443e83ec73d399f49202c011798
   order:
   - id
   - claim
@@ -121,11 +121,9 @@ statements:
     claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite
       on 2026-12-21).'
     status: refuted
-    external: caveat
-    say_en: The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404 on
-      doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-    say_ru: Для статьи о диагностике стресса указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP 404
-      на doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+    external: 'no'
+    say_en: The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+    say_ru: При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
@@ -443,4 +441,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 941a2c6fcd6a9f6c1abb2590e81dd733cc7408a2838793f249fc976016425e43
+checksum: a720d1910e07db06e4fab849f0ceb9bd1d17d429aa4bc77ce123e1998161539f

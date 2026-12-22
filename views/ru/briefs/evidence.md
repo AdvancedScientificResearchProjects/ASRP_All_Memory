@@ -39,7 +39,7 @@
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 6 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 3 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -420,16 +420,13 @@
 </details>
 
 
-### Опровергнутые утверждения - дана поправка (6)
+### Опровергнутые утверждения - дана поправка (3)
 
-<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (6)</summary>
+<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (3)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — В гостевой статье 2023 года автор ASRP писал, что синхронизация снов подтверждена, включая случаи осознанных снов; собственная статья ASRP сообщает, что осознанных снов больше не стало, а механизм — только гипотеза. (с оговоркой) <sub>[public-claims.dream-sync-confirmed-2023](../../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
-- Исходное утверждение опровергнуто. Поправка — Утверждение, что GFS победил на хакатоне Theta EuroCon 2025, не подтверждается: отчёт технического директора ASRP на Habr говорит о выступлении и не называет награды. (с оговоркой) <sub>[public-claims.gfs-hackathon-win](../../../docs/facts/public-claims.md#public-claims.gfs-hackathon-win)</sub>
-- Исходное утверждение опровергнуто. Поправка — ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; сама статья описывает пилотное наблюдение до и после вне клиники, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
-- Исходное утверждение опровергнуто. Поправка — В статье ASRP об Inspira-X сказано, что частота дыхания снизилась «более чем на 25 %»; по таблице 1 самой статьи это не так: в таблице -24,70 %. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
-- Исходное утверждение опровергнуто. Поправка — Цифры «13 языков, 100+ статей, 23+ автора» для ASRP.media не совпадают с сайтом: 2026-11-21 он показывал 31 статью и 12 авторов, только английский. (с оговоркой) <sub>[public-claims.media-13-languages-100-articles](../../../docs/facts/public-claims.md#public-claims.media-13-languages-100-articles)</sub>
-- Исходное утверждение опровергнуто. Поправка — Заголовок лендинга ASRP.media гласил «Scientific Articles on the Latest Medical Brain Research»; по содержанию самого сайта это не так: издание публикует интервью и популярные тексты о снах, НЛО, физике и искусстве, не медицинские исследования. (с оговоркой) <sub>[public-claims.media-medical-title](../../../docs/facts/public-claims.md#public-claims.media-medical-title)</sub>
+- Исходное утверждение опровергнуто. Поправка — Гостевая статья автора ASRP 2023 года подаёт осознанные сны как часть подтверждённого результата; собственная статья ASRP сообщает, что осознанных снов больше не стало, и называет механизм гипотезой. Более широких выводов о синхронизации снов эта статья не устанавливает. (с оговоркой) <sub>[public-claims.dream-sync-confirmed-2023](../../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 
@@ -734,7 +731,7 @@
 </details>
 
 
-Нейроны без направления: фактов 127, не оцениваются.
+Нейроны без направления: фактов 126, не оцениваются.
 
 <a id="arithmetic-checks"></a>
 
