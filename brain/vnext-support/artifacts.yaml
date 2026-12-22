@@ -272,8 +272,8 @@ rows:
   judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: Google Glass; tying subtle component to a physical object; line 213 gives AR analogy, tangible influence,
-    technology built on mechanisms; Ingress at 203'
+  note: 'missing: tying subtle component to a physical object; Google Glass link at 197, Ingress at 203; line 213 gives AR
+    analogy, tangible influence, technology built on mechanisms'
 - statement: artifacts.link-object-to-person-ar-analogy
   slot: also
   position: 0

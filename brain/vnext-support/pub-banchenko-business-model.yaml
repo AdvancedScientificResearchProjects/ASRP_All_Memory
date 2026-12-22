@@ -48,4 +48,5 @@ rows:
   judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: registration wording; the Crossref record gives type, date and title (cross-check reading of the live response)'
+  note: 'missing: statement that a preprint server does not review submissions; the Crossref record gives type, publisher,
+    date and title (cross-check reading of the live response)'
