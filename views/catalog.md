@@ -70,7 +70,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `era-2017-founding` | Era 2017-2019: founding and first copyrights | 0 | unknown |
+| `era-2017-founding` | Era 2017-2019: founding and first copyrights | 1 | unknown |
 | `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 9 | closed |
 | `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | unknown |
 | `era-2024-kz` | Era 2024: Kazakhstan entity, media licence | 0 | unknown |
@@ -110,7 +110,7 @@
 | id | name | facts | status |
 |---|---|---|---|
 | `arecibo-response-claim` | Arecibo reply claim (Chilbolton 2001, as presented in the series) | 5 | unknown |
-| `banchenko-algorithm` | Banchenko Algorithm | 1 | unknown |
+| `banchenko-algorithm` | [Banchenko Algorithm](../pages/projects/banchenko-dream-research.md) | 1 | unknown |
 | `blokhin-dreaming-cell` | Blokhin's Dreaming Cell Concept | 1 | unknown |
 | `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 0 | unknown |
 | `grivtsova-method` | Grivtsova stress diagnosis and correction method | 1 | unknown |
