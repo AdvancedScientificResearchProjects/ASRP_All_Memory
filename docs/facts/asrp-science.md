@@ -200,7 +200,7 @@ The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial b
 The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation) and -003 (chrono-regulatory hyperbolic field).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L490
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** The journal has three articles with DOIs under ASRP's own prefix.
 - **Говорить (RU):** В журнале три статьи с DOI под собственным префиксом ASRP.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

@@ -266,11 +266,11 @@ facts:
   - https://asrp.science/
   as_of: '2026-04-11'
   checked: '2026-11-21'
-  external: 'no'
-  say_en: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison
-    group or report readings from the device itself.
-  say_ru: Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены
-    показания самого устройства.
+  external: caveat
+  say_en: "The article's title does not by itself establish clinical or regulatory validation; the article describes a
+    before-and-after pilot, and no comparison group is described."
+  say_ru: "Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот
+    до и после, группа сравнения не описана."
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (full text)
@@ -309,9 +309,11 @@ facts:
   - sources/research-hub/metadata.yaml:490
   as_of: '2026-04-11'
   checked: '2026-11-21'
-  external: 'no'
-  say_en: Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-  say_ru: Опровергнуто таблицей 1 самой статьи (-24,70 %).
+  external: caveat
+  say_en: "Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof
+    of treatment efficacy."
+  say_ru: "В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не
+    доказательство лечебной эффективности."
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (full text)

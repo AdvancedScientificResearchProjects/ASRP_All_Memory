@@ -138,13 +138,13 @@ rows:
   position: 0
   revision: 9b153d81a9136102e0be7bf3e06ccdc3eef08d943a74cdb31893c0d9ee01a4b1
   source_id: s-750a71b6c826599ad8ae2c249e09c91a1d5f86eacd6114648f534e6dfb17ecb1
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines_astra-review
   judged_at: '2026-12-22'
   thesis: null
-  note: L17
+  note: L5, L17
 - statement: arecibo-response-claim.silicon-life-link
   slot: also
   position: 0

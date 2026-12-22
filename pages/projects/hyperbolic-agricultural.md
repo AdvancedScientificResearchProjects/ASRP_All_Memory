@@ -81,6 +81,8 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 - Pre-registration.
 - Which crystal the crystal arm refers to.
 
+> **Public use.** Use only aggregate findings. Do not reproduce individual profiles, scans or recognisable personal accounts. A pseudonym does not establish anonymity, and a historical reference does not establish current access or permission to republish.
+
 ## Built on
 - [[hyperbolic-field]], [[hyperbolic-field-theory]], [[study-toolchain]]
 

@@ -221,6 +221,12 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 </details>
 
+<details><summary><b>Era 2017-2019: founding and first copyrights</b> (1)</summary>
+
+- ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year. (caveat) <sub>[era-2017-founding.founded-2017-owner-statement](../../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement)</sub>
+
+</details>
+
 <details><summary><b>Era 2023: dream research and first publications</b> (2)</summary>
 
 - ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024. <sub>[era-2023-dream-publications.media-chronology](../../docs/facts/era-2023-dream-publications.md#era-2023-dream-publications.media-chronology)</sub>

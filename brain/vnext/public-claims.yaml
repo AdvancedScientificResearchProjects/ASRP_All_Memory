@@ -764,7 +764,7 @@ statements:
     refs:
     - asrp-media-you-have-match-interview-2024.risky-health
 - id: public-claims.inspira-x-clinical-validation-2026
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   order:
   - id
   - claim
@@ -786,11 +786,11 @@ statements:
     claim: 'Public claim (ASRP.science article title and abstract, record 2026-04-11, live 2026-11-21): "Clinical Validation
       of the Inspira-X System"; the abstract reports "high effectiveness of the device''s corrective impact".'
     status: refuted
-    external: 'no'
-    say_en: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison
-      group or report readings from the device itself.
-    say_ru: Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены
-      показания самого устройства.
+    external: caveat
+    say_en: The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after
+      pilot, and no comparison group is described.
+    say_ru: Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до
+      и после, группа сравнения не описана.
   qualifiers:
     as_of: '2026-04-11'
     checked: '2026-11-21'
@@ -891,7 +891,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.inspira-x-rr-25-percent-2026
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   order:
   - id
   - claim
@@ -913,9 +913,11 @@ statements:
   assertion:
     claim: 'Public claim (ASRP.science Inspira-X article, results text): respiratory rate fell "by more than 25%".'
     status: refuted
-    external: 'no'
-    say_en: Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-    say_ru: Опровергнуто таблицей 1 самой статьи (-24,70 %).
+    external: caveat
+    say_en: Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of
+      treatment efficacy.
+    say_ru: В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство
+      лечебной эффективности.
   qualifiers:
     as_of: '2026-04-11'
     checked: '2026-11-21'
@@ -2962,4 +2964,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 1fee115f2951272fb201adeeb50f89471b8ada98c57c30ebca4b69139abc6867
+checksum: 4f1601fca23879638e2b4d37daacb596a5236ceacf61273e2cf977c121205afa

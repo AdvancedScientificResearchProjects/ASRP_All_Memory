@@ -44,7 +44,7 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -57,7 +57,7 @@ Not for outside use (status: documented): The BCI review is a technology overvie
 The document is a 184-page Russian-language slide report titled 'Technological review of BCI systems and neural interfaces', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode patent application).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
 - **Говорить (RU):** Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

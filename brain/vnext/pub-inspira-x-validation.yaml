@@ -120,7 +120,7 @@ statements:
       publisher: www.researchgate.net
       archive: unknown
 - id: pub-inspira-x-validation.c18-validated
-  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
   order:
   - id
   - claim
@@ -135,13 +135,16 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - refs
   - note
   assertion:
     claim: 'Claim: ''Inspira-X is clinically validated''; the article validates the respiratory biosensor of the DAAT stack.'
     status: refuted
-    external: 'no'
-    say_en: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
-    say_ru: Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
+    external: caveat
+    say_en: The cited article describes a before-and-after pilot; no comparison group is described. It does not establish
+      regulatory validation of the device.
+    say_ru: В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную
+      валидацию устройства.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-21'
@@ -175,6 +178,8 @@ statements:
   extensions:
     ledger: C18
     verified_by: provenance-auditor
+    refs:
+    - pub-inspira-x-validation.c18-design
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design
       wording; say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry
@@ -618,4 +623,4 @@ statements:
       publisher: ASRP.science
       archive: unknown
     verified_by: provenance-auditor
-checksum: fd36f8c75242df00897163591ff6807321c4c1a87cdeb04928b8cb993a53b248
+checksum: 7dbdc08f9939d86fcd2f8a47fe95143834a00cc0419180c96c92043b2c3057c1

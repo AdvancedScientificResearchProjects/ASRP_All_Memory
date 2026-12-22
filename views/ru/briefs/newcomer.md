@@ -556,6 +556,12 @@
 
 </details>
 
+<details><summary><b>Эра 2017-2019: основание и первые копирайты</b> (1)</summary>
+
+- ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён. (с оговоркой) <sub>[era-2017-founding.founded-2017-owner-statement](../../../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement)</sub>
+
+</details>
+
 <details><summary><b>Эра 2023: исследования снов и первые публикации</b> (2)</summary>
 
 - Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года. <sub>[era-2023-dream-publications.media-chronology](../../../docs/facts/era-2023-dream-publications.md#era-2023-dream-publications.media-chronology)</sub>
