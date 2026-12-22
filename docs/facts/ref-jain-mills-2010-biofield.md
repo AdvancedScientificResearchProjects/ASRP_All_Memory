@@ -13,7 +13,7 @@ Not for outside use (status: documented): See the correction in the linked recor
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-jain-mills-2010-biofield.reading"></a>
 <a id="ref-jain-mills-2010-biofield.reading"></a>
@@ -29,7 +29,7 @@ The review covers practitioner-delivered biofield therapies (Reiki, therapeutic 
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
 - **Say (EN):** The Jain and Mills review is about practitioner therapies, not crystals or devices.
 - **Говорить (RU):** Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-jain-mills-2010-biofield.record"></a>
 <a id="ref-jain-mills-2010-biofield.record"></a>
@@ -42,4 +42,4 @@ Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicin
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
 - **Say (EN):** External reference: Jain & Mills 2010, Int. J. Behav. Med. 17:1.
 - **Говорить (RU):** Внешняя работа: Jain & Mills, 2010.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

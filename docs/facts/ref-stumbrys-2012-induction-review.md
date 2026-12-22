@@ -15,7 +15,7 @@ Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:106 
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** Say "a 2012 review" and keep "although some looked promising".
 - **Говорить (RU):** Писать «обзор 2012 года» и сохранять «хотя некоторые выглядят перспективно».
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-stumbrys-2012-induction-review.finding"></a>
 <a id="ref-stumbrys-2012-induction-review.finding"></a>
@@ -28,7 +28,7 @@ The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012).
 - **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-stumbrys-2012-induction-review.record"></a>
 <a id="ref-stumbrys-2012-induction-review.record"></a>
@@ -41,4 +41,4 @@ Crossref and PubMed (PMID 22841958): Consciousness and Cognition 21(3):1456-1475
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
 - **Говорить (RU):** Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

@@ -18,7 +18,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L31-L33
 - **Say (EN):** The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea.
 - **Говорить (RU):** Интервью 2021 года упоминает опыты с лазерным «лайткрафтом» как идею запуска без топлива.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.risky-claims"></a>
 <a id="press-2021-08-10-aif-neurorevolution.risky-claims"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefac
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L43-L85
 - **Say (EN):** Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
 <a id="press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
@@ -50,7 +50,7 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L51
 - **Say (EN):** The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher in 2023: such signals are too weak to leave the body.
 - **Говорить (RU):** На советские ссылки о «биологической связи» сторонний исследователь ответил в 2023 году: такие сигналы слишком слабы, чтобы выйти за пределы тела.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
 <a id="press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
@@ -63,7 +63,7 @@ The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, t
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md#L21
 - **Say (EN):** The phrase "progressive aerospace transport" appears in press as early as August 2021.
 - **Говорить (RU):** Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.what"></a>
 <a id="press-2021-08-10-aif-neurorevolution.what"></a>
@@ -76,4 +76,4 @@ AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 202
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml#L11
 - **Say (EN):** The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
 - **Говорить (RU):** Самый ранний материал пресс-архива — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

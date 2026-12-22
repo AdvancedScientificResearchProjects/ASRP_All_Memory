@@ -19,4 +19,4 @@ Not for outside use (status: stated): The study graph asserts an 'admin handoff'
 - **Say (EN):** Not for outside use (status: stated): The study graph asserts an 'admin handoff' to Stanford/Nolan (February 2026), but no correspondence or handover of materials is documented (as of 2026-11-19).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Граф исследования утверждает «передачу администрации» Stanford/Nolan (февраль 2026), но переписка и передача материалов не задокументированы (на 19.11.2026).
 - **Replaces:** `stanford-nolan.c22-admin-handoff@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —

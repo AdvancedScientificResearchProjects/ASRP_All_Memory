@@ -18,7 +18,7 @@ The review shows that low statistical power in small neuroscience studies inflat
 - **Source:** https://doi.org/10.1038/nrn3475
 - **Say (EN):** Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a larger blinded test.
 - **Говорить (RU):** Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-button-2013-power-failure.record"></a>
 <a id="ref-button-2013-power-failure.record"></a>
@@ -31,4 +31,4 @@ Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing
 - **Source:** https://doi.org/10.1038/nrn3475
 - **Say (EN):** External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365.
 - **Говорить (RU):** Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

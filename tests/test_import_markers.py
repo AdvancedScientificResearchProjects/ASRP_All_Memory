@@ -125,7 +125,7 @@ class RealFiles(unittest.TestCase):
         cp.write_text(t, encoding="utf-8")
         IC.put_block(cp, IC.LINK_MARK, block)
         self.assertEqual(cp.read_text(encoding="utf-8"), t)
-        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 259)
+        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 252)
 
     def test_no_partial_write_when_one_file_lacks_marker(self):
         bad = self.d / "bad.yaml"
@@ -144,3 +144,22 @@ class RealFiles(unittest.TestCase):
         self.assertEqual(p.read_text(encoding="utf-8"), IC.LINK_MARK + IC.BLOCK_END + dump(HAND))
         IC.put_block(p, IC.LINK_MARK, LINKS)
         self.assertEqual(yaml.safe_load(p.read_text()), LINKS + HAND)
+
+
+class MissingInput(unittest.TestCase):
+    def test_no_hub_claims_file_leaves_links_untouched(self):
+        d = Path(tempfile.mkdtemp())
+        old = {"research-hub.kc-x": {"id": "research-hub.kc-x"}}
+        facts, links = IC.claims_import(d, {}, public_text="- id: c-x\n", existing_facts=old)
+        self.assertIsNone(links)
+        self.assertEqual(facts, list(old.values()))
+
+    def test_kc_facts_no_public_text_keeps_old(self):
+        old = {"research-hub.kc-x": {"id": "research-hub.kc-x"}}
+        self.assertEqual(IC.kc_facts([], None, old), list(old.values()))
+
+    def test_kc_facts_public_text_without_public_claims_drops_stale(self):
+        old = {"research-hub.kc-x": {"id": "research-hub.kc-x"}}
+        self.assertEqual(IC.kc_facts([], [], old), [])
+        new = [{"id": "research-hub.kc-y"}]
+        self.assertEqual(IC.kc_facts(new, [{"from": "a"}], old), new)

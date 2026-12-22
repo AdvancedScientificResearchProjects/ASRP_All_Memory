@@ -15,4 +15,4 @@ Crossref and PubMed (PMID 20640822): Interdisciplinary Sciences: Computational L
 - **Source:** https://doi.org/10.1007/s12539-009-0036-7
 - **Say (EN):** External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81.
 - **Говорить (RU):** Внешняя работа: Montagnier и др., 2009.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

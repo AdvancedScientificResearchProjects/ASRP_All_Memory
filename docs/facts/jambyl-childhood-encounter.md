@@ -18,7 +18,7 @@ Afterwards he ran into the house shouting, found only broken branches in the pop
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
 - **Say (EN):** He found only broken branches afterwards and says he would now sketch it calmly.
 - **Говорить (RU):** Он нашёл лишь сломанные ветки и говорит, что сегодня спокойно бы зарисовал объект.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.classification-p1"></a>
 <a id="jambyl-childhood-encounter.classification-p1"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): He classifies the object as type P1 in a p
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
 - **Say (EN):** Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он относит объект к типу P1 в опубликованной классификации форм НЛО.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.lazar-caption"></a>
 <a id="jambyl-childhood-encounter.lazar-caption"></a>
@@ -50,7 +50,7 @@ Not for outside use (status: stated): The article equates the childhood object w
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L3
 - **Say (EN):** Not for outside use (status: stated): The article equates the childhood object with the craft Lazar describes.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.life-divider"></a>
 <a id="jambyl-childhood-encounter.life-divider"></a>
@@ -66,7 +66,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L21
 - **Say (EN):** He says that evening split his life into before and after.
 - **Говорить (RU):** Он говорит, что тот вечер разделил его жизнь на до и после.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.object-description"></a>
 <a id="jambyl-childhood-encounter.object-description"></a>
@@ -82,7 +82,7 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
 - **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.rational-explanation-search"></a>
 <a id="jambyl-childhood-encounter.rational-explanation-search"></a>
@@ -98,7 +98,7 @@ The author says that while writing he tried to find the most rational earthly or
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
 - **Say (EN):** He says he looked for an earthly explanation first.
 - **Говорить (RU):** Он говорит, что сначала искал земное объяснение.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.setting"></a>
 <a id="jambyl-childhood-encounter.setting"></a>
@@ -114,4 +114,4 @@ The author says the event happened on one summer evening in the city of Jambul (
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L9
 - **Say (EN):** He describes a childhood encounter in Jambul one summer evening.
 - **Говорить (RU):** Он описывает детскую встречу в Джамбуле одним летним вечером.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —

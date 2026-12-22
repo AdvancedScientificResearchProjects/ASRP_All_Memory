@@ -33,8 +33,8 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 
 | | Заявка |
 |:-:|---|
-| ▲ | GFS — Global Forecasting System · `KZ 2025/1096.1`<br>заявка; стадия здесь не указана; после 2026-12-21 не подтверждено · фактов: 0 |
-| ▲ | Патентная заявка ASRP.drift · `KZ 2026/0347.1` [[f:drift-patent.application-number]](../docs/facts/drift-patent.md#drift-patent.application-number)<br>заявка; стадия здесь не указана; после 2026-12-21 не подтверждено · фактов: 1 |
+| ▲ | GFS — Global Forecasting System · `KZ 2025/1096.1`<br>заявка; стадия здесь не указана; после 2026-12-22 не подтверждено · фактов: 0 |
+| ▲ | Патентная заявка ASRP.drift · `KZ 2026/0347.1` [[f:drift-patent.application-number]](../docs/facts/drift-patent.md#drift-patent.application-number)<br>заявка; стадия здесь не указана; после 2026-12-22 не подтверждено · фактов: 1 |
 
 В таблице только заявки, у которых в этой памяти есть собственный нейрон (2). Число и стадии всех заявок из реестра Patents Hub — в одном факте: [[f:kazpatent.hub-7-applications-6-families]](../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families).
 
@@ -79,6 +79,6 @@ asrp.science (DOI-префикс `10.66082`) — собственный импр
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-21**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../LICENSE), [`LICENSE-CODE`](../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-22**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

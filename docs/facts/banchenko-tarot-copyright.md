@@ -15,4 +15,4 @@ US Copyright Office public record TXu002122428 registers 'The short divination t
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39
 - **Say (EN):** A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent.
 - **Говорить (RU):** Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

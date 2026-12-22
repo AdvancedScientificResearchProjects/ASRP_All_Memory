@@ -18,4 +18,4 @@ Kapusta: an internal activity counter in ASRP services (code: integer balance, +
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
 - **Говорить (RU):** Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

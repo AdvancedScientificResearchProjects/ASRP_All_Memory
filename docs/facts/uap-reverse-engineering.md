@@ -15,7 +15,7 @@ Around these facts: [story page](../../pages/projects/uap-reverse-engineering.md
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md
 - **Say (EN):** An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike.
 - **Говорить (RU):** Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.control-test-numbers"></a>
 <a id="uap-reverse-engineering.control-test-numbers"></a>
@@ -28,7 +28,7 @@ Control test of 2026-04-09 in numbers: the full picture of the fragment scores 0
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L71
 - **Say (EN):** In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99).
 - **Говорить (RU):** В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.course-in-development-2026-12-21"></a>
 <a id="uap-reverse-engineering.course-in-development-2026-12-21"></a>
@@ -42,7 +42,7 @@ ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in developmen
 - **Say (EN):** The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026); the catalog treats UAP technology claims as hypotheses, not established facts.
 - **Говорить (RU):** Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами.
 - **Replaces:** `uap-reverse-engineering.course-in-development-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.frag-photo-provenance-open"></a>
 <a id="uap-reverse-engineering.frag-photo-provenance-open"></a>
@@ -55,7 +55,7 @@ Not for outside use (status: open): The origin of the only image of the fragment
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/README.md#L32
 - **Say (EN):** Not for outside use (status: open): The origin of the only image of the fragment is not documented; all AI results describe that image, not the object.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Происхождение единственного изображения фрагмента не задокументировано; все результаты ИИ описывают это изображение, а не сам объект.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-archives-record-not-validate"></a>
 <a id="uap-reverse-engineering.k-archives-record-not-validate"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): The UAP archive records testimony and clai
 - **Say (EN):** Not for outside use (status: stated): The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released materials.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат данных датчиков или оборудования.
 - **Replaces:** `uap-reverse-engineering.k-archives-record-not-validate@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-context"></a>
 <a id="uap-reverse-engineering.k-context"></a>
@@ -88,7 +88,7 @@ Not for outside use (status: stated): Independent literature on the study's narr
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Независимой литературы по узкому самоограничивающему тезису исследования мало: поддерживающие работы — общие работы по методам и повторам (предрегистрация, неудачные повторы пси, анализ сообщений о наблюдениях, приборная наука о НАЯ), и ни одна не проверяет этот объект. Противоположные работы — метаанализы дистанционного видения и пси, в основном авторов из самой области, которые придали бы совпадениям КП больший вес, чем исследование. Независимых работ об UAP-FRAG-001, об оценке КП по поздно раскрытому референсу или о SigLIP2 на этом объекте не найдено.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-ecp-matches-descriptive"></a>
 <a id="uap-reverse-engineering.k-ecp-matches-descriptive"></a>
@@ -105,7 +105,7 @@ Not for outside use (status: stated): The UAP study reports apparent matches fro
 - **Say (EN):** Not for outside use (status: stated): The UAP study reports apparent matches from a single ECP session. The tally is descriptive because the reference was scored after disclosure, some matches lacked a corresponding reference value and blinding was compromised.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP сообщает о предполагаемых совпадениях в одном сеансе КП (ECP). Подсчёт носит описательный характер, поскольку эталон оценивался после раскрытия, для части совпадений не было соответствующего эталонного значения, а ослепление было нарушено.
 - **Replaces:** `uap-reverse-engineering.k-ecp-matches-descriptive@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-evidence"></a>
 <a id="uap-reverse-engineering.k-evidence"></a>
@@ -121,7 +121,7 @@ Not for outside use (status: stated): Knowledge corner uap-reverse-engineering: 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L3-L27661
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 23 (6 on the source's own text); 12 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний uap-reverse-engineering: 534 выводов (E0 216, E1 312, E2 6, E3 0, E4 0); критичных посылок 4, из них 4 держатся только на E0–E1; ядро 23 (на тексте источника 6); строгую проверку не прошли 12.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-no-validation"></a>
 <a id="uap-reverse-engineering.k-no-validation"></a>
@@ -138,7 +138,7 @@ Not for outside use (status: stated): The UAP study limits its descriptive ECP r
 - **Say (EN):** Not for outside use (status: stated): The UAP study limits its descriptive ECP results to hypothesis generation. The record reports no preregistration, patent filing or laboratory analysis for this study and provides no validation.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование UAP ограничивает применение описательных результатов КП (ECP) выдвижением гипотез. Для этого исследования в записи не указаны предрегистрация, патентная заявка или лабораторный анализ, а валидация не представлена.
 - **Replaces:** `uap-reverse-engineering.k-no-validation@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-sources"></a>
 <a id="uap-reverse-engineering.k-sources"></a>
@@ -154,7 +154,7 @@ Not for outside use (status: stated): Core of uap-reverse-engineering rests on 1
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/findings.yaml#L4711-L24248
 - **Say (EN):** Not for outside use (status: stated): Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP's own; appraised 19 (read: full-text 19; source level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро uap-reverse-engineering опирается на 19 источников, из них собственных ASRP 16; оценено 19 (прочитано: full-text 19; уровень источников: E0 13, E1 3, E2 3; верность цитирования: matches 19); судьба источников: replicated 1, unknown 1.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-thesis"></a>
 <a id="uap-reverse-engineering.k-thesis"></a>
@@ -170,7 +170,7 @@ Not for outside use (status: stated): The study is an exploratory multi-track hu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised for 2 of 3), machine vision (the headline SigLIP2 score of 0.98 is a crop score; the full photo scores 0.89, inside the range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis, and the archive tracks record claims without validating them.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование — разведочный многотрековый хаб (11 треков), который спрашивает, можно ли изучать объект UAP-FRAG-001, сочетая отчёты перципиентов (один сеанс КП, 3 перципиента, совпадает 7 из 10 эталонных параметров, ослепление нарушено у 2 из 3), машинное зрение (заголовочная оценка SigLIP2 0,98 — оценка кропа; полное фото даёт 0,89, в диапазоне настоящих ископаемых морских ежей) и архивы; по его собственной оценке результаты описательные, а не валидирующие: нет предрегистрации, патента, лабораторного анализа, а архивные треки фиксируют утверждения, но не валидируют их.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.k-vision-no-discrimination"></a>
 <a id="uap-reverse-engineering.k-vision-no-discrimination"></a>
@@ -187,7 +187,7 @@ Not for outside use (status: stated): In the UAP archive's machine-vision compar
 - **Say (EN):** Not for outside use (status: stated): In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within the range for ordinary echinoid fossils, leaving the object's origin unresolved.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
 - **Replaces:** `uap-reverse-engineering.k-vision-no-discrimination@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.live-repo-2026-11-20"></a>
 <a id="uap-reverse-engineering.live-repo-2026-11-20"></a>
@@ -200,7 +200,7 @@ Not for outside use (status: documented): The 20 Nov 2026 update of the UAP stud
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L48
 - **Say (EN):** Not for outside use (status: documented): The 20 Nov 2026 update of the UAP study repository is a wording correction only.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обновление репозитория исследования UAP от 20 ноября 2026 г. — только правка формулировок.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-05-19
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-05-19
 
 <a id="f-uap-reverse-engineering.oq-uap-1"></a>
 <a id="uap-reverse-engineering.oq-uap-1"></a>
@@ -213,7 +213,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L57
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Статистика графа: `graph/README.md` 275 сущностей/447 связей/64 факта, JSON — 499/896/83; PURSUE: README 164 карточки/8 синтезов/6362 строки MASTER, на диске 222/10/9306; Lazar: «24 выступления» против «25 + 1 внешний» транскриптов, на диске 26; «14 reference images» против 13 контролей + фото артефакта
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.oq-uap-2"></a>
 <a id="uap-reverse-engineering.oq-uap-2"></a>
@@ -226,7 +226,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L43
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Слепота хуже «2 из 3»: первый перципиент тоже частично не слеп; 10 параметров оценены после раскрытия референса; кросс-сравнение — другая таблица из 14 тем; протокол имеет только TP/FP-шаблон; ИИ-результат (тёмный эхиноид 0.9870) против референса «biometal» не согласован; 0.98 (кроп) против 0.8912 (полное фото)
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.oq-uap-4"></a>
 <a id="uap-reverse-engineering.oq-uap-4"></a>
@@ -239,7 +239,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L56
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Русский текст прежнего README: «все десять треков доступны, Трек 10 зарезервирован» против таблицы из 11 и 62 транскриптов Трека 10; Track 7 «placeholder» в README графа; папка `mermaid/` (60 PNG) не в дереве README; интервью Dubna архивировано дважды без перекрёстных ссылок; репо назван `UAP_Reverse_Engineering_Study`, папка — `ASRP_UAP_Reverse_Engineering_Study`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.own-experiment-inventory"></a>
 <a id="uap-reverse-engineering.own-experiment-inventory"></a>
@@ -253,7 +253,7 @@ Own-experiment material in the repository: 3 protocols (ECP, AI, corporate scan)
 - **Say (EN):** The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory measurement of the object is in it (the hardware folder is empty).
 - **Говорить (RU):** В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста).
 - **Replaces:** `uap-reverse-engineering.own-experiment-inventory@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.patrons-and-course-loop"></a>
 <a id="uap-reverse-engineering.patrons-and-course-loop"></a>
@@ -269,7 +269,7 @@ The front page carries a patrons banner (asrp.tech/en/patrons, "7 patron tiers";
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L218
 - **Say (EN):** The UAP study asks for patron support and plans a course; neither income nor a live course is documented.
 - **Говорить (RU):** Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-05-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-05-20
 
 <a id="f-uap-reverse-engineering.pursue-disk-counts"></a>
 <a id="uap-reverse-engineering.pursue-disk-counts"></a>
@@ -282,7 +282,7 @@ Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/war-gov-pursue-archive/README.md#L17
 - **Say (EN):** The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk.
 - **Говорить (RU):** В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.pursue-r01-163-files-161-records"></a>
 <a id="uap-reverse-engineering.pursue-r01-163-files-161-records"></a>
@@ -295,7 +295,7 @@ The Release 01 manifest lists 163 raw source files (121 PDF, 28 video, 14 image)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/war-gov-pursue-archive/manifest.json#L26
 - **Say (EN):** Release 1 of the archive is 163 source files for 161 published records; one 1944-45 file is corrupted at the source.
 - **Говорить (RU):** Первый выпуск архива — 163 исходных файла на 161 опубликованную запись; один файл 1944–45 гг. повреждён в источнике.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.pursue-r02-composition"></a>
 <a id="uap-reverse-engineering.pursue-r02-composition"></a>
@@ -308,7 +308,7 @@ Release 02 (2026-05-22) is 64 records: 51 videos, 7 audio excerpts and 6 PDFs; b
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/war-gov-pursue-archive/manifest_r02.json#L19
 - **Say (EN):** Release 2 adds 64 records, mostly video, with three agencies not present in Release 1.
 - **Говорить (RU):** Второй выпуск добавляет 64 записи, в основном видео, и три ведомства, которых не было в первом.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.pursue-seven-agencies"></a>
 <a id="uap-reverse-engineering.pursue-seven-agencies"></a>
@@ -321,7 +321,7 @@ The figure of 7 contributing agencies is: Department of War, FBI, NASA and State
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/war-gov-pursue-archive/README.md#L6
 - **Say (EN):** The archive draws on records of seven US agencies across two releases (225 records).
 - **Говорить (RU):** Архив опирается на записи семи ведомств США в двух выпусках (225 записей).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.reanalysis-score"></a>
 <a id="uap-reverse-engineering.reanalysis-score"></a>
@@ -338,7 +338,7 @@ The published control summary gives z = 0.915995, matching 0.916. The image scor
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L98
 - **Say (EN):** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
 - **Говорить (RU):** По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.reanalysis-sd"></a>
 <a id="uap-reverse-engineering.reanalysis-sd"></a>
@@ -355,7 +355,7 @@ The reported SD of 0.1738 for five controls is compatible with division by n. Us
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L95
 - **Say (EN):** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
 - **Говорить (RU):** Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-1"></a>
 <a id="uap-reverse-engineering.s-uap-1"></a>
@@ -368,7 +368,7 @@ The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L87
 - **Say (EN):** The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken.
 - **Говорить (RU):** ECP-сессия дала только описательные совпадения: 7 точных, 2 частичных, 1 промах из 10 параметров; независимая сходимость отвергается самим отчётом - Слепота нарушена у 2 из 3 перципиентов (групповой звонок); 1-й перципиент видел объект раньше; baseline шанса нет
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-2"></a>
 <a id="uap-reverse-engineering.s-uap-2"></a>
@@ -382,7 +382,7 @@ AI control: the artifact lies visually inside the range of echinoid fossils (n=5
 - **Say (EN):** AI control test: by the report, the artifact's score falls within the range of five echinoid fossils and above the negative controls; an image cannot establish composition or origin, so the test neither confirms nor excludes an anomalous origin; laboratory analysis is needed.
 - **Говорить (RU):** ИИ-контроль: по отчёту оценка артефакта попала в диапазон пяти ископаемых эхиноидов и превысила отрицательные контроли; по изображению нельзя определить состав и происхождение, поэтому тест не подтверждает и не исключает аномальное происхождение; нужен лабораторный анализ.
 - **Replaces:** `uap-reverse-engineering.s-uap-2@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-3"></a>
 <a id="uap-reverse-engineering.s-uap-3"></a>
@@ -396,7 +396,7 @@ A 10-stage CV pipeline exists as code with stage outputs committed; the OSINT me
 - **Say (EN):** The UAP CV pipeline exists but cannot be reproduced: the source photo is missing.
 - **Говорить (RU):** Конвейер компьютерного зрения для UAP существует, но воспроизвести его нельзя: исходное фото отсутствует.
 - **Replaces:** `uap-reverse-engineering.s-uap-3@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-4"></a>
 <a id="uap-reverse-engineering.s-uap-4"></a>
@@ -412,7 +412,7 @@ Claim: artifact function (navigation beacon/triangulation), 'biometal', 'variabl
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L124
 - **Say (EN):** The artifact's function and 'biometal'/'variable radioactivity' properties are unsupported by any measurement.
 - **Говорить (RU):** Только ссылка на директора программы; нет SEM/XRF/гамма; 0.98 в README — это кроп (0.89 на полном фото); «Supported» в старом README при нарушенной слепоте
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-5"></a>
 <a id="uap-reverse-engineering.s-uap-5"></a>
@@ -428,7 +428,7 @@ Claim: outreach and funding targets (government laboratories, universities, fund
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48
 - **Say (EN):** UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
 - **Говорить (RU):** Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-6"></a>
 <a id="uap-reverse-engineering.s-uap-6"></a>
@@ -444,7 +444,7 @@ Claim: the graph anchors FBHFS patent to 'UAP-adjacent oncology' and a research-
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48
 - **Say (EN):** The graph's patent anchor and course-licence loop are not supported: no patent covers the UAP study and the course is not launched.
 - **Говорить (RU):** README: патента под исследованием нет; курс не запущен
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-7"></a>
 <a id="uap-reverse-engineering.s-uap-7"></a>
@@ -458,7 +458,7 @@ Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, g
 - **Say (EN):** Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object.
 - **Говорить (RU):** Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект.
 - **Replaces:** `uap-reverse-engineering.s-uap-7@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.site-listing"></a>
 <a id="uap-reverse-engineering.site-listing"></a>
@@ -471,7 +471,7 @@ asrp.tech (crawl 2026-07-09) lists the "UAP Reverse Engineering Study" as Active
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The ASRP site lists the UAP study as an active research framework.
 - **Говорить (RU):** Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.timeline-2026-04-to-05"></a>
 <a id="uap-reverse-engineering.timeline-2026-04-to-05"></a>
@@ -487,7 +487,7 @@ Not for outside use (status: stated): The UAP study has a documented working tim
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/archive/README_2026-11-19_pre-showcase.md#L148
 - **Say (EN):** Not for outside use (status: stated): The UAP study has a documented working timeline in April-May 2026 (ECP session, taxonomy, OSINT notes, public-release tracking).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): У UAP-исследования есть документированная рабочая хронология апреля-мая 2026 (сессия ECP, таксономия, OSINT-заметки, учёт публичных релизов).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.tracks-eleven"></a>
 <a id="uap-reverse-engineering.tracks-eleven"></a>
@@ -500,4 +500,4 @@ The front page lists 11 tracks and 1517 tracked files: 1 artefact investigation 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L100
 - **Say (EN):** The UAP study is a hub of 11 tracks; one is ASRP's own small experiment, ten collect and analyse public material.
 - **Говорить (RU):** Исследование UAP — хаб из 11 треков; один — собственный небольшой эксперимент ASRP, десять собирают и разбирают публичные материалы.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

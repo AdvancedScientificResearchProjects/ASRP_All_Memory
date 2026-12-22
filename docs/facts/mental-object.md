@@ -18,7 +18,7 @@ Mental Object: a stable neural pattern extracted from a state of consciousness, 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
 - **Говорить (RU):** Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-mental-object.first-appearance"></a>
 <a id="mental-object.first-appearance"></a>
@@ -31,7 +31,7 @@ Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25
 - **Say (EN):** The Mental Object idea is first met in a December 2024 interview about ASRP.art.
 - **Говорить (RU):** Идея Mental Object впервые встречается в интервью про ASRP.art в декабре 2024.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-mental-object.first-in-papers"></a>
 <a id="mental-object.first-in-papers"></a>
@@ -44,4 +44,4 @@ The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
 - **Say (EN):** Mental Object is a 2025 whitepaper concept.
 - **Говорить (RU):** Mental Object - понятие white paper 2025 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

@@ -15,7 +15,7 @@ The abstract reports a quality-effects meta-analysis of studies from 1966 to 201
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** About half of people report at least one lucid dream in their life, and roughly a quarter report one a month or more (Saunders et al., 2016, a meta-analysis of 50 years of surveys).
 - **Говорить (RU):** Около половины людей сообщают хотя бы об одном осознанном сне за жизнь, примерно четверть — об одном в месяц и чаще (Saunders и др., 2016, метаанализ опросов за 50 лет).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-saunders-2016-incidence.reading"></a>
 <a id="ref-saunders-2016-incidence.reading"></a>
@@ -31,7 +31,7 @@ Many surveyed samples in the meta-analysis were students, so the estimate should
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** About half of those surveyed report at least one lucid dream (Saunders et al., 2016).
 - **Говорить (RU):** Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-saunders-2016-incidence.record"></a>
 <a id="ref-saunders-2016-incidence.record"></a>
@@ -44,4 +44,4 @@ Crossref and PubMed (PMID 27337287): Consciousness and Cognition 43:197-215, Jul
 - **Source:** https://doi.org/10.1016/j.concog.2016.06.002
 - **Say (EN):** External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.
 - **Говорить (RU):** Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

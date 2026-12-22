@@ -1,7 +1,7 @@
 # ASRP memory map
 
 > Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1148 facts
-> with source (path:line) and status, 441 curated links and 229 hypotheses. documented means a
+> with source (path:line) and status, 434 curated links and 229 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
@@ -114,11 +114,11 @@
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 - No claim here is clinically validated; nothing is medical advice.
 - License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.
-- Last updated: 2026-12-21.
+- Last updated: 2026-12-22.
 
 ## Fact review dates
 
-Review snapshot: 2026-12-21.
+Review snapshot: 2026-12-22.
 
 For a dated answer cite each fact’s As of value, retaining its original precision. Last verified refers to the source check. The snapshot date applies to scheduling only. An unverifiable schedule can mean no review policy applies.
 
@@ -1071,7 +1071,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | ref-jain-mills-2010-biofield.finding | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-jain-mills-2010-biofield.reading | 2026-12-20 | 2026-12-20 | 2027-12-20 | current |
 | ref-jain-mills-2010-biofield.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| ref-jorgensen-tyers-2004-growth-division.asrp-use | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
+| ref-jorgensen-tyers-2004-growth-division.asrp-use | 2026-11-20 | 2026-12-22 | 2027-12-22 | current |
 | ref-jorgensen-tyers-2004-growth-division.record | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-kaptchuk-2010-open-label-placebo.finding | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | ref-kaptchuk-2010-open-label-placebo.reading | 2026-12-20 | 2026-12-20 | 2027-12-20 | current |

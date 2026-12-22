@@ -15,7 +15,7 @@ The publisher page abstract says the article describes experiments on the high-c
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **Say (EN):** The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it.
 - **Говорить (RU):** Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-pavlov-2020-vacuum-diode.reading"></a>
 <a id="ref-pavlov-2020-vacuum-diode.reading"></a>
@@ -31,7 +31,7 @@ The article reports exploratory accelerator experiments motivated by the hyperbo
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **Say (EN):** Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field.
 - **Говорить (RU):** Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-pavlov-2020-vacuum-diode.record"></a>
 <a id="ref-pavlov-2020-vacuum-diode.record"></a>
@@ -44,4 +44,4 @@ Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
 - **Say (EN):** External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.
 - **Говорить (RU):** Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
