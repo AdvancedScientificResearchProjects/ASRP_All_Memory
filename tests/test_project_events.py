@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 import unittest
 
 from tools import agenda_history, project_events
@@ -22,7 +23,15 @@ class ProjectHistoryTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.raw = (ROOT / JOURNAL).read_bytes()
-        cls.base = blob(BASE, JOURNAL)
+        try:
+            cls.base = blob(BASE, JOURNAL)
+        except subprocess.CalledProcessError:
+            shallow = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT, capture_output=True, text=True)
+            if shallow.stdout.strip() == "true":
+                reason = f"commit {BASE[:7]} is not in this shallow checkout: history tests skipped"
+                print(reason, file=sys.stderr)
+                raise unittest.SkipTest(reason)
+            raise
         appended = list(map(json.loads, cls.raw[len(cls.base):].splitlines()))
         cls.rows = [r for r in appended if project_events.is_project_event(r)]
         if any(not project_events.is_project_event(r) and not r["claim"].startswith("agenda.") for r in appended):
