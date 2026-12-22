@@ -1,0 +1,878 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-blood-plasma
+rows:
+- statement: hyperbolic-blood-plasma.osf-prereg-8q42f
+  slot: source
+  position: 0
+  revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
+  source_id: s-53bdefe94f803687101fd2609ecd0e0b37b8ae709e20ba76494bdaba2e349134
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L12-13 project 8q42f, DOI GWA9E; L20 archive osf-registrations-gwa9e-v1
+- statement: hyperbolic-blood-plasma.osf-prereg-8q42f
+  slot: also
+  position: 0
+  revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
+  source_id: s-f49898126bd0daa20b219233498e234e3a7b358a400fa60121b9d432999a72a3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L12 ID and L13 DOI, L20 archive, all visible; identifiers differ
+- statement: hyperbolic-blood-plasma.osf-prereg-8q42f
+  slot: also
+  position: 1
+  revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
+  source_id: s-1cba982b04b61b1ea003a0c0344b6592aa3d7c805e5fdaffb471c04b9ca1ff38
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L20 archive osf-registrations-gwa9e-v1; L12-13 ID and DOI visible; identifiers differ
+- statement: hyperbolic-blood-plasma.c19-claim
+  slot: source
+  position: 0
+  revision: a5317a6e4a6a600648fa1d2f327c9963472b79b01fff9cd3c6a8b60263b5657d
+  source_id: s-310715882b3753b11bf8c9b06388100589d2f23c1e1d12d4011acc21ce45288f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: -37%/-42%; Hypothesis Supported; reproduced; L233 Gemini p = 0.027; L231 no CV model significant'
+- statement: hyperbolic-blood-plasma.c19-claim
+  slot: also
+  position: 0
+  revision: a5317a6e4a6a600648fa1d2f327c9963472b79b01fff9cd3c6a8b60263b5657d
+  source_id: s-faedf4361a1035c3d1ffcf30d953d458db8543eda0743a94f38c58faef92c1b8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L253 verdict suggestive but inconclusive; none of the claim atoms present
+- statement: hyperbolic-blood-plasma.c19-claim
+  slot: also
+  position: 1
+  revision: a5317a6e4a6a600648fa1d2f327c9963472b79b01fff9cd3c6a8b60263b5657d
+  source_id: s-a681bfbff22e74279125b8a7f0b05063c1b8c338fa0e7d2dccfaf0495484b356
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: reproduced; L38-40 list Hypothesis Supported, p=0.027, -37%/-42% as claimed-not-proven'
+- statement: hyperbolic-blood-plasma.c19-data
+  slot: source
+  position: 0
+  revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
+  source_id: s-a7af9dff810a06b291d3484b4d775bab7c6dbe209e0d90731c2c4f69eec3159a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L21-24 7 patients, 101 images, 33 samples, Jan 24 - Feb 7, 2026
+- statement: hyperbolic-blood-plasma.c19-data
+  slot: also
+  position: 0
+  revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
+  source_id: s-03bebb5c70244335674e72abd2ae9b1399cded480588c2343baf4a8f7d4683dc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L21-24 7 patients, 101 images, 33 samples, Jan 24 - Feb 7, 2026 all visible
+- statement: hyperbolic-blood-plasma.c19-data
+  slot: also
+  position: 1
+  revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
+  source_id: s-1da646b111183f839ef5b7608fc57f538dfbadab3417fc5dd2aeafea678e859b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L21-24 7 patients, 101 images, 33 samples, Jan 24 - Feb 7, 2026 all visible
+- statement: hyperbolic-blood-plasma.c19-data
+  slot: also
+  position: 2
+  revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
+  source_id: s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L21-24 7 patients, 101 images, 33 samples, Jan 24 - Feb 7, 2026 all visible
+- statement: hyperbolic-blood-plasma.c19-detector
+  slot: source
+  position: 0
+  revision: e28c76aafeaeedd3e51d576837d9feb8e92968db5a3326af44be91c3bb479109
+  source_id: s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: -37%/-42% origin; -42%; L228 CV segment analysis 95%+ false positive rate; L229 clot counts 8.9/5.6'
+- statement: hyperbolic-blood-plasma.c19-pvalue
+  slot: source
+  position: 0
+  revision: 87ba577b02e5b742d377e021ea80f3f60247fcedd378e889f99c5580d78f56a7
+  source_id: s-18ea9ee6a0318262ab248f260b88731e8c6c61fe66a8e7f16bdd1c0a80c39f51
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other models at chance; batch 15/30 = 50 %; line 30: 0.027 vs exact 0.024, method not stated, no script;
+    line 31 fixed blind map'
+- statement: hyperbolic-blood-plasma.c19-pvalue
+  slot: also
+  position: 0
+  revision: 87ba577b02e5b742d377e021ea80f3f60247fcedd378e889f99c5580d78f56a7
+  source_id: s-a40f8f46f085cbb718b96a46196f395ad00db86fb2b84f4039e475696712a3e2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: method not given/no stats script; batch 15/30; table: one run of 19 verdicts, exact 0.024, fixed A/B/C order
+    (line 39, 31 row); models at or below chance'
+- statement: hyperbolic-blood-plasma.c19-multiplicity
+  slot: source
+  position: 0
+  revision: 7e1a255e3deb3a81f29a9a1787c0f805badbe7d5a1d1510c7039bba588f45bcf
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI URL returns JS login shell, no article text
+- statement: hyperbolic-blood-plasma.c19-multiplicity
+  slot: also
+  position: 0
+  revision: 7e1a255e3deb3a81f29a9a1787c0f805badbe7d5a1d1510c7039bba588f45bcf
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: hyperbolic-blood-plasma.s-blp-1
+  slot: source
+  position: 0
+  revision: 3d5f728653f695619d7872d554cb3dad40183803977dfff3ef5ad98dbdf6b55e
+  source_id: s-a7af9dff810a06b291d3484b4d775bab7c6dbe209e0d90731c2c4f69eec3159a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: photos match logs; L21-22 7 patients, 101 images; no log reconciliation'
+- statement: hyperbolic-blood-plasma.s-blp-1
+  slot: also
+  position: 0
+  revision: 3d5f728653f695619d7872d554cb3dad40183803977dfff3ef5ad98dbdf6b55e
+  source_id: s-03bebb5c70244335674e72abd2ae9b1399cded480588c2343baf4a8f7d4683dc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: photos match logs; L21-22 7 patients, 101 images; no log reconciliation'
+- statement: hyperbolic-blood-plasma.s-blp-2
+  slot: source
+  position: 0
+  revision: f292255617f7ed35cf07fcbc8613cb6ed975f6340cdf0eb7328e5067a9ff5431
+  source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no shuffle; not separable from position preference; L114 Gemini 19 verdicts 11/5/3; L57 blind mapping fixed
+    0-A,19-B,21-C'
+- statement: hyperbolic-blood-plasma.s-blp-3
+  slot: source
+  position: 0
+  revision: a69e049692984946c5f6232bf0c779050c0a631bfbac243aa64d70b7517f3603
+  source_id: s-ae3d2ac6e0436f4bf89c4a821120068e8dc443c28f04ad058e8dd4add73d397f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: p<0.05 result; 47.8 to 34.3; p=0.1462; only 19 triplets/DINOv2 setup in first 120 lines; results sections
+    not in excerpt'
+- statement: hyperbolic-blood-plasma.s-blp-4
+  slot: source
+  position: 0
+  revision: a9573fd56b1739c8b90fab8d0feff029e02b0f30714f572e957b860ec8950205
+  source_id: s-d8e0460e17735419ec26f8d78d2b1ac7820afb6ff4230d33c69d498610e53d57
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: CV detector rejected, >95% false positives; n=1 observation; L95,L113 single lysis case, ch19, only observed;
+    120-line excerpt lacks FP rate'
+- statement: hyperbolic-blood-plasma.s-blp-5
+  slot: source
+  position: 0
+  revision: 5540c4d945e905f3aface2dac99d03d9148c945bb2790d15698794d10caead27
+  source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Excerpt lines 1-120: none of 0.027, 0.024 binomial, -37/-42, Issue 1/8 claims appear'
+- statement: hyperbolic-blood-plasma.s-blp-6
+  slot: source
+  position: 0
+  revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
+  source_id: s-680981327522592e8ce24fd8008332fe2a23063421aba08d2c29d198d393dd22
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: paper April-May 2026; fibrinogen/D-dimer; earlier donor log; line 3 before-data-collection claim; line 14
+    registered 25 January 2026'
+- statement: hyperbolic-blood-plasma.s-blp-7
+  slot: source
+  position: 0
+  revision: 7a4b82178f4a384412d12926ed809a966ca37871f3ad1e1cfa4be8bcbc9c115c
+  source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: reproducible-signal claim; time-lapse; patent KZ 2025/1095.1; L117-118 Groq 33.3%, GPT-5 23.6%; L119 chance
+    33.3%'
+- statement: hyperbolic-blood-plasma.s-blp-8
+  slot: source
+  position: 0
+  revision: a36ae0e4c3e83256268821a1235d9aa764a299f202d33ad8a5248745c5d3d494
+  source_id: s-06fe2e42003721551315efde86e0f2f1f3af5dd67f05af0bbc507fcc0dd140a3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: clotting-time, biochemical panel, manuscript, 30 donors; L18 BLIND_MAP fixed 0-A,19-B,21-C'
+- statement: hyperbolic-blood-plasma.oq-blp-1
+  slot: source
+  position: 0
+  revision: d656d7d2fdf849aa0f251c1842100b569ed4febc9424feba00b94cb038257489
+  source_id: s-b20a415d2fc2f911e87ac5ef02e81cb95adabb32d53a386612721ef82ac583c7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 35-40/30 min; EDTA 3000 rpm issue 3; anticoagulant not verified; L4 2000 RPM 5 min; L9 ~1h12m exposure;
+    other protocol docs absent'
+- statement: hyperbolic-blood-plasma.oq-blp-2
+  slot: source
+  position: 0
+  revision: af3b8de21354cc099ea40cea0344bc6cc24ae37297ba5b1947483320aedee560
+  source_id: s-be63d3109d037856096aa34e2e2146e8041aec6ba38caa142eefc845ec65ca4e
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: GitHub tree URL returns JS shell, no directory text on topic
+- statement: hyperbolic-blood-plasma.oq-blp-3
+  slot: source
+  position: 0
+  revision: 0a3de64902015964a97a30918df424c22abe6db0489a54b9d2a52652a2b9369f
+  source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 40 single-channel; 33 samples; 24 vs 34; p 0.024 vs 0.027; L6 7 donors, 101 photographs; L25 19 triplets;
+    other counts and p not in excerpt'
+- statement: hyperbolic-blood-plasma.oq-blp-4
+  slot: source
+  position: 0
+  revision: a7c531717026807fef680376de2bc0a8d9462086d788b470df34098f18f67f72
+  source_id: s-8b18a5931636c7b9f2fcb640be4cc31632dbd8fc980f45558c20a7e750c84ebf
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: GitHub tree URL returns JS shell, no directory text on topic
+- statement: hyperbolic-blood-plasma.oq-blp-4
+  slot: also
+  position: 0
+  revision: a7c531717026807fef680376de2bc0a8d9462086d788b470df34098f18f67f72
+  source_id: s-f785e99b4d7de479e9b4b62c854aea5f4e41a3db8d20489d4778726bba6007de
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 03-12 ranking; issue 5 r=0.72; PT/APTT; 8 models; L96 lysis ch19 0.595, ch21 0.626; L99 ch19 highest relative
+    to control'
+- statement: hyperbolic-blood-plasma.oq-blp-4
+  slot: also
+  position: 1
+  revision: a7c531717026807fef680376de2bc0a8d9462086d788b470df34098f18f67f72
+  source_id: s-c64d7c4de6471d8d3257903de1f721c45f7b338eb45f13bfda92ec77c5371b9e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 03-12 ranking; issue 5 r=0.72; PT/APTT; 8 models; L96 lysis ch19 0.595, ch21 0.626; L99 ch19 highest relative
+    to control'
+- statement: hyperbolic-blood-plasma.oq-blp-7
+  slot: source
+  position: 0
+  revision: aa1e13592a3434d8b4826c9b3ea2cd0e0b6db0367e50273f3cdc1cc18a200dc9
+  source_id: s-51713d49c960576344f17a48a8115d2524facc01c12d762b837ea6ce6417da9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: no mention of 423/504 line counts or issues 4,7,9 in excerpt (study README, first 120 lines)
+- statement: hyperbolic-blood-plasma.data-collection-2026-01-24
+  slot: source
+  position: 0
+  revision: b09149619f5cebdf4869d7b570436fd1ef9dfe7c54edc330451dbcfe80368eb1
+  source_id: s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: OSF registration gwa9e dated 2026-01-25; L21-24 7 patients, 101 images, Jan 24 - Feb 7, 2026; no OSF date
+    in this file'
+- statement: hyperbolic-blood-plasma.data-collection-2026-01-24
+  slot: also
+  position: 0
+  revision: b09149619f5cebdf4869d7b570436fd1ef9dfe7c54edc330451dbcfe80368eb1
+  source_id: s-a7af9dff810a06b291d3484b4d775bab7c6dbe209e0d90731c2c4f69eec3159a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: OSF registration gwa9e dated 2026-01-25; L21-24 7 patients, 101 images, Jan 24 - Feb 7, 2026; no OSF date
+    in this file'
+- statement: hyperbolic-blood-plasma.data-collection-2026-01-24
+  slot: also
+  position: 1
+  revision: b09149619f5cebdf4869d7b570436fd1ef9dfe7c54edc330451dbcfe80368eb1
+  source_id: s-03bebb5c70244335674e72abd2ae9b1399cded480588c2343baf4a8f7d4683dc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: OSF registration gwa9e dated 2026-01-25; L21-24 7 patients, 101 images, Jan 24 - Feb 7, 2026; no OSF date
+    in this file'
+- statement: hyperbolic-blood-plasma.llm-report-2026-02-26
+  slot: source
+  position: 0
+  revision: e47bb9e1206bffaa917bf29321e79699ddba7733b5bd2b63b0f42996bdb558ba
+  source_id: s-0bbcf5f142c69343926960feae4fb66fba1652dabe5d8d329d51c9e641031f92
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: report date 2026-02-26; L228 95%+ false positive rate for CV segment analysis; L234 traditional CV methods
+    fail'
+- statement: hyperbolic-blood-plasma.comparative-llm-2026-03-12
+  slot: source
+  position: 0
+  revision: 55037c3daa3a273479a3abbbbc93d1c43eea348a0b5a2dbd5fa0b224f101a5a6
+  source_id: s-dbeeaf652e6dc479da7e73e4cae966b1dc9a79a446a1eed51342fc2deb6b86a8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2026-03-12 comparative date; no CV model p<0.05; L169 Gemini 2.5 Flash 11/19, 57.9%; CV significance statement
+    outside excerpt'
+- statement: hyperbolic-blood-plasma.comparative-llm-2026-03-12
+  slot: also
+  position: 0
+  revision: 55037c3daa3a273479a3abbbbc93d1c43eea348a0b5a2dbd5fa0b224f101a5a6
+  source_id: s-e39dd983c03a50b202e0e07341c13d3f730c34b16d45ae5d200411e81ba13ac8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: blind protocol; Gemini 11/19 is outside CV-report scope; date; L231 no CV model reaches p<0.05; L233 Gemini
+    11/19 (57.9%)'
+- statement: hyperbolic-blood-plasma.comparative-llm-2026-03-12
+  slot: also
+  position: 1
+  revision: 55037c3daa3a273479a3abbbbc93d1c43eea348a0b5a2dbd5fa0b224f101a5a6
+  source_id: s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: CV/ML report p<0.05 statement; 03-14 report; line 114: Gemini 2.5, 19 verdicts, 11 ch19, 57.9%'
+- statement: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+  slot: source
+  position: 0
+  revision: f20e16958c4d4e36435ccb48d4fe0883edeb107775e578c72854638ab2099010
+  source_id: s-d108bdb5c47f2a3de1e1ebda4d277be8dbd53ea2ebd8756406ef72964d352444
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: language Jupyter Notebook; last push 2026-07-18; role; repo page opened publicly; language/push date not
+    extracted'
+- statement: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+  slot: also
+  position: 0
+  revision: f20e16958c4d4e36435ccb48d4fe0883edeb107775e578c72854638ab2099010
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-blood-plasma.first-concept-text
+  slot: source
+  position: 0
+  revision: f35a5e933e32293e181520e5ebc2218547eef728e1d462cde8104c6e95c62931
+  source_id: s-cf773d025cd330bc16058f791102675319c99fa3780a126fb29ba221f4dea581
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: data collection began 2026-01-24; line 9: created_at 2026-01-26; line 8: published_at null; title Time as
+    Medicine'
+- statement: hyperbolic-blood-plasma.first-concept-text
+  slot: also
+  position: 0
+  revision: f35a5e933e32293e181520e5ebc2218547eef728e1d462cde8104c6e95c62931
+  source_id: s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Time as Medicine record 2026-01-26; no publication date; line 24: experiment period starts Jan 24 2026'
+- statement: hyperbolic-blood-plasma.c19-data-unlocated
+  slot: source
+  position: 0
+  revision: 67ef0fe19f4f9c1005b4865844fb7a6430bea0e22ee1ee7754ad3de24f006c10
+  source_id: s-e39dd983c03a50b202e0e07341c13d3f730c34b16d45ae5d200411e81ba13ac8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt; line 231: only 19 sets; 5 donors/single operator not seen'
+- statement: hyperbolic-blood-plasma.comparative-llm-p-exact
+  slot: source
+  position: 0
+  revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
+  source_id: s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 30: p=0.027 quoted; exact 0.024 for 11 of 19; method not stated, no statistics script'
+- statement: hyperbolic-blood-plasma.file-inventory-2026-11-19
+  slot: source
+  position: 0
+  revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
+  source_id: s-a798f8f6dee9fe620e72fad70233cee09d3396ca29114f8bd0c2ac3bf01ac428
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: four report dates; generated by tools/facts.py; line 41: 101 photos, 11 PDFs, 47, 102, about 7290 lines,
+    four dated reports'
+- statement: hyperbolic-blood-plasma.live-repo-2026-11-20
+  slot: source
+  position: 0
+  revision: e4cd7aff1f978664cf0b6a8dbf61521101e705676cefb5649c60d098c2aeddd3
+  source_id: s-0e47f849149357c20b052e02070e136116fcda6999ead21cd78410c89a4d9953
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: json file in PR 13 unidentified (no data changed); compare page: 3 commits, PR #13 merged 2026-11-20, 13
+    files md/py/svg/json'
+- statement: hyperbolic-blood-plasma.live-repo-2026-11-20
+  slot: also
+  position: 0
+  revision: e4cd7aff1f978664cf0b6a8dbf61521101e705676cefb5649c60d098c2aeddd3
+  source_id: s-d9cd7337435c7a52d32ef2c7185d14cdd102967bf043d8114e58fc6362966201
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: main 3 commits ahead of snapshot e6a8e69; PR 13 files: README, ETHICS, EVIDENCE, PUBLICATIONS md, 2 svg,
+    2 py, 1 json'
+- statement: hyperbolic-blood-plasma.gwa9e-timing-field
+  slot: source
+  position: 0
+  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: doi.org resolved to JS-only OSF shell, no readable text
+- statement: hyperbolic-blood-plasma.gwa9e-timing-field
+  slot: also
+  position: 0
+  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  source_id: s-e0a27d21c1d72c081db5612618be8579c55795dd1636c77dbcf7014b02e9346e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: DOI minted 2026-01-28; data README start 2026-01-24; api: date_registered 2026-01-25; q8 prior to creation
+    of data; template brownie/cane sugar present'
+- statement: hyperbolic-blood-plasma.gwa9e-timing-field
+  slot: also
+  position: 1
+  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  source_id: s-7293d0953bf4e478c19c3009ce8fa65dcc6d8f2b9c6090ffa80dcc4b1a9d17a5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: registration text; data README 2026-01-24; template example; datacite: registered 2026-01-28 for doi 10.17605/osf.io/gwa9e;
+    no registration text'
+- statement: hyperbolic-blood-plasma.gwa9e-timing-field
+  slot: also
+  position: 2
+  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  source_id: s-bbee0b633d304f8a1d76f679f00bff30e0ce7aabcf45a94aa4d14e6b5ac40ef5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: registration text; DOI dates; template example; line 24: experiment period Jan 24 2026; rest not in README'
+- statement: hyperbolic-blood-plasma.readme-no-coagulation-measure
+  slot: source
+  position: 0
+  revision: 7027f62337a29c26a1306c318c068e505755634f45754d8d2fa3cef3ea030567
+  source_id: s-87163271911f80f1eadfbee99ee938c66253af34c0ce3e251d701f6cced972d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2026-11-19 rewrite; previous README p=0.027 Significant/reproducible; line 78 covers no clotting measurement,
+    computed from pictures, hypothesis-generating; previous-README part not in excerpt'
+- statement: hyperbolic-blood-plasma.readme-no-coagulation-measure
+  slot: also
+  position: 0
+  revision: 7027f62337a29c26a1306c318c068e505755634f45754d8d2fa3cef3ea030567
+  source_id: s-cd1a303a970b389226f37df71ba88637f0bf8fbd9df964834ba79b301f5c55c5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: computed from pictures; 2026-11-19 rewrite; line 43: no measurement; previous README p=0.027 Significant
+    reproducible; line 35 hypothesis-generating'
+- statement: hyperbolic-blood-plasma.k-thesis
+  slot: source
+  position: 0
+  revision: c3eb11e12e0d8d1e37fd73b0b5d309f864788fc1758599b667f1f52851391e80
+  source_id: s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: p=0.1462; OSF 2026-01-25; patent application; line 5: claim_en matches start (7 donors, 101 photos, 11 of
+    19); line cut off'
+- statement: hyperbolic-blood-plasma.k-evidence
+  slot: source
+  position: 0
+  revision: 2dac7bb6609976edb33dba4484bb2df53a1d00d6c7194107f5699223077cf210
+  source_id: s-d522bee5d6271846e1cdd265cd32f118dd6e9eb8f89281371a7b9f04a5274b7f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 291 findings; E-level counts; 5 critical premises; 74 core; 23 failed; line 3: findings list header only;
+    corner name matches line 2; counts not visible'
+- statement: hyperbolic-blood-plasma.k-evidence
+  slot: also
+  position: 0
+  revision: 2dac7bb6609976edb33dba4484bb2df53a1d00d6c7194107f5699223077cf210
+  source_id: s-29d31027fb6aa46317e0e5cbed9caeb12a9693d53d11dc46ceaefcd78d9499a0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 291 findings; E-level counts; core 74; 23 failed; line 45: premises section start; counts not shown; critical
+    premises ids seen after'
+- statement: hyperbolic-blood-plasma.k-direct-measurement-absent
+  slot: source
+  position: 0
+  revision: b0aef83d4e180d73a113549802b8c4d2d1382b792eddb0f0559bcaa022871dd4
+  source_id: s-c5636746982f8b444b518c5576ea24342e93febe3810910db66931b054c74c12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 47: claim_en identical text'
+- statement: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured
+  slot: source
+  position: 0
+  revision: f7646c068a6e16fc57bb9d1f39fc2dd12c564c7b7f45bb610a65dac1af60c305
+  source_id: s-b2379d38339979fee8dcb3d6cf1939fcb0840b5b1e6abf83ae2dae19f47a0bd5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 77: claim_en identical text'
+- statement: hyperbolic-blood-plasma.k-best-llm-run-confounded
+  slot: source
+  position: 0
+  revision: b04ea77418ca4d27e760b0632499ec805323852598f0d368c841a91e6c892fee
+  source_id: s-06a739031101690680b1bec3e07b30c9dc800fa055b093875a493980744547b0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 109: claim_en identical text'
+- statement: hyperbolic-blood-plasma.k-other-models-at-chance
+  slot: source
+  position: 0
+  revision: 29a9ed14afffd05800d8af8d756793a678dd47536af7c14e52600937f9f3d09c
+  source_id: s-6091116451466b221f0a02e9bff7cc7adbdb83c7863175fae211b22fb737585b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 153: claim_en identical text'
+- statement: hyperbolic-blood-plasma.k-image-metrics-not-a-test
+  slot: source
+  position: 0
+  revision: f53476c52bb660b0c611544452abbeba246e62db4a140ac26532ef15e60c6193
+  source_id: s-d876edab32d23a0cf5a1f805488ac6b1ba235c4ab3e47be0219af3f6621cd74d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: photo angles not standardised; LLM rater not blinded (line cut); line 225: claim_en begins identically;
+    text truncated after photo angles'
+- statement: hyperbolic-blood-plasma.k-sources
+  slot: source
+  position: 0
+  revision: 23716a73e16be2a096b2031b4bc7d02cc036ad7ba05bfa94a264a70529b3ec15
+  source_id: s-d522bee5d6271846e1cdd265cd32f118dd6e9eb8f89281371a7b9f04a5274b7f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 20 sources; 20 ASRP own; appraised 20; E0 19/E1 1; fidelity; line 3: findings header only; counts not visible'
+- statement: hyperbolic-blood-plasma.k-sources
+  slot: also
+  position: 0
+  revision: 23716a73e16be2a096b2031b4bc7d02cc036ad7ba05bfa94a264a70529b3ec15
+  source_id: s-a5944e28f0e4c2f63aeb02ec524df11172370bd31a863a3dd39fdf3a67d7a228
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 20 sources; appraisal counts; follow-up unknown 1; line 3: sources list start; first source asrp-affiliated;
+    counts not visible'
+- statement: hyperbolic-blood-plasma.k-sources
+  slot: also
+  position: 1
+  revision: 23716a73e16be2a096b2031b4bc7d02cc036ad7ba05bfa94a264a70529b3ec15
+  source_id: s-a77f3fb5dd5105008b64b1c11711b2e329ca97d1675eb17cc766f18b503ce8f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:hand-read
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: the counts themselves (20 sources, 19 full-text, E0 19, E1 1); lines 116-121 are the code that computes
+    them, no values in the locator'
+- statement: hyperbolic-blood-plasma.k-context
+  slot: source
+  position: 0
+  revision: 12548aa811265f98e2c3b0e1409c8f2e7a9854149ffadd071c598b2bde17ca08
+  source_id: s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no independent literature; OpenAlex unavailable; p=0.027 false-positive part; line 14: LLM option-order
+    bias supports fixed letter map reading'
+- statement: hyperbolic-blood-plasma.donor-files-under-review
+  slot: source
+  position: 0
+  revision: fbff19a26836f339d4b3d543547a789bc05b937543c7021fa27a280cf1fe7138
+  source_id: s-adfac9e90b3b5373700950375f81bd6372a05f5ee43effe7b67a4f955cf6acde
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 24: donor material review needed; line 13: pages carry aggregates only'
+- statement: hyperbolic-blood-plasma.reanalysis-tail
+  slot: source
+  position: 0
+  revision: 3453cd5fdd5b7ec7b7831d1c69434d4b529f7adc6c5608701a6ca677788cbc26
+  source_id: s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not direct coagulation measurements (model choices on images); line 30: 0.027 vs exact one-sided 0.024,
+    method not stated'
+- statement: hyperbolic-blood-plasma.reanalysis-tail
+  slot: also
+  position: 0
+  revision: 3453cd5fdd5b7ec7b7831d1c69434d4b529f7adc6c5608701a6ca677788cbc26
+  source_id: s-a6438f8f21132b6b7250b5d84478713eddc787cfde59ea936fa8f85013fe5539
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 0.024072 exact; model choices on images; line 61-63: exact binomial 0.024; method for 0.027 not given'
+- statement: hyperbolic-blood-plasma.reanalysis-selection
+  slot: source
+  position: 0
+  revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
+  source_id: s-4a3cc55938054be5ad77085ed779161c22fbd01ad6273e3d3d63e2ab1a0df108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: p=0.024072; p=0.072215; conditional checks; line 114: Gemini 11 of 19; p-values absent'
+- statement: hyperbolic-blood-plasma.reanalysis-selection
+  slot: also
+  position: 0
+  revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
+  source_id: s-357a884d59e37d9d6fa578895407ca2204930646a5cc5921249f4275709fb56e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: p=0.024072; p=0.072215; selection of most frequent label; line 108: Gemini 11 of 19 triplets, position preference;
+    p-values absent'

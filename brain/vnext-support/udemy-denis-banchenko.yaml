@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: udemy-denis-banchenko
+rows:
+- statement: udemy-denis-banchenko.profile
+  slot: source
+  position: 0
+  revision: df1311174064da893212065e55bcc651f32b1e899abb0af320881ae0425e648b
+  source_id: s-0070579d83d60d20b5e8a20e239ac65681b521634f2a3d2306926f76828f0fcd
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned Cloudflare challenge page, no profile text

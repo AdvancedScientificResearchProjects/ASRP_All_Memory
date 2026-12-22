@@ -1,0 +1,103 @@
+format: asrp.memory/vnext-support-1
+entity: microelectronics
+rows:
+- statement: microelectronics.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: 93f97b652e9d24630276e228973080e4def5135f79a80b35d67135ce67bbc5ad
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: microelectronics.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: 93f97b652e9d24630276e228973080e4def5135f79a80b35d67135ce67bbc5ad
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; 2026-07-09 card 1 lesson comparison; line 6 status: on-sale; group, frame, re-check
+    date in header lines 3-8'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; 2026-07-09 card 1 lesson comparison; line 10 site url; status on-sale line 6, group,
+    frame lines 7-8'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; 2026-07-09 card 1 lesson; line 47 value: 0 (source: site)'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; 2026-07-09 card 1 lesson; line 50 value: 4 (source: site)'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; modules/lessons counts; group; 2026-07-09 card 1 lesson comparison; line 31 program source: site;
+    no counts here'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; modules/lessons; 2026-07-09 card 1 lesson; line 31: re-checked on school website on
+    2026-12-21; no per-course data'

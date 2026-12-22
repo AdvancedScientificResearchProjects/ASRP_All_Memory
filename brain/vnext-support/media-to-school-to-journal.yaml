@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: media-to-school-to-journal
+rows:
+- statement: media-to-school-to-journal.reinforce-claim
+  slot: source
+  position: 0
+  revision: e836d2e9bea923deffa40f1981ff024f06bff230c1d422dc6bea0cf9a0b637b7
+  source_id: s-c80803c3a06a987bda74a8c3b97efe60107ea47e4ff8d23049066ee42105ba19
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L21
