@@ -320,6 +320,68 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
   оценка утверждения целиком). Они не отображаются на вердикты связей
   `evidence.*.support`.
 
+### Вердикты по рёбрам (vnext-support)
+
+Вердикт «тезис — источник» хранится отдельно от копии: `brain/vnext-support/<entity>.yaml`,
+по файлу на `brain/vnext/<entity>.yaml`. Проверяет `tools/vnext_support.py` (вызывается из
+`check.py --schema`). Копию файл не меняет.
+
+```yaml
+format: asrp.memory/vnext-support-1
+entity: <entity>          # = имя файла = metadata.entity копии
+rows:
+- statement: <id утверждения в копии>
+  slot: source|also
+  position: 0             # 0 для source, индекс в also
+  revision: <строка>      # revision утверждения в копии
+  source_id: <строка>     # source_id связи (statement, slot, position)
+  support: supports|partial|not_supported|unknown|not_applicable
+  availability: available|unavailable|pointer_off|unknown
+  inferred: true|false|null
+  judged_by: <агент>:<метка>     # ^[a-z0-9][a-z0-9._-]*:[a-z0-9][a-z0-9._+-]*$ (+ для составных судей)
+  judged_at: YYYY-MM-DD          # существующая дата, не в будущем
+  thesis: null                   # зарезервировано, сейчас только null
+  note: <строка до 500 символов, необязательно>
+```
+
+Ошибки: точные наборы ключей на обоих уровнях (лишний или недостающий ключ; `note` необязателен);
+строка `format`; `entity` не равен имени файла или нет `brain/vnext/<entity>.yaml`; ключ
+(`statement`, `slot`, `position`) не соответствует связи копии или повторяется; `source_id` не
+равен `source_id` связи; значение вне перечислений; `judged_by`, `judged_at`, `thesis`, `note`;
+запрещённая комбинация (ниже). Предупреждения: `revision` не равна `revision` утверждения в копии
+(перепроверить); строки не в порядке копии (утверждения, затем `source` перед `also`, затем позиция);
+замаскированная связь (`closed ASRP materials`) не с `availability` `pointer_off` или `unknown`;
+`pointer_off` на связи с обычным локатором `путь:строка`; `not_applicable` при `available` без `note`
+«registry record, not the text».
+
+| availability | допустимый support |
+|---|---|
+| `available` | любой из пяти |
+| `pointer_off`, `unavailable`, `unknown` | только `unknown` или `not_applicable` |
+
+Если `note` начинается с `pointer off`, он обязан соответствовать `^pointer off: line \d+(-\d+)?`
+(ошибка иначе). Доказательство рядом с указанной строкой пишется как `available` + обычный `support`
++ `note: "pointer off: line N"`. `pointer_off` оставлен для замаскированного источника и для указателя
+не на файл (нет локатора `путь:строка`). `pointer_off` + `not_applicable` (совсем другая статья) и
+`unavailable` + `unknown` допустимы.
+
+- Запись реестра вместо текста (например метаданные публикации для тезиса о содержании), если
+  сам реестр не содержит атомов тезиса: `support: not_applicable`, `availability: available`,
+  `note: "registry record, not the text"`. Если проверяется сам реестр, вердикт обычный.
+- Все замаскированные связи имеют один `source_id`-заглушку (см. «Перенос корпуса»), поэтому
+  `source_id` не идентифицирует связь: ключ — тройка `statement`, `slot`, `position`.
+- Вердикты не попадают в `evidence.*.support` копии до переключения. При переключении
+  `support`, `availability` и `inferred` переносятся в поля связи, `relation` и `level` не
+  меняются. `judged_by` и `judged_at` становятся событиями `reviewed` (§ 11: `by`, дата),
+  `note` переходит в событие. Строки с устаревшей `revision` не переносятся, их судят заново.
+  Файл-приложение после этого перестаёт быть источником.
+- «Замаскированная связь → `pointer_off`» и «`pointer_off` только для замаскированного
+  источника или указателя не на файл» — предупреждения, а не запреты.
+- Набор `availability` у приложения уже, чем в § 11 (там у каждой оси есть и `not_applicable`):
+  это намеренно, `not_applicable` здесь выражается в `support`.
+- Маркер `pointer off` ставится в начале `note`. `check.py --schema` печатает не больше 15
+  предупреждений, полный список даёт `python3 tools/vnext_support.py`.
+
 ## 11. История доказательств
 
 Каноническая история — `brain/evidence-events.jsonl`. Одна строка на событие.

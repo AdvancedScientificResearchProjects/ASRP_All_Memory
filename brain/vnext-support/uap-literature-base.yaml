@@ -1,0 +1,394 @@
+format: asrp.memory/vnext-support-1
+entity: uap-literature-base
+rows:
+- statement: uap-literature-base.verdict-totals
+  slot: source
+  position: 0
+  revision: 193e62cb0357fe8096ba886532acb92187df96d1adef33b79ee1ce17612e04c2
+  source_id: s-a09b3c0550dbefa06081a88f2ffde8cd00931322cbb9a14a1093ad3f90dd808f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: sources.json 5 records; notes cover several records; line 38 has the five totals: yes; sources.json count
+    not in excerpt'
+- statement: uap-literature-base.verdict-totals
+  slot: also
+  position: 0
+  revision: 193e62cb0357fe8096ba886532acb92187df96d1adef33b79ee1ce17612e04c2
+  source_id: s-d1b44fa92561731ff23edd42aef2f2ae2eadb946caf750762b1401eec53a6caf
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 1-16: file header only; none of the counts or verdict string visible'
+- statement: uap-literature-base.moscovium-half-lives
+  slot: source
+  position: 0
+  revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
+  source_id: s-e28830ff0d07dc1909dc41601dfde4b42696d996fb8560824901e9933d683bd8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 54 no stable isotope; table lines 48-52 give 286Mc-290Mc, 20 ms, 0.65 s, 0.84 s
+- statement: uap-literature-base.moscovium-half-lives
+  slot: also
+  position: 0
+  revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
+  source_id: s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no stable isotope observed (source''s own words); lines 17,19: 290Mc 840 ms, ENSDF 0.65 s, 286Mc 2022 20
+    ms; stable-isotope text only inside quoted ASRP line 24'
+- statement: uap-literature-base.moscovium-half-lives
+  slot: also
+  position: 1
+  revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
+  source_id: s-1ba943292706857a0145139ce0c38b0a3f801a62abb9b42e16fb62fd92e8b0cd
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI landing page only (IOP metadata); no moscovium half-life text
+- statement: uap-literature-base.half-life-range-sentence
+  slot: source
+  position: 0
+  revision: 5bd70fb8c91ede0e0131497c4a4652a0609980e8252e6318b7463c0a9d95b673
+  source_id: s-d87ea6a3203e9c15ec39d96420790ddb1644560d6ce39157003689bece9ec668
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: NUBASE2020 values 286Nh 12 s/9.5 s, 289Fl 2.1 s; line 65 has the study sentence; NUBASE numbers not in excerpt'
+- statement: uap-literature-base.half-life-range-sentence
+  slot: also
+  position: 0
+  revision: 5bd70fb8c91ede0e0131497c4a4652a0609980e8252e6318b7463c0a9d95b673
+  source_id: s-6d632e6260bdfeb732d8de79571c5d6fb4f7b4ef4d86a89556ab5fac2a72c0cf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 18: 286Nh 12 s, recommended 9.5 s, 289Fl 2.1 s; line 23 study sentence; line 32 holds for 115 only'
+- statement: uap-literature-base.iupac-credit-sentence
+  slot: source
+  position: 0
+  revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
+  source_id: s-4261cda21d32da9a8636f4c565320efe1202dc449816ea48ab61b98efd429b08
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: IUPAC 30 Dec 2015 statement naming JINR, LLNL, Oak Ridge; Line 44: credited to JINR / JINR+LLNL; Oak Ridge
+    named only for Tennessine'
+- statement: uap-literature-base.iupac-credit-sentence
+  slot: also
+  position: 0
+  revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
+  source_id: s-828c12dcc979cae9bfa8d0a6bcfe0bdd6500dc4d35e2e1bd7223da16a8d2b287
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 14 names JINR, LLNL, ORNL; line 19 study wording; line 25 Oak Ridge left out
+- statement: uap-literature-base.iupac-credit-sentence
+  slot: also
+  position: 1
+  revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
+  source_id: s-c019ae2e67a714bf529c421e33b6bc9903f86885645738992bf5fce9bed243c0
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: IUPAC page returned Cloudflare block, no readable text
+- statement: uap-literature-base.gsi-cause-overstated
+  slot: source
+  position: 0
+  revision: 0902bdbcf9fbcbca9d798bc3a62b945106a9a197ff5f7be643f738cd4af2166c
+  source_id: s-006ff267ba615d6a66cae265648dd1dd2c7309f6572fb40da5b88ad20c1c66b6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: body of IUPAC report not read (browser check); lines 16, 27: no GSI/Lund in IUPAC texts, recognition after
+    2013 in time; browser-check not seen'
+- statement: uap-literature-base.gsi-cause-overstated
+  slot: also
+  position: 0
+  revision: 0902bdbcf9fbcbca9d798bc3a62b945106a9a197ff5f7be643f738cd4af2166c
+  source_id: s-26cca7274309ca2c6fe22de4c2c81d5430cab2f2cc07a9512d154edc81474744
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: IUPAC abstract/statement content; report body not read; line 93: study-text sentence on acceptance after
+    August 2013 GSI/Lund replication visible; IUPAC side absent'
+- statement: uap-literature-base.non-trivial-prediction-sentence
+  slot: source
+  position: 0
+  revision: 64d0c962232559b7b122c17f45fc7847e91c008736b950eb3ac19c86d3ec5483
+  source_id: s-5fabb701394bd81d10b528ce7b6127c421c77030c6323e071c15579eccad52e3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: island Z=114,N=184 in print since 1966; Giuliani 2019; Line 55: non-trivial 1989 prediction; sub-second
+    half-lives, single atoms contradict stable half-gram claim'
+- statement: uap-literature-base.non-trivial-prediction-sentence
+  slot: also
+  position: 0
+  revision: 64d0c962232559b7b122c17f45fc7847e91c008736b950eb3ac19c86d3ec5483
+  source_id: s-f892c1ecc321b67f2e732914bd32debfc2f267b052ed8c1e8af37eaffb09d926
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: stable isotope in weighable amounts contradicted by measurement; lines 14, 28: island Z=114 N=184 from 1966;
+    non-trivial wording at ASRP line 20'
+- statement: uap-literature-base.track9-card-errors
+  slot: source
+  position: 0
+  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  source_id: s-c5b18c85054ca6ff19f9e9e2e1a27805fba0bdae03bc831f8cf2b519debbdd8d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Lomas, Vallee, Grosvenor, Medina cards; Powell card; lines 21-22, 29: Szydagis card DOI and first names
+    wrong; other five cards not in excerpt'
+- statement: uap-literature-base.track9-card-errors
+  slot: also
+  position: 0
+  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  source_id: s-9ae52ed04d4731686a7e2b0b825ebabd978df3bbb2d14c2e54ce361bea985f17
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Szydagis, Lomas, Vallee, Grosvenor, Medina cards; lines 22-24, 28: Powell card venue wrong (JSE vs SCU/Zenodo);
+    other cards absent'
+- statement: uap-literature-base.track9-card-errors
+  slot: also
+  position: 1
+  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  source_id: s-fbc76d12001081330c7106398c35f89fa6b234273afc041f8bbbf77340e43454
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: correct DOI and author first names; other five cards; lines 15, 18 show card authors and DOI 101096; correctness
+    not checkable here'
+- statement: uap-literature-base.track9-card-errors
+  slot: also
+  position: 2
+  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  source_id: s-5e575689cabdfb50b5d5631c17db8688e24db421620ea91e8c54b64b5eb21638
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Szydagis DOI; Lomas, Vallee, Grosvenor, Medina names; JSE misfiling; Line 39: Powell card treats SCU/Zenodo
+    as grey literature, not peer-reviewed'
+- statement: uap-literature-base.nasa-2023-no-et-source
+  slot: source
+  position: 0
+  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  source_id: s-107dd338fda568134ce10a54c0f19d4be144c8e8af82d7c90317673fc27a387a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 14, 16 quote both sentences with PDF p. 5 and p. 35; line 5 gives 14 September 2023
+- statement: uap-literature-base.nasa-2023-no-et-source
+  slot: also
+  position: 0
+  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  source_id: s-8fe336e59be29e30208085c90067c1fc790146d8f402835a23231bace5701675
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 14, 16 give both quotes, p. 5 and p. 35; line 5 date
+- statement: uap-literature-base.nasa-2023-no-et-source
+  slot: also
+  position: 1
+  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  source_id: s-2742d07374597f84a3764196aeb3eea5656e0fef09d24ba3c03b386dc20a5f42
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL served a PDF (binary), no readable text
+- statement: uap-literature-base.odni-report-counts
+  slot: source
+  position: 0
+  revision: a77d1c72ece8ee7f1b5b8f5a9838e324f97429d52171e97918ada76297a9eb5d
+  source_id: s-c2c15022e097606d5d574b19e0fb1927f2b84390997ecd4c350fba337bc32294
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2022 report: 510, 366, 163; lines 5, 15, 16: 144, 80, deflating balloon, 25 June 2021; 2022 figures absent'
+- statement: uap-literature-base.odni-report-counts
+  slot: also
+  position: 0
+  revision: a77d1c72ece8ee7f1b5b8f5a9838e324f97429d52171e97918ada76297a9eb5d
+  source_id: s-1c57e88bc184e2c1d7de85ba9715f1314a6e4150b7a318b0d872c25bda2aec7b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2021 assessment: 144 reports, 80 multi-sensor, one balloon; lines 14-15: 510 on 30 August 2022, 366 new,
+    163 balloon; 2021 figures only as 144 earlier'
+- statement: uap-literature-base.odni-report-counts
+  slot: also
+  position: 1
+  revision: a77d1c72ece8ee7f1b5b8f5a9838e324f97429d52171e97918ada76297a9eb5d
+  source_id: s-07234368ea1bddc878598ad536fd860ad64827d0e6e74fa7d177912fa1ca0084
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2021 assessment: 144 reports, 80 multi-sensor, one balloon; line 15: 163 of 366 balloon-like; line 14: 510;
+    2021 details absent'
+- statement: uap-literature-base.ubatuba-precedent
+  slot: source
+  position: 0
+  revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
+  source_id: s-0774ceebd096f18795177bd19979a91915d6f355d7e6fcbed792ac4a60b96a52
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: uniqueness: the one published precedent; lines 5, 10, 15-17: JSE 36(1) 39-48, two labs 2017-2018, terrestrial
+    limits, inconclusive, not experts'
+- statement: uap-literature-base.ubatuba-precedent
+  slot: also
+  position: 0
+  revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
+  source_id: s-dbe62c16e812b2db2e02b27f27334d0b475ac8143fa684db47e2d7e75e66570a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: uniqueness: the one published precedent; line 17 not experts; lines 5, 10, 15, 16 cover the rest; ''only
+    precedent'' not shown'
+- statement: uap-literature-base.ubatuba-precedent
+  slot: also
+  position: 1
+  revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
+  source_id: s-a2623b87945c2802c13ade15cbf90a75fd729af903db01d4d45fdaaa2a6970d4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: two commercial labs; neither expert; not tied to UFO event; DOI page abstract: JSE 36(1) 39-48, 2017-2018,
+    terrestrial limits, trace inconclusive'
+- statement: uap-literature-base.aaro-quote-unchecked
+  slot: source
+  position: 0
+  revision: efa93d2b5e8dbf4ed8ccfa7f687340d21003496a18adb47601d29afa1272b11f
+  source_id: s-373d584275cd3351ee519683729c8036f99c0a842e6f51deea0fe946a6bcc403
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not compared with report; HTTP 403 / no answer; line 61 prints the quoted sentence with no page'
+- statement: uap-literature-base.aaro-quote-unchecked
+  slot: also
+  position: 0
+  revision: efa93d2b5e8dbf4ed8ccfa7f687340d21003496a18adb47601d29afa1272b11f
+  source_id: s-ea319833637ac143bb16a29d08a3818352224c4c795d8ddc14a551368580b8f4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: HTTP 403 detail; lines 12, 16, 25: not fetched by script, not checked; line 20 quote; page absent per line
+    27'
+- statement: uap-literature-base.graph-layer
+  slot: source
+  position: 0
+  revision: e3e666918a83c3a154067d3793111bc2f475be5c1260462e09545063be1a5e52
+  source_id: s-9fadba75d626ec1768bb891d0c9a86f28117b66ac794ab8f9a33e4ef3252e1bd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: session participants role node; test gate and tag; lines 31-34: 499/896, 98/245, 63/20/8/4/2/1; build script
+    lines 16-17'
+- statement: uap-literature-base.graph-layer
+  slot: also
+  position: 0
+  revision: e3e666918a83c3a154067d3793111bc2f475be5c1260462e09545063be1a5e52
+  source_id: s-b41f6568942e921a399db990903ac29a1d96e5ca281b1a794ef6e8363419473f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 98/245/499/896 counts; sources breakdown; test gate and tag; line 54: session participants only as role-session-participants
+    node; counts not in excerpt'
