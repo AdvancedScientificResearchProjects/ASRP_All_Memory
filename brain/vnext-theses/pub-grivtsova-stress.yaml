@@ -1,0 +1,74 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-grivtsova-stress
+statements:
+- statement: pub-grivtsova-stress.doi
+  revision: 4b6b7f6fc971be2631eb8ce665cf621a220bbfcd25255cbe4b3569742c32601f
+  theses:
+  - id: pub-grivtsova-stress.doi#t1
+    text_en: The Grivtsova stress diagnostics DOI 10.58372/2835-6276.1206 (AJMCRR) is live.
+  - id: pub-grivtsova-stress.doi#t2
+    text_en: The OSF registration 10.17605/OSF.IO/JGUBD for the Grivtsova stress diagnostics paper is live.
+  - id: pub-grivtsova-stress.doi#t3
+    text_en: The Grivtsova stress diagnostics paper has ResearchGate identifier 394039715.
+- statement: pub-grivtsova-stress.osf-trbq5-dead
+  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
+  theses:
+  - id: pub-grivtsova-stress.osf-trbq5-dead#t1
+    text_en: OSF DOI 10.31219/osf.io/trbq5 for the Grivtsova paper did not resolve on doi.org on 2026-12-21, returning HTTP 404.
+  - id: pub-grivtsova-stress.osf-trbq5-dead#t2
+    text_en: OSF DOI 10.31219/osf.io/trbq5 for the Grivtsova paper returned HTTP 404 on DataCite on 2026-12-21.
+- statement: pub-grivtsova-stress.no-group-statistics
+  revision: ef81780c1e64b55669be1f808e161068aab36022450cc8ca815bbe7d294e35d0
+  theses:
+  - id: pub-grivtsova-stress.no-group-statistics#t1
+    text_en: The paper prints no group statistics.
+  - id: pub-grivtsova-stress.no-group-statistics#t2
+    text_en: The paper's Figure 7 shows alpha-range values for 'some participants', chosen 'due to the availability of clear data'.
+  - id: pub-grivtsova-stress.no-group-statistics#t3
+    text_en: The paper reports that 'not all participants returned to the lab and provided reports ... in the final phase'.
+  - id: pub-grivtsova-stress.no-group-statistics#t4
+    text_en: The paper gives an average blood-pressure drop 'of 10 units' 'without displaying tables and graphs'.
+  - id: pub-grivtsova-stress.no-group-statistics#t5
+    text_en: The paper's conclusion nevertheless says 'The proposed hypotheses have been confirmed'.
+  - id: pub-grivtsova-stress.no-group-statistics#t6
+    text_en: The paper's conclusion says that a larger group is needed.
+  - id: pub-grivtsova-stress.no-group-statistics#t7
+    text_en: The paper's conclusion says that 'rigorous laboratory studies' are needed.
+- statement: pub-grivtsova-stress.state-transfer-not-tested
+  revision: c648ae0b5a58ddf0a938ca8b5727b1f016eef6a1152edf3f066c9044a066bd29
+  theses:
+  - id: pub-grivtsova-stress.state-transfer-not-tested#t1
+    text_en: The paper's title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness' from one person to another within the 'Banchenko-Technology Set' (Figure 2).
+  - id: pub-grivtsova-stress.state-transfer-not-tested#t2
+    text_en: The study plays each person their own EEG-derived track.
+  - id: pub-grivtsova-stress.state-transfer-not-tested#t3
+    text_en: The study does not test donor-to-recipient transfer.
+  - id: pub-grivtsova-stress.state-transfer-not-tested#t4
+    text_en: The study does not measure donor-to-recipient transfer.
+  - id: pub-grivtsova-stress.state-transfer-not-tested#t5
+    text_en: The paper says stress correction prepares a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'.
+- statement: pub-grivtsova-stress.dates-and-pages
+  revision: d4fe7ec76837d0c16fc6070013c530013982de224a2fbb11adbe22e100bcbd1c
+  theses:
+  - id: pub-grivtsova-stress.dates-and-pages#t1
+    text_en: The article appeared in American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276).
+  - id: pub-grivtsova-stress.dates-and-pages#t2
+    text_en: The American Journal of Medical and Clinical Research & Reviews article appeared in 2024.
+  - id: pub-grivtsova-stress.dates-and-pages#t3
+    text_en: The American Journal of Medical and Clinical Research & Reviews article appeared in volume 3.
+  - id: pub-grivtsova-stress.dates-and-pages#t4
+    text_en: The American Journal of Medical and Clinical Research & Reviews article appeared in issue 9.
+  - id: pub-grivtsova-stress.dates-and-pages#t5
+    text_en: The American Journal of Medical and Clinical Research & Reviews article was received 15 Aug 2024.
+  - id: pub-grivtsova-stress.dates-and-pages#t6
+    text_en: The American Journal of Medical and Clinical Research & Reviews article was accepted 25 Aug 2024.
+  - id: pub-grivtsova-stress.dates-and-pages#t7
+    text_en: The American Journal of Medical and Clinical Research & Reviews article was accepted ten days after receipt.
+  - id: pub-grivtsova-stress.dates-and-pages#t8
+    text_en: The American Journal of Medical and Clinical Research & Reviews article was published 5 Sep 2024.
+  - id: pub-grivtsova-stress.dates-and-pages#t9
+    text_en: The article's citation line gives pages 1-11.
+  - id: pub-grivtsova-stress.dates-and-pages#t10
+    text_en: The PDF of the American Journal of Medical and Clinical Research & Reviews article has 15 pages.
+  - id: pub-grivtsova-stress.dates-and-pages#t11
+    text_en: Five authors are listed for the American Journal of Medical and Clinical Research & Reviews article.

@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: press-2023-06-16-tproger-ai-lucid-dreams
 rows:
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.what
@@ -47,8 +47,65 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L25
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t1
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: source
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t2
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: source
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t3
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: source
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t4
+  note: 'pointer off: line 35'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: source
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t5
+  note: 'pointer off: line 41'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: source
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-90a02fa7e48586309d05f11c0dce753800fed45e1f1c066b9b5e1e99803081ef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t6
+  note: 'pointer off: line 39'
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
   slot: also
   position: 0
@@ -59,20 +116,173 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L35
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t1
+  note: 'pointer off: line 26'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-94cace43415320e0f71004e2bf7adb82f391398e1667309cad949065f6bf3a0d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t2
+  note: 'pointer off: line 25'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-94cace43415320e0f71004e2bf7adb82f391398e1667309cad949065f6bf3a0d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t3
+  note: 'pointer off: line 27'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-94cace43415320e0f71004e2bf7adb82f391398e1667309cad949065f6bf3a0d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t4
+  note: 'pointer off: line 43'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-94cace43415320e0f71004e2bf7adb82f391398e1667309cad949065f6bf3a0d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t5
+  note: 'pointer off: line 41'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 0
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-94cace43415320e0f71004e2bf7adb82f391398e1667309cad949065f6bf3a0d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t6
+  note: 'pointer off: line 39'
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
   slot: also
   position: 1
   revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
   source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L41
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t1
+  note: 'pointer off: line 26'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 1
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t2
+  note: 'pointer off: line 29'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 1
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t3
+  note: 'pointer off: line 27'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 1
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t4
+  note: 'pointer off: line 43'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 1
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t5
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  slot: also
+  position: 1
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  source_id: s-b5b34df5310fe768652d00468305b339cbb6518f9b2008761fcc30cdb22c8068
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t6
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: source
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t1
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: source
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t2
+  note: 'pointer off: line 56'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: source
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t3
+  note: 'pointer off: line 55'
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
   slot: source
   position: 0
@@ -83,8 +293,42 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L49
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t4
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t1
+  note: 'pointer off: line 49'
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t2
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 0
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t3
+  note: 'pointer off: line 55'
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
   slot: also
   position: 0
@@ -95,8 +339,7 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L56
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t4
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
   slot: also
   position: 1
@@ -105,10 +348,42 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t1
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 1
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t2
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 1
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t3
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  slot: also
+  position: 1
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  source_id: s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t4
 - statement: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
   slot: source
   position: 0

@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-lakens-2017-equivalence-tests
+statements:
+- statement: ref-lakens-2017-equivalence-tests.record
+  revision: 6568dd9ba8bd263aa7c490bcef94284a641b94900415849d5243311817ad703a
+  theses:
+  - id: ref-lakens-2017-equivalence-tests.record#t1
+    text_en: Crossref lists the paper in Social Psychological and Personality Science 8(4):355-362.
+  - id: ref-lakens-2017-equivalence-tests.record#t2
+    text_en: Crossref gives May 2017 as the publication date of the paper in Social Psychological and Personality Science 8(4):355-362.
+  - id: ref-lakens-2017-equivalence-tests.record#t3
+    text_en: Crossref showed 2 226 citing works for the paper in Social Psychological and Personality Science 8(4):355-362 on 2026-11-20.
+  - id: ref-lakens-2017-equivalence-tests.record#t4
+    text_en: Crossref gives the short title "Equivalence Tests" for the paper in Social Psychological and Personality Science 8(4):355-362.
+- statement: ref-lakens-2017-equivalence-tests.reading
+  revision: 014f59bcb74499af1f940373e7c174edd9ff8616def43f5038cc89b84ec0612c
+  theses:
+  - id: ref-lakens-2017-equivalence-tests.reading#t1
+    text_en: The paper introduces two one-sided tests (TOST) for equivalence.
+  - id: ref-lakens-2017-equivalence-tests.reading#t2
+    text_en: The paper explains that two one-sided tests (TOST) for equivalence let a study state 'no meaningful difference' as a tested finding rather than as a failure to find an effect.

@@ -1,0 +1,30 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-gms-gfs-whitepaper
+statements:
+- statement: pub-gms-gfs-whitepaper.doi
+  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  theses:
+  - id: pub-gms-gfs-whitepaper.doi#t1
+    text_en: The GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast).
+  - id: pub-gms-gfs-whitepaper.doi#t2
+    text_en: The GMS/GFS whitepaper has ResearchGate identifier 388438082.
+  - id: pub-gms-gfs-whitepaper.doi#t3
+    text_en: Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of.
+  - id: pub-gms-gfs-whitepaper.doi#t4
+    text_en: A version link to the GMS/GFS whitepaper journal article remains unverified.
+- statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
+  theses:
+  - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t1
+    text_en: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect.
+  - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t2
+    text_en: OSF identifies P9KHU as a registration.
+- statement: pub-gms-gfs-whitepaper.submit-accept-2024-12
+  revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
+  theses:
+  - id: pub-gms-gfs-whitepaper.submit-accept-2024-12#t1
+    text_en: Whitepaper (Paper 1) was submitted on 2024-12-11.
+  - id: pub-gms-gfs-whitepaper.submit-accept-2024-12#t2
+    text_en: Whitepaper (Paper 1) was accepted on 2025-01-13.
+  - id: pub-gms-gfs-whitepaper.submit-accept-2024-12#t3
+    text_en: Whitepaper (Paper 1) was published in 2025-01.

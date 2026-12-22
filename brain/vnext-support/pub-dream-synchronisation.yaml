@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: pub-dream-synchronisation
 rows:
 - statement: pub-dream-synchronisation.doi
@@ -23,8 +23,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-dream-synchronisation.doi#t1
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 0
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-37272d4c80f3be76a404bcb6659207f9ac4c23988e56e4e867857e079809df52
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t2
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 0
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-37272d4c80f3be76a404bcb6659207f9ac4c23988e56e4e867857e079809df52
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t3
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 0
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-37272d4c80f3be76a404bcb6659207f9ac4c23988e56e4e867857e079809df52
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t4
 - statement: pub-dream-synchronisation.doi
   slot: also
   position: 1
@@ -35,8 +67,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-dream-synchronisation.doi#t1
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 1
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t2
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 1
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t3
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 1
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t4
 - statement: pub-dream-synchronisation.doi
   slot: also
   position: 2
@@ -47,8 +111,44 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L565
+  thesis: pub-dream-synchronisation.doi#t1
+  note: 'pointer off: line 566'
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 2
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t2
+  note: 'pointer off: line 566'
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 2
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t3
+  note: 'pointer off: line 566'
+- statement: pub-dream-synchronisation.doi
+  slot: also
+  position: 2
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.doi#t4
+  note: 'pointer off: line 567'
 - statement: pub-dream-synchronisation.published-2024
   slot: source
   position: 0
@@ -78,13 +178,47 @@ rows:
   position: 0
   revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
   source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.submit-accept-publish-2024#t1
+- statement: pub-dream-synchronisation.submit-accept-publish-2024
+  slot: also
+  position: 0
+  revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.submit-accept-publish-2024#t2
+- statement: pub-dream-synchronisation.submit-accept-publish-2024
+  slot: also
+  position: 0
+  revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 568'
+  thesis: pub-dream-synchronisation.submit-accept-publish-2024#t3
+  note: 'pointer off: line 563-568'
+- statement: pub-dream-synchronisation.submit-accept-publish-2024
+  slot: also
+  position: 0
+  revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
+  source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.submit-accept-publish-2024#t4
+  note: 'pointer off: line 562-565'
 - statement: pub-dream-synchronisation.tag-meme-table
   slot: source
   position: 0
@@ -323,8 +457,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t1
+- statement: pub-dream-synchronisation.venue-status-2026-11-20
+  slot: also
+  position: 0
+  revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
+  source_id: s-8448c777d8877504d2d6262743db9a0d69795a4c5be91e7e7117bcab561ba8b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t2
 - statement: pub-dream-synchronisation.venue-status-2026-11-20
   slot: also
   position: 1
@@ -335,17 +479,37 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t1
+- statement: pub-dream-synchronisation.venue-status-2026-11-20
+  slot: also
+  position: 1
+  revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
+  source_id: s-9437e3fbf7c513eb16953ecc86d1fec6c1ee75e34283f4f03b917bf420baa67a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t2
 - statement: pub-dream-synchronisation.venue-status-2026-11-20
   slot: also
   position: 2
   revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
   source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t1
+- statement: pub-dream-synchronisation.venue-status-2026-11-20
+  slot: also
+  position: 2
+  revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
+  source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-dream-synchronisation.venue-status-2026-11-20#t2

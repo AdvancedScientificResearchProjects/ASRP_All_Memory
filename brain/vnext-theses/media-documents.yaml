@@ -1,0 +1,500 @@
+format: asrp.memory/vnext-theses-1
+entity: media-documents
+statements:
+- statement: media-documents.k-corpus-2026-12-12
+  revision: 3d242a4300871f0f70b5df544bdf983fcb350b08138560e1a4fa634714b13d39
+  theses:
+  - id: media-documents.k-corpus-2026-12-12#t1
+    text_en: The media-documents knowledge corner is a content hub under standard 1.2.
+  - id: media-documents.k-corpus-2026-12-12#t2
+    text_en: The media-documents knowledge corner contains 31 document records.
+  - id: media-documents.k-corpus-2026-12-12#t3
+    text_en: The media-documents knowledge corner contains 1280 findings.
+  - id: media-documents.k-corpus-2026-12-12#t4
+    text_en: The media-documents knowledge corner classifies 239 findings as core.
+  - id: media-documents.k-corpus-2026-12-12#t5
+    text_en: The media-documents knowledge corner classifies 1041 findings as raw.
+  - id: media-documents.k-corpus-2026-12-12#t6
+    text_en: The media-documents knowledge corner records 688 findings with status proven.
+  - id: media-documents.k-corpus-2026-12-12#t7
+    text_en: The media-documents knowledge corner records 492 findings with status stated.
+  - id: media-documents.k-corpus-2026-12-12#t8
+    text_en: The media-documents knowledge corner records 100 findings with status open.
+  - id: media-documents.k-corpus-2026-12-12#t9
+    text_en: The media-documents knowledge corner records 753 findings with basis own-text.
+  - id: media-documents.k-corpus-2026-12-12#t10
+    text_en: The media-documents knowledge corner records 527 findings with basis study-text.
+  - id: media-documents.k-corpus-2026-12-12#t11
+    text_en: The media-documents knowledge corner contains 235 sources, compared with 237 before merging duplicates.
+  - id: media-documents.k-corpus-2026-12-12#t12
+    text_en: The media-documents knowledge corner records 70 sources as resolved.
+  - id: media-documents.k-corpus-2026-12-12#t13
+    text_en: The media-documents knowledge corner records 32 sources as probable.
+  - id: media-documents.k-corpus-2026-12-12#t14
+    text_en: The media-documents knowledge corner records 133 sources as unresolved.
+  - id: media-documents.k-corpus-2026-12-12#t15
+    text_en: The media-documents knowledge corner contains 30 run records.
+- statement: media-documents.k-evidence-2026-12-12
+  revision: bdca1eea296e984822046103fd50a88df8d23c62cc090cfe1aabfc08d9c159ac
+  theses:
+  - id: media-documents.k-evidence-2026-12-12#t1
+    text_en: media-documents records 1000 findings at evidence level E0.
+  - id: media-documents.k-evidence-2026-12-12#t2
+    text_en: media-documents records 280 findings at evidence level E1.
+  - id: media-documents.k-evidence-2026-12-12#t3
+    text_en: media-documents records 239 core findings.
+  - id: media-documents.k-evidence-2026-12-12#t4
+    text_en: Of the core media-documents findings, 174 are at evidence level E0.
+  - id: media-documents.k-evidence-2026-12-12#t5
+    text_en: Of the 239 core media-documents findings, 65 are at evidence level E1.
+  - id: media-documents.k-evidence-2026-12-12#t6
+    text_en: Of the 239 core media-documents findings, 154 have basis own-text.
+  - id: media-documents.k-evidence-2026-12-12#t7
+    text_en: Of the 239 core media-documents findings, 85 have basis study-text.
+  - id: media-documents.k-evidence-2026-12-12#t8
+    text_en: In a content hub, `proven` on own-text means only that the document says it.
+- statement: media-documents.k-bridges-2026-12-13
+  revision: ca48f57eaa6edc2dcd76149db1200dbbd77e6cbd7f46afa94bae0ecaee4c01bd
+  theses:
+  - id: media-documents.k-bridges-2026-12-13#t1
+    text_en: The document records of media-documents hold 63 links to research from 24 documents.
+  - id: media-documents.k-bridges-2026-12-13#t2
+    text_en: The document records of media-documents give 45 research links the relation same_topic.
+  - id: media-documents.k-bridges-2026-12-13#t3
+    text_en: The document records of media-documents give 12 research links the relation qualifies.
+  - id: media-documents.k-bridges-2026-12-13#t4
+    text_en: The document records of media-documents give 3 research links the relation explains.
+  - id: media-documents.k-bridges-2026-12-13#t5
+    text_en: The document records of media-documents give 2 research links the relation disputed_by.
+  - id: media-documents.k-bridges-2026-12-13#t6
+    text_en: The document records of media-documents give 1 research link the relation hypothesis_source.
+  - id: media-documents.k-bridges-2026-12-13#t7
+    text_en: The document records of media-documents classify 43 research links as thematic.
+  - id: media-documents.k-bridges-2026-12-13#t8
+    text_en: The document records of media-documents classify 20 research links as direct.
+  - id: media-documents.k-bridges-2026-12-13#t9
+    text_en: The document records of media-documents contain 54 research links targeting research-hub.
+  - id: media-documents.k-bridges-2026-12-13#t10
+    text_en: The document records of media-documents contain 3 research links targeting axionetic-art.
+  - id: media-documents.k-bridges-2026-12-13#t11
+    text_en: The document records of media-documents contain 3 research links targeting uap-reverse-engineering.
+  - id: media-documents.k-bridges-2026-12-13#t12
+    text_en: The document records of media-documents contain 1 research link targeting banchenko-dream-research.
+  - id: media-documents.k-bridges-2026-12-13#t13
+    text_en: The document records of media-documents contain 1 research link targeting global-forecasting-system.
+  - id: media-documents.k-bridges-2026-12-13#t14
+    text_en: The document records of media-documents contain 1 research link targeting gms.
+  - id: media-documents.k-bridges-2026-12-13#t15
+    text_en: 'The media-documents document records have these verification statuses: pending 20, pass 10, none 1.'
+- statement: media-documents.k-corpus
+  revision: d4d3e930d545dfde42c73bcfb36a75ce18627ef597f86aefb7691f457949dac4
+  theses:
+  - id: media-documents.k-corpus#t1
+    text_en: The media-documents knowledge corner is a content hub under standard 1.2.
+  - id: media-documents.k-corpus#t2
+    text_en: The media-documents knowledge corner contains 31 document records.
+  - id: media-documents.k-corpus#t3
+    text_en: The media-documents knowledge corner contains 1280 findings.
+  - id: media-documents.k-corpus#t4
+    text_en: The media-documents knowledge corner classifies 239 findings as core.
+  - id: media-documents.k-corpus#t5
+    text_en: The media-documents knowledge corner classifies 1041 findings as raw.
+  - id: media-documents.k-corpus#t6
+    text_en: The media-documents knowledge corner records 688 findings with status proven.
+  - id: media-documents.k-corpus#t7
+    text_en: The media-documents knowledge corner records 492 findings with status stated.
+  - id: media-documents.k-corpus#t8
+    text_en: The media-documents knowledge corner records 100 findings with status open.
+  - id: media-documents.k-corpus#t9
+    text_en: The media-documents knowledge corner records 753 findings with basis own-text.
+  - id: media-documents.k-corpus#t10
+    text_en: The media-documents knowledge corner records 527 findings with basis study-text.
+  - id: media-documents.k-corpus#t11
+    text_en: The media-documents knowledge corner contains 235 sources, compared with 237 before merging duplicates.
+  - id: media-documents.k-corpus#t12
+    text_en: The media-documents knowledge corner records 94 sources as resolved.
+  - id: media-documents.k-corpus#t13
+    text_en: The media-documents knowledge corner records 50 sources as probable.
+  - id: media-documents.k-corpus#t14
+    text_en: The media-documents knowledge corner records 91 sources as unresolved.
+  - id: media-documents.k-corpus#t15
+    text_en: The media-documents knowledge corner contains 30 run records.
+- statement: media-documents.k-evidence
+  revision: ebf59b6d96eea23d27e65f166c377e06a7f8b3ed97fb4594ccfdabbfeb8f32c0
+  theses:
+  - id: media-documents.k-evidence#t1
+    text_en: media-documents records 1000 findings at evidence level E0.
+  - id: media-documents.k-evidence#t2
+    text_en: media-documents records 280 findings at evidence level E1.
+  - id: media-documents.k-evidence#t3
+    text_en: media-documents records 239 core findings.
+  - id: media-documents.k-evidence#t4
+    text_en: Of the core media-documents findings, 174 are at evidence level E0.
+  - id: media-documents.k-evidence#t5
+    text_en: Of the 239 core media-documents findings, 65 are at evidence level E1.
+  - id: media-documents.k-evidence#t6
+    text_en: Of the 239 core media-documents findings, 154 have basis own-text.
+  - id: media-documents.k-evidence#t7
+    text_en: Of the 239 core media-documents findings, 85 have basis study-text.
+  - id: media-documents.k-evidence#t8
+    text_en: In a content hub, `proven` on own-text means only that the document says it.
+- statement: media-documents.k-bridges
+  revision: 385c90510bd8788fbd219697bbd7b4d77e05857084e5862af833495a380d1744
+  theses:
+  - id: media-documents.k-bridges#t1
+    text_en: The document records of media-documents hold 63 links to research from 24 documents.
+  - id: media-documents.k-bridges#t2
+    text_en: The document records of media-documents give 45 research links the relation same_topic.
+  - id: media-documents.k-bridges#t3
+    text_en: The document records of media-documents give 12 research links the relation qualifies.
+  - id: media-documents.k-bridges#t4
+    text_en: The document records of media-documents give 3 research links the relation explains.
+  - id: media-documents.k-bridges#t5
+    text_en: The document records of media-documents give 2 research links the relation disputed_by.
+  - id: media-documents.k-bridges#t6
+    text_en: The document records of media-documents give 1 research link the relation hypothesis_source.
+  - id: media-documents.k-bridges#t7
+    text_en: The document records of media-documents classify 43 research links as thematic.
+  - id: media-documents.k-bridges#t8
+    text_en: The document records of media-documents classify 20 research links as direct.
+  - id: media-documents.k-bridges#t9
+    text_en: The document records of media-documents contain 54 research links targeting research-hub.
+  - id: media-documents.k-bridges#t10
+    text_en: The document records of media-documents contain 3 research links targeting axionetic-art.
+  - id: media-documents.k-bridges#t11
+    text_en: The document records of media-documents contain 3 research links targeting uap-reverse-engineering.
+  - id: media-documents.k-bridges#t12
+    text_en: The document records of media-documents contain 1 research link targeting banchenko-dream-research.
+  - id: media-documents.k-bridges#t13
+    text_en: The document records of media-documents contain 1 research link targeting global-forecasting-system.
+  - id: media-documents.k-bridges#t14
+    text_en: The document records of media-documents contain 1 research link targeting gms.
+  - id: media-documents.k-bridges#t15
+    text_en: The media-documents document records have verification status pending for 20, pass for 10 and none for 1.
+- statement: media-documents.kc-mild-taught-the-same-way-without-source
+  revision: f27520ea59c143a18b3f460ae8d033983d4c1c269fa550170c66d57f21c4812a
+  theses:
+  - id: media-documents.kc-mild-taught-the-same-way-without-source#t1
+    text_en: Two documents, the LaBerge profile and the life-hacks guide, both teach MILD by advising readers to repeat a phrase such as 'I realise that I am dreaming' before sleep.
+  - id: media-documents.kc-mild-taught-the-same-way-without-source#t2
+    text_en: Both the LaBerge profile and the life-hacks guide say MILD helps.
+  - id: media-documents.kc-mild-taught-the-same-way-without-source#t3
+    text_en: The LaBerge profile names LaBerge as the developer of MILD.
+  - id: media-documents.kc-mild-taught-the-same-way-without-source#t4
+    text_en: The life-hacks guide names no origin for MILD.
+  - id: media-documents.kc-mild-taught-the-same-way-without-source#t5
+    text_en: Neither the LaBerge profile nor the life-hacks guide cites the study that introduced or tested MILD.
+- statement: media-documents.kc-accessible-to-anyone-vs-hard-and-rare
+  revision: a9002ef8fe7f02a85910976ccf217827171e5cdf6ec3728e20c5270c3ad8c21b
+  theses:
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t1
+    text_en: The ASRP practice texts say the Banchenko algorithm requires no inclination.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t2
+    text_en: The ASRP practice texts say the Banchenko algorithm requires no prior training.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t3
+    text_en: The ASRP practice texts say lucid dream induction has become accessible to the masses.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t4
+    text_en: The researchers interviewed (Dorokhov, Fan and Tan, Erlacher) say lucid dream induction is hard.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t5
+    text_en: The researchers interviewed (Dorokhov, Fan and Tan, Erlacher) say skilled dreamers are rare.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t6
+    text_en: The researchers interviewed (Dorokhov, Fan and Tan, Erlacher) say no method guarantees lucid dream induction.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t7
+    text_en: In ASRP's own account, Banshenko also says an ordinary person without training cannot hold the state needed for lucid dreaming.
+  - id: media-documents.kc-accessible-to-anyone-vs-hard-and-rare#t8
+    text_en: The corpus describes two stances on who can reach lucid dreams and treats the difference as a divergence in stance without a contradiction of the quoted statements.
+- statement: media-documents.kc-induction-devices-promised-vs-not-reliable
+  revision: 0ea909599a46cc5bb3a27cb32fdda6ab466ad10f758dcb2ced547a18825ca515
+  theses:
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t1
+    text_en: The gadget survey presents masks, EEG headbands and other devices as research-based.
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t2
+    text_en: The gadget survey expects masks, EEG headbands and other devices to become everyday tools.
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t3
+    text_en: Erlacher says no cue device guarantees lucid dream induction.
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t4
+    text_en: Erlacher attributes the lack of a guarantee from lucid dream cue devices to unresolved issues with cue strength and cue recognition.
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t5
+    text_en: Raduga says lucid dreaming stays a niche until an easy device exists.
+  - id: media-documents.kc-induction-devices-promised-vs-not-reliable#t6
+    text_en: The gadget survey cites unlisted footnotes as support for its claims.
+- statement: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies
+  revision: 65005fbd83bcfb27ab2e196a6b4d6590299adff7590fc2dd82dec3c0dc5343bd
+  theses:
+  - id: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies#t1
+    text_en: Two explainers say brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm that lucid dreams are a genuine state.
+  - id: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies#t2
+    text_en: Two explainers say brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm that lucid dreams are a wake-like state.
+  - id: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies#t3
+    text_en: Every claim in the two explainers about brain-imaging confirmation of lucid dreams rests on 'studies show' without naming a study, author or year.
+- statement: media-documents.kc-clinical-use-nightmares-and-ptsd
+  revision: 25bcfaf04777763c574f232b34a1ca51f0a7e7a5fec1168b2b581981e4822798
+  theses:
+  - id: media-documents.kc-clinical-use-nightmares-and-ptsd#t1
+    text_en: Three documents describe working with nightmares and PTSD as a clinical application of dream work.
+  - id: media-documents.kc-clinical-use-nightmares-and-ptsd#t2
+    text_en: Of the three documents on clinical uses of dream work for nightmares and PTSD, only the Schredl interview names a paper, Lüth, Schmitt and Schredl 2021.
+  - id: media-documents.kc-clinical-use-nightmares-and-ptsd#t3
+    text_en: The Schredl interview cites Lüth, Schmitt and Schredl 2021 for a single-session intervention that 'may be sufficient'.
+  - id: media-documents.kc-clinical-use-nightmares-and-ptsd#t4
+    text_en: The history piece names no paper for the clinical use of dream work.
+  - id: media-documents.kc-clinical-use-nightmares-and-ptsd#t5
+    text_en: Erlacher's survey ranks dealing with nightmares second among lucid dreamers' uses, after entertainment.
+- statement: media-documents.kc-lucid-rehearsal-improves-skills
+  revision: 43331f6d06763c97039ca33d332504641308cc3f2fc465fdd436d3dd7bbd5994
+  theses:
+  - id: media-documents.kc-lucid-rehearsal-improves-skills#t1
+    text_en: Two interviews say lucid dreams can be used to rehearse and learn.
+  - id: media-documents.kc-lucid-rehearsal-improves-skills#t2
+    text_en: In his interview, Erlacher reports from his own studies that rehearsing simple motor skills such as finger tapping in lucid dreams improves those skills.
+  - id: media-documents.kc-lucid-rehearsal-improves-skills#t3
+    text_en: In their interview, Fan and Tan expect goal-directed lucid dreams to help memory.
+  - id: media-documents.kc-lucid-rehearsal-improves-skills#t4
+    text_en: Erlacher limits the claim about lucid dream rehearsal to simple movements.
+  - id: media-documents.kc-lucid-rehearsal-improves-skills#t5
+    text_en: Erlacher limits the claim about lucid dream rehearsal to material first learned awake.
+- statement: media-documents.kc-algorithm-articles-stronger-than-study
+  revision: c4f14705c0139c960202c368be4b1ab826f0b92167398757aefac0d57010b939
+  theses:
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t1
+    text_en: The articles go beyond the study in their claims about the algorithm.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t2
+    text_en: The articles claim the lucid-dream induction algorithm works without any inclination.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t3
+    text_en: The articles claim the lucid-dream induction algorithm works without any training.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t4
+    text_en: The articles call the algorithm 'the leading method'.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t5
+    text_en: The articles claim the algorithm has a positive effect on health.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t6
+    text_en: The report recorded by the research hub describes a total of 18 volunteers.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t7
+    text_en: The report recorded by the research hub records 11 volunteer dropouts.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t8
+    text_en: The report recorded by the research hub says success was judged by self-report.
+  - id: media-documents.kc-algorithm-articles-stronger-than-study#t9
+    text_en: The ASRP-connected scientists interviewed say they have not yet induced lucid dreams in the laboratory.
+- statement: media-documents.kc-algorithm-content-drifts-across-documents
+  revision: d18c7716ef0a21635ec3bbb3ae02d0b3f6df0864d3a15c1706e1977c6e7eebbd
+  theses:
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t1
+    text_en: Descriptions of what the Banchenko algorithm is vary across documents and dates.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t2
+    text_en: In September 2023 the Banchenko algorithm was described as seven practices.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t3
+    text_en: The September 2023 account lists diet, day mode, breathing and movement among the Banchenko algorithm's practices.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t4
+    text_en: The September 2023 account lists hand and visual exercises and a diary among the Banchenko algorithm's practices.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t5
+    text_en: The September 2023 account lists ten unreal actions among the Banchenko algorithm's practices.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t6
+    text_en: In September 2023 the Banchenko algorithm was also presented as the study in which an AI dream model was trained.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t7
+    text_en: In December 2024 one interview said the Banchenko algorithm includes Grivtsova's stress method.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t8
+    text_en: In December 2024 one interview said the Banchenko algorithm was developed and researched for twenty years.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t9
+    text_en: Another December 2024 interview called the Banchenko algorithm the leading method of lucid-dream research.
+  - id: media-documents.kc-algorithm-content-drifts-across-documents#t10
+    text_en: The Banchenko algorithm article itself names neither Grivtsova nor an AI model.
+- statement: media-documents.kc-arcanum12th-presented-as-research-product
+  revision: 64d89e0c46e3a845e59e93b687024c5b9d903c4706e861bad06dbe24e2ef5853
+  theses:
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t1
+    text_en: Two documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on the Banchenko study and the 'Kapustin model'.
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t2
+    text_en: The documents present the research behind ASRP's AI dream book and Telegram bot (Arcanum12th) as finding common symbols between users' dreams.
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t3
+    text_en: The documents present the research behind ASRP's AI dream book and Telegram bot (Arcanum12th) as finding matches between users' dreams.
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t4
+    text_en: The two documents give no accuracy, user data or evaluation for ASRP's AI dream book and Telegram bot (Arcanum12th).
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t5
+    text_en: The coverage of ASRP's AI dream book and Telegram bot (Arcanum12th) acknowledges that one feature does not exist yet.
+  - id: media-documents.kc-arcanum12th-presented-as-research-product#t6
+    text_en: The research hub records that the dream-matching model's code, data and hold-out check are unpublished.
+- statement: media-documents.kc-dream-sync-retold-as-aim-not-result
+  revision: aedaa54d96519b68917ebe43a240b60a2ee7d9df20ef70236f0c108f3637219a
+  theses:
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t1
+    text_en: ASRP's dream-synchronisation research appears in two interviews only as an aim or a method.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t2
+    text_en: The interviews describe shared memes, joint films and games as methods in ASRP's dream-synchronisation research.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t3
+    text_en: Neither interview retells a result of ASRP's dream-synchronisation research.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t4
+    text_en: The research catalogue records 8 people in ASRP's dream-synchronisation pilot.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t5
+    text_en: The research catalogue records group-featuring dreams rising from 21 to 55 in ASRP's dream-synchronisation pilot.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t6
+    text_en: The research catalogue records lucid dreams falling from 62 to 48 in ASRP's dream-synchronisation pilot.
+  - id: media-documents.kc-dream-sync-retold-as-aim-not-result#t7
+    text_en: The research catalogue records no control group in ASRP's dream-synchronisation pilot.
+- statement: media-documents.kc-sync-brain-rhythms-stronger-than-pilot
+  revision: 7e001eebb2ce07845e0a681cec9d26b9a906fbcfb7f92d9c593f2aacb19ae916
+  theses:
+  - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot#t1
+    text_en: The interviews describe synchronisation as synchronising brain rhythms among groups of people.
+  - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot#t2
+    text_en: The interviews use the word synchronisation for brain responses in the bIIrёzka game.
+  - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot#t3
+    text_en: The dream-synchronisation pilot recorded by the research hub measured no brain, electromagnetic or physiological signal.
+  - id: media-documents.kc-sync-brain-rhythms-stronger-than-pilot#t4
+    text_en: In the dream-synchronisation pilot recorded by the research hub, 'synchronisation' meant doing the same activity at the same time.
+- statement: media-documents.kc-grivtsova-method-retold-without-limits
+  revision: 8589930aa6576687a8f92a6636c0d0a04f41ce20206f512d5a87477a13b05606
+  theses:
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t1
+    text_en: Two documents present the EEG-matched binaural alpha method as effective.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t2
+    text_en: The two documents give no data for the claimed effects of the EEG-matched binaural alpha method.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t3
+    text_en: The coverage describes the EEG-matched binaural alpha method as highly effective.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t4
+    text_en: The coverage claims that the EEG-matched binaural alpha method has no contraindications.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t5
+    text_en: The coverage says the EEG-matched binaural alpha method contributed to relaxation.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t6
+    text_en: The research hub records that the EEG-matched binaural alpha method rests on one single-centre uncontrolled study.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t7
+    text_en: The research hub records that the study of the EEG-matched binaural alpha method included 25 mixed patients.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t8
+    text_en: The paper on the EEG-matched binaural alpha method asks for larger studies.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t9
+    text_en: The author of the EEG-matched binaural alpha method says in the interview that a stable effect requires comprehensive therapy.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t10
+    text_en: The corpus records the interview's requirement for comprehensive therapy for a stable effect as an internal inconsistency.
+  - id: media-documents.kc-grivtsova-method-retold-without-limits#t11
+    text_en: The claimed effectiveness of the EEG-matched binaural alpha method is not supported by clinical evidence.
+- statement: media-documents.kc-shared-dreams-reported-but-not-accepted
+  revision: 160af1eb8e08b3160a0641804e71a4afba80f40f8bebb45a44630fcc17cb5265
+  theses:
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t1
+    text_en: The corpus returns to shared dreaming without settling the question.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t2
+    text_en: Dorokhov recounts what he took to be two workmates sharing a dream.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t3
+    text_en: When asked about Dorokhov's interview, Gorelik says he does not understand how shared dreams could occur as described in that interview.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t4
+    text_en: When asked about Dorokhov's interview, Gorelik asks for tests first.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t5
+    text_en: Blokhin offers a model of dream spaces built by several people.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t6
+    text_en: Blokhin says his model of dream spaces built by several people cannot yet be tested.
+  - id: media-documents.kc-shared-dreams-reported-but-not-accepted#t7
+    text_en: The corpus retells ASRP's synchronisation work as an aim.
+- statement: media-documents.kc-what-a-dream-is-differs
+  revision: f46b39852b0d49d75d841bee66765af3cd4b39291655fa7edac5706761d2b93c
+  theses:
+  - id: media-documents.kc-what-a-dream-is-differs#t1
+    text_en: Schredl describes a dream as a real subjective experience, not a separate reality.
+  - id: media-documents.kc-what-a-dream-is-differs#t2
+    text_en: An interviewee describes a dream as a derivative of bodily experience.
+  - id: media-documents.kc-what-a-dream-is-differs#t3
+    text_en: The interviewee who describes dreams as a derivative of bodily experience says the brain is not the organ for dreaming.
+  - id: media-documents.kc-what-a-dream-is-differs#t4
+    text_en: Blokhin describes a dream as a space several people build together.
+  - id: media-documents.kc-what-a-dream-is-differs#t5
+    text_en: Nelin describes a dream as a personal 'Sandbox' with further locations.
+  - id: media-documents.kc-what-a-dream-is-differs#t6
+    text_en: Nelin says the further locations in his account of dreams cannot be mapped.
+  - id: media-documents.kc-what-a-dream-is-differs#t7
+    text_en: Karkotis reports that the Ngobe regard dreaming as one dimension shared with spirits.
+  - id: media-documents.kc-what-a-dream-is-differs#t8
+    text_en: The quoted accounts express different stances on what a dream is, not contradictions of quoted statements.
+- statement: media-documents.kc-castaneda-as-vocabulary
+  revision: 595571b8d76e1372c786b6a484bfab2b466355e0072afdd5093ee8a47e464f9b
+  theses:
+  - id: media-documents.kc-castaneda-as-vocabulary#t1
+    text_en: Carlos Castaneda's books supply vocabulary in two lucid-dreaming interviews.
+  - id: media-documents.kc-castaneda-as-vocabulary#t2
+    text_en: The lucid-dreaming course participant explains her experience as a shift of the assemblage point.
+  - id: media-documents.kc-castaneda-as-vocabulary#t3
+    text_en: The lucid-dreaming course participant names Castaneda's Emissary.
+  - id: media-documents.kc-castaneda-as-vocabulary#t4
+    text_en: Nelin's interviewer names Castaneda's 'double position' as a dream-control technique.
+  - id: media-documents.kc-castaneda-as-vocabulary#t5
+    text_en: Carlos Castaneda's books serve as a frame in the two lucid-dreaming interviews.
+  - id: media-documents.kc-castaneda-as-vocabulary#t6
+    text_en: Neither lucid-dreaming interview treats Carlos Castaneda's books as evidence.
+- statement: media-documents.kc-explainer-cluster-cites-itself
+  revision: 4434c71e60bba8d1791479fd994265dc64deffef9a4501107d2207d8a0e6e2f4
+  theses:
+  - id: media-documents.kc-explainer-cluster-cites-itself#t1
+    text_en: The ASRP.media explainers on the algorithm, history, methods and Aristotle were published 11-27 September 2023.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t2
+    text_en: The ASRP.media explainers on Al-Hazen, LaBerge, the AI dream book and gadgets were published 11-27 September 2023.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t3
+    text_en: The ASRP.media explainers published 11-27 September 2023 point mainly to each other.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t4
+    text_en: The ASRP.media algorithm article directs readers to the dream-book, LaBerge and history pieces.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t5
+    text_en: The ASRP.media history piece directs readers to the LaBerge and methods pieces.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t6
+    text_en: The ASRP.media Aristotle piece directs readers to the dream book.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t7
+    text_en: The described links among the explainers are cross-references inside ASRP.media.
+  - id: media-documents.kc-explainer-cluster-cites-itself#t8
+    text_en: The described links among the explainers do not provide outside support.
+- statement: media-documents.kc-history-pieces-name-figures-not-passages
+  revision: 11435d2b6434a865f6ac8d30dfa2340f25eea9d9f5439e7180417d4d81bb9e5c
+  theses:
+  - id: media-documents.kc-history-pieces-name-figures-not-passages#t1
+    text_en: The four history and profile explainers rely on named figures (Aristotle, Al-Hazen, Freud, LaBerge).
+  - id: media-documents.kc-history-pieces-name-figures-not-passages#t2
+    text_en: The four history and profile explainers quote no passage.
+  - id: media-documents.kc-history-pieces-name-figures-not-passages#t3
+    text_en: The four history and profile explainers cite no edition, translation, paper or historian.
+  - id: media-documents.kc-history-pieces-name-figures-not-passages#t4
+    text_en: The explainers attribute accounts of aware dreaming to Aristotle or Al-Hazen without showing the writings.
+- statement: media-documents.kc-texts-contradict-themselves
+  revision: ca8702093c950ea9eb55d59bba02e18fab38f004bb7311e80e5f33223d4ab1b7
+  theses:
+  - id: media-documents.kc-texts-contradict-themselves#t1
+    text_en: Several documents contain internal inconsistencies recorded with both quotes.
+  - id: media-documents.kc-texts-contradict-themselves#t2
+    text_en: The stress interview describes the method as involving no medication.
+  - id: media-documents.kc-texts-contradict-themselves#t3
+    text_en: The stress interview says there are no contraindications.
+  - id: media-documents.kc-texts-contradict-themselves#t4
+    text_en: The stress interview also says comprehensive therapy is needed.
+  - id: media-documents.kc-texts-contradict-themselves#t5
+    text_en: The stress interview says the method works for any stress.
+  - id: media-documents.kc-texts-contradict-themselves#t6
+    text_en: The stress interview also says no method suits everyone.
+  - id: media-documents.kc-texts-contradict-themselves#t7
+    text_en: The stress interview gives three inconsistent alpha ranges.
+  - id: media-documents.kc-texts-contradict-themselves#t8
+    text_en: The Pavlov interview describes a lack of data.
+  - id: media-documents.kc-texts-contradict-themselves#t9
+    text_en: The Pavlov interview also describes astonishing results.
+  - id: media-documents.kc-texts-contradict-themselves#t10
+    text_en: The life-hacks guide announces six life hacks in its title.
+  - id: media-documents.kc-texts-contradict-themselves#t11
+    text_en: The life-hacks guide gives five life hacks.
+  - id: media-documents.kc-texts-contradict-themselves#t12
+    text_en: The 2024-10 interview describes automation as both impossible and possible.
+  - id: media-documents.kc-texts-contradict-themselves#t13
+    text_en: The Dubna piece refers to element 115.
+  - id: media-documents.kc-texts-contradict-themselves#t14
+    text_en: The Dubna piece also refers to the '155th element'.
+  - id: media-documents.kc-texts-contradict-themselves#t15
+    text_en: The Gorelik interview says science studied dreams from its inception and also says no one approached dreams scientifically.
+- statement: media-documents.kc-health-claims-without-evidence
+  revision: 34c29c87926c6fdcbfc6ef9f2ccbff4e077bbabac87747446d5c93ae17dfe89f
+  theses:
+  - id: media-documents.kc-health-claims-without-evidence#t1
+    text_en: Three documents claim health benefits.
+  - id: media-documents.kc-health-claims-without-evidence#t2
+    text_en: The three documents claiming health benefits give no measure of those benefits.
+  - id: media-documents.kc-health-claims-without-evidence#t3
+    text_en: The algorithm coverage claims the algorithm 'benefits physical and psychological well-being'.
+  - id: media-documents.kc-health-claims-without-evidence#t4
+    text_en: The bot coverage says the bot rests on a method with 'a positive impact on health'.
+  - id: media-documents.kc-health-claims-without-evidence#t5
+    text_en: The coverage claims that alpha neurotraining corrects any addiction.
+  - id: media-documents.kc-health-claims-without-evidence#t6
+    text_en: The coverage claims that alpha neurotraining has no contraindications.
+  - id: media-documents.kc-health-claims-without-evidence#t7
+    text_en: Anonymous case examples are offered in the coverage as support for claimed health benefits.
+  - id: media-documents.kc-health-claims-without-evidence#t8
+    text_en: The one interviewee asked about substances and food for lucid dreaming says the data are inconclusive.

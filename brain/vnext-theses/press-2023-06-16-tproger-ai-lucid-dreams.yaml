@@ -1,0 +1,29 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2023-06-16-tproger-ai-lucid-dreams
+statements:
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  revision: 273376a9ffadb6cd587b7789ad08836beaefdcf0f6db8d4a1943371937907d88
+  theses:
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t1
+    text_en: The article describes the dream-analysis stack as using Elasticsearch for storage and indexing.
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t2
+    text_en: The article describes the dream-analysis stack as using Pinecone for vector search of similar dreams.
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t3
+    text_en: The article describes the dream-analysis stack as using an OpenAI GPT-3.5 language service for analysing dream texts.
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t4
+    text_en: The article describes the dream-analysis stack as using TypeScript microservices.
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t5
+    text_en: The article describes the dream-analysis stack as running microservices in Docker.
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.architecture#t6
+    text_en: The article describes the dream-analysis stack as exposed through an API.
+- statement: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy
+  revision: 3e8ca1ad9062f08539cd18312ce5852c57e545d1c8c66a111d18cb40c900a0f3
+  theses:
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t1
+    text_en: The article says the model described in the article "can be useful in therapy, helping people overcome fears and problems identified in their dreams".
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t2
+    text_en: The article says dream analysis "facilitates the healing process".
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t3
+    text_en: The article calls the dream database "extensive".
+  - id: press-2023-06-16-tproger-ai-lucid-dreams.risky-therapy#t4
+    text_en: The article gives no number for the size of the dream database.

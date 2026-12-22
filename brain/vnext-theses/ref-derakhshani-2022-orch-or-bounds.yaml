@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-derakhshani-2022-orch-or-bounds
+statements:
+- statement: ref-derakhshani-2022-orch-or-bounds.record
+  revision: 06159ef8668f4749636865f1f8f97d0030a875d6a68fdb714b5854cf03b8e442
+  theses:
+  - id: ref-derakhshani-2022-orch-or-bounds.record#t1
+    text_en: Crossref and PubMed (PMID 35617922) list the paper in Physics of Life Reviews 42:8-14.
+  - id: ref-derakhshani-2022-orch-or-bounds.record#t2
+    text_en: Crossref and PubMed (PMID 35617922) date the paper to Sept 2022.
+  - id: ref-derakhshani-2022-orch-or-bounds.record#t3
+    text_en: PubMed lists a published comment (Phys Life Rev 2023;47:93-94) on the paper indexed as PMID 35617922.
+- statement: ref-derakhshani-2022-orch-or-bounds.finding
+  revision: 21ec4d7d44e01cb173e309e465249ead1f7a077558931d6d092eb792e60dc729
+  theses:
+  - id: ref-derakhshani-2022-orch-or-bounds.finding#t1
+    text_en: Using results from the search for spontaneous radiation, the abstract concludes that the Orch OR theory, "when based on the simplest version of gravity-related dynamical collapse, is highly implausible in all the cases analyzed".
+  - id: ref-derakhshani-2022-orch-or-bounds.finding#t2
+    text_en: The abstract assessing Orch OR using results from the search for spontaneous radiation identifies limits of the analysis.
+  - id: ref-derakhshani-2022-orch-or-bounds.finding#t3
+    text_en: The abstract assessing Orch OR using results from the search for spontaneous radiation identifies the need for more realistic collapse models.

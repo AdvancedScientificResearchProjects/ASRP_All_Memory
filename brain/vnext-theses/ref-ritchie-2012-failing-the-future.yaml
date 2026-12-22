@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-ritchie-2012-failing-the-future
+statements:
+- statement: ref-ritchie-2012-failing-the-future.result
+  revision: 416bb36d2ad85a0820742ea71a1efbf2fca905948d853106b5373854786944ef
+  theses:
+  - id: ref-ritchie-2012-failing-the-future.result#t1
+    text_en: 'Ritchie, Wiseman and French 2012, ''Failing the Future'' (PLoS ONE 7(3): e33423, DOI 10.1371/journal.pone.0033423), reports three preregistered replications of Bem''s ''retroactive facilitation of recall'' experiment.'
+  - id: ref-ritchie-2012-failing-the-future.result#t2
+    text_en: '''Failing the Future'' reports combined n = 150 for the replications of Bem''s ''retroactive facilitation of recall'' experiment.'
+  - id: ref-ritchie-2012-failing-the-future.result#t3
+    text_en: '''Failing the Future'' reports combined p = .83 one-tailed for the replications of Bem''s ''retroactive facilitation of recall'' experiment.'
+  - id: ref-ritchie-2012-failing-the-future.result#t4
+    text_en: The replications reported in 'Failing the Future' provide no support for Bem's 'retroactive facilitation of recall' effect.
+  - id: ref-ritchie-2012-failing-the-future.result#t5
+    text_en: The replications reported in 'Failing the Future' were not dream tests.

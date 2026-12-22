@@ -1,0 +1,72 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-tech
+statements:
+- statement: asrp-tech.events-page-gfs-hackathon-demonstration
+  revision: 3c9f299bee1f3db275f5a0e812ce4afce7fc7cb51cbd34dcf64ca9923e810686
+  theses:
+  - id: asrp-tech.events-page-gfs-hackathon-demonstration#t1
+    text_en: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at the Hackathon').
+  - id: asrp-tech.events-page-gfs-hackathon-demonstration#t2
+    text_en: The asrp.tech events page lists six participants for the 2025-09-11 Berlin Theta hackathon.
+  - id: asrp-tech.events-page-gfs-hackathon-demonstration#t3
+    text_en: The asrp.tech events page lists no award for the 2025-09-11 Berlin Theta hackathon.
+- statement: asrp-tech.site-journal-called-peer-reviewed
+  revision: 4dad594cd41cd486c325234d835f9c0b289c0e0fe15599f7196a38c753ffa426
+  theses:
+  - id: asrp-tech.site-journal-called-peer-reviewed#t1
+    text_en: The asrp.tech projects page (crawl 2026-07-09) lists ASRP.science as a "Peer-reviewed scientific journal".
+  - id: asrp-tech.site-journal-called-peer-reviewed#t2
+    text_en: The asrp.tech projects page (crawl 2026-07-09) lists ASRP.science as a "research platform".
+  - id: asrp-tech.site-journal-called-peer-reviewed#t3
+    text_en: 'RULE: Treat the ASRP.science journal as self-published.'
+  - id: asrp-tech.site-journal-called-peer-reviewed#t4
+    text_en: 'RULE: Treat peer review for the ASRP.science journal as undocumented.'
+- statement: asrp-tech.site-collaborations-listed
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  theses:
+  - id: asrp-tech.site-collaborations-listed#t1
+    text_en: The asrp.tech collaborations page lists a portable-EEG maker, the Tomsk centre "Strategy", Rebis, Woolf University and a further company as partners.
+  - id: asrp-tech.site-collaborations-listed#t2
+    text_en: The asrp.tech collaborations page links the portable-EEG maker to Arcanum12th course monitoring.
+  - id: asrp-tech.site-collaborations-listed#t3
+    text_en: The asrp.tech collaborations page links the Tomsk centre "Strategy" to a stress method.
+  - id: asrp-tech.site-collaborations-listed#t4
+    text_en: The asrp.tech collaborations page links Rebis to ASRP.art and the Global Mental System.
+  - id: asrp-tech.site-collaborations-listed#t5
+    text_en: The asrp.tech collaborations page lists two programme registrations as partners.
+  - id: asrp-tech.site-collaborations-listed#t6
+    text_en: The asrp.tech collaborations page lists a Tesla business partner programme registration as a partner.
+  - id: asrp-tech.site-collaborations-listed#t7
+    text_en: The asrp.tech collaborations page lists a DARPA BAA system registration as a partner.
+  - id: asrp-tech.site-collaborations-listed#t8
+    text_en: In this corpus, the media interviews of 2024 are the only narrative evidence for the collaborations listed with the portable-EEG maker, the Tomsk centre "Strategy" and Rebis.
+  - id: asrp-tech.site-collaborations-listed#t9
+    text_en: The site content contains no agreement text for the partnerships listed on the asrp.tech collaborations page.
+- statement: asrp-tech.site-about-scope
+  revision: 7bcf515af5646a54e26ad2f2fa1bf316a38926c7e3b81efc2c504ede57457acb
+  theses:
+  - id: asrp-tech.site-about-scope#t1
+    text_en: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions".
+  - id: asrp-tech.site-about-scope#t2
+    text_en: The asrp.tech about page lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric knowledge through modern academic perspectives".
+  - id: asrp-tech.site-about-scope#t3
+    text_en: The asrp.tech about page's "They talk about us" carousel contains about ten press titles.
+  - id: asrp-tech.site-about-scope#t4
+    text_en: The asrp.tech about page's "They talk about us" carousel contains a "View all mentions" link.
+  - id: asrp-tech.site-about-scope#t5
+    text_en: The "They talk about us" carousel from the asrp.tech about page was deliberately not captured in the site content.
+  - id: asrp-tech.site-about-scope#t6
+    text_en: The "They talk about us" carousel from the asrp.tech about page lives in the press archive.
+- statement: asrp-tech.site-events-2025-2026
+  revision: b2713e4ad5a456c666f102d55d289ebfb92779c52b69834fc34d12294a9f0414
+  theses:
+  - id: asrp-tech.site-events-2025-2026#t1
+    text_en: The events page (crawl 2026-07-09) lists GFS as shown at the Theta Network hackathon, Berlin, 2025-09-11.
+  - id: asrp-tech.site-events-2025-2026#t2
+    text_en: The events page (crawl 2026-07-09) lists GITEX AI Central Asia & Caucasus in Almaty on 4-5 May 2026.
+  - id: asrp-tech.site-events-2025-2026#t3
+    text_en: The events page (crawl 2026-07-09) lists a Berlin session on UAP on 2026-05-21.
+  - id: asrp-tech.site-events-2025-2026#t4
+    text_en: The events page (crawl 2026-07-09) lists an entrepreneurs' camp in Moldova on 5-7 June 2026.
+  - id: asrp-tech.site-events-2025-2026#t5
+    text_en: The two BlockJam interviews on ASRP.media come from the Berlin Theta Network hackathon on 2025-09-11.

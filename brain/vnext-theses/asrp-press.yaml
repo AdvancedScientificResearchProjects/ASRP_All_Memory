@@ -1,0 +1,383 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-press
+statements:
+- statement: asrp-press.k-corpus-2026-12-12
+  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  theses:
+  - id: asrp-press.k-corpus-2026-12-12#t1
+    text_en: The press knowledge corner (standard 1.2, content hub) has 28 document records.
+  - id: asrp-press.k-corpus-2026-12-12#t2
+    text_en: The press knowledge corner (standard 1.2, content hub) has 822 findings.
+  - id: asrp-press.k-corpus-2026-12-12#t3
+    text_en: The press knowledge corner has 161 core findings.
+  - id: asrp-press.k-corpus-2026-12-12#t4
+    text_en: The press knowledge corner has 661 raw findings.
+  - id: asrp-press.k-corpus-2026-12-12#t5
+    text_en: The press knowledge corner has 411 findings with record status proven.
+  - id: asrp-press.k-corpus-2026-12-12#t6
+    text_en: The press knowledge corner has 259 findings with record status stated.
+  - id: asrp-press.k-corpus-2026-12-12#t7
+    text_en: The press knowledge corner has 152 findings with record status open.
+  - id: asrp-press.k-corpus-2026-12-12#t8
+    text_en: The press knowledge corner has 503 findings with basis own-text.
+  - id: asrp-press.k-corpus-2026-12-12#t9
+    text_en: The press knowledge corner has 319 findings with basis study-text.
+  - id: asrp-press.k-corpus-2026-12-12#t10
+    text_en: The press knowledge corner has 184 sources.
+  - id: asrp-press.k-corpus-2026-12-12#t11
+    text_en: The press knowledge corner has 76 resolved sources.
+  - id: asrp-press.k-corpus-2026-12-12#t12
+    text_en: The press knowledge corner has 20 probable sources.
+  - id: asrp-press.k-corpus-2026-12-12#t13
+    text_en: The press knowledge corner has 88 unresolved sources.
+  - id: asrp-press.k-corpus-2026-12-12#t14
+    text_en: The press knowledge corner had 190 sources before merging duplicates.
+  - id: asrp-press.k-corpus-2026-12-12#t15
+    text_en: The press knowledge corner has 20 run records.
+- statement: asrp-press.k-evidence-2026-12-12
+  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  theses:
+  - id: asrp-press.k-evidence-2026-12-12#t1
+    text_en: Press has 630 findings at evidence level E0.
+  - id: asrp-press.k-evidence-2026-12-12#t2
+    text_en: Press has 192 findings at evidence level E1.
+  - id: asrp-press.k-evidence-2026-12-12#t3
+    text_en: Press has 161 core findings.
+  - id: asrp-press.k-evidence-2026-12-12#t4
+    text_en: Press has 120 core findings at evidence level E0.
+  - id: asrp-press.k-evidence-2026-12-12#t5
+    text_en: Press has 41 core findings at evidence level E1.
+  - id: asrp-press.k-evidence-2026-12-12#t6
+    text_en: Press has 93 core findings with basis own-text.
+  - id: asrp-press.k-evidence-2026-12-12#t7
+    text_en: Press has 68 core findings with basis study-text.
+  - id: asrp-press.k-evidence-2026-12-12#t8
+    text_en: In a content hub, the `proven` status on an own-text finding means only that the document makes the statement.
+- statement: asrp-press.k-bridges-2026-12-13
+  revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
+  theses:
+  - id: asrp-press.k-bridges-2026-12-13#t1
+    text_en: Press document records hold 45 links to research.
+  - id: asrp-press.k-bridges-2026-12-13#t2
+    text_en: The research links in press document records come from 17 documents.
+  - id: asrp-press.k-bridges-2026-12-13#t3
+    text_en: Press document records have 24 research links with relation same_topic.
+  - id: asrp-press.k-bridges-2026-12-13#t4
+    text_en: Press document records have 9 research links with relation explains.
+  - id: asrp-press.k-bridges-2026-12-13#t5
+    text_en: Press document records have 9 research links with relation qualifies.
+  - id: asrp-press.k-bridges-2026-12-13#t6
+    text_en: Press document records have 2 research links with relation disputed_by.
+  - id: asrp-press.k-bridges-2026-12-13#t7
+    text_en: Press document records have 1 research link with relation hypothesis_source.
+  - id: asrp-press.k-bridges-2026-12-13#t8
+    text_en: Press document records have 35 research links with thematic strength.
+  - id: asrp-press.k-bridges-2026-12-13#t9
+    text_en: Press document records have 10 research links with direct strength.
+  - id: asrp-press.k-bridges-2026-12-13#t10
+    text_en: The target corner for all 45 research links in press document records is research-hub.
+  - id: asrp-press.k-bridges-2026-12-13#t11
+    text_en: Press document records have verification status pending in 17 cases.
+  - id: asrp-press.k-bridges-2026-12-13#t12
+    text_en: Press document records have verification status pass in 11 cases.
+- statement: asrp-press.k-corpus-2026-12-19
+  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  theses:
+  - id: asrp-press.k-corpus-2026-12-19#t1
+    text_en: The press knowledge corner (standard 1.2, content hub) has 55 document records.
+  - id: asrp-press.k-corpus-2026-12-19#t2
+    text_en: The press knowledge corner (standard 1.2, content hub) has 875 findings.
+  - id: asrp-press.k-corpus-2026-12-19#t3
+    text_en: The press knowledge corner has 161 core findings.
+  - id: asrp-press.k-corpus-2026-12-19#t4
+    text_en: The press knowledge corner has 714 raw findings.
+  - id: asrp-press.k-corpus-2026-12-19#t5
+    text_en: The press knowledge corner has 411 findings with record status proven.
+  - id: asrp-press.k-corpus-2026-12-19#t6
+    text_en: The press knowledge corner has 287 findings with record status stated.
+  - id: asrp-press.k-corpus-2026-12-19#t7
+    text_en: The press knowledge corner has 177 findings with record status open.
+  - id: asrp-press.k-corpus-2026-12-19#t8
+    text_en: The press knowledge corner has 549 findings with basis own-text.
+  - id: asrp-press.k-corpus-2026-12-19#t9
+    text_en: The press knowledge corner has 326 findings with basis study-text.
+  - id: asrp-press.k-corpus-2026-12-19#t10
+    text_en: The press knowledge corner has 188 sources.
+  - id: asrp-press.k-corpus-2026-12-19#t11
+    text_en: The press knowledge corner has 84 resolved sources.
+  - id: asrp-press.k-corpus-2026-12-19#t12
+    text_en: The press knowledge corner has 31 probable sources.
+  - id: asrp-press.k-corpus-2026-12-19#t13
+    text_en: The press knowledge corner has 73 unresolved sources.
+  - id: asrp-press.k-corpus-2026-12-19#t14
+    text_en: The press knowledge corner had 194 sources before merging duplicates.
+  - id: asrp-press.k-corpus-2026-12-19#t15
+    text_en: The press knowledge corner has 23 run records.
+- statement: asrp-press.k-evidence-2026-12-19
+  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  theses:
+  - id: asrp-press.k-evidence-2026-12-19#t1
+    text_en: Press has 684 findings at evidence level E0.
+  - id: asrp-press.k-evidence-2026-12-19#t2
+    text_en: Press has 191 findings at evidence level E1.
+  - id: asrp-press.k-evidence-2026-12-19#t3
+    text_en: Press has 161 core findings.
+  - id: asrp-press.k-evidence-2026-12-19#t4
+    text_en: Press has 123 core findings at evidence level E0.
+  - id: asrp-press.k-evidence-2026-12-19#t5
+    text_en: Press has 38 core findings at evidence level E1.
+  - id: asrp-press.k-evidence-2026-12-19#t6
+    text_en: Press has 93 core findings with basis own-text.
+  - id: asrp-press.k-evidence-2026-12-19#t7
+    text_en: Press has 68 core findings with basis study-text.
+  - id: asrp-press.k-evidence-2026-12-19#t8
+    text_en: In a content hub, the `proven` status on an own-text finding means only that the document makes the statement.
+- statement: asrp-press.k-bridges-2026-12-19
+  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  theses:
+  - id: asrp-press.k-bridges-2026-12-19#t1
+    text_en: At press corner snapshot 7bfc845 (2026-12-19), press document records hold no links to research.
+  - id: asrp-press.k-bridges-2026-12-19#t2
+    text_en: At press corner snapshot 7bfc845 (2026-12-19), links_research is empty in all 55 press document records.
+  - id: asrp-press.k-bridges-2026-12-19#t3
+    text_en: At press corner snapshot 7bfc845 (2026-12-19), 38 press document records have verification status pass.
+  - id: asrp-press.k-bridges-2026-12-19#t4
+    text_en: At press corner snapshot 7bfc845 (2026-12-19), 17 press document records have verification status pending.
+  - id: asrp-press.k-bridges-2026-12-19#t5
+    text_en: On 2026-12-19, press document records hold research links again at snapshot 1aa6154, later than snapshot 7bfc845.
+- statement: asrp-press.k-corpus
+  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
+  theses:
+  - id: asrp-press.k-corpus#t1
+    text_en: The press knowledge corner (standard 1.2, content hub) has 55 document records.
+  - id: asrp-press.k-corpus#t2
+    text_en: The press knowledge corner (standard 1.2, content hub) has 875 findings.
+  - id: asrp-press.k-corpus#t3
+    text_en: The press knowledge corner has 161 core findings.
+  - id: asrp-press.k-corpus#t4
+    text_en: The press knowledge corner has 714 raw findings.
+  - id: asrp-press.k-corpus#t5
+    text_en: The press knowledge corner has 411 findings with record status proven.
+  - id: asrp-press.k-corpus#t6
+    text_en: The press knowledge corner has 287 findings with record status stated.
+  - id: asrp-press.k-corpus#t7
+    text_en: The press knowledge corner has 177 findings with record status open.
+  - id: asrp-press.k-corpus#t8
+    text_en: The press knowledge corner has 549 findings with basis own-text.
+  - id: asrp-press.k-corpus#t9
+    text_en: The press knowledge corner has 326 findings with basis study-text.
+  - id: asrp-press.k-corpus#t10
+    text_en: The press knowledge corner has 188 sources.
+  - id: asrp-press.k-corpus#t11
+    text_en: The press knowledge corner has 84 resolved sources.
+  - id: asrp-press.k-corpus#t12
+    text_en: The press knowledge corner has 31 probable sources.
+  - id: asrp-press.k-corpus#t13
+    text_en: The press knowledge corner has 73 unresolved sources.
+  - id: asrp-press.k-corpus#t14
+    text_en: The press knowledge corner had 194 sources before merging duplicates.
+  - id: asrp-press.k-corpus#t15
+    text_en: The press knowledge corner has 22 run records.
+- statement: asrp-press.k-evidence
+  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
+  theses:
+  - id: asrp-press.k-evidence#t1
+    text_en: Press has 681 findings at evidence level E0.
+  - id: asrp-press.k-evidence#t2
+    text_en: Press has 194 findings at evidence level E1.
+  - id: asrp-press.k-evidence#t3
+    text_en: Press has 161 core findings.
+  - id: asrp-press.k-evidence#t4
+    text_en: Press has 120 core findings at evidence level E0.
+  - id: asrp-press.k-evidence#t5
+    text_en: Press has 41 core findings at evidence level E1.
+  - id: asrp-press.k-evidence#t6
+    text_en: Press has 93 core findings with basis own-text.
+  - id: asrp-press.k-evidence#t7
+    text_en: Press has 68 core findings with basis study-text.
+  - id: asrp-press.k-evidence#t8
+    text_en: In a content hub, the `proven` status on an own-text finding means only that the document makes the statement.
+- statement: asrp-press.k-bridges
+  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  theses:
+  - id: asrp-press.k-bridges#t1
+    text_en: At press corner main snapshot a170b65 (2026-12-14), press document records hold 53 links to research.
+  - id: asrp-press.k-bridges#t2
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 24 press documents account for the links to research.
+  - id: asrp-press.k-bridges#t3
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 30 research links in press document records have relation same_topic.
+  - id: asrp-press.k-bridges#t4
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 10 research links in press document records have relation explains.
+  - id: asrp-press.k-bridges#t5
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 10 research links in press document records have relation qualifies.
+  - id: asrp-press.k-bridges#t6
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 2 research links in press document records have relation disputed_by.
+  - id: asrp-press.k-bridges#t7
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 1 research link in press document records has relation hypothesis_source.
+  - id: asrp-press.k-bridges#t8
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 43 research links in press document records have thematic strength.
+  - id: asrp-press.k-bridges#t9
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 10 research links in press document records have direct strength.
+  - id: asrp-press.k-bridges#t10
+    text_en: At press corner main snapshot a170b65 (2026-12-14), the target corner for all 53 research links in press document records is research-hub.
+  - id: asrp-press.k-bridges#t11
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 38 press document records have verification status pass.
+  - id: asrp-press.k-bridges#t12
+    text_en: At press corner main snapshot a170b65 (2026-12-14), 17 press document records have verification status pending.
+  - id: asrp-press.k-bridges#t13
+    text_en: At the earlier press corner snapshot 4c0ae33 (2026-12-09), press document records hold 33 links from 13 documents.
+  - id: asrp-press.k-bridges#t14
+    text_en: At the earlier press corner snapshot 4c0ae33 (2026-12-09), 11 press document records have verification status pass.
+  - id: asrp-press.k-bridges#t15
+    text_en: At the earlier press corner snapshot 4c0ae33 (2026-12-09), 12 press document records have verification status pending.
+- statement: asrp-press.k-checks
+  revision: efa5aad2bba03257e482d67962b066d13e9bd4e3940e62bf8d1383826ac930bb
+  theses:
+  - id: asrp-press.k-checks#t1
+    text_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard 1.2 A11).'
+  - id: asrp-press.k-checks#t2
+    text_en: Money and legal-entity statements of the repository are not recorded.
+- statement: asrp-press.kc-retina-light-melatonin-chain
+  revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
+  theses:
+  - id: asrp-press.kc-retina-light-melatonin-chain#t1
+    text_en: The corpus repeats an unsourced claim about a light-to-melatonin mechanism.
+  - id: asrp-press.kc-retina-light-melatonin-chain#t2
+    text_en: In the recurring light-to-melatonin mechanism, the corpus says special retinal areas react to near-infrared and near-ultraviolet light.
+  - id: asrp-press.kc-retina-light-melatonin-chain#t3
+    text_en: In the recurring light-to-melatonin mechanism, the corpus says the retinal response drives serotonin synthesis.
+  - id: asrp-press.kc-retina-light-melatonin-chain#t4
+    text_en: In the recurring light-to-melatonin mechanism, the corpus says the retinal response drives melatonin synthesis after serotonin synthesis.
+  - id: asrp-press.kc-retina-light-melatonin-chain#t5
+    text_en: A 2023 news item in the corpus shortens the recurring mechanism to 'near-infrared light starts melatonin synthesis'.
+  - id: asrp-press.kc-retina-light-melatonin-chain#t6
+    text_en: No piece in the corpus names a source for the light-to-melatonin mechanism.
+- statement: asrp-press.kc-incandescent-lamp-basis-shifts
+  revision: 52bdc8e9f6bbe631356c5fb39fcb555b1e528b89c85e2bd82fc40e75d86f4426
+  theses:
+  - id: asrp-press.kc-incandescent-lamp-basis-shifts#t1
+    text_en: The 2022 text presents as general knowledge the statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum.
+  - id: asrp-press.kc-incandescent-lamp-basis-shifts#t2
+    text_en: The 2024 text attributes the statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum to studies by Banchenko and colleagues.
+  - id: asrp-press.kc-incandescent-lamp-basis-shifts#t3
+    text_en: Neither the 2022 nor the 2024 text names studies supporting the statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum.
+- statement: asrp-press.kc-sleep-as-health-lever
+  revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
+  theses:
+  - id: asrp-press.kc-sleep-as-health-lever#t1
+    text_en: The corpus presents sleep as a factor in general health and thinking.
+  - id: asrp-press.kc-sleep-as-health-lever#t2
+    text_en: The corpus says sleep deficit impairs memory, attention and immunity.
+  - id: asrp-press.kc-sleep-as-health-lever#t3
+    text_en: The corpus says sleep deficit raises disease risk.
+  - id: asrp-press.kc-sleep-as-health-lever#t4
+    text_en: The corpus says good sleep improves cognition and creativity.
+  - id: asrp-press.kc-sleep-as-health-lever#t5
+    text_en: The corpus says tracking body rhythms can predict disease.
+- statement: asrp-press.kc-lucid-dream-body-health-claims
+  revision: 78214ba545d6f3468d85f259c809afbb2903af4efe1ee87b1347e0fbfa044fb5
+  theses:
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t1
+    text_en: In his 2021 interview, Banchenko presents lucid dreams as a control interface for autonomic processes.
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t2
+    text_en: In his 2021 interview, Banchenko attributes rejuvenation to lucid dreams.
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t3
+    text_en: In his 2021 interview, Banchenko attributes restored memory to lucid dreams.
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t4
+    text_en: In his 2021 interview, Banchenko attributes the ability to learn languages and martial arts to lucid dreaming.
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t5
+    text_en: In his 2024 interview, Banchenko expects sleep correction and lucid dreams to enable treatment without drugs.
+  - id: asrp-press.kc-lucid-dream-body-health-claims#t6
+    text_en: Banchenko's 2021 and 2024 interviews name no source for the claims about what lucid dreams can do for the body and health or for the expectation of treatment without drugs through sleep correction and lucid dreams.
+- statement: asrp-press.kc-dreams-carry-hidden-information
+  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  theses:
+  - id: asrp-press.kc-dreams-carry-hidden-information#t1
+    text_en: The idea that dreams carry information that can be decoded recurs in the corpus.
+  - id: asrp-press.kc-dreams-carry-hidden-information#t2
+    text_en: The 2021 statement claims that all dreams are prophetic.
+  - id: asrp-press.kc-dreams-carry-hidden-information#t3
+    text_en: The 2021 statement claims that only algorithms to decode dreams are lacking.
+  - id: asrp-press.kc-dreams-carry-hidden-information#t4
+    text_en: The 2023 statement presents an AI model trained on a dream database as revealing hidden patterns in dreams.
+  - id: asrp-press.kc-dreams-carry-hidden-information#t5
+    text_en: The 2024 statement predicts that the group's work will yield a new generation of highly accurate dream books.
+  - id: asrp-press.kc-dreams-carry-hidden-information#t6
+    text_en: The 2021 statement on prophetic dreams predates the ASRP forecasting papers.
+- statement: asrp-press.kc-who-leads-the-field
+  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  theses:
+  - id: asrp-press.kc-who-leads-the-field#t1
+    text_en: In 2021, Banchenko said Russia had no large official dream research, unlike the USA.
+  - id: asrp-press.kc-who-leads-the-field#t2
+    text_en: In 2021, Banchenko said Japan, the USA and Europe led dream research.
+  - id: asrp-press.kc-who-leads-the-field#t3
+    text_en: The 2024 account in the press corpus says French researchers led dream research.
+  - id: asrp-press.kc-who-leads-the-field#t4
+    text_en: The 2024 account in the press corpus says the USA followed the French researchers in dream research.
+  - id: asrp-press.kc-who-leads-the-field#t5
+    text_en: The 2024 account in the press corpus says others were catching up in dream research.
+  - id: asrp-press.kc-who-leads-the-field#t6
+    text_en: In 2021, Banchenko said Russia held primacy in wireless neurointerfaces and biological communication.
+  - id: asrp-press.kc-who-leads-the-field#t7
+    text_en: The descriptions of leadership in dream research and in wireless neurointerfaces and biological communication differ by topic without contradiction.
+- statement: asrp-press.kc-finland-diet-story-unreferenced
+  revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
+  theses:
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t1
+    text_en: The corpus repeatedly invokes Finland as evidence on diet.
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t2
+    text_en: The corpus has two separate source records for its references to Finland as evidence on diet.
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t3
+    text_en: One corpus piece refers to unnamed studies 'in many countries, for example Finland' that it says link food quality to chronic disease.
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t4
+    text_en: Another corpus piece retells a Finnish regional diet intervention that the piece says raised life expectancy.
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t5
+    text_en: Neither corpus piece names a study for the evidence on diet involving Finland.
+  - id: asrp-press.kc-finland-diet-story-unreferenced#t6
+    text_en: The corpus gives no reference for the evidence on diet involving Finland.
+- statement: asrp-press.kc-dream-sync-lucid-result-diverges
+  revision: 17dcbe524cde5af757860e45a560851141e2e3638ababc42748997489df08e0b
+  theses:
+  - id: asrp-press.kc-dream-sync-lucid-result-diverges#t1
+    text_en: The 2023 column says dreams synchronised 'including lucid dreams'.
+  - id: asrp-press.kc-dream-sync-lucid-result-diverges#t2
+    text_en: The 2024 news item says the number of lucid dreams did not increase.
+  - id: asrp-press.kc-dream-sync-lucid-result-diverges#t3
+    text_en: The study reports that the number of lucid dreams went from 62 to 48.
+  - id: asrp-press.kc-dream-sync-lucid-result-diverges#t4
+    text_en: The corpus characterises the 2023 column and the 2024 news item on lucid dreams as differing in emphasis and says both accounts can hold without contradiction.
+- statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  theses:
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t1
+    text_en: By number of citing documents, ASRP's Banchenko Algorithm study is the most-used source in the corpus.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t2
+    text_en: The corpus cites ASRP's Banchenko Algorithm study in 4 documents.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t3
+    text_en: The 2023-09 account cites the Banchenko Algorithm study in support of its claim that programmers led in entering lucid dreams.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t4
+    text_en: The 2023-09 account cites the Banchenko Algorithm study in support of its claim that programmers had longer dreams.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t5
+    text_en: The 2023-09 account cites the Banchenko Algorithm study in support of its claim that programmers had brighter dreams.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t6
+    text_en: The 2023-06 account cites the Banchenko Algorithm study as the basis of the AI dream ecosystem.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t7
+    text_en: The 2024-01 account cites the Banchenko Algorithm study for the claim that pineal calcification is the main cause of sleep disorder in healthy elderly people.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t8
+    text_en: The research hub records the Banchenko Algorithm study as an induction study of 18 volunteers.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t9
+    text_en: The research hub records 11 dropouts in the Banchenko Algorithm study.
+  - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t10
+    text_en: The research hub records the Banchenko Algorithm study as using self-report.
+- statement: asrp-press.kc-implicit-science-catch-all
+  revision: b66c8889722dca8aee989809a52cb9a00b673443f4c164d3170c6ad29f4be54f
+  theses:
+  - id: asrp-press.kc-implicit-science-catch-all#t1
+    text_en: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice.'
+  - id: asrp-press.kc-implicit-science-catch-all#t2
+    text_en: In the corpus, 75 findings rest only on implicit sources such as unnamed 'latest scientific data', 'research shows' and 'American scientists'.
+  - id: asrp-press.kc-implicit-science-catch-all#t3
+    text_en: Findings resting only on implicit sources appear in 18 of 23 corpus documents.
+  - id: asrp-press.kc-implicit-science-catch-all#t4
+    text_en: Of the 75 corpus findings that rest only on implicit sources, 22 are core.

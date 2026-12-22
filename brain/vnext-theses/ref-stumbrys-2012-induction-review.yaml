@@ -1,0 +1,33 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-stumbrys-2012-induction-review
+statements:
+- statement: ref-stumbrys-2012-induction-review.record
+  revision: e444ff72d1ab1b5bab197dcea626aabd86722b2c10e67d2a504bbcf877dc2343
+  theses:
+  - id: ref-stumbrys-2012-induction-review.record#t1
+    text_en: Crossref and PubMed (PMID 22841958) list the article in Consciousness and Cognition 21(3):1456-1475.
+  - id: ref-stumbrys-2012-induction-review.record#t2
+    text_en: Crossref and PubMed (PMID 22841958) give Sept 2012 as the article's publication date.
+  - id: ref-stumbrys-2012-induction-review.record#t3
+    text_en: Crossref listed 115 citing works for the article in Consciousness and Cognition 21(3):1456-1475 on 2026-11-20.
+- statement: ref-stumbrys-2012-induction-review.finding
+  revision: b5ba0895af49f63cddafba2ea587762decf0c2bf44f01692d2173206e33dd96f
+  theses:
+  - id: ref-stumbrys-2012-induction-review.finding#t1
+    text_en: The abstract describes a systematic review of 35 studies on lucid-dream induction.
+  - id: ref-stumbrys-2012-induction-review.finding#t2
+    text_en: The abstract reports that the systematic review included 11 sleep-laboratory studies.
+  - id: ref-stumbrys-2012-induction-review.finding#t3
+    text_en: The abstract reports that the systematic review included 24 field studies.
+  - id: ref-stumbrys-2012-induction-review.finding#t4
+    text_en: The abstract reports that the systematic review covered 26 cognitive techniques.
+  - id: ref-stumbrys-2012-induction-review.finding#t5
+    text_en: The abstract reports that the systematic review covered 11 external stimulation techniques.
+  - id: ref-stumbrys-2012-induction-review.finding#t6
+    text_en: The abstract reports that the systematic review covered 1 drug.
+  - id: ref-stumbrys-2012-induction-review.finding#t7
+    text_en: The abstract describes the methodological quality of the lucid-dream induction studies as "relatively low".
+  - id: ref-stumbrys-2012-induction-review.finding#t8
+    text_en: The abstract states, "None of the induction techniques were verified to induce lucid dreams reliably and consistently".
+  - id: ref-stumbrys-2012-induction-review.finding#t9
+    text_en: The abstract describes some of the induction techniques as looking promising.

@@ -1,0 +1,29 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-laberge-2000-lucid-dreaming
+statements:
+- statement: ref-laberge-2000-lucid-dreaming.doi
+  revision: 0612edcb3e3db9162bf415f16e2a4ca90b89d35e6d10ca4274d197452f37b50c
+  theses:
+  - id: ref-laberge-2000-lucid-dreaming.doi#t1
+    text_en: 'LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 2000, pp. 962-964, has DOI 10.1017/S0140525X00574020.'
+  - id: ref-laberge-2000-lucid-dreaming.doi#t2
+    text_en: The Crossref check on 2026-12-21 found a matching title for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t3
+    text_en: The Crossref check on 2026-12-21 found a matching author for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t4
+    text_en: The Crossref check on 2026-12-21 found a matching year for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t5
+    text_en: The Crossref check on 2026-12-21 found a matching volume for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t6
+    text_en: The Crossref check on 2026-12-21 found a matching issue for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t7
+    text_en: The Crossref check on 2026-12-21 found matching pages for DOI 10.1017/S0140525X00574020.
+  - id: ref-laberge-2000-lucid-dreaming.doi#t8
+    text_en: 'LaBerge''s "Lucid dreaming: Evidence and methodology" (DOI 10.1017/S0140525X00574020) is an external work, NOT an ASRP work.'
+- statement: ref-laberge-2000-lucid-dreaming.what-it-is
+  revision: 611d2e3307b4c3d1f1aa5a28299ce4821e8af5d1b552adbfe050df5b85ee5d38
+  theses:
+  - id: ref-laberge-2000-lucid-dreaming.what-it-is#t1
+    text_en: The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6) as a Brief Report, not an experiment.
+  - id: ref-laberge-2000-lucid-dreaming.what-it-is#t2
+    text_en: 'RULE: For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).'

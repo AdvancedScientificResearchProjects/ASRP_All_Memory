@@ -1,0 +1,46 @@
+format: asrp.memory/vnext-theses-1
+entity: jambyl-childhood-encounter
+statements:
+- statement: jambyl-childhood-encounter.setting
+  revision: 9cf1dd0fd8e7e3eaade539b1b4572e3ed942122a464549e4f3ce6cd685ef10ec
+  theses:
+  - id: jambyl-childhood-encounter.setting#t1
+    text_en: The author of the Jambul childhood-encounter account says the encounter happened on one summer evening in the city of Jambul (now Taraz).
+  - id: jambyl-childhood-encounter.setting#t2
+    text_en: The Jambul childhood-encounter account does not state the year of the encounter.
+- statement: jambyl-childhood-encounter.life-divider
+  revision: a7d97f521af78d099e1a41367036e1e87090cfeea4152580ae2fc2295446f7ab
+  theses:
+  - id: jambyl-childhood-encounter.life-divider#t1
+    text_en: The author says the Jambyl childhood encounter lasted roughly 15 minutes.
+  - id: jambyl-childhood-encounter.life-divider#t2
+    text_en: The author says the Jambyl childhood encounter divided his life into before and after.
+- statement: jambyl-childhood-encounter.object-description
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  theses:
+  - id: jambyl-childhood-encounter.object-description#t1
+    text_en: The witness describes a silent, silvery object made up of a few stepped discs.
+  - id: jambyl-childhood-encounter.object-description#t2
+    text_en: The witness describes the object as about four metres across.
+  - id: jambyl-childhood-encounter.object-description#t3
+    text_en: The witness describes the object as about one metre high.
+  - id: jambyl-childhood-encounter.object-description#t4
+    text_en: The witness says the object passed within arm's reach.
+  - id: jambyl-childhood-encounter.object-description#t5
+    text_en: The witness says the object first looked like a low-flying An-2 aircraft and then like a giant bird.
+- statement: jambyl-childhood-encounter.aftermath
+  revision: b08bcdcdb2aff1558507b5fe0bd0ce380a4f1fbdeaf36c9d45d26e377852ce77
+  theses:
+  - id: jambyl-childhood-encounter.aftermath#t1
+    text_en: The author says he ran into the house shouting after the encounter with the object.
+  - id: jambyl-childhood-encounter.aftermath#t2
+    text_en: The author says he found only broken branches in the poplars where the object left.
+  - id: jambyl-childhood-encounter.aftermath#t3
+    text_en: The author says he later regretted not observing and sketching the object calmly.
+- statement: jambyl-childhood-encounter.rational-explanation-search
+  revision: b791f579b89d0bee68913a4e79052a37a1073b4767edff4c5538a9cb8b2b3908
+  theses:
+  - id: jambyl-childhood-encounter.rational-explanation-search#t1
+    text_en: The author of the Jambyl childhood encounter account says that while writing he tried to find the most rational earthly origin of the object from the encounter.
+  - id: jambyl-childhood-encounter.rational-explanation-search#t2
+    text_en: The author of the Jambyl childhood encounter account promises the result of his search for the most rational earthly origin of the object in the next part.

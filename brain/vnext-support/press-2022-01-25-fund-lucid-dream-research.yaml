@@ -1,6 +1,17 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: press-2022-01-25-fund-lucid-dream-research
 rows:
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: source
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t1
 - statement: press-2022-01-25-fund-lucid-dream-research.what
   slot: source
   position: 0
@@ -11,8 +22,42 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t2
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: source
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t3
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: source
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t4
+  note: 'pointer off: line 7'
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: source
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t5
+  note: 'pointer off: line 19'
 - statement: press-2022-01-25-fund-lucid-dream-research.what
   slot: also
   position: 0
@@ -21,9 +66,57 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t1
+  note: 'pointer off: line 37'
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: also
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t2
+  note: 'pointer off: line 37'
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: also
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t3
+  note: 'pointer off: line 37'
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: also
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t4
+  note: 'pointer off: line 37'
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  slot: also
+  position: 0
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.what#t5
   note: 'pointer off: line 37'
 - statement: press-2022-01-25-fund-lucid-dream-research.ihna-joint-project
   slot: source
@@ -57,10 +150,158 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L13
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t1
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t2
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t3
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t4
+  note: 'pointer off: line 21'
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t5
+  note: 'pointer off: line 21'
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t6
+  note: 'pointer off: line 21'
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t7
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t8
+  note: 'pointer off: line 21'
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t9
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t10
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t11
+  note: 'pointer off: line 21'
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t12
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  slot: source
+  position: 0
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.history-refs#t13
+- statement: press-2022-01-25-fund-lucid-dream-research.obe-claim
+  slot: source
+  position: 0
+  revision: ac8575271685762487bd6085d09787f7907d4c1040ca21ac2c72d5b1d9b256a2
+  source_id: s-d7ea765393ef159de9f4017fed088ea68e8cb551d40f51374fbaacf011280a50
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2022-01-25-fund-lucid-dream-research.obe-claim#t1
+  note: 'pointer off: line 33'
 - statement: press-2022-01-25-fund-lucid-dream-research.obe-claim
   slot: source
   position: 0
@@ -69,7 +310,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
+  thesis: press-2022-01-25-fund-lucid-dream-research.obe-claim#t2
   note: 'pointer off: line 33'

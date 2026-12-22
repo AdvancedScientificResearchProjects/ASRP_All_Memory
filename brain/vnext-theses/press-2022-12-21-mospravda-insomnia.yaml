@@ -1,0 +1,42 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2022-12-21-mospravda-insomnia
+statements:
+- statement: press-2022-12-21-mospravda-insomnia.what
+  revision: 740231b3070252cf44eadbb99d965fa8b50abca9b9a4785b7e1952020dc76816
+  theses:
+  - id: press-2022-12-21-mospravda-insomnia.what#t1
+    text_en: Alena Bodrienko conducted the Moskovskaya Pravda (mospravda.ru) interview dated 2022-12-21.
+  - id: press-2022-12-21-mospravda-insomnia.what#t2
+    text_en: A long explainer on insomnia follows the Moskovskaya Pravda interview dated 2022-12-21.
+  - id: press-2022-12-21-mospravda-insomnia.what#t3
+    text_en: The archive marks the Moskovskaya Pravda interview dated 2022-12-21 live on 2026-07-10.
+  - id: press-2022-12-21-mospravda-insomnia.what#t4
+    text_en: A shorter self-hosted version of the insomnia explainer that followed the Moskovskaya Pravda interview is dated 2023-02-28.
+  - id: press-2022-12-21-mospravda-insomnia.what#t5
+    text_en: No outside original was found for the shorter self-hosted insomnia explainer dated 2023-02-28.
+- statement: press-2022-12-21-mospravda-insomnia.daylight-advice
+  revision: 770e0a932d97640f9210cc81252e9e16304f89c4f258008846e66871e9d9b14d
+  theses:
+  - id: press-2022-12-21-mospravda-insomnia.daylight-advice#t1
+    text_en: Banchenko says in the interview that night-sleep quality depends on daytime natural light.
+  - id: press-2022-12-21-mospravda-insomnia.daylight-advice#t2
+    text_en: Because Banchenko says night-sleep quality depends on daytime natural light, Banchenko advises in the interview spending as much time outside in daylight as possible in autumn and winter.
+  - id: press-2022-12-21-mospravda-insomnia.daylight-advice#t3
+    text_en: Banchenko advised in the interview that "the earlier a person falls asleep - the better".
+  - id: press-2022-12-21-mospravda-insomnia.daylight-advice#t4
+    text_en: Banchenko advised in the interview that people with chronic sleep problems should see a therapist first.
+- statement: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  revision: d9af94f63ab530085440fb3b54ffba2beda96223c2830420a66bb523c60b0ed6
+  theses:
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t1
+    text_en: 'Public claim in the interview: LED and mercury lamps "cause serious damage in terms of melatonin synthesis".'
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t2
+    text_en: The interview recommends red or incandescent lamps.
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t3
+    text_en: A 2023 SeverPost item quotes the claim that pharmaceutical melatonin "will reduce the synthesis of endogenous melatonin".
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t4
+    text_en: A 2023 SeverPost item quotes the claim that the reduction of endogenous melatonin synthesis from pharmaceutical melatonin is very dangerous because the reduction can lead to cancer.
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t5
+    text_en: 'Public claim in a 2024 postnews item: Pineal calcification is "the main cause of sleep disturbance in relatively healthy elderly people".'
+  - id: press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin#t6
+    text_en: The 2024 postnews item calls the identification of pineal calcification as "the main cause of sleep disturbance in relatively healthy elderly people" a discovery of the research team.

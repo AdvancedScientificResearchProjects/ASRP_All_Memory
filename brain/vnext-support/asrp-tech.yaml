@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-tech
 rows:
 - statement: asrp-tech.public-partner-count
@@ -71,8 +71,95 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: asrp-tech.site-collaborations-listed#t1
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t2
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t3
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t4
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t5
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t6
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t7
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t8
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-tech.site-collaborations-listed#t9
 - statement: asrp-tech.site-collaborations-listed
   slot: also
   position: 0

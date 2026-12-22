@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-grivtsova-stress-interview-2024
+statements:
+- statement: asrp-media-grivtsova-stress-interview-2024.method-described
+  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  theses:
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t1
+    text_en: Grivtsova describes using EEG diagnostics to find individual frequency characteristics.
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t2
+    text_en: Grivtsova describes manually selecting sinusoidal binaural rhythms to raise alpha power (8-13 Hz) in occipital leads.
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t3
+    text_en: Grivtsova describes sessions of 30 minutes.
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t4
+    text_en: Grivtsova describes a regimen of "30 to 60 or more" sessions.
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t5
+    text_en: Grivtsova cites R.A. Monroe (1975) as the origin of binaural stimulation.
+  - id: asrp-media-grivtsova-stress-interview-2024.method-described#t6
+    text_en: Grivtsova says, "A 15-year research period shows that the proposed method ... is effective in reducing anxiety and stress states".
+- statement: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  theses:
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t1
+    text_en: The sleep-physiology passage calls sleep spindles "alpha waves of 12-14 Hz".
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t2
+    text_en: The sleep-physiology passage dates Berger's first human EEG to 1928.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t3
+    text_en: The sleep-physiology passage says the brain "functions at a frequency of 20 Hz".
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t4
+    text_en: The claim identifies the sleep-physiology passage's descriptions of sleep spindles and brain frequency and its date for Berger's first human EEG as conflicting with standard sleep neurophysiology.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t5
+    text_en: The correction to the sleep-physiology passage identifies sleep spindles as sigma-band activity.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t6
+    text_en: The correction dates the recording of Berger's first human EEG to 1924.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t7
+    text_en: The correction dates the publication of Berger's first human EEG to 1929.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t8
+    text_en: The corrections to the sleep-physiology passage come from general neurophysiology.
+  - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors#t9
+    text_en: The corrections to the sleep-physiology passage are not sourced in this record.

@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: media-to-school-to-journal
+statements:
+- statement: media-to-school-to-journal.reinforce-claim
+  revision: e836d2e9bea923deffa40f1981ff024f06bff230c1d422dc6bea0cf9a0b637b7
+  theses:
+  - id: media-to-school-to-journal.reinforce-claim#t1
+    text_en: The ecosystem map claims that all sub-products reinforce each other.
+  - id: media-to-school-to-journal.reinforce-claim#t2
+    text_en: The ecosystem map claims that the bot feeds the forecasting system.
+  - id: media-to-school-to-journal.reinforce-claim#t3
+    text_en: The ecosystem map claims that the journal links to project repos.
+  - id: media-to-school-to-journal.reinforce-claim#t4
+    text_en: The ecosystem map claims that the media turns research into mass content.

@@ -1,0 +1,46 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-pavlov-2020-vacuum-diode
+statements:
+- statement: ref-pavlov-2020-vacuum-diode.record
+  revision: adec134c1f5f68c389a29c8b9502f8191b47dfbed38cd6229fb07c795977b845
+  theses:
+  - id: ref-pavlov-2020-vacuum-diode.record#t1
+    text_en: Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-7580), 2020 No. 4, pp. 115-125.
+  - id: ref-pavlov-2020-vacuum-diode.record#t2
+    text_en: Crossref gives 15 Dec 2020 as the publication date of the paper in Metafizika, 2020 No. 4, pp. 115-125.
+  - id: ref-pavlov-2020-vacuum-diode.record#t3
+    text_en: Crossref lists six authors for the paper in Metafizika, 2020 No. 4, pp. 115-125.
+  - id: ref-pavlov-2020-vacuum-diode.record#t4
+    text_en: Crossref showed 0 citing works for the paper in Metafizika, 2020 No. 4, pp. 115-125, on 2026-11-20.
+  - id: ref-pavlov-2020-vacuum-diode.record#t5
+    text_en: The paper in Metafizika, 2020 No. 4, pp. 115-125, is the only item of the hypercomplex knowledge base that carries a DOI.
+- statement: ref-pavlov-2020-vacuum-diode.finding
+  revision: 7bab51f4090ae1ef092773d8594d12c44441d4be5d992cdd6b399a27594672d3
+  theses:
+  - id: ref-pavlov-2020-vacuum-diode.finding#t1
+    text_en: According to the publisher page abstract, the article describes experiments on the high-current pulsed electron accelerator Terek-2.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t2
+    text_en: According to the publisher page abstract, the Terek-2 experiments "in their main features, reproduce the results obtained earlier in the Proton-21 laboratory".
+  - id: ref-pavlov-2020-vacuum-diode.finding#t3
+    text_en: According to the publisher page abstract, the Terek-2 experiments were motivated by an attempt to test the hyperbolic-lens idea proposed by the article's authors.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t4
+    text_en: The paper reports preliminary observations of anode destruction in the Terek-2 experiments.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t5
+    text_en: The paper reports preliminary observations of elements absent from the listed electrode composition in the Terek-2 experiments.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t6
+    text_en: The paper leaves the mechanism behind the preliminary Terek-2 observations open.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t7
+    text_en: The paper does not report a detected hyperbolic field in the Terek-2 experiments.
+  - id: ref-pavlov-2020-vacuum-diode.finding#t8
+    text_en: This pass did not check the standing of the Proton-21 results that the paper reports reproducing in their main features.
+- statement: ref-pavlov-2020-vacuum-diode.reading
+  revision: 7e564b096e236a4a3cd718dbf435a59483cfd0463dba0b60a3157c47dbc91831
+  theses:
+  - id: ref-pavlov-2020-vacuum-diode.reading#t1
+    text_en: The article appeared in a small university journal.
+  - id: ref-pavlov-2020-vacuum-diode.reading#t2
+    text_en: The article reports exploratory accelerator experiments motivated by the hyperbolic-geometry idea.
+  - id: ref-pavlov-2020-vacuum-diode.reading#t3
+    text_en: The accelerator experiments reported in the article do not experimentally confirm a hyperbolic field.
+  - id: ref-pavlov-2020-vacuum-diode.reading#t4
+    text_en: No replication of the accelerator experiments reported in the article is recorded.

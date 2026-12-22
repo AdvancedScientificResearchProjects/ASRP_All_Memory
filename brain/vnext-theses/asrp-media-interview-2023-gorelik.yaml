@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-interview-2023-gorelik
+statements:
+- statement: asrp-media-interview-2023-gorelik.what
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  theses:
+  - id: asrp-media-interview-2023-gorelik.what#t1
+    text_en: The long interview with Samuil Gorelik contains 6 questions.
+  - id: asrp-media-interview-2023-gorelik.what#t2
+    text_en: The interview with Samuil Gorelik covers sleep physiology, biorhythms, mathematics in science, ageing and prenosology (“donozology”).
+  - id: asrp-media-interview-2023-gorelik.what#t3
+    text_en: The interview with Samuil Gorelik lists 2023-05-25 as its publication date.
+  - id: asrp-media-interview-2023-gorelik.what#t4
+    text_en: The interview with Samuil Gorelik lists “Health and Sleep” as its topic.
+  - id: asrp-media-interview-2023-gorelik.what#t5
+    text_en: The byline for the interview with Samuil Gorelik credits an ASRP.media author.
+  - id: asrp-media-interview-2023-gorelik.what#t6
+    text_en: The byline for the interview with Samuil Gorelik credits Mykhailo Kapustin with translation and editing.
+  - id: asrp-media-interview-2023-gorelik.what#t7
+    text_en: The interviewer credits Samuil Gorelik with more than 600 scientific publications.
+- statement: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream
+  revision: 0c04c441e6ba225f0922af9de26db0823489dbe4b0886545fa28d8c033dd4dbc
+  theses:
+  - id: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t1
+    text_en: Asked about the shared dream in the Dorokhov interview, Gorelik says that a vote at the Academic Council, even of a highly respected university, is not yet proof of the shared-dream phenomenon.
+  - id: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t2
+    text_en: Gorelik says that a vote at the Academic Council, even of a highly respected university, is not yet proof of an explanation for the shared-dream phenomenon discussed in the Dorokhov interview.
+  - id: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t3
+    text_en: Gorelik urges great caution about the shared-dream topic until a hypothesis is objectively formulated and its consequences are tested and confirmed by direct or indirect experiments.
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  theses:
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t1
+    text_en: Gorelik treats the effect of external rhythmic influences (light, sound, temperature) on sleep phases as established.
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t2
+    text_en: Gorelik treats light as the strongest signal for circadian rhythms.
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t3
+    text_en: Gorelik treats isolation experiments as evidence of a roughly 24-hour cycle.
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t4
+    text_en: Gorelik says one isolation experiment showed a 25-hour cycle.
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t5
+    text_en: Gorelik proposes, as his own untested idea, that gut microflora may act as a co-synchroniser.
+  - id: asrp-media-interview-2023-gorelik.rhythms-accepted#t6
+    text_en: Gorelik proposes his own untested “Bermuda Triangle” infrasound hypothesis, which he calls unconfirmed.
+- statement: asrp-media-interview-2023-gorelik.astrology-no
+  revision: 19da0f6cbaff38bbc13771bea24c772bf7b1c728e18ad30b9dfc25b968f43fb0
+  theses:
+  - id: asrp-media-interview-2023-gorelik.astrology-no#t1
+    text_en: Gorelik says of astrology that “artificially reviving it is not worth it”.
+  - id: asrp-media-interview-2023-gorelik.astrology-no#t2
+    text_en: Gorelik expects that studying life cycles against astronomical rhythms could ground better forecasting methods.

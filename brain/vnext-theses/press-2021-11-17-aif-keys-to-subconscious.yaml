@@ -1,0 +1,20 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2021-11-17-aif-keys-to-subconscious
+statements:
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  theses:
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t1
+    text_en: Banchenko says in the article that a person can influence their health in a lucid dream.
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t2
+    text_en: Banchenko says in the article that the health effects a person can achieve in a lucid dream can extend as far as rejuvenating their body.
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t3
+    text_en: Banchenko says in the article that the health effects a person can achieve in a lucid dream can extend as far as recovering lost memory.
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t4
+    text_en: Banchenko says in the article that a person can "learn a foreign language" in a lucid dream.
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t5
+    text_en: Banchenko says in the article, "Absolutely all dreams are prophetic".
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t6
+    text_en: Banchenko says in the article that mastering lucid dreaming takes at most two years.
+  - id: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t7
+    text_en: Banchenko says in the article that "over a thousand techniques" for lucid dreaming exist.

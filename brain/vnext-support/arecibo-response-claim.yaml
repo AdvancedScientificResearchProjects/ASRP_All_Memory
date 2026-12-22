@@ -1,6 +1,51 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: arecibo-response-claim
 rows:
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: source
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-b6f23ecf280dc2bdc2fa41b7eaa5840f332b9925584999feaa851946801cf527
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t1
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: source
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-b6f23ecf280dc2bdc2fa41b7eaa5840f332b9925584999feaa851946801cf527
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t2
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: source
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-b6f23ecf280dc2bdc2fa41b7eaa5840f332b9925584999feaa851946801cf527
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t3
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: source
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-b6f23ecf280dc2bdc2fa41b7eaa5840f332b9925584999feaa851946801cf527
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t4
+  note: 'pointer off: line 61'
 - statement: arecibo-response-claim.chilbolton-2001
   slot: source
   position: 0
@@ -9,34 +54,128 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L49
+  thesis: arecibo-response-claim.chilbolton-2001#t5
+  note: 'pointer off: line 59'
 - statement: arecibo-response-claim.chilbolton-2001
   slot: also
   position: 0
   revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
   source_id: s-7e1c469646ebc48b8c83bf15818e4406e3829b99a98ecf2267372694e31a62e1
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L61
+  thesis: arecibo-response-claim.chilbolton-2001#t1
+  note: 'pointer off: line 49'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-7e1c469646ebc48b8c83bf15818e4406e3829b99a98ecf2267372694e31a62e1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t2
+  note: 'pointer off: line 49'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-7e1c469646ebc48b8c83bf15818e4406e3829b99a98ecf2267372694e31a62e1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t3
+  note: 'pointer off: line 49'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-7e1c469646ebc48b8c83bf15818e4406e3829b99a98ecf2267372694e31a62e1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t4
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 0
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-7e1c469646ebc48b8c83bf15818e4406e3829b99a98ecf2267372694e31a62e1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t5
+  note: 'pointer off: line 67'
 - statement: arecibo-response-claim.chilbolton-2001
   slot: also
   position: 1
   revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
   source_id: s-0c9c560c25a21d3e482314035f44a2d710d9939e4773cf61d2c1fcaa6464755f
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L67
+  thesis: arecibo-response-claim.chilbolton-2001#t1
+  note: 'pointer off: line 59'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 1
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-0c9c560c25a21d3e482314035f44a2d710d9939e4773cf61d2c1fcaa6464755f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t2
+  note: 'pointer off: line 65'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 1
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-0c9c560c25a21d3e482314035f44a2d710d9939e4773cf61d2c1fcaa6464755f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t3
+  note: 'pointer off: line 65'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 1
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-0c9c560c25a21d3e482314035f44a2d710d9939e4773cf61d2c1fcaa6464755f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t4
+  note: 'pointer off: line 65'
+- statement: arecibo-response-claim.chilbolton-2001
+  slot: also
+  position: 1
+  revision: 2516ddfed92e04bce7aa3bdb37830d6b63f69ea4ab2331bbe2ac8f3d4952f04e
+  source_id: s-0c9c560c25a21d3e482314035f44a2d710d9939e4773cf61d2c1fcaa6464755f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.chilbolton-2001#t5
 - statement: arecibo-response-claim.reply-content-reading
   slot: source
   position: 0
@@ -45,10 +184,57 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L73
+  thesis: arecibo-response-claim.reply-content-reading#t1
+- statement: arecibo-response-claim.reply-content-reading
+  slot: source
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-e7937c46b651714c1ff94e0a0373fdb597d99ad51017a2449a6f5f3099e654f4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t2
+  note: 'pointer off: line 79'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: source
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-e7937c46b651714c1ff94e0a0373fdb597d99ad51017a2449a6f5f3099e654f4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t3
+  note: 'pointer off: line 79'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: source
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-e7937c46b651714c1ff94e0a0373fdb597d99ad51017a2449a6f5f3099e654f4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t4
+  note: 'pointer off: line 85'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: source
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-e7937c46b651714c1ff94e0a0373fdb597d99ad51017a2449a6f5f3099e654f4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t5
+  note: 'pointer off: line 85'
 - statement: arecibo-response-claim.reply-content-reading
   slot: also
   position: 0
@@ -57,10 +243,56 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L79
+  thesis: arecibo-response-claim.reply-content-reading#t1
+  note: 'pointer off: line 73'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-5a79db7bce09d54ae89216fbd572a066fce60a3e91ef998480a775483768c0d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t2
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-5a79db7bce09d54ae89216fbd572a066fce60a3e91ef998480a775483768c0d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t3
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-5a79db7bce09d54ae89216fbd572a066fce60a3e91ef998480a775483768c0d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t4
+  note: 'pointer off: line 85'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 0
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-5a79db7bce09d54ae89216fbd572a066fce60a3e91ef998480a775483768c0d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t5
+  note: 'pointer off: line 85'
 - statement: arecibo-response-claim.reply-content-reading
   slot: also
   position: 1
@@ -69,10 +301,56 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L85
+  thesis: arecibo-response-claim.reply-content-reading#t1
+  note: 'pointer off: line 73'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 1
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-34b11bf22ce3de760a25a4e572e17409278592569a05ad80f96b64988e219e38
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t2
+  note: 'pointer off: line 79'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 1
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-34b11bf22ce3de760a25a4e572e17409278592569a05ad80f96b64988e219e38
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t3
+  note: 'pointer off: line 79'
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 1
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-34b11bf22ce3de760a25a4e572e17409278592569a05ad80f96b64988e219e38
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t4
+- statement: arecibo-response-claim.reply-content-reading
+  slot: also
+  position: 1
+  revision: 47f6a2172e1e0bc63d2898e65c54e93285b244dc9116e9858f73e74e628616d9
+  source_id: s-34b11bf22ce3de760a25a4e572e17409278592569a05ad80f96b64988e219e38
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.reply-content-reading#t5
 - statement: arecibo-response-claim.crabwood-2002
   slot: source
   position: 0
@@ -83,8 +361,42 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L13
+  thesis: arecibo-response-claim.crabwood-2002#t1
+- statement: arecibo-response-claim.crabwood-2002
+  slot: source
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-4ee9fd8fd83dffa06861059bd34d85224ecf2ef54de73449b7d65375ddd6d57c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t2
+  note: 'pointer off: line 25'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: source
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-4ee9fd8fd83dffa06861059bd34d85224ecf2ef54de73449b7d65375ddd6d57c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t3
+- statement: arecibo-response-claim.crabwood-2002
+  slot: source
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-4ee9fd8fd83dffa06861059bd34d85224ecf2ef54de73449b7d65375ddd6d57c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t4
+  note: 'pointer off: line 27'
 - statement: arecibo-response-claim.crabwood-2002
   slot: also
   position: 0
@@ -95,8 +407,44 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L25
+  thesis: arecibo-response-claim.crabwood-2002#t1
+  note: 'pointer off: line 13'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-887c60a5b3e8bd79bb4eb511dba7eb1c45873243483ceb6c74e77e201dcfb6dd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t2
+  note: 'pointer off: line 13'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-887c60a5b3e8bd79bb4eb511dba7eb1c45873243483ceb6c74e77e201dcfb6dd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t3
+  note: 'pointer off: line 13'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 0
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-887c60a5b3e8bd79bb4eb511dba7eb1c45873243483ceb6c74e77e201dcfb6dd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t4
+  note: 'pointer off: line 27'
 - statement: arecibo-response-claim.crabwood-2002
   slot: also
   position: 1
@@ -107,8 +455,44 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L27
+  thesis: arecibo-response-claim.crabwood-2002#t1
+  note: 'pointer off: line 13'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 1
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-d70e454b4d1b2e851f48fb9bbc6bf87433df472a78e38f9b65e12bec6b1cc9c0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t2
+  note: 'pointer off: line 25'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 1
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-d70e454b4d1b2e851f48fb9bbc6bf87433df472a78e38f9b65e12bec6b1cc9c0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t3
+  note: 'pointer off: line 13'
+- statement: arecibo-response-claim.crabwood-2002
+  slot: also
+  position: 1
+  revision: fa432ed2541e8689ddb7e959c08371e1560de2a4e5bf55020f06b664e80b3c13
+  source_id: s-d70e454b4d1b2e851f48fb9bbc6bf87433df472a78e38f9b65e12bec6b1cc9c0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: arecibo-response-claim.crabwood-2002#t4
+  note: 'pointer off: line 25'
 - statement: arecibo-response-claim.information-war-claim
   slot: source
   position: 0
