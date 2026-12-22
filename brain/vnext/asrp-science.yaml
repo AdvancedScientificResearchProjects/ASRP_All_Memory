@@ -10,11 +10,19 @@ metadata:
 sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c: sources/science-documents/guide/JOURNAL.md:9
+  s-bee4587162d58a414f15592dbc98456f687792da19f5383551c2fbc9712bd66d: sources/science-documents/guide/JOURNAL.md:13
+  s-d3e12ebe8aa54dd15d968f56c514eda62255e73bf0c3e792709db869bdb3c7d1: sources/science-documents/guide/JOURNAL.md:16
+  s-7326175380a772c2e117784107541a13e558026aa888d230836e5acc1acf9d77: sources/science-documents/guide/JOURNAL.md:17
+  s-8ed0e6bf1a6d56abe2dfad4b6580d087f3c69bec41ea9c5ecb44cb09a257e8aa: sources/science-documents/guide/JOURNAL.md:18
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
+  s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
+  s-89f41be38a6576bd5e81aa79d3baa107081f79ea15eff8caa681cb24acd8b2be: sources/science-documents/guide/ETHICS.md:16
   s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800: https://doi.org/10.66082/asrp-2026-002
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
   s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de: sources/research-hub/metadata.yaml:600
+  s-cab28324b4f076443f0b4fa555d6690b6d4481f9a8d61bdbbdb6bfbfa13aab2b: sources/science-documents/documents/README.md:13-15
   s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2: https://api.crossref.org/works/10.66082/asrp-2026-003
   s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25: https://api.crossref.org/prefixes/10.66082
   s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d: https://api.crossref.org/works/10.66082/asrp-2026-001
@@ -26,7 +34,7 @@ sources:
   s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c: https://asrp.science/
 statements:
 - id: asrp-science.self-published-journal
-  revision: 3b2379c8dffc4c6450ce28adddadb18f7a828257e611c2526ec9b88e04a72e28
+  revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
   order:
   - id
   - claim
@@ -66,6 +74,36 @@ statements:
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bee4587162d58a414f15592dbc98456f687792da19f5383551c2fbc9712bd66d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d3e12ebe8aa54dd15d968f56c514eda62255e73bf0c3e792709db869bdb3c7d1
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7326175380a772c2e117784107541a13e558026aa888d230836e5acc1acf9d77
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8ed0e6bf1a6d56abe2dfad4b6580d087f3c69bec41ea9c5ecb44cb09a257e8aa
       relation: cited
       support: unknown
       availability: unknown
@@ -131,7 +169,7 @@ statements:
     ledger: S-JRN-3
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
-  revision: 5dbb471bf0f1b5d97e97b218f49c45f86c2b0762880133c020291c3cf8c986b4
+  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
   order:
   - id
   - claim
@@ -174,6 +212,18 @@ statements:
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-89f41be38a6576bd5e81aa79d3baa107081f79ea15eff8caa681cb24acd8b2be
       relation: cited
       support: unknown
       availability: unknown
@@ -537,7 +587,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: asrp-science.three-doi-articles
-  revision: 97a45744bf4c97b1b6d9e96b64ca152bbd376f33a3a53e6d41bcc5f41ac86712
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
   order:
   - id
   - claim
@@ -582,6 +632,12 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cab28324b4f076443f0b4fa555d6690b6d4481f9a8d61bdbbdb6bfbfa13aab2b
       relation: cited
       support: unknown
       availability: unknown
@@ -778,4 +834,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: c6554e01e7713de3f7b1eb5954439213debdcd7705fc90513b1274ca7a13d435
+checksum: 49c86a7dca7fcf560822b9ea852d569a6968e1d077d034e2b0c9763a5e62773e

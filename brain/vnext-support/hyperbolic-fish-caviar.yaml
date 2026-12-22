@@ -1,0 +1,52 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-fish-caviar
+rows:
+- statement: hyperbolic-fish-caviar.osf-prereg-jgt3h
+  slot: source
+  position: 0
+  revision: 42831d34e158cc6b5bd95b2d8627f4c7c4cb9ff0f71b395e267f8c67caeb66ce
+  source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: covers fish-caviar; declared 2026-04-22; OSF node jgt3h is a yeast project, created 2026-03-28; no fish-caviar
+    mention'
+- statement: hyperbolic-fish-caviar.osf-prereg-jgt3h
+  slot: also
+  position: 0
+  revision: 42831d34e158cc6b5bd95b2d8627f4c7c4cb9ff0f71b395e267f8c67caeb66ce
+  source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: doi.org resolved to JS-only OSF shell, no readable text
+- statement: hyperbolic-fish-caviar.hub-readme-declared
+  slot: source
+  position: 0
+  revision: 77ea1eb5c6ae093980e8532605208b28d7aed057801b14bb6ac1646aa92b6f6b
+  source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 43: fish caviar planned pre-registration 2026-04-22, status not recorded'
+- statement: hyperbolic-fish-caviar.hub-readme-declared
+  slot: also
+  position: 0
+  revision: 77ea1eb5c6ae093980e8532605208b28d7aed057801b14bb6ac1646aa92b6f6b
+  source_id: s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 108: identical planned_en entry in metadata families hyperbolic-field'
