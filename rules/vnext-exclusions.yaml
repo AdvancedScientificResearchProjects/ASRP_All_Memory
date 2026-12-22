@@ -1,0 +1,4 @@
+# ADR-0014 step 1-2: public fact documents that the v-next projection cannot represent.
+# Each entry: path (brain/facts/<file>.yaml) and reason. Source data is never changed to pass the check.
+# A listed document must really fail to project; the check rejects entries that are no longer needed.
+[]

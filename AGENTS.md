@@ -23,7 +23,8 @@
 - **Check.** Согласованность номеров/дат между файлами обеспечена устройством: каждый номер живёт в одном факте
   (`brain/facts/`), страницы ссылаются на него `[f:…]`. `python3 tools/check.py --schema` (схема, ссылки страниц, PII) · `python3 tools/check.py <файл>` (речь
   наружу) · `python3 tools/check.py --cites` (источники существуют, строки в пределах файла).
-  Перед PR также: `python3 tools/check_visibility.py` (видимость) · `python3 tools/build_public.py --check` (сгенерированные
+  Перед PR также: `python3 tools/vnext_corpus.py` (после любой правки `brain/facts/`: обновляет копию `brain/vnext/`, ADR-0014;
+  входит и в `python3 tools/build_public.py`) · `python3 tools/check_visibility.py` (видимость) · `python3 tools/build_public.py --check` (сгенерированные
   файлы актуальны) · `python3 -m unittest discover -s tests` (все тесты; CI их не запускает) ·
   `python3 tools/page_drift.py origin/main` (строки страниц, которые цитируют изменённые факты, — перечитать).
 
