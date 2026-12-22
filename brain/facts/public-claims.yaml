@@ -325,23 +325,21 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  claim: "Public claim (tproger.ru guest article by ASRP's CTO, 2023-09-05; reposted on Astana Hub): the article
-    presents lucid dreams as part of the confirmed result (\"including cases of lucid dreams\")."
+  claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
+    hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
+    AI model "demonstrated a statistically significant increase in accuracy".'
   status: refuted
   source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
   also:
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   - https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   as_of: '2023-09-05'
-  checked: '2026-12-22'
-  external: caveat
-  say_en: "A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper
-    reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader
-    conclusions about dream synchronisation."
-  say_ru: "Гостевая статья автора ASRP 2023 года подаёт осознанные сны как часть подтверждённого результата; собственная
-    статья ASRP сообщает, что осознанных снов больше не стало, и называет механизм гипотезой. Более широких выводов о
-    синхронизации снов эта статья не устанавливает."
-  supersedes: public-claims.dream-sync-confirmed-2023@2026-11-21
+  checked: '2026-11-21'
+  external: 'no'
+  say_en: 'Contradicted by ASRP''s own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared
+    daytime topics showed up more often in the dream reports of seven people.'
+  say_ru: 'Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.'
+  supersedes: null
   origin: agent:2026-11-21
   basis: press vs ASRP paper (full text)
   support: contradicted
@@ -350,9 +348,6 @@ facts:
   - press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
   - pub-dream-synchronisation.lucid-dreams-did-not-rise
   - pub-dream-synchronisation.mechanism-is-hypothesis-only
-  note: "New version 2026-12-22 (lawyer-agent decision R04, packet 10): the refuted thesis is narrowed to the
-    lucid-dream part; the article's wider statements (synchronisation confirmed; AI accuracy) are outside this
-    refutation."
 - id: public-claims.seven-person-sync-2024
   claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ...
     We managed to combine dream elements in a group of seven people."'

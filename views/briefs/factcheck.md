@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (13)
+## Refuted claims - correction shown (12)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -23,9 +23,8 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 </details>
 
-<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (3)</summary>
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (2)</summary>
 
-- Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation. (caveat) <sub>[public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
 - Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
 - Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 

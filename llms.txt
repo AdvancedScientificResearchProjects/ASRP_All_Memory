@@ -977,7 +977,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.darpa-tesla-accreditations | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | public-claims.dream-matching-database-2023 | 2023-06-16 | 2026-12-21 | — | unverifiable |
 | public-claims.dream-matching-stack-2023 | 2023-06-16 | 2026-11-21 | — | unverifiable |
-| public-claims.dream-sync-confirmed-2023 | 2023-09-05 | 2026-12-22 | — | unverifiable |
+| public-claims.dream-sync-confirmed-2023 | 2023-09-05 | 2026-11-21 | — | unverifiable |
 | public-claims.drug-free-treatment-2024 | 2024-06-10 | 2026-11-21 | — | unverifiable |
 | public-claims.dubna-115-in-2010 | 2025-12-09 | 2026-11-21 | — | unverifiable |
 | public-claims.dubna-psycholinguistic-note-2025 | 2025-12-09 | 2026-11-21 | — | unverifiable |

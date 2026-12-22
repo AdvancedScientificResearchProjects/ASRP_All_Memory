@@ -35844,13 +35844,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023"
    },
    "identifier": "public-claims.dream-sync-confirmed-2023",
-   "text": "Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation.",
+   "text": "Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41",
    "dateCreated": "2023-09-05",
-   "dateModified": "2026-12-22",
+   "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.dream-sync-confirmed-2023",
    "sameAs": [],
    "isPartOf": {
@@ -35858,7 +35858,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: caveat"
+    "external use: no"
    ]
   },
   {

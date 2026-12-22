@@ -953,7 +953,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  revision: 4ce43f78454525dfdaa4758c33b0fbb6dce2d182003417cbd70383b20c01fcbd
+  revision: b2dba7797e3061898786e83739cb3a2e1f212253292fd6fd420be589757d5bc3
   order:
   - id
   - claim
@@ -971,24 +971,21 @@ statements:
   - support
   - area
   - refs
-  - note
   assertion:
-    claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): the article presents
-      lucid dreams as part of the confirmed result ("including cases of lucid dreams").'
+    claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
+      hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
+      AI model "demonstrated a statistically significant increase in accuracy".'
     status: refuted
-    external: caveat
-    say_en: A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports
-      that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions
-      about dream synchronisation.
-    say_ru: Гостевая статья автора ASRP 2023 года подаёт осознанные сны как часть подтверждённого результата; собственная
-      статья ASRP сообщает, что осознанных снов больше не стало, и называет механизм гипотезой. Более широких выводов о синхронизации
-      снов эта статья не устанавливает.
+    external: 'no'
+    say_en: 'Contradicted by ASRP''s own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say:
+      shared daytime topics showed up more often in the dream reports of seven people.'
+    say_ru: 'Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.'
   qualifiers:
     as_of: '2023-09-05'
-    checked: '2026-12-22'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-21
-    supersedes: public-claims.dream-sync-confirmed-2023@2026-11-21
+    supersedes: null
   measurement: {}
   evidence:
     source:
@@ -1022,8 +1019,6 @@ statements:
     - press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
     - pub-dream-synchronisation.lucid-dreams-did-not-rise
     - pub-dream-synchronisation.mechanism-is-hypothesis-only
-    note: 'New version 2026-12-22 (lawyer-agent decision R04, packet 10): the refuted thesis is narrowed to the lucid-dream
-      part; the article''s wider statements (synchronisation confirmed; AI accuracy) are outside this refutation.'
 - id: public-claims.seven-person-sync-2024
   revision: 8ec737c47ba13af68e40baea6624a3b04ae347897eb6b877868681b95cf5e62e
   order:
@@ -2966,4 +2961,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 7332ea729ab7dd2f10e2b3c39cb392401b9c914fe670af29fe84ee3c57a7d428
+checksum: 11e938fa043b014b9427b89c8765cecbc2c9c42eb26a6faa8525546483f1d451

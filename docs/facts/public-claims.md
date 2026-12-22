@@ -154,13 +154,12 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 ### `public-claims.dream-sync-confirmed-2023`
 
-Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation.
+Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 
-- **Status:** refuted · **as of** 2023-09-05 · checked 2026-12-22 · external: caveat
+- **Status:** refuted · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
-- **Say (EN):** Original claim refuted. Correction — A 2023 guest article by an ASRP author presents lucid dreams as part of a confirmed result; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis. The paper does not establish broader conclusions about dream synchronisation.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Гостевая статья автора ASRP 2023 года подаёт осознанные сны как часть подтверждённого результата; собственная статья ASRP сообщает, что осознанных снов больше не стало, и называет механизм гипотезой. Более широких выводов о синхронизации снов эта статья не устанавливает.
-- **Replaces:** `public-claims.dream-sync-confirmed-2023@2026-11-21`
+- **Say (EN):** Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.drug-free-treatment-2024"></a>
