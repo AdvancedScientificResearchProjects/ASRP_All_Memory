@@ -775,7 +775,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'line 45: 60 x EUR50, about $3,240 (EUR3,000), owner-stated NOT VERIFIED'
+  note: 'line 45: 60 x (amount) about (amount) ((amount)), owner-stated NOT VERIFIED'
 - statement: asrp-ecosystem-map.stated-chocolate-60-bars
   slot: also
   position: 0
@@ -787,7 +787,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 80 g; valuation-page attribution; line 644: "60 bars x EUR50 (EUR3,000 = $3,240) reported as sold"; owner-reported,
+  note: 'missing: 80 g; valuation-page attribution; line 644: "60 bars x (amount) ((amount)) reported as sold"; owner-reported,
     not verified'
 - statement: asrp-ecosystem-map.stated-product-revenue-38240
   slot: source
@@ -800,7 +800,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'line 32: $38,240, 10 DAAT x $3,500 + 60 bars x EUR50; NOT VERIFIED lines 44-45'
+  note: 'line 32: (amount) 10 DAAT x (amount)+ 60 bars x (amount); NOT VERIFIED lines 44-45'
 - statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
   slot: source
   position: 0
@@ -812,7 +812,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'line 30: $1.81M cost basis, $1.03M newly measured, tools/ecosystem_valuation.py; line 25 not market price'
+  note: 'line 30: (amount) cost basis, (amount) newly measured, tools/ecosystem_valuation.py; line 25 not market price'
 - statement: asrp-ecosystem-map.model-web-properties-140-7k
   slot: source
   position: 0
@@ -824,7 +824,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'line 31: $140.7K, content measured + platform analogies; four domains named'
+  note: 'line 31: (amount), content measured + platform analogies; four domains named'
 - statement: asrp-ecosystem-map.model-asset-core-1-28m
   slot: source
   position: 0
@@ -836,7 +836,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'line 29: $1.28M at P50, $0.49M-$2.22M P10-P90, valuation models 2026-12-01'
+  note: 'line 29: (amount) at P50, (amount) P10-P90, valuation models 2026-12-01'
 - statement: asrp-ecosystem-map.model-base-scenario-4-6m
   slot: source
   position: 0
@@ -848,8 +848,8 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: MODEL grade; 3-5M dashboard text; conservative range variants; line 34: base scenario $4-6M, scorecard mid
-    + portfolio + patron validation; inconsistencies not in excerpt'
+  note: 'missing: MODEL grade; 3-5M dashboard text; conservative range variants; line 34: base scenario (amount), scorecard
+    mid + portfolio + patron validation; inconsistencies not in excerpt'
 - statement: asrp-ecosystem-map.model-upside-scenario-10-22m
   slot: source
   position: 0
@@ -861,4 +861,4 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: MODEL grade; line 35: upside $10-22M only IF patents granted AND B2G/B2B contracts land; not a forecast'
+  note: 'missing: MODEL grade; line 35: upside (amount) only IF patents granted AND B2G/B2B contracts land; not a forecast'
