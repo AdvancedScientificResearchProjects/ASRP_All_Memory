@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `inspira-x` · kind `project` · 3 public facts (1 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/inspira-x.yaml`](../../brain/facts/inspira-x.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#inspira-x--inspira-x) · [chronology](../chronology.md) (1 dated event) · [research context](#research-context)
+
+> Study history · [English](../../views/evolution/study-inspira-x.md) · [Русский](../../views/ru/evolution/study-inspira-x.md)
+
 <!-- /build_public:nav -->
 
 # Inspira-X

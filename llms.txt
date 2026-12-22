@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1147 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1148 facts
 > with source (path:line) and status, 441 curated links and 229 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
@@ -9,6 +9,14 @@
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.md): overview, counts, honesty rules, start-here table (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md))
 - [AGENTS](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/AGENTS.md): the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws
 - [Company](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/company.md): the whole picture of ASRP
+
+## Before quoting a claim
+- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.
+- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.
+- For `caveat`, keep every qualification. For `ok`, external quotation is allowed.
+- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. Never substitute the raw `text` or `claim`.
+- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.
+- Before publishing, run `python3 tools/check.py <file>` on the draft.
 
 ## By audience
 - Journalist: [Media brief](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/briefs/media.md)
@@ -78,6 +86,8 @@
 - [ADR-0013](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0013-owner-hub-of-a-property.md): Owner hub of a property: dates and stages come from the profile hub (accepted; in Russian)
 - [ADR-0014](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0014-facts-v-next.md): Reversible fact projection v-next (unknown; in Russian)
 - [ADR-0015](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0015-evidence-provenance.md): Evidence provenance in the public map (proposed; in Russian)
+- [ADR-0016](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0016-conflicts-registry.md): Registry of contradictions and open questions in memory (proposed; in Russian)
+- [ADR-0017](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/decisions/ADR-0017-properties-by-type.md): Properties by entity type: applications, courses, studies (proposed; in Russian)
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP studies, publications, reports and patent applications
@@ -165,7 +175,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | arcanum12th-education.courses-catalog-licence | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-open-gaps | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-repo-public | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| arcanum12th-education.hub-article-counts-disagree | 2026-11-20 | 2026-11-21 | — | unverifiable |
+| arcanum12th-education.hub-article-counts-disagree | 2026-12-19 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.hub-layers | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | arcanum12th-education.landing-cross-promotes-media | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | arcanum12th-education.lessons-zero-8-of-14 | 2026-07-09 | 2026-11-20 | — | unverifiable |
@@ -387,7 +397,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.ot-temnoj-2025-08-10 | 2025-08-10 | 2026-11-20 | — | unverifiable |
 | asrp-media.outlets-tally-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.outside-voices-register | 2025-12-09 | 2026-11-21 | — | unverifiable |
-| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-11-20 | — | unverifiable |
+| asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | asrp-media.press-archive-61-entries-2026-12-14 | 2026-12-14 | 2026-12-21 | — | unverifiable |
 | asrp-media.repetition-pattern-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.site-about-scope | 2026-07-09 | 2026-11-21 | — | unverifiable |
@@ -522,6 +532,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | direct-sales-daat.c6-realised | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | direct-sales-daat.stated-10-units-prepaid | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | doe-los-alamos.c22-first-reader | 2026-11-19 | 2026-11-20 | — | current |
+| drift-patent.application-number | 2026-07-14 | 2026-12-21 | — | unverifiable |
 | ecp-2026-04-04-session.definition | 2026-11-19 | 2026-12-20 | — | current |
 | ecp-2026-04-04-session.session-2026-04-04 | 2026-04-04 | 2026-11-19 | — | current |
 | ecp-protocol.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
@@ -910,13 +921,13 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-gms-gfs-whitepaper.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
 | pub-gms-gfs-whitepaper.marketing-date-oct-2024 | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.p9khu-not-article-doi | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
-| pub-gms-gfs-whitepaper.published-2025-01 | 2025-01 | 2026-12-20 | 2027-12-20 | current |
+| pub-gms-gfs-whitepaper.published-2025-01 | 2025-01 | 2026-12-21 | 2027-12-21 | current |
 | pub-gms-gfs-whitepaper.submit-accept-2024-12 | 2026-11-20 | 2026-11-20 | 2027-11-20 | current |
 | pub-grivtsova-stress.dates-and-pages | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-grivtsova-stress.doi | 2026-07-14 | 2026-11-20 | 2027-11-20 | current |
+| pub-grivtsova-stress.doi | 2026-07-14 | 2026-12-21 | 2027-12-21 | current |
 | pub-grivtsova-stress.no-group-statistics | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-grivtsova-stress.osf-trbq5-dead | 2026-12-21 | 2026-12-21 | 2027-12-21 | current |
-| pub-grivtsova-stress.published-2024 | 2024 | 2026-12-20 | 2027-12-20 | current |
+| pub-grivtsova-stress.published-2024 | 2024 | 2026-12-21 | 2027-12-21 | current |
 | pub-grivtsova-stress.state-transfer-not-tested | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-grivtsova-stress.venue-status-2026-11-20 | 2026-11-20 | 2026-11-21 | 2027-05-20 | current |
 | pub-inspira-x-validation.c18-design | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
@@ -931,7 +942,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | pub-inspira-x-validation.text-table-mismatches | 2025-09-13 | 2026-11-20 | 2027-11-20 | current |
 | pub-inspira-x-validation.training-protocol | 2025-09-13 | 2026-11-20 | 2027-11-20 | current |
 | pub-lucid-dreaming-induction.control-group-is-dropouts | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
-| pub-lucid-dreaming-induction.date-2023-vs-2022 | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
+| pub-lucid-dreaming-induction.date-2023-vs-2022 | 2026-11-19 | 2026-12-21 | 2027-12-21 | current |
 | pub-lucid-dreaming-induction.doi | 2026-11-19 | 2026-11-20 | 2027-11-20 | current |
 | pub-lucid-dreaming-induction.health-claim-single-case | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
 | pub-lucid-dreaming-induction.licence-cc-by | 2026-11-20 | 2026-11-21 | 2027-11-21 | current |
@@ -975,7 +986,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.first-media-interviews-2023 | 2023-03-10 | 2026-11-21 | — | unverifiable |
 | public-claims.gfs-beats-aladdin-2025 | 2025-09-17 | 2026-11-21 | — | unverifiable |
 | public-claims.gfs-hackathon-win | 2025-09 | 2026-11-21 | — | unverifiable |
-| public-claims.gfs-presented-hackathon-2025 | 2025-09-11 | 2026-11-21 | — | unverifiable |
+| public-claims.gfs-presented-hackathon-2025 | 2025-09-11 | 2026-12-21 | — | unverifiable |
 | public-claims.group-baikonur-kennedy-2025 | 2025-09-17 | 2026-11-21 | — | unverifiable |
 | public-claims.hr-systems-used-2024 | 2024-12-05 | 2026-11-21 | — | unverifiable |
 | public-claims.hyperbolic-no-dark-matter-2025 | 2025-03-12 | 2026-11-21 | — | unverifiable |
@@ -998,7 +1009,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | public-claims.obe-room-accuracy-2022 | 2022-01-25 | 2026-11-21 | — | unverifiable |
 | public-claims.padova-conference-2024 | 2024-06-10 | 2026-12-21 | — | unverifiable |
 | public-claims.pineal-calcification-insomnia-2024 | 2024-01-10 | 2026-11-21 | — | unverifiable |
-| public-claims.press-third-party-mentions | 2026-07-10 | 2026-11-21 | — | unverifiable |
+| public-claims.press-third-party-mentions | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | public-claims.prestigious-british-journal-2023 | 2023-09-11 | 2026-11-21 | — | unverifiable |
 | public-claims.programmers-led-induction-2023 | 2023-09-02 | 2026-11-21 | — | unverifiable |
 | public-claims.psionic-medicine-2025 | 2025-08-10 | 2026-11-21 | — | unverifiable |
@@ -1183,7 +1194,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | tesla-business-program.accreditation | 2025-08-22 | 2026-11-20 | — | unverifiable |
 | tesla-business-program.accredited-2025-08-22 | 2025-08-22 | 2026-11-19 | — | unverifiable |
 | theta-hackathon-berlin.c12-win | 2026-08-11 | 2026-08-11 | — | current |
-| theta-hackathon-berlin.gfs-presented-2025-09-11 | 2025-09-11 | 2026-12-20 | — | current |
+| theta-hackathon-berlin.gfs-presented-2025-09-11 | 2025-09-11 | 2026-12-21 | — | current |
 | three-dimensional-time.definition | 2026-11-19 | 2026-12-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-doi | 2026-07-14 | 2026-11-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-reception | 2026-11-20 | 2026-11-21 | — | unverifiable |

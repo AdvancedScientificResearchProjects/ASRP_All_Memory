@@ -13,4 +13,3 @@ facts:
   say_en: ECP is a perception protocol whose result has no random baseline.
   say_ru: 'Внутреннее: ECP — протокол восприятия, результат без случайного baseline.'
   supersedes: null
-  origin: closed ASRP materials

@@ -20,3 +20,5 @@
 - [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md) · E1 · supports
 - [`qtdsa.c24-readme-only`](evolution/qtdsa.c24-readme-only.md) · E1 · partial
 - [`uap-reverse-engineering.s-uap-1`](evolution/uap-reverse-engineering.s-uap-1.md) · E1 · partial
+
+[Истории гипотез в повестке](../../pages/research-agenda.ru.md)

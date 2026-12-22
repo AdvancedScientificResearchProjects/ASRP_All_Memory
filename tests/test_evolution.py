@@ -31,6 +31,24 @@ class HistoryTest(unittest.TestCase):
         for patch in [dict(support="partial"), dict(availability="pointer_off"), dict(preferred=False)]:
             self.assertEqual(fold(row(), self.review | patch)["rank"], "normal")
 
+    def test_another_source_cannot_extend_an_editorial_choice(self):
+        later = self.review | row(3, "reviewed") | {
+            "source": "second", "link": "https://example.org/second", "preferred": False,
+        }
+        for due, expected in [(None, "normal"), ("2026-02-13", "normal"),
+                              ("2026-02-14", "normal"), ("2026-02-15", "preferred")]:
+            selected = self.review.copy()
+            if due:
+                selected["review_due"] = due
+            else:
+                del selected["review_due"]
+            with self.subTest(review_due=due):
+                state = fold(row(), selected, later)
+                self.assertEqual(state["freshness"], "fresh")
+                self.assertEqual(state["rank"], expected)
+                renewed = later | {"preferred": True}
+                self.assertEqual(fold(row(), selected, renewed)["rank"], "preferred")
+
     def test_retraction(self):
         old = [row(), self.review]
         state = fold(*old, row(3, "retracted", target="2"))

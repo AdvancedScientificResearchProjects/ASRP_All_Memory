@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from closed_sources import MAP, MASK, ROOT, closed_refs  # noqa: E402
+from closed_sources import MAP, MASK, ROOT, closed_refs, read_map, write_map  # noqa: E402
 
 DUMP = dict(allow_unicode=True, sort_keys=False, width=120)
 
@@ -73,9 +73,7 @@ def main():
         if undecided:
             sys.exit(f"refusing to write: {len(undecided)} facts with a closed reference have no reviewed decision, "
                      f"e.g. {', '.join(undecided[:5])}")
-    cmap = (yaml.safe_load(MAP.read_text()) if MAP.exists() else None) or {}
-    cmap.setdefault("facts", {})
-    cmap.setdefault("links", {})
+    cmap = read_map(MAP)
     moved, kept, links, missing = [], [], 0, []
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = yaml.safe_load(f.read_text()) or {}
@@ -108,9 +106,13 @@ def main():
         ls = yaml.safe_load(p.read_text()) or []
         hit = False
         for l in ls:
-            if any(closed_refs(s) for s in _strings(l)):
-                key = f"{name}:{l.get('from')}|{l.get('type')}|{l.get('to')}"
-                orig = mask_record(l)
+            key = f"{name}:{l.get('from')}|{l.get('type')}|{l.get('to')}"
+            settled = l.get("source") == MASK and key in cmap["links"]   # mapped mask: never unmask `source`
+            rest = {k: v for k, v in l.items() if k != "source"} if settled else l
+            if any(closed_refs(s) for s in _strings(rest)):
+                orig = mask_record(rest)
+                if settled:
+                    l.update(rest)
                 cmap["links"][key] = {**cmap["links"].get(key, {}), **orig}
                 links += 1; hit = True
         if a.write and hit:
@@ -121,10 +123,7 @@ def main():
         if a.write:
             sys.exit("refusing to write: every fact with a closed reference needs a reviewed decision")
     if a.write:
-        MAP.parent.mkdir(parents=True, exist_ok=True)
-        MAP.write_text("# Exact closed references behind `closed ASRP materials` in the public tree (ADR-0009 D9).\n"
-                       "# Written by tools/mask_closed_sources.py; keys: fact id, or <strong|weak>:<from>|<type>|<to>.\n"
-                       + yaml.safe_dump(cmap, **DUMP))
+        write_map(cmap, MAP)
 
 
 def _strings(o):

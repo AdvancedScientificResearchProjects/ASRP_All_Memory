@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `asrp-art` · kind `project` · 1 public facts (0 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/asrp-art.yaml`](../../brain/facts/asrp-art.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpart--asrp-art) · [research context](#research-context)
+
+> Study history · [English](../../views/evolution/study-asrp-art.md) · [Русский](../../views/ru/evolution/study-asrp-art.md)
+
 <!-- /build_public:nav -->
 
 # ASRP.art

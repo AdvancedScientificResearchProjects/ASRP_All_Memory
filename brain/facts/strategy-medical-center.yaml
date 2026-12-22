@@ -13,7 +13,6 @@ facts:
   say_en: Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre).
   say_ru: Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено).
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   also:
   - closed ASRP materials

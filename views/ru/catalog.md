@@ -7,7 +7,7 @@
 
 # Каталог нейронов (248)
 
-[История свидетельств](evolution.md)
+[История свидетельств](evolution.md) · [Противоречия и открытые вопросы](conflicts.md)
 
 ## channel (24)
 
@@ -176,7 +176,7 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | unknown |
-| `drift-patent` | Досье патентной заявки — ПЛАТФОРМА НЕЙРОИНТЕГРАЦИОННОГО ИЗОМОРФНОГО РЕЗОНАНСА ДЛЯ… | 0 | unknown |
+| `drift-patent` | Патентная заявка ASRP.drift (Казахстан) | 1 | unknown |
 
 ## person (8)
 

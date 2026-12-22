@@ -231,7 +231,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (7)</summary>
 
-- The Inspira-X article is a 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) is a 4-week, 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
 - Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
 - Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. (caveat) <sub>[pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
 - The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026. (caveat) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>
@@ -367,7 +367,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (3)</summary>
 
 - GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified. (caveat) <sub>[pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
-- The GMS/GFS whitepaper was published in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
+- The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03). (caveat) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025. (caveat) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
 </details>
@@ -603,7 +603,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies. (caveat) <sub>[arcanum12th-education.courses-catalog-groups](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
-- The school's public article archive holds 68 articles. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
+- The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
 - Half of the catalogued courses had no visible lessons at the 2026-07-09 extraction. (caveat) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
@@ -821,8 +821,8 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - UAP appears in media in 2025-08 as an interview. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
 - ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru. (caveat) <sub>[asrp-media.outlets-tally-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
 - ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods. (caveat) <sub>[asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
-- Of 29 archived press mentions, 24 were confirmed live and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
-- The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
+- The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
+- The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked. (caveat) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
 - Much of ASRP's outside media is its own material re-told in new outlets. (caveat) <sub>[asrp-media.repetition-pattern-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
 - ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...". (caveat) <sub>[asrp-media.site-about-scope](../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
 - ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025. (caveat) <sub>[asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
@@ -834,10 +834,10 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>asrp.tech</b> (5)</summary>
 
 - The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
-- GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
-- ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
+- The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025. (caveat) <sub>[asrp-tech.site-events-2025-2026](../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
 
 </details>
 

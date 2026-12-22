@@ -114,11 +114,13 @@ def render(root: Path) -> dict[Path, str]:
                     load = L(f"{n} independent blocks", f"независимые блоки, n = {n}")
                     prediction += " " + L(f"Block success rate >{q}%.", f"Доля успешных блоков >{q}%.")
                 grade = spec["level"]
-                items.append(f"- [{title_card}]({key}{ext}) · {load} · LEVEL_{grade}")
+                view = L("views/", "views/ru/") + f"evolution/agenda-{key}.md"
+                history = L("History", "История")
+                items.append(f"- [{title_card}]({key}{ext}) · {load} · LEVEL_{grade} · [{history}](../../{view})")
                 marker = L("Proposed", "Предложено") if plan else L("Test", "Проверка")
-                table.append(f"| [{title_card}](../docs/preregistration/{key}{ext}) | *{marker}* · {prediction} "
+                table.append(f"| [{title_card}](../docs/preregistration/{key}{ext}) · [{history}](../{view}) | *{marker}* · {prediction} "
                              f"| {test} | {text['record']} {cite(keys, '../')} |")
-                draft = [switch(key), f'# {title_card}', f'[{reg}](README{ext}) · [{title}](../../pages/{home})',
+                draft = [switch(key), f'# {title_card}', f'[{reg}](README{ext}) · [{title}](../../pages/{home}) · [{history}](../../{view})',
                     L('**OSF Preregistration · Draft · Secondary analysis of existing data**','**OSF Preregistration · Черновик · Вторичный анализ существующих данных**'),
                     L('## Study information and hypothesis','## Сведения об исследовании и гипотеза'),test + ' ' + prediction,
                     L('The prediction and decision rule are proposed here after seeing the cited summaries. Numbers described as reported below belong to those sources. No prospective claim.','Предсказание и правило решения предложены здесь после знакомства со сводками. Исходные числа ниже относятся к цитируемым записям. Проспективность не заявляется.'),

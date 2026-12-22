@@ -13,45 +13,45 @@
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Как на самом деле: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
-- Как на самом деле: Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+- Исходное утверждение опровергнуто. Поправка — Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
 
-- Как на самом деле: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
 
-- Как на самом деле: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
-- Как на самом деле: osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- Как на самом деле: osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (3)</summary>
 
-- Как на самом деле: Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
-- Как на самом деле: ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
-- Как на самом деле: Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
@@ -114,8 +114,8 @@
 
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
-- Утверждение (англ.): Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Открыто: Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Утверждение (англ.): For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Открыто: Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -144,7 +144,7 @@
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
@@ -188,13 +188,13 @@
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (1)</summary>
 
-- Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
-- Год публикации (2022 или 2023) не сведён. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
 - Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>

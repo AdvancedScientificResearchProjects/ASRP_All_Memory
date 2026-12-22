@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `asrp-media` · kind `project` · 44 public facts (8 documented, 35 stated, 1 open, 0 refuted) in [`brain/facts/asrp-media.yaml`](../../brain/facts/asrp-media.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#asrpmedia--asrp-media) · [chronology](../chronology.md) (3 dated events)
+
 <!-- /build_public:nav -->
 
 # ASRP.media
@@ -31,9 +33,8 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
   2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 ## External media activity, 2021-2026 (the whole picture)
-ASRP's outside media is its people writing or being quoted in outside outlets, plus ASRP's own channels. Independent
-reporting about ASRP's research was not found, in the archive or on the web [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology)
-[f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
+The review of 28 archive items found no independent reporting on ASRP research [f:press-mentions-archive-2021-2024.typology](../../docs/facts/press-mentions-archive-2021-2024.md#press-mentions-archive-2021-2024.typology).
+A separate search on 2026-11-21 found no independent coverage of ASRP for 2024–2026 [f:asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21).
 
 **By year** [f:asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21):
 

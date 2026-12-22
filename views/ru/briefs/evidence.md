@@ -38,8 +38,8 @@
 | education | 13 | 66 | 0 | 0 | 0 | 0 |
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 65 | 86 | 5 | 0 | 5 | 3 |
-| school-media-journal | 17 | 10 | 0 | 0 | 2 | 0 |
+| rnd | 65 | 87 | 5 | 0 | 5 | 3 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 0 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -230,13 +230,13 @@
 
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
-- Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+- Исходное утверждение опровергнуто. Поправка — Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля: из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет. (с оговоркой) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
-- osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
 
 </details>
 
@@ -299,9 +299,9 @@
 </details>
 
 
-### задокументировано (86)
+### задокументировано (87)
 
-Фактов: 86; строки — на страницах нейронов и в справках по ролям.
+Фактов: 87; строки — на страницах нейронов и в справках по ролям.
 
 
 ### заявлено (65)
@@ -346,19 +346,19 @@
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -395,14 +395,14 @@
 ### измерено (0)
 
 
-### задокументировано (10)
+### задокументировано (9)
 
-Фактов: 10; строки — на страницах нейронов и в справках по ролям.
+Фактов: 9; строки — на страницах нейронов и в справках по ролям.
 
 
-### заявлено (17)
+### заявлено (18)
 
-Фактов: 17; строки — на страницах нейронов и в справках по ролям.
+Фактов: 18; строки — на страницах нейронов и в справках по ролям.
 
 
 ### открыто (2)
@@ -469,7 +469,7 @@
 
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
-- osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей. (с оговоркой) <sub>[osf.prereg-jgt3h-2026-04-22](../../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
 
 </details>
 
@@ -712,11 +712,11 @@
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (7)</summary>
 
-- Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
-- ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
 - Все известные изотопы 115-го элемента распадаются меньше чем за секунду; стабильный изотоп не наблюдался. (с оговоркой) <sub>[uap-literature-base.moscovium-half-lives](../../../docs/facts/uap-literature-base.md#uap-literature-base.moscovium-half-lives)</sub>
 - NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35). (с оговоркой) <sub>[uap-literature-base.nasa-2023-no-et-source](../../../docs/facts/uap-literature-base.md#uap-literature-base.nasa-2023-no-et-source)</sub>
-- Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 - Разведка США насчитала 144 сообщения об UAP в 2021 году и 510 к августу 2022-го; большинство охарактеризованных оказались обыденными. (с оговоркой) <sub>[uap-literature-base.odni-report-counts](../../../docs/facts/uap-literature-base.md#uap-literature-base.odni-report-counts)</sub>
 - Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две профильные лаборатории. (с оговоркой) <sub>[uap-literature-base.ubatuba-precedent](../../../docs/facts/uap-literature-base.md#uap-literature-base.ubatuba-precedent)</sub>
 
@@ -725,9 +725,13 @@
 
 Нейроны без направления: фактов 125, не оцениваются.
 
+<a id="arithmetic-checks"></a>
+
 ## Воспроизводится ли расчёт?
 
 Сверка опубликованных чисел. Совпадение не подтверждает эффект независимо.
+
+[Карта доказательств](../evidence-map.md) показывает, какие записи опираются на одни и те же данные.
 
 - **[зависит от расчёта](../../../tools/reproductions/agro/sensitivity.tsv#L2)** · Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. [`hyperbolic-agricultural.reanalysis-area`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-area) · [код](../../../tools/reproductions/agro/reproduce.py)
 - **[недостаточно данных](../../../tools/reproductions/agro/results.tsv#L41)** · Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921. [`hyperbolic-agricultural.reanalysis-classifier`](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.reanalysis-classifier) · [код](../../../tools/reproductions/agro/reproduce.py)

@@ -46,7 +46,6 @@
   name: ASRPROMOS bot
   kind: channel
   direction: media
-  origin: closed ASRP materials
   facts: 0
   reason: empty node without demand; owner decision, round 4
   as_of: '2026-12-21'
