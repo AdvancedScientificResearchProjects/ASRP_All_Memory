@@ -34797,7 +34797,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated"
    },
    "identifier": "pub-inspira-x-validation.c18-validated",
-   "text": "Original claim refuted. Correction — The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.",
+   "text": "Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-inspira-x-validation"
    },
@@ -34811,7 +34811,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: no"
+    "external use: caveat"
    ]
   },
   {
