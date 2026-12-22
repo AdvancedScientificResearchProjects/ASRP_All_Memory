@@ -1,0 +1,318 @@
+format: asrp.memory/vnext-support-1
+entity: sixth-channel-tarot-spread-article-2020
+rows:
+- statement: sixth-channel-tarot-spread-article-2020.what-it-is
+  slot: source
+  position: 0
+  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  source_id: s-1bccbb3a80bec6447e28d1156d4769d68d2cf7f941810de23e9e3e85eee23806
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: EN/RU; 293 lines; signature; only spread; line 8 published_at 2020-09-23; line 13 course_id a20f38d9'
+- statement: sixth-channel-tarot-spread-article-2020.what-it-is
+  slot: also
+  position: 0
+  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  source_id: s-438e2540a1857b1096eba08f94eafdded69b659c944d1f126eb47f1b33f4f58e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: date; signature; only spread; line 13 course_id a20f38d9-61b8-44ea-a06f-b767384d1cba'
+- statement: sixth-channel-tarot-spread-article-2020.what-it-is
+  slot: also
+  position: 1
+  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  source_id: s-2b2221f18a047fc536a16669107a31d3ee23aea8538287b69861cc71d2fd3d66
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: course id; date; signature; reading rule; lines 242-248 layout for 6th Major Arcanum described'
+- statement: sixth-channel-tarot-spread-article-2020.what-it-is
+  slot: also
+  position: 2
+  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  source_id: s-12696fe81f76cefc7b67e90170da96b3889336afa86254a1f792a3a758b2b0aa
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: course id; date; only spread; line 290 photo by author Lord Banchenko Denis Yuryevich'
+- statement: sixth-channel-tarot-spread-article-2020.thesis
+  slot: source
+  position: 0
+  revision: 2c9889cbfa34470a7857a6ed00e8fd5504b0aa805d2f742aadc712152bd1479c
+  source_id: s-5e2b0fe35d78620b7e696a5e81ea258bb4414e8143468780427e87e4e036ae7e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: square of distance; same formulas; line 175: attachment is nothing but gravitational forces between subtle
+    bodies'
+- statement: sixth-channel-tarot-spread-article-2020.thesis
+  slot: also
+  position: 0
+  revision: 2c9889cbfa34470a7857a6ed00e8fd5504b0aa805d2f742aadc712152bd1479c
+  source_id: s-0dc3b4945b262bbb46e445bf16487a5691ae8ab009bae1d8af65c51596f8944f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: emotional attachment; same formulas; line 235: force inversely proportional to square of distance'
+- statement: sixth-channel-tarot-spread-article-2020.thesis
+  slot: also
+  position: 1
+  revision: 2c9889cbfa34470a7857a6ed00e8fd5504b0aa805d2f742aadc712152bd1479c
+  source_id: s-70ded81b29074d0d8d716542c1cf958bacddd78f678c2b2169323beef8acfb99
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: square of distance; calculated formulas; line 241: force depends on mass of subtle bodies'
+- statement: sixth-channel-tarot-spread-article-2020.spread-purpose
+  slot: source
+  position: 0
+  revision: 7425b11739de6f45ff6a62129022c2735b3c35882f6ea3bdacc91a5b4717f93b
+  source_id: s-0c572c650d8ab77b2549ac0d1a4f13776bad98ae0d4ad898825d58ff1f608b5b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 248 intended quote; line 262 completed deals by 15th Major Arcana
+- statement: sixth-channel-tarot-spread-article-2020.spread-purpose
+  slot: also
+  position: 0
+  revision: 7425b11739de6f45ff6a62129022c2735b3c35882f6ea3bdacc91a5b4717f93b
+  source_id: s-a30c2310f8ad08bb3d69c4a0cb42d5eb7d77fd0c655499d255218496d5e698f0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: intended quote; 15th spread for deals; line 229: attraction not complete interaction, 15th channel'
+- statement: sixth-channel-tarot-spread-article-2020.spread-purpose
+  slot: also
+  position: 1
+  revision: 7425b11739de6f45ff6a62129022c2735b3c35882f6ea3bdacc91a5b4717f93b
+  source_id: s-a9ff6d475fcdf7a415e99b8661a80363d6b5a0896fee8a3ef6834d867cd88915
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 262 deals assessed by 15th Major Arcana; line 248 intended quote in excerpt
+- statement: sixth-channel-tarot-spread-article-2020.spread-rule
+  slot: source
+  position: 0
+  revision: a94dd6c646a01b700a697a961d47b1da5270a270ed027b7239ca326664c1ffce
+  source_id: s-046caaf89dfa48cc58f37e68ebb0417c7e989d4d2341dd57620a2f09c0d53825
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: scheme from picture of card VI; line 268 left/right and less gravitational force left; line 254 effort of
+    will'
+- statement: sixth-channel-tarot-spread-article-2020.spread-rule
+  slot: also
+  position: 0
+  revision: a94dd6c646a01b700a697a961d47b1da5270a270ed027b7239ca326664c1ffce
+  source_id: s-0c572c650d8ab77b2549ac0d1a4f13776bad98ae0d4ad898825d58ff1f608b5b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: left/right rule; effort of will; line 248 layout scheme card 6 Rider-Waite deck'
+- statement: sixth-channel-tarot-spread-article-2020.spread-rule
+  slot: also
+  position: 1
+  revision: a94dd6c646a01b700a697a961d47b1da5270a270ed027b7239ca326664c1ffce
+  source_id: s-89f566dd2cb6d77db6c6af9c204cddd24ee7363153a715745f0fb9f6b80ea640
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: scheme source; left/right rule; line 254 each retains ability by effort of will to break away'
+- statement: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel
+  slot: source
+  position: 0
+  revision: 846ec7c418f61744dade2202ebc9427d1c86db67021a95cab116da51e627128f
+  source_id: s-a30c2310f8ad08bb3d69c4a0cb42d5eb7d77fd0c655499d255218496d5e698f0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 229 future relative to physical world; 15th channel; seen dream
+- statement: sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel
+  slot: also
+  position: 0
+  revision: 846ec7c418f61744dade2202ebc9427d1c86db67021a95cab116da51e627128f
+  source_id: s-5b6c112dc2881d6d33201753de9d084f70ab38283bab06cdf63124b3d89b4757
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Malkuth/Yesod/Netzach; slip; right-right; line 221 Hod Geburah Binah past; Netzach Chesed Chokmah future;
+    central pillar'
+- statement: sixth-channel-tarot-spread-article-2020.tree-time-columns
+  slot: source
+  position: 0
+  revision: a638593f1abeebabdfbcfbab047aa61b1d5bcffd6ab11e693fa4dfb2376dde2f
+  source_id: s-5b6c112dc2881d6d33201753de9d084f70ab38283bab06cdf63124b3d89b4757
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 221 columns; line 225 Malkuth, Yesod, Netzach dream state; "to the right" twice
+- statement: sixth-channel-tarot-spread-article-2020.tree-time-columns
+  slot: also
+  position: 0
+  revision: a638593f1abeebabdfbcfbab047aa61b1d5bcffd6ab11e693fa4dfb2376dde2f
+  source_id: s-21efa8d71f90d2b3ef5443a3358007daa68e19c36c7b8e0f2840e425f4c784e4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: column assignment; right-slip; line 225 Malkuth physical, Yesod etheric, Netzach subconscious dream state'
+- statement: sixth-channel-tarot-spread-article-2020.chakras-as-ports
+  slot: source
+  position: 0
+  revision: b7b42873c2423e108e9a50a8ca939517078be393bf9dd930ddb2a68645973eb3
+  source_id: s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 117 chakras similar to computer ports; line 129 assembly point
+- statement: sixth-channel-tarot-spread-article-2020.chakras-as-ports
+  slot: also
+  position: 0
+  revision: b7b42873c2423e108e9a50a8ca939517078be393bf9dd930ddb2a68645973eb3
+  source_id: s-975e4ca0ac9fd86aabaef7f63752eddd0566259451779e7e309e4b2e642aa5b5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 129 vision depends on assembly point; line 117 computer ports, astral body projection
+- statement: sixth-channel-tarot-spread-article-2020.chakras-as-ports
+  slot: also
+  position: 1
+  revision: b7b42873c2423e108e9a50a8ca939517078be393bf9dd930ddb2a68645973eb3
+  source_id: s-6f8b5ef77f91cee38b722c505e673e4466493df9f6c6be274a9dcc105e6bc749
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: computer ports quote; line 133 chakra seen as sphere in Astral Body; line 129 assembly point'
+- statement: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
+  slot: source
+  position: 0
+  revision: a38609eed7796c75b9834174844483d32894c05cdf5264e730190ef022f38133
+  source_id: s-43f68bb0c024f8c073f98f85e4b26b650b246f9a57709c22bf03b828313d2741
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: removal of element; 1902-1906 proposals; line 191 deliberately and universally falsified; line 205 Atsyukovsky'
+- statement: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
+  slot: also
+  position: 0
+  revision: a38609eed7796c75b9834174844483d32894c05cdf5264e730190ef022f38133
+  source_id: s-96b9495b41a1b2110a6ce8faf72d4a0161eb9a4c876309ca9fd4cbec1fc28537
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: falsified after 1907; Atsyukovsky; line 183 1906 table, element lighter than hydrogen Newtonium excluded'
+- statement: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
+  slot: also
+  position: 1
+  revision: a38609eed7796c75b9834174844483d32894c05cdf5264e730190ef022f38133
+  source_id: s-0b1e4c252f1a2d62dc1c71d9de323147724c93186d88bd8fbfba3c9885baf13e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: falsification; Newtonium; 1906 table; line 205 ether theory illuminated by Atsyukovsky'
+- statement: sixth-channel-tarot-spread-article-2020.magic-over-science
+  slot: source
+  position: 0
+  revision: 169c132c845d47e8fe8bee20401cb96f00309678fc587dc39f42c28cd6ec121f
+  source_id: s-c4c597cf5bf68a34326291a7efd83e7b86b4d9ea33e904f89a59fd2cbe8e9d0f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Gaia axiom; line 75 science is essentially just a special case of Magic'
+- statement: sixth-channel-tarot-spread-article-2020.magic-over-science
+  slot: also
+  position: 0
+  revision: 169c132c845d47e8fe8bee20401cb96f00309678fc587dc39f42c28cd6ec121f
+  source_id: s-2b8e9042a0b5876755a9832072ddbf907481663c150006436da60a52e397aaf9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: science special case of magic; line 35 Gaia hypothesis axiom and immutable fact'
+- statement: sixth-channel-tarot-spread-article-2020.service-price-line
+  slot: source
+  position: 0
+  revision: 59fce03b73ca32f3261a33eb47fe726e5814e864e581035dff5b52964ca99171
+  source_id: s-58f4df5d8db138aab3362adfb54cf2c3907948689ef65cae685b6cb997f1e34f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: year 2020; line 278: one to two hours; 0.37 XAU; any freely convertible currency; year 2020 not in excerpt'
