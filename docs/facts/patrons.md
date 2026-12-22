@@ -15,7 +15,7 @@ Founder-disclosed figure: the funding page gives patron community support of abo
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/FUNDING.md#L21
 - **Say (EN):** ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company.
 - **Говорить (RU):** Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено.
 - **Replaces:** `patrons.c4-165k@2026-07-14`
@@ -32,7 +32,7 @@ Not for outside use (status: stated): Patron contributions are founder-disclosed
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/FUNDING.md#L96
 - **Say (EN):** Not for outside use (status: stated): Patron contributions are founder-disclosed; payment records are not in the corpus.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -45,7 +45,7 @@ Not for outside use (status: stated): Patron contributions are founder-disclosed
 The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the "about $165k" figure is that sum rounded.
 
 - **Status:** proven · **as of** 2026-11-17 · checked 2026-12-21 · external: ok
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/FUNDING.md#L95
 - **Say (EN):** The patron figure is the sum of the public list on the company site.
 - **Говорить (RU):** Цифра по патронам - сумма публичного списка.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
