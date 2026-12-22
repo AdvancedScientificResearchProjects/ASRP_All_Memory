@@ -64,7 +64,7 @@ facts:
     value: 2                             # optional (ADR-0012): headline number of the claim
     unit: applications                   # optional (ADR-0012): unit of value (USD, count, families, …)
 ```
-Optional provenance fields ([ADR-0015](../decisions/ADR-0015-evidence-provenance.md), proposed) appear together on selected public facts.
+Optional provenance fields ([ADR-0015](../decisions/ADR-0015-evidence-provenance.md), accepted) appear together on selected public facts.
 `derived_from` is a non-empty list of distinct fact IDs or terminal references (`series:`, `doc:`, `doi:`).
 `independent_sources` is the number of distinct study series reachable through those references, including negative results.
 A document alone adds zero series. Absence means unassessed. External replication requires separate review.

@@ -203,7 +203,7 @@
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица | `accepted` 2026-12-21 |
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Хаб-владелец свойства: даты и стадии берутся из профильного хаба | `accepted` 2026-12-21 |
 | [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Модель фактов v-next | `unknown` |
-| [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `proposed` |
+| [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `accepted` 2026-12-22 |
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
 
