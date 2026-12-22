@@ -4,7 +4,7 @@ facts:
 - id: asrp-science.self-published-journal
   claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an
     earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review
-    report, submission date or acceptance date, and no ISSN was found - peer review is not documented; do NOT write 'peer-reviewed'.
+    report, submission date or acceptance date, and no ISSN was found as of 2026-07 - peer review is not documented; do NOT write 'peer-reviewed'.
   status: stated
   provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001
