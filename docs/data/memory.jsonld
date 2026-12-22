@@ -34518,7 +34518,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead"
    },
    "identifier": "pub-grivtsova-stress.osf-trbq5-dead",
-   "text": "Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the Grivtsova paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.",
+   "text": "Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
    },
@@ -35844,7 +35844,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023"
    },
    "identifier": "public-claims.dream-sync-confirmed-2023",
-   "text": "Original claim refuted. Correction — ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP's own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only.",
+   "text": "Original claim refuted. Correction — In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36052,7 +36052,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.gfs-hackathon-win"
    },
    "identifier": "public-claims.gfs-hackathon-win",
-   "text": "Original claim refuted. Correction — ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not so: ASRP's own Habr report describes a presentation and names no prize.",
+   "text": "Original claim refuted. Correction — A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP's CTO describes a presentation and names no prize.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36234,7 +36234,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026"
    },
    "identifier": "public-claims.inspira-x-clinical-validation-2026",
-   "text": "Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; by the article itself this is not a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group.",
+   "text": "Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after pilot observation outside a clinic and no comparison group.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36442,7 +36442,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.media-13-languages-100-articles"
    },
    "identifier": "public-claims.media-13-languages-100-articles",
-   "text": "Original claim refuted. Correction — ASRP stated that ASRP.media has '13 languages, 100+ articles, 23+ authors'; by the media site itself this is not so: on 2026-11-21 it showed 31 articles and 12 writers, English only.",
+   "text": "Original claim refuted. Correction — The figures '13 languages, 100+ articles, 23+ authors' for ASRP.media do not match the site: on 2026-11-21 it showed 31 articles and 12 writers, English only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36468,7 +36468,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.media-medical-title"
    },
    "identifier": "public-claims.media-medical-title",
-   "text": "Original claim refuted. Correction — ASRP.media called itself 'Medical Scientific Articles on Brain Research' in its landing title; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.",
+   "text": "Original claim refuted. Correction — ASRP.media's landing title read 'Scientific Articles on the Latest Medical Brain Research'; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },

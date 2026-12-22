@@ -764,7 +764,7 @@ statements:
     refs:
     - asrp-media-you-have-match-interview-2024.risky-health
 - id: public-claims.inspira-x-clinical-validation-2026
-  revision: d3c32c30a088693b1b6b1ae80ddab4eeb4eab6751de7341de6908f461e151267
+  revision: cbd1a8960ededf80da48696b52c6b257c777d253942957e7200a45f8b21dc944
   order:
   - id
   - claim
@@ -787,10 +787,10 @@ statements:
       of the Inspira-X System"; the abstract reports "high effectiveness of the device''s corrective impact".'
     status: refuted
     external: caveat
-    say_en: 'ASRP published the Inspira-X article under the title ''Clinical Validation''; by the article itself this is not
-      a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group.'
-    say_ru: 'ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; по самой статье это не клиническая
-      валидация: описано пилотное наблюдение до и после вне клиники, группа сравнения не описана.'
+    say_en: ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after
+      pilot observation outside a clinic and no comparison group.
+    say_ru: ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; сама статья описывает пилотное наблюдение
+      до и после вне клиники, группа сравнения не описана.
   qualifiers:
     as_of: '2026-04-11'
     checked: '2026-11-21'
@@ -953,7 +953,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  revision: 1ae8ddb80c9cdb5116170db7e6bf852206dba463fbbc583f0c4ab0b051bceef9
+  revision: f14c456260acdbc56feac4116206ab406ad5fd8b6d36afe4ad95f9c0c51c76cf
   order:
   - id
   - claim
@@ -977,10 +977,10 @@ statements:
       AI model "demonstrated a statistically significant increase in accuracy".'
     status: refuted
     external: caveat
-    say_en: 'ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP''s
-      own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only.'
-    say_ru: 'ASRP заявляла в гостевой статье 2023 года, что синхронизация снов подтверждена, включая осознанные сны; по собственной
-      статье ASRP это не так: осознанных снов больше не стало, механизм — только гипотеза.'
+    say_en: In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid
+      dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only.
+    say_ru: В гостевой статье 2023 года автор ASRP писал, что синхронизация снов подтверждена, включая случаи осознанных снов;
+      собственная статья ASRP сообщает, что осознанных снов больше не стало, а механизм — только гипотеза.
   qualifiers:
     as_of: '2023-09-05'
     checked: '2026-11-21'
@@ -1517,7 +1517,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: eeaeaa2458e45f5343226b38951528fce6a11137163b94493e5be2ef223a290f
+  revision: bf5eccfd10936326284931dbe1131ee1ad843edbddf1987ec615c189cd98461a
   order:
   - id
   - claim
@@ -1539,10 +1539,10 @@ statements:
     claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
     status: refuted
     external: caveat
-    say_en: 'ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not
-      so: ASRP''s own Habr report describes a presentation and names no prize.'
-    say_ru: 'ASRP заявляла в профиле на GitHub, что GFS победил на хакатоне Theta EuroCon 2025; по документам это не так:
-      собственный отчёт ASRP на Habr говорит о выступлении и не называет награды.'
+    say_en: 'A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP''s CTO describes
+      a presentation and names no prize.'
+    say_ru: 'Утверждение, что GFS победил на хакатоне Theta EuroCon 2025, не подтверждается: отчёт технического директора
+      ASRP на Habr говорит о выступлении и не называет награды.'
   qualifiers:
     as_of: 2025-09
     checked: '2026-11-21'
@@ -1762,7 +1762,7 @@ statements:
     refs:
     - asrp-tech.site-journal-called-peer-reviewed
 - id: public-claims.media-medical-title
-  revision: fd719c27fd0b50c99952b6f97efd8d40c09d09ec4db85d9fdb8cf15fad7020b2
+  revision: 677c0c8cad87b125d57faaefb43ed391af622b9b48b932e3c74dddc3bb5a461a
   order:
   - id
   - claim
@@ -1785,9 +1785,9 @@ statements:
       on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
     status: refuted
     external: caveat
-    say_en: 'ASRP.media called itself ''Medical Scientific Articles on Brain Research'' in its landing title; by the site''s
+    say_en: 'ASRP.media''s landing title read ''Scientific Articles on the Latest Medical Brain Research''; by the site''s
       own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.'
-    say_ru: 'ASRP.media в заголовке сайта называла себя «медицинскими научными статьями об исследованиях мозга»; по содержанию
+    say_ru: 'Заголовок лендинга ASRP.media гласил «Scientific Articles on the Latest Medical Brain Research»; по содержанию
       самого сайта это не так: издание публикует интервью и популярные тексты о снах, НЛО, физике и искусстве, не медицинские
       исследования.'
   qualifiers:
@@ -1823,7 +1823,7 @@ statements:
     - asrp-media.site-landing-medical-title
     - asrp-media.site-live-2026-11-21
 - id: public-claims.media-13-languages-100-articles
-  revision: fa0e86163deda9034801d8fc4618e9c27b3683d5da3dd62327a4e897c166e295
+  revision: 3d4fa5625848af772574ad167cb72c1032dd1fe90ce7ce1259e8eca13919e186
   order:
   - id
   - claim
@@ -1845,10 +1845,10 @@ statements:
     claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
     status: refuted
     external: caveat
-    say_en: 'ASRP stated that ASRP.media has ''13 languages, 100+ articles, 23+ authors''; by the media site itself this is
-      not so: on 2026-11-21 it showed 31 articles and 12 writers, English only.'
-    say_ru: 'ASRP заявляла, что у ASRP.media «13 языков, 100+ статей, 23+ автора»; по самому сайту медиа это не так: 2026-11-21
-      он показывал 31 статью и 12 авторов, только английский.'
+    say_en: 'The figures ''13 languages, 100+ articles, 23+ authors'' for ASRP.media do not match the site: on 2026-11-21
+      it showed 31 articles and 12 writers, English only.'
+    say_ru: 'Цифры «13 языков, 100+ статей, 23+ автора» для ASRP.media не совпадают с сайтом: 2026-11-21 он показывал 31 статью
+      и 12 авторов, только английский.'
   qualifiers:
     as_of: '2026-11-21'
     checked: '2026-11-21'
@@ -2968,4 +2968,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 46c213daf65139471cf7f6dc135817a8b2e08a8e92cc1ffa34b31f2b649be677
+checksum: f303ce70c27e67ff8d7a34d06988fef32f0e7af8f342526347da3cd967308811

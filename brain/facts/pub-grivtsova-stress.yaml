@@ -32,10 +32,10 @@ facts:
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  say_en: The DOI 10.31219/osf.io/trbq5 was given for the Grivtsova paper; on 2026-12-21 it returned HTTP 404 on doi.org
-    and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-  say_ru: Для статьи Гривцовой указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP 404 на
-    doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+  say_en: "The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404
+    on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD."
+  say_ru: "Для статьи о диагностике стресса указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP
+    404 на doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD."
   supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
   note: 'no primary source found. New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
     2026-07-14; doi.org and DataCite return HTTP 404 for 10.31219/osf.io/trbq5 on 2026-12-21; JGUBD is a separate live registration

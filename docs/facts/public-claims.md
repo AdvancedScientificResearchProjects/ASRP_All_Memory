@@ -154,12 +154,12 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 ### `public-claims.dream-sync-confirmed-2023`
 
-Original claim refuted. Correction — ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP's own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only.
+Original claim refuted. Correction — In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only.
 
 - **Status:** refuted · **as of** 2023-09-05 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
-- **Say (EN):** Original claim refuted. Correction — ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP's own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP заявляла в гостевой статье 2023 года, что синхронизация снов подтверждена, включая осознанные сны; по собственной статье ASRP это не так: осознанных снов больше не стало, механизм — только гипотеза.
+- **Say (EN):** Original claim refuted. Correction — In a 2023 guest article an ASRP author wrote that dream synchronisation was confirmed, including cases of lucid dreams; ASRP's own paper reports that lucid dreams did not increase and calls the mechanism a hypothesis only.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В гостевой статье 2023 года автор ASRP писал, что синхронизация снов подтверждена, включая случаи осознанных снов; собственная статья ASRP сообщает, что осознанных снов больше не стало, а механизм — только гипотеза.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.drug-free-treatment-2024"></a>
@@ -258,12 +258,12 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Original claim refuted. Correction — ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not so: ASRP's own Habr report describes a presentation and names no prize.
+Original claim refuted. Correction — A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP's CTO describes a presentation and names no prize.
 
 - **Status:** refuted · **as of** 2025-09 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not so: ASRP's own Habr report describes a presentation and names no prize.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP заявляла в профиле на GitHub, что GFS победил на хакатоне Theta EuroCon 2025; по документам это не так: собственный отчёт ASRP на Habr говорит о выступлении и не называет награды.
+- **Say (EN):** Original claim refuted. Correction — A claim that GFS won the Theta EuroCon 2025 hackathon is not supported: a Habr report by ASRP's CTO describes a presentation and names no prize.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Утверждение, что GFS победил на хакатоне Theta EuroCon 2025, не подтверждается: отчёт технического директора ASRP на Habr говорит о выступлении и не называет награды.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.gfs-presented-hackathon-2025"></a>
@@ -356,12 +356,12 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 ### `public-claims.inspira-x-clinical-validation-2026`
 
-Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; by the article itself this is not a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group.
+Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after pilot observation outside a clinic and no comparison group.
 
 - **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; by the article itself this is not a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; по самой статье это не клиническая валидация: описано пилотное наблюдение до и после вне клиники, группа сравнения не описана.
+- **Say (EN):** Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; the article itself describes a before-and-after pilot observation outside a clinic and no comparison group.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP опубликовала статью об Inspira-X под заголовком «Clinical Validation»; сама статья описывает пилотное наблюдение до и после вне клиники, группа сравнения не описана.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-rr-25-percent-2026"></a>
@@ -461,12 +461,12 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.media-13-languages-100-articles`
 
-Original claim refuted. Correction — ASRP stated that ASRP.media has '13 languages, 100+ articles, 23+ authors'; by the media site itself this is not so: on 2026-11-21 it showed 31 articles and 12 writers, English only.
+Original claim refuted. Correction — The figures '13 languages, 100+ articles, 23+ authors' for ASRP.media do not match the site: on 2026-11-21 it showed 31 articles and 12 writers, English only.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — ASRP stated that ASRP.media has '13 languages, 100+ articles, 23+ authors'; by the media site itself this is not so: on 2026-11-21 it showed 31 articles and 12 writers, English only.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP заявляла, что у ASRP.media «13 языков, 100+ статей, 23+ автора»; по самому сайту медиа это не так: 2026-11-21 он показывал 31 статью и 12 авторов, только английский.
+- **Say (EN):** Original claim refuted. Correction — The figures '13 languages, 100+ articles, 23+ authors' for ASRP.media do not match the site: on 2026-11-21 it showed 31 articles and 12 writers, English only.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Цифры «13 языков, 100+ статей, 23+ автора» для ASRP.media не совпадают с сайтом: 2026-11-21 он показывал 31 статью и 12 авторов, только английский.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.media-medical-title"></a>
@@ -474,12 +474,12 @@ Original claim refuted. Correction — ASRP stated that ASRP.media has '13 langu
 
 ### `public-claims.media-medical-title`
 
-Original claim refuted. Correction — ASRP.media called itself 'Medical Scientific Articles on Brain Research' in its landing title; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.
+Original claim refuted. Correction — ASRP.media's landing title read 'Scientific Articles on the Latest Medical Brain Research'; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — ASRP.media called itself 'Medical Scientific Articles on Brain Research' in its landing title; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP.media в заголовке сайта называла себя «медицинскими научными статьями об исследованиях мозга»; по содержанию самого сайта это не так: издание публикует интервью и популярные тексты о снах, НЛО, физике и искусстве, не медицинские исследования.
+- **Say (EN):** Original claim refuted. Correction — ASRP.media's landing title read 'Scientific Articles on the Latest Medical Brain Research'; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок лендинга ASRP.media гласил «Scientific Articles on the Latest Medical Brain Research»; по содержанию самого сайта это не так: издание публикует интервью и популярные тексты о снах, НЛО, физике и искусстве, не медицинские исследования.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.melatonin-pills-cancer-2023"></a>

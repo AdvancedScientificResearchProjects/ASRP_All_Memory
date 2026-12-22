@@ -52,12 +52,12 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the Grivtsova paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the Grivtsova paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Для статьи Гривцовой указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP 404 на doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+- **Say (EN):** Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the stress diagnostics paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Для статьи о диагностике стресса указывали DOI 10.31219/osf.io/trbq5; при проверке 2026-12-21 он вернул HTTP 404 на doi.org и в DataCite. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 
