@@ -103,10 +103,10 @@ def check_file(root, path, today=None):
             continue
         key = (r["statement"], r["slot"], r["position"])
         tag = f"row {n} {key[0]}/{key[1]}/{key[2]}"
-        ok_key = (isinstance(r["slot"], str) and r["slot"] in SLOTS and isinstance(r["position"], int)
+        ok_key = (isinstance(r["statement"], str) and isinstance(r["slot"], str) and r["slot"] in SLOTS and isinstance(r["position"], int)
                   and not isinstance(r["position"], bool))
         if not ok_key:
-            E(f"{tag}: slot must be source|also and position an integer")
+            E(f"{tag}: statement must be a string, slot source|also, position an integer")
         elif key not in edges:
             E(f"{tag}: no such evidence edge in {COPY}/{path.stem}.yaml")
         else:
@@ -124,23 +124,27 @@ def check_file(root, path, today=None):
         if not isinstance(r["revision"], str) or not isinstance(r["source_id"], str):
             E(f"{tag}: revision and source_id must be strings")
         sup, av = r["support"], r["availability"]
-        if sup not in SUPPORT:
+        if not isinstance(sup, str) or sup not in SUPPORT:
             E(f"{tag}: support {sup!r} not in {sorted(SUPPORT)}")
-        if av not in AVAIL:
+        if not isinstance(av, str) or av not in AVAIL:
             E(f"{tag}: availability {av!r} not in {sorted(AVAIL)}")
         if r["inferred"] not in (True, False, None):
             E(f"{tag}: inferred must be true, false or null")
         jb = r["judged_by"]
-        if not (isinstance(jb, str) and JUDGED_BY.match(jb)):
+        if not (isinstance(jb, str) and JUDGED_BY.fullmatch(jb)):
             E(f"{tag}: judged_by {jb!r} must look like agent:label")
         ja = r["judged_at"]
         if isinstance(ja, datetime.datetime) or not isinstance(ja, (datetime.date, str)):
             E(f"{tag}: judged_at must be a YYYY-MM-DD date")
         else:
-            try:
-                d = ja if isinstance(ja, datetime.date) else datetime.date.fromisoformat(ja) if re.fullmatch(r"\d{4}-\d\d-\d\d", ja) else None
-            except ValueError:
-                d = None
+            d = None
+            if isinstance(ja, datetime.date):
+                d = ja
+            elif re.fullmatch(r"\d{4}-\d\d-\d\d", ja):
+                try:
+                    d = datetime.date.fromisoformat(ja)
+                except ValueError:
+                    pass
             if d is None:
                 E(f"{tag}: judged_at {ja!r} is not a valid YYYY-MM-DD date")
             elif d > today:
@@ -153,7 +157,7 @@ def check_file(root, path, today=None):
             note = None
         if isinstance(note, str) and note.startswith("pointer off") and not NEAR_NOTE.match(note):
             E(f"{tag}: note starting 'pointer off' must match 'pointer off: line N' or 'line N-M'")
-        if sup in SUPPORT and av in AVAIL:
+        if isinstance(sup, str) and isinstance(av, str) and sup in SUPPORT and av in AVAIL:
             if av != "available" and sup not in ("unknown", "not_applicable"):
                 E(f"{tag}: availability {av} allows only support unknown or not_applicable, got {sup}")
             if sup == "not_applicable" and av == "available" and not (isinstance(note, str) and REGISTRY_NOTE in note):
@@ -161,7 +165,7 @@ def check_file(root, path, today=None):
         loc = sources.get(edges.get(key)) if ok_key and key in edges else None
         if loc == MASKED and av not in ("pointer_off", "unknown"):
             W(f"{tag}: masked source ({MASKED}) should have availability pointer_off or unknown")
-        if av == "pointer_off" and isinstance(loc, str) and FILE_LOC.match(loc):
+        if av == "pointer_off" and isinstance(loc, str) and FILE_LOC.match(loc) and sup != "not_applicable":
             W(f"{tag}: pointer_off on a path:line locator {loc!r}; nearby evidence is available + note 'pointer off: line N'")
     return errs, warns
 

@@ -82,7 +82,7 @@ class T(unittest.TestCase):
     def test_edge_key(self):
         self.err([row(st="e.nope")], "no such evidence edge")
         self.err([row(pos=1)], "no such evidence edge")
-        self.err([row(slot="bad")], "slot must be")
+        self.err([row(slot="bad")], "slot source|also")
         self.err([row(), row()], "duplicate key")
 
     def test_source_id_error_revision_warning(self):
@@ -102,6 +102,17 @@ class T(unittest.TestCase):
         self.assertEqual(self.run_rows([row(judged_by="astra:gpt-6-luna+gpt-6.2-sol")]), ([], []))
         self.err([row(judged_by="astra+x:y")], "judged_by")
         self.err([row(judged_by="astra:+x")], "judged_by")
+
+    def test_wrong_value_types_give_errors(self):
+        for field in ("statement", "support", "availability", "judged_by", "judged_at", "revision", "source_id", "slot"):
+            for bad in (["x"], {"a": 1}):
+                e, _ = self.run_rows([row(**{field: bad})])
+                self.assertTrue(e, (field, bad))
+        self.err([row(judged_by="astra:x\n")], "judged_by")
+
+    def test_pointer_off_not_applicable_no_nearby_hint(self):
+        e, w = self.run_rows([row(support="not_applicable", availability="pointer_off")])
+        self.assertEqual((e, w), ([], []))
 
     def test_judged_at(self):
         self.err([row(judged_at="2026-13-40")], "judged_at")
