@@ -31,7 +31,7 @@ rows:
   revision: a90032044d19d131d657ee566026916eb6d4227e745c671ebb842bb8232ee273
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -67,7 +67,7 @@ rows:
   revision: e5f5e723be59e551a82af9932820685ddfc6d41fc5d6469f2e80cb162f39c100
   source_id: s-87cc04783acecb4f7b5c12785e2420b9a338b000734bd9bb894deab6b1523aa9
   support: supports
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6-luna + gpt-6.2-sol
   judged_at: '2026-12-22'
