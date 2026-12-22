@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: ref-garfinkel-2015-interoception
+rows:
+- statement: ref-garfinkel-2015-interoception.record
+  slot: source
+  position: 0
+  revision: 768f9e71ab8d0241f3861dfe0e5a8ff014cd50d7207f1cfc0698c626d09a5fee
+  source_id: s-38ff3adda35f58e54d03624a462091e57bf321e23d5358acb0ca595a2cebb0bc
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-garfinkel-2015-interoception.record
+  slot: also
+  position: 0
+  revision: 768f9e71ab8d0241f3861dfe0e5a8ff014cd50d7207f1cfc0698c626d09a5fee
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-garfinkel-2015-interoception.reading
+  slot: source
+  position: 0
+  revision: e8d3df7cefd6ca7a87296100e711bac8333f91c0aac3e7e4a4c244296b720e94
+  source_id: s-38ff3adda35f58e54d03624a462091e57bf321e23d5358acb0ca595a2cebb0bc
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

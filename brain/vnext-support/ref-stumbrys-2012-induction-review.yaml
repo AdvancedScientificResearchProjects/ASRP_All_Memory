@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-stumbrys-2012-induction-review
+rows:
+- statement: ref-stumbrys-2012-induction-review.record
+  slot: source
+  position: 0
+  revision: e444ff72d1ab1b5bab197dcea626aabd86722b2c10e67d2a504bbcf877dc2343
+  source_id: s-ec6276be01cc1fe01d9e9f3386ee7df933fa4ea28c23f16705011b02af5ea413
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-stumbrys-2012-induction-review.finding
+  slot: source
+  position: 0
+  revision: b5ba0895af49f63cddafba2ea587762decf0c2bf44f01692d2173206e33dd96f
+  source_id: s-ec6276be01cc1fe01d9e9f3386ee7df933fa4ea28c23f16705011b02af5ea413
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-stumbrys-2012-induction-review.finding
+  slot: also
+  position: 0
+  revision: b5ba0895af49f63cddafba2ea587762decf0c2bf44f01692d2173206e33dd96f
+  source_id: s-f774e9ed173ee48a03d62310b8ffd750e66db43351021854af3b62ac9f22dd60
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-stumbrys-2012-induction-review.asrp-use
+  slot: source
+  position: 0
+  revision: 3e511dc4376e832342f871443e3af5a8a331e50ee1f74d19ada27b599debccce
+  source_id: s-ec6276be01cc1fe01d9e9f3386ee7df933fa4ea28c23f16705011b02af5ea413
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-stumbrys-2012-induction-review.asrp-use
+  slot: also
+  position: 0
+  revision: 3e511dc4376e832342f871443e3af5a8a331e50ee1f74d19ada27b599debccce
+  source_id: s-f774e9ed173ee48a03d62310b8ffd750e66db43351021854af3b62ac9f22dd60
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

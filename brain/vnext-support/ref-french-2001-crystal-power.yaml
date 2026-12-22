@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: ref-french-2001-crystal-power
+rows:
+- statement: ref-french-2001-crystal-power.record
+  slot: source
+  position: 0
+  revision: 6909dd0b3bb1b32d0537ebe8447a9aef8456d8baf0849cdd02b01bb1d3b8b9d8
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-french-2001-crystal-power.record
+  slot: also
+  position: 0
+  revision: 6909dd0b3bb1b32d0537ebe8447a9aef8456d8baf0849cdd02b01bb1d3b8b9d8
+  source_id: s-e552831af60936071fb85f0387feba800d934407149ef30e93dd21d2905f2ada
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-french-2001-crystal-power.finding
+  slot: source
+  position: 0
+  revision: 519ba24aa7557633e53c9f024a6f6e536c6807943e91a3d17e3b79ae01ef55e3
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-french-2001-crystal-power.finding
+  slot: also
+  position: 0
+  revision: 519ba24aa7557633e53c9f024a6f6e536c6807943e91a3d17e3b79ae01ef55e3
+  source_id: s-e552831af60936071fb85f0387feba800d934407149ef30e93dd21d2905f2ada
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

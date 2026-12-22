@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: ref-saunders-2016-incidence
+rows:
+- statement: ref-saunders-2016-incidence.record
+  slot: source
+  position: 0
+  revision: e859a656e61cfc25b232101017a01530d1ec7a3f9c404a159ac8d7124a9157d3
+  source_id: s-d5a2efc135029156ab12751cefe21dc4741a1923d16f61b036d34a4ecb56c14b
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-saunders-2016-incidence.finding
+  slot: source
+  position: 0
+  revision: 9efd9be6d9e516550bfb2fe96e5ce82ccc5985d61f971556e68249af2e8f960c
+  source_id: s-d5a2efc135029156ab12751cefe21dc4741a1923d16f61b036d34a4ecb56c14b
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-saunders-2016-incidence.finding
+  slot: also
+  position: 0
+  revision: 9efd9be6d9e516550bfb2fe96e5ce82ccc5985d61f971556e68249af2e8f960c
+  source_id: s-133594ab4978c82fe321a25f80e0d04ce0bb087eb8ad2c78f2a9ca8e9b772577
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-saunders-2016-incidence.reading
+  slot: source
+  position: 0
+  revision: 77c10794851ffbc7c981385e0a43007b63907fe8b0a2efed705fc1130bdc012a
+  source_id: s-d5a2efc135029156ab12751cefe21dc4741a1923d16f61b036d34a4ecb56c14b
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

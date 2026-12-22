@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: ref-wager-atlas-2015-placebo
+rows:
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: source
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: also
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-wager-atlas-2015-placebo.reading
+  slot: source
+  position: 0
+  revision: 2bf82bde23e3131288d358a9e288f6a9654702564c31ed3582db11a5d76d36a7
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

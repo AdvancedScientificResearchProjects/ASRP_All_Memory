@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-uk-entity
+rows:
+- statement: asrp-uk-entity.mf15-uk
+  slot: source
+  position: 0
+  revision: 218420024f86cfdbe8f3beb0ea98f57e3b190fee2c6bab006caffe5c01601381
+  source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L23

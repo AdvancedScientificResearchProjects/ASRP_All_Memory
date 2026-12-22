@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: kapustin-dream-match-search
+rows:
+- statement: kapustin-dream-match-search.definition
+  slot: source
+  position: 0
+  revision: 8026f6e367af1ee2acdb447202574d363d9bce2c714ad5e201f2615f96f43ca6
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: kapustin-dream-match-search.stage4-in-2024-paper
+  slot: source
+  position: 0
+  revision: eb7f4dbcf19836611ec878c73602931ae2c544464211a961ad3cea1e758397a4
+  source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: kapustin-dream-match-search.stage4-in-2024-paper
+  slot: also
+  position: 0
+  revision: eb7f4dbcf19836611ec878c73602931ae2c544464211a961ad3cea1e758397a4
+  source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
+  support: partial
+  availability: pointer_off
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'pointer off: line 555'

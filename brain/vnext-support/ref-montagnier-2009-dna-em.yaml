@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: ref-montagnier-2009-dna-em
+rows:
+- statement: ref-montagnier-2009-dna-em.record
+  slot: source
+  position: 0
+  revision: c65fbc8111ab1f1a4669734607ab384074343c8a988a0a9df7ed89b9e5c9477a
+  source_id: s-0885e575ea1482eea7e579d6f4b5d15283c18d807e3ea79998da321b88bb8c71
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-montagnier-2009-dna-em.record
+  slot: also
+  position: 0
+  revision: c65fbc8111ab1f1a4669734607ab384074343c8a988a0a9df7ed89b9e5c9477a
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

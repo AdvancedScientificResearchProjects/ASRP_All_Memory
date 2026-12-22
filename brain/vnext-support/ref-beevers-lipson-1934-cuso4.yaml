@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: ref-beevers-lipson-1934-cuso4
+rows:
+- statement: ref-beevers-lipson-1934-cuso4.record
+  slot: source
+  position: 0
+  revision: 73f3d2fd69771ace53a2c1c73c0a3bc3e902c556d7efc7be7a04c14993480347
+  source_id: s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-beevers-lipson-1934-cuso4.record
+  slot: also
+  position: 0
+  revision: 73f3d2fd69771ace53a2c1c73c0a3bc3e902c556d7efc7be7a04c14993480347
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-beevers-lipson-1934-cuso4.reading
+  slot: source
+  position: 0
+  revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
+  source_id: s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-beevers-lipson-1934-cuso4.reading
+  slot: also
+  position: 0
+  revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
+  source_id: s-bf2cfa8954d1eefc1d0d99913fceb3e2f97ade3e6b73dc91dd2eb1b13812a69b
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

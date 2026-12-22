@@ -1,0 +1,75 @@
+format: asrp.memory/vnext-support-1
+entity: ref-tegmark-2000-decoherence
+rows:
+- statement: ref-tegmark-2000-decoherence.record
+  slot: source
+  position: 0
+  revision: 9c27c384fee853a17c86cedc698769c2cb634e42edc06a4d749179d37df0ed78
+  source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-tegmark-2000-decoherence.record
+  slot: also
+  position: 0
+  revision: 9c27c384fee853a17c86cedc698769c2cb634e42edc06a4d749179d37df0ed78
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-tegmark-2000-decoherence.finding
+  slot: source
+  position: 0
+  revision: 62a31a0d8f81cbab97a4a2f8bd205784a5184f128bc71876e4ea5f1a6f06aed2
+  source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-tegmark-2000-decoherence.finding
+  slot: also
+  position: 0
+  revision: 62a31a0d8f81cbab97a4a2f8bd205784a5184f128bc71876e4ea5f1a6f06aed2
+  source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-tegmark-2000-decoherence.reading
+  slot: source
+  position: 0
+  revision: 6fa51446a9b0a713170776a0b30554eea11405d81ea9406c3e3cdadd7ba59454
+  source_id: s-70493b9fe870a51235c3fc414b3aa244c060b46da48540024078b61a9ec072fd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-tegmark-2000-decoherence.reading
+  slot: also
+  position: 0
+  revision: 6fa51446a9b0a713170776a0b30554eea11405d81ea9406c3e3cdadd7ba59454
+  source_id: s-e3862135e7b1feb6dd86f60dd9893ddeacc41b8cee3990fa0f63ed601da20727
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

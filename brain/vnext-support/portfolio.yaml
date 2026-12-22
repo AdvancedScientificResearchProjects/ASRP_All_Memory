@@ -1,0 +1,183 @@
+format: asrp.memory/vnext-support-1
+entity: portfolio
+rows:
+- statement: portfolio.site-lists-18-projects
+  slot: source
+  position: 0
+  revision: 8cca69c5f4cd4cbffd57185668e5df9d42fb0af2b8313c9e010189b1d8ef3550
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-lists-18-projects
+  slot: also
+  position: 0
+  revision: 8cca69c5f4cd4cbffd57185668e5df9d42fb0af2b8313c9e010189b1d8ef3550
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6-luna + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-order-products-then-studies
+  slot: source
+  position: 0
+  revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-order-products-then-studies
+  slot: also
+  position: 0
+  revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-status-labels-nine
+  slot: source
+  position: 0
+  revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-status-labels-nine
+  slot: also
+  position: 0
+  revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-no-label-nine
+  slot: source
+  position: 0
+  revision: 2043b84baee20a7aa539039f355339ee409b2242dcd9844d8d6e138b48452a9b
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-no-label-nine
+  slot: also
+  position: 0
+  revision: 2043b84baee20a7aa539039f355339ee409b2242dcd9844d8d6e138b48452a9b
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-gfs-described-as-energy-flows
+  slot: source
+  position: 0
+  revision: 4a07db80e4bdf82e4377508d6445e5f664a03bb8f7d5a31a02f3e865baf963a4
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.site-gfs-described-as-energy-flows
+  slot: also
+  position: 0
+  revision: 4a07db80e4bdf82e4377508d6445e5f664a03bb8f7d5a31a02f3e865baf963a4
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.daat-product-not-a-row
+  slot: source
+  position: 0
+  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L115
+- statement: portfolio.daat-product-not-a-row
+  slot: also
+  position: 0
+  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: portfolio.dance-no-study
+  slot: source
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L108
+- statement: portfolio.dance-no-study
+  slot: also
+  position: 0
+  revision: 480b3a811da0b73f3748580000125002ff3f590d0f1c60d12840ffc8ccd89219
+  source_id: s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L190
+- statement: portfolio.fashion-listing-only
+  slot: source
+  position: 0
+  revision: 44df3a053a110addb17f58531e7569d33c70512d0c8e9b54f2d55ad8b6949fb0
+  source_id: s-3c8b723b521e17e6b2667b5c893c226abd566342ba6f3c1b783123d4ef87d58d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6-luna + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L114

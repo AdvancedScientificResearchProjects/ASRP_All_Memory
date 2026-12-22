@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: ref-tononi-2008-iit
+rows:
+- statement: ref-tononi-2008-iit.doi
+  slot: source
+  position: 0
+  revision: d7acdd2f85b135e314b737f7c9ec437864a87a41df83b3b324de1e6961557b79
+  source_id: s-e357355e52b2d80f8f50796815d386af676a37e45c2dadbcd1341e406de75ece
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-tononi-2008-iit.record-2026-11-20
+  slot: source
+  position: 0
+  revision: f9851502c890515203e10e4e8091ece6a3b2d0e6768cdb883a9db3d7d7754c2c
+  source_id: s-e357355e52b2d80f8f50796815d386af676a37e45c2dadbcd1341e406de75ece
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: school-media-journal
+rows:
+- statement: school-media-journal.flows-evidence
+  slot: source
+  position: 0
+  revision: b386c968045ef466bf60ff278b5787a334f37d142cfcf9265897b3f3a31a640c
+  source_id: s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L159

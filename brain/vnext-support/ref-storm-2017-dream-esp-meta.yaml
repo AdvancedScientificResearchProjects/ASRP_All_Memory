@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: ref-storm-2017-dream-esp-meta
+rows:
+- statement: ref-storm-2017-dream-esp-meta.pooled-effect
+  slot: source
+  position: 0
+  revision: 10a23e21302336a298a13ba1f6ba48311cf14cf8b78028018eca01b6d7d51610
+  source_id: s-db555df8fba642c14515437deb54886e25661860b7e8106a36db006c136dbc8c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

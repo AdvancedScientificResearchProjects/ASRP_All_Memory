@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: ref-jorgensen-tyers-2004-growth-division
+rows:
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: source
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-5b03dfe02e1bb3d7f93fecdc7725aa198e890a6bf55af622f6730f5fe20d0a2d
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  slot: also
+  position: 0
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L203
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  slot: source
+  position: 0
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L203

@@ -1,0 +1,255 @@
+format: asrp.memory/vnext-support-1
+entity: pub-inspira-x-validation
+rows:
+- statement: pub-inspira-x-validation.doi
+  slot: source
+  position: 0
+  revision: df120c5624dd44d785469d25d776e618e2d28dd12baa7384c704ffb9ecabf1b5
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.doi
+  slot: also
+  position: 0
+  revision: df120c5624dd44d785469d25d776e618e2d28dd12baa7384c704ffb9ecabf1b5
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L490
+- statement: pub-inspira-x-validation.rg-id
+  slot: source
+  position: 0
+  revision: 28d39ad24383a48d6b76bbfaba6205a0cb833c77e043f810bfbac3b16bff3360
+  source_id: s-de30746154cb30a5e66b326246acb63c187e3bb394fa2caf517d3454005b764b
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.c18-validated
+  slot: source
+  position: 0
+  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.c18-validated
+  slot: also
+  position: 0
+  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  source_id: s-055c356937514fac42e9340aa782fd6f7dfce559be6807fed4b1996a21b19296
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol + gpt-6.3-astra
+  judged_at: '2026-12-22'
+  thesis: null
+  note: Source excerpt.
+- statement: pub-inspira-x-validation.c18-validated
+  slot: also
+  position: 1
+  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: pub-inspira-x-validation.c18-design
+  slot: source
+  position: 0
+  revision: 58b277dfbff6f033ceba8339d23e7d5a3164b23a77293e9f2f7f585da61bb8a4
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.c18-design
+  slot: also
+  position: 0
+  revision: 58b277dfbff6f033ceba8339d23e7d5a3164b23a77293e9f2f7f585da61bb8a4
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L490
+- statement: pub-inspira-x-validation.c18-percent
+  slot: source
+  position: 0
+  revision: a795bbaba75314de4c0db68a0c7aedcb5feafecb5db17070626d0c59c1b8be78
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.c18-percent
+  slot: also
+  position: 0
+  revision: a795bbaba75314de4c0db68a0c7aedcb5feafecb5db17070626d0c59c1b8be78
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.training-protocol
+  slot: source
+  position: 0
+  revision: 0e09c8ad85db43b69b88298e400ae1fa41b1bcbf2ea73ac73d9c4694738149a0
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.training-protocol
+  slot: also
+  position: 0
+  revision: 0e09c8ad85db43b69b88298e400ae1fa41b1bcbf2ea73ac73d9c4694738149a0
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.sample-composition
+  slot: source
+  position: 0
+  revision: e8262f6270d04140326d8aede1182f1711b3c7e4a2c31da8974e7ba58bb3d4f6
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6-luna + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.sample-composition
+  slot: also
+  position: 0
+  revision: e8262f6270d04140326d8aede1182f1711b3c7e4a2c31da8974e7ba58bb3d4f6
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.no-device-signal-in-article
+  slot: source
+  position: 0
+  revision: dfa436a8f7f5c56f576e31131c0f701025d816ff6cfca9560ec9ea60daa49f3e
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.no-device-signal-in-article
+  slot: also
+  position: 0
+  revision: dfa436a8f7f5c56f576e31131c0f701025d816ff6cfca9560ec9ea60daa49f3e
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.text-table-mismatches
+  slot: source
+  position: 0
+  revision: f20134bc131fed5d30427b94b5a5f47eb71575e7f6f4115ad250248d06e2e8ad
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.text-table-mismatches
+  slot: also
+  position: 0
+  revision: f20134bc131fed5d30427b94b5a5f47eb71575e7f6f4115ad250248d06e2e8ad
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.percent-columns-two-formulas
+  slot: source
+  position: 0
+  revision: 19e490f7839ef7e2163a28e10bf9d7392d1d85d78ef02a860ee3d3f4e1bd290b
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: pub-inspira-x-validation.percent-columns-two-formulas
+  slot: also
+  position: 0
+  revision: 19e490f7839ef7e2163a28e10bf9d7392d1d85d78ef02a860ee3d3f4e1bd290b
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-inspira-x-validation.journal-record-2026-04-11
+  slot: source
+  position: 0
+  revision: 9413369951ad226d40d501b98f33782c2a59b95c0866bffb18f344946723b392
+  source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

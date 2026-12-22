@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-pavlov-2020-vacuum-diode
+rows:
+- statement: ref-pavlov-2020-vacuum-diode.record
+  slot: source
+  position: 0
+  revision: adec134c1f5f68c389a29c8b9502f8191b47dfbed38cd6229fb07c795977b845
+  source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-pavlov-2020-vacuum-diode.record
+  slot: also
+  position: 0
+  revision: adec134c1f5f68c389a29c8b9502f8191b47dfbed38cd6229fb07c795977b845
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-pavlov-2020-vacuum-diode.finding
+  slot: source
+  position: 0
+  revision: 7bab51f4090ae1ef092773d8594d12c44441d4be5d992cdd6b399a27594672d3
+  source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-pavlov-2020-vacuum-diode.finding
+  slot: also
+  position: 0
+  revision: 7bab51f4090ae1ef092773d8594d12c44441d4be5d992cdd6b399a27594672d3
+  source_id: s-ea3ace349a71f06f015abd5cddcd8eac66a4e56cbc1a1d56357a7e620cc8bb78
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-pavlov-2020-vacuum-diode.reading
+  slot: source
+  position: 0
+  revision: 7e564b096e236a4a3cd718dbf435a59483cfd0463dba0b60a3157c47dbc91831
+  source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

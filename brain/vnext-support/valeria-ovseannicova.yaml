@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: valeria-ovseannicova
+rows:
+- statement: valeria-ovseannicova.role-founder-cbe
+  slot: source
+  position: 0
+  revision: 73db6e7beb02fd6c82955abe06bb22fedfc75cf44abaa702d0cea232bdb059de
+  source_id: s-e6b7a9ad5665d61d5de919413f666a2c8623cdb7ddbc2ff48ae6a91c05516b0e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L130
+- statement: valeria-ovseannicova.role-founder-cbe
+  slot: also
+  position: 0
+  revision: 73db6e7beb02fd6c82955abe06bb22fedfc75cf44abaa702d0cea232bdb059de
+  source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L25
+- statement: valeria-ovseannicova.role-founder-cbe
+  slot: also
+  position: 1
+  revision: 73db6e7beb02fd6c82955abe06bb22fedfc75cf44abaa702d0cea232bdb059de
+  source_id: s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L43
