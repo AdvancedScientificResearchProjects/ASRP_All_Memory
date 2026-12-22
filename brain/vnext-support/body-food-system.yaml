@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: body-food-system
+rows:
+- statement: body-food-system.first-appearance
+  slot: source
+  position: 0
+  revision: 70a0c6ed837f4e4b83d4cf9e5cba32d99fd70d29007e282f9b85a6924f0b1e21
+  source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
+  support: partial
+  availability: pointer_off
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'pointer off: line 25'
+- statement: body-food-system.origin-answers-open-question
+  slot: source
+  position: 0
+  revision: bf3f6b4f51be745e0e0ab9f8fb45d149b50e5f9dbdd492c432b51ab6271f36fd
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: body-food-system.origin-answers-open-question
+  slot: also
+  position: 0
+  revision: bf3f6b4f51be745e0e0ab9f8fb45d149b50e5f9dbdd492c432b51ab6271f36fd
+  source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
+  support: partial
+  availability: pointer_off
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'pointer off: line 25'
