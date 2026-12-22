@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-support-1
+entity: grivtsova-method
+rows:
+- statement: grivtsova-method.definition
+  slot: source
+  position: 0
+  revision: 1ab7a01a4de38dddfb5858b4fdfa0458aac5872d6725345cb6a4df025b25c784
+  source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: publication #4; centre Strategy; page: stress diagnosis method, DOI 10.58372/2835-6276.1206, Banchenko,
+    Vol 3 No 9 2024'

@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: researchgate-lab
+rows:
+- statement: researchgate-lab.profiles
+  slot: source
+  position: 0
+  revision: 53748cc66feacd218cd2c382feef514e6a5d37fae89598b0f46f25013206cbbd
+  source_id: s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: profiles of Banchenko, Kapustin, Grivtsova; line 218: ResearchGate lab exists; 403 to automated request'

@@ -1,0 +1,111 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-field
+rows:
+- statement: hyperbolic-field.no-independent-replication
+  slot: source
+  position: 0
+  revision: 6835fff97d36d94c283e1139b17702ab26eb54980401792986a4200cf4393ec4
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: source
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L235
+- statement: hyperbolic-field.plasma-yeast-dependency
+  slot: also
+  position: 0
+  revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
+  source_id: s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L363
+- statement: hyperbolic-field.zafar-doi-not-asrp
+  slot: source
+  position: 0
+  revision: fda03f1e6476d4771301ac3aec0af2a26fd6a8ece1de828080b7867fc841a5c5
+  source_id: s-04197a6ba31e0ed9bd2d30434781cac57bc16c1987a664c2cf9680280bb43349
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: hyperbolic-field.zafar-doi-not-asrp
+  slot: also
+  position: 0
+  revision: fda03f1e6476d4771301ac3aec0af2a26fd6a8ece1de828080b7867fc841a5c5
+  source_id: s-70a0aa28fc0e6cd49eea2a049879092e66156b92aadbd6c4f2f5fb8603e82965
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: hyperbolic-field.zafar-doi-not-asrp
+  slot: also
+  position: 1
+  revision: fda03f1e6476d4771301ac3aec0af2a26fd6a8ece1de828080b7867fc841a5c5
+  source_id: s-93c51296e38d06d35e0fc39fee2d2a70ea8edb66336fc5e69a7d80944a8ec52a
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: hyperbolic-field.osf-jgt3h-live-2026-11-20
+  slot: source
+  position: 0
+  revision: d0a8e7380cf56a7231ce6baef82eb5d82987391284214a520fb5b5ee2ae18a86
+  source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: hyperbolic-field.osf-jgt3h-live-2026-11-20
+  slot: also
+  position: 0
+  revision: d0a8e7380cf56a7231ce6baef82eb5d82987391284214a520fb5b5ee2ae18a86
+  source_id: s-23e0473fb19ab475f57b02b864e0ab931df13ea603d56c1fd5cf8b48db45fa66
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: hyperbolic-field.osf-jgt3h-live-2026-11-20
+  slot: also
+  position: 1
+  revision: d0a8e7380cf56a7231ce6baef82eb5d82987391284214a520fb5b5ee2ae18a86
+  source_id: s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

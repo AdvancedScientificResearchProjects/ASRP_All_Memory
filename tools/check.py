@@ -4,6 +4,7 @@
 """check — keep the brain and any text honest (ADR-0005 D1: no placeholders; discrepancies are caught, not hidden).
 
     python3 tools/check.py --schema            # validate brain/entities.yaml, brain/facts/, brain/links/, PII patterns; exit 1 on errors
+    python3 tools/check.py --schema --with-tests   # the same, then `python3 -m unittest discover -s tests` (slow: ~75 s)
     python3 tools/check.py --cites             # source lines exist and are inside the file (needs sources checked out)
     python3 tools/check.py FILE [FILE...]      # text check: speech rules + mentions of refuted/open facts
     echo "text" | python3 tools/check.py -     # same for stdin (e.g. an article before pushing it to a site)
@@ -14,11 +15,25 @@
 out are counted as "not resolvable", not as errors. CI (.github/workflows/lint.yml) checks out no submodules (most are
 private) and does not run --cites; it is a local gate before pushing source lines.
 
+In GitHub Actions (GITHUB_ACTIONS=true) `--schema` also runs, after the schema checks (see ci_extras), each step inside a
+`::group::` block: (1) the unit tests, `python3 -m unittest discover -s tests` (~75 s locally, ~5 min in CI; timeout 20 min;
+failure -> exit 1; nothing is ever installed); (2) tools/page_drift.py against the PR base in warning mode (never fails);
+(3) tools/conflicts_index.py --check (fails when it ran and the index is stale). History: the base is fetched with
+`git fetch --depth=1`, the full history with `git fetch --unshallow`. A failed fetch never fails CI by itself: page_drift prints
+"page_drift skipped: no base history (shallow checkout)" (or, on push events, "page_drift skipped: no PR base (GITHUB_BASE_REF
+unset)"), conflicts_index prints "conflicts_index skipped: no base history (shallow checkout)", and tests that read old commits
+(tests/test_project_events.py) skip with a printed reason when the checkout is shallow. Locally none of this runs by default
+(developer speed); `--with-tests` adds (1). Any other flag after `--schema` is an error (exit 2). Recursion guard: the tests
+run with ASRP_CHECK_IN_PYTEST=1; with that value the extras are off, so tests that call check.py do not start the suite again.
+Timings are printed per step.
+
 Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
 neuron mentioned, its refuted/open facts whose wording overlaps the sentence (so the writer can verify).
 """
+import os
 import re
 import subprocess, sys
+import time
 from pathlib import Path
 import yaml
 
@@ -373,6 +388,36 @@ def conflicts(fids, fext=None, fvis=None):
     return err, len(entries)
 
 
+def visibility_gate(root=None, deny=None, key=None):
+    """ADR-0009 D5: the same gate as `check_visibility.py --enforce` (deny list and key loaded the same way; V5 is skipped
+    without a key). Returns (errors, warnings), each prefixed "visibility:"."""
+    import check_visibility as cv
+    root = ROOT if root is None else root
+    if deny is None:
+        deny = cv.load_deny()
+    if key is None:
+        key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
+    e, w = cv.check(root, deny, key)
+    notice = cv.v7_notice(root)
+    return [f"visibility: {x}" for x in e], [f"visibility: {x}" for x in w] + ([notice] if notice else [])
+
+
+def vnext_theses_check(warn):
+    """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
+    import vnext_theses
+    e, w = vnext_theses.check(ROOT)
+    warn.extend(f"vnext-theses: {m}" for m in w)
+    return [f"vnext-theses: {m}" for m in e]
+
+
+def vnext_support_check(warn):
+    """ADR-0014: per-edge verdict sidecars brain/vnext-support/ (tools/vnext_support.py); warnings go to `warn`."""
+    import vnext_support
+    e, w = vnext_support.check(ROOT)
+    warn.extend(f"vnext-support: {m}" for m in w)
+    return [f"vnext-support: {m}" for m in e]
+
+
 def schema():
     import check_quotations
     import source_links
@@ -572,15 +617,19 @@ def schema():
         if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
                            "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
             err.append("ADR-0010 fact metadata checks failed")
-        run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
-                              "-p", "test_migrate_vnext_corpus.py"], cwd=ROOT)
-        if run.returncode:
-            err.append("ADR-0014 corpus round trip failed")
+        # ADR-0014 whole-corpus round trip: vnext_corpus.check below (tests/test_migrate_vnext_corpus.py shares its file set)
         import check_constraints
         try:
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
+    err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
+    err.extend(vnext_theses_check(warn))
+    err.extend(vnext_support_check(warn))
+    verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
+    err.extend(verr)
+    warn.extend(vwarn)
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
@@ -600,6 +649,102 @@ def schema():
     if len(warn) > 15:
         print(f"  … {len(warn) - 15} more warnings")
     return 1 if err else 0
+
+
+def ci_plan(argv, env):
+    """Which extra steps `--schema` runs: a subset of ("tests", "page_drift", "conflicts_index"). Pure, for tests."""
+    if env.get("ASRP_CHECK_IN_PYTEST") == "1" or "--schema" not in argv:
+        return []
+    if env.get("GITHUB_ACTIONS") == "true":
+        return ["tests", "page_drift", "conflicts_index"]
+    return ["tests"] if "--with-tests" in argv else []
+
+
+def _run(cmd, env=None, timeout=None):
+    try:
+        return subprocess.run(cmd, cwd=ROOT, env=env, timeout=timeout, capture_output=True, text=True)
+    except (subprocess.TimeoutExpired, OSError) as e:
+        return subprocess.CompletedProcess(cmd, 255, "", str(e))
+
+
+def _is_shallow():
+    return _run(["git", "rev-parse", "--is-shallow-repository"]).stdout.strip() != "false"
+
+
+def _base_ref(env):
+    """Ref of the PR base if its commit is available (fetching it if needed), else None."""
+    base = env.get("GITHUB_BASE_REF")
+    if not base:
+        return None
+    for ref in (f"origin/{base}", "FETCH_HEAD"):
+        if ref == "FETCH_HEAD":
+            _run(["git", "fetch", "--no-tags", "--quiet", "--depth=1", "origin", base], timeout=120)
+        if _run(["git", "rev-parse", "--verify", "--quiet", ref + "^{commit}"]).returncode == 0:
+            return ref
+    return None
+
+
+def ci_extras(argv, env=None):
+    """Run the steps of ci_plan; returns a list of error strings (empty = ok). See the module docstring."""
+    env = os.environ if env is None else env
+    plan, errs = ci_plan(argv, env), []
+    if plan and env.get("GITHUB_ACTIONS") == "true":
+        print("::group::history", flush=True)
+        t = time.time()
+        if _is_shallow():
+            _run(["git", "fetch", "--no-tags", "--quiet", "--unshallow", "origin"], timeout=300)  # failure is not an error
+        print(f"history: {'shallow' if _is_shallow() else 'full'} (fetch {time.time() - t:.0f}s)", flush=True)
+        print("::endgroup::", flush=True)
+    gh = env.get("GITHUB_ACTIONS") == "true"
+
+    def group(name):
+        if gh:
+            print(f"::group::{name}", flush=True)
+
+    def endgroup():
+        if gh:
+            print("::endgroup::", flush=True)
+
+    if "tests" in plan:
+        group("unit tests")
+        t = time.time()
+        try:
+            rc = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=ROOT,
+                                env={**env, "ASRP_CHECK_IN_PYTEST": "1"}, timeout=1200).returncode
+        except subprocess.TimeoutExpired:
+            rc = None
+            errs.append("unit tests timed out after 1200 s (python3 -m unittest discover -s tests)")
+        print(f"tests: {'ok' if rc == 0 else 'TIMEOUT' if rc is None else 'FAILED'} in {time.time() - t:.0f}s", flush=True)
+        if rc:
+            errs.append("unit tests failed (python3 -m unittest discover -s tests)")
+        endgroup()
+    if "page_drift" in plan:
+        group("page_drift")
+        t, ref = time.time(), _base_ref(env)
+        if not env.get("GITHUB_BASE_REF"):
+            print("page_drift skipped: no PR base (GITHUB_BASE_REF unset)")
+        elif ref is None:
+            print("page_drift skipped: no base history (shallow checkout)")
+        else:
+            r = _run([sys.executable, "tools/page_drift.py", ref], timeout=300)
+            print(r.stdout.rstrip() or "page_drift: no drifted lines")
+            if r.returncode:  # warning mode: never fails the job
+                print(f"page_drift warning (exit {r.returncode}): {r.stderr.strip()[:300]}")
+            print(f"page_drift: {time.time() - t:.0f}s (warning mode)")
+        endgroup()
+    if "conflicts_index" in plan:
+        group("conflicts_index")
+        t = time.time()
+        if _is_shallow():
+            print("conflicts_index skipped: no base history (shallow checkout)")
+        else:
+            r = _run([sys.executable, "tools/conflicts_index.py", "--check"], timeout=300)
+            print(f"conflicts_index --check: {'ok' if r.returncode == 0 else 'FAILED'} in {time.time() - t:.0f}s")
+            if r.returncode:
+                print((r.stderr or r.stdout).strip()[:500])
+                errs.append("rules/conflicts-fact-lines.yaml is out of date or unverifiable: run tools/conflicts_index.py")
+        endgroup()
+    return errs
 
 
 NEGATED = re.compile(r"\b(refut\w*|never|not|no|nor|false|wrong|stale|superseded|outdated|older)\b|устарел\w*|опроверг\w*|никогда|\bне\b|неверн\w*|ложн\w*|заявлено", re.I)
@@ -650,6 +795,20 @@ def text(paths):
     return 1 if hits else 0
 
 
+def main(a):
+    if "--schema" in a or not a:
+        if set(a) - {"--schema", "--with-tests"}:
+            print("usage: check.py --schema [--with-tests] | --cites | FILE... | -", file=sys.stderr)
+            return 2
+        rc = schema()
+        sys.stdout.flush()
+        extra = ci_extras(a)
+        for e in extra:
+            print("  ERROR", e)
+        return 1 if rc or extra else 0
+    return cites() if a == ["--cites"] else text(a)
+
+
 if __name__ == "__main__":
-    a = sys.argv[1:]
-    sys.exit(schema() if not a or a == ["--schema"] else cites() if a == ["--cites"] else text(a))
+    sys.stdout.reconfigure(line_buffering=True)
+    sys.exit(main(sys.argv[1:]))

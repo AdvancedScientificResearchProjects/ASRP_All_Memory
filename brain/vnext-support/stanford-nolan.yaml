@@ -1,0 +1,29 @@
+format: asrp.memory/vnext-support-1
+entity: stanford-nolan
+rows:
+- statement: stanford-nolan.c22-admin-handoff
+  slot: source
+  position: 0
+  revision: f65cef1cdca7c9e31a13f56abe52edb1942f5244968e2bbccdb9cdba568afab3
+  source_id: s-cd32b1d7354150d9f755e3829d838c3cd07ab6c30d2e13457d3d121ffdb9bca4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no contact/handover; no correspondence (absence); lines 107-109 list inst-stanford, p-nolan, or-stanford
+    as separate nodes; absence not checkable in excerpt'
+- statement: stanford-nolan.c22-admin-handoff
+  slot: also
+  position: 0
+  revision: f65cef1cdca7c9e31a13f56abe52edb1942f5244968e2bbccdb9cdba568afab3
+  source_id: s-00a77662149926628570193d90ebc33b41a48be7f93753c38505b71e22a28d66
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no contact/handover; Stanford record; absence; line 257 p-nolan node; inst-stanford at 271; absence not
+    checkable in excerpt'
