@@ -1,4 +1,6 @@
 """check_visibility scans the public vnext sidecars, theses and edge journal (V4/V7)."""
+import contextlib
+import io
 import json
 import sys
 import tempfile
@@ -65,7 +67,57 @@ class T(unittest.TestCase):
             self.assertTrue(any("unparseable sidecar" in x for x in e), e)
 
     def test_ids_not_scanned(self):
-        self.assertEqual(errs(support=[dict(ROW, revision="AB12CD34EF56" + "GH78IJ90KL12MN34")]), [])
+        self.assertEqual(errs(support=[dict(ROW, revision="ab12cd34ef56" * 5 + "ab12cd34")]), [])
+
+    def test_ids_of_wrong_shape_scanned(self):
+        leak = "jane.doe" + "@" + "example.com"
+        for key in ("revision", "source_id", "support", "judged_at", "slot"):
+            e = errs(support=[dict(ROW, **{key: leak})])
+            self.assertTrue(any("email" in x for x in e), (key, e))
+        e = errs(theses=[{"id": [leak], "text_en": "x"}])
+        self.assertTrue(any("email" in x for x in e), e)
+
+    def test_key_names_and_numbers_scanned(self):
+        leak = "jane.doe" + "@" + "example.com"
+        e = errs(journal=[{leak: "x"}])
+        self.assertTrue(any("email" in x for x in e), e)
+        e = errs(journal=[{"edge": "a->b", "amount": 1}, {"edge": "a->b", "note": 4111}])
+        self.assertEqual(e, [])
+
+    def test_stray_files_and_bare_rows(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = tree(d, support=[ROW])
+            (root / "brain/vnext-support/x.yml").write_text("a: 1\n")
+            (root / "brain/vnext-support/sub").mkdir()
+            (root / "brain/vnext-support/sub/y.yaml").write_text("a: 1\n")
+            e, _ = cv.check(root)
+            self.assertEqual(sum("depth-1 *.yaml" in x for x in e), 2, e)
+        with tempfile.TemporaryDirectory() as d:
+            root = tree(d, journal=[{"edge": "a"}])
+            with open(root / "brain/vnext-edge-events.jsonl", "a") as fh:
+                fh.write('"bare"\n{broken\n')
+            (root / "brain/vnext-edge-events-2.jsonl").write_text(json.dumps({"note": "x" * 3}) + "\n")
+            e, _ = cv.check(root)
+            self.assertTrue(any("not a mapping" in x for x in e), e)
+            self.assertTrue(any("unparseable sidecar line" in x for x in e), e)
+
+    def test_gate_exit_code_and_check_py(self):
+        import check as ck
+        leak = "jane.doe" + "@" + "example.com"
+        for rows, want in (([dict(ROW, note=leak)], 1), ([ROW], 0)):
+            with tempfile.TemporaryDirectory() as d:
+                root = tree(d, support=rows)
+                old = cv.ROOT
+                cv.ROOT = root
+                try:
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        self.assertEqual(cv.main(["--enforce"]), want)
+                finally:
+                    cv.ROOT = old
+                e, w = ck.visibility_gate(root, deny=set(), key=None)
+                self.assertEqual(bool(e), bool(want), e)
+                self.assertTrue(all(x.startswith("visibility:") for x in e + w))
+                self.assertTrue(any("V7 skipped (private/ module absent)" in x for x in w), w)
 
 
 if __name__ == "__main__":
