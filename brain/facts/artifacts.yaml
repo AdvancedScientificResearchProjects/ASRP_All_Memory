@@ -85,9 +85,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted
-    to measurement.
-  say_ru: Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на измерение.
+  say_en: "The lecture presents magic as more advanced than academic science."
+  say_ru: "В лекции магия представлена как более развитая область знания, чем академическая наука."
   supersedes: null
   origin: agent:2026-11-20
 - id: artifacts.channels-as-data-lines

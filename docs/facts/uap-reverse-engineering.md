@@ -328,7 +328,7 @@ The figure of 7 contributing agencies is: Department of War, FBI, NASA and State
 
 ### `uap-reverse-engineering.reanalysis-score`
 
-The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
+The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin.
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
@@ -336,8 +336,8 @@ The published control summary gives z = 0.915995, matching 0.916. The image scor
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** yes · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L34)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L98
-- **Say (EN):** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.
-- **Говорить (RU):** По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного диапазона и не определяет происхождение.
+- **Say (EN):** The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin.
+- **Говорить (RU):** В контрольном отчёте опубликовано z = 0,916. Пересчёт по указанным в отчёте оценке, среднему и SD даёт z = 0,915995. Оценка изображения находится в пределах контрольного диапазона и не позволяет установить происхождение.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.reanalysis-sd"></a>
@@ -345,7 +345,7 @@ The published control summary gives z = 0.915995, matching 0.916. The image scor
 
 ### `uap-reverse-engineering.reanalysis-sd`
 
-The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
+The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores.
 
 - **Status:** stated · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
@@ -353,8 +353,8 @@ The reported SD of 0.1738 for five controls is compatible with division by n. Us
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L39)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/reports/ai_reports/AI-2026-04-09-control-test.md#L95
-- **Say (EN):** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.
-- **Говорить (RU):** Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+- **Say (EN):** The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores.
+- **Говорить (RU):** В отчёте SD = 0,1738 для пяти контролей обозначено как стандартное отклонение генеральной совокупности (делитель n). Для одного невзвешенного набора контрольных оценок из опубликованных диапазона и среднего следует, что при делителе n−1 SD превышает 0,1924 даже с учётом округления. Для проверки опубликованного SD нужны отдельные оценки.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-uap-reverse-engineering.s-uap-1"></a>

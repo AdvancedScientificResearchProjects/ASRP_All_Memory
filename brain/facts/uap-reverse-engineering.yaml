@@ -687,8 +687,7 @@ facts:
   supersedes: uap-reverse-engineering.course-in-development-2026-12-21@2026-12-21
   note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:33 -> 31. New version 2026-12-21 (repin): catalog 1.1.2 (d08cf18) changed frame esoteric -> research (yaml:8) and reworded the caveat (yaml:14); claim and say now follow the pinned text'
 - id: uap-reverse-engineering.reanalysis-score
-  claim: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
-    range and cannot establish origin.
+  claim: "The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"}
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:98
@@ -698,10 +697,8 @@ facts:
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  say_en: The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison
-    range and cannot establish origin.
-  say_ru: По опубликованной сводке z = 0,915995, что совпадает с 0,916. Оценка изображения находится внутри контрольного
-    диапазона и не определяет происхождение.
+  say_en: "The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin."
+  say_ru: "В контрольном отчёте опубликовано z = 0,916. Пересчёт по указанным в отчёте оценке, среднему и SD даёт z = 0,915995. Оценка изображения находится в пределах контрольного диапазона и не позволяет установить происхождение."
   origin: agent:2026-12-21
   supersedes: null
   reproduction:
@@ -710,9 +707,7 @@ facts:
     result: results.tsv:34
     metric: U05
 - id: uap-reverse-engineering.reanalysis-sd
-  claim: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range
-    and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the
-    convention.
+  claim: "The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores."
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"}
   source: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:95
@@ -722,11 +717,8 @@ facts:
   as_of: '2026-12-21'
   checked: '2026-12-21'
   external: caveat
-  say_en: The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported
-    range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify
-    the convention.
-  say_ru: Для пяти контролей SD = 0,1738 совместимо с делителем n. При n−1 из опубликованных диапазона и среднего
-    следует минимум выше 0,1924 даже с округлением. Для проверки нужны исходные значения.
+  say_en: "The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores."
+  say_ru: "В отчёте SD = 0,1738 для пяти контролей обозначено как стандартное отклонение генеральной совокупности (делитель n). Для одного невзвешенного набора контрольных оценок из опубликованных диапазона и среднего следует, что при делителе n−1 SD превышает 0,1924 даже с учётом округления. Для проверки опубликованного SD нужны отдельные оценки."
   origin: agent:2026-12-21
   supersedes: null
   reproduction:

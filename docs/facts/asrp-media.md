@@ -48,8 +48,8 @@ Agent count over the press archive (29 items) and the media archive (29 document
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
-- **Say (EN):** Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024.
-- **Говорить (RU):** Медиа началось как издание о ясных снах (2023) и со второй половины 2024 перешло к deep-tech.
+- **Say (EN):** ASRP.media lists 15 September 2023 as the publication date of its article on the Banchenko Algorithm.
+- **Говорить (RU):** В метаданных ASRP.media указана дата публикации статьи об алгоритме Банченко — 15 сентября 2023 года.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-2024-12-18"></a>

@@ -206,12 +206,12 @@ Not for outside use (status: open): NOT FOUND: no examination report; statement 
 
 ### `public-claims.employee-dream-prediction-2024`
 
-Not for outside use (status: open): NOT FOUND: no employee dream data set or validation exists in memory; surveillance implication.
+Not for outside use (status: open): A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction.
 
 - **Status:** open · **as of** 2024-10-06 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/content.en.md#L7
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no employee dream data set or validation exists in memory; surveillance implication.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: данных о снах сотрудников и проверки нет.
+- **Say (EN):** Not for outside use (status: open): A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В материале ASRP.media исследователь предполагает, что по снам сотрудников можно выявить намерение уволиться. В этом отрывке нет подтверждения точности такого прогноза.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.et-civilisations-fact-2025"></a>
@@ -327,15 +327,15 @@ Not for outside use (status: open): NOT FOUND: no measurement; the same intervie
 
 ### `public-claims.induction-leading-method-2024`
 
-Not for outside use (status: stated): Stated only: one self-report study with dropouts as the control group; no comparison with other methods.
+Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.
 
 - **Status:** stated · **as of** 2024-12-18 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123
-- **Say (EN):** Not for outside use (status: stated): Stated only: one self-report study with dropouts as the control group; no comparison with other methods.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: одно исследование по самоотчётам, контроль — выбывшие участники.
+- **Say (EN):** Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.induction-paper-doi"></a>

@@ -16,7 +16,7 @@ The next day he and the friend, with an acquaintance, calculated the object's pa
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L23
-- **Say (EN):** They calculated the object's size and altitude the next day.
+- **Say (EN):** The next day they calculated the object's parameters.
 - **Говорить (RU):** На следующий день они рассчитали параметры объекта.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
 
