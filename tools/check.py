@@ -27,7 +27,7 @@ from gen_views import has_card
 from source_links import parse as parse_citation
 
 # Strong duplicates awaiting an owner decision (records conflict in substance: source and status); remove when merged.
-OPEN_STRONG_DUPS = {"asrp-media-dubna-interview-2025|describes|jinr-dubna"}
+OPEN_STRONG_DUPS: set[str] = set()  # strong duplicate keys awaiting a decision (warning, not error)
 
 
 def _excluded_re():
@@ -517,6 +517,10 @@ def schema():
                            f"claims.yaml at the pin: a claim only in the closed registry takes `{MASK}` + a private/brain/closed-sources.yaml entry")
             if name == "weak" and not l.get("why"):
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
+        if name == "strong":
+            for k in sorted(OPEN_STRONG_DUPS):
+                if sum(1 for l in ld(ROOT / "brain/links/strong.yaml") or [] if "|".join(map(str, (l.get("from"), l.get("type"), l.get("to")))) == k) < 2:
+                    warn.append(f"tools/check.py: OPEN_STRONG_DUPS lists {k}, which is no longer duplicated: remove it")
     import check_osf_pages
     err.extend(check_osf_pages.check(ROOT))
     for old, target in aliases.items():

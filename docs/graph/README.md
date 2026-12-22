@@ -20,15 +20,15 @@
 
 **Interactive viewer:** [`docs/graph/memory-map.html`](memory-map.html) — open it from a clone (double-click); it needs no network and no CDN (Cytoscape from `graph/libs/`). It shows the same 185 neurons and 468 links, the same legend and the same dashing for hypotheses. It works with the keyboard (Tab to the search, the toggle and the neighbour buttons). GitHub does not run HTML, so the SVG above is the primary map.
 
-**Data:** [`docs/data/memory.json`](../data/memory.json) (all 248 neurons, 1148 facts, 434 curated links, 229 hypotheses) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).
+**Data:** [`docs/data/memory.json`](../data/memory.json) (all 248 neurons, 1148 facts, 433 curated links, 229 hypotheses) · [`docs/data/memory.jsonld`](../data/memory.jsonld) (schema.org).
 
 ## Links by kind
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 434 curated links, as of 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 433 curated links, as of 2026-12-21"></picture>
 
 <details><summary>Figure description</summary>
 
-434 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 53, People (roles) 2, Applications & IP 1, Context 2; Works → Company 1, Directions & ideas 15, Projects 39, Works 67, People (roles) 12, Context 14; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 229 hypotheses (weak links) are drawn on the link map, not here.
+433 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 150, Works 53, People (roles) 2, Applications & IP 1, Context 2; Works → Company 1, Directions & ideas 15, Projects 39, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. 229 hypotheses (weak links) are drawn on the link map, not here.
 
 </details>
 

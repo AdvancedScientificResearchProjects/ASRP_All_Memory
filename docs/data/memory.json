@@ -33478,14 +33478,6 @@
    "type": "describes"
   },
   {
-   "from": "asrp-media-dubna-interview-2025",
-   "note": null,
-   "source": "sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1",
-   "status": "proven",
-   "to": "jinr-dubna",
-   "type": "describes"
-  },
-  {
    "from": "press-2021-08-10-aif-neurorevolution",
    "note": "earliest press use of the term in the archive",
    "source": "sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:21",
@@ -33839,7 +33831,7 @@
   },
   {
    "from": "asrp-media-dubna-interview-2025",
-   "note": "interviewee is unnamed; not an institute position",
+   "note": "interviewee is unnamed; not an institute position; merged with the verify:2026-11-21 record (proven at :1) by orchestrator decision 2026-12-22, kept as stated",
    "source": "sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21",
    "status": "stated",
    "to": "jinr-dubna",
@@ -35232,7 +35224,7 @@
    "proven": 421,
    "refuted": 29,
    "stated": 624,
-   "strong": 434,
+   "strong": 433,
    "weak": 229
   },
   "fact_fields": {
@@ -35262,7 +35254,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "0c6df7851874",
+  "fingerprint": "9d1e177432bd",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -35735,7 +35727,7 @@
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-dubna-interview-2025",
    "cluster": "works",
-   "degree": 3,
+   "degree": 2,
    "direction": "rnd",
    "doi": null,
    "facts": {
@@ -37517,7 +37509,7 @@
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-jinr-dubna",
    "cluster": "context",
-   "degree": 4,
+   "degree": 3,
    "direction": "rnd",
    "doi": null,
    "facts": {
