@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-art
+rows:
+- statement: asrp-art.printed-mention-2024
+  slot: source
+  position: 0
+  revision: 75b54cc0b4b117478b6472048e225796b554ce90d87cb786a270ce63ef33b87c
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
