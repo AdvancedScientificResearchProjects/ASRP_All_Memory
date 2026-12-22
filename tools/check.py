@@ -396,6 +396,12 @@ def vnext_theses_check(warn):
     return [f"vnext-theses: {m}" for m in e]
 
 
+def vnext_events_check():
+    """ADR-0014: edge verdict journal brain/vnext-edge-events.jsonl (tools/vnext_events.py); validation only."""
+    import vnext_events
+    return [f"vnext-events: {m}" for m in vnext_events.check(ROOT)]
+
+
 def vnext_support_check(warn):
     """ADR-0014: per-edge verdict sidecars brain/vnext-support/ (tools/vnext_support.py); warnings go to `warn`."""
     import vnext_support
@@ -613,6 +619,7 @@ def schema():
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
+    err.extend(vnext_events_check())
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
