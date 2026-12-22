@@ -150,27 +150,67 @@ class Theses(Base):
         self.assertIn("vnext-support-2", sw.dump_sidecar("e", back["e"]))
         self.assertIn("vnext-support-1", sw.dump_sidecar("e", [row()]))
 
-    def test_thesis_text_missing_or_other_revision_is_a_failure(self):
-        put(self.root, "e", [stmt()], [row(thesis="e.one#t1"), row("e.one", "also", 0, thesis="e.one#t9")])
-        self.assertEqual(len(self.conv()["failures"]), 2)  # no theses file at all
-        put(self.root, "e", [stmt(also=(SA,))], [row(thesis="e.one#t1"), row("e.one", "also", 0, thesis="e.one#t9")])
-        put_theses(self.root, "e", "e.one", "r-other", [(1, "A."), (2, "B.")])
+    def test_thesis_id_missing_or_split_for_other_claim_is_a_failure(self):
+        put(self.root, "e", [stmt(also=(SA,))], [row(thesis="e.one#t1"), row("e.one", "also", 0, sid=SA, thesis="e.one#t9")])
         c = self.conv()
-        self.assertEqual([f[-1] for f in c["failures"]].count("thesis text not found at that revision in brain/vnext-theses"), 2)
+        self.assertEqual({f[-1] for f in c["failures"]}, {"thesis id not found in brain/vnext-theses"})
+        put(self.root, "e", [stmt(also=(SA,))], [row(thesis="e.one#t1")])
+        put_theses(self.root, "e", "e.one", "r-other", [(1, "A."), (2, "B.")])  # no copy statement at r-other
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["split made for a different claim text"])
         self.assertEqual(c["events"], [])
 
-    def test_thesis_text_found_in_git_history(self):
+    def test_split_at_older_revision_with_same_claim_is_accepted(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "split")
+        put(self.root, "e", [stmt(rev="r2")], [row(rev="r2", thesis="e.one#t1")])  # same claim, other revision
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "copy r2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual((c["thesis_rows"], c["thesis_by_claim_sha"]), (1, 1))
+        self.assertEqual(c["events"][0]["thesis_sha"], digest("One."))
+        self.assertEqual(ve.validate(list(enumerate(c["events"], 1)), TODAY), [])
+
+    def test_split_at_older_revision_with_changed_claim_fails(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "One."), (2, "Two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "split")
+        put(self.root, "e", [stmt(claim="Changed claim.", rev="r2")], [row(rev="r2", thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "copy r2")
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["split made for a different claim text"])
+
+    def test_thesis_text_changed_under_same_id_fails(self):
         put(self.root, "e", [stmt(rev="r1")], [])
         put_theses(self.root, "e", "e.one", "r1", [(1, "Old one."), (2, "Old two.")])
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "t1")
-        put_theses(self.root, "e", "e.one", "r2", [(1, "New one."), (2, "New two.")])
+        put_theses(self.root, "e", "e.one", "r2", [(1, "New one."), (2, "New two.")])  # forbidden reuse of the ids
         put(self.root, "e", [stmt(rev="r2")], [row(rev="r1", thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t2")
+        c = self.conv()
+        self.assertEqual([f[-1] for f in c["failures"]], ["thesis text changed under the same id"])
+        self.assertEqual(c["events"], [])
+
+    def test_thesis_found_in_history_when_current_file_dropped_it(self):
+        put(self.root, "e", [stmt(rev="r1")], [])
+        put_theses(self.root, "e", "e.one", "r1", [(1, "Old one."), (2, "Old two.")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "t1")
+        put_theses(self.root, "e", "e.one", "r1", [(2, "Old two."), (3, "Three.")])  # t1 removed later
+        put(self.root, "e", [stmt(rev="r1")], [row(rev="r1", thesis="e.one#t1")])
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "t2")
         c = self.conv()
         self.assertEqual(c["failures"], [])
         self.assertEqual(c["events"][0]["thesis_sha"], digest("Old one."))
+        self.assertEqual(c["thesis_by_claim_sha"], 0)
 
     def test_edited_thesis_text_orphans_the_event(self):
         self._two()
