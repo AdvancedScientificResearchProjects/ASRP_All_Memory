@@ -1,0 +1,101 @@
+format: asrp.memory/vnext-support-1
+entity: body-building
+rows:
+- statement: body-building.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: 5ce562329f04ef6798570c6fb17183219b67a1f21229495e6aeaea9ec217eca9
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: body-building.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: 5ce562329f04ef6798570c6fb17183219b67a1f21229495e6aeaea9ec217eca9
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-c4fb25deb84bba02b2e8adc433b20f4dee2784c2a431067984ed97e33346b9db
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 6 modules; 0 lessons; multi-module; line 6: status on-sale yes; group body-health, frame health at 7-8;
+    counts not in excerpt'
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-154ce1ba0f1f0dda4bbca8d9bc4f98dd0f22bf69a6022e0243cd001d085a9650
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 6 modules; 0 lessons; on-sale; line 10: site URL; group, frame in excerpt; counts not in excerpt'
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-e4d9845326cf2019232aa3713b3803c8845661decb75a198bcb403f98a4752cb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale; group/frame; multi-module; line 51: lessons 0 and modules 6 source site yes; status not in excerpt'
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-15f995c0084fd946a988967549205e562fa544434a3e073f65c0d36c3d87d7d0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale; group/frame; lessons 0; line 54: modules value 6 source site yes; lessons 0 at 51'
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-6143bd510f89d7c6270cec19b3024c7bb5d1cd54ef1d8c5879941f34d7827c77
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 6 modules count; lessons 0; on-sale; line 29: program source site; six program items listed; counts at 51-54'
+- statement: body-building.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale; group/frame; 6 modules; 0 lessons; line 31: counts re-checked on school website on 2026-12-21;
+    no per-course figures'

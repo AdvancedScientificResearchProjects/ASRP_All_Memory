@@ -1,0 +1,101 @@
+format: asrp.memory/vnext-support-1
+entity: communication-protocols
+rows:
+- statement: communication-protocols.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: 0acec18ed56f7dee8bc9c9ceac4f7a64e15ce7d9bc6cffa9d4651e67e0f8b8eb
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: communication-protocols.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: 0acec18ed56f7dee8bc9c9ceac4f7a64e15ce7d9bc6cffa9d4651e67e0f8b8eb
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-b366e716b996cd1984efea31c7bc955563fec74dc2e39a695b3726be3ad25277
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 4 modules; 0 lessons; line 6 status on-sale; group engineering-stack, frame technical lines 7-8; counts
+    not in excerpt'
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-e05147a7420cf0a2628777c835c9e805f94e5b73ba8859fe92343f7210392d9a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 4 modules; 0 lessons; line 10 school url; status/group/frame lines 6-8; counts absent'
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-915997b18f0a986c53a482fb3bc12a4108d11872fada6b66798c401f9e85908e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; lines 45,48: lessons 0, modules 4, source site'
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-4e5102e9504ef6e848e841c4480aa93acadf59fd02f6d196129a038cafc2cb87
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; lines 45,48: lessons 0, modules 4, source site'
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-5aa2086b5f00f4b91ffbdc803fd37b12997b9a0fb2cdb063ea525910277a2fdb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; counts in excerpt only below; date; line 29 program.source: site; 4 programme items listed; counts
+    at lines 45,48'
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; module/lesson counts; line 31: counts re-checked on school website on 2026-12-21'

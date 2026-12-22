@@ -1,0 +1,1086 @@
+format: asrp.memory/vnext-support-1
+entity: art-of-dreaming-first-gates-2020
+rows:
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  slot: source
+  position: 0
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  source_id: s-9866464b537a12978c76aa4b2b85af3f40aa1372b08070cc282538543515b4f0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: (amount) price; cocoon/assembly/pineal lectures; cycle numbering; line 135: six weeks, Sat/Sun, 11:00-13:00,
+    lecture+practice, self-practice, (amount)'
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  slot: also
+  position: 0
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  source_id: s-918ff0478e9797ceeeefedb1130832cf9f41eb304df85f18825d51d6ffb04ecf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: (amount) price; assembly point and pineal lectures; line 145: six weeks, schedule, (amount); line 137 first
+    lecture first cycle fragment'
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  slot: also
+  position: 1
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  source_id: s-325395f7ddde5493d5becfa0a2403a6ba3e3e4b22bbb869b60247d79a8870046
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: schedule/duration; prices; other lectures; line 1: title second lecture second cycle, assembly point part
+    two'
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  slot: also
+  position: 2
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  source_id: s-bf2d369fffd7fce5d624961b8ef2909eda2797a982c2c8b59a877ef6dcebd995
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: schedule/duration; prices; other lectures; line 237: closing lecture fourth cycle, pineal revival'
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  slot: also
+  position: 3
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  source_id: s-e1ffc96a70ba9371a6e8bf27e70cdc82b6b9e14ab9fdc18748c05ebff7aba1f6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: schedule/duration; prices; other lectures; line 3: first lecture first cycle "What are dreams"'
+- statement: art-of-dreaming-first-gates-2020.fragments-on-hub
+  slot: source
+  position: 0
+  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  source_id: s-165c88e6048b11afbafa9dfc9b7e502ac8e9030514fa7fd29803acba1c540262
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other five lessons; RU only; Medium first publication; line 13 course_id aac1c47f; line 8 published 2020-11-14'
+- statement: art-of-dreaming-first-gates-2020.fragments-on-hub
+  slot: also
+  position: 0
+  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  source_id: s-0aecb043d5936486610d0b1c6e695fdbc08ccdcc8deaaa8e86768daa6d488c4b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other five lessons; Medium; assembly point RU only fully; line 13 course_id aac1c47f; line 8 published 2020-11-07;
+    titles ru only'
+- statement: art-of-dreaming-first-gates-2020.fragments-on-hub
+  slot: also
+  position: 1
+  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  source_id: s-579fea784e06ae143e8fc7672486b443e8c2d639e55e50db1568b978c9bbc9af
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 5 other lessons, dates, RU-only flags; l13 course_id aac1c47f-... for What is Cocoon; published_at 2021-03-15'
+- statement: art-of-dreaming-first-gates-2020.fragments-on-hub
+  slot: also
+  position: 2
+  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  source_id: s-e1b65c0ab9318f94a15fe046712006080583f6804c8b61f364ad9c13b37ec4fe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: course id; other 5 lessons; l130 first published on Medium 14 Nov 2020 (What are dreams)'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
+  slot: source
+  position: 0
+  revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
+  source_id: s-87abb5e8e168417e6265e6a6ea79561e0f37c4fe25509761ddbffdd9371b222a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt; l9 quote and mainframe wording present; no-measurement claim not checkable'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
+  slot: also
+  position: 0
+  revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
+  source_id: s-34c8c51b17235d9fb9fa79941997a7df5c818d164d5a2458383e1ae7a43750ec
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt; l7 REM, right hemispheres, single network; mainframe and no-measurement
+    not in line'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  slot: source
+  position: 0
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  source_id: s-0924d757d0fbaa3cca3b8f4bbf012f113e46c1e2b72ba825ce8a1194374a97f6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 1965-67 dates; 10^-11 mW; vol.1 pub; l114 35 trials, 535 periods, 6 algorithms, >70%, one in billion; l108
+    7 km, 15 periods'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  slot: also
+  position: 0
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  source_id: s-0f158a1602a73fb09ce2feecf3c96b00afcdfaebdb22b66f7b49577bb17783da
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 35/535; 70%; 10^-11 mW; 7 km; l96 published 1978 and 1984, vol.1, Perov, 1965-1967'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  slot: also
+  position: 1
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  source_id: s-bd2fe8f70f0f79e779f8ca97883db1cecd6df39a74c5c0c7d86c17a7ebd3b59d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 7 km; 15 periods; 35/535; 10^-11 mW; l102 control series autumn 1967, rabbit inductors/percipients; no claim
+    numbers'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  slot: also
+  position: 2
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  source_id: s-90198028aa4ff18ea2e5814efe337356b3acc0a3a65870091b756c7d9c98b7b0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 1965-67; 35/535; 10^-11 mW; l108 7 km, 15 periods, order set by lot'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  slot: also
+  position: 3
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  source_id: s-0df3ac6a5cf9b0092e713b2f2514d7ae3c416aa467f616317b4996b4476486cf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 35/535; 70%; 15 periods; l124 7 km, 1 bit/s, ~10^-11 mW at ~30 m'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: source
+  position: 0
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-da4f075d66a5af274cfbc7d26e0646f679b280dbd1b95a72d389a78678285810
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Watson; Ebon 1983; Kaznacheev; Nautilus detail; l15 Wojciechowski, Russian 1978; l19 sections 15.7/15.8;
+    l30 Vinokurov-Gurtovoy'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 0
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-be876bbe97c0e4c732c7c70f9912af5ed448fe11215db05bd45fc199de710720
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Vinokurov; Watson; Ebon; Nautilus; l19 sections 15.7 and 15.8 of the toys book'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 1
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-21d579109fb66f89a5a65d6ae10f74c3b723edab760434c8b1d022baccce0da1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Wojciechowski; Watson; Ebon; Kaznacheev; l30 Vinokurov and Gurtovoy Psychotronic war; Nautilus mention'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 2
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-58770674a4eaf7f5e9752625946eeeb3ea3fad1175bc49df04a463f05b208c2e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Wojciechowski; Vinokurov; Ebon; TV; l52 Supernature by Watson, London 1976; Nautilus'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 3
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-94f64f10c871f4144eccc8329b1e9ab088b1bf65bef532e2b2e709e883ba4afe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other sources; Nautilus detail; l68 Ebon Psychic warfare, 1 Jan 1983'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 4
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-5b63ffd932083c2b812a77d21f3b6022a8a69af5fd6c846e7a4140cd3b769957
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other sources; Nautilus detail; l90 Kaznacheev-Mikhailova book 1981'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 5
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-c1485e813b84f8a4ca2a3febd3140fe9ff1d10de7ef6e1e3feaf708ba6adc86a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other sources; l25 Channel One 25 Aug 2011 programme Animal telepaths'
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  slot: also
+  position: 6
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  source_id: s-b2ea4966684d43461d26f74a96b8dac76896b48e5291f6cc85d1acc228fefee7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other listed sources; l64 Nautilus rabbits killed one by one; Watson quote'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-thesis
+  slot: source
+  position: 0
+  revision: b0bcb41c9d882b11ab413e7fda3ba987eb0f40604a01aebcd9aee2a86b253f2d
+  source_id: s-f3e6ba3de2fbf15472ff891a54cc3806cd6a367a9c3eb67f1858ff04f181f433
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: "picture of the world" wording; fragment of whole; l79 quote on camera obscura multidimensional hole; l93
+    position determines energy flows'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-thesis
+  slot: also
+  position: 0
+  revision: b0bcb41c9d882b11ab413e7fda3ba987eb0f40604a01aebcd9aee2a86b253f2d
+  source_id: s-cf0ca9965cb717e05010e9148e955f84c92e6070492221d56d8c5ff9c53b9b43
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: quote; position decides picture of world; l5 assembly point as camera obscura simplified'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-thesis
+  slot: also
+  position: 1
+  revision: b0bcb41c9d882b11ab413e7fda3ba987eb0f40604a01aebcd9aee2a86b253f2d
+  source_id: s-e9ad30bb48cedc5e1edf6883a4c6a22863cab91eeed5c25fb0596b2323f6255a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: multidimensional-hole quote; l215 sees only part of reality through position; picture of the world'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: source
+  position: 0
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-61abcd660b7135a02164c24db8ce1dcb716288965d0c447c312e5e840bc9f171
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: stronger shift; very strong shift; madness/magic; 600; l99 slight shift changes views, easy via person or
+    food'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: also
+  position: 0
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-64ecdb96b7e763401bc7c44289fef9f30e6298a2de9b58acc2954aaf34bc55fa
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: easily achieved via person/food; other degrees; l97 slight shift changes point of view on familiar world'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: also
+  position: 1
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-ea21bb424812b7f4c6ef4e3e3fa62b8abe4c174eb9aab60b6cb29a10dab4c9a7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: slight shift; very strong shift; madness/magic; attention; l101 stronger shift, psychoactive substances
+    change perception'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: also
+  position: 2
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-988efa7a528f9474bc5e210be566b311d1d416a37dfc859aa60f9764a33b4c46
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: slight/strong shifts; madness/magic; 600 positions; l121 very strong shift moves into another world'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: also
+  position: 3
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-0d62108b3164319189a97122dd337bcdad889546358ee8211e526488dfa3358d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: shift degrees; attention kinds; 600; l127 madness random uncontrolled; magic conscious controlled management'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  slot: also
+  position: 4
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  source_id: s-a6ae43688e0023f2930bb339ec5bf7c8df4642584b5fab6f2936965e81b98a52
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: shift degrees; madness/magic; l132 second attention up to 600 positions; l131-133 three attentions'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
+  slot: source
+  position: 0
+  revision: 3ff1babf03cfeb32bf2b4149813b2ecfd1e729d7e40a63fc5c14875544909df9
+  source_id: s-b59bece7d958e0cb9579fca5d838958a7bfa70b99d02bfa72b0df1b5e8162d6f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: sleep/lucid/meditation self-identification loss; l219 previous world unavailable, only memory or none if
+    memory untrained'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
+  slot: also
+  position: 0
+  revision: 3ff1babf03cfeb32bf2b4149813b2ecfd1e729d7e40a63fc5c14875544909df9
+  source_id: s-8f80be127e8a5765dd791fc0a31851fa66747c0003fa5cd994eb5212ee644aab
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: previous world unavailable; memory remains; l235 may lose self-identification with memories; sleep, lucid,
+    meditation, psychotropics'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-substances
+  slot: source
+  position: 0
+  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  source_id: s-201eff91345d4957f826001ec40d2915877b4b81c23ad22f4b2803a86bd1507f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: (text not quoted) (absence not checkable in excerpt); l107 philopon near-infrared cat eyes; l101 DMT; l111
+    billion tablets'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-substances
+  slot: also
+  position: 0
+  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  source_id: s-ea21bb424812b7f4c6ef4e3e3fa62b8abe4c174eb9aab60b6cb29a10dab4c9a7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: philopon; billion tablets; cat eyes; l101 endogenous DMT produced during dreaming; psychoactive shift'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-substances
+  slot: also
+  position: 1
+  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  source_id: s-d7afa3c5d0c773f3f55954843b7a0838b8ef47e5896e8b21d82ecaae7d740d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: DMT; cat eyes; unreferenced; l111 1939-1945 over one billion methamphetamine tablets, philopon'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  slot: source
+  position: 0
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  source_id: s-62888d259e6e0be0e2ba22d454cc07e65eeb12dede5f2bcb3dbf095b118ecc48
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: half-of-lecture share; Mozi; Kaluza; Klein; branes; l211 gravitating mass curving space, assembly point
+    gathers world threads'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  slot: also
+  position: 0
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  source_id: s-be76f60d17deac7114af1ddd5c4056957dbaf0b9b5ef15e9fdccbbc6c02fa979
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Ibn al-Haytham; Bacon; extra dimensions; analogy; l33 camera obscura history, Mozi followers 5th-4th c.
+    BC'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  slot: also
+  position: 1
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  source_id: s-61810fe353de930da35f51913e1d480984ea92cf3939075b088d206eaf82ff64
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Mozi; extra dimensions; analogy; l57 Ibn al-Haytham explained camera obscura; Roger Bacon eclipses'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  slot: also
+  position: 2
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  source_id: s-1e076dd14d1e1f79c34bab3321753595d993a2330572fb23bcdf9515ccd0576f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Klein 1926; string theory; analogy; camera obscura; l155 Kaluza added fifth dimension, 1919'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  slot: also
+  position: 3
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  source_id: s-4f60b774b32d2f096e5941ffe05b1581128671f40754a8c49961f600a9cb6568
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: camera obscura; Kaluza-Klein dates; analogy; l183 string theory compactification of extra 6-7 dimensions;
+    Calabi-Yau nearby'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
+  slot: source
+  position: 0
+  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  source_id: s-4e0b4bbb4b8a2c0ab1dbc4a1eabafa61033ee24eca7b88a9136bdaccf5321849
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: two other book titles; first/second/third attention; line 85: Wheel of Time attribution only; nagual/cocoon
+    terms nearby'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
+  slot: also
+  position: 0
+  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  source_id: s-e9dd736ed44c745d3a05c4d9883464d0616746d7779b48253151f469ef0fc891
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Wheel of Time, Eagle''s Gift titles; attention terms; nagual; line 233: Power of Silence attribution: yes'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
+  slot: also
+  position: 1
+  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  source_id: s-68ea04aebc495356ed41c1fdfa596ff68da6ef620886cb48c004d0666ba35c5b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Wheel of Time, Eagle''s Gift titles; attention terms; nagual; line 59: Power of Silence attribution: yes'
+- statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
+  slot: also
+  position: 2
+  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  source_id: s-6c2a128b3c77d178353cc70546022cfb2b6b62b19a8d19a774ef9b3e14321b10
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Wheel of Time, Power of Silence titles; attention terms; nagual; line 133: Eagle''s Gift attribution: yes'
+- statement: art-of-dreaming-first-gates-2020.cocoon-thesis
+  slot: source
+  position: 0
+  revision: 1b127d26a36f94171925977acd656d781c294964e564b89d9f1f89310c0002e8
+  source_id: s-1ccb34d1a5bd6e5b9fcb09cbd18a94a2381498b34743f68403ac12a2809f9caf
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 23 and 31 cover egg-shaped structure, living vs inanimate, assembly point, information density threads
+- statement: art-of-dreaming-first-gates-2020.cocoon-thesis
+  slot: also
+  position: 0
+  revision: 1b127d26a36f94171925977acd656d781c294964e564b89d9f1f89310c0002e8
+  source_id: s-c92748c58828e5c86acb929feb8c3ae56e770882b310ace9ec2ab46e2a117edb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: egg-shaped structure; living mobile vs inanimate static; assembly point; line 31: information-density threads;
+    line 23 truncated in excerpt'
+- statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
+  slot: source
+  position: 0
+  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  source_id: s-c92748c58828e5c86acb929feb8c3ae56e770882b310ace9ec2ab46e2a117edb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Udemy tarot course; four-part YouTube seminar; Tarot as a science lecture; line 31: seven bodies, monad,
+    "my book"; line 33 tarot book title'
+- statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
+  slot: also
+  position: 0
+  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  source_id: s-da76cecaa8e7b9853754a45c44223a4a17b8b3c2b4153e6bd17e75182e4b700b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: monad / Anahata to Sahasrara; tarot book; line 61: Udemy, seven bodies, 4 parts; lines 51, 65 Tarot as Science,
+    Basics of ESP'
+- statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
+  slot: also
+  position: 1
+  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  source_id: s-d183b5a9f20c12a2feaaa0079959a932980db0ceb5d51007ca69de9cec8c4986
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: seven bodies/monad; Udemy course; four-part YouTube seminar; line 47 and 51: Tarot as a Science, Saint Petersburg;
+    line 33 tarot book'
+- statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
+  slot: also
+  position: 2
+  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  source_id: s-480749a099a6a1393df7d247555dc57f9dbe54a74be278be41071695e83d841a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Udemy course; four-part YouTube seminar; Basics of extrasensory perception; line 33: tarot book link; line
+    31 seven bodies; line 47 Tarot as a Science'
+- statement: art-of-dreaming-first-gates-2020.cocoon-channels
+  slot: source
+  position: 0
+  revision: 112b4f6b23123779cd6a2725564576410defa854dd530017749bbf4ab40dc077
+  source_id: s-e674de348c47a10f2342d52cf4abaaf588ee85f991ae4122e95c8c234e798287
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: glyphs of one Major Arcanum per channel; line 39: 15th channel Earth, 22 channels, Genius: yes; line 45
+    3rd channel truncated'
+- statement: art-of-dreaming-first-gates-2020.cocoon-channels
+  slot: also
+  position: 0
+  revision: 112b4f6b23123779cd6a2725564576410defa854dd530017749bbf4ab40dc077
+  source_id: s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 45: 3rd channel to Genius of Solar System, glyphs of major arcana; line 39: 15th channel, 22'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
+  slot: source
+  position: 0
+  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  source_id: s-b788cc7ba2cd40926e7eaf38d529a936f4fa4407b38dad2310eb6a437f3085c4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pineal gland as organ of multidimensional perception; DMT in REM as key; hub date/560 lines; line 43: Blue
+    Brain, Frontiers, 11 dimensions, dimension as connection count: yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
+  slot: also
+  position: 0
+  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  source_id: s-e0311f62c2ea891da68373cf968b900e89805865b77c3c4b6a6bdb4f3d73931e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Blue Brain/Frontiers 11 dimensions; dimension definition; DMT REM; line 65: heading "Pineal Gland or the
+    Organ of Multidimensional Perception"'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
+  slot: also
+  position: 1
+  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  source_id: s-96e75696d1f057d538a6f5cf53af8f3f506560012c6fcb2cd1b2208950ca7be7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Blue Brain/Frontiers 11 dimensions; pineal multidimensional perception; line 468: DMT produced by pineal
+    gland during REM: yes; "key to dreaming" not stated'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
+  slot: also
+  position: 2
+  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Frontiers 11 dimensions; dimension definition; pineal; DMT; line 11: Blue Brain cortical column model 0.3
+    mm3; Frontiers paper not in excerpt'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  slot: source
+  position: 0
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  source_id: s-541ad7d32ad9888d63f743ed000ee7f5ef5d76707a8a301a31a75ef0993bae93
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: size 10x6x3 mm; tryptophan via serotonin; no references; line 375 short light pulse; lines 381, 389 night
+    production, puberty peak, age decline'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  slot: also
+  position: 0
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  source_id: s-f7d6a0e32266d2a603bc4daa6a9d6b2d65ef4bec2c15a24625d621026e557867
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: night melatonin from tryptophan via serotonin; light pulse; puberty peak/decline; line 77: size 10x6x3 mm:
+    yes; no melatonin synthesis atoms in excerpt'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  slot: also
+  position: 1
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  source_id: s-955583bd542e6ac985b3897e89624e52d1c04da6402922ffc3245a364726bcff
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: size 10x6x3 mm; light pulse; puberty peak and decline; line 117: tryptophan to serotonin to melatonin: yes;
+    line 123 high at night'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  slot: also
+  position: 2
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  source_id: s-67b94b292c0c311fecafd729eec80195c019129b7cf31663dd33f9b491ef738f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: size 10x6x3 mm; tryptophan via serotonin; line 381 melatonin at night, short light impulse; line 389 puberty
+    peak, age decline'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  slot: also
+  position: 3
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  source_id: s-3b2dc1fd744189a044fb211ed56d221b86c0d75f517c6d6b83ab52d457cd7db0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: size 10x6x3 mm; tryptophan via serotonin; line 389 puberty peak and decline with age; lines 375, 381 light
+    pulse, night'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: source
+  position: 0
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-b441e2112a7b9832a795642ebeac5529896f170af7abebaa2804a0e4e57d78d0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fluoride calcifies pineal; chlorella/wheatgrass/spirulina 2 years; cilantro/ioniser/cancer; line 133 amalgam
+    removal, vaccines mercury derivatives; line 141 children: yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 0
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-f23a85eb161b39b59c3671680a5d6b8c10b4a7aef01ac1e001c655a475fc5478
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: chlorella 2 years; cilantro; Chizhevsky ioniser; melatonin cancer; line 141 vaccines/children yes; line
+    133 amalgam yes; line 153 fluoride calcifies yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 1
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-436e4cf9d0b779eefbcdd442d176040f3ef33fc2437073a78256f72d78212641
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: chlorella 2 years; cilantro; Chizhevsky ioniser; line 153 fluoride toothpaste/water calcifies pineal: yes;
+    lines 133, 141 amalgam, vaccines'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 2
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-4c02559952ca8b68faa163dafb2c86248992775019de98f094042e666fc29265
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fluoride; amalgam; vaccines; cilantro; ioniser; cancer; line 187 mercury removed within two years by chlorella,
+    wheatgrass, spirulina: yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 3
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-08578adb5b3c4ebb3eca9155edc997d9a47625741c51efe268918d573b381bcb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fluoride; amalgam; vaccines; chlorella 2 years; ioniser; line 247 cilantro removes mercury from brain tissue:
+    yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 4
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-ccef2584ff3259bc24f016fb25a99fb2d71d38bad62298736507bb59daaad718
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fluoride; amalgam; vaccines; chlorella; cilantro; cancer; line 303 Chizhevsky chandeliers for decalcification
+    of pineal: yes (chandelier, not ioniser)'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  slot: also
+  position: 5
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  source_id: s-f819c3e52c5a95ca4c2f7aa37b5bcc3aecee9bbaea5e64708f347ec5423a15d4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fluoride; amalgam; vaccines; chlorella; cilantro; ioniser; line 447 melatonin-containing drugs in cancer
+    treatment: yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+  slot: source
+  position: 0
+  revision: 42a828782d98d78a85f6c1f843f0d5811550789e0568d31b33453314da589361
+  source_id: s-8a86dd0ae28491dee6428d159690b7f581df46d77b7c48b6740d8f1fb1c15c1e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Manske 1931, Szara; EEG 13 participants; Szabo sigma-1 hypoxia; line 502 DMT hormone of pineal, REM sleep,
+    ayahuasca: yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+  slot: also
+  position: 0
+  revision: 42a828782d98d78a85f6c1f843f0d5811550789e0568d31b33453314da589361
+  source_id: s-96e75696d1f057d538a6f5cf53af8f3f506560012c6fcb2cd1b2208950ca7be7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hormone wording; Manske/Szara; ayahuasca; EEG study; Szabo; line 468 DMT produced by pineal during REM:
+    yes'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+  slot: also
+  position: 1
+  revision: 42a828782d98d78a85f6c1f843f0d5811550789e0568d31b33453314da589361
+  source_id: s-5cbe786ca8a11d31e54d70a96cc9afec1a76e7e11a1d83c9291742a84df73cbb
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Manske 1931, Szara; ayahuasca; line 524 EEG 13 participants, alpha down, theta up: yes; Szabo line 538,
+    pineal REM line 532'
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+  slot: also
+  position: 2
+  revision: 42a828782d98d78a85f6c1f843f0d5811550789e0568d31b33453314da589361
+  source_id: s-a73729ce1300dee804ddd4f62d7817fa35a8887f697443bca0eb5f77886791dd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hormone wording; Manske/Szara; ayahuasca; EEG study; line 538 Szabo, sigma-1, hypoxia cell cultures: yes'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-lecture
+  slot: source
+  position: 0
+  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  source_id: s-2a3b5f903fda39c1c58deb5c8b03fd59825af670633f5933231c42f59cfb4018
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: controlled breathing; four states list; line 107 adrenochrome from adrenaline oxidation, fourth mode Magical
+    State; line 115 lowered oxygen, pH'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-lecture
+  slot: also
+  position: 0
+  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  source_id: s-4013bc935295ecbb726e48ef24b56dee69639659c2284aa51261b0e08ba71bd3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: controlled breathing; four states list; line 115 lowered tissue oxygen after pH change: yes; line 107 fourth
+    Magical mode, barrier'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-lecture
+  slot: also
+  position: 1
+  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  source_id: s-06fe66e618e5ae663c641c183e3ac868652fcedc61f7276e47080125432d68e0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: crossing blood-brain barrier; fourth magical mode; four states list; line 149 controlled breathing changes
+    blood pH, adrenaline to adrenochrome: yes'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-lecture
+  slot: also
+  position: 2
+  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  source_id: s-aa0256d9c9563edfbb1b1df12deb7232879a5b602ddd36057401de339436d749
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: adrenaline oxidation; fourth mode; lowering oxygen / pH via breathing; line 189 adrenochrome crosses barrier;
+    four states listed: arousal, sleep, lucid dreams, magical'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage
+  slot: source
+  position: 0
+  revision: 2cc4de080de9c82a73d7f2d77227db8d87df42f95c7fc63d055cd69c9da318ce
+  source_id: s-c99ef28c6f3ab9da09080264ea116abce3ab7aed48476e6d291b62a2c28abc19
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: conspiracy-narrative label; reputational hazard (memory assessment); line 201 passage alleges elite obtains
+    adrenochrome from terrorised children: yes'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: source
+  position: 0
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-2f5e7631d4d5e42ef6b921bfcdf7b355dd18a05639976a2f9e241ac9d8139af9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Kox PNAS; NeuroImage Wim Hof study; line 93 electrochemical nature; hyperventilation, cold, apnea, meditation:
+    yes; line 81 Ivanov'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: also
+  position: 0
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-707483f2463a34ae9da3240ce094dd80c3e73cd3d300c6a4a927c9810773fc63
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: NeuroImage Wim Hof; Ivanov; electrochemical nature; line 5 Kox et al PNAS with exact title: yes'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: also
+  position: 1
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-52b4b6a1a910018550ace6284132e227143ef8ae146e394c2d1eb89886e11e9d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: NeuroImage Wim Hof; Ivanov; electrochemical nature; line 9 Kox et al PNAS title caption: yes; line 17 Wim
+    Hof'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: also
+  position: 2
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-d04fd72bbe747578fb08e348de51bdd7fac8eeb946f396c479d39bcbd4e217ae
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Porfiry story; electrochemical conclusion; hyperventilation/cold/meditation; l17 Kox study summary, adrenaline,
+    endotoxin only'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: also
+  position: 3
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Porfiry story; electrochemical conclusion; Kox study; l23 NeuroImage Wim Hof study (Muzik) only'
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  slot: also
+  position: 4
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  source_id: s-5e17b077f3815f381f161a39512ae72211253de386b5b9a339f0a580d9bc3cf2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Kox and NeuroImage studies; electrochemical conclusion; l69 Porfiry Ivanov story only'
