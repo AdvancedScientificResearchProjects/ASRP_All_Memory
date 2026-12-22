@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-llc-florida
+rows:
+- statement: asrp-llc-florida.crossref-prefix
+  slot: source
+  position: 0
+  revision: 1b12cfc9e292ad04b0b15ebbc6ab03361981c6049ac517f86255eb0e6fbb6b3f
+  source_id: s-d4134da16d801a4dc6db4d4d9d3f1f84607ca4591a4df629578e370abf98082c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L88
+- statement: asrp-llc-florida.crossref-prefix
+  slot: also
+  position: 0
+  revision: 1b12cfc9e292ad04b0b15ebbc6ab03361981c6049ac517f86255eb0e6fbb6b3f
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

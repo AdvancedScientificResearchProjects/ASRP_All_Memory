@@ -1,0 +1,87 @@
+format: asrp.memory/vnext-support-1
+entity: ref-escola-gascon-2025-crystal-placebo
+rows:
+- statement: ref-escola-gascon-2025-crystal-placebo.record
+  slot: source
+  position: 0
+  revision: b05606d659918df4af00868535894bb945d8e97d9383a454ee231e98bc4f42e0
+  source_id: s-46aeeb49bc33382795f583b898cf2608cbf0e29dc3034752ed4369cdc5a6ff62
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-escola-gascon-2025-crystal-placebo.record
+  slot: also
+  position: 0
+  revision: b05606d659918df4af00868535894bb945d8e97d9383a454ee231e98bc4f42e0
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-escola-gascon-2025-crystal-placebo.finding
+  slot: source
+  position: 0
+  revision: 8e1e6f1cbb225c9373dd25d3cfa7b0c53685453a2daa1b71547f29d471ff2828
+  source_id: s-46aeeb49bc33382795f583b898cf2608cbf0e29dc3034752ed4369cdc5a6ff62
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-escola-gascon-2025-crystal-placebo.finding
+  slot: also
+  position: 0
+  revision: 8e1e6f1cbb225c9373dd25d3cfa7b0c53685453a2daa1b71547f29d471ff2828
+  source_id: s-9bb72e8c1d7bb185522ee3b4fef97e01ef60e2c02c1ae5b6b6dc24d819a87764
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-escola-gascon-2025-crystal-placebo.finding
+  slot: also
+  position: 1
+  revision: 8e1e6f1cbb225c9373dd25d3cfa7b0c53685453a2daa1b71547f29d471ff2828
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-escola-gascon-2025-crystal-placebo.status
+  slot: source
+  position: 0
+  revision: dcb3d5fab3ac9853e33b9546969ae79c0a514f59885482f7a4b6d36772ff607c
+  source_id: s-f2663cc77b0b3a815c4484ca56e06f3ddeac71da5c4b519fd9ccfce78d500cd1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-escola-gascon-2025-crystal-placebo.not-described-blinded
+  slot: source
+  position: 0
+  revision: 56a0eeab9ddd0a68dca4b3b8275bf6fac7dc1aae76a474ed51b4957d3e6b0649
+  source_id: s-46aeeb49bc33382795f583b898cf2608cbf0e29dc3034752ed4369cdc5a6ff62
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
