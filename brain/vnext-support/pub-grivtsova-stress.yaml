@@ -64,7 +64,7 @@ rows:
 - statement: pub-grivtsova-stress.osf-trbq5-dead
   slot: source
   position: 0
-  revision: 75148b0106a72f3ee752d88654dd6147ec967443e83ec73d399f49202c011798
+  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
   source_id: s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676
   support: unknown
   availability: unavailable
@@ -76,7 +76,7 @@ rows:
 - statement: pub-grivtsova-stress.osf-trbq5-dead
   slot: also
   position: 0
-  revision: 75148b0106a72f3ee752d88654dd6147ec967443e83ec73d399f49202c011798
+  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
   source_id: s-ef108051ac4eeab49ac637c3b69f5b0a6dd5844753a98aeb1b374cc9453f70b5
   support: unknown
   availability: unavailable
@@ -88,7 +88,7 @@ rows:
 - statement: pub-grivtsova-stress.osf-trbq5-dead
   slot: also
   position: 1
-  revision: 75148b0106a72f3ee752d88654dd6147ec967443e83ec73d399f49202c011798
+  revision: 4624bbb47b3db0f49c5e93360617aa69a4972950f7dcf08e26e1887e8254cb32
   source_id: s-fdc40297813f4bd63f145280271ddbc76ca5106ec07ba38913dc52b4861301f5
   support: not_supported
   availability: available

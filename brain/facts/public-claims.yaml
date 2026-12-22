@@ -533,8 +533,8 @@ facts:
   as_of: 2025-09
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted: Devpost shows no award; ASRP''s own Habr report and events page claim no prize, only a presentation.'
-  say_ru: 'Опровергнуто: на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.'
+  say_en: "The available report describes a presentation; this source contains no information about an award."
+  say_ru: "В доступном отчёте описано выступление; сведений о награде этот источник не содержит."
   supersedes: null
   origin: agent:2026-11-21
   basis: web record
@@ -618,8 +618,10 @@ facts:
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted: the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.'
-  say_ru: 'Опровергнуто: издание публикует интервью и популярные тексты, не медицинские исследования.'
+  say_en: "The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence
+    of original clinical research."
+  say_ru: "В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие
+    оригинальных клинических исследований."
   supersedes: null
   origin: agent:2026-11-21
   basis: web page vs archive reading
@@ -637,9 +639,10 @@ facts:
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted: the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21);
-    the archive holds 29 articles in EN and RU.'
-  say_ru: 'Опровергнуто: сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).'
+  say_en: "The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language
+    selector. This is a dated observation of one site; current numbers and languages were not re-checked."
+  say_ru: "Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это
+    датированное наблюдение одного сайта; текущие числа и языки не перепроверялись."
   supersedes: null
   origin: agent:2026-11-21
   basis: web page vs live site

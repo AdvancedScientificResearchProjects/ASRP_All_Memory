@@ -258,12 +258,12 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
+Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 
 - **Status:** refuted · **as of** 2025-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.
+- **Say (EN):** Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.gfs-presented-hackathon-2025"></a>
@@ -461,12 +461,12 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.media-13-languages-100-articles`
 
-Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
+Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).
+- **Say (EN):** Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное наблюдение одного сайта; текущие числа и языки не перепроверялись.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.media-medical-title"></a>
@@ -474,12 +474,12 @@ Original claim refuted. Correction — the media site itself shows 31 articles a
 
 ### `public-claims.media-medical-title`
 
-Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
+Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — издание публикует интервью и популярные тексты, не медицинские исследования.
+- **Say (EN):** Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных клинических исследований.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.melatonin-pills-cancer-2023"></a>

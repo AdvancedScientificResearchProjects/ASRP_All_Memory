@@ -52,12 +52,12 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+- **Say (EN):** Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 
