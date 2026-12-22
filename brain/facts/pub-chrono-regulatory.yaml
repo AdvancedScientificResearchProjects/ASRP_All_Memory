@@ -294,14 +294,14 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: pub-chrono-regulatory.caveat-no-ethics
-  claim: The published article 003 reports no ethical approval and no informed consent of donors.
+  claim: Article 003 does not state whether ethical approval or informed consent from donors was obtained.
   status: stated
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-11-19'
   checked: '2026-12-20'
   external: caveat
-  say_en: No ethical approval or donor consent is documented.
-  say_ru: Этическое одобрение и согласие доноров не задокументированы.
+  say_en: Article 003 does not state whether ethical approval or informed consent from donors was obtained.
+  say_ru: В статье 003 не указано, получены ли этическое одобрение и информированное согласие доноров.
   supersedes: null
   verified_by: provenance-auditor
