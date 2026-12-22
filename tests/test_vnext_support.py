@@ -1,0 +1,177 @@
+"""Verdict sidecars brain/vnext-support (ADR-0014). Isolated temp tree; the memory files are not opened."""
+import datetime
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import vnext_support as vs
+
+MASK = "closed ASRP materials"
+COPY = {
+    "format": "asrp.memory/v-next-1", "metadata": {"entity": "e", "visibility": "public"},
+    "sources": {"s-a": "ext/x.md:1", "s-b": "ext/y.md:2", "s-m": MASK},
+    "statements": [
+        {"id": "e.one", "revision": "r1", "evidence": {"source": {"source_id": "s-a"}, "also": [{"source_id": "s-b"}, {"source_id": "s-m"}]}},
+        {"id": "e.two", "revision": "r2", "evidence": {"source": {"source_id": "s-m"}, "also": []}},
+    ],
+}
+
+
+def row(st="e.one", slot="source", pos=0, sid="s-a", rev="r1", **kw):
+    r = {"statement": st, "slot": slot, "position": pos, "revision": rev, "source_id": sid, "support": "supports",
+         "availability": "available", "inferred": False, "judged_by": "fable:sonnet-judge",
+         "judged_at": "2026-12-01", "thesis": None}
+    r.update(kw)
+    return r
+
+
+def good():
+    return [row(), row(slot="also", pos=0, sid="s-b"),
+            row(slot="also", pos=1, sid="s-m", support="unknown", availability="pointer_off"),
+            row(st="e.two", sid="s-m", rev="r2", support="unknown", availability="pointer_off")]
+
+
+class T(unittest.TestCase):
+    def run_rows(self, rows, mutate=None, name="e", entity="e", copy=True, fmt=vs.FORMAT):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "brain/vnext").mkdir(parents=True)
+            (root / "brain/vnext-support").mkdir(parents=True)
+            if copy:
+                (root / f"brain/vnext/{name}.yaml").write_text(yaml.safe_dump(COPY), encoding="utf-8")
+            data = {"format": fmt, "entity": entity, "rows": rows}
+            if mutate:
+                mutate(data)
+            p = root / f"brain/vnext-support/{name}.yaml"
+            p.write_text(yaml.safe_dump(data, sort_keys=False), encoding="utf-8")
+            return vs.check_file(root, p, datetime.date(2026, 12, 22))
+
+    def err(self, rows, needle, **kw):
+        e, _ = self.run_rows(rows, **kw)
+        self.assertTrue(any(needle in m for m in e), (needle, e))
+
+    def warn(self, rows, needle, **kw):
+        e, w = self.run_rows(rows, **kw)
+        self.assertEqual(e, [], e)
+        self.assertTrue(any(needle in m for m in w), (needle, w))
+
+    def test_good(self):
+        self.assertEqual(self.run_rows(good()), ([], []))
+
+    def test_format_entity_stem_copy(self):
+        self.err(good(), "format must be", fmt="x")
+        self.err(good(), "must equal the file stem", entity="other")
+        self.err(good(), "does not exist", copy=False)
+
+    def test_top_keys(self):
+        self.err(good(), "top-level keys", mutate=lambda d: d.update(extra=1))
+        self.err(good(), "top-level keys", mutate=lambda d: d.pop("rows"))
+
+    def test_row_keys(self):
+        r = good(); r[0]["extra"] = 1
+        self.err(r, "keys unknown")
+        r = good(); del r[0]["judged_by"]
+        self.err(r, "missing ['judged_by']")
+        r = good(); r[0]["note"] = "ok"
+        self.assertEqual(self.run_rows(r), ([], []))
+
+    def test_edge_key(self):
+        self.err([row(st="e.nope")], "no such evidence edge")
+        self.err([row(pos=1)], "no such evidence edge")
+        self.err([row(slot="bad")], "slot source|also")
+        self.err([row(), row()], "duplicate key")
+
+    def test_source_id_error_revision_warning(self):
+        self.err([row(sid="s-zzz")], "source_id")
+        self.warn([row(rev="old")], "re-judge")
+
+    def test_enums(self):
+        self.err([row(support="yes")], "support")
+        self.err([row(availability="maybe")], "availability")
+        self.err([row(inferred="yes")], "inferred")
+
+    def test_judged_by(self):
+        for bad in ("fable", "Fable:x", "fable:", ":x", 5):
+            self.err([row(judged_by=bad)], "judged_by")
+
+    def test_judged_by_plus(self):
+        self.assertEqual(self.run_rows([row(judged_by="astra:gpt-6-luna+gpt-6.2-sol")]), ([], []))
+        self.err([row(judged_by="astra+x:y")], "judged_by")
+        self.err([row(judged_by="astra:+x")], "judged_by")
+
+    def test_wrong_value_types_give_errors(self):
+        for field in ("statement", "support", "availability", "judged_by", "judged_at", "revision", "source_id", "slot"):
+            for bad in (["x"], {"a": 1}):
+                e, _ = self.run_rows([row(**{field: bad})])
+                self.assertTrue(e, (field, bad))
+        self.err([row(judged_by="astra:x\n")], "judged_by")
+
+    def test_pointer_off_not_applicable_no_nearby_hint(self):
+        e, w = self.run_rows([row(support="not_applicable", availability="pointer_off")])
+        self.assertEqual((e, w), ([], []))
+
+    def test_judged_at(self):
+        self.err([row(judged_at="2026-13-40")], "judged_at")
+        self.err([row(judged_at="2027-01-01")], "future")
+        self.err([row(judged_at="12/01/2026")], "judged_at")
+        self.err([row(judged_at=5)], "judged_at")
+
+    def test_thesis_null(self):
+        self.err([row(thesis="t1")], "thesis")
+
+    def test_note(self):
+        self.err([row(note="x" * 501)], "note must be")
+        self.err([row(note=5)], "note must be")
+        self.assertEqual(self.run_rows([row(note="x" * 500)]), ([], []))
+
+    def test_combinations(self):
+        self.assertEqual(self.run_rows([row(support="unknown", availability="unavailable")]), ([], []))
+        e, _ = self.run_rows([row(support="not_applicable", availability="pointer_off")])
+        self.assertEqual(e, [])
+        for av in ("unavailable", "unknown", "pointer_off"):
+            for sup in ("supports", "partial", "not_supported"):
+                self.err([row(support=sup, availability=av)], "allows only")
+
+    def test_pointer_off_note(self):
+        for n in ("pointer off: line 12", "pointer off: line 12-14. extra"):
+            self.assertEqual(self.run_rows([row(note=n)]), ([], []))
+        for n in ("pointer off", "pointer off: line x", "pointer off: 12"):
+            self.err([row(note=n)], "must match")
+
+    def test_pointer_off_file_locator_warns(self):
+        e, w = self.run_rows([row(support="unknown", availability="pointer_off")])
+        self.assertEqual(e, [])
+        self.assertTrue(any("path:line" in m for m in w), w)
+
+    def test_registry_record(self):
+        self.warn([row(support="not_applicable")], "registry record")
+        e, w = self.run_rows([row(support="not_applicable", note="registry record, not the text")])
+        self.assertEqual((e, w), ([], []))
+
+    def test_masked_availability(self):
+        self.warn([row(st="e.two", sid="s-m", rev="r2", support="unknown", availability="unavailable")], "masked source")
+        self.warn([row(st="e.two", sid="s-m", rev="r2", support="supports", availability="available")], "masked source")
+        for av in ("pointer_off", "unknown"):
+            self.assertEqual(self.run_rows([row(st="e.two", sid="s-m", rev="r2", support="unknown", availability=av)]), ([], []))
+
+    def test_order(self):
+        r = good(); r[0], r[1] = r[1], r[0]
+        self.warn(r, "out of order")
+        r = good(); r[0], r[3] = r[3], r[0]
+        self.warn(r, "out of order")
+
+    def test_not_a_mapping(self):
+        e, _ = self.run_rows(good(), mutate=lambda d: d.update(rows="x"))
+        self.assertTrue(any("rows must be a list" in m for m in e))
+
+    def test_no_directory_ok(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(vs.check(Path(d)), ([], []))
+
+
+if __name__ == "__main__":
+    unittest.main()
