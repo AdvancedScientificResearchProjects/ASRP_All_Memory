@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#global-forecasting-system)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`global-forecasting-system`](../../pages/projects/global-forecasting-system.md)
 
 | Date | Documentary event | Source |

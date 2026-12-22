@@ -103,6 +103,26 @@ class HistoryRoutes(unittest.TestCase):
             project_events.validate_project(dict(event, source=event["source"].replace(":53", ":69"),
                                                  link=event["link"].replace("#L53", "#L69")))
 
+    def test_latest_draft_never_inherits_the_first_versions_level(self):
+        levels = evolution.history_levels(self.rows)
+        for key, group in self.groups.items():
+            expected = "E0" if len(group) == 1 else "unknown"
+            self.assertEqual(levels["agenda." + key], expected)
+            for folder, label in ((VIEWS, "Current draft"), (VIEWS / "ru", "Текущий черновик")):
+                text = (folder / "evolution" / f"agenda-{key}.md").read_text()
+                self.assertIn(f"{label} · {expected} ·", text)
+        denied = self.groups["field"][0] | {"external": "no"}
+        with self.assertRaisesRegex(ValueError, "restricted research event"):
+            evolution.history_levels([denied])
+
+    def test_documentary_levels_are_not_study_outcomes(self):
+        for key in (*project_events.PROJECTS, *project_events.REGISTRY_ONLY):
+            dated = any(key in e.get("projects", []) for e in self.rows)
+            for folder, label in ((VIEWS, "E1 applies only"), (VIEWS / "ru", "E1 относится только")):
+                text = (folder / "evolution" / f"study-{key}.md").read_text()
+                self.assertIn(label if dated else "· unknown ·", text)
+                self.assertEqual("E1" in text, dated)
+
     def test_only_visible_cited_claim_histories_are_linked(self):
         with (ROOT / "docs/preregistration/sources.tsv").open() as stream:
             rows = list(csv.DictReader(stream, delimiter="\t"))
@@ -115,7 +135,7 @@ class HistoryRoutes(unittest.TestCase):
                 self.assertEqual(actual, matches)
         pages = {}
         agenda_history.render(ROOT, self.rows, set(), lambda en, ru: en, "../../",
-                              VIEWS / "evolution", pages.__setitem__)
+                              VIEWS / "evolution", pages.__setitem__, evolution.history_levels(self.rows))
         self.assertFalse(any(f"]({key}.md)" in text for text in pages.values() for key in visible))
 
     def test_study_pages_keep_public_routes_and_real_dates(self):

@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#global-forecasting-system)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`global-forecasting-system`](../../../pages/projects/global-forecasting-system.md)
 
 | Дата | Документальное событие | Источник |

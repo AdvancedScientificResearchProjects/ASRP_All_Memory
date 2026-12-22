@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#qtdsa)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`qtdsa`](../../pages/projects/qtdsa.md)
 
 | Date | Documentary event | Source |

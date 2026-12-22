@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#gms)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`gms`](../../pages/projects/gms.md)
 
 | Date | Documentary event | Source |

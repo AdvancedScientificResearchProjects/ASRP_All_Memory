@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#asrp-art)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`asrp-art`](../../pages/projects/asrp-art.md)
 
 | Date | Documentary event | Source |

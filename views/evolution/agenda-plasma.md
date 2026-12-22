@@ -11,6 +11,8 @@
 
 Recorded through 2026-12-22 · Draft history only
 
+Current draft · unknown · No evidence level is recorded for this revision.
+
 The dates below track edits to the draft. No registration or test outcome follows from an edit.
 
 | Commit date | Draft | Source |

@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#inspira-x)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`inspira-x`](../../pages/projects/inspira-x.md)
 
 | Date | Documentary event | Source |

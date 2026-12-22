@@ -78,7 +78,7 @@ def histories(root, rows):
     return cards, grouped
 
 
-def render(root, rows, visible, tr, prefix, directory, write):
+def render(root, rows, visible, tr, prefix, directory, write, levels):
     cards, grouped = histories(root, rows)
     related = defaultdict(list)
     with (root / "docs/preregistration/sources.tsv").open(encoding="utf-8", newline="") as stream:
@@ -88,6 +88,12 @@ def render(root, rows, visible, tr, prefix, directory, write):
 
     ext = tr(".md", ".ru.md")
     title = tr("Hypothesis history", "История гипотезы")
+    notes = {
+        "E0": tr("Current draft · E0 · The hypothesis has been stated. No test result is recorded here.",
+                 "Текущий черновик · E0 · Гипотеза сформулирована. Результат проверки здесь не зафиксирован."),
+        "unknown": tr("Current draft · unknown · No evidence level is recorded for this revision.",
+                      "Текущий черновик · unknown · Для этой редакции ступень доказательности не указана."),
+    }
     for key, group in grouped.items():
         label = cards[key][tr("en", "ru")]["title"]
         lines = [
@@ -97,6 +103,7 @@ def render(root, rows, visible, tr, prefix, directory, write):
             + f"[{tr('Draft', 'Черновик')}]({prefix}docs/preregistration/{key}{ext})", "",
             tr("Recorded through", "Записи по") + " " + group[-1]["recorded"] + " · "
             + tr("Draft history only", "Только история черновика"), "",
+            notes[levels["agenda." + key]], "",
             tr("The dates below track edits to the draft. No registration or test outcome follows from an edit.",
                "Даты относятся к редакциям черновика. Изменение текста не подтверждает регистрацию или результат проверки."), "",
             tr("| Commit date | Draft | Source |", "| Дата коммита | Черновик | Источник |"), "|---|---|---|",

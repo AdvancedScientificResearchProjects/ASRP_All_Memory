@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-blood-plasma)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-blood-plasma`](../../pages/projects/hyperbolic-blood-plasma.md)
 
 | Date | Documentary event | Source |

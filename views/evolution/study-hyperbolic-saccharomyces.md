@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-saccharomyces)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-saccharomyces`](../../pages/projects/hyperbolic-saccharomyces.md)
 
 | Date | Documentary event | Source |

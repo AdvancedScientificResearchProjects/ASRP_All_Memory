@@ -223,6 +223,20 @@ def record_dates(fact, cutoff, tr):
     ))
 
 
+def history_levels(rows):
+    """One level per draft or dated event, never a grade for a project."""
+    groups = {}
+    for row in rows:
+        if row["claim"].startswith("agenda.") or project_events.is_project_event(row):
+            groups.setdefault(row["claim"], []).append(row)
+    levels = {}
+    for claim, group in groups.items():
+        state = replay(group, group[-1]["recorded"], "caveat")
+        require(state["rank"] is not None, "restricted research event")
+        levels[claim] = state["evidence"]
+    return levels
+
+
 def render(root, facts, public, out, write, tr):
     """Expose only permitted card IDs. No free-form source text is interpolated."""
     path = root / "brain/evidence-events.jsonl"
@@ -262,11 +276,12 @@ def render(root, facts, public, out, write, tr):
             lines.append(f"| {e['date']} | {action} | [`{key}`]({e['link']}) |")
         write(out / "evolution" / (key + ".md"), "\n".join(lines) + "\n")
     root_relative = "../" * len(project_path.parent.relative_to(root).parts)
-    agenda_history.render(root, rows, visible_claims, tr, root_relative, project_path.parent, write)
+    levels = history_levels(rows)
+    agenda_history.render(root, rows, visible_claims, tr, root_relative, project_path.parent, write, levels)
     agenda = "../" * len(out.relative_to(root).parts) + "pages/research-agenda" + tr(".md", ".ru.md")
     index.extend(["", f"[{tr('Hypothesis histories in the research agenda', 'Истории гипотез в повестке')}]({agenda})"])
     study_pages = {}
-    summary = project_events.render_project_history(rows, visible_claims, tr, root_relative, study_pages)
+    summary = project_events.render_project_history(rows, visible_claims, tr, root_relative, study_pages, levels)
     write(project_path, summary)
     for key, text in study_pages.items():
         write(project_path.parent / f"study-{key}.md", text)
