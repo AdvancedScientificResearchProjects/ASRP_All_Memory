@@ -1,0 +1,194 @@
+"""Sidecar -> edge journal converter (tools/vnext_switch.py). Isolated temp git repo; the memory files are not opened."""
+import datetime
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import vnext_events as ve
+import vnext_switch as sw
+from migrate_vnext import digest
+
+SA, SB, SM = "s-" + "a" * 64, "s-" + "b" * 64, "s-" + "c" * 64
+SHA = "d" * 40
+TODAY = datetime.date(2026, 12, 22)
+REC = "2026-12-22"
+
+
+def stmt(sid="e.one", claim="One claim.", rev="r1", source=SA, also=()):
+    return {"id": sid, "revision": rev, "assertion": {"claim": claim},
+            "evidence": {"source": {"source_id": source}, "also": [{"source_id": s} for s in also]}}
+
+
+def row(statement="e.one", slot="source", pos=0, rev="r1", sid=SA, support="supports", av="available", **kw):
+    r = {"statement": statement, "slot": slot, "position": pos, "revision": rev, "source_id": sid, "support": support,
+         "availability": av, "inferred": False, "judged_by": "fable:judge", "judged_at": "2026-12-01", "thesis": None}
+    r.update(kw)
+    return r
+
+
+def put(root, entity, statements, rows=None):
+    (root / "brain/vnext").mkdir(parents=True, exist_ok=True)
+    (root / "brain/vnext" / f"{entity}.yaml").write_text(yaml.safe_dump({"statements": statements}), encoding="utf-8")
+    if rows is not None:
+        (root / "brain/vnext-support").mkdir(parents=True, exist_ok=True)
+        (root / "brain/vnext-support" / f"{entity}.yaml").write_text(sw.dump_sidecar(entity, rows), encoding="utf-8")
+
+
+def git(root, *a):
+    subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=noreply", *a],
+                   check=True, capture_output=True)
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        git(self.root, "init", "-q")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def conv(self):
+        return sw.convert(self.root, SHA, REC, TODAY)
+
+
+class Mapping(Base):
+    def test_repeated_locator_and_source_slot(self):
+        put(self.root, "e", [stmt(also=(SB, SA, SB))],
+            [row(), row(slot="also", pos=0, sid=SB), row(slot="also", pos=1, sid=SA), row(slot="also", pos=2, sid=SB)])
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        ev = {(e["slot"], e["position"]): e for e in c["events"]}
+        self.assertEqual((ev["source", 0]["occurrence"], ev["source", 0]["occurrences"]), (1, 1))
+        self.assertEqual((ev["also", 0]["occurrence"], ev["also", 0]["occurrences"]), (1, 2))
+        self.assertEqual((ev["also", 1]["occurrence"], ev["also", 1]["occurrences"]), (1, 1))
+        self.assertEqual((ev["also", 2]["occurrence"], ev["also", 2]["occurrences"]), (2, 2))
+        for e in c["events"]:
+            self.assertEqual(e["claim_sha"], digest("One claim."))
+            self.assertEqual(e["recorded"], REC)
+            self.assertEqual(e["date"], "2026-12-01")
+            self.assertIsNone(e["thesis"])
+            self.assertEqual(e["by"], "fable:judge")
+        self.assertEqual(ve.validate(list(enumerate(c["events"], 1)), TODAY), [])
+        self.assertEqual(sw.round_trip_errors(self.root, c), [])
+
+    def test_two_masked_edges(self):
+        put(self.root, "e", [stmt(source=SM, also=(SM, SM))],
+            [row(sid=SM, av="pointer_off", support="unknown", note="closed ASRP materials"),
+             row(slot="also", pos=0, sid=SM, av="pointer_off", support="unknown"),
+             row(slot="also", pos=1, sid=SM, av="pointer_off", support="unknown")])
+        c = self.conv()
+        also = [e for e in c["events"] if e["slot"] == "also"]
+        self.assertEqual([(e["occurrence"], e["occurrences"]) for e in also], [(1, 2), (2, 2)])
+        self.assertEqual(c["events"][0]["note"], "closed ASRP materials")
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root))
+        self.assertEqual((len(state), orphans), (3, []))
+
+    def test_reordering_keeps_verdict(self):
+        put(self.root, "e", [stmt(also=(SB, SA))], [row(slot="also", pos=1, sid=SA)])
+        c = self.conv()
+        # the copy later inserts another edge in front: the verdict follows the occurrence, not the position
+        put(self.root, "e", [stmt(also=(SM, SB, SA))])
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root))
+        self.assertEqual(orphans, [])
+        self.assertEqual(list(state), [("e.one", "also", 2)])
+
+    def test_link_and_source_point_at_sidecar_line(self):
+        put(self.root, "e", [stmt(also=(SB,))], [row(), row(slot="also", pos=0, sid=SB)])
+        c = self.conv()
+        lines = [e["source"] for e in c["events"]]
+        text = (self.root / "brain/vnext-support/e.yaml").read_text().split("\n")
+        for e in c["events"]:
+            n = int(e["source"].rsplit(":", 1)[1])
+            self.assertTrue(text[n - 1].startswith("- statement:"))
+            self.assertTrue(e["link"].endswith(f"/blob/{SHA}/brain/vnext-support/e.yaml#L{n}"))
+        self.assertNotEqual(lines[0], lines[1])
+
+    def test_thesis_rows_deferred(self):
+        put(self.root, "e", [stmt()], [row(), row(thesis="e.one#t1")])
+        c = self.conv()
+        self.assertEqual((len(c["events"]), len(c["deferred"])), (1, 1))
+        self.assertEqual(sw.round_trip_errors(self.root, c), [])
+
+
+class History(Base):
+    def test_stale_revision_found_in_git_history(self):
+        put(self.root, "e", [stmt(claim="Old claim.", rev="r1", also=(SB,))], [])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v1")
+        put(self.root, "e", [stmt(claim="New claim.", rev="r2", also=(SM, SB))],
+            [row(rev="r1"), row(slot="also", pos=0, sid=SB, rev="r1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual([e["revision"] for e in c["events"]], ["r1", "r1"])
+        self.assertEqual({e["claim_sha"] for e in c["events"]}, {digest("Old claim.")})
+        self.assertEqual(c["events"][1]["position"], 0)  # the historical position, kept
+        self.assertEqual(c["where"]["copy history"], 2)
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root))
+        self.assertEqual(state, {})
+        self.assertEqual({w for _, w in orphans}, {"claim text changed"})
+        self.assertEqual(sw.round_trip_errors(self.root, c), [])
+
+    def test_stale_revision_with_unchanged_claim_applies(self):
+        put(self.root, "e", [stmt(rev="r1", also=(SB,))], [])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v1")
+        put(self.root, "e", [stmt(rev="r2", also=(SB,))], [row(slot="also", pos=0, sid=SB, rev="r1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v2")
+        c = self.conv()
+        state, orphans = ve.replay(c["events"], ve.load_index(self.root))
+        self.assertEqual((len(state), orphans), (1, []))
+
+    def test_revision_not_found_is_reported_not_invented(self):
+        put(self.root, "e", [stmt(rev="r2"), stmt("e.two", "T.", "r3")], [row(rev="r-missing"), row("e.two", rev="r3")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        c = self.conv()
+        self.assertEqual(len(c["events"]), 1)
+        self.assertEqual(len(c["failures"]), 1)
+        self.assertIn("not found", c["failures"][0][-1])
+        self.assertEqual(sw.round_trip_errors(self.root, c), [])
+
+    def test_no_git_history_is_a_failure(self):
+        put(self.root, "e", [stmt(rev="r2")], [row(rev="r1")])
+        self.assertEqual(len(self.conv()["failures"]), 1)
+
+    def test_edge_differs_at_that_revision(self):
+        put(self.root, "e", [stmt(rev="r1", also=(SB,))], [row(slot="also", pos=0, sid=SA)])
+        c = self.conv()
+        self.assertEqual((len(c["events"]), len(c["failures"])), (0, 1))
+
+
+class RoundTrip(Base):
+    def test_events_to_sidecar_rows_equal_original(self):
+        put(self.root, "e", [stmt(also=(SB, SB)), stmt("e.two", "Two.", "r2", SB)],
+            [row(note="n", inferred=None), row(slot="also", pos=1, sid=SB, support="partial"),
+             row("e.two", rev="r2", sid=SB, support="not_supported", inferred=True)])
+        put(self.root, "f", [stmt("f.one", "F.", "r9", SM)],
+            [row("f.one", rev="r9", sid=SM, av="pointer_off", support="unknown")])
+        c = self.conv()
+        self.assertEqual(sw.round_trip_errors(self.root, c), [])
+        back = sw.to_sidecars(c["events"])
+        self.assertEqual(set(back), {"e", "f"})
+        self.assertEqual(back["e"][0]["note"], "n")
+        self.assertIsNone(back["e"][0]["inferred"])
+        self.assertTrue(back["e"][2]["inferred"])
+
+    def test_write_refused_inside_brain_and_switch(self):
+        self.assertTrue(sw.inside_brain(self.root, self.root / "brain" / "x.jsonl"))
+        self.assertFalse(sw.inside_brain(self.root, self.root / "out.jsonl"))
+        self.assertEqual(sw.main(["--root", str(self.root), "--switch"]), 2)
+        self.assertEqual(sw.main(["--root", str(self.root), "--link-sha", SHA, "--write",
+                                  str(self.root / "brain/vnext-edge-events.jsonl")]), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
