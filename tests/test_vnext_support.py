@@ -98,6 +98,11 @@ class T(unittest.TestCase):
         for bad in ("fable", "Fable:x", "fable:", ":x", 5):
             self.err([row(judged_by=bad)], "judged_by")
 
+    def test_judged_by_plus(self):
+        self.assertEqual(self.run_rows([row(judged_by="astra:gpt-6-luna+gpt-6.2-sol")]), ([], []))
+        self.err([row(judged_by="astra+x:y")], "judged_by")
+        self.err([row(judged_by="astra:+x")], "judged_by")
+
     def test_judged_at(self):
         self.err([row(judged_at="2026-13-40")], "judged_at")
         self.err([row(judged_at="2027-01-01")], "future")

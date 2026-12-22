@@ -338,7 +338,7 @@ rows:
   support: supports|partial|not_supported|unknown|not_applicable
   availability: available|unavailable|pointer_off|unknown
   inferred: true|false|null
-  judged_by: <агент>:<метка>     # ^[a-z0-9][a-z0-9._-]*:[a-z0-9][a-z0-9._-]*$
+  judged_by: <агент>:<метка>     # ^[a-z0-9][a-z0-9._-]*:[a-z0-9][a-z0-9._+-]*$ (+ для составных судей)
   judged_at: YYYY-MM-DD          # существующая дата, не в будущем
   thesis: null                   # зарезервировано, сейчас только null
   note: <строка до 500 символов, необязательно>
