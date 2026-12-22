@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.
 
-## Опровергнутые утверждения - дана поправка (9)
+## Опровергнутые утверждения - дана поправка (10)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -38,6 +38,12 @@
 <details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
 - Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола. (с оговоркой) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
+<details><summary><b>Inspira-X — клиническая валидация (статья)</b> (1)</summary>
+
+- Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства. (с оговоркой) <sub>[pub-inspira-x-validation.c18-validated](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
 
 </details>
 

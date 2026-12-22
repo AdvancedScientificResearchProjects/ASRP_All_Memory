@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (9)
+## Refuted claims - correction shown (10)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -38,6 +38,12 @@ These records are marked external ok or caveat. Keep corrections, open questions
 <details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
 
 - Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol. (caveat) <sub>[hyperbolic-daat-crystal.osf-m9h6g](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g)</sub>
+
+</details>
+
+<details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (1)</summary>
+
+- Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device. (caveat) <sub>[pub-inspira-x-validation.c18-validated](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
 
 </details>
 
