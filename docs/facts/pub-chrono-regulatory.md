@@ -55,8 +55,8 @@ The planned plant RCT was not run — all 13 cells are empty.
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The planned randomized plant comparison has not been run. The article's abstract reports only plant observations (a self-reported biomass measurement and microscopy), which it describes as preliminary.
-- **Говорить (RU):** Запланированное рандомизированное сравнение на растениях не проведено. В аннотации статьи есть только наблюдения на растениях (самоотчётный замер биомассы и микроскопия); статья называет их предварительными.
+- **Say (EN):** The article's abstract reports plant measurements (a preliminary self-reported biomass measurement and a microscopy comparison it calls a preliminary, non-confirmatory signal); it gives no result of a randomized plant comparison.
+- **Говорить (RU):** В аннотации статьи есть измерения на растениях (предварительный самоотчётный замер биомассы и сравнение по микроскопии, которое статья называет предварительным, не подтверждающим сигналом); результата рандомизированного сравнения на растениях в ней нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-yeast-ch17"></a>
