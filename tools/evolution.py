@@ -198,7 +198,9 @@ def replay(events, at, disclosure="unknown"):
         elif (support == "supports" and life == "current" and fresh == "fresh"
               and not types & {"replication_failed", "reproduction_failed", "disputed"}
               and any(e.get("preferred") and e["event"] == "reviewed" and e.get("support") == "supports"
-                      and e.get("availability") == "available" for e in edges)):
+                      and e.get("availability") == "available"
+                      # A newer review of another source cannot renew this choice.
+                      and e.get("review_due", at) > at for e in edges)):
             rank = "preferred"
     if "refuted" in types or "withdrawn" in types or "retracted" in types:
         level = "unknown"
