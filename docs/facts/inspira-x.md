@@ -19,7 +19,7 @@ Not for outside use (status: stated): ASRP's own imprint ASRP Science published 
 - **Say (EN):** Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
 - **Replaces:** `inspira-x.k-2@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-inspira-x.k-3"></a>
 <a id="inspira-x.k-3"></a>
@@ -36,7 +36,7 @@ Not for outside use (status: stated): The Research Hub concludes that the Inspir
 - **Say (EN):** Not for outside use (status: stated): The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
 - **Replaces:** `inspira-x.k-3@2026-12-07`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-inspira-x.kz-2025-0914-1-filing-open"></a>
 <a id="inspira-x.kz-2025-0914-1-filing-open"></a>
@@ -50,4 +50,4 @@ Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 a
 - **Say (EN):** Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed.
 - **Говорить (RU):** У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.
 - **Replaces:** `inspira-x.kz-2025-0914-1-filing-open@2026-12-19`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-06-19
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-06-19

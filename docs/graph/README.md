@@ -8,7 +8,7 @@
 
 # Link map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 185 neurons, 317 curated links and 151 hypotheses, as of 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 185 neurons, 317 curated links and 151 hypotheses, as of 2026-12-22"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -24,7 +24,7 @@
 
 ## Links by kind
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 434 curated links, as of 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 434 curated links, as of 2026-12-22"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -34,6 +34,6 @@
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-21**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-22**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

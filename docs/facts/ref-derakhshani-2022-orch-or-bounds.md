@@ -15,7 +15,7 @@ The abstract concludes that the Orch OR theory, "when based on the simplest vers
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
 - **Say (EN):** An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model "highly implausible" (Derakhshani et al., 2022); other versions remain untested.
 - **Говорить (RU):** Экспериментальный поиск излучения коллапса признал простейшую версию модели Пенроуза-Хамероффа «крайне неправдоподобной» (Derakhshani и др., 2022); другие версии не проверены.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-derakhshani-2022-orch-or-bounds.record"></a>
 <a id="ref-derakhshani-2022-orch-or-bounds.record"></a>
@@ -28,4 +28,4 @@ Crossref and PubMed (PMID 35617922): Physics of Life Reviews 42:8-14, Sept 2022;
 - **Source:** https://doi.org/10.1016/j.plrev.2022.05.004
 - **Say (EN):** External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.
 - **Говорить (RU):** Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

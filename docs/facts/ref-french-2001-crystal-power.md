@@ -15,7 +15,7 @@ As described by the first author: 80 volunteers per study held a crystal for fiv
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
 - **Говорить (RU):** В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-ref-french-2001-crystal-power.record"></a>
 <a id="ref-french-2001-crystal-power.record"></a>
@@ -28,4 +28,4 @@ The work is a conference presentation, not a journal paper: the first author's o
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper.
 - **Говорить (RU):** Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи нет.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

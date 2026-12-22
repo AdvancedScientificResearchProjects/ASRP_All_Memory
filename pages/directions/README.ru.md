@@ -27,7 +27,7 @@ generated: tools/build_public.py
 
 ## Факты по меткам направлений
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1148 фактов по направлениям: 421 задокументировано, 624 заявлено, 74 открыто, 29 опровергнуто; 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1148 фактов по направлениям: 421 задокументировано, 624 заявлено, 74 открыто, 29 опровергнуто; 2026-12-22"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -67,6 +67,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-21**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-22**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

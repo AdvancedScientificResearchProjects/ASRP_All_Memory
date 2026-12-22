@@ -15,7 +15,7 @@ The only publication on the field is the self-published article with DOI 10.6608
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Results so far are preliminary, self-published, and not independently replicated.
 - **Говорить (RU):** Результаты предварительные, самоопубликованные и независимо не воспроизведены.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.osf-jgt3h-live-2026-11-20"></a>
 <a id="hyperbolic-field.osf-jgt3h-live-2026-11-20"></a>
@@ -28,7 +28,7 @@ Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **Say (EN):** Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.plasma-yeast-dependency"></a>
 <a id="hyperbolic-field.plasma-yeast-dependency"></a>
@@ -42,7 +42,7 @@ Wording differs: yeast README says it depends on the plasma study for the meanin
 - **Say (EN):** The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import.
 - **Говорить (RU):** README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода.
 - **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.zafar-doi-not-asrp"></a>
 <a id="hyperbolic-field.zafar-doi-not-asrp"></a>
@@ -59,4 +59,4 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
 - **Говорить (RU):** Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.
 - **Replaces:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

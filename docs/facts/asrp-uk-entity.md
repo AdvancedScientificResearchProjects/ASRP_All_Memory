@@ -15,4 +15,4 @@ Original claim refuted. Correction — The UK entity was dissolved in 2019; it i
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/graph/MONEY_FLOW.md#L23
 - **Say (EN):** Original claim refuted. Correction — The UK entity was dissolved in 2019; it is not being reinstated.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована в 2019 году; восстановление не идёт.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

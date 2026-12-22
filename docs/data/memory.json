@@ -24802,13 +24802,13 @@
    "amount_public": false,
    "as_of": "2026-11-20",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-ref-jorgensen-tyers-2004-growth-division.asrp-use",
-   "checked": "2026-11-21",
-   "claim": "These two papers are the only outside biology the yeast study cites for its mechanism: the density-analysis report uses them to say that faster division giving smaller cells without more biomass is \"biologically coherent\" in budding yeast. They are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).",
+   "checked": "2026-12-22",
+   "claim": "The density-analysis report of the yeast study cites these two papers (Di Talia 2007; Jorgensen & Tyers 2004) to say that faster division giving smaller cells is \"biologically coherent\" in budding yeast; the same paragraph cites two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells). The two papers are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).",
    "external": "caveat",
    "id": "ref-jorgensen-tyers-2004-growth-division.asrp-use",
-   "last_verified_at": "2026-11-21",
+   "last_verified_at": "2026-12-22",
    "neuron": "ref-jorgensen-tyers-2004-growth-division",
-   "next_review_at": "2027-11-21",
+   "next_review_at": "2027-12-22",
    "review_status": "current",
    "say_en": "That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question.",
    "say_ru": "То, что дрожжи могут делиться быстрее на более мелкие клетки, — обычная клеточная биология (Jorgensen & Tyers, 2004); вызывает ли это устройство — открытый вопрос.",
@@ -35223,7 +35223,7 @@
   }
  ],
  "meta": {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "counts": {
    "facts": 1148,
    "neurons": 248,
@@ -35262,7 +35262,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "0c6df7851874",
+  "fingerprint": "b06c6d0f3072",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -35285,7 +35285,7 @@
    },
    "stated": 624
   },
-  "review_as_of": "2026-12-21",
+  "review_as_of": "2026-12-22",
   "schema_version": "2.1",
   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
   "version": "2026.12",

@@ -18,4 +18,4 @@ Banchenko Dream Synchronization Mnemonics: mnemonic method for synchronising dre
 - **Source:** https://osf.io/mgpxn
 - **Say (EN):** A mnemonic method for synchronising dreams between participants, described in publication #6.
 - **Говорить (RU):** Мнемонический метод синхронизации снов между участниками, описан в публикации #6.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

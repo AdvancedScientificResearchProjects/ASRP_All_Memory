@@ -15,4 +15,4 @@ Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технолог
 - **Source:** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
 - **Say (EN):** ASRP has posted on the Astana Hub blog (BCI overview; the pet-project story); dates not checked.
 - **Говорить (RU):** ASRP публиковала посты в блоге Astana Hub (обзор BCI; история пет-проекта); даты не проверены.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

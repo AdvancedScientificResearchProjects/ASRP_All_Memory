@@ -18,4 +18,4 @@ Body Food System is registered with the US Copyright Office as TXu002116250 (a c
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30445851
 - **Say (EN):** Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent.
 - **Говорить (RU):** У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

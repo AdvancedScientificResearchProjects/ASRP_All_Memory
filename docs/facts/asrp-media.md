@@ -18,7 +18,7 @@ The map says seven topics were featured in external media under the asrp.tech 'T
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L223
 - **Say (EN):** Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
 - **Говорить (RU):** Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.activity-by-year-2026-11-21"></a>
 <a id="asrp-media.activity-by-year-2026-11-21"></a>
@@ -34,7 +34,7 @@ Agent count over the press archive (29 items) and the media archive (29 document
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
 - **Say (EN):** ASRP's outside media activity peaked in 2023 and has been almost silent since 2025.
 - **Говорить (RU):** Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.articles-2023-cluster"></a>
 <a id="asrp-media.articles-2023-cluster"></a>
@@ -50,7 +50,7 @@ Agent count over the press archive (29 items) and the media archive (29 document
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
 - **Say (EN):** Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024.
 - **Говорить (RU):** Медиа началось как издание о ясных снах (2023) и со второй половины 2024 перешло к deep-tech.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-2024-12-18"></a>
 <a id="asrp-media.asrpart-2024-12-18"></a>
@@ -66,7 +66,7 @@ ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS whitepaper and
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L11
 - **Say (EN):** Interview-stage statements; the study is documented separately.
 - **Говорить (RU):** Интервью: заявления о подготовке исследования; детали — в досье исследований.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-forgetting-quote"></a>
 <a id="asrp-media.asrpart-forgetting-quote"></a>
@@ -79,7 +79,7 @@ Founder's line in the interview: "Have you noticed that dreams are forgotten aft
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L133
 - **Say (EN):** "Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media, December 2024)
 - **Говорить (RU):** «Вы замечали, что сны забываются после пробуждения? Лишь некоторые видения помнятся годами». (ASRP.media, декабрь 2024)
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-method-plan"></a>
 <a id="asrp-media.asrpart-method-plan"></a>
@@ -95,7 +95,7 @@ Plan as described: record the artist's polysomnography, then EEG through a porta
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L53-L59
 - **Say (EN):** The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview.
 - **Говорить (RU):** Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Результатов в интервью нет.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-outside-artists"></a>
 <a id="asrp-media.asrpart-outside-artists"></a>
@@ -111,7 +111,7 @@ Outside artists named as examples of dream-based art: British artist Dave Green 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L31
 - **Say (EN):** The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators.
 - **Говорить (RU):** Интервью ссылается на существующих художников, работающих со снами (например, Дэйв Грин в Великобритании); это ссылки, а не партнёры.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-partner-logo-line"></a>
 <a id="asrp-media.asrpart-partner-logo-line"></a>
@@ -127,7 +127,7 @@ Not for outside use (status: stated): Do not claim a partnership with a neuroint
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35-L41
 - **Say (EN):** Not for outside use (status: stated): Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-risky-claims"></a>
 <a id="asrp-media.asrpart-risky-claims"></a>
@@ -143,7 +143,7 @@ Not for outside use (status: stated): Risky: quantum-entanglement language, obje
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123
 - **Say (EN):** Not for outside use (status: stated): Risky: quantum-entanglement language, objective pricing by brain response, own cryptocurrency, and stated valuations of the canvases. Keep all of it out of a reward campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: язык «квантовой запутанности», объективное ценообразование по реакции мозга, собственная криптовалюта и заявленные оценки стоимости холстов. В кампанию с наградами не брать.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-three-paintings"></a>
 <a id="asrp-media.asrpart-three-paintings"></a>
@@ -159,7 +159,7 @@ The interview presents three paintings made by the project's artist from her own
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L65-L111
 - **Say (EN):** ASRP.art began with three paintings an artist-engineer made from her own dreams, each published with the dream and the state she tried to carry into the canvas.
 - **Говорить (RU):** ASRP.art начался с трёх картин, которые художница-инженер написала по собственным снам; каждая опубликована вместе со сном и состоянием, которое она старалась перенести на холст.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.asrpart-what"></a>
 <a id="asrp-media.asrpart-what"></a>
@@ -175,7 +175,7 @@ Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Cultu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L7-L15
 - **Say (EN):** ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024.
 - **Говорить (RU):** ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.blockjam-2025-09-10"></a>
 <a id="asrp-media.blockjam-2025-09-10"></a>
@@ -191,7 +191,7 @@ BlockJam 2025 interview (publication_date 2025-09-10) is the blockchain-event st
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml#L11
 - **Say (EN):** The media archive also covers the 2025 BlockJam event.
 - **Говорить (RU):** Архив медиа включает BlockJam 2025.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.bot-cta-in-articles"></a>
 <a id="asrp-media.bot-cta-in-articles"></a>
@@ -204,7 +204,7 @@ The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Say (EN):** Media articles lead readers to the dream-diary bot.
 - **Говорить (RU):** Статьи медиа ведут читателя к боту-дневнику снов.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.coverage-gaps-2026-11-21"></a>
 <a id="asrp-media.coverage-gaps-2026-11-21"></a>
@@ -220,7 +220,7 @@ Agent comparison of topics: research with no outside coverage found - the DAAT c
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
 - **Say (EN):** Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others.
 - **Говорить (RU):** Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP никто не освещал.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.cross-promo-banners-claimed"></a>
 <a id="asrp-media.cross-promo-banners-claimed"></a>
@@ -237,7 +237,7 @@ Not for outside use (status: stated): Banner cross-promotion is a design on the 
 - **Say (EN):** Not for outside use (status: stated): Banner cross-promotion is a design on the map; one affiliate sale is owner-reported and unverified, with no records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Перекрёстные баннеры - это замысел на карте; одна партнёрская продажа сообщена владельцем и не проверена, документов нет.
 - **Replaces:** `asrp-media.cross-promo-banners-claimed@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.dubna-2025-12-09"></a>
 <a id="asrp-media.dubna-2025-12-09"></a>
@@ -253,7 +253,7 @@ Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml#L11
 - **Say (EN):** Latest dated media item in the mirror is 2025-12.
 - **Говорить (RU):** Последний датированный материал в зеркале — 2025-12.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.first-articles-2023-03-10"></a>
 <a id="asrp-media.first-articles-2023-03-10"></a>
@@ -266,7 +266,7 @@ The first dated ASRP.media articles are two interviews published 2023-03-10 (Rad
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L11
 - **Say (EN):** ASRP.media began on 10 March 2023; its early articles are cited in later papers.
 - **Говорить (RU):** ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.frequency-ladder"></a>
 <a id="asrp-media.frequency-ladder"></a>
@@ -282,7 +282,7 @@ The ecosystem map's 'Frequency Ladder' says: journal builds credibility, media t
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L15-L25
 - **Say (EN):** Describe the ladder as ASRP's own plan for how channels should work together.
 - **Говорить (RU):** Описывать лестницу как собственный план ASRP о совместной работе каналов.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.giza-brain-sand-declined"></a>
 <a id="asrp-media.giza-brain-sand-declined"></a>
@@ -298,7 +298,7 @@ ASRP's interviewer asks whether pineal "brain sand" could be part of a hyperboli
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L37-L53
 - **Say (EN):** Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know" and said prophetic dreams would need experiments. Reuse of his words needs his permission.
 - **Говорить (RU):** На вопрос ASRP, связывают ли кристаллы в мозге сны с его полем, автор теории ответил «не знаю», а о вещих снах — что нужны эксперименты. Для цитирования нужно его разрешение.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.giza-risky"></a>
 <a id="asrp-media.giza-risky"></a>
@@ -314,7 +314,7 @@ Not for outside use (status: stated): Hyperbolic-field statements in the intervi
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29-L161
 - **Say (EN):** Not for outside use (status: stated): Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal pages must not borrow them as fact.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.giza-theory-unfinished"></a>
 <a id="asrp-media.giza-theory-unfinished"></a>
@@ -330,7 +330,7 @@ Pavlov states the limits himself: "Our theory, which we have not yet fully creat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L31-L139
 - **Say (EN):** The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission.
 - **Говорить (RU):** Автор идеи гиперболического поля сам говорит в интервью, что теория не завершена, аналога уравнений Максвелла пока нет, а выводы получены на двумерной игрушечной модели. Для цитирования нужно его разрешение.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.giza-ufo-skeptic"></a>
 <a id="asrp-media.giza-ufo-skeptic"></a>
@@ -346,7 +346,7 @@ On UFO sightings Pavlov says: "I am extremely skeptical about any messages regar
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29-L67
 - **Say (EN):** The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his own unproven view that the pyramids were built by an earlier advanced civilisation.
 - **Говорить (RU):** Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного взгляда, что пирамиды построила более ранняя развитая цивилизация.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.giza-what"></a>
 <a id="asrp-media.giza-what"></a>
@@ -362,7 +362,7 @@ Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L3-L9
 - **Say (EN):** In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time.
 - **Говорить (RU):** В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.hyperbolic-fields-2025-03-12"></a>
 <a id="asrp-media.hyperbolic-fields-2025-03-12"></a>
@@ -378,7 +378,7 @@ Pavlov interview 'hyperbolic fields and pyramids of Giza' (publication_date 2025
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml#L11
 - **Say (EN):** The hyperbolic field first reached the media in 2025-03 as an interview, before the 2026 studies.
 - **Говорить (RU):** Гиперболическое поле попало в медиа в 2025-03 как интервью, до исследований 2026.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.journal-cites-media"></a>
 <a id="asrp-media.journal-cites-media"></a>
@@ -391,7 +391,7 @@ Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eigh
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Some ASRP papers cite ASRP.media interviews as sources.
 - **Говорить (RU):** Некоторые работы ASRP цитируют интервью ASRP.media как источники.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.journal-creator-line"></a>
 <a id="asrp-media.journal-creator-line"></a>
@@ -407,7 +407,7 @@ The Banchenko UAP interview introduces him as 'creator of the scientific journal
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L3
 - **Say (EN):** The journal is ASRP's own self-published venue.
 - **Говорить (RU):** Журнал — собственное самоиздаваемое издание ASRP.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.journal-listed-as-channel"></a>
 <a id="asrp-media.journal-listed-as-channel"></a>
@@ -423,7 +423,7 @@ The ecosystem map lists ASRP.science as a long-form text channel next to Medium,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L84
 - **Say (EN):** Say 'ASRP.science is ASRP's own journal'; no peer review is documented.
 - **Говорить (RU):** ASRP.science — собственный журнал; рецензирование не задокументировано.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.landing-shell-no-100-articles-claim"></a>
 <a id="asrp-media.landing-shell-no-100-articles-claim"></a>
@@ -436,7 +436,7 @@ The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ ar
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The asrp.media site itself does not carry the 100+ articles / 13 languages counter.
 - **Говорить (RU):** На самом сайте asrp.media нет счётчика «100+ статей / 13 языков».
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.media-dates-pattern"></a>
 <a id="asrp-media.media-dates-pattern"></a>
@@ -452,7 +452,7 @@ Not for outside use (status: stated): Media dates are real publication dates (ow
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/metadata.yaml#L11
 - **Say (EN):** Not for outside use (status: stated): Media dates are real publication dates (owner); the shared time of day is a migration artefact.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Даты медиа настоящие (подтвердил владелец); одинаковое время суток — артефакт переноса.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.no-independent-coverage-2026-11-21"></a>
 <a id="asrp-media.no-independent-coverage-2026-11-21"></a>
@@ -468,7 +468,7 @@ Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media,
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered by".
 - **Говорить (RU):** Независимых публикаций об ASRP с 2024 года не найдено; говорить «сотрудники ASRP писали для», а не «о нас писали».
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.no-journal-links"></a>
 <a id="asrp-media.no-journal-links"></a>
@@ -482,7 +482,7 @@ Not for outside use (status: open): Of 31 English media texts checked on 21 Dece
 - **Say (EN):** Not for outside use (status: open): Of 31 English media texts checked on 21 December 2026, one interview links to ASRP.science. No DOI with the 10.66082 prefix was found.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Из 31 англоязычного текста, проверенного 21 декабря 2026 года, одно интервью содержит ссылки на ASRP.science. DOI с префиксом 10.66082 не найдены.
 - **Replaces:** `asrp-media.no-journal-links@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.ot-temnoj-2025-08-10"></a>
 <a id="asrp-media.ot-temnoj-2025-08-10"></a>
@@ -498,7 +498,7 @@ Banchenko UAP interview 'From the dark side of force to the light' (publication_
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11
 - **Say (EN):** UAP appears in media in 2025-08 as an interview.
 - **Говорить (RU):** UAP появляется в медиа в 2025-08 как интервью.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.outlets-tally-2026-11-21"></a>
 <a id="asrp-media.outlets-tally-2026-11-21"></a>
@@ -514,7 +514,7 @@ Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
 - **Say (EN):** ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru.
 - **Говорить (RU):** Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.outside-voices-register"></a>
 <a id="asrp-media.outside-voices-register"></a>
@@ -530,7 +530,7 @@ Outside voices in the 29 media documents, by reading: sleep and dream researcher
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23-L24
 - **Say (EN):** ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods.
 - **Говорить (RU):** С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях, и ни одно интервью не является одобрением методов ASRP.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.press-archive-24-live-5-not-found"></a>
 <a id="asrp-media.press-archive-24-live-5-not-found"></a>
@@ -547,7 +547,7 @@ The 2026-07-10 check of the original 29 press mentions (2021–2024) recorded 24
 - **Say (EN):** The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found.
 - **Говорить (RU):** По данным архива, при проверке 2026-07-10 из 29 исходных упоминаний в прессе за 2021–2024 годы 24 были доступны, а 5 найти не удалось.
 - **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-07-10`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.press-archive-61-entries-2026-12-14"></a>
 <a id="asrp-media.press-archive-61-entries-2026-12-14"></a>
@@ -564,7 +564,7 @@ The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by 
 - **Say (EN):** The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.
 - **Говорить (RU):** Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены.
 - **Replaces:** `asrp-media.press-archive-24-live-5-not-found@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.repetition-pattern-2026-11-21"></a>
 <a id="asrp-media.repetition-pattern-2026-11-21"></a>
@@ -580,7 +580,7 @@ Repetition between items (agent reading): the 2023-09-05 tproger pet-project art
 - **Source:** https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
 - **Say (EN):** Much of ASRP's outside media is its own material re-told in new outlets.
 - **Говорить (RU):** Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.site-about-scope"></a>
 <a id="asrp-media.site-about-scope"></a>
@@ -593,7 +593,7 @@ The asrp.media about page calls it "an independent platform for interdisciplinar
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading scientists" should be said as "has interviewed researchers such as ...".
 - **Говорить (RU):** ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными» лучше говорить как «брало интервью у исследователей, таких как…».
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.site-landing-medical-title"></a>
 <a id="asrp-media.site-landing-medical-title"></a>
@@ -606,7 +606,7 @@ Not for outside use (status: documented): Page correction: the asrp.media title 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Page correction: the asrp.media title promises "medical" brain research; the content is interviews and popular science. Do not call ASRP.media a medical publication.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: заголовок asrp.media обещает «медицинские» исследования мозга; содержание — интервью и научпоп. Не называть ASRP.media медицинским изданием.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.site-live-2026-11-21"></a>
 <a id="asrp-media.site-live-2026-11-21"></a>
@@ -622,7 +622,7 @@ Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Lat
 - **Source:** https://asrp.media/
 - **Say (EN):** ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025.
 - **Говорить (RU):** ASRP.media показывает 31 статью 12 авторов (счётчик сайта, ноябрь 2026); последняя — декабрь 2025.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.site-support-block"></a>
 <a id="asrp-media.site-support-block"></a>
@@ -635,7 +635,7 @@ Not for outside use (status: documented): ASRP.media already asks readers for su
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): ASRP.media already asks readers for support to fund interviews; the internal-currency reward is not a crowdfunding reward.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): ASRP.media уже просит читателей о поддержке ради интервью; внутренняя валюта — не награда краудфандинга.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.tone-2026-11-21"></a>
 <a id="asrp-media.tone-2026-11-21"></a>
@@ -651,7 +651,7 @@ Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokin
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/README.md#L5
 - **Say (EN):** ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious.
 - **Говорить (RU):** Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.uap-lineage-claims"></a>
 <a id="asrp-media.uap-lineage-claims"></a>
@@ -667,7 +667,7 @@ Not for outside use (status: stated): Interview claim; do not repeat as fact.
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L264
 - **Say (EN):** Not for outside use (status: stated): Interview claim; do not repeat as fact.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение интервью; не повторять как факт.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.you-have-match-2024-10-06"></a>
 <a id="asrp-media.you-have-match-2024-10-06"></a>
@@ -684,4 +684,4 @@ Article 'you-have-match' (publication_date 2024-10-06) describes a pattern where
 - **Say (EN):** An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November 2025).
 - **Говорить (RU):** Статья октября 2024 года изложила идею прогнозирования примерно за год до патентной заявки GFS (подана в ноябре 2025 года).
 - **Replaces:** `asrp-media.you-have-match-2024-10-06@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

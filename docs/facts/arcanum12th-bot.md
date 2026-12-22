@@ -15,7 +15,7 @@ Media chain research to article to bot: the Banchenko-algorithm article links to
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
 - **Говорить (RU):** Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-bot.origin-2023-media"></a>
 <a id="arcanum12th-bot.origin-2023-media"></a>
@@ -31,4 +31,4 @@ Media article states: in 2023 ASRP released the Arcanum12thBot Telegram bot, dev
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69
 - **Say (EN):** The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media).
 - **Говорить (RU):** Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

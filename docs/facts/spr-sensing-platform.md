@@ -18,4 +18,4 @@ SPR - Sensing Platform of Reactions: wording of the website / ecosystem-map for 
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** SPR is the website's name for the ASRP.art method.
 - **Говорить (RU):** SPR — название метода ASRP.art на сайте.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

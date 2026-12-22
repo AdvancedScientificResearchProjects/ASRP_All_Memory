@@ -19,7 +19,7 @@ Not for outside use (status: stated): The owner reports DAAT crystal orders on c
 - **Say (EN):** Not for outside use (status: stated): The owner reports DAAT crystal orders on contracts or prepayment, not yet shipped; buyers are not named and nothing is independently confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По словам владельца, кристаллы DAAT заказаны по договорам или предоплате и ещё не отгружены; покупатели не названы, независимого подтверждения нет.
 - **Replaces:** `direct-sales-daat.c6-realised@2026-07-14`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-direct-sales-daat.stated-10-units-prepaid"></a>
 <a id="direct-sales-daat.stated-10-units-prepaid"></a>
@@ -37,4 +37,4 @@ The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED,
 - **Say (EN):** The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified.
 - **Говорить (RU):** По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено.
 - **Replaces:** `direct-sales-daat.stated-10-units-prepaid@2026-12-01`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
