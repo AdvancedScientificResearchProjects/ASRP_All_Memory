@@ -35,6 +35,19 @@ class Helpers(unittest.TestCase):
     def test_delta(self):
         self.assertEqual(h.delta({"a": "1", "b": "2", "c": "3"}, {"a": "1", "b": "9", "d": "4"}), {"b": "9", "d": "4", "c": None})
 
+    def test_not_exercised_when_v2_side_fails(self):
+        r = h.compare({"a": res(rc=1)}, {"a": res(rc=1)})[0][1]
+        self.assertEqual(r, "identical (NOT EXERCISED: v2 exit 1)")
+
+    def test_not_exercised_when_no_input(self):
+        r = h.compare({"coverage": res(out="files=0 dirs=0")}, {"coverage": res(out="files=0 dirs=0")})[0][1]
+        self.assertIn("NOT EXERCISED", r)
+
+    def test_unittest_names_environment_errors(self):
+        u = res(rc=1, out="ERROR: setUpClass (x.T)\nRan 3 tests")
+        r = h.compare({"unittest": u}, {"unittest": dict(u)})[0][1]
+        self.assertIn("failing on both sides: ['ERROR: setUpClass (x.T)']", r)
+
     def test_mask_timing(self):
         self.assertEqual(h.mask("Ran 8 tests in 0.562s"), "Ran 8 tests in <T>s")
 
@@ -50,14 +63,14 @@ class Helpers(unittest.TestCase):
         t = "..\nFAIL: test_a (m.T)\nRan 5 tests in 1.234s\n\nFAILED (failures=1)"
         self.assertEqual(h.unittest_summary(t), "FAIL: test_a (m.T)\nRan 5 tests\nFAILED (failures=1)")
 
-    def test_snapshot_skips_facts_and_git(self):
+    def test_snapshot_keeps_facts_skips_git(self):
         import tempfile
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
             for p in ("brain/facts/a.yaml", ".git/x", "pages/p.md"):
                 (d / p).parent.mkdir(parents=True, exist_ok=True)
                 (d / p).write_text("t")
-            self.assertEqual(list(h.snapshot(d)), ["pages/p.md"])
+            self.assertEqual(sorted(h.snapshot(d)), ["brain/facts/a.yaml", "pages/p.md"])
 
 
 if __name__ == "__main__":
