@@ -483,7 +483,7 @@ Facts that mention datasets or raw data (a fact that says data exist does not sa
 <details><summary><b>ASRP.science</b> (2)</summary>
 
 - ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
-- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 
 </details>
 

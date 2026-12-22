@@ -16,7 +16,7 @@ The prediction and decision rule are proposed here after seeing the cited summar
 
 ## Existing data and contrary evidence
 
-Uncontrolled before/after pilot, N = 77. No direct recording reported in the article.
+Before-and-after pilot, N = 77. The article describes neither a comparison group nor a direct recording.
 
 ## Design, variables and controls
 

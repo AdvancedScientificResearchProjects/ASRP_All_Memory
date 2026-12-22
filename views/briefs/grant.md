@@ -231,7 +231,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…</b> (7)</summary>
 
-- The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) is a 4-week, 77-person uncontrolled before/after pilot with no statistical test described. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) reports a four-week before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test. <sub>[pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
 - Several percentages in the Inspira-X article do not match its own tables. (caveat) <sub>[pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
 - Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation. (caveat) <sub>[pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
 - The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026. (caveat) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>
@@ -881,7 +881,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 <details><summary><b>Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants</b> (14)</summary>
 
 - The authors are affiliated with the patent applicants; independent replication is not possible. (caveat) <sub>[pub-chrono-regulatory.caveat-affiliation-proprietary](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-affiliation-proprietary)</sub>
-- No ethical approval or donor consent is documented. (caveat) <sub>[pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)</sub>
+- Article 003 does not state whether ethical approval or informed consent from donors was obtained. (caveat) <sub>[pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)</sub>
 - The plasma result is exploratory and not corrected for multiple comparisons. (caveat) <sub>[pub-chrono-regulatory.caveat-p-0.027-multiplicity](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)</sub>
 - The plant experiment has not been carried out. (caveat) <sub>[pub-chrono-regulatory.caveat-plants-rct-empty](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty)</sub>
 - The yeast effect appears in two of three cycles; the first cycle reverses it. (caveat) <sub>[pub-chrono-regulatory.caveat-yeast-ch17](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17)</sub>
@@ -1131,7 +1131,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
 - ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. (caveat) <sub>[asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - The article header carries the date 13 Sept 2025; the journal record was created in April 2026. (caveat) <sub>[asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
-- Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
 - Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. (caveat) <sub>[asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
 - Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative. (caveat) <sub>[asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5)</sub>
 - ASRP's journal is self-published; do not call it peer-reviewed. <sub>[asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal)</sub>

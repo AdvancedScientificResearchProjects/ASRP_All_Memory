@@ -85,7 +85,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 - **Status:** open · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; нет статметода и этики при выборке с детьми и пожилыми; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих до/после (RR 32.00 % против 27.6 %; QoL табл. 2 19.11 % против 27.6 %; QoL табл. 3 28.48 % против 33.2 % и др.); текст «>25 %» против −24.70 %; строка Inspira-X табл. 4 расходится с табл. 1–2; сравнительные «arms» без описания; в статье не описан статистический метод и нет заявления об этике исследования с участием детей и пожилых людей; дата 13 сентября 2025 против года DOI 2026 и даты БД 2026-04-11
 - **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-science.oq-jrn-3"></a>
@@ -106,15 +106,15 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `asrp-science.s-jrn-3`
 
-Claim: article 001 (Inspira-X): statistically significant positive effect; 'practically unattainable by other methods'; SpO2 94.2 to 98.0, N=77. No described comparison arm, statistical method, ethics or raw data; 5 of 12 percentages do not recompute from their own before/after.
+Claim: article 001 (Inspira-X): statistically significant positive effect; 'practically unattainable by other methods'; SpO2 94.2 to 98.0, N=77. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data; 5 of 12 percentages do not recompute from their own before/after.
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Article 001's claimed significant effect lacks a comparison arm, method, ethics and raw data; 5 of 12 percentages do not recompute.
-- **Говорить (RU):** У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются.
+- **Say (EN):** Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute.
+- **Говорить (RU):** В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей.
 - **Replaces:** `asrp-science.s-jrn-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
 
@@ -123,7 +123,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 
 ### `asrp-science.s-jrn-4`
 
-Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; no ethics or donor consent records; the patent is an application not granted; OSF yeast unavailable (HTTP 401).
+Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; the article does not state whether ethical approval or informed consent from donors was obtained; the patent is an application not granted; OSF yeast unavailable (HTTP 401).
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
 - **Author:** unknown
@@ -131,7 +131,7 @@ Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application.
-- **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)
+- **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; в статье не указано, получены ли этическое одобрение и информированное согласие доноров; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)
 - **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-05-18
 
 <a id="f-asrp-science.s-jrn-5"></a>

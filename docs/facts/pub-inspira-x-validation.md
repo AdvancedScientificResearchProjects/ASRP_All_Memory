@@ -13,8 +13,8 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) is a 4-week, 77-person uncontrolled before/after pilot with no statistical test described.
-- **Говорить (RU):** Статья об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) — четырёхнедельный неконтролируемый пилот до/после на 77 людях без описанного статистического теста.
+- **Say (EN):** The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) reports a four-week before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test.
+- **Говорить (RU):** В статье об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) приведены результаты до и после четырёхнедельного пилотного исследования с 77 участниками. Группа сравнения и статистический тест не описаны.
 - **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-inspira-x-validation.c18-percent"></a>
