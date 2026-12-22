@@ -76,39 +76,76 @@ def walk_strings(o):
         yield str(o)
 
 # vnext public sidecars (ADR-0014): free text of verdicts, theses and the edge journal is public text too.
-SIDECAR_GLOBS = ("brain/vnext-support/*.yaml", "brain/vnext-theses/*.yaml", "brain/vnext-edge-events.jsonl")
-SIDECAR_ID_KEYS = {"revision", "source_id", "id", "statement", "judged_at", "slot", "position", "support", "availability", "inferred", "format", "entity"}
+SIDECAR_GLOBS = ("brain/vnext-support/*.yaml", "brain/vnext-theses/*.yaml", "brain/vnext-edge-events*.jsonl")
+SIDECAR_DIRS = ("brain/vnext-support", "brain/vnext-theses")
+_FACT_ID = r"[a-z0-9][a-z0-9._-]{0,200}"
+# An id/enum key is skipped only when its value has the key's shape; anything else is scanned like free text.
+SIDECAR_SHAPES = {
+    "revision": re.compile(r"[0-9a-f]{64}"),
+    "source_id": re.compile(r"s-[0-9a-f]{64}"),
+    "id": re.compile(_FACT_ID + r"(#t\d{1,4})?"),
+    "statement": re.compile(_FACT_ID),
+    "entity": re.compile(_FACT_ID),
+    "judged_at": re.compile(r"\d{4}-\d\d-\d\d"),
+    "slot": re.compile(r"source|also"),
+    "support": re.compile(r"supports|partial|not_supported|unknown|not_applicable"),
+    "availability": re.compile(r"available|unavailable|pointer_off|unknown"),
+    "format": re.compile(r"asrp\.memory/[a-z0-9-]{1,60}-\d{1,3}"),
+    "position": re.compile(r"\d{1,4}"),
+    "inferred": re.compile(r"True|False"),
+}
 
 
 def sidecar_strings(root):
-    """Yield (where, string) for every string value of the sidecar files, except pure identifier/enum keys."""
+    """Yield (where, key, text) for the text of the sidecar files, including key names and non-string scalars.
+    A skipped value is a pure identifier/enum of the right shape. Problems are yielded as (where, None, message)."""
     def walk(o, key=None):
         if isinstance(o, dict):
             for k, v in o.items():
-                yield from walk(v, k)
+                yield "(key name)", str(k)
+                yield from walk(v, str(k))
         elif isinstance(o, list):
             for v in o:
                 yield from walk(v, key)
-        elif isinstance(o, str) and key not in SIDECAR_ID_KEYS:
-            yield key, o
+        elif o is not None and not isinstance(o, bool):
+            sv = str(o)
+            rx = SIDECAR_SHAPES.get(key)
+            if not (rx and rx.fullmatch(sv)):
+                yield key, sv
     root = Path(root)
+    for d in SIDECAR_DIRS:
+        base = root / d
+        if base.is_dir():
+            for f in sorted(base.rglob("*")):
+                if f.is_file() and not (f.parent == base and f.suffix == ".yaml"):
+                    yield str(f.relative_to(root)), None, "not a depth-1 *.yaml file (cannot be scanned)"
     for g in SIDECAR_GLOBS:
         for f in sorted(root.glob(g)):
             rel = str(f.relative_to(root))
+            recs = []
             try:
                 if f.suffix == ".jsonl":
-                    recs = [(n, json.loads(l)) for n, l in enumerate(f.read_text().splitlines(), 1) if l.strip()]
+                    for n, l in enumerate(f.read_text().splitlines(), 1):
+                        if not l.strip():
+                            continue
+                        try:
+                            recs.append((str(n), json.loads(l)))
+                        except ValueError:
+                            yield f"{rel}:{n}", None, "unparseable sidecar line (cannot be scanned)"
                 else:
                     d = yaml.safe_load(f.read_text()) or {}
                     if not isinstance(d, dict):
                         d = {"value": d}
                     recs = [("header", {k: v for k, v in d.items() if k not in ("rows", "theses")})]
                     for key in ("rows", "theses"):
-                        recs += [(f"{'row' if key == 'rows' else 'thesis'} {n}", r) for n, r in enumerate(d.get(key) or [], 1)]
-            except (ValueError, yaml.YAMLError):
-                yield f"{rel}", None, None  # unparseable: reported by the caller
+                        v = d.get(key) or []
+                        recs += [(f"{'row' if key == 'rows' else 'thesis'} {n}", r) for n, r in enumerate(v if isinstance(v, list) else [v], 1)]
+            except (ValueError, yaml.YAMLError, UnicodeDecodeError):
+                yield rel, None, "unparseable sidecar (cannot be scanned)"
                 continue
             for n, r in recs:
+                if not isinstance(r, dict):
+                    yield f"{rel}:{n}", None, "not a mapping (scanned as text)"
                 for k, sv in walk(r):
                     yield f"{rel}:{n}", k, sv
 
@@ -243,7 +280,7 @@ def check(root, deny=None, key=None):
     CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
     for where, k, sv in sidecar_strings(t.root):
         if k is None:
-            err.append(f"V4 {where}: unparseable sidecar (cannot be scanned)")
+            err.append(f"V4 {where}: {sv}")
             continue
         texts.append((f"{where}:{k}", sv, False))
         if CLOSED_SRC.search(sv):
@@ -290,6 +327,13 @@ def check(root, deny=None, key=None):
     elif deny is not None:
         (err if os.environ.get("VIS_REQUIRE_KEY") == "1" else warn).append("V5 skipped: MEMORY_DENY_KEY not set")
     return err, warn
+
+
+def v7_notice(root=ROOT):
+    """Warning line when the private/ module is absent: V7 then runs without the closed-source map (manual check)."""
+    if (Path(root) / "private/brain/closed-sources.yaml").exists():
+        return None
+    return "visibility: V7 skipped (private/ module absent): manual check with the module required"
 
 
 def load_deny():
@@ -346,6 +390,8 @@ def main(a):
     if os.environ.get("VIS_REQUIRE_KEY") == "1" and not key:
         print("visibility: MEMORY_DENY_KEY is required here (VIS_REQUIRE_KEY=1)"); return 1
     err, warn = check(ROOT, load_deny(), key)
+    if v7_notice():
+        warn.append(v7_notice())
     enforce = bool(cfg.get("enforce")) or "--enforce" in a  # CI passes --enforce: a PR cannot switch the gate off
     by = {}
     for e in err:
