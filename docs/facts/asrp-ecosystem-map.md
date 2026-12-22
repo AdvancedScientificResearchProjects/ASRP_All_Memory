@@ -763,8 +763,8 @@ The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Value:** 38240 USD
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/VALUATION.md#L32
-- **Say (EN):** The owner states about $38k of product orders and sales at list prices - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised revenue is not confirmed here.
-- **Говорить (RU):** По словам владельца, заказы и продажи продуктов по прайсу - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
+- **Say (EN):** The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised revenue is not confirmed here.
+- **Говорить (RU):** По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён.
 - **Replaces:** `asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 

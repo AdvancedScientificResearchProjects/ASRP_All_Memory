@@ -16,7 +16,7 @@ The ASRP Patents Hub states that the applications are filed by ASRP researchers 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L23
-- **Say (EN):** The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by that application's documents; a confirmed chain of title is not presented in this overview.
+- **Say (EN):** The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview.
 - **Говорить (RU):** Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 

@@ -871,10 +871,10 @@ facts:
   value: 38240
   unit: USD
   amount_public: true
-  say_en: "The owner states about $38k of product orders and sales at list prices - $35k of DAAT crystal contracts or
+  say_en: "The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or
     prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds
     received and of recognised revenue is not confirmed here."
-  say_ru: "По словам владельца, заказы и продажи продуктов по прайсу - около $38 тыс.: $35 тыс. по договорам и
+  say_ru: "По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и
     предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём
     полученных средств и признанной выручки здесь не подтверждён."
   supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01

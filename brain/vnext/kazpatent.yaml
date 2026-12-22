@@ -114,7 +114,7 @@ statements:
   disputes: []
   extensions: {}
 - id: kazpatent.filed-by-individuals-no-assignment
-  revision: 474ca933145573a6e5799f697754fbc79c1f6066198ab705f6c5f9e3b55e0d88
+  revision: e2a6f820ad7bc1a1f0e50f07b2a2613caf3279b5ea1acacb7ceb0b899bbf7cbf
   order:
   - id
   - claim
@@ -134,7 +134,7 @@ statements:
     status: stated
     external: caveat
     say_en: The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the
-      authority to dispose of each application are established by that application's documents; a confirmed chain of title
+      authority to dispose of each application are established by each application's own documents; a confirmed chain of title
       is not presented in this overview.
     say_ru: Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия
       на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена.
@@ -205,4 +205,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 2bfc7abecc63f9b15f946d192a34ab8ba4278b3b4a06116312846a4517327779
+checksum: 51b147252315466812fae25ab07f21bab06766a2b4db23bf3e670ed84f7b49a6

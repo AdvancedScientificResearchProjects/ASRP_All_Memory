@@ -2463,7 +2463,7 @@ statements:
     amount_public: true
     note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
-  revision: 957bbb340423c2b700fc63ad0dff136eb4a571fe6100b180c764c4d15a118ee0
+  revision: 7b9fc51a63b8ec608a4eabf0c0964d33c42493aa80a2550217ec351291d53857
   order:
   - id
   - claim
@@ -2486,12 +2486,12 @@ statements:
       x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
     status: stated
     external: caveat
-    say_en: The owner states about $38k of product orders and sales at list prices - $35k of DAAT crystal contracts or prepayments
-      not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of
-      recognised revenue is not confirmed here.
-    say_ru: 'По словам владельца, заказы и продажи продуктов по прайсу - около $38 тыс.: $35 тыс. по договорам и предоплатам
-      за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных
-      средств и признанной выручки здесь не подтверждён.'
+    say_en: The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet
+      shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of recognised
+      revenue is not confirmed here.
+    say_ru: 'По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы
+      DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной
+      выручки здесь не подтверждён.'
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
@@ -2775,4 +2775,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 25eced0333515d2b7bef124c08d5d2311364d9c861c6c213b9c3edf0153f2c0a
+checksum: 73279df727d9abe644ec662bac1103c6cd73b17a2e02ebd049266e24682b23d6

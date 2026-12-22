@@ -46,7 +46,7 @@ facts:
   checked: '2026-12-21'
   external: caveat
   say_en: "The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and
-    the authority to dispose of each application are established by that application's documents; a confirmed chain of
+    the authority to dispose of each application are established by each application's own documents; a confirmed chain of
     title is not presented in this overview."
   say_ru: "Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия
     на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не
