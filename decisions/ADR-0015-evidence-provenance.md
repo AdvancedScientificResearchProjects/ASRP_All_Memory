@@ -3,14 +3,14 @@ title: "ADR-0015 — Evidence provenance in the public map"
 title_ru: "ADR-0015 — Происхождение данных на публичной карте"
 type: moc
 lang: ru
-status: proposed
-updated: 2026-12-21
+status: accepted
+updated: 2026-12-22
 related: ["[[ADR-0009-visibility-public-memory]]", "[[ADR-0012-facts-cited-by-other-repos]]"]
 ---
 
 # ADR-0015 — Происхождение данных на публичной карте
 
-**Статус:** proposed
+**Статус:** accepted (решение владельца 2026-12-22)
 
 Разные строки памяти могут описывать одну серию. Количество ссылок само по себе не показывает воспроизводимость результата.
 
