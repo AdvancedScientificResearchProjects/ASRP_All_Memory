@@ -15,9 +15,13 @@ from pathlib import Path
 
 import yaml
 
+import vnext_theses
+
 ROOT = Path(__file__).resolve().parent.parent
 DIR, COPY = "brain/vnext-support", "brain/vnext"
 FORMAT = "asrp.memory/vnext-support-1"
+FORMAT2 = "asrp.memory/vnext-support-2"
+FORMATS = (FORMAT, FORMAT2)
 TOP = {"format", "entity", "rows"}
 ROW = {"statement", "slot", "position", "revision", "source_id", "support", "availability",
        "inferred", "judged_by", "judged_at", "thesis", "note"}
@@ -69,8 +73,9 @@ def check_file(root, path, today=None):
         return [f"{rel}: top level must be a mapping"], warns
     if set(data) != TOP:
         E(f"top-level keys must be exactly {sorted(TOP)}, got unknown {sorted(set(data) - TOP)} missing {sorted(TOP - set(data))}")
-    if data.get("format") != FORMAT:
-        E(f"format must be {FORMAT!r}")
+    fmt = data.get("format")
+    if fmt not in FORMATS:
+        E(f"format must be one of {list(FORMATS)}")
     ent = data.get("entity")
     if ent != path.stem:
         E(f"entity {ent!r} must equal the file stem {path.stem!r}")
@@ -93,6 +98,9 @@ def check_file(root, path, today=None):
         return errs, warns
     pos_of = {sid: n for n, sid in enumerate(order)}
     seen, last = set(), None
+    theses = vnext_theses.load(root, path.stem) if fmt == FORMAT2 else {}
+    edge_rows = {}  # (statement, slot, position) -> [thesis values]
+    warned_rev = set()
     for n, r in enumerate(rows, 1):
         if not isinstance(r, dict):
             E(f"row {n}: must be a mapping")
@@ -102,7 +110,9 @@ def check_file(root, path, today=None):
             E(f"row {n}: keys unknown {sorted(keys - ROW)} missing {sorted(ROW_REQ - keys)}")
             continue
         key = (r["statement"], r["slot"], r["position"])
-        tag = f"row {n} {key[0]}/{key[1]}/{key[2]}"
+        th = r["thesis"]
+        full = key + (th if isinstance(th, str) else None,)
+        tag = f"row {n} {key[0]}/{key[1]}/{key[2]}" + (f"/{th}" if isinstance(th, str) else "")
         ok_key = (isinstance(r["statement"], str) and isinstance(r["slot"], str) and r["slot"] in SLOTS and isinstance(r["position"], int)
                   and not isinstance(r["position"], bool))
         if not ok_key:
@@ -110,9 +120,10 @@ def check_file(root, path, today=None):
         elif key not in edges:
             E(f"{tag}: no such evidence edge in {COPY}/{path.stem}.yaml")
         else:
-            if key in seen:
+            if full in seen:
                 E(f"{tag}: duplicate key")
-            seen.add(key)
+            seen.add(full)
+            edge_rows.setdefault(key, []).append(th)
             if r["source_id"] != edges[key]:
                 E(f"{tag}: source_id {r['source_id']!r} differs from the edge's {edges[key]!r}")
             if r["revision"] != revs.get(key[0]):
@@ -149,8 +160,18 @@ def check_file(root, path, today=None):
                 E(f"{tag}: judged_at {ja!r} is not a valid YYYY-MM-DD date")
             elif d > today:
                 E(f"{tag}: judged_at {ja} is in the future")
-        if r["thesis"] is not None:
-            E(f"{tag}: thesis is reserved and must be null")
+        if th is not None:
+            if fmt != FORMAT2:
+                E(f"{tag}: thesis must be null in {FORMAT}")
+            elif not isinstance(th, str):
+                E(f"{tag}: thesis must be null or a string '<fact id>#t<n>'")
+            elif not th.startswith(f"{r['statement']}#t"):
+                E(f"{tag}: thesis {th!r} prefix must equal the row's statement")
+            elif r["statement"] not in theses or th not in theses[r["statement"]]["ids"]:
+                E(f"{tag}: thesis {th!r} does not exist in brain/vnext-theses/{path.stem}.yaml")
+            elif r["statement"] not in warned_rev and theses[r["statement"]]["revision"] != revs.get(r["statement"]):
+                warned_rev.add(r["statement"])
+                W(f"{tag}: theses file revision for {r['statement']} differs from the copy's, re-check the split")
         note = r.get("note")
         if "note" in r and (not isinstance(note, str) or len(note) > NOTE_MAX):
             E(f"{tag}: note must be a string of at most {NOTE_MAX} characters")
@@ -167,6 +188,9 @@ def check_file(root, path, today=None):
             W(f"{tag}: masked source ({MASKED}) should have availability pointer_off or unknown")
         if av == "pointer_off" and isinstance(loc, str) and FILE_LOC.match(loc) and sup != "not_applicable":
             W(f"{tag}: pointer_off on a path:line locator {loc!r}; nearby evidence is available + note 'pointer off: line N'")
+    for key, ths in edge_rows.items():
+        if None in ths and len(ths) > 1:
+            E(f"edge {key[0]}/{key[1]}/{key[2]}: either one row with thesis null or rows only with theses, not both")
     return errs, warns
 
 
