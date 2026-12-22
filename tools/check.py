@@ -26,6 +26,10 @@ from fact_metadata import SCHEMA_VERSION, fact_aliases, fact_errors
 from gen_views import has_card
 from source_links import parse as parse_citation
 
+# Strong duplicates awaiting an owner decision (records conflict in substance: source and status); remove when merged.
+OPEN_STRONG_DUPS = {"asrp-media-dubna-interview-2025|describes|jinr-dubna"}
+
+
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
     import yaml as _y
@@ -492,7 +496,9 @@ def schema():
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             lk = (l.get("from"), l.get(key), l.get("to"))
             if lk in seen_links:
-                warn.append(f"brain/links/{name}: duplicate link {lk[0]}|{lk[1]}|{lk[2]}")   # warning: main already has 9
+                msg = f"brain/links/{name}: duplicate link {lk[0]}|{lk[1]}|{lk[2]}"
+                # strong: error (merge the pair, keep the verify record); weak: warning (same key may carry different hypotheses)
+                (err if name == "strong" and "|".join(map(str, lk)) not in OPEN_STRONG_DUPS else warn).append(msg)
             seen_links.add(lk)
             for k in ("from", "to"):
                 if l.get(k) not in ids and l.get(k) not in fids:
