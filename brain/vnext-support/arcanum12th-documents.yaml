@@ -186,13 +186,13 @@ rows:
   position: 0
   revision: c0baef8fc48bce66ce3c2ce072df4bab1627ed4fbe6ee5a0e598a6369345cf56
   source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: L1-3
 - statement: arcanum12th-documents.k-claims
   slot: source
   position: 0

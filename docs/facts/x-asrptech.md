@@ -15,7 +15,7 @@ X (Twitter) @ASRPtech is active; announcements.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L184
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP posts announcements on X.
 - **Говорить (RU):** ASRP публикует анонсы в X.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

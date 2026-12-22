@@ -40,7 +40,7 @@ rows:
 - statement: pub-inspira-x-validation.c18-validated
   slot: source
   position: 0
-  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
   source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
   support: unknown
   availability: unavailable
@@ -52,19 +52,19 @@ rows:
 - statement: pub-inspira-x-validation.c18-validated
   slot: also
   position: 0
-  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
   source_id: s-055c356937514fac42e9340aa782fd6f7dfce559be6807fed4b1996a21b19296
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: L487-499
 - statement: pub-inspira-x-validation.c18-validated
   slot: also
   position: 1
-  revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
+  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
   source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
   support: partial
   availability: available

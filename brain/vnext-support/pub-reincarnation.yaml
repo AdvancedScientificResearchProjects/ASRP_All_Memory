@@ -126,13 +126,13 @@ rows:
   position: 0
   revision: f00aa19849ba0603ddfa8266e092eddf8a66b89fba754e902a81582795a7abb7
   source_id: s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de
-  support: partial
+  support: not_applicable
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: article content (see claim); line 600 is DOI/metadata of the article only; no content of claim'
+  note: registry record, not the text
 - statement: pub-reincarnation.predictions-p1-p4
   slot: source
   position: 0

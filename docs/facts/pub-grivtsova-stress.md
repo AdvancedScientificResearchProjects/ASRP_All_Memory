@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/pub-grivtsova-stress.md) �
 American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives pages 1-11; the PDF has 15 pages. Five authors.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
 - **Говорить (RU):** Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -42,7 +42,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -52,12 +52,12 @@ Not for outside use (status: documented): The paper reports selected individual 
 
 ### `pub-grivtsova-stress.osf-trbq5-dead`
 
-Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
+Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
-- **Say (EN):** Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 returned HTTP 404 on 2026-12-21. OSF lists the registration under 10.17605/OSF.IO/JGUBD.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — При проверке 2026-12-21 DOI 10.31219/osf.io/trbq5 вернул HTTP 404. Регистрация OSF имеет DOI 10.17605/OSF.IO/JGUBD.
+- **Say (EN):** Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 
@@ -86,7 +86,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

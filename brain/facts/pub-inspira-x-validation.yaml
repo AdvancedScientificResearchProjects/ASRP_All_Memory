@@ -42,12 +42,16 @@ facts:
   - https://api.crossref.org/works/10.66082/asrp-2026-001
   as_of: 2026-11-19
   checked: '2026-12-21'
-  external: 'no'
-  say_en: The Research Hub registry expressly states that the article is not a clinical validation in the regulatory sense.
-  say_ru: Реестр научного хаба прямо оговаривает, что статья не является клинической валидацией в регуляторном смысле.
+  external: caveat
+  say_en: The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory
+    validation of the device.
+  say_ru: В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию
+    устройства.
   ledger: C18
   supersedes: pub-inspira-x-validation.c18-validated@2026-11-20
   verified_by: provenance-auditor
+  refs:
+  - pub-inspira-x-validation.c18-design
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design wording;
     say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry lines 478-490

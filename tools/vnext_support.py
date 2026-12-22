@@ -139,7 +139,7 @@ def check_file(root, path, today=None):
             E(f"{tag}: support {sup!r} not in {sorted(SUPPORT)}")
         if not isinstance(av, str) or av not in AVAIL:
             E(f"{tag}: availability {av!r} not in {sorted(AVAIL)}")
-        if r["inferred"] not in (True, False, None):
+        if r["inferred"] is not None and not isinstance(r["inferred"], bool):
             E(f"{tag}: inferred must be true, false or null")
         jb = r["judged_by"]
         if not (isinstance(jb, str) and JUDGED_BY.fullmatch(jb)):

@@ -15,7 +15,7 @@ LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC' (plus a second
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L156
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP has a LinkedIn company page with about 50+ followers.
 - **Говорить (RU):** У ASRP есть страница компании в LinkedIn (50+ подписчиков).
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

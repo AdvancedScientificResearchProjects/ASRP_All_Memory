@@ -42,7 +42,7 @@ rows:
 - statement: kazpatent.filed-by-individuals-no-assignment
   slot: source
   position: 0
-  revision: 8f6e0a533ff6b561430c34dfb4783a9a2c24e27fe8bc50bd0c054c9a7419751f
+  revision: e2a6f820ad7bc1a1f0e50f07b2a2613caf3279b5ea1acacb7ceb0b899bbf7cbf
   source_id: s-da5179226af5a4b77a766211b96c1af4931420117151d750845d618317256ce2
   support: supports
   availability: available
