@@ -266,7 +266,7 @@
 | `asrp-media-interview-2023-gorelik` | ASRP.media interview with Prof. Samuil Gorelik, "Cybernetics, space and microflora" (2023-05-25) | 6 | active |
 | `asrp-media-interview-2023-dorokhov` | ASRP.media interview with Prof. Vladimir Dorokhov, "A chance shared dream led to a unique study of lucid dreaming" (2023-04-18) | 6 | active |
 | `asrp-media-2023-lucid-wave` | ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) | 14 | active |
-| `science-documents` | [ASRP.science documents (journal articles; knowledge corner `science-documents`)](../pages/projects/science-documents.md) | 0 | active |
+| `science-documents` | [ASRP.science documents (journal articles; knowledge corner `science-documents`)](../pages/projects/science-documents.md) | 11 | active |
 | `asrpart-interview-2024-12` | ASRPART interview, 2024-12-18 (earliest located "mental object") | 0 | active |
 | `astanahub-asrp-blog-posts` | Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research") | 1 | unknown |
 | `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | active |

@@ -1,0 +1,40 @@
+format: asrp.memory/vnext-support-1
+entity: banchenko-algorithm
+rows:
+- statement: banchenko-algorithm.first-appearance
+  slot: source
+  position: 0
+  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  source_id: s-180d2a56a15b12a64ca218297c6535a356e0463c3baa3d239bb8a3c12119ec6d
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: binary file (PDF or media), text not read
+- statement: banchenko-algorithm.first-appearance
+  slot: also
+  position: 0
+  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: banchenko-algorithm.first-appearance
+  slot: also
+  position: 1
+  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  source_id: s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Brain and Nerves 2023-03-24; 18/7 participants; diet and breathing; line 11: publication_date 2023-09-15
+    of ASRP.media article'

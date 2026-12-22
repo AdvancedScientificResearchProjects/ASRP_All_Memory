@@ -1,0 +1,100 @@
+format: asrp.memory/vnext-support-1
+entity: rtos-embedded-os
+rows:
+- statement: rtos-embedded-os.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: d14b802c601a736a29233b3d871cf72920d53d2edb4934b3265fac23a1460c0a
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: rtos-embedded-os.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: d14b802c601a736a29233b3d871cf72920d53d2edb4934b3265fac23a1460c0a
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-3042de27a77fb704bd8690160132d796ab9a6b3adf60678de7fb050ad9cc17c9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 6 status: on-sale; group, frame, re-check date in header lines 3-8'
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-c69a5f88c4d2f8fadc7a60935dc9fc67eeb581b0c0b8410e1dafd6556f54d067
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 10 site url; status on-sale line 6, group, frame lines 7-8'
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-14a6ba7170e0218250e602f93893254a707efc53e96cd379726edfcb5777531e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 46 value: 0 (source: site)'
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-d65941f34377d3bf95e0a2806a9e89ba43200b534a51ac392c2d155627df8d97
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 49 value: 4 (source: site)'
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-23f8838d28c4faa67c9a3f56e4404c2c03c21e32d6d37c46d27346568ef381c2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; modules/lessons counts; group; line 30 program source: site; no counts here'
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; modules/lessons; line 31: re-checked on school website on 2026-12-21; no per-course
+    data'
