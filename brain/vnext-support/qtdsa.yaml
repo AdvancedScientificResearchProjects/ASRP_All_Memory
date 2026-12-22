@@ -520,14 +520,13 @@ rows:
   position: 0
   revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
   source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'pointer off: line 5; missing: Kalman divergence; OpenAlex/arXiv search method; /19 summary_en matches start only,
-    line truncated; against titles visible'
+  note: 'pointer off: line 19; summary_en identical to claim (full line fetched)'
 - statement: qtdsa.reanalysis-readout
   slot: source
   position: 0

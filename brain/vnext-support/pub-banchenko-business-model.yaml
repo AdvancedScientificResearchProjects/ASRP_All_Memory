@@ -42,10 +42,10 @@ rows:
   position: 0
   revision: a2a9c8ffd757e11062f1ec5caa5b9e0790f6d5ef1ef3cb65e677e97124ad7efa
   source_id: s-c6f7acd370fd1a8441df5871e6082c3964769aaa7659a598026ff8e2d26da32c
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'Crossref: posted-content, preprint, issued 2024-06-27, publisher Center for Open Science, title matches'
+  note: 'missing: registration wording; the Crossref record gives type, date and title (cross-check reading of the live response)'

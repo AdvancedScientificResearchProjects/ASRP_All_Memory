@@ -266,13 +266,14 @@ rows:
   position: 0
   revision: e42f1de44f8c892e0e8569041bd7febe68ab9c8a27e2aa2e1cc786de69252c33
   source_id: s-6120769ce8e408d70d6c11ae6e7b872129db43a453088fa855c8af9d25026d50
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: l213 tangible influence, mechanisms; l195 Google Glass; l203 Ingress
+  note: 'missing: Google Glass; tying subtle component to a physical object; line 213 gives AR analogy, tangible influence,
+    technology built on mechanisms; Ingress at 203'
 - statement: artifacts.link-object-to-person-ar-analogy
   slot: also
   position: 0

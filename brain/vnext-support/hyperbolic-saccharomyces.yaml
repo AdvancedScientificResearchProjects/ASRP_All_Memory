@@ -168,13 +168,14 @@ rows:
   position: 0
   revision: 430714b56e32e1600130eaa90a99bdaa483f48251f3fe96a1a5dbe666724aec3
   source_id: s-016f5d3a458ec519af8157a505dc804a290df36bbac7929ed5d3be2292c321a0
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: lines 70-80 registered protocol; line 81 first batch used no viability stain
+  note: 'missing: researcher confirmation of unstained batch; registered protocol 70-79; unstained, density only at 81; confirmation
+    only generic at 110'
 - statement: hyperbolic-saccharomyces.s-sac-7
   slot: source
   position: 0
@@ -551,14 +552,13 @@ rows:
   position: 0
   revision: 51ca5560b6ad8c97c26c66e1fde62f701c8b88529de9da6d9430b5f2253bf600
   source_id: s-b56f25b6994a13d004bc6cfbca93b2d9cba9100a6ce5a88d5215d563f69748bd
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'compare page: 2 commits, 2 files (tools/verify_no_loss.py, tools/waivers.json), merge of PR #3, Nov 20 2026; page
-    opened without sign-in'
+  note: 'missing: file names; the GitHub response gives counters and date (cross-check reading of the live response)'
 - statement: hyperbolic-saccharomyces.live-repo-2026-11-20
   slot: also
   position: 0
