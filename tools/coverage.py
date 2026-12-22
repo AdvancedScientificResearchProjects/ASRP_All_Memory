@@ -54,6 +54,8 @@ def memory_corpus(repo: Path) -> str:
         p = repo / sub
         files = [p] if p.is_file() else (p.rglob("*") if p.exists() else [])
         for f in files:
+            if "vnext" in f.relative_to(repo).parts[:2]:
+                continue  # brain/vnext is a generated copy of brain/facts (ADR-0014)
             if f.is_file() and f.suffix in (".md", ".json", ".yaml", ".tsv"):
                 try:
                     parts.append(f.read_text(errors="ignore"))

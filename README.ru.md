@@ -202,7 +202,7 @@
 | [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) | Генерируемая публичная витрина: README, llms.txt, оглавления и размеченные области в страницах | `accepted` 2026-12-21 |
 | [ADR-0012](decisions/ADR-0012-facts-cited-by-other-repos.md) | Факты, на которые ссылаются другие репозитории: постоянные якоря, значение и единица | `accepted` 2026-12-21 |
 | [ADR-0013](decisions/ADR-0013-owner-hub-of-a-property.md) | Хаб-владелец свойства: даты и стадии берутся из профильного хаба | `accepted` 2026-12-21 |
-| [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Модель фактов v-next | `unknown` |
+| [ADR-0014](decisions/ADR-0014-facts-v-next.md) | Модель фактов v-next | `accepted` 2026-12-21 |
 | [ADR-0015](decisions/ADR-0015-evidence-provenance.md) | Происхождение данных на публичной карте | `accepted` 2026-12-22 |
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
@@ -220,6 +220,7 @@ ASRP_All_Memory/
 ├── README.md, README.ru.md   эта страница (генерируется)
 ├── START.md, AGENTS.md       вход для агентов; контракт
 ├── brain/                    нейроны, факты, связи, журнал использования (источник истины)
+│   └── vnext/                сгенерированная копия фактов v-next (ADR-0014); не править
 ├── pages/                    страницы-рассказы (EN) + генерируемые оглавления
 ├── publications/             работы с DOI и патентные заявки (генерируется)
 ├── views/                    генерируемые представления EN + views/ru/
@@ -253,7 +254,7 @@ ASRP_All_Memory/
 
 <details><summary>Генератор и его проверки</summary>
 
-Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/`, генерирует [`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). `python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` на движке хаба (`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).
+Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`), генерирует [`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). `python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` на движке хаба (`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).
 
 </details>
 

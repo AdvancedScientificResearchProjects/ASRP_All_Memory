@@ -572,15 +572,14 @@ def schema():
         if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
                            "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
             err.append("ADR-0010 fact metadata checks failed")
-        run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
-                              "-p", "test_migrate_vnext_corpus.py"], cwd=ROOT)
-        if run.returncode:
-            err.append("ADR-0014 corpus round trip failed")
+        # ADR-0014 whole-corpus round trip: vnext_corpus.check below (tests/test_migrate_vnext_corpus.py shares its file set)
         import check_constraints
         try:
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
+    err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
