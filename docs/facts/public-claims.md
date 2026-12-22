@@ -356,12 +356,12 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 ### `public-claims.inspira-x-clinical-validation-2026`
 
-Original claim refuted. Correction — Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
+Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
 
 - **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — Contradicted by the article's own methods: a pilot observational before/after study outside clinical settings, no control, and no output of the device itself. Say "pilot observational study".
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственными методами статьи: пилотное наблюдение до/после вне клиники, без контроля и без данных самого прибора.
+- **Say (EN):** Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены показания самого устройства.
 - **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-rr-25-percent-2026"></a>
