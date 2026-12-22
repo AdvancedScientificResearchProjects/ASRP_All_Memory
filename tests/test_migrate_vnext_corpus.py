@@ -5,21 +5,18 @@ from pathlib import Path
 import unittest
 
 from test_migrate_vnext import m, sample
+import vnext_corpus
 
 
 CORPUS = Path(__file__).resolve().parents[1] / "brain" / "facts"
 
 
 def corpus_files(directory):
-    if directory.resolve() != directory:
-        raise ValueError("The corpus directory must not traverse symlinks")
-    files = []
-    for path in directory.rglob("*"):
-        if path.is_symlink():
-            raise ValueError("The corpus must not contain symlinks")
-        if path.suffix in (".yaml", ".yml") and path.is_file():
-            files.append(path)
-    return sorted(files)
+    """One file set and one symlink rule, shared with tools/vnext_corpus.py."""
+    files, errors = vnext_corpus.fact_files(directory.parents[1])
+    if errors:
+        raise ValueError("; ".join(errors))
+    return files
 
 
 def ordered_tree(data):
