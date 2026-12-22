@@ -8,7 +8,7 @@
 
 # Карта связей
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов 185, курируемых связей 317, гипотез 151, на 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов 185, курируемых связей 317, гипотез 151, на 2026-12-22"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -24,7 +24,7 @@
 
 ## Связи по видам
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.ru.svg"><img src="../assets/visuals/memory-overview.ru.svg" width="100%" alt="Связи между видами нейронов: курируемых связей 433, данные на 2026-12-21"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.ru.svg"><img src="../assets/visuals/memory-overview.ru.svg" width="100%" alt="Связи между видами нейронов: курируемых связей 433, данные на 2026-12-22"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -34,6 +34,6 @@
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-21**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-22**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

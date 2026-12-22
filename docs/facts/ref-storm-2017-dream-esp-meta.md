@@ -18,4 +18,4 @@ Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-t
 - **Source:** https://doi.org/10.11588/ijodr.2017.2.34888
 - **Say (EN):** Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting from dreams.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов по снам.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-12
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-12

@@ -18,7 +18,7 @@ The review shows that expectancy alters autonomic and brain measures, so studies
 - **Source:** https://doi.org/10.1038/nrn3976
 - **Say (EN):** Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it.
 - **Говорить (RU):** Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-wager-atlas-2015-placebo.record"></a>
 <a id="ref-wager-atlas-2015-placebo.record"></a>
@@ -31,4 +31,4 @@ Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing wo
 - **Source:** https://doi.org/10.1038/nrn3976
 - **Say (EN):** External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.
 - **Говорить (RU):** Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

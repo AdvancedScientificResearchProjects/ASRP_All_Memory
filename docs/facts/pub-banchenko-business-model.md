@@ -18,7 +18,7 @@ Publication #10 (Banchenko Business Model), OSF 3k7tn, listed under 2024.
 - **Source:** https://osf.io/3k7tn
 - **Say (EN):** The Banchenko Business Model text is an OSF preprint, not a journal article.
 - **Говорить (RU):** Banchenko Business Model — препринт на OSF, не журнальная статья.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-pub-banchenko-business-model.osf-doi"></a>
 <a id="pub-banchenko-business-model.osf-doi"></a>
@@ -34,7 +34,7 @@ Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
 - **Say (EN):** An OSF preprint (10.31219/osf.io/3k7tn).
 - **Говорить (RU):** Препринт на OSF (10.31219/osf.io/3k7tn).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
 
 <a id="f-pub-banchenko-business-model.osf-preprint-registered-2024-06-27"></a>
 <a id="pub-banchenko-business-model.osf-preprint-registered-2024-06-27"></a>
@@ -47,4 +47,4 @@ Web check 2026-11-20: DOI 10.31219/osf.io/3k7tn is registered in Crossref by the
 - **Source:** https://doi.org/10.31219/osf.io/3k7tn
 - **Say (EN):** A 2024 preprint on OSF; it has not been through peer review.
 - **Говорить (RU):** Препринт 2024 года на OSF; рецензирования не проходил.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

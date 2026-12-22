@@ -15,7 +15,7 @@ Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral file
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L1
 - **Say (EN):** Only the plant study's blind image test includes a flip control for position bias.
 - **Говорить (RU):** Контроль позиционного смещения (отражение кадра) есть только в слепом тесте изображений для растений.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-study-toolchain.provider-layer-lineage"></a>
 <a id="study-toolchain.provider-layer-lineage"></a>
@@ -28,4 +28,4 @@ The multi-provider vision-LLM layer was adapted from an internal ASRP app into t
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/providers.py#L3
 - **Say (EN):** The image-scoring code of the yeast study was modelled on the plasma study's code.
 - **Говорить (RU):** Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

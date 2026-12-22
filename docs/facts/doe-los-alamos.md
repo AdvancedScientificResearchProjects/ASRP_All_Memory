@@ -18,4 +18,4 @@ Not for outside use (status: stated): No evidence supports the claim that DoE/LA
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L112
 - **Say (EN):** Not for outside use (status: stated): No evidence supports the claim that DoE/LANL was a first reader of the repo.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Подтверждений того, что DoE/LANL был первым читателем репо, нет.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —

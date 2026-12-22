@@ -18,4 +18,4 @@ First print mention of ASRP.art: article 'Awakening of art: creativity through l
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
 - **Говорить (RU):** Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

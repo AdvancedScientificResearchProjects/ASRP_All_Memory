@@ -18,4 +18,4 @@ DAAT Crystal: product name of a 'crystal' based on FBHFS; the stack crystal + In
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** DAAT Crystal is a product concept announced on the website; it is not a verified product.
 - **Говорить (RU):** DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

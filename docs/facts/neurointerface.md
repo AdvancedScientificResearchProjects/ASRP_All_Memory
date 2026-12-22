@@ -18,4 +18,4 @@ Neurointerface (deliberately NOT 'BCI'): transfer of states of consciousness bet
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product.
 - **Говорить (RU):** В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

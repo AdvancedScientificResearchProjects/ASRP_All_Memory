@@ -18,7 +18,7 @@ The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading 
 - **Source:** https://doi.org/10.2466/pms.1981.52.3.727
 - **Say (EN):** For "verified in the laboratory", cite LaBerge et al. 1981.
 - **Говорить (RU):** Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-laberge-1981-volitional-communication.record"></a>
 <a id="ref-laberge-1981-volitional-communication.record"></a>
@@ -31,4 +31,4 @@ Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "
 - **Source:** https://doi.org/10.2466/pms.1981.52.3.727
 - **Say (EN):** External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.
 - **Говорить (RU):** Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

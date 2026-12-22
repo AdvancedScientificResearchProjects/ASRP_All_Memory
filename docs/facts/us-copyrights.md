@@ -18,7 +18,7 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30414706
 - **Say (EN):** Four ASRP-related works have US copyright registrations; they are copyrights, not patents.
 - **Говорить (RU):** Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-us-copyrights.hub-three-related"></a>
 <a id="us-copyrights.hub-three-related"></a>
@@ -32,7 +32,7 @@ The ASRP Patents Hub lists 3 US Copyright Office registrations related to the ap
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
 - **Say (EN):** 3 related US copyright registrations - records of works, not patents.
 - **Говорить (RU):** 3 связанные регистрации авторского права в США - это записи о произведениях, а не патенты.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-us-copyrights.not-a-patent"></a>
 <a id="us-copyrights.not-a-patent"></a>
@@ -48,4 +48,4 @@ A US copyright registration records a work (text, painting, course), not an inve
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30445851
 - **Say (EN):** TXu002116250 is a US copyright of a work, not a patent.
 - **Говорить (RU):** TXu002116250 — US-копирайт на произведение, не патент.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

@@ -18,7 +18,7 @@ GFS - Global Forecasting System: analysis of dreams plus biosensor data into for
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product.
 - **Говорить (RU):** GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.idea-first-text-2024-10-06"></a>
 <a id="gfs.idea-first-text-2024-10-06"></a>
@@ -32,7 +32,7 @@ The earliest GFS-precursor text in ASRP media is the interview "You have - match
 - **Say (EN):** The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result.
 - **Говорить (RU):** Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, примерно за год до патентной заявки GFS (подана в ноябре 2025 года); это высказывание идеи, а не проверенный результат.
 - **Replaces:** `gfs.idea-first-text-2024-10-06@2026-11-20`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.media-precursor-2024-06-10"></a>
 <a id="gfs.media-precursor-2024-06-10"></a>
@@ -48,7 +48,7 @@ Not for outside use (status: stated): A June 2024 interview already tied dreams 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L5
 - **Say (EN):** Not for outside use (status: stated): A June 2024 interview already tied dreams to global markets.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью июня 2024 года уже связывало сны с мировыми рынками.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.mf59-title"></a>
 <a id="gfs.mf59-title"></a>
@@ -61,7 +61,7 @@ Original claim refuted. Correction — The official copyright title is 'Global F
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/graph/MONEY_FLOW.md#L67
 - **Say (EN):** Original claim refuted. Correction — The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.paper-2024-dream-count-breakdown"></a>
 <a id="gfs.paper-2024-dream-count-breakdown"></a>
@@ -74,7 +74,7 @@ The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 rel
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future.
 - **Говорить (RU):** В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.paper-2024-self-critique"></a>
 <a id="gfs.paper-2024-self-critique"></a>
@@ -87,7 +87,7 @@ The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten. Its own regression on ten rows shows no significant effect.
 - **Говорить (RU):** Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её собственная регрессия на десяти строках значимого эффекта не показывает.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-gfs.publication-chain-cites"></a>
 <a id="gfs.publication-chain-cites"></a>
@@ -100,4 +100,4 @@ The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induc
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Each later ASRP paper in the forecasting line cites the earlier ones.
 - **Говорить (RU):** Каждая следующая статья линии прогнозирования цитирует предыдущие.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

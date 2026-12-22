@@ -18,7 +18,7 @@ ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Res
 - **Source:** https://api.ror.org/v2/organizations/03v7hjb52
 - **Say (EN):** ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity.
 - **Говорить (RU):** Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.ror-location-review"></a>
 <a id="asrp.ror-location-review"></a>
@@ -31,7 +31,7 @@ ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE
 - **Source:** https://api.ror.org/v2/organizations/03v7hjb52
 - **Say (EN):** ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update.
 - **Говорить (RU):** В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.team-cbe-cofounder"></a>
 <a id="asrp.team-cbe-cofounder"></a>
@@ -48,7 +48,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
 - **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.team-roles-stated"></a>
 <a id="asrp.team-roles-stated"></a>
@@ -64,7 +64,7 @@ Not for outside use (status: stated): The public team page names founders and fi
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/TEAM.md#L25
 - **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.three-cores"></a>
 <a id="asrp.three-cores"></a>
@@ -80,7 +80,7 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses.
 - **Говорить (RU):** ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.whitepaper-seven-coauthors"></a>
 <a id="asrp.whitepaper-seven-coauthors"></a>
@@ -96,4 +96,4 @@ Not for outside use (status: stated): The flagship whitepaper has seven credited
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/TEAM.md#L21
 - **Say (EN):** Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

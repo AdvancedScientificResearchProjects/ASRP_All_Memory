@@ -18,4 +18,4 @@ Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asr
 - **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre).
 - **Говорить (RU):** Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено).
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

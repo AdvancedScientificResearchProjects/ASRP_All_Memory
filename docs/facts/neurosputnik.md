@@ -18,4 +18,4 @@ NeuroSputnik (neurotechnology lab) is listed in the cluster Rebis / NeuroSputnik
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** NeuroSputnik is listed as a collaboration partner on the ASRP site.
 - **Говорить (RU):** NeuroSputnik указан как партнёр на сайте ASRP.
-- **Review schedule** (snapshot 2026-12-21; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
