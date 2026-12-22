@@ -110,6 +110,17 @@ def timeline_attribution(x, ru=False):
     return ""
 
 
+def open_item(body, external, ru=False):
+    """Keep the unresolved status and usage limit with a standalone list item."""
+    labels = {
+        "no": ("Open question. Do not cite externally.", "Открытый вопрос. Нельзя цитировать вовне."),
+        "caveat": ("Open question. Cite only with the caveat in the fact card.",
+                   "Открытый вопрос. Цитировать только с оговоркой из карточки."),
+        "ok": ("Open question. External citation allowed.", "Открытый вопрос. Внешнее цитирование разрешено."),
+    }
+    return f"- **{labels[external][int(ru)]}** {body}"
+
+
 def claim_row(x, entity, ru=False):
     say = quotations.say_text(x, ru=ru)
     prefix = quotations.verdict(x, ru=ru)
@@ -289,7 +300,8 @@ def render(*, check_export=False):
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-                lines.append(f"- {link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}")
+                body = f"{link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}"
+                lines.append(open_item(body, x["external"], ru))
         write(out / "open-questions.md", "\n".join(lines) + "\n")
         conflicts_view(ru, out, T, facts)
         # briefs
