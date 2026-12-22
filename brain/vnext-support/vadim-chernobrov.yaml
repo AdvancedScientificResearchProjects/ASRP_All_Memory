@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: vadim-chernobrov
+rows:
+- statement: vadim-chernobrov.ru-patent-2003110067
+  slot: source
+  position: 0
+  revision: 3b0e827a5865fd4fc79495508e80280b1681181cccfac268becf5b329c9d4075
+  source_id: s-b581c1236063ed77288f7d724fb36cc1555e491a6516c93ac6008818d2c7dd67
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Line 224: заявка 2003, делопроизводство прекращено в 2005, патент не выдан; line 209 same.'

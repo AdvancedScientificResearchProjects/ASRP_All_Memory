@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: ecp-2026-04-04-session
+rows:
+- statement: ecp-2026-04-04-session.session-2026-04-04
+  slot: source
+  position: 0
+  revision: d7af47dd81a499995d7c290fd67a8751737993f5b37f6c9c18916d1dbd31dbea
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: ecp-2026-04-04-session.definition
+  slot: source
+  position: 0
+  revision: 9e8456c2b8e795d1a07f45edd6877e1f429abf1415dec0f50f9f7b83e9b6f683
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned JS shell with no article text

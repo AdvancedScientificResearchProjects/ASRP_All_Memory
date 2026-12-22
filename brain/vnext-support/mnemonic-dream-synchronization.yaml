@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: mnemonic-dream-synchronization
+rows:
+- statement: mnemonic-dream-synchronization.definition
+  slot: source
+  position: 0
+  revision: 098ee810980cbc0b6ab5f363572f9b40358fe1070ab61eb65fb0483bf77c14d4
+  source_id: s-b6f175e46e435374b60a0e0ccbf2df69ee36ea9522c5983c56ca3cef355dc19c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: osf.io page is JS shell, no readable text

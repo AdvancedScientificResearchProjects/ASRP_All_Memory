@@ -1,0 +1,100 @@
+format: asrp.memory/vnext-support-1
+entity: robotics
+rows:
+- statement: robotics.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: be48eb654853d20f979a38b8d07d1226a841a304fe469bda3b68ec1b0d61be52
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: robotics.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: be48eb654853d20f979a38b8d07d1226a841a304fe469bda3b68ec1b0d61be52
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-ef0d81784d9558515454c6dcf2de7b100163fe2dd8d6f41f6e292d6ae8826e72
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 6 status: on-sale; group, frame, re-check date in header lines 3-8'
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-515bf1bf89f2422997a9aa8bfa7dea56ddeceec3192757e2748b87e378da6697
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 10 site url; status on-sale line 6, group, frame lines 7-8'
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-2b55682cef0a704e282675b5f8c9083896d5b1d20ba4c7c895bbe873f8465651
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 45 value: 0 (source: site)'
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-9ce151a1f3d64b0a3be322700fd15091df3617c8435a6dbde9ff194952deb060
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 48 value: 4 (source: site)'
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-48207566258b70712e89d87922a1e833f3f3a3ed920915f36ca442b39bcc2292
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; modules/lessons counts; group; line 29 program source: site; no counts here'
+- statement: robotics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; modules/lessons; line 31: re-checked on school website on 2026-12-21; no per-course
+    data'

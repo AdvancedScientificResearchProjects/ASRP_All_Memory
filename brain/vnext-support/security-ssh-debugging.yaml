@@ -1,0 +1,99 @@
+format: asrp.memory/vnext-support-1
+entity: security-ssh-debugging
+rows:
+- statement: security-ssh-debugging.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: 6769c9b76be7e9d61f30c2495d4526dac8b067b7a33df33445fdfe5829ce978a
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: security-ssh-debugging.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: 6769c9b76be7e9d61f30c2495d4526dac8b067b7a33df33445fdfe5829ce978a
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-c55a87cf592dcff74296c3d1f8c9b2d21da4e573cf6cf6de5eccb745b5131de8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 4 modules; 0 lessons; line 6 on-sale; lines 7-8 group, frame; line 3 re-checked 2026-12-21'
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-4297740451123117eb1308d1c01408881542e5889fef715901304378afaa9d6c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status; modules; lessons; line 10 site url only'
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-57c9521d982e1e13505f635cc3e350a99f6cc5e2d52caea8ee9375249ae626ae
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status; 4 modules; line 50 lessons value 0 source site'
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-eba347a6a28b20ccde609cecbf2447161ad07d24832cd6f50347ef4f7132628f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status; 0 lessons; line 53 modules value 4 source site'
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-23aa869717f07a8ffee2ebd6c9133f0f4781631bef7898cf35b9b7f8db16965e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status; counts; line 34 program source: site'
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status; group; modules/lessons; line 31 counts re-checked on school website 2026-12-21'

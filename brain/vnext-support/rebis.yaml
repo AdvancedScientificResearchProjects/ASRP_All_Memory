@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: rebis
+rows:
+- statement: rebis.partner-collaborations-page
+  slot: source
+  position: 0
+  revision: 4870f3e79fbc15c6258368b55d35a65902213001f8bec434a5e78a74b4e08bef
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: rebis.partner-collaborations-page
+  slot: also
+  position: 0
+  revision: 4870f3e79fbc15c6258368b55d35a65902213001f8bec434a5e78a74b4e08bef
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials

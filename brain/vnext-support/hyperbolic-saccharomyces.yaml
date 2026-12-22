@@ -1,0 +1,788 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-saccharomyces
+rows:
+- statement: hyperbolic-saccharomyces.osf-vxkum
+  slot: source
+  position: 0
+  revision: 3cc092b8566e287c0c078e68358b4c86044a6faecaa5acad4cdb4b776207ff1b
+  source_id: s-644303d09762dc66aa60d36c45a42ee1e8b50a4fecbe935664d2c939d82e5b94
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: registered 04-07; HTTP 401 non-public; line 12: osf.io/vxkum; line 13 DOI TBD; line 14 registered 2026-04-04'
+- statement: hyperbolic-saccharomyces.group2-correction
+  slot: source
+  position: 0
+  revision: bd0f83d7f6647dabc5a4e71fd4cd9f1a1024a9604c86c14d6ad4d2aa6dcfd4d7
+  source_id: s-3779b2363a5db8555694aa9887ec0b5fc548ef50e7483ad424f79419067723d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: CH17 +83% replacement; bilateral-verify dates; build_blueprint.py; line 106: sample 2-0-P1 failed, spilled/absent,
+    excluded'
+- statement: hyperbolic-saccharomyces.group2-correction
+  slot: also
+  position: 0
+  revision: bd0f83d7f6647dabc5a4e71fd4cd9f1a1024a9604c86c14d6ad4d2aa6dcfd4d7
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-saccharomyces.c20-claim
+  slot: source
+  position: 0
+  revision: 4f13dae2e17ad8d040b9ae0b899fe49f7fc3c8b9579dc4eaa079b2c0654ae4ad
+  source_id: s-4a07dead94376a6ea9c386719482b841c7ee07c0b82a1af2dbc793f8a3dda849
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fermentation kinetics; line 378,388: +83% is cell count, not kinetics'
+- statement: hyperbolic-saccharomyces.c20-claim
+  slot: also
+  position: 0
+  revision: 4f13dae2e17ad8d040b9ae0b899fe49f7fc3c8b9579dc4eaa079b2c0654ae4ad
+  source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: fermentation kinetics effect; line 23: no fermentation/kinetic data; line 25 gives density only'
+- statement: hyperbolic-saccharomyces.c20-n2
+  slot: source
+  position: 0
+  revision: 00e97c5e70eb2244b8d581b2ba705d392d049a7ea0a4ee70f378f2df3cd5c194
+  source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: +83%/-21% values; Cellpose; CH19 not confirmed; line 111 N=2 cycles quote present; CH17 rank 1, CH21 rank
+    4'
+- statement: hyperbolic-saccharomyces.c20-flip
+  slot: source
+  position: 0
+  revision: 5083a7c1a04eec2baa50dec42cf6fc88d0071856c8075a5ea47565992e696983
+  source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 113: CH21 densest 0.246, +74 %; 2 of 3 cycles support, 1 of 3 contradicts, sign-flipped'
+- statement: hyperbolic-saccharomyces.c20-prereg
+  slot: source
+  position: 0
+  revision: 0049f3c3933c820939d894a6391f1cdb7016a6a15103d9917ae9516c96b054cc
+  source_id: s-d3983cc05392bac596d56b4b58116a8eb31d504216ba1f605880eadf214a5450
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: EVIDENCE.md rows 28,31,32,38 cover all atoms; DOI pending line 38
+- statement: hyperbolic-saccharomyces.s-sac-1
+  slot: source
+  position: 0
+  revision: c54f5ad1b171449b3100579266ebdede80a710213f8da6904ef6444f207aabb2
+  source_id: s-cf960cf90a71e289728a309e19c0dbbf60d6c9db75450656967482caf0a75a9b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed from CSV equal to report; lines 78-81 counts 112/205 +83/118/88 -21; line 111 ranks CH17=1, CH21=4
+    in cycles 2-3; line 8 preliminary'
+- statement: hyperbolic-saccharomyces.s-sac-2
+  slot: source
+  position: 0
+  revision: 93c36b33873549c8addf24bf46a288faafb470832211b46cd11ef6463bfb2a95
+  source_id: s-cf960cf90a71e289728a309e19c0dbbf60d6c9db75450656967482caf0a75a9b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: at least 5 cycles in one imaging protocol; line 113: cycle 1 CH21 0.246 vs control 0.141, sign-flip, different
+    imaging protocol'
+- statement: hyperbolic-saccharomyces.s-sac-3
+  slot: source
+  position: 0
+  revision: 7a4876d6d16b398dba1c370bbf05bee9ba3f0d4162362c5548b0e92ba91ea1ab
+  source_id: s-016f5d3a458ec519af8157a505dc804a290df36bbac7929ed5d3be2292c321a0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: primary outcome FAI/FDI/FPI; LME not run; line 81: staining, OD600, fermentation outcome data remain pending'
+- statement: hyperbolic-saccharomyces.s-sac-4
+  slot: source
+  position: 0
+  revision: a00a01ea6c155331703b43934b07973a70dffc7cd45827c6640e5cce4a40bbce
+  source_id: s-cf960cf90a71e289728a309e19c0dbbf60d6c9db75450656967482caf0a75a9b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not yet reproducible quote; blue whales unsourced; all fields smaller; line 13: CH19 area ~7.6 % smaller,
+    faster-division prediction not supported'
+- statement: hyperbolic-saccharomyces.s-sac-5
+  slot: source
+  position: 0
+  revision: 2c1021784fc4ee4726f65836959b574d6c3cd7f9d0dfe90a31ea888fb97caf87
+  source_id: s-a2152e60ad5f6c62e4c04a0b88acdb01721f00975f0e91e24b0c613b4dbe3614
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 11 hypotheses; first commit 2026-06-10; CH17+CH19 group absent; line 3 preregistered before data; line 13
+    DOI TBD pending; line 17 double-blind; line 119 N=25-50'
+- statement: hyperbolic-saccharomyces.s-sac-6
+  slot: source
+  position: 0
+  revision: 430714b56e32e1600130eaa90a99bdaa483f48251f3fe96a1a5dbe666724aec3
+  source_id: s-016f5d3a458ec519af8157a505dc804a290df36bbac7929ed5d3be2292c321a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 70-80 registered protocol; line 81 first batch used no viability stain
+- statement: hyperbolic-saccharomyces.s-sac-7
+  slot: source
+  position: 0
+  revision: 0360f805c15350787dccc8a79316dbad01b240c2fc2b1518e474cdf52477b5c2
+  source_id: s-cf960cf90a71e289728a309e19c0dbbf60d6c9db75450656967482caf0a75a9b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 198 dated/792 undated; recomputed by facts.py; line 6: 990 fields, 972 HEIC + 18 PNG; line 36 group 2-0-P1
+    excluded'
+- statement: hyperbolic-saccharomyces.oq-sac-1
+  slot: source
+  position: 0
+  revision: ddf1217cca61e728e16308203f11efa673c68309808b71687feb6492ca9b2272
+  source_id: s-a2152e60ad5f6c62e4c04a0b88acdb01721f00975f0e91e24b0c613b4dbe3614
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: first commit 2026-06-10; early README fermentation primary; frozen April text; line 33: result marker in
+    preregistration diagram; lines 63,87-89 primary outcomes count, occupancy, LLM score'
+- statement: hyperbolic-saccharomyces.oq-sac-2
+  slot: source
+  position: 0
+  revision: da11188a647232da52b8bc456b6914081a82dbdcbb67fba1924a8b5dcbf473bd
+  source_id: s-cf960cf90a71e289728a309e19c0dbbf60d6c9db75450656967482caf0a75a9b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not yet a reproducible effect; staining strengths; software IDs; lines 19,33: CH19 protocol acceleration
+    visible; line 21 says no viability stain; reproducible/citrate/software-ID wording absent'
+- statement: hyperbolic-saccharomyces.oq-sac-3
+  slot: source
+  position: 0
+  revision: 00dfb557234b324392c64ecbf22fee5ddf76bf582d2f18673ebe393304bba501
+  source_id: s-80f4db65cb55631c9cc913da9ed826b72527c510aa0c9b6d209ac12063ffb92b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: H9-H11; 198 photos/180 HEIC vs 990; randomization record; Lines 43-46, 95: 11 hypotheses, five groups, data
+    holds four; not-reproducible wording at 45.'
+- statement: hyperbolic-saccharomyces.oq-sac-5
+  slot: source
+  position: 0
+  revision: 481b1f57f7c36422c358d65fa259ba8b6cace07fb97a25ed7c8a546a496f4b07
+  source_id: s-a2152e60ad5f6c62e4c04a0b88acdb01721f00975f0e91e24b0c613b4dbe3614
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hardware lead statement; blue whales citation; journal/HEIC need; Lines 13-14: DOI pending, registered 2026-04-04;
+    line 117 staining recipe, 118 RNG randomization; rest absent.'
+- statement: hyperbolic-saccharomyces.osf-registration-2026-04-04
+  slot: source
+  position: 0
+  revision: 59e293a45f6be14a8996192bb783cb997e0b092c14787c8d6c7ec2a090f0e3f8
+  source_id: s-86c93f014fabe2b7a777311980e42dfe4a5d510227848fdc97bff29220a9a955
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell only, no registration text
+- statement: hyperbolic-saccharomyces.imaging-2026-04-19
+  slot: source
+  position: 0
+  revision: e127d7d3854e34f6cfc2384e809660febffb2bf1cf7db51514fb18051336949c
+  source_id: s-d600a13a309fe4c41b3e07f49fde7da62b8f49efc9b647330607fab4b84f6b07
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 159: 198 dated 2026-04-19 to 04-22, 792 undated; line 157 990 images'
+- statement: hyperbolic-saccharomyces.density-analysis-2026-06-09
+  slot: source
+  position: 0
+  revision: e2fc77be788aeb8fcf6380a11447320ab05fe1c56311f2a44751813ac9a21d47
+  source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: +83%/-21% values; recalculation; line 111 N=2 cycles, CH17 rank 1, CH21 rank 4; values at lines 79-81 outside'
+- statement: hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10
+  slot: source
+  position: 0
+  revision: ad2e58b2f6f0064239c9c05756fa906e1a1c4ef1e374b3b1e8d4dbc783fb0a69
+  source_id: s-e0ce81bacd6be813ed0a549bad7b506e5fa54f5436f0ecbcdda01d5c94663fb6
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 365: first committed 2026-06-10 after data and density report'
+- statement: hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10
+  slot: also
+  position: 0
+  revision: ad2e58b2f6f0064239c9c05756fa906e1a1c4ef1e374b3b1e8d4dbc783fb0a69
+  source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: first commit 2026-06-10; data dates; post-hoc mirror; line 33: result already in prereg file (found: raises
+    cell count)'
+- statement: hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study
+  slot: source
+  position: 0
+  revision: f82d1bd0e4ec79cb29e1e2b28555087dcb15352a65c56ac8f45097d074ecef39
+  source_id: s-fb20d7b36406df103274de1dfb096443737544c18a08f825d5c58dc2a3e91e0c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: language Python; last push 2026-07-18; role; repo page opens (title shows repo name and study description)'
+- statement: hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study
+  slot: also
+  position: 0
+  revision: f82d1bd0e4ec79cb29e1e2b28555087dcb15352a65c56ac8f45097d074ecef39
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-saccharomyces.protocol-organism-batch
+  slot: source
+  position: 0
+  revision: 2ada6553a29757bcba9593b2f324594bf551b17eddf2013b2ea0e76cdf23c211
+  source_id: s-275e061c28088966555ce1b32a9b69bfbea315ff205ad103e6263021fc334000
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: composition not given: absence not checkable in excerpt; line 7 organism, 7g, batch L329 M68; lines 9-10
+    N/P media'
+- statement: hyperbolic-saccharomyces.protocol-exposure-conditions
+  slot: source
+  position: 0
+  revision: e3e6d194549f9449584634bbc9ab7a4008ad0736ed3d1ad29547dd07d9417a7d
+  source_id: s-dee00e12707cd421902f50f8d0ba409008173d598e8da4dfe7ab4bf0db6fe462
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: control conditions not stated: absence not checkable in excerpt; lines 16-20 cover 80 min, Petri, basement
+    10C, 18C, DHT11, photoresistors'
+- statement: hyperbolic-saccharomyces.protocol-emitter-observable
+  slot: source
+  position: 0
+  revision: a66eee47f806f29a891289c8719bcee89655ceab9454849ddc804f0631cfd52c
+  source_id: s-79c1e9dc3adfd47917de1407e3af04538167ff4e373312230d307331ed16611c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no sensor log file in repository: absence not checkable in excerpt; lines 87,91 emitter and logging values
+    match'
+- statement: hyperbolic-saccharomyces.protocol-schedule-vs-data
+  slot: source
+  position: 0
+  revision: 25ce1ef17d41dc262e10caa217f4f1c43857c40180a1f674e577119246aa30d3
+  source_id: s-3e07c83e40cdb82184d2550afddcadc9dc5ad29d5240b966f2e99576046390c4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no time point recorded per photo; lines 47-53 seven time points, staining 24/48 h; line 59 endpoint; line
+    81 no stain'
+- statement: hyperbolic-saccharomyces.counts-per-cycle
+  slot: source
+  position: 0
+  revision: a9df3a4ccc6cebdd88946b557d60456acbf3e42305f6c039fe1bc168e941801b
+  source_id: s-70f1cfe52f005c5bac4aae7cd0df65ba1834ccde3f4ec4e72edfc83de47b4aa0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed decimals; join sources; cycle-1 note; line 106 table gives rounded 95/226/94/64 and 128/191/137/109;
+    line 111 says cycle 1 has no 100x counts'
+- statement: hyperbolic-saccharomyces.field-counts-by-measure
+  slot: source
+  position: 0
+  revision: 2bf6018fe2949fd19609c907e490cd80f8638bacd0227651bcfda2d749dbdbfe
+  source_id: s-4210f33ff035be8e5f41362743eb022c588a073f20fc96d3ed000d6fcd8f6ece
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: per-channel counts 82/112/110/94; 972 total; cycles 2-3; Line 36: 398 at 100x, 389 at 10x, 186/182 cycle
+    1, 18 PNG; line 46: 920 scored.'
+- statement: hyperbolic-saccharomyces.llm-median-crosscheck
+  slot: source
+  position: 0
+  revision: 19acd993c974216a33987cfb936646e1cb69b469b6308cccca08f32f5c9c3604
+  source_id: s-341e439b095c45eb4613dd2f0f99c7aa0595195433f2b94ab928de9b2b38ff9f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: occupancy vs LLM 0.89; count vs LLM 0.81; 10x 0.62; lines 123-126 give medians and n; line 138 count vs
+    occupancy 0.88; line 48 shared pixels'
+- statement: hyperbolic-saccharomyces.morphometry-area
+  slot: source
+  position: 0
+  revision: 77933acbbdfbebd45a5e7fec9f4cbe7970b476c4040c13603c0f81c5819561d6
+  source_id: s-fb9d2b81e94d68d1fc967c70c140a351277dc97ec6418935c1d42ee7da909e1a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Line 201: area -12.7/-7.6/-6.1, not CH19-specific, prediction unsupported; OD600 minimum test at line 203 (pointer
+    slightly off).'
+- statement: hyperbolic-saccharomyces.dishes-48
+  slot: source
+  position: 0
+  revision: a526acec7e5cfdfd82f4e19237e79f0bb2b579556c856bff98319ec52bdc5c07
+  source_id: s-36fe966a8f9a421128bed1eea8bffb6998e1f074944677b99a8c6cea3210db9e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 81 data rows; 48 dishes; spilled sample; only header and rows 2-16 visible; columns set/channel/exposure/replicate
+    present; dish count not derivable'
+- statement: hyperbolic-saccharomyces.medium-split-recomputed
+  slot: source
+  position: 0
+  revision: 38b2c554b73cc1ab90cf7d57c957c78bd8036eef6cbe9ecec2a8cae6ac0003d0
+  source_id: s-739fbc4f115be7b75c0e26bd88d9481940c85e5833656a551775cae1e7a98189
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: medium split; cycle assignment; group means; dish means; excerpt lists per-field cell_count by file name
+    only; no medium or cycle column; line numbers 2-28 checked'
+- statement: hyperbolic-saccharomyces.medium-split-recomputed
+  slot: also
+  position: 0
+  revision: 38b2c554b73cc1ab90cf7d57c957c78bd8036eef6cbe9ecec2a8cae6ac0003d0
+  source_id: s-4dc23187f871793b81cc79448ad2dfa612c0f8be506d84351eb499ff03ba5cdd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed split-by-medium counts; dish means; CSV lines 19-82 map medium/cycle/zone to image ranges only;
+    no count values present.'
+- statement: hyperbolic-saccharomyces.medium-split-recomputed
+  slot: also
+  position: 1
+  revision: 38b2c554b73cc1ab90cf7d57c957c78bd8036eef6cbe9ecec2a8cae6ac0003d0
+  source_id: s-20141db848db057f6d5a4277930f6e70aa5ed84f8d73893c627fb9e8e233ac87
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed split-by-medium values; absence not checkable in excerpt; Lines 36-44 give cycles 2-3 100x scope
+    only; no medium split visible; computed figures absent.'
+- statement: hyperbolic-saccharomyces.focus-covaries-recomputed
+  slot: source
+  position: 0
+  revision: 920c8af329c2b8add68d27a4145e66f4116b2370a53be6b3287a2370180cbb9b
+  source_id: s-dfae8426df3281ea1eb4def595e386a46f6214505d5333f5d8138e07e82c20d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: channel means; Spearman values; KEY.json focus values; line 1 header has focus_var and cell_count columns;
+    no channel column; aggregates not in excerpt'
+- statement: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
+  slot: source
+  position: 0
+  revision: aa5a6c31bcf518dbc61a61bc290330dd008af74f66669469a0032aff9e00b3f1
+  source_id: s-ae76f95639643c507998e391c07131ccca52667a02fa93282e7a5e96fbc151ae
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: group means; field counts; medium split; occupancy_full header has texture_occupancy per file; no channel
+    or medium column; means not in excerpt'
+- statement: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
+  slot: also
+  position: 0
+  revision: aa5a6c31bcf518dbc61a61bc290330dd008af74f66669469a0032aff9e00b3f1
+  source_id: s-d5a60d598e41b0216ee3e62456902d0d07b6e6ae937a4d8d8d82bf6a981cd726
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: occupancy values per channel and medium; CSV lines 2-18 give cycle 1 mapping; CH0 24 images consistent (6+6+6+6);
+    no occupancy values.'
+- statement: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
+  slot: also
+  position: 1
+  revision: aa5a6c31bcf518dbc61a61bc290330dd008af74f66669469a0032aff9e00b3f1
+  source_id: s-b497ac91a731cd1513dcf06b4b21d1b11422512788e60fd54fde41615ad58e35
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: CH17 0.189, CH19 0.134, by-medium values; Line 113: CH0 0.141 (24 fields), CH21 0.246 only; matches ''report
+    gives only CH0 and CH21''.'
+- statement: hyperbolic-saccharomyces.asset-inventory-2026-11-20
+  slot: source
+  position: 0
+  revision: bd8cb4cddcd54308724dea7c76d5988eca95f4e81ea2ca349cc40c83e2816dd9
+  source_id: s-22026a64d29f0cc1f1c35f8249342004fcb6767ca9ec8df121d2c18262d483ef
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 990 originals; equipment photos; staining photos; line 89: 972 total; lines 83-85 charts counts_100x, relative_effect;
+    no cycle-1 chart visible'
+- statement: hyperbolic-saccharomyces.live-repo-2026-11-20
+  slot: source
+  position: 0
+  revision: 51ca5560b6ad8c97c26c66e1fde62f701c8b88529de9da6d9430b5f2253bf600
+  source_id: s-b56f25b6994a13d004bc6cfbca93b2d9cba9100a6ce5a88d5215d563f69748bd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'compare page: 2 commits, 2 files (tools/verify_no_loss.py, tools/waivers.json), merge of PR #3, Nov 20 2026; page
+    opened without sign-in'
+- statement: hyperbolic-saccharomyces.live-repo-2026-11-20
+  slot: also
+  position: 0
+  revision: 51ca5560b6ad8c97c26c66e1fde62f701c8b88529de9da6d9430b5f2253bf600
+  source_id: s-ecb3644415e7c64f1161f56b36912ef6c6345a2cc771a51baf8e1dc1cf19ef8c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2 commits ahead of snapshot; only two files changed; PR #3 page: merged 1 commit Nov 20 2026 into main;
+    changed-files list not on this page'
+- statement: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
+  slot: source
+  position: 0
+  revision: c3031831551c53228017d6e8be81efc246759750414b4cbe3ff8a96eb1ebf7dd
+  source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: doi.org resolves to JS shell OSF page with no readable text
+- statement: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
+  slot: also
+  position: 0
+  revision: c3031831551c53228017d6e8be81efc246759750414b4cbe3ff8a96eb1ebf7dd
+  source_id: s-e0a27d21c1d72c081db5612618be8579c55795dd1636c77dbcf7014b02e9346e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: yeast texts attribution; API JSON: no channel, CH19/CH21, acceleration or deceleration terms; system A and
+    system B present; clot only in method text'
+- statement: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
+  slot: also
+  position: 1
+  revision: c3031831551c53228017d6e8be81efc246759750414b4cbe3ff8a96eb1ebf7dd
+  source_id: s-7293d0953bf4e478c19c3009ce8fa65dcc6d8f2b9c6090ffa80dcc4b1a9d17a5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: system A/B; yeast texts attribution; DataCite record has title and description only; no channel, acceleration,
+    deceleration or clot terms'
+- statement: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
+  slot: also
+  position: 2
+  revision: c3031831551c53228017d6e8be81efc246759750414b4cbe3ff8a96eb1ebf7dd
+  source_id: s-1b9858a7df54aedb320aaa6f27b4c94f9cd56d8063f3786d98a736dabaa3a5f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: OSF API reading result; ''fast clot and lysis'' wording; Line 46 attributes CH19/CH21 directional hypothesis
+    to plasma study DOI GWA9E; OSF content not shown.'
+- statement: hyperbolic-saccharomyces.literature-base-40
+  slot: source
+  position: 0
+  revision: be66a83a4087d792d3538d3a32424ba9d9fa51ef2612b9fe9f5c58810129de13
+  source_id: s-25cf45d7aea584f5feab449984ed232d52f86ed674c04ca9145f280772ab9290
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 7 named; four outside papers; reading-note verdicts; lines 17-18: count 40, verified 38'
+- statement: hyperbolic-saccharomyces.literature-base-40
+  slot: also
+  position: 0
+  revision: be66a83a4087d792d3538d3a32424ba9d9fa51ef2612b9fe9f5c58810129de13
+  source_id: s-59f02c62ae6891d37ddf904e90c3a2398849e91f7ae26ff3ee2a648284630a90
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 40 sources; 38 verified; 7 named; reading-note verdicts; Line 203: four outside papers cited in one paragraph;
+    Cellpose3 not shown; rest absent.'
+- statement: hyperbolic-saccharomyces.k-thesis
+  slot: source
+  position: 0
+  revision: 119996d485506c1023674dd85051c4bee3c4ceae558252b47cadfd34097504d1
+  source_id: s-1f00998168188fb82f338e64d8432d8e0cac0bee308dda339bdbe8781e413e17
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 5-9 match thesis text word for word
+- statement: hyperbolic-saccharomyces.k-evidence
+  slot: source
+  position: 0
+  revision: e5b1d89bdd742501b86744dbb38edf7a44e9221da720653eab99f989988fa925
+  source_id: s-9cc894735daf7fecb1b59050d86df69ce3a9b197ac696a2c6acd4f24732df01e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: counts 232; E0 61 E1 167 E2 4; 4 premises; core 44; 6 failed; line 1 is header; only first finding (E1,
+    stated) visible; totals not in excerpt'
+- statement: hyperbolic-saccharomyces.k-density-order
+  slot: source
+  position: 0
+  revision: c21ca8bc550c54722c521fd0009a8cb5acb393709e03cfc8246d70bf7dbc7a97
+  source_id: s-0409f839508dc36e3b1ad851a39cd0f8ec85b1289d8f1b91cf6ef388d2eea35a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 92-95 match p-density-order text word for word
+- statement: hyperbolic-saccharomyces.k-order-reflects-channel
+  slot: source
+  position: 0
+  revision: 4a9bb1d768a3b0ae965660baedc6cf39067f2278a103a127040e940bb7b6d2b2
+  source_id: s-0f780d09973d4c515f92dc2f2c3a8f353c6625aec5e3e215cc142b0d5595344f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 145-148 match p-order-reflects-channel text word for word
+- statement: hyperbolic-saccharomyces.k-ch19-division-not-supported
+  slot: source
+  position: 0
+  revision: 931f9a9496ed5c91d48401b7379d1233083f7d5e29cc1c8ea543134c44c98ebb
+  source_id: s-16ac1c244847c3a53ed68825a4806ffff7358f1bdee256d18436fcb6843b9f35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 193-195 match p-ch19-division-not-supported text word for word
+- statement: hyperbolic-saccharomyces.k-status-preliminary
+  slot: source
+  position: 0
+  revision: cbba2ee35fb1954a3015c1e90787ee2ed9dd2c0b18c64b7af01b5bc217cb3f01
+  source_id: s-62dcf606c88b3469ddd47331e18a741fd5137abdc66ea74ea6c1d48d4e6601b4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 233-235 match p-status-preliminary text word for word
+- statement: hyperbolic-saccharomyces.k-sources
+  slot: source
+  position: 0
+  revision: 3974a391df80b270697ff8e12d6e795501a110a8d41d3ca6317d73e860435166
+  source_id: s-f12b3ee96cba71c18185747dd7038976ccce4930170542faf4c6798cba52be43
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 9 sources; 5 ASRP own; appraisal counts; follow-up counts; line 1 header; only first source (ditalia2007)
+    visible; totals not in excerpt'
+- statement: hyperbolic-saccharomyces.k-context
+  slot: source
+  position: 0
+  revision: d9799bc8970461a95dcfe1755638254ff6de52da44be28ce4cc63295e80ea4be
+  source_id: s-0973ff6379eab4dcc5e1113e066ed36503fffbcd562942966141968b66658393
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no independent work; null exposures; mixed-literature summary; line 4 starts thesis t-main; context.for
+    begins at line 16 with 9-14 T static field item; summary not in excerpt'
+- statement: hyperbolic-saccharomyces.reanalysis-mix
+  slot: source
+  position: 0
+  revision: fdf8535a9bf4d6989e490f842dc2c2e8c8f8753e756f2bf516c10efbc961872d
+  source_id: s-d8d478582ba50c11d8893ba8f1f43f49c41d9237428066eacfdae89ab03455f0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: +20% (300 vs 250) common class weights; line 125: CH19 290, -6%; line 123: CH0 310; reweighted values not
+    in excerpt'
+- statement: hyperbolic-saccharomyces.reanalysis-count
+  slot: source
+  position: 0
+  revision: 69da7094e21468ca85b289ee65482e417c925166b15e1ae5e92202bd21455208
+  source_id: s-7dcc869285b702f03f764ef6c7b50539ffe470a7ad1e5d67545e4bed513865a6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: +84.04% exact keys; +82.81% alternative; rate caveat; line 79: CH17 +83% (112 fields, mean 205); alternative
+    matchings not in excerpt'
+- statement: hyperbolic-saccharomyces.reanalysis-correlation
+  slot: source
+  position: 0
+  revision: bbc207f9d590c440ba4b27136d77fa11b7b28c3773a1ac13c7b51ef7f75a2985
+  source_id: s-7c221e86d82f2d4dd6a203dc72acb5b52ae9d76cba0eb342ec5ab058a083a30a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 0.883345 reproduction; count columns agree in 398 rows; L138: 0.88, n=398; no reproduction or column-agreement
+    text'

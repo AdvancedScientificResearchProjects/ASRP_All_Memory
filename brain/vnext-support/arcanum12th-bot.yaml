@@ -1,0 +1,40 @@
+format: asrp.memory/vnext-support-1
+entity: arcanum12th-bot
+rows:
+- statement: arcanum12th-bot.origin-2023-media
+  slot: source
+  position: 0
+  revision: f9029639ba7284f137189adb744ec1b85727826a32a24b9756438955f9430e44
+  source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L69 Arcanum12thBot 2023, Kapustin, Banchenko research, dream journal, similarities and statistics
+- statement: arcanum12th-bot.media-chain
+  slot: source
+  position: 0
+  revision: 26ff1ab5c869cfcfc79d541c13d813f860018fa56166fc019b03180ceaa626c4
+  source_id: s-186192a402d5b4baa7fea71d753173daedad298e5bef0cd1d5b055ecf24cbe91
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Banchenko article links to this article; L27 heading "Go to the Arcanum12th bot" at end of article'
+- statement: arcanum12th-bot.media-chain
+  slot: also
+  position: 0
+  revision: 26ff1ab5c869cfcfc79d541c13d813f860018fa56166fc019b03180ceaa626c4
+  source_id: s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: dream-dictionary ends with bot step; L8 Banchenko article links to Dream Dictionary of the 21st Century
+    article'

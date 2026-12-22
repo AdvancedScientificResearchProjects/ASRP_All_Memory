@@ -1,0 +1,376 @@
+format: asrp.memory/vnext-support-1
+entity: school-hub-tech-and-research-articles-2025-2026
+rows:
+- statement: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  slot: source
+  position: 0
+  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  source_id: s-75b14415ce90c683e84339daf4f3b0e3cba368fc99001d9215c2fe5c5c53be88
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: count 21, most items, collection description; line 8 bits and bytes lesson published 2025-08-10; one item
+    only'
+- statement: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  slot: also
+  position: 0
+  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  source_id: s-fa92c660ea9ec91a53ef9d559e19adf43b22a3b85162f07bef0dc8156b2a17b3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: count 21, most items; line 8 TRON article published 2025-12-15; one item only'
+- statement: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  slot: also
+  position: 1
+  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  source_id: s-055023687eb12614ccba1064283be34afab8ffcb7bc9aa39aee83b31213d903b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: count 21, most items; line 8 Jambonz voice AI article published 2025-10-21; one item only'
+- statement: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  slot: also
+  position: 2
+  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  source_id: s-aaa5dc3d922fe66ae302230d6a72ef7e155178673bec6a83fa31e7e0a38573fe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: count 21, most items; line 8 QNX Intel SEAPI item published 2025-09-24; one item only'
+- statement: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  slot: source
+  position: 0
+  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  source_id: s-230cc1ed69d48f0a4ee2c0521cea7d19d1a6a4a69b03e40b0c3893298af45e84
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: LM Studio, agent infrastructure, Jambonz, telephony series, three added directly; line 2 first person Kapustin
+    co-founder CTO, Google ADK article'
+- statement: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  slot: also
+  position: 0
+  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  source_id: s-bfd36a63878f409b6f9277dd81e5e903a182a361730c6b5c0324b579e367a80d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Google ADK, infrastructure, Jambonz, telephony, three added directly; line 14 first person Kapustin Co-Founder
+    and CTO ASRP, LM Studio article'
+- statement: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  slot: also
+  position: 1
+  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  source_id: s-e123c7eac7713bcad2a2c6d2d568e5e57101925af6649c9f65c6543e5f7d82bc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: ADK, LM Studio, Jambonz, telephony, three added directly; line 1 first person Kapustin Co-Founder CTO ASRP,
+    agent infrastructure article'
+- statement: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  slot: also
+  position: 2
+  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  source_id: s-34eda63b16c24066cfb35c5a53536b0d6bb9490b1f0a8ab4156971237b783637
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: first person authorship, other two direct-added articles; line 5 and 7-9 added directly, not migrated; one
+    telephony article'
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+  slot: source
+  position: 0
+  revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
+  source_id: s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 1 automating academic submission workflows; line 5 new-generation academic journal ASRP.science
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+  slot: also
+  position: 0
+  revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
+  source_id: s-bde4f0666abfad5028ed15d717746abc741e79f3a1fab17d004e2e8aa14fc3a9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 1 submission workflows; line 5 same in excerpt
+- statement: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+  slot: source
+  position: 0
+  revision: a60b37a8e5872ae24b7c140370c746e16c818280e36ae7c71a7421c134ebe2a9
+  source_id: s-5e972b8796dd5ea58b2c0def9c27ebbdce7ea61d7ede567293a428b95a608ca1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: course invitation; line 1 CTO of ASRP educational projects, EdTech, testing Google ADK; invitation not in
+    excerpt'
+- statement: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+  slot: also
+  position: 0
+  revision: a60b37a8e5872ae24b7c140370c746e16c818280e36ae7c71a7421c134ebe2a9
+  source_id: s-a03e528ab31fe8c363860449ff2ff6f2c06ae41481ba26b92da697a1d572f16d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: ASRP educational projects, EdTech description; line 83 invitation to author course on LLM agents'
+- statement: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
+  slot: source
+  position: 0
+  revision: 0075efdfe3f6353f9c5f7c0dfca7c16655667abd20f3d04c41f3bcca0cb28d6f
+  source_id: s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 9 AI, neurointerfaces (BCI), cognitive technologies including dream analysis, modeling human perception
+- statement: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  slot: source
+  position: 0
+  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  source_id: s-fd380c8f05684107303fab2fcea591af1f682521bc6d3b6eb8b31c52b10b9edf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: glial scarring, Utah array 1-2 years, no ASRP experiment, no date or author; line 35 proposes autologous
+    organoid interfaces; absence not checkable in excerpt'
+- statement: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  slot: also
+  position: 0
+  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  source_id: s-9d5635febd8c6b31ed8181f93347100cc0037bae3c89187768b248e87c8815bc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no date or author, no ASRP experiment; line 3 abstract: Utah Neuropixels Neuralink, glial scars; line 17
+    Utah 1-2 years, channels decrease; organoids proposed'
+- statement: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  slot: also
+  position: 1
+  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  source_id: s-8c23840db3060004e93b10cac8db868b6fb23ddc029036fa863e6c91e65749f9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: organoid proposal, glial scarring beyond line 15, no ASRP experiment; line 17 Utah array 1-2 years stable,
+    channels decrease; line 15 glial scar'
+- statement: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  slot: also
+  position: 2
+  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  source_id: s-5b156ec479e9cb3a9407dc52c4e00d0ddbd1295b953b0c13c0cfdd9a31723008
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: glial scarring, Utah array, organoid proposal detail; line 53 conclusion paradigm shift to biologically
+    harmonized interface; line 51 biohybrid interfaces'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: source
+  position: 0
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-d72503b0835ed46664834a5ad87bf6a19e2d16b3ecf669eff1c9cda94da452ae
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pilot tests, Kozyrev, Chernobrov, verification, no data; line 12 hyperbolically modulated fields; line 10
+    cells, blood plasma carriers'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: also
+  position: 0
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-131804254b2a974248a1b1c984c7c0c2aea45375c03f2950081f3dea605e1582
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Kozyrev, Chernobrov, verification statement, no data; line 21 regeneration oncology transplantology physiotherapy;
+    line 36 pilot tests striking'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: also
+  position: 1
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-00b47d3f0f984381ed13bd9f3e3a8550086ac3faedc7f72dd7bbfdab21218250
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: carriers, uses list, Kozyrev, Chernobrov, verification; line 36 our pilot tests are striking'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: also
+  position: 2
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-b85460d2efe90e329dde94dd09ccf10bcd6fe84ac0a3ac90e26ea56bc3bf9920
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pilot tests, uses, verification statement; line 55 Kozyrev; line 57 Chernobrov purely speculative; verification
+    quote not visible'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: also
+  position: 3
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-46b4a6703ada86a681a9c9ee6139e4c5dd6de0aa87d8eb92f2a34746118f3ab6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pilot tests; cells/plasma; no data; line 57: Chernobrov (text not quoted)'
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  slot: also
+  position: 4
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  source_id: s-0b4aab91db093af3ac5d44e4a62ace3ecc8ced3a8a8312cc796aa3f13a4bb1c6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pilot tests striking; Chernobrov; line 74: early-stage research requires verification in controlled trials'
+- statement: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  slot: source
+  position: 0
+  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  source_id: s-6218457e6e7bd94bb0fb5d59c3f3dbc672c079a9f4d74fd2c2792fddcd4ddcf5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: dates; course id; no author; line 1 only: Russian RS-latch lesson text'
+- statement: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  slot: also
+  position: 0
+  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  source_id: s-b114d2c095d59a29c48d983407b2d2465919bd14f0d4faf65d3f117d9c7bb867
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: dates; course id; no author; I2C lesson in Russian with [1] references, line 5'
+- statement: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  slot: also
+  position: 1
+  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  source_id: s-d1fd5de01088d55d362f36fb692a0241c002e25d6daafd46a93d3c109ce22131
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: dates; course id; no author; protocols lesson in Russian with [1] references, line 5'
+- statement: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  slot: also
+  position: 2
+  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  source_id: s-36b74c894253f16d4c19a8644e4aeb9cefaf0120b6a31403acd5b25349b22a70
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: dates; course id; no author; Russian breadboard text; no metadata in excerpt'
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+  slot: source
+  position: 0
+  revision: bf98f063973427f794f4f9a7f8892ef440a26d7bb4b4d4b29ac666feec188153
+  source_id: s-f713f7c52c9d52da005e6798f4a9048f0f3f0ed3e94bb74921369e57b8af7dbd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: README side; line 11: (text not quoted); README not in excerpt'
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+  slot: also
+  position: 0
+  revision: bf98f063973427f794f4f9a7f8892ef440a26d7bb4b4d4b29ac666feec188153
+  source_id: s-6b4c27038cddbd33f45718986d567943ac7056f8ee019772d269e0c9cbdc6589
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: README side; line 55: paper becomes mini knowledge graph, links any node to any other'
+- statement: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row
+  slot: source
+  position: 0
+  revision: 352d69e7d66e848b75d311d8cfd127dff7b92821d2567b954068e1f910747a64
+  source_id: s-b742abca1183e326f2b56554422f2306641be071e2d184e26ccd54040b33a343
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: NVIDIA blog values 8.2/39 tok/s; line 372 row ~8-12 Gemini 2-27B; line 381 2.1 tokens/s'
