@@ -3,7 +3,7 @@
 # Everything else is a closed ASRP repository: the public record says `source: closed ASRP materials` and the exact
 # path lives in private/brain/closed-sources.yaml (tools/check_visibility.py V7).
 # Refresh with the submodule list and `gh repo view <repo> --json visibility`.
-checked: '2026-12-21'
+checked: '2026-12-22'
 public:
 - path: sources/ecosystem-map
 - path: sources/knowledge/arcanum12th-documents
@@ -17,3 +17,4 @@ public:
 - path: sources/research-hub/studies/hyperbolic-saccharomyces
 - path: sources/research-hub/studies/qtdsa
 - path: sources/research-hub/studies/uap-reverse-engineering
+- path: sources/science-documents   # ASRP_ASRP.science_Documents, public since 2026-12-22 (the closed asrp.science-documents stays an archive)
