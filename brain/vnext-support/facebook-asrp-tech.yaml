@@ -9,7 +9,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
   judged_at: '2026-12-22'
   thesis: null
   note: L183
