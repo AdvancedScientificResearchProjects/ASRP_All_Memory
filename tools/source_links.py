@@ -150,20 +150,50 @@ class Links:
 HUB_CLAIMS = "sources/research-hub/knowledge/claims.yaml"
 
 
-def hub_claim_public(cid, line, root=ROOT, text=None):
-    """Is hub claim `cid` at `line` of the PUBLIC knowledge/claims.yaml (the pinned research-hub)? A claim that lives only
-    in the closed registry (ASRP_Research_Hub_Sensitive) must not be cited with this public path (ADR-0009 D9).
-    `text` is the public file when the caller has it; else the checked-out submodule file; else only the line cache
-    (rules/public-source-lines.yaml) is used: public iff the line is inside the file (None cache entry = unknown = public)."""
+def public_hub_claims_text(root=ROOT):
+    """Text of the PUBLIC knowledge/claims.yaml at the pinned research-hub commit: the checked-out submodule file, else
+    `gh api` at the gitlink sha (maintainer tool, network). None when neither is available (never guessed)."""
     root = Path(root)
-    if text is None:
-        f = root / HUB_CLAIMS
-        text = f.read_text(encoding="utf-8") if f.exists() else None
-    if text is not None:
-        ls = text.splitlines()
-        return 1 <= line <= len(ls) and bool(re.search(r"\bid:\s*['\"]?" + re.escape(cid) + r"['\"]?\s*$", ls[line - 1]))
-    why = Links(root).check(f"{HUB_CLAIMS}:{line}")[1]
-    return not why.startswith("line beyond EOF")
+    f = root / HUB_CLAIMS
+    if f.exists():
+        return f.read_text(encoding="utf-8")
+    L = Links(root)
+    repo, sha = L.mods.get("sources/research-hub"), L.sha.get("sources/research-hub")
+    if not (repo and sha and repo.lower() in {r.lower() for r in L.closed_repos()}):
+        return None
+    r = subprocess.run(["gh", "api", f"repos/{ORG}/{repo}/contents/knowledge/claims.yaml?ref={sha}",
+                        "-H", "Accept: application/vnd.github.raw"], capture_output=True)
+    return r.stdout.decode("utf-8") if r.returncode == 0 and r.stdout else None
+
+
+_REC = re.compile(r"^-\s+id:\s*['\"]?([^'\"\s]+)['\"]?\s*$")
+
+
+def claim_ranges(text):
+    """{claim id: (first, last line)} of each record of a claims.yaml; trailing blank lines are not part of a record."""
+    ls = text.splitlines()
+    starts = [(i + 1, m.group(1)) for i, l in enumerate(ls) for m in [_REC.match(l)] if m]
+    out = {}
+    for k, (a, cid) in enumerate(starts):
+        b = (starts[k + 1][0] - 1) if k + 1 < len(starts) else len(ls)
+        while b > a and not ls[b - 1].strip():
+            b -= 1
+        out[cid] = (a, b)
+    return out
+
+
+def link_range(text, cid, corners):
+    """(first, last) line of claim `cid` for a link between `corners`: its `- id:` line through the `relation:` line of the
+    last member that belongs to one of the corners (the rule of the hand-made links of #147)."""
+    a, b = claim_ranges(text)[cid]
+    ls, last, mine = text.splitlines(), a, False
+    for n in range(a + 1, b + 1):
+        t = ls[n - 1].strip()
+        if t.startswith("- finding:"):
+            mine = t.split(":", 1)[1].strip().strip("'\"").split(":", 1)[0] in corners
+        elif mine and t.startswith("relation:"):
+            last = n
+    return a, last
 
 
 def export_errors(root, citations):

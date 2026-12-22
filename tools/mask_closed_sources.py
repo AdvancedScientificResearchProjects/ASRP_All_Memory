@@ -107,10 +107,12 @@ def main():
         hit = False
         for l in ls:
             key = f"{name}:{l.get('from')}|{l.get('type')}|{l.get('to')}"
-            if l.get("source") == MASK and key in cmap["links"]:
-                continue   # settled: masked and mapped (e.g. a hub claim that is only in the closed registry); never unmask
-            if any(closed_refs(s) for s in _strings(l)):
-                orig = mask_record(l)
+            settled = l.get("source") == MASK and key in cmap["links"]   # mapped mask: never unmask `source`
+            rest = {k: v for k, v in l.items() if k != "source"} if settled else l
+            if any(closed_refs(s) for s in _strings(rest)):
+                orig = mask_record(rest)
+                if settled:
+                    l.update(rest)
                 cmap["links"][key] = {**cmap["links"].get(key, {}), **orig}
                 links += 1; hit = True
         if a.write and hit:

@@ -1,6 +1,5 @@
 import io
 import json
-import re
 import subprocess
 import sys
 import tempfile
@@ -18,78 +17,140 @@ import mask_closed_sources as MC  # noqa: E402
 import refresh_source_lines as RS  # noqa: E402
 import source_links as SL  # noqa: E402
 
-PUBLIC = "claims:\n- id: c-one\n  claim_en: x\n- id: c-two\n  claim_en: y\n"   # c-one at line 2, c-two at line 4
-CLOSED = PUBLIC + "- id: c-secret\n  claim_en: z\n"                           # c-secret at line 6, not in the public file
-MEMBERS = ("  members:\n  - {finding: 'a:f1', relation: same}\n  - {finding: 'b:f1', relation: same}\n")
+def rec(cid, rels):
+    return f"- id: {cid}\n  claim_en: x\n  claim_ru: x\n  members:\n" + "".join(
+        f"  - finding: {c}:f1\n    relation: {r}\n" for c, r in rels)
 
 
-def hub(tmp, ids):
-    d = Path(tmp) / "knowledge"
-    d.mkdir()
-    text = "claims:\n" + "".join(f"- id: {i}\n  claim_en: x\n  claim_ru: x\n{MEMBERS}" for i in ids)
-    (d / "claims.yaml").write_text(text)
-    return Path(tmp), d / "claims.yaml"
+MEM = [("a", "same"), ("b", "supports"), ("c", "same")]
+PUB = "claims:\n" + rec("c-one", MEM) + rec("c-two", MEM)   # c-one: lines 2-11, c-two: 12-21
+LOC = "https://github.com/o/Closed/blob/" + "0" * 40 + "/knowledge/claims.yaml#L9"
+KEY = ("ent-a", "supports", "ent-b")
+
+
+def run_import(hub_ids, public=PUB, existing=None):
+    with tempfile.TemporaryDirectory() as t:
+        d = Path(t) / "knowledge"
+        d.mkdir()
+        (d / "claims.yaml").write_text("claims:\n" + "".join(rec(i, MEM[:2]) for i in hub_ids))
+        closed = {}
+        with mock.patch.object(IC, "closed_locator", return_value=LOC):
+            _, links = IC.claims_import(Path(t), {"a": "ent-a", "b": "ent-b"}, public_text=public, closed=closed, existing=existing)
+    return links, closed
 
 
 class ImporterMask(unittest.TestCase):
-    def run_import(self, ids, public_ids):
-        with tempfile.TemporaryDirectory() as t1, tempfile.TemporaryDirectory() as t2:
-            h, _ = hub(t1, ids)
-            _, pub = hub(t2, public_ids)
-            closed = {}
-            with mock.patch.object(IC, "closed_locator", return_value="https://x/blob/" + "0" * 40 + "/knowledge/claims.yaml#L9"):
-                _, links = IC.claims_import(h, {"a": "ent-a", "b": "ent-b"}, public_text=pub.read_text(), closed=closed)
-        return links, closed
-
     def test_closed_only_claim_is_masked_and_located(self):
-        links, closed = self.run_import(["c-secret"], ["c-one"])   # c-secret is only in the closed registry
-        self.assertEqual(len(links), 1)
+        links, closed = run_import(["c-secret"])   # not in the public registry at all
         self.assertEqual(links[0]["source"], "closed ASRP materials")
-        self.assertEqual(list(closed), ["strong:ent-a|supports|ent-b"])
+        self.assertEqual(closed, {"strong:ent-a|supports|ent-b": {"source": LOC}})
 
-    def test_closed_claim_first_in_registry_is_masked(self):
-        links, closed = self.run_import(["c-secret", "c-one"], ["c-one"])   # the cited (first) claim sits on another public line
-        self.assertEqual(links[0]["source"], "closed ASRP materials")
-        links, closed = self.run_import(["c-one", "c-secret"], ["c-one"])   # the cited claim is public: unchanged
-        self.assertEqual(links[0]["source"], "sources/research-hub/knowledge/claims.yaml:2")
-
-    def test_public_claim_keeps_its_path(self):
-        links, closed = self.run_import(["c-one", "c-two"], ["c-one", "c-two"])
-        self.assertEqual(links[0]["source"], "sources/research-hub/knowledge/claims.yaml:2")
+    def test_public_claim_on_another_line_is_repointed_not_masked(self):
+        links, closed = run_import(["c-secret", "c-two"])   # hub line differs from the public line; first claim is closed
+        self.assertEqual(links[0]["source"], "sources/research-hub/knowledge/claims.yaml:12-19")   # id line .. last a/b relation
         self.assertEqual(closed, {})
 
-    def test_cache_only_mode_masks_past_eof(self):
-        with mock.patch.object(SL.Links, "check", return_value=(None, "line beyond EOF (9 > 4)")):
-            self.assertFalse(SL.hub_claim_public("c-x", 9, ROOT / "nonexistent"))
-        with mock.patch.object(SL.Links, "check", return_value=(None, "not in line cache")):
-            self.assertTrue(SL.hub_claim_public("c-x", 9, ROOT / "nonexistent"))
+    def test_public_claim_cites_its_public_range(self):
+        links, _ = run_import(["c-one"])
+        self.assertEqual(links[0]["source"], "sources/research-hub/knowledge/claims.yaml:2-9")
+
+    def test_settled_links_are_kept_on_rerun(self):
+        pub_link = {"from": "ent-a", "type": "supports", "to": "ent-b", "source": "sources/research-hub/knowledge/claims.yaml:2-11",
+                    "status": "stated", "origin": "hub-claims:x", "note": "hand-made, kept"}
+        masked = {**pub_link, "source": "closed ASRP materials", "note": "masked by hand"}
+        for old in (pub_link, masked):
+            links, closed = run_import(["c-one"], existing={KEY: old})   # c-one is public: an existing mask is still never unmasked
+            self.assertEqual(links, [old])
+            self.assertEqual(closed, {})
+
+    def test_the_147_style_links_are_unchanged(self):
+        # public claim at another hub line: an existing public range that holds a linked claim stays byte-identical
+        old = {"from": "ent-a", "type": "supports", "to": "ent-b", "source": "sources/research-hub/knowledge/claims.yaml:12-21",
+               "status": "stated", "origin": "hub-claims:2026-12-07", "note": "agree on 2 hub claim(s): c-secret, c-two"}
+        links, _ = run_import(["c-secret", "c-two"], existing={KEY: old})
+        self.assertEqual(links, [old])
+
+    def test_without_public_text_nothing_is_decided(self):
+        links, closed = run_import(["c-one"], public=None)
+        self.assertIsNone(links)
+        self.assertEqual(closed, {})
+        with tempfile.TemporaryDirectory() as t:   # no submodule, no gitlink, so no gh fallback either
+            self.assertIsNone(SL.public_hub_claims_text(Path(t)))
+
+
+class Ranges(unittest.TestCase):
+    def test_claim_ranges_trim_trailing_blanks(self):
+        r = SL.claim_ranges("claims:\n- id: c-x\n  a: 1\n\n\n- id: 'c-y'\n  a: 2\n\n")
+        self.assertEqual(r, {"c-x": (2, 3), "c-y": (6, 7)})
+
+    def test_link_range_ends_at_last_member_relation_of_the_corners(self):
+        self.assertEqual(SL.link_range(PUB, "c-one", {"a", "b"}), (2, 9))
+        self.assertEqual(SL.link_range(PUB, "c-one", {"a", "c"}), (2, 11))
+
+    def run_git(self, d, *a):
+        subprocess.run(["git", "-C", str(d), *a], check=True, capture_output=True)
+
+    def hub_clone(self, t, origin="https://github.com/o/Closed.git", push=True):
+        d = Path(t) / "hub"
+        (d / "knowledge").mkdir(parents=True)
+        (d / "knowledge/claims.yaml").write_text("claims:\n" + rec("c-x", MEM) + "\n\n" + rec("c-y", MEM))
+        self.run_git(d, "init", "-q")
+        self.run_git(d, "add", "-A")
+        self.run_git(d, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x")
+        self.run_git(d, "remote", "add", "origin", origin)
+        if push:
+            self.run_git(d, "update-ref", "refs/remotes/origin/main", "HEAD")
+        root = Path(t) / "root"
+        (root / "rules").mkdir(parents=True)
+        (root / "rules/public-repos.yaml").write_text("public: [ASRP_Research_Hub]\n")
+        return d, root
+
+    def loc(self, **kw):
+        with tempfile.TemporaryDirectory() as t:
+            d, root = self.hub_clone(t, **{k: v for k, v in kw.items() if k != "dirty"})
+            if kw.get("dirty"):
+                (d / "knowledge/claims.yaml").write_text("changed\n")
+            sha = subprocess.run(["git", "-C", str(d), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+            return IC.closed_locator(d, d / "knowledge/claims.yaml", "c-x", root), sha
+
+    def test_locator_range_and_trailing_blank_trim(self):
+        got, sha = self.loc()
+        self.assertEqual(got, f"https://github.com/o/Closed/blob/{sha}/knowledge/claims.yaml#L2-L11")   # c-x is 2-11; the 2 blanks are cut
+
+    def test_locator_refused_for_public_dirty_or_unpushed(self):
+        self.assertIsNone(self.loc(origin="https://github.com/o/ASRP_Research_Hub.git")[0])
+        self.assertIsNone(self.loc(dirty=True)[0])
+        self.assertIsNone(self.loc(push=False)[0])
+        self.assertIsNone(self.loc(origin="/some/local/path")[0])
 
 
 class MaskTool(unittest.TestCase):
-    def test_mapped_masked_link_is_never_unmasked(self):
+    def test_mapped_masked_source_stays_but_other_fields_are_masked(self):
         with tempfile.TemporaryDirectory() as t:
             tp = Path(t)
             (tp / "brain/links").mkdir(parents=True)
             (tp / "brain/facts").mkdir()
             link = {"from": "a", "type": "supports", "to": "b", "source": "closed ASRP materials",
-                    "note": "see sources/research-hub/studies/x/knowledge/argument.yaml:3 and ext/Closed_Repo/README.md:1"}
+                    "note": "see ext/Closed_Repo/README.md:1"}
             (tp / "brain/links/strong.yaml").write_text(yaml.safe_dump([link]))
             (tp / "brain/links/weak.yaml").write_text("[]\n")
             cmap = tp / "private/brain/closed-sources.yaml"
-            CS.write_map({"facts": {}, "links": {"strong:a|supports|b": {"source": "https://github.com/o/r/blob/1/f#L1"}}}, cmap)
-            before = cmap.read_text()
+            loc = "https://github.com/o/r/blob/1/f#L1"
+            CS.write_map({"facts": {}, "links": {"strong:a|supports|b": {"source": loc}}}, cmap)
             with mock.patch.object(MC, "ROOT", tp), mock.patch.object(MC, "MAP", cmap), \
                     mock.patch.object(sys, "argv", ["mask", "--write"]):
                 MC.main()
-            self.assertEqual(yaml.safe_load((tp / "brain/links/strong.yaml").read_text()), [link])
-            self.assertEqual(cmap.read_text(), before)
+            out = yaml.safe_load((tp / "brain/links/strong.yaml").read_text())
+            self.assertEqual(out, [{**link, "note": "see closed ASRP materials"}])
+            self.assertEqual(CS.read_map(cmap)["links"]["strong:a|supports|b"],
+                             {"source": loc, "note": "see ext/Closed_Repo/README.md:1"})
 
 
 class Checker(unittest.TestCase):
     def test_past_eof_hub_locator_is_an_error_and_masked_is_not(self):
         import check as C
         base = {"from": "asrp-art", "type": "supports", "to": "asrp-drift", "status": "stated"}
-        links = [{**base, "source": SL.HUB_CLAIMS + ":99999"}, {**base, "source": "closed ASRP materials"}]
+        links = [{**base, "source": SL.HUB_CLAIMS + ":99999"}, {**base, "source": SL.HUB_CLAIMS + ":90-99999"}, {**base, "source": "closed ASRP materials"}]
         real = C.ld
         C.ld = lambda p: links if str(p).endswith("brain/links/strong.yaml") else real(p)
         try:
@@ -99,8 +160,7 @@ class Checker(unittest.TestCase):
             self.assertEqual(rc, 1)
         finally:
             C.ld = real
-        self.assertEqual(len(err), 1)
-        self.assertIn(":99999", err[0])
+        self.assertEqual(len(err), 2)   # the start past EOF and the range end past EOF; the mask is fine
 
 
 class RefreshGuard(unittest.TestCase):

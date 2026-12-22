@@ -488,7 +488,7 @@ def schema():
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
-            m = re.match(re.escape(source_links.HUB_CLAIMS) + r":(\d+)", str(l.get("source", "")))
+            m = re.match(re.escape(source_links.HUB_CLAIMS) + r":(\d+(?:-\d+)?)", str(l.get("source", "")))
             if m and hub_lines.check(f"{source_links.HUB_CLAIMS}:{m.group(1)}")[1].startswith("line beyond EOF"):
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites {l.get('source')}, past the end of the public "
                            f"claims.yaml at the pin: a claim only in the closed registry takes `{MASK}` + a private/brain/closed-sources.yaml entry")
