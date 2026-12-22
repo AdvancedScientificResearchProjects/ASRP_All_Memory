@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-erlacher-stumbrys-2020-wbtb-mild
+rows:
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.record
+  slot: source
+  position: 0
+  revision: 771708f34474efe8b4f0292b80ea65e949cb15825311073bd5daa38b87d604e1
+  source_id: s-de4662255b75ea8ebb91d28275671508b0c0b491982863dad485e4e5a8dacb11
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.finding
+  slot: source
+  position: 0
+  revision: 52a77379b4aa1dea2cbcfcd64ba73736f8107a43a60962a1f816602ddb16fa11
+  source_id: s-de4662255b75ea8ebb91d28275671508b0c0b491982863dad485e4e5a8dacb11
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.finding
+  slot: also
+  position: 0
+  revision: 52a77379b4aa1dea2cbcfcd64ba73736f8107a43a60962a1f816602ddb16fa11
+  source_id: s-0ac288914c972b2b8c95cad4061ac272de997c5f3a321538f635d84f04459056
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.reading
+  slot: source
+  position: 0
+  revision: 4e0d36511b44296db914bde33208ff962dba40b644066f32be3d94ca6ed71271
+  source_id: s-de4662255b75ea8ebb91d28275671508b0c0b491982863dad485e4e5a8dacb11
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-erlacher-stumbrys-2020-wbtb-mild.reading
+  slot: also
+  position: 0
+  revision: 4e0d36511b44296db914bde33208ff962dba40b644066f32be3d94ca6ed71271
+  source_id: s-5fdc304947f9e3d04cdd648e00d72f1a69c869669c8a015280e13df6573dd40e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
