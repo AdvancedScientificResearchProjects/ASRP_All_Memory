@@ -252,3 +252,11 @@ def kc_source_error(fid, source, text=None, n_lines=None):
         if not mm or not (mm.group(1) == want or (len(fid) >= 120 and mm.group(1).startswith(want))):
             return f"line {n} does not hold `- id: {want}`"
     return None
+
+
+def kc_public_text(root=ROOT):
+    """Public claims.yaml text for the kc check: checked-out file, else `gh api`; None (never an error) when unavailable."""
+    try:
+        return public_hub_claims_text(root)
+    except Exception:   # no gh, no network, no token: the checker warns, it does not fail
+        return None

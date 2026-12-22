@@ -172,6 +172,23 @@ def closed_locator(hub: Path, cp: Path, cid: str, root: Path = ROOT) -> str | No
     return f"https://github.com/{m.group(1)}/blob/{sha}/knowledge/claims.yaml#L{span[0]}" + (f"-L{span[1]}" if span[1] > span[0] else "")
 
 
+def write_private_facts(pf: Path, facts: list[dict]) -> None:
+    """Merge closed hub-claim facts into private/brain/facts/research-hub.yaml by id. A new file is `visibility: internal`.
+    An existing fact with the same id is kept when its permalink range is unchanged, else updated field by field
+    (`{**old, **new}`: manual fields survive)."""
+    pd = (yaml.safe_load(pf.read_text(encoding="utf-8")) if pf.exists() else None) or \
+        {"entity": "research-hub", "visibility": "internal", "facts": []}
+    have = {f["id"]: i for i, f in enumerate(pd.setdefault("facts", []))}
+    for f in facts:
+        i = have.get(f["id"])
+        if i is None:
+            pd["facts"].append(f)
+        elif str(pd["facts"][i].get("source", "")).split("#")[-1] != f["source"].split("#")[-1]:
+            pd["facts"][i] = {**pd["facts"][i], **f}
+    pf.parent.mkdir(parents=True, exist_ok=True)
+    pf.write_text(yaml.safe_dump(pd, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+
+
 def _public_range_holds(source, ids, pub: dict) -> bool:
     m = re.fullmatch(r"sources/research-hub/knowledge/claims\.yaml:(\d+)(?:-(\d+))?", str(source or ""))
     if not m:
@@ -683,16 +700,7 @@ def main() -> int:
     cfacts, links = claims_import(hub, ent_of, public_text=public_hub_claims_text(ROOT), closed=closed, existing=existing,
                                  existing_facts=old_kc, private_facts=private_facts)
     if private_facts and (ROOT / "private/brain").is_dir():
-        pf = ROOT / "private/brain/facts/research-hub.yaml"
-        pd = (yaml.safe_load(pf.read_text(encoding="utf-8")) if pf.exists() else None) or {"entity": "research-hub", "facts": []}
-        have = {f["id"]: i for i, f in enumerate(pd["facts"])}
-        for f in private_facts:
-            if f["id"] in have:
-                pd["facts"][have[f["id"]]] = f
-            else:
-                pd["facts"].append(f)
-        pf.parent.mkdir(parents=True, exist_ok=True)
-        pf.write_text(yaml.safe_dump(pd, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+        write_private_facts(ROOT / "private/brain/facts/research-hub.yaml", private_facts)
         print(f"closed hub-claim facts written to private/brain/facts/research-hub.yaml: {len(private_facts)}")
     elif private_facts:
         print(f"warning: {len(private_facts)} hub-claim fact(s) are closed material and private/ is not checked out: not written")

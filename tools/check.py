@@ -418,6 +418,7 @@ def schema():
     fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     hub_lines = source_links.Links(ROOT)
+    kc_text = []   # [public claims.yaml text | None], fetched once and only when a kc fact exists
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         eid = d.get("entity", f.stem)
@@ -461,12 +462,16 @@ def schema():
                     and not re.match(r"https://(doi\.org|pub\.orcid\.org|orcid\.org|osf\.io)", src):
                 err.append(f"{f.name}:{fid}: proven needs a sources/ or ext/ path:line, got {src[:50]!r}")
             if public and fid.startswith("research-hub.kc-") and src.startswith(source_links.HUB_CLAIMS):
-                hf = ROOT / source_links.HUB_CLAIMS   # content check only when the public submodule is checked out
+                if not kc_text:
+                    kc_text.append(source_links.kc_public_text(ROOT))
                 n_lines = (hub_lines.files.get("%s@%s" % (hub_lines.mods.get("sources/research-hub"), hub_lines.sha.get("sources/research-hub"))) or {}).get("knowledge/claims.yaml")
                 n_lines = n_lines["n"] if isinstance(n_lines, dict) else n_lines
-                why = source_links.kc_source_error(fid, src, hf.read_text(encoding="utf-8") if hf.exists() else None, n_lines)
-                if why:
-                    err.append(f"{f.name}:{fid}: {why}")
+                if kc_text[0] is None and n_lines is None:
+                    warn.append(f"{f.name}:{fid}: kc source {src} not checked: no public claims.yaml text (submodule, gh) and no line count")
+                else:
+                    why = source_links.kc_source_error(fid, src, kc_text[0], n_lines)
+                    if why:
+                        err.append(f"{f.name}:{fid}: {why}")
             if st == "stated" and x.get("external") == "ok" and "self-description" not in str(x.get("note", "")):
                 err.append(f"{f.name}:{fid}: stated facts must be external caveat/no (or note self-description)")
             if st == "proven" and re.search(r"not located|not found|cannot be proven", str(x.get("note", "")), re.I):

@@ -97,3 +97,60 @@ class KcChecker(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PrivateWrite(unittest.TestCase):
+    def fact(self, loc, **kw):
+        return {"id": "research-hub.kc-x", "claim": "c", "source": loc, **kw}
+
+    def test_new_private_file_is_internal(self):
+        with tempfile.TemporaryDirectory() as t:
+            pf = Path(t) / "b/facts/research-hub.yaml"
+            IC.write_private_facts(pf, [self.fact(LOC)])
+            d = IC.yaml.safe_load(pf.read_text())
+        self.assertEqual((d["entity"], d["visibility"], len(d["facts"])), ("research-hub", "internal", 1))
+
+    def test_existing_private_fact_is_merged_or_kept(self):
+        with tempfile.TemporaryDirectory() as t:
+            pf = Path(t) / "research-hub.yaml"
+            IC.write_private_facts(pf, [self.fact(LOC, manual="keep", claim="old")])
+            IC.write_private_facts(pf, [self.fact(LOC)])                       # same range: kept as is
+            self.assertEqual(IC.yaml.safe_load(pf.read_text())["facts"][0]["claim"], "old")
+            IC.write_private_facts(pf, [self.fact(LOC.replace("#L9", "#L20"))])   # range changed: merged
+            f = IC.yaml.safe_load(pf.read_text())["facts"]
+        self.assertEqual((len(f), f[0]["manual"], f[0]["claim"], f[0]["source"].endswith("#L20")), (1, "keep", "c", True))
+
+
+class KcCheckOffline(unittest.TestCase):
+    def schema(self, text, n_lines):
+        import check as C
+        fact = {"id": "research-hub.kc-x", "claim": "c", "status": "stated", "source": SL.HUB_CLAIMS + ":5", "external": "no",
+                "as_of": "2026-01-01", "checked": "2026-01-01"}
+        real = C.ld
+        C.ld = lambda p: {"entity": "research-hub", "facts": [fact]} if str(p).endswith("brain/facts/research-hub.yaml") else real(p)
+        RealLinks = SL.Links
+
+        def links(root=None):
+            L = RealLinks(root) if root else RealLinks()
+            L.mods, L.sha = {"sources/research-hub": "x"}, {"sources/research-hub": "y"}
+            L.files = {**L.files, "x@y": {"knowledge/claims.yaml": n_lines}} if n_lines else L.files
+            return L
+        try:
+            with mock.patch.object(SL, "kc_public_text", return_value=text), mock.patch.object(SL, "Links", links), \
+                    mock.patch("sys.stdout", new_callable=io.StringIO) as out:
+                C.schema()
+        finally:
+            C.ld = real
+        return [l for l in out.getvalue().splitlines() if "kc-x" in l]
+
+    def test_no_text_no_count_warns_not_errors(self):
+        got = self.schema(None, None)
+        self.assertTrue(any("not checked" in l for l in got), got)
+        self.assertFalse(any("past the end" in l or "does not hold" in l for l in got))
+
+    def test_count_alone_checks_eof(self):
+        self.assertTrue(any("past the end" in l for l in self.schema(None, 3)))
+
+    def test_gh_failure_is_none_not_an_exception(self):
+        with mock.patch.object(SL, "public_hub_claims_text", side_effect=FileNotFoundError("gh")):
+            self.assertIsNone(SL.kc_public_text(Path("/nonexistent")))
