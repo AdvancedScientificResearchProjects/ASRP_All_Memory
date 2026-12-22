@@ -22,7 +22,7 @@ TOP = {"format", "entity", "statements"}
 STMT = {"statement", "revision", "theses"}
 THESIS = {"id", "text_en"}
 TEXT_MAX = 1000
-THESIS_ID = re.compile(r"^(.+)#t([1-9]\d*)$")
+THESIS_ID = re.compile(r"(.+)#t([1-9]\d*)")
 
 
 def load(root, entity):
@@ -70,10 +70,11 @@ def check_file(root, path):
         return errs, warns
     try:
         doc = yaml.safe_load(cp.read_text(encoding="utf-8"))
-        revs, order = {}, []
+        revs, order, claims = {}, [], {}
         for s in doc.get("statements") or []:
             order.append(s.get("id"))
             revs[s.get("id")] = s.get("revision")
+            claims[s.get("id")] = " ".join(str((s.get("assertion") or {}).get("claim") or "").split())
     except (yaml.YAMLError, OSError, UnicodeDecodeError, AttributeError):
         E(f"{COPY}/{path.stem}.yaml cannot be read")
         return errs, warns
@@ -102,7 +103,7 @@ def check_file(root, path):
                 E(f"{tag}: revision must be a string")
             elif s["revision"] != revs[sid]:
                 W(f"{tag}: revision differs from the copy's statement revision, re-check the split")
-            if pos_of[sid] is not None and last is not None and pos_of[sid] < last:
+            if last is not None and pos_of[sid] < last:
                 W(f"{tag}: out of copy order")
             last = pos_of[sid]
         if sid in seen:
@@ -114,13 +115,13 @@ def check_file(root, path):
             continue
         if len(th) < 2:
             E(f"{tag}: a single thesis is not a split, need at least 2")
-        ids, prev = set(), 0
+        ids, prev, texts = set(), 0, set()
         for k, t in enumerate(th, 1):
             if not isinstance(t, dict) or set(t) != THESIS:
                 E(f"{tag}: thesis {k} must be a mapping with exactly keys {sorted(THESIS)}")
                 continue
             tid, txt = t["id"], t["text_en"]
-            m = THESIS_ID.match(tid) if isinstance(tid, str) else None
+            m = THESIS_ID.fullmatch(tid) if isinstance(tid, str) else None
             if not m or m.group(1) != sid:
                 E(f"{tag}: thesis {k} id {tid!r} must look like '{sid}#t<n>' with n >= 1")
             else:
@@ -133,6 +134,13 @@ def check_file(root, path):
                 prev = max(prev, num)
             if not isinstance(txt, str) or not txt.strip() or len(txt) > TEXT_MAX:
                 E(f"{tag}: thesis {k} text_en must be a non-empty string of at most {TEXT_MAX} characters")
+            else:
+                norm = " ".join(txt.split())
+                if norm in texts:
+                    W(f"{tag}: thesis {k} text_en duplicates another thesis of the statement")
+                texts.add(norm)
+                if sid in claims and norm == claims[sid]:
+                    W(f"{tag}: thesis {k} text_en equals the whole claim, not a split")
     return errs, warns
 
 

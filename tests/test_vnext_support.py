@@ -154,6 +154,15 @@ class T(unittest.TestCase):
         self.err([row(), row(thesis="e.one#t1")], "not both", **v2)
         self.err([row(thesis="e.one#t1"), row()], "not both", **v2)
 
+    def test_thesis_revision_warning_once(self):
+        e, w = self.run_rows([row(thesis="e.one#t1"), row(thesis="e.one#t2")], fmt="asrp.memory/vnext-support-2", theses=theses_doc("old"))
+        self.assertEqual(e, [])
+        self.assertEqual(sum("theses file revision" in m for m in w), 1, w)
+
+    def test_invalid_theses_file_still_checked_by_ref(self):
+        bad = theses_doc(); bad["statements"][0]["theses"][0]["id"] = "e.one#t1\n"
+        self.err([row(thesis="e.one#t1")], "does not exist", fmt="asrp.memory/vnext-support-2", theses=bad)
+
     def test_thesis_revision_warning(self):
         self.warn([row(thesis="e.one#t1")], "theses file revision", fmt="asrp.memory/vnext-support-2", theses=theses_doc("old"))
 

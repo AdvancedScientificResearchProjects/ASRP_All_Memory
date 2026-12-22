@@ -30,13 +30,16 @@ def good():
 
 
 class T(unittest.TestCase):
-    def run_st(self, stmts, mutate=None, name="e", entity="e", copy=True, fmt=vt.FORMAT):
+    def run_st(self, stmts, mutate=None, name="e", entity="e", copy=True, fmt=vt.FORMAT, copy_claim=None):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             (root / "brain/vnext").mkdir(parents=True)
             (root / "brain/vnext-theses").mkdir(parents=True)
             if copy:
-                (root / f"brain/vnext/{name}.yaml").write_text(yaml.safe_dump(COPY), encoding="utf-8")
+                cp = yaml.safe_load(yaml.safe_dump(COPY))
+                if copy_claim:
+                    cp["statements"][0]["assertion"] = {"claim": copy_claim}
+                (root / f"brain/vnext/{name}.yaml").write_text(yaml.safe_dump(cp), encoding="utf-8")
             data = {"format": fmt, "entity": entity, "statements": stmts}
             if mutate:
                 mutate(data)
@@ -115,6 +118,19 @@ class T(unittest.TestCase):
         for bad in (["x"], {"a": 1}, 5):
             e, _ = self.run_st([stmt(statement=bad)])
             self.assertTrue(e, bad)
+
+    def test_trailing_newline_id(self):
+        s = stmt(); s["theses"][0]["id"] = "e.one#t1\n"
+        self.err([s], "must look like")
+
+    def test_text_warnings(self):
+        s = stmt(); s["theses"][1]["text_en"] = s["theses"][0]["text_en"]
+        e, w = self.run_st([s])
+        self.assertEqual(e, [])
+        self.assertTrue(any("duplicates" in m for m in w), w)
+        s = stmt(); s["theses"][0]["text_en"] = "The  claim\ntext"
+        e, w = self.run_st([s], copy_claim="The claim text")
+        self.assertTrue(any("equals the whole claim" in m for m in w), w)
 
     def test_no_directory_ok(self):
         with tempfile.TemporaryDirectory() as d:
