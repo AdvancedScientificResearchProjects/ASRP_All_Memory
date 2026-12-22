@@ -1,0 +1,60 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2021-08-10-aif-neurorevolution
+statements:
+- statement: press-2021-08-10-aif-neurorevolution.what
+  revision: 25f6ebf8ffb380451de4ad8dfc603c55384661ede20b5098cc2e1466b6f8de74
+  theses:
+  - id: press-2021-08-10-aif-neurorevolution.what#t1
+    text_en: The AiF Samara interview of 2021-08-10 was conducted by Marina Kutsina.
+  - id: press-2021-08-10-aif-neurorevolution.what#t2
+    text_en: The archive status of the AiF Samara interview was live on 2026-07-10.
+  - id: press-2021-08-10-aif-neurorevolution.what#t3
+    text_en: The AiF Samara interview is the earliest item in the press archive.
+  - id: press-2021-08-10-aif-neurorevolution.what#t4
+    text_en: The interview introduces the interviewee as head of the European office of a robotics company.
+  - id: press-2021-08-10-aif-neurorevolution.what#t5
+    text_en: The interview appears before ASRP is named in the press.
+- statement: press-2021-08-10-aif-neurorevolution.laser-lightcraft
+  revision: 2567bca470be48aeb814c351b90cc25a55218c8ec3e61c50e733bcd5a7ee941a
+  theses:
+  - id: press-2021-08-10-aif-neurorevolution.laser-lightcraft#t1
+    text_en: The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam.
+  - id: press-2021-08-10-aif-neurorevolution.laser-lightcraft#t2
+    text_en: The interview cites a 2008 article on the US DOE OSTI site by "William Larson".
+  - id: press-2021-08-10-aif-neurorevolution.laser-lightcraft#t3
+    text_en: The craft matches the published laser Lightcraft experiments.
+  - id: press-2021-08-10-aif-neurorevolution.laser-lightcraft#t4
+    text_en: The interview's attribution was not checked.
+- statement: press-2021-08-10-aif-neurorevolution.uap-pat-term
+  revision: 855add1d4eed08c1b655c7da58605e97b47ea0dc0887c511f67556b9558a32f2
+  theses:
+  - id: press-2021-08-10-aif-neurorevolution.uap-pat-term#t1
+    text_en: The interview uses the term "progressive aerospace transport (UAPTF)" in 2021.
+  - id: press-2021-08-10-aif-neurorevolution.uap-pat-term#t2
+    text_en: The interview's use of the term "progressive aerospace transport (UAPTF)" in 2021 is the earliest press use of the PAT wording in this archive.
+- statement: press-2021-08-10-aif-neurorevolution.risky-claims
+  revision: a2f0bff72c77f8de4cb8b5d18eb0fc165785585df7f508b7378dee4fa6433acc
+  theses:
+  - id: press-2021-08-10-aif-neurorevolution.risky-claims#t1
+    text_en: The interview presents as fact an "artifact from the time of Atlantis" (the Crown of Upper Egypt as a wireless neurointerface).
+  - id: press-2021-08-10-aif-neurorevolution.risky-claims#t2
+    text_en: The interview presents as fact "meta-contact" technology with personal experience of it.
+  - id: press-2021-08-10-aif-neurorevolution.risky-claims#t3
+    text_en: The interview presents as fact that a human brain consumes "about 25 Watts per hour".
+  - id: press-2021-08-10-aif-neurorevolution.risky-claims#t4
+    text_en: The interview presents as fact that fireflies convert "up to 98%" of energy to light.
+  - id: press-2021-08-10-aif-neurorevolution.risky-claims#t5
+    text_en: The interview presents as fact that Mars colonisation is a race for "trophies" of a previous civilisation.
+- statement: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
+  revision: 8032a14572741de2dd98627d77c1264150b2206ed5df0d002a5900667e896e31
+  theses:
+  - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs#t1
+    text_en: The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981).
+  - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs#t2
+    text_en: The interview cites N.V. Krasnogorskaya (ed.), "Electromagnetic Fields in the Biosphere" (1984).
+  - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs#t3
+    text_en: The interview cites both references for rabbit experiments of 1965-1967 on "biological communication".
+  - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs#t4
+    text_en: The references Kaznacheev & Mikhailova (1981) and Krasnogorskaya (ed.) (1984) are put as a question to Blokhin in 2023.
+  - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs#t5
+    text_en: Blokhin answers that such signals do not leave the body.

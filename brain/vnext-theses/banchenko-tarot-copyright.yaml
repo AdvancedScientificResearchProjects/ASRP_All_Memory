@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: banchenko-tarot-copyright
+statements:
+- statement: banchenko-tarot-copyright.registration
+  revision: a43e32e29d640123b758e108203f1d698f4e4b17d3580f0fc6577bf26687e635
+  theses:
+  - id: banchenko-tarot-copyright.registration#t1
+    text_en: US Copyright Office public record TXu002122428 registers 'The short divination tarot couse for beginners'.
+  - id: banchenko-tarot-copyright.registration#t2
+    text_en: The registered title has the official typo 'couse'.
+  - id: banchenko-tarot-copyright.registration#t3
+    text_en: The registration is dated 2018-10-23.

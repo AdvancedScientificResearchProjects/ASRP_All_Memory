@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: stanford-nolan
+statements:
+- statement: stanford-nolan.c22-admin-handoff
+  revision: f65cef1cdca7c9e31a13f56abe52edb1942f5244968e2bbccdb9cdba568afab3
+  theses:
+  - id: stanford-nolan.c22-admin-handoff#t1
+    text_en: 'Claim: Stanford/Nolan ''admin handoff''.'
+  - id: stanford-nolan.c22-admin-handoff#t2
+    text_en: As of 2026-11-19 the study graph holds separate records for Nolan (external person p-nolan) and Stanford (institution and outreach track).
+  - id: stanford-nolan.c22-admin-handoff#t3
+    text_en: As of 2026-11-19 the study graph records do not confirm a contact or a handover of materials.
+  - id: stanford-nolan.c22-admin-handoff#t4
+    text_en: As of 2026-11-19 no correspondence is documented.

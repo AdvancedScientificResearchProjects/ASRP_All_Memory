@@ -1,0 +1,440 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-blood-plasma
+statements:
+- statement: hyperbolic-blood-plasma.osf-prereg-8q42f
+  revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
+  theses:
+  - id: hyperbolic-blood-plasma.osf-prereg-8q42f#t1
+    text_en: The plasma study's registration file gives osf.io/8q42f as the OSF project ID.
+  - id: hyperbolic-blood-plasma.osf-prereg-8q42f#t2
+    text_en: The plasma study's registration file gives 10.17605/OSF.IO/GWA9E as the registration DOI.
+  - id: hyperbolic-blood-plasma.osf-prereg-8q42f#t3
+    text_en: The registration is archived as osf-registrations-gwa9e-v1.
+  - id: hyperbolic-blood-plasma.osf-prereg-8q42f#t4
+    text_en: The two identifiers differ.
+- statement: hyperbolic-blood-plasma.c19-claim
+  revision: a5317a6e4a6a600648fa1d2f327c9963472b79b01fff9cd3c6a8b60263b5657d
+  theses:
+  - id: hyperbolic-blood-plasma.c19-claim#t1
+    text_en: 'Claim: the hyperbolic field changes blood-plasma coagulation.'
+  - id: hyperbolic-blood-plasma.c19-claim#t2
+    text_en: 'Claim: p=0.027; -37 %/-42 %.'
+  - id: hyperbolic-blood-plasma.c19-claim#t3
+    text_en: 'Claim: ''Hypothesis Supported''.'
+  - id: hyperbolic-blood-plasma.c19-claim#t4
+    text_en: 'Claim: effect ''reproduced''.'
+- statement: hyperbolic-blood-plasma.c19-data
+  revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
+  theses:
+  - id: hyperbolic-blood-plasma.c19-data#t1
+    text_en: The data README lists 7 patients and 101 images.
+  - id: hyperbolic-blood-plasma.c19-data#t2
+    text_en: The data README lists 33 samples.
+  - id: hyperbolic-blood-plasma.c19-data#t3
+    text_en: The data README gives experiment period Jan 24 - Feb 7, 2026.
+- statement: hyperbolic-blood-plasma.c19-detector
+  revision: e28c76aafeaeedd3e51d576837d9feb8e92968db5a3326af44be91c3bb479109
+  theses:
+  - id: hyperbolic-blood-plasma.c19-detector#t1
+    text_en: The -37 %/-42 % figures come from an automatic detector.
+  - id: hyperbolic-blood-plasma.c19-detector#t2
+    text_en: The automatic detector has a '95 %+ false positive rate'.
+- statement: hyperbolic-blood-plasma.c19-pvalue
+  revision: 87ba577b02e5b742d377e021ea80f3f60247fcedd378e889f99c5580d78f56a7
+  theses:
+  - id: hyperbolic-blood-plasma.c19-pvalue#t1
+    text_en: p=0.027 is one run of one model (11 of 19).
+  - id: hyperbolic-blood-plasma.c19-pvalue#t2
+    text_en: Other models are at chance, and batch 15/30 = 50 %.
+  - id: hyperbolic-blood-plasma.c19-pvalue#t3
+    text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024.
+  - id: hyperbolic-blood-plasma.c19-pvalue#t4
+    text_en: The method for 0.027 is not given and no stats script exists.
+  - id: hyperbolic-blood-plasma.c19-pvalue#t5
+    text_en: Blinding labels are in fixed order (A control / B ch19 / C ch21), with no shuffle.
+- statement: hyperbolic-blood-plasma.s-blp-1
+  revision: 3d5f728653f695619d7872d554cb3dad40183803977dfff3ef5ad98dbdf6b55e
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-1#t1
+    text_en: 'The dataset exists as described: 7 patients and 101 photos.'
+  - id: hyperbolic-blood-plasma.s-blp-1#t2
+    text_en: The photos match the logs.
+- statement: hyperbolic-blood-plasma.s-blp-2
+  revision: f292255617f7ed35cf07fcbc8613cb6ed975f6340cdf0eb7328e5067a9ff5431
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-2#t1
+    text_en: One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3).
+  - id: hyperbolic-blood-plasma.s-blp-2#t2
+    text_en: The choice is not separable from position preference, because labels are fixed order A control / B ch19 / C ch21 with no shuffle.
+- statement: hyperbolic-blood-plasma.s-blp-3
+  revision: a69e049692984946c5f6232bf0c779050c0a631bfbac243aa64d70b7517f3603
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-3#t1
+    text_en: CV models do not reach p<0.05 on 19 triplets.
+  - id: hyperbolic-blood-plasma.s-blp-3#t2
+    text_en: The DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3 %), so it is tube context.
+  - id: hyperbolic-blood-plasma.s-blp-3#t3
+    text_en: The authors' best CV verdict is 'suggestive but inconclusive' (p=0.1462).
+- statement: hyperbolic-blood-plasma.s-blp-4
+  revision: a9573fd56b1739c8b90fab8d0feff029e02b0f30714f572e957b860ec8950205
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-4#t1
+    text_en: The repo rejects the study's own CV clot detector (false positives >95 %).
+  - id: hyperbolic-blood-plasma.s-blp-4#t2
+    text_en: Exactly 1 of 101 photos shows lysis (ch19), an n=1 observation.
+- statement: hyperbolic-blood-plasma.s-blp-5
+  revision: 5540c4d945e905f3aface2dac99d03d9148c945bb2790d15698794d10caead27
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-5#t1
+    text_en: 'Claim: Issue 1 ''Hypothesis Supported''.'
+  - id: hyperbolic-blood-plasma.s-blp-5#t2
+    text_en: 'Claim: README p=0.027 ''Significant''.'
+  - id: hyperbolic-blood-plasma.s-blp-5#t3
+    text_en: 'Claim: Issue 8 ''statistically significant findings ready for publication''.'
+  - id: hyperbolic-blood-plasma.s-blp-5#t4
+    text_en: Behind these claims is unblinded CV/LLM with no inferential test.
+  - id: hyperbolic-blood-plasma.s-blp-5#t5
+    text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024; the method for 0.027 is not stated and no stats script exists.
+  - id: hyperbolic-blood-plasma.s-blp-5#t6
+    text_en: The -37 %/-42 % figures have no test.
+- statement: hyperbolic-blood-plasma.s-blp-6
+  revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-6#t1
+    text_en: 'Claim: peer-reviewed article April-May 2026.'
+  - id: hyperbolic-blood-plasma.s-blp-6#t2
+    text_en: 'Claim: preregistration ''before data collection''.'
+  - id: hyperbolic-blood-plasma.s-blp-6#t3
+    text_en: 'Claim: biochemistry (fibrinogen r=0.72, D-dimer).'
+  - id: hyperbolic-blood-plasma.s-blp-6#t4
+    text_en: There is no manuscript or submission record.
+  - id: hyperbolic-blood-plasma.s-blp-6#t5
+    text_en: The registration is dated 25.01.2026, with an earlier donor log.
+  - id: hyperbolic-blood-plasma.s-blp-6#t6
+    text_en: The biochemistry folders are 'planned' with no data.
+- statement: hyperbolic-blood-plasma.s-blp-7
+  revision: 7a4b82178f4a384412d12926ed809a966ca37871f3ad1e1cfa4be8bcbc9c115c
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-7#t1
+    text_en: 'Claim: ''reproducible signal across different models''.'
+  - id: hyperbolic-blood-plasma.s-blp-7#t2
+    text_en: 'Claim: ''time-lapse 1 frame/5 min''.'
+  - id: hyperbolic-blood-plasma.s-blp-7#t3
+    text_en: 'Claim: patent ''protects technology''.'
+  - id: hyperbolic-blood-plasma.s-blp-7#t4
+    text_en: Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %).
+  - id: hyperbolic-blood-plasma.s-blp-7#t5
+    text_en: The dataset is 101 still photos.
+  - id: hyperbolic-blood-plasma.s-blp-7#t6
+    text_en: KZ 2025/1095.1 is an application, not a patent.
+- statement: hyperbolic-blood-plasma.s-blp-8
+  revision: a36ae0e4c3e83256268821a1235d9aa764a299f202d33ad8a5248745c5d3d494
+  theses:
+  - id: hyperbolic-blood-plasma.s-blp-8#t1
+    text_en: 'Not done: clotting-time measurement (the predeclared primary outcome).'
+  - id: hyperbolic-blood-plasma.s-blp-8#t2
+    text_en: 'Not done: biochemical panel, randomized blinding labels, manuscript and 30 donors.'
+  - id: hyperbolic-blood-plasma.s-blp-8#t3
+    text_en: There are no data; the labels are a fixed A/B/C order, and only plans exist.
+- statement: hyperbolic-blood-plasma.oq-blp-1
+  revision: d656d7d2fdf849aa0f251c1842100b569ed4febc9424feba00b94cb038257489
+  theses:
+  - id: hyperbolic-blood-plasma.oq-blp-1#t1
+    text_en: The protocols disagree on exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min windows in logs).
+  - id: hyperbolic-blood-plasma.oq-blp-1#t2
+    text_en: 'The protocols disagree on tubes and centrifuge: EDTA, 3000 rpm, 10 min in issue 3 vs no anticoagulant in issues 1-2 and 2000 rpm, 5 min in logs.'
+  - id: hyperbolic-blood-plasma.oq-blp-1#t3
+    text_en: The anticoagulant type is NOT VERIFIED.
+- statement: hyperbolic-blood-plasma.oq-blp-2
+  revision: af3b8de21354cc099ea40cea0344bc6cc24ae37297ba5b1947483320aedee560
+  theses:
+  - id: hyperbolic-blood-plasma.oq-blp-2#t1
+    text_en: Photo EXIF times and protocol times mismatch for several donors.
+  - id: hyperbolic-blood-plasma.oq-blp-2#t2
+    text_en: For four donors the photos are before or within the irradiation window.
+  - id: hyperbolic-blood-plasma.oq-blp-2#t3
+    text_en: A 3 h shift would reconcile the times, but is undocumented.
+  - id: hyperbolic-blood-plasma.oq-blp-2#t4
+    text_en: Because of the clock mismatch, a clotting-time axis cannot be built.
+  - id: hyperbolic-blood-plasma.oq-blp-2#t5
+    text_en: The OSF date 25.01.2026 is later than an earlier donor log.
+- statement: hyperbolic-blood-plasma.oq-blp-3
+  revision: 0a3de64902015964a97a30918df424c22abe6db0489a54b9d2a52652a2b9369f
+  theses:
+  - id: hyperbolic-blood-plasma.oq-blp-3#t1
+    text_en: 'Counting units disagree: 7 donors, 101 photos, 40 single-channel, 33 ''samples''.'
+  - id: hyperbolic-blood-plasma.oq-blp-3#t2
+    text_en: 'Counting units also disagree: 19 triplets from 5 donors, ''41 unique comparison sets''.'
+  - id: hyperbolic-blood-plasma.oq-blp-3#t3
+    text_en: Multichannel photo counts are 24 vs 34; 24+10 reconciles, which is an inference.
+  - id: hyperbolic-blood-plasma.oq-blp-3#t4
+    text_en: The p value is 0.027 vs exact 0.024, and the method for 0.027 is unstated.
+- statement: hyperbolic-blood-plasma.oq-blp-4
+  revision: a7c531717026807fef680376de2bc0a8d9462086d788b470df34098f18f67f72
+  theses:
+  - id: hyperbolic-blood-plasma.oq-blp-4#t1
+    text_en: The 02-25 report says ch19 has highest lysis, but its table gives ch21 higher (0.626 vs 0.595).
+  - id: hyperbolic-blood-plasma.oq-blp-4#t2
+    text_en: The 03-12 report ranks ch19 > ch21 > control.
+  - id: hyperbolic-blood-plasma.oq-blp-4#t3
+    text_en: In the 03-12 report Gemini's row has control 26.3 % above ch21 15.8 %.
+  - id: hyperbolic-blood-plasma.oq-blp-4#t4
+    text_en: Issue 5 says fibrinogen 'In Progress' yet reports r=0.72.
+  - id: hyperbolic-blood-plasma.oq-blp-4#t5
+    text_en: PT/APTT is marked 'Complete' with 'planned' folders.
+  - id: hyperbolic-blood-plasma.oq-blp-4#t6
+    text_en: The reports cite '8 LLM+CV models' vs 4 provider families.
+- statement: hyperbolic-blood-plasma.oq-blp-7
+  revision: aa1e13592a3434d8b4826c9b3ea2cd0e0b6db0367e50273f3cdc1cc18a200dc9
+  theses:
+  - id: hyperbolic-blood-plasma.oq-blp-7#t1
+    text_en: The mirror README has 423 lines.
+  - id: hyperbolic-blood-plasma.oq-blp-7#t2
+    text_en: The mirror README differs from the root README.
+  - id: hyperbolic-blood-plasma.oq-blp-7#t3
+    text_en: The root README had 504 lines in the earlier version.
+  - id: hyperbolic-blood-plasma.oq-blp-7#t4
+    text_en: Issues 4, 7 and 9 exist only as table rows.
+- statement: hyperbolic-blood-plasma.data-collection-2026-01-24
+  revision: b09149619f5cebdf4869d7b570436fd1ef9dfe7c54edc330451dbcfe80368eb1
+  theses:
+  - id: hyperbolic-blood-plasma.data-collection-2026-01-24#t1
+    text_en: Plasma data collection ran 2026-01-24..2026-02-07.
+  - id: hyperbolic-blood-plasma.data-collection-2026-01-24#t2
+    text_en: The collection covers 7 patients and 101 photos (data README).
+  - id: hyperbolic-blood-plasma.data-collection-2026-01-24#t3
+    text_en: OSF registration osf.io/gwa9e is dated 2026-01-25, a day after the first session.
+- statement: hyperbolic-blood-plasma.llm-report-2026-02-26
+  revision: e47bb9e1206bffaa917bf29321e79699ddba7733b5bd2b63b0f42996bdb558ba
+  theses:
+  - id: hyperbolic-blood-plasma.llm-report-2026-02-26#t1
+    text_en: The 2026-02-26 LLM photo-analysis report exists.
+  - id: hyperbolic-blood-plasma.llm-report-2026-02-26#t2
+    text_en: The repo itself rejects the CV clot detector (95%+ false positives).
+- statement: hyperbolic-blood-plasma.comparative-llm-2026-03-12
+  revision: 55037c3daa3a273479a3abbbbc93d1c43eea348a0b5a2dbd5fa0b224f101a5a6
+  theses:
+  - id: hyperbolic-blood-plasma.comparative-llm-2026-03-12#t1
+    text_en: 'The 2026-03-12/14 comparative blind LLM analysis: Gemini chose channel 19 in 11 of 19 triplets (57.9%).'
+  - id: hyperbolic-blood-plasma.comparative-llm-2026-03-12#t2
+    text_en: The CV/ML report states no CV model reaches p<0.05.
+- statement: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+  revision: f20e16958c4d4e36435ccb48d4fe0883edeb107775e578c72854638ab2099010
+  theses:
+  - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t1
+    text_en: The GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study is public.
+  - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t2
+    text_en: The repository's role is исследование, its language is Jupyter Notebook and its last push was 2026-07-18.
+  - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t3
+    text_en: The repository belongs to this entity.
+- statement: hyperbolic-blood-plasma.first-concept-text
+  revision: f35a5e933e32293e181520e5ebc2218547eef728e1d462cde8104c6e95c62931
+  theses:
+  - id: hyperbolic-blood-plasma.first-concept-text#t1
+    text_en: The earliest text describing processing blood plasma in hyperbolically modulated fields as a medical concept is "Time as Medicine".
+  - id: hyperbolic-blood-plasma.first-concept-text#t2
+    text_en: '"Time as Medicine" is a workspace record created 2026-01-26, with no publication date.'
+  - id: hyperbolic-blood-plasma.first-concept-text#t3
+    text_en: The text was created two days after plasma data collection began (2026-01-24).
+- statement: hyperbolic-blood-plasma.c19-data-unlocated
+  revision: 67ef0fe19f4f9c1005b4865844fb7a6430bea0e22ee1ee7754ad3de24f006c10
+  theses:
+  - id: hyperbolic-blood-plasma.c19-data-unlocated#t1
+    text_en: The data are 19 triplets from 5 donors and a single operator.
+  - id: hyperbolic-blood-plasma.c19-data-unlocated#t2
+    text_en: The 19 triplets are not located in data/README.
+  - id: hyperbolic-blood-plasma.c19-data-unlocated#t3
+    text_en: A CV/ML report refers to '19 sets' only.
+- statement: hyperbolic-blood-plasma.comparative-llm-p-exact
+  revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
+  theses:
+  - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t1
+    text_en: The exact one-sided binomial p for 11 of 19 at 1/3 is 0.024.
+  - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t2
+    text_en: The 0.027 quoted in reports has no stated method.
+  - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t3
+    text_en: No statistics script exists for the 0.027 value.
+- statement: hyperbolic-blood-plasma.file-inventory-2026-11-19
+  revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
+  theses:
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t1
+    text_en: The repository front page counts 101 photographs.
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t2
+    text_en: The repository front page counts 11 scanned protocol PDFs.
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t3
+    text_en: The repository front page counts 47 LLM result files.
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t4
+    text_en: The repository front page counts 102 per-photo ML outputs.
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t5
+    text_en: The repository front page counts about 7290 lines of analysis code.
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t6
+    text_en: The repository front page counts four dated reports (2026-02-25, 02-26, 03-12, 03-14).
+  - id: hyperbolic-blood-plasma.file-inventory-2026-11-19#t7
+    text_en: The counts are generated by tools/facts.py.
+- statement: hyperbolic-blood-plasma.live-repo-2026-11-20
+  revision: e4cd7aff1f978664cf0b6a8dbf61521101e705676cefb5649c60d098c2aeddd3
+  theses:
+  - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t1
+    text_en: On 2026-11-20 the live GitHub repository is public.
+  - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t2
+    text_en: On 2026-11-20 the main branch of the live repository is 3 commits ahead of the memory snapshot (e6a8e69).
+  - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t3
+    text_en: Pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools.
+  - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t4
+    text_en: No data file or report changed.
+- statement: hyperbolic-blood-plasma.gwa9e-timing-field
+  revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
+  theses:
+  - id: hyperbolic-blood-plasma.gwa9e-timing-field#t1
+    text_en: The public registration text behind DOI 10.17605/OSF.IO/GWA9E (registered 2026-01-25, DOI minted 2026-01-28) answers the timing question with 'Registration prior to creation of data'.
+  - id: hyperbolic-blood-plasma.gwa9e-timing-field#t2
+    text_en: The plasma data README gives an experiment period starting 2026-01-24.
+  - id: hyperbolic-blood-plasma.gwa9e-timing-field#t3
+    text_en: The two records disagree by one day.
+  - id: hyperbolic-blood-plasma.gwa9e-timing-field#t4
+    text_en: One answer field of the registration still holds the unedited OSF template example (cane sugar, 'brownie enjoyment index').
+- statement: hyperbolic-blood-plasma.readme-no-coagulation-measure
+  revision: 7027f62337a29c26a1306c318c068e505755634f45754d8d2fa3cef3ea030567
+  theses:
+  - id: hyperbolic-blood-plasma.readme-no-coagulation-measure#t1
+    text_en: Since the README rewrite of 2026-11-19 the study front page says there is no clotting-time, fibrinogen, D-dimer, PT or APTT measurement anywhere in the repository.
+  - id: hyperbolic-blood-plasma.readme-no-coagulation-measure#t2
+    text_en: Since the README rewrite of 2026-11-19 the study front page says everything below the photographs is computed from pictures.
+  - id: hyperbolic-blood-plasma.readme-no-coagulation-measure#t3
+    text_en: Since the README rewrite of 2026-11-19 the study front page says the study is to be read as hypothesis-generating.
+  - id: hyperbolic-blood-plasma.readme-no-coagulation-measure#t4
+    text_en: Since the README rewrite of 2026-11-19 the study front page says the previous README listed p = 0.027 as "Significant", which the repository's own reports do not support.
+  - id: hyperbolic-blood-plasma.readme-no-coagulation-measure#t5
+    text_en: Since the README rewrite of 2026-11-19 the study front page says the previous README called the signal "reproducible", which the repository's own reports do not support.
+- statement: hyperbolic-blood-plasma.k-thesis
+  revision: c3eb11e12e0d8d1e37fd73b0b5d309f864788fc1758599b667f1f52851391e80
+  theses:
+  - id: hyperbolic-blood-plasma.k-thesis#t1
+    text_en: An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel 19 and channel 21) asks whether the field changes plasma coagulation.
+  - id: hyperbolic-blood-plasma.k-thesis#t2
+    text_en: The study's own reports do not show that the field changes plasma coagulation.
+  - id: hyperbolic-blood-plasma.k-thesis#t3
+    text_en: The best blinded LLM run picked channel 19 in 11 of 19 triplets (exact one-sided p about 0.024, but letter B is always channel 19).
+  - id: hyperbolic-blood-plasma.k-thesis#t4
+    text_en: The other LLM providers and every CV/ML model are at or below chance.
+  - id: hyperbolic-blood-plasma.k-thesis#t5
+    text_en: The best CV result is "suggestive but inconclusive", p=0.1462.
+  - id: hyperbolic-blood-plasma.k-thesis#t6
+    text_en: No clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists.
+  - id: hyperbolic-blood-plasma.k-thesis#t7
+    text_en: The preregistered primary outcomes (OSF, 2026-01-25) were never measured.
+  - id: hyperbolic-blood-plasma.k-thesis#t8
+    text_en: The patent link is a filed application, not a granted patent.
+- statement: hyperbolic-blood-plasma.k-evidence
+  revision: 2dac7bb6609976edb33dba4484bb2df53a1d00d6c7194107f5699223077cf210
+  theses:
+  - id: hyperbolic-blood-plasma.k-evidence#t1
+    text_en: Knowledge corner hyperbolic-blood-plasma has 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0).
+  - id: hyperbolic-blood-plasma.k-evidence#t2
+    text_en: Knowledge corner hyperbolic-blood-plasma has 5 critical premises, 5 of them resting only on E0–E1.
+  - id: hyperbolic-blood-plasma.k-evidence#t3
+    text_en: Knowledge corner hyperbolic-blood-plasma has core 74 (67 on the source's own text).
+  - id: hyperbolic-blood-plasma.k-evidence#t4
+    text_en: Knowledge corner hyperbolic-blood-plasma has 23 findings that failed the strict check.
+- statement: hyperbolic-blood-plasma.k-direct-measurement-absent
+  revision: b0aef83d4e180d73a113549802b8c4d2d1382b792eddb0f0559bcaa022871dd4
+  theses:
+  - id: hyperbolic-blood-plasma.k-direct-measurement-absent#t1
+    text_en: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study.
+  - id: hyperbolic-blood-plasma.k-direct-measurement-absent#t2
+    text_en: The effect is judged only from photographs.
+- statement: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured
+  revision: f7646c068a6e16fc57bb9d1f39fc2dd12c564c7b7f45bb610a65dac1af60c305
+  theses:
+  - id: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured#t1
+    text_en: The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were never measured.
+  - id: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured#t2
+    text_en: The registration was made after the first donor session.
+- statement: hyperbolic-blood-plasma.k-best-llm-run-confounded
+  revision: b04ea77418ca4d27e760b0632499ec805323852598f0d368c841a91e6c892fee
+  theses:
+  - id: hyperbolic-blood-plasma.k-best-llm-run-confounded#t1
+    text_en: The best blinded LLM run (Gemini, 11 of 19 triplets for channel 19, exact one-sided p about 0.024) does not show an effect.
+  - id: hyperbolic-blood-plasma.k-best-llm-run-confounded#t2
+    text_en: 'The blind letter map is fixed: B is always channel 19, so a position preference mimics channel selection.'
+  - id: hyperbolic-blood-plasma.k-best-llm-run-confounded#t3
+    text_en: The best blinded LLM run is a single run mixing model variants.
+- statement: hyperbolic-blood-plasma.k-other-models-at-chance
+  revision: 29a9ed14afffd05800d8af8d756793a678dd47536af7c14e52600937f9f3d09c
+  theses:
+  - id: hyperbolic-blood-plasma.k-other-models-at-chance#t1
+    text_en: The other blinded LLM providers and every CV/ML model are at or below chance.
+  - id: hyperbolic-blood-plasma.k-other-models-at-chance#t2
+    text_en: The best CV result is DINOv2 probe 9 of 19, "suggestive but inconclusive", p = 0.1462.
+  - id: hyperbolic-blood-plasma.k-other-models-at-chance#t3
+    text_en: Apparent above-chance results rest on one provider at reduced resolution or on tube-context cues.
+- statement: hyperbolic-blood-plasma.k-image-metrics-not-a-test
+  revision: f53476c52bb660b0c611544452abbeba246e62db4a140ac26532ef15e60c6193
+  theses:
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t1
+    text_en: The descriptive image metrics (clot count -37 %, clot area -42 %, lysis in one photograph) are not a test of an effect.
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t2
+    text_en: The donor is the independent unit (7).
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t3
+    text_en: There is no significance test.
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t4
+    text_en: There is no segmentation validation; the study rejects its own detector.
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t5
+    text_en: Photo angles are not standardised.
+  - id: hyperbolic-blood-plasma.k-image-metrics-not-a-test#t6
+    text_en: The LLM rater was not blinded.
+- statement: hyperbolic-blood-plasma.k-sources
+  revision: 23716a73e16be2a096b2031b4bc7d02cc036ad7ba05bfa94a264a70529b3ec15
+  theses:
+  - id: hyperbolic-blood-plasma.k-sources#t1
+    text_en: Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP's own.
+  - id: hyperbolic-blood-plasma.k-sources#t2
+    text_en: 'Appraised 20 sources: read abstract 1, full-text 19.'
+  - id: hyperbolic-blood-plasma.k-sources#t3
+    text_en: 'Source level of the appraised sources of the core of hyperbolic-blood-plasma: E0 19, E1 1.'
+  - id: hyperbolic-blood-plasma.k-sources#t4
+    text_en: 'Citation fidelity of the appraised sources of the core of hyperbolic-blood-plasma: matches 19, not-checked 1.'
+  - id: hyperbolic-blood-plasma.k-sources#t5
+    text_en: 'Follow-up of the sources of the core of hyperbolic-blood-plasma: unknown 1.'
+- statement: hyperbolic-blood-plasma.k-context
+  revision: 12548aa811265f98e2c3b0e1409c8f2e7a9854149ffadd071c598b2bde17ca08
+  theses:
+  - id: hyperbolic-blood-plasma.k-context#t1
+    text_en: No independent literature exists on hyperbolic-field emitters, "time acceleration" or their effect on plasma.
+  - id: hyperbolic-blood-plasma.k-context#t2
+    text_en: The OSF registration and the patent application are by the same group.
+  - id: hyperbolic-blood-plasma.k-context#t3
+    text_en: The supporting works are general.
+  - id: hyperbolic-blood-plasma.k-context#t4
+    text_en: LLM option-order bias and false-positive risk from small, flexible analyses back the corner's reading that a fixed A/B/C map and one uncorrected p = 0.027 do not show an effect.
+  - id: hyperbolic-blood-plasma.k-context#t5
+    text_en: No work against the thesis is listed.
+  - id: hyperbolic-blood-plasma.k-context#t6
+    text_en: Studies of other fields and exposures on coagulation or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and were removed on review.
+  - id: hyperbolic-blood-plasma.k-context#t7
+    text_en: OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite only.
+- statement: hyperbolic-blood-plasma.donor-files-under-review
+  revision: fbff19a26836f339d4b3d543547a789bc05b937543c7021fa27a280cf1fe7138
+  theses:
+  - id: hyperbolic-blood-plasma.donor-files-under-review#t1
+    text_en: The study's donor-level files are under review.
+  - id: hyperbolic-blood-plasma.donor-files-under-review#t2
+    text_en: The study's showcase pages carry aggregates only.
+- statement: hyperbolic-blood-plasma.reanalysis-tail
+  revision: 3453cd5fdd5b7ec7b7831d1c69434d4b529f7adc6c5608701a6ca677788cbc26
+  theses:
+  - id: hyperbolic-blood-plasma.reanalysis-tail#t1
+    text_en: The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072).
+  - id: hyperbolic-blood-plasma.reanalysis-tail#t2
+    text_en: The published method for the 0.027 value is unclear.
+  - id: hyperbolic-blood-plasma.reanalysis-tail#t3
+    text_en: These are model choices on images, not direct coagulation measurements.
+- statement: hyperbolic-blood-plasma.reanalysis-selection
+  revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
+  theses:
+  - id: hyperbolic-blood-plasma.reanalysis-selection#t1
+    text_en: For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072.
+  - id: hyperbolic-blood-plasma.reanalysis-selection#t2
+    text_en: Selecting the most frequent label gives p = 0.072215.
+  - id: hyperbolic-blood-plasma.reanalysis-selection#t3
+    text_en: These are conditional checks, not evidence of a physiological effect.

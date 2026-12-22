@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: study-toolchain
+statements:
+- statement: study-toolchain.provider-layer-lineage
+  revision: 93b7622ee5c4bd2b87c49f75655d343a0ee7561b2efb31cfdc6fa407085a0350
+  theses:
+  - id: study-toolchain.provider-layer-lineage#t1
+    text_en: The multi-provider vision-LLM layer was adapted from an internal ASRP app into the blood-plasma study (8 providers).
+  - id: study-toolchain.provider-layer-lineage#t2
+    text_en: The multi-provider layer was then copied to the yeast study.
+  - id: study-toolchain.provider-layer-lineage#t3
+    text_en: In the yeast study only the Anthropic / Claude Opus 4.8 entry is active.
+- statement: study-toolchain.blind-photo-protocol
+  revision: 6bc6e2392daf69859eccc19b41b5a7a04efe6b93525610d8b843190fc25eafd5
+  theses:
+  - id: study-toolchain.blind-photo-protocol#t1
+    text_en: Agricultural run_blind_panel.py defines a blind LLM photo protocol with neutral filenames.
+  - id: study-toolchain.blind-photo-protocol#t2
+    text_en: The protocol uses original (A) and horizontally flipped (B) orientation as position-bias control, 5+5 runs.
+  - id: study-toolchain.blind-photo-protocol#t3
+    text_en: The yeast blind runs contain no flip/orientation control.
+  - id: study-toolchain.blind-photo-protocol#t4
+    text_en: The two designs differ.

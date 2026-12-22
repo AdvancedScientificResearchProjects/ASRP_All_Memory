@@ -1,0 +1,75 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-dubna-interview-2025
+statements:
+- statement: asrp-media-dubna-interview-2025.what
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  theses:
+  - id: asrp-media-dubna-interview-2025.what#t1
+    text_en: The article has publication_date 2025-12-09 and topic "UAP and Cosmology".
+  - id: asrp-media-dubna-interview-2025.what#t2
+    text_en: The article is an interview with an unnamed "representative of the Joint Institute for Nuclear Research".
+  - id: asrp-media-dubna-interview-2025.what#t3
+    text_en: The editorial note says the interview was recorded on 2021-09-28 and held back for years.
+  - id: asrp-media-dubna-interview-2025.what#t4
+    text_en: Names are concealed; there is no byline in the English text.
+- statement: asrp-media-dubna-interview-2025.physics-content
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  theses:
+  - id: asrp-media-dubna-interview-2025.physics-content#t1
+    text_en: The interviewee says elements 114 to 118 were discovered at JINR in experiments from the late 1990s.
+  - id: asrp-media-dubna-interview-2025.physics-content#t2
+    text_en: The interviewee says atoms are obtained one at a time.
+  - id: asrp-media-dubna-interview-2025.physics-content#t3
+    text_en: The interviewee says the Superheavy Element Factory ran its first experiment in November 2020 on moscovium, "in 40 days, with interruptions, about 70 atoms".
+  - id: asrp-media-dubna-interview-2025.physics-content#t4
+    text_en: The interviewee says flerovium followed, "About 100 atoms".
+  - id: asrp-media-dubna-interview-2025.physics-content#t5
+    text_en: The interviewee says the longest-lived known isotopes exist "for about a second".
+  - id: asrp-media-dubna-interview-2025.physics-content#t6
+    text_en: The interviewee says JINR has members from 18 countries.
+  - id: asrp-media-dubna-interview-2025.physics-content#t7
+    text_en: 'The interviewee lists side technologies: radiation testing of electronics, medical radioisotopes and track membranes.'
+- statement: asrp-media-dubna-interview-2025.no-practical-use
+  revision: 29b6dbc42dca695fdb55c1daa9ab5fa678613050e04675f76b844a09979a7569
+  theses:
+  - id: asrp-media-dubna-interview-2025.no-practical-use#t1
+    text_en: Asked about practical use and about the claim that element 115 could be spacecraft fuel, the interviewee says there will be no practical application of the superheavy elements themselves.
+  - id: asrp-media-dubna-interview-2025.no-practical-use#t2
+    text_en: 'The interviewee says: "We obtain single atoms that live for fractions of a second".'
+  - id: asrp-media-dubna-interview-2025.no-practical-use#t3
+    text_en: 'The interviewee says: "One gram of the substance contains about 10^23 atoms. We only obtain units ... practical application is not yet possible."'
+- statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
+  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  theses:
+  - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t1
+    text_en: Between the question about element 115 as fuel and the answer, the editors insert a note.
+  - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t2
+    text_en: The note says a "psychological-linguistic examination of the audio recording" found a "speech shift".
+  - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t3
+    text_en: The note interprets the speech shift as "non-verbal confirmation of the presence of professional or research involvement ... into the topic of reverse engineering of unknown materials".
+  - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t4
+    text_en: The interviewee's actual answer is a plain denial of practical application.
+  - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t5
+    text_en: The title links JINR to "the global project on reverse engineering".
+- statement: asrp-media-dubna-interview-2025.intro-errors
+  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  theses:
+  - id: asrp-media-dubna-interview-2025.intro-errors#t1
+    text_en: The editorial introduction says element 115 was synthesised at Dubna "in 2010".
+  - id: asrp-media-dubna-interview-2025.intro-errors#t2
+    text_en: The first synthesis of element 115 was reported in 2003-2004; 2010 is the year of element 117.
+  - id: asrp-media-dubna-interview-2025.intro-errors#t3
+    text_en: The editorial introduction calls element 115 "Unaptanium".
+  - id: asrp-media-dubna-interview-2025.intro-errors#t4
+    text_en: The editorial introduction says Lazar "shocked the scientific world".
+  - id: asrp-media-dubna-interview-2025.intro-errors#t5
+    text_en: The body text says "synthesis of the 155th element, Moscovium".
+- statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  theses:
+  - id: asrp-media-dubna-interview-2025.seventy-atoms-figure#t1
+    text_en: The study repeats the interviewee's figure "approximately 70 atoms in 40 days" for the first Superheavy Element Factory run.
+  - id: asrp-media-dubna-interview-2025.seventy-atoms-figure#t2
+    text_en: The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc.
+  - id: asrp-media-dubna-interview-2025.seventy-atoms-figure#t3
+    text_en: The 40 days could not be checked from the abstract.

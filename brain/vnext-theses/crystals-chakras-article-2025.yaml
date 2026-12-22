@@ -1,0 +1,202 @@
+format: asrp.memory/vnext-theses-1
+entity: crystals-chakras-article-2025
+statements:
+- statement: crystals-chakras-article-2025.what-it-is
+  revision: 459954e0739f6b72c807dd2e8135342248053728e474fbda423975d5fb15e988
+  theses:
+  - id: crystals-chakras-article-2025.what-it-is#t1
+    text_en: The article is a Russian-language lesson of the Artifacts course on the school hub, published 2025-09-29 (metadata), 139 lines.
+  - id: crystals-chakras-article-2025.what-it-is#t2
+    text_en: 'The article title is "Crystals and their possible interaction with the so-called human energy centers (chakras): an attempt at scientific justification and perspectives".'
+  - id: crystals-chakras-article-2025.what-it-is#t3
+    text_en: The metadata has no author (author_id null) and the text carries no byline.
+- statement: crystals-chakras-article-2025.en-file-is-russian
+  revision: f46a302288f6652928166949ea12df916bcf217a9b8b0d5ba5004724e1a7d2ee
+  theses:
+  - id: crystals-chakras-article-2025.en-file-is-russian#t1
+    text_en: The file content.en.md of this article holds the Russian text.
+  - id: crystals-chakras-article-2025.en-file-is-russian#t2
+    text_en: The content.en.md file has the same 139 lines as content.ru.md; only link formatting differs.
+  - id: crystals-chakras-article-2025.en-file-is-russian#t3
+    text_en: No English translation of the article body exists in the hub.
+  - id: crystals-chakras-article-2025.en-file-is-russian#t4
+    text_en: The hub has only the English title and description of the article, in metadata.
+- statement: crystals-chakras-article-2025.thesis
+  revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
+  theses:
+  - id: crystals-chakras-article-2025.thesis#t1
+    text_en: The article says chakras should be read not as mystical vortices but as neuro-endocrine nodes (nerve plexuses plus endocrine glands).
+  - id: crystals-chakras-article-2025.thesis#t2
+    text_en: 'The article says "energy" should be read as measurable quantities: local electromagnetic fields, ultra-weak photon emission and resonant modes of tissue.'
+  - id: crystals-chakras-article-2025.thesis#t3
+    text_en: The article says crystals should be read as a physical model of resonant structures.
+  - id: crystals-chakras-article-2025.thesis#t4
+    text_en: The article says crystals could couple to tissue through piezoelectricity, electromagnetic resonance and possibly quantum coherence.
+- statement: crystals-chakras-article-2025.seven-centres-table
+  revision: d692d32d052f63987a753702412871866eb0b80d939decfeaf52f0139fa16307
+  theses:
+  - id: crystals-chakras-article-2025.seven-centres-table#t1
+    text_en: The article lists seven centres with anatomical correlates.
+  - id: crystals-chakras-article-2025.seven-centres-table#t2
+    text_en: 'The correlates are: root - sacral plexus and adrenals; sacral - hypogastric plexus and gonads; solar plexus - coeliac plexus and pancreas; heart - cardiac plexus and thymus.'
+  - id: crystals-chakras-article-2025.seven-centres-table#t3
+    text_en: 'The correlates are: throat - pharyngeal plexus and thyroid; third eye - cavernous plexus and pituitary; crown - pineal gland and cerebral cortex.'
+  - id: crystals-chakras-article-2025.seven-centres-table#t4
+    text_en: The article calls this mapping a hypothesis based on co-location.
+  - id: crystals-chakras-article-2025.seven-centres-table#t5
+    text_en: The article says the mapping "must be treated carefully".
+- statement: crystals-chakras-article-2025.two-verifiable-crystal-properties
+  revision: eeaa96b7c0ff970057d707e839d0ea5288bce84c03bf338a2625b69c061bf214
+  theses:
+  - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t1
+    text_en: The article names two physically verifiable crystal properties it considers relevant.
+  - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t2
+    text_en: 'Property (a): an ordered lattice without a centre of inversion in some minerals (alpha-quartz, tourmaline) gives a piezoelectric response.'
+  - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t3
+    text_en: 'Property (b): crystals have their own resonant modes and high Q-factor (the quartz resonator).'
+  - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t4
+    text_en: Property (b) makes crystals sensitive to contact with biological layers, which is the basis of QCM biosensors.
+- statement: crystals-chakras-article-2025.four-testable-pathways
+  revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
+  theses:
+  - id: crystals-chakras-article-2025.four-testable-pathways#t1
+    text_en: The article lists four interaction pathways it calls experimentally testable.
+  - id: crystals-chakras-article-2025.four-testable-pathways#t2
+    text_en: 'Pathway one: piezoelectric conversion of mechanical disturbance into local potentials.'
+  - id: crystals-chakras-article-2025.four-testable-pathways#t3
+    text_en: 'Pathway two: resonant energy transfer when frequency components coincide.'
+  - id: crystals-chakras-article-2025.four-testable-pathways#t4
+    text_en: 'Pathway three: modification of ultra-weak photon emission.'
+  - id: crystals-chakras-article-2025.four-testable-pathways#t5
+    text_en: 'Pathway four: secondary effects through afferent activation of the autonomic network and a neuro-endocrine response.'
+- statement: crystals-chakras-article-2025.own-limits-statement
+  revision: f1f450aa411f8243225dd587a1bbbe97eb70db8b812a78ffdc8025ecba594854
+  theses:
+  - id: crystals-chakras-article-2025.own-limits-statement#t1
+    text_en: The article states that measurements at chakra sites suffer from differing methods, small samples and calibration questions.
+  - id: crystals-chakras-article-2025.own-limits-statement#t2
+    text_en: The article says these issues "prevent unambiguous conclusions".
+  - id: crystals-chakras-article-2025.own-limits-statement#t3
+    text_en: The article says claims of complex information fields with quantum coherence "remain disputed".
+- statement: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical
+  revision: e0dd9c528f04d69dc5ea76f049e62fb31ad680ec04db22604125dc8705fb56a4
+  theses:
+  - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t1
+    text_en: The article says claims about "gravitational" interactions or "hyperbolic fields" not reducible to the electromagnetic/photon level have no stable experimental support at the present stage.
+  - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t2
+    text_en: The article says these claims must be marked "hypothetical" for the academic community.
+  - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t3
+    text_en: The same line links the asrp.media article on hyperbolic fields and the Giza pyramids.
+  - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t4
+    text_en: 'The line is damaged in the hub: an HTML title attribute with a PMC8981232 abstract leaked into the text.'
+- statement: crystals-chakras-article-2025.lai-2012-eeg-as-reported
+  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  theses:
+  - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t1
+    text_en: The article reports Lai W-D. et al. (2012) as a 32-channel EEG study.
+  - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t2
+    text_en: The article reports 20 men aged 21-23 who touched an "energy crystal" for 60 s with eyes closed while counting.
+  - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t3
+    text_en: The article reports that in 18 of 20 (90%) subjects delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels.
+  - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t4
+    text_en: This is the article's account of an outside study.
+  - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t5
+    text_en: The article does not mention a control object or blinding.
+- statement: crystals-chakras-article-2025.vukovic-2023-as-reported
+  revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
+  theses:
+  - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t1
+    text_en: The article reports Vukovic M. (2023), a preprint in which the author claims to store and transfer colours and feelings in a quartz crystal.
+  - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t2
+    text_en: The article reports that this was checked by pendulum dowsing.
+  - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t3
+    text_en: The article reports that electrical and magnetic instruments showed no standard effects.
+  - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t4
+    text_en: The article itself calls the approach speculative and subjective.
+  - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t5
+    text_en: The article says the approach "requires very strict scientific validation".
+- statement: crystals-chakras-article-2025.tourmaline-claims
+  revision: 42e10ddf1a1ae24e67febb83d77f8d5d3dee654b8beeb35314dd60f3ee28dfc8
+  theses:
+  - id: crystals-chakras-article-2025.tourmaline-claims#t1
+    text_en: The article says tourmaline emits in the far infrared.
+  - id: crystals-chakras-article-2025.tourmaline-claims#t2
+    text_en: The article says tourmaline can generate negative ions.
+  - id: crystals-chakras-article-2025.tourmaline-claims#t3
+    text_en: The article says cited papers link tourmaline's far-infrared emission and negative-ion generation to changes of cell-membrane potential and lower oxidative stress.
+  - id: crystals-chakras-article-2025.tourmaline-claims#t4
+    text_en: These are the article's readings of outside papers.
+- statement: crystals-chakras-article-2025.strong-wording-fluids
+  revision: 66de94db8efface72e040cce4a19c5e3466c897c69916bb5d871129bb70293b2
+  theses:
+  - id: crystals-chakras-article-2025.strong-wording-fluids#t1
+    text_en: The article contains unhedged sentences.
+  - id: crystals-chakras-article-2025.strong-wording-fluids#t2
+    text_en: The article says disturbances of the centres "unambiguously manifest" as imbalance in the circulation of fluids such as cerebrospinal fluid.
+  - id: crystals-chakras-article-2025.strong-wording-fluids#t3
+    text_en: The article says biofields "are proof".
+  - id: crystals-chakras-article-2025.strong-wording-fluids#t4
+    text_en: The article says oscillatory action may raise "the efficiency of metabolic and transport processes".
+- statement: crystals-chakras-article-2025.outside-sources
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  theses:
+  - id: crystals-chakras-article-2025.outside-sources#t1
+    text_en: The article leans on Miraglia (ResearchGate, "Biofield and Electric Body").
+  - id: crystals-chakras-article-2025.outside-sources#t2
+    text_en: 'The article leans on Hammerschlag, Levin, McCraty et al., "Biofield Physiology: A Framework for an Emerging Discipline", Global Advances in Health and Medicine 2015.'
+  - id: crystals-chakras-article-2025.outside-sources#t3
+    text_en: The article leans on Popp (biophotons), Ahn et al. 2008 (skin conductance at acupuncture points) and McEwen 2007.
+  - id: crystals-chakras-article-2025.outside-sources#t4
+    text_en: The article leans on Fukada and Yasuda 1957 (bone piezoelectricity) and Frohlich 1968/1988.
+  - id: crystals-chakras-article-2025.outside-sources#t5
+    text_en: The article leans on Lai et al. 2012 and Vukovic 2023.
+  - id: crystals-chakras-article-2025.outside-sources#t6
+    text_en: The article leans on an indological reference chain (Monier-Williams 1899, Olivelle 1998, Samuel 2008, Avalon 1919, White 1996).
+- statement: crystals-chakras-article-2025.no-conclusion-no-product
+  revision: 7f4d6565e71d4cfc1badcb699db5afbeb6d63354ddb883372d09b6521bb2f86f
+  theses:
+  - id: crystals-chakras-article-2025.no-conclusion-no-product#t1
+    text_en: The article ends with the comparison of the two cited studies.
+  - id: crystals-chakras-article-2025.no-conclusion-no-product#t2
+    text_en: The article has no conclusions section.
+  - id: crystals-chakras-article-2025.no-conclusion-no-product#t3
+    text_en: The article never names DAAT, a product, a growth method or any ASRP experiment of its own.
+- statement: crystals-chakras-article-2025.lai-2012-checked-against-primary
+  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
+  theses:
+  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t1
+    text_en: The article says that in Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha waves after touching the crystal.
+  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t2
+    text_en: The primary paper is W.-D. Lai and B.-Y. Liao, "EEG power spectrum analysis to the human impact of energy crystal", 2012 International Conference on Systems and Informatics, IEEE.
+  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t3
+    text_en: The primary paper's PDF was opened 2026-11-20 at www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf.
+  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t4
+    text_en: The primary paper reports that energy became larger in 11 subjects, smaller in 7 and did not change in 2.
+  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t5
+    text_en: The primary paper is a conference paper with no control object, sham or blinding.
+- statement: crystals-chakras-article-2025.pmc8981232-identified
+  revision: 01052b71d341c5d1d8d6e868a392a4d88a70407249e58c263ca24cb51c10a1ac
+  theses:
+  - id: crystals-chakras-article-2025.pmc8981232-identified#t1
+    text_en: 'The damaged line 105 embeds the abstract of Rowold and Hewson, "Biofield frequency bands: definitions and group differences", Global Advances in Health and Medicine, 2020 (PMC8981232, opened 2026-11-20).'
+  - id: crystals-chakras-article-2025.pmc8981232-identified#t2
+    text_en: The embedded abstract describes surface EMG above 200 Hz at seven body sites, with 20 biofield practitioners and 24 students, 342 data sets and 10 frequency bands.
+  - id: crystals-chakras-article-2025.pmc8981232-identified#t3
+    text_en: The embedded abstract reports higher spectral power in practitioners.
+  - id: crystals-chakras-article-2025.pmc8981232-identified#t4
+    text_en: The authors state the samples are not representative.
+  - id: crystals-chakras-article-2025.pmc8981232-identified#t5
+    text_en: The authors state the link to health is unknown.
+- statement: crystals-chakras-article-2025.hammerschlag-2015-verified
+  revision: c02fd8e5b7d2c206ea3e774b2e8e7a32e19b833d213467f329de7a2a7da35651
+  theses:
+  - id: crystals-chakras-article-2025.hammerschlag-2015-verified#t1
+    text_en: The article's main framework reference is correctly cited.
+  - id: crystals-chakras-article-2025.hammerschlag-2015-verified#t2
+    text_en: 'The reference is Hammerschlag, Levin, McCraty, Bat, Ives, Lutgendorf, Oschman, "Biofield physiology: a framework for an emerging discipline", Global Advances in Health and Medicine 4 (suppl.), 2015, DOI 10.7453/gahmj.2015.015.suppl.'
+  - id: crystals-chakras-article-2025.hammerschlag-2015-verified#t3
+    text_en: The Crossref record was checked 2026-11-20.
+  - id: crystals-chakras-article-2025.hammerschlag-2015-verified#t4
+    text_en: The reference is a framework/review paper.
+  - id: crystals-chakras-article-2025.hammerschlag-2015-verified#t5
+    text_en: The article's sentence that the framework "is proof" overstates it.

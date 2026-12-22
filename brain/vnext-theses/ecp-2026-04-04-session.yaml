@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: ecp-2026-04-04-session
+statements:
+- statement: ecp-2026-04-04-session.session-2026-04-04
+  revision: d7af47dd81a499995d7c290fd67a8751737993f5b37f6c9c18916d1dbd31dbea
+  theses:
+  - id: ecp-2026-04-04-session.session-2026-04-04#t1
+    text_en: Per the UAP repo, ECP-2026-04-04 is a completed ECP session on artefact UAP-FRAG-001.
+  - id: ecp-2026-04-04-session.session-2026-04-04#t2
+    text_en: 'Publication #11 uses the same label for a plasma dataset collected Jan-Feb.'
+  - id: ecp-2026-04-04-session.session-2026-04-04#t3
+    text_en: This is a discrepancy (claims-ledger C28).
+- statement: ecp-2026-04-04-session.definition
+  revision: 9e8456c2b8e795d1a07f45edd6877e1f429abf1415dec0f50f9f7b83e9b6f683
+  theses:
+  - id: ecp-2026-04-04-session.definition#t1
+    text_en: ECP-2026-04-04 is the label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001.
+  - id: ecp-2026-04-04-session.definition#t2
+    text_en: The same label in article 10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026.
+  - id: ecp-2026-04-04-session.definition#t3
+    text_en: The two uses of the label are not reconciled (C28).

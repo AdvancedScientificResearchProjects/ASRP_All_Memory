@@ -1,0 +1,36 @@
+format: asrp.memory/vnext-theses-1
+entity: us-copyrights
+statements:
+- statement: us-copyrights.four-registrations
+  revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
+  theses:
+  - id: us-copyrights.four-registrations#t1
+    text_en: Four US Copyright Office public records relate to ASRP works.
+  - id: us-copyrights.four-registrations#t2
+    text_en: TXu002114560 (Global Foresight System, 2018-08-27) is one of the four records.
+  - id: us-copyrights.four-registrations#t3
+    text_en: TXu002116250 (Body Food System, 2018-09-08) is one of the four records.
+  - id: us-copyrights.four-registrations#t4
+    text_en: TXu002122428 (short tarot course for beginners, 2018-10-23) is one of the four records.
+  - id: us-copyrights.four-registrations#t5
+    text_en: VAu001586295 (painting Bearer of Souls, 2026-01-04) is one of the four records.
+- statement: us-copyrights.not-a-patent
+  revision: 912d350ff9d1960150752883f170a6041de06f69587d5aa09bef27065a9db71b
+  theses:
+  - id: us-copyrights.not-a-patent#t1
+    text_en: A US copyright registration records a work (text, painting, course), not an invention.
+  - id: us-copyrights.not-a-patent#t2
+    text_en: TXu002116250 (Body Food System) is a copyright record, not a patent.
+- statement: us-copyrights.hub-three-related
+  revision: 63a6911313fec9a8d4dee963650ec8c0cbb1f8b4f3cdfa4752ac188ddaaca231
+  theses:
+  - id: us-copyrights.hub-three-related#t1
+    text_en: The ASRP Patents Hub lists 3 US Copyright Office registrations related to the application families.
+  - id: us-copyrights.hub-three-related#t2
+    text_en: The three hub-listed registrations are TXu002114560 Global Foresight System, TXu002116250 Body Food System, VAu001586295 Bearer of Souls.
+  - id: us-copyrights.hub-three-related#t3
+    text_en: The ASRP Patents Hub says each of these registers a work, not a patent or patent application.
+  - id: us-copyrights.hub-three-related#t4
+    text_en: Memory's wider list (us-copyrights.four-registrations) adds TXu002122428 (tarot course).
+  - id: us-copyrights.hub-three-related#t5
+    text_en: The hub does not link TXu002122428 to a family.

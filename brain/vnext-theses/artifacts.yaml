@@ -1,0 +1,225 @@
+format: asrp.memory/vnext-theses-1
+entity: artifacts
+statements:
+- statement: artifacts.hub-lessons
+  revision: 73388690e179650b7d121249c7cafdc2678ec5d471496dbc3642037e16df9170
+  theses:
+  - id: artifacts.hub-lessons#t1
+    text_en: Four lessons on the school hub carry the Artifacts course id c5273db3-...
+  - id: artifacts.hub-lessons#t2
+    text_en: '"Artifacts | Amulets - technologies of making and use" is dated 2020-09-30 and is RU only.'
+  - id: artifacts.hub-lessons#t3
+    text_en: '"Closed market of artifacts" is dated 2020-10-21 and is EN+RU.'
+  - id: artifacts.hub-lessons#t4
+    text_en: '"The society of magi" has hub date 2024-03-03.'
+  - id: artifacts.hub-lessons#t5
+    text_en: The EN file of "The society of magi" holds 50 of the 116 RU lines.
+  - id: artifacts.hub-lessons#t6
+    text_en: The fourth lesson is the 2025 crystals-and-chakras article.
+  - id: artifacts.hub-lessons#t7
+    text_en: The 2020 fragments name the author as Lord Denis Banchenko.
+- statement: artifacts.artifact-definition-2020
+  revision: 1c6a4d751147871018735282ed8cdb493dc9e3ff23bfcd2d271639e19a3e92e6
+  theses:
+  - id: artifacts.artifact-definition-2020#t1
+    text_en: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a magical technology".
+  - id: artifacts.artifact-definition-2020#t2
+    text_en: The first lecture defines the artifact as able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of planet Earth.
+  - id: artifacts.artifact-definition-2020#t3
+    text_en: The first lecture defines the artifact as causing actual changes in social or macroscopic processes.
+  - id: artifacts.artifact-definition-2020#t4
+    text_en: The first lecture calls the amulet "a product of high technology and deep understanding of processes in the biosphere and noosphere".
+- statement: artifacts.course-shape
+  revision: c4da64d0933c6213b67e9238f645860177bcf45d7d89ee5b56090148c7297a6f
+  theses:
+  - id: artifacts.course-shape#t1
+    text_en: The basic course "Artifacts | Amulets" is described as four weeks of weekend group classes, 11:00-13:00.
+  - id: artifacts.course-shape#t2
+    text_en: The basic course is described as lecture plus practice.
+  - id: artifacts.course-shape#t3
+    text_en: The basic course is described as taught "within the school of magic of the Western tradition".
+  - id: artifacts.course-shape#t4
+    text_en: The description says the school of magic "uses artifacts very intensively".
+- statement: artifacts.gaia-argument
+  revision: 4f06f7e6ab03c9804465a3b137632155aa8937c57cd21483df52b56bb2e46405
+  theses:
+  - id: artifacts.gaia-argument#t1
+    text_en: The lecture argues from Vernadsky's noosphere and the Lovelock-Margulis Gaia hypothesis.
+  - id: artifacts.gaia-argument#t2
+    text_en: The lecture cites Lenton et al. "Selection for Gaia across multiple scales" (2018), said to be in "Ecology and Evolution" of Cell Press.
+  - id: artifacts.gaia-argument#t3
+    text_en: The lecture cites Lenton and Latour "Gaia 2.0" (Science).
+  - id: artifacts.gaia-argument#t4
+    text_en: The lecture concludes that the Gaia hypothesis has been "confirmed and proven".
+  - id: artifacts.gaia-argument#t5
+    text_en: The lecture concludes that Earth is "a thinking super-being".
+  - id: artifacts.gaia-argument#t6
+    text_en: The cited papers propose mechanisms for planetary self-regulation.
+  - id: artifacts.gaia-argument#t7
+    text_en: The cited papers do not show that the planet thinks.
+  - id: artifacts.gaia-argument#t8
+    text_en: The first cited paper appeared in Trends in Ecology & Evolution.
+- statement: artifacts.magic-ahead-of-science
+  revision: 22ae84c86436eb53ada12c3de14c5032c7cf5998bc2208a5df8ee102b5c335a6
+  theses:
+  - id: artifacts.magic-ahead-of-science#t1
+    text_en: The lecture states that "magic is an advanced science of a higher order studying the physics of multidimensional spaces".
+  - id: artifacts.magic-ahead-of-science#t2
+    text_en: The lecture states that academic science is "about 2000 years behind" magic.
+- statement: artifacts.channels-as-data-lines
+  revision: 1e16bb4fc8d3900feddbc36492739b8cafc6761a1deb3eba6119652d716e92ad
+  theses:
+  - id: artifacts.channels-as-data-lines#t1
+    text_en: The lecture describes the Tree of Sephiroth as the structure of the planet's consciousness.
+  - id: artifacts.channels-as-data-lines#t2
+    text_en: The lecture describes the "system channels", each described by a Major Arcanum, as "data transmission lines".
+  - id: artifacts.channels-as-data-lines#t3
+    text_en: The lecture calls the system channels "in a first primitive approximation a kind of radio channel".
+  - id: artifacts.channels-as-data-lines#t4
+    text_en: The lecture compares the sephira Hod to a data centre.
+  - id: artifacts.channels-as-data-lines#t5
+    text_en: The lecture compares Yesod with Malkuth to a 3D printer at birth and a backup server at death.
+- statement: artifacts.charon-coin-example
+  revision: 347e9847efaed7b51b42984513efabcd131e9f8001ec8ef89122ed0262993df2
+  theses:
+  - id: artifacts.charon-coin-example#t1
+    text_en: The worked example of the lecture is the "Charon coin".
+  - id: artifacts.charon-coin-example#t2
+    text_en: The Charon coin is a copper coin said to be made by a special technology and "tuned by the structure of its substance" to the 13th system channel.
+  - id: artifacts.charon-coin-example#t3
+    text_en: The Charon coin is said to switch off a dying person's bonds so that "pain subsides".
+  - id: artifacts.charon-coin-example#t4
+    text_en: The 13th Major Arcanum is described as the setting of consciousness on the 13th channel ("stopping of time").
+- statement: artifacts.link-object-to-person-ar-analogy
+  revision: e42f1de44f8c892e0e8569041bd7febe68ab9c8a27e2aa2e1cc786de69252c33
+  theses:
+  - id: artifacts.link-object-to-person-ar-analogy#t1
+    text_en: The lecture explains how a "subtle component" is tied to a physical object by analogy with augmented reality (Google Glass, the game Ingress).
+  - id: artifacts.link-object-to-person-ar-analogy#t2
+    text_en: The lecture describes the augmented layer as virtual with respect to the physical world yet "able to exert tangible influence" on it.
+  - id: artifacts.link-object-to-person-ar-analogy#t3
+    text_en: The lecture states that "on these mechanisms and effects the technology of making, using and controlling artifacts is built".
+- statement: artifacts.copper-nmr-claim
+  revision: 31e3fee4a32885156a0e3c49b4f786b1ee320886322979120bf653149eeee01d
+  theses:
+  - id: artifacts.copper-nmr-claim#t1
+    text_en: The lecture claims copper is "the highest-frequency Yang metal".
+  - id: artifacts.copper-nmr-claim#t2
+    text_en: The lecture bases the copper claim on the NMR table, where copper "absorbs the highest-frequency spectrum of electromagnetic radiation" among metals.
+  - id: artifacts.copper-nmr-claim#t3
+    text_en: The lecture claims silver is "the strongest Yin metal".
+  - id: artifacts.copper-nmr-claim#t4
+    text_en: The lecture presents a 1906 Mendeleev table with an element "ether" lighter than hydrogen.
+  - id: artifacts.copper-nmr-claim#t5
+    text_en: The NMR statement is the lecture's own reading of a frequency table.
+  - id: artifacts.copper-nmr-claim#t6
+    text_en: The NMR statement is not a recognised result.
+- statement: artifacts.market-three-levels
+  revision: 63912d1acc94bb99c9acced8d7dfa490ee7e36737318a02f1aeaaa0716461555
+  theses:
+  - id: artifacts.market-three-levels#t1
+    text_en: The lecture "Closed market of artifacts" describes a "market of magic" with three levels and price bands.
+  - id: artifacts.market-three-levels#t2
+    text_en: The first level is 9-999 GBP (public esoteric shops, amulets made to order).
+  - id: artifacts.market-three-levels#t3
+    text_en: The second level is 999-99,000 GBP (closed, for "healer magi and alchemist magi").
+  - id: artifacts.market-three-levels#t4
+    text_en: The third level starts at 99,000 GBP with no upper limit.
+  - id: artifacts.market-three-levels#t5
+    text_en: The third level is said to be trade with "extraterrestrial or higher civilizations".
+  - id: artifacts.market-three-levels#t6
+    text_en: The price bands are the lecture's statements, not records of sales.
+- statement: artifacts.daat-ver-2-origin-story
+  revision: b9f9eff836642c20ef034b5722fb3f395904ea464c14652df5de78dabe52c021
+  theses:
+  - id: artifacts.daat-ver-2-origin-story#t1
+    text_en: The market lecture says the author bought crystals in a shop in Mount Shasta, California.
+  - id: artifacts.daat-ver-2-origin-story#t2
+    text_en: The lecture says some of those crystals "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT Ver. 2.0".
+  - id: artifacts.daat-ver-2-origin-story#t3
+    text_en: A photo caption reads "Crystal DAAT Ver. 2.0 grown by special magical technology. An example of a level one artifact, second level of the 'Magic Rank' institute".
+  - id: artifacts.daat-ver-2-origin-story#t4
+    text_en: The caption's "second level" belongs to the institute, not to the artifact.
+  - id: artifacts.daat-ver-2-origin-story#t5
+    text_en: 'Two auctions are referenced: "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0".'
+- statement: artifacts.assembly-point-fixed-by-artifacts
+  revision: f23728e5ce31e2c42a7b869636181a3d0b6fdcb1836618b2023f356b6432f8c2
+  theses:
+  - id: artifacts.assembly-point-fixed-by-artifacts#t1
+    text_en: The market lecture says "the necessary condition for the development of wizards are artifacts or items of power, as well as magical machines".
+  - id: artifacts.assembly-point-fixed-by-artifacts#t2
+    text_en: The market lecture says these items allow "to fix the assembly point at a higher position".
+- statement: artifacts.tarot-as-tuning-glyphs
+  revision: 5dadabe4c05b27dba5244d1761eb240d3e8aaf5f0bd6996186c1b7d643fe1c04
+  theses:
+  - id: artifacts.tarot-as-tuning-glyphs#t1
+    text_en: A caption in the market lecture defines tarot as "a system of cryptographic visual glyphs for tuning the consciousness and human brain to the corresponding systemic channels of Gaia".
+  - id: artifacts.tarot-as-tuning-glyphs#t2
+    text_en: Captions attach example "forms" to the 13th, 15th, 17th and 20th Major Arcana.
+  - id: artifacts.tarot-as-tuning-glyphs#t3
+    text_en: The 20th-arcanum caption describes "a very loud monotonous low-frequency sound arising when fully synchronizing the left and right hemispheres".
+- statement: artifacts.market-dangerous-claims
+  revision: be6b7a6db7aa02a8346de0e343b343eacc649231778d51b07e36f9b39364d947
+  theses:
+  - id: artifacts.market-dangerous-claims#t1
+    text_en: The market lecture contains claims that must never be repeated outside.
+  - id: artifacts.market-dangerous-claims#t2
+    text_en: The lecture gives thought-forms for "killing viruses".
+  - id: artifacts.market-dangerous-claims#t3
+    text_en: The lecture gives a "Complete Regeneration" spell said to heal "injuries or diseases of any severity".
+  - id: artifacts.market-dangerous-claims#t4
+    text_en: The lecture gives a "Complete Invulnerability" thought-form said to protect for ten Earth hours against all weapons, including nuclear.
+  - id: artifacts.market-dangerous-claims#t5
+    text_en: IBM, CERN, Los Alamos and EG&G are captioned as participants of the third level of the market.
+  - id: artifacts.market-dangerous-claims#t6
+    text_en: IONS and the Monroe Institute are shown with encyclopedic captions among the second-level examples, and those two captions do not say "participant".
+  - id: artifacts.market-dangerous-claims#t7
+    text_en: The lecture offers "regenerative tablets" from "Extraterrestrial or Higher Civilizations", said to revive a recently deceased person (:171).
+  - id: artifacts.market-dangerous-claims#t8
+    text_en: The lecture lists "body parts, internal organs of humans and animals, and even people" as payment units, sold "through smuggling".
+  - id: artifacts.market-dangerous-claims#t9
+    text_en: The lecture states that practically any global war is fought for access to the third level.
+- statement: artifacts.seven-base-courses
+  revision: d3bae934032b6927c4cfd28b43f2951d9e5c7c2b4e894373aa1da31a0c458842
+  theses:
+  - id: artifacts.seven-base-courses#t1
+    text_en: The market lecture ends with the same list of seven base courses of the school as "The society of magi".
+  - id: artifacts.seven-base-courses#t2
+    text_en: 'The seven base courses are: Fundamentals of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation and use of potions; Magical technologies and machines.'
+- statement: artifacts.society-of-magi-thesis
+  revision: 8469458b360cb3a0277a707940fa5cdff9856fdd6d1752f8e02c80ea31aed030
+  theses:
+  - id: artifacts.society-of-magi-thesis#t1
+    text_en: The fragment "The society of magi" says that above the 17th channel lies a "magical area".
+  - id: artifacts.society-of-magi-thesis#t2
+    text_en: Magi work by tuning consciousness to channels through the settings described by the corresponding arcanum ("taking the arcanum").
+  - id: artifacts.society-of-magi-thesis#t3
+    text_en: The fragment grades "healer magi" (4.2, assembly point at Vishuddha) and "alchemist magi" (4.3, at Ajna).
+  - id: artifacts.society-of-magi-thesis#t4
+    text_en: The fragment presents samadhi as irreversible conservation of the body.
+  - id: artifacts.society-of-magi-thesis#t5
+    text_en: The fragment cites undecayed bodies of Buddhist monks.
+  - id: artifacts.society-of-magi-thesis#t6
+    text_en: The fragment says a "body of light" can also be formed through lucid dreaming.
+- statement: artifacts.catalogue-card-2026-07-09
+  revision: 0704451d5781f831bd5acd8fc9a856ca54543791d4cb55ec1ca1abf21fb13000
+  theses:
+  - id: artifacts.catalogue-card-2026-07-09#t1
+    text_en: 'The public catalogue of arcanum12th.education showed a card "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" for this course on 2026-07-09.'
+  - id: artifacts.catalogue-card-2026-07-09#t2
+    text_en: The card showed 1 lesson.
+  - id: artifacts.catalogue-card-2026-07-09#t3
+    text_en: The card showed 15 students visible through the public API.
+- statement: artifacts.public-catalog-entry-2026-12-21
+  revision: 0acef714e26f37957e0bc61c63327ff1543f78538ce88d94ea1afa00c8e54c82
+  theses:
+  - id: artifacts.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: artifacts.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as consciousness and practice and the frame as esoteric.
+  - id: artifacts.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is an introductory lesson of 1 module and 1 lesson.
+  - id: artifacts.public-catalog-entry-2026-12-21#t4
+    text_en: 'The programme is in development: the school website lists one introductory module.'
+  - id: artifacts.public-catalog-entry-2026-12-21#t5
+    text_en: Repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).

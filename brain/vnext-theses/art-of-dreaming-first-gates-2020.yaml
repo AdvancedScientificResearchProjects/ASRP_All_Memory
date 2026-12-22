@@ -1,0 +1,306 @@
+format: asrp.memory/vnext-theses-1
+entity: art-of-dreaming-first-gates-2020
+statements:
+- statement: art-of-dreaming-first-gates-2020.course-shape
+  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  theses:
+  - id: art-of-dreaming-first-gates-2020.course-shape#t1
+    text_en: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00.
+  - id: art-of-dreaming-first-gates-2020.course-shape#t2
+    text_en: Each session is lecture plus practice; the rest of the time is for self-practice.
+  - id: art-of-dreaming-first-gates-2020.course-shape#t3
+    text_en: Lectures are numbered by cycle.
+  - id: art-of-dreaming-first-gates-2020.course-shape#t4
+    text_en: The first lecture of the first cycle is "What are dreams".
+  - id: art-of-dreaming-first-gates-2020.course-shape#t5
+    text_en: The second lecture of the second cycle is "Cocoon" and "Assembly point".
+  - id: art-of-dreaming-first-gates-2020.course-shape#t6
+    text_en: A closing lecture of the fourth cycle is on the pineal gland.
+  - id: art-of-dreaming-first-gates-2020.course-shape#t7
+    text_en: Prices quoted in the fragments differ (1.00 and 2.00 XAU).
+  - id: art-of-dreaming-first-gates-2020.course-shape#t8
+    text_en: The quoted prices are not a memory fact.
+- statement: art-of-dreaming-first-gates-2020.fragments-on-hub
+  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  theses:
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t1
+    text_en: Six lessons on the school hub carry the course id aac1c47f-...
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t2
+    text_en: '"What are dreams" is dated 2020-11-14 and is RU only.'
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t3
+    text_en: '"Assembly point" is dated 2020-11-07 and is RU only.'
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t4
+    text_en: '"What is Cocoon" is dated 2021-03-15.'
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t5
+    text_en: The other three lessons are "Eleven or all twelve dimensions of your consciousness", "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the body".
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t6
+    text_en: The dates are hub publish dates.
+  - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t7
+    text_en: The texts say they were first published on Medium.
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
+  revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
+  theses:
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim#t1
+    text_en: The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and subcortex of all sleeping people "are joined by means of biological communication systems into a single network".
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim#t2
+    text_en: The lecture says this network forms "a kind of biological mainframe".
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim#t3
+    text_en: The network claim is the author's thesis.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim#t4
+    text_en: The lecture offers no measurement of the network claim in humans.
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
+  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  theses:
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t1
+    text_en: The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in "Electromagnetic fields in the biosphere", vol. 1).
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t2
+    text_en: The lecture says inductor and percipient rabbits were 7 km apart.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t3
+    text_en: The lecture says each trial was split into 15 periods ordered by lot.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t4
+    text_en: The lecture says the control series had 35 trials and 535 periods.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t5
+    text_en: The lecture says one of six algorithms classified more than 70% of periods correctly.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t6
+    text_en: The lecture states the chance as one in a billion.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t7
+    text_en: The lecture gives the calculated signal power as about 10^-11 mW at 30 m wavelength for one bit per second.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t8
+    text_en: The numbers are as given by the lecture from secondary books.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits#t9
+    text_en: The primary publication was not opened.
+- statement: art-of-dreaming-first-gates-2020.dreams-lecture-sources
+  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  theses:
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t1
+    text_en: The lecture "What are dreams" builds on J. Wojciechowski, "Radioelectronic toys" (Russian edition 1978; sections 15.7 and 15.8 on bionic navigation and biological communication).
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t2
+    text_en: The lecture builds on Vinokurov and Gurtovoy, "Psychotronic war".
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t3
+    text_en: The lecture builds on L. Watson, "Supernature".
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t4
+    text_en: 'The lecture builds on M. Ebon, "Psychic warfare: threat or illusion?" (1983).'
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t5
+    text_en: The lecture builds on Kaznacheev and Mikhailova, "Ultra-weak emissions in intercellular interactions" (1981).
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t6
+    text_en: The lecture builds on a 2011 Channel One TV programme on animals.
+  - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources#t7
+    text_en: The submarine "Nautilus" rabbit story is retold with animal killing described.
+- statement: art-of-dreaming-first-gates-2020.assembly-point-thesis
+  revision: b0bcb41c9d882b11ab413e7fda3ba987eb0f40604a01aebcd9aee2a86b253f2d
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t1
+    text_en: The lecture "Assembly point" explains the term through the camera obscura.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t2
+    text_en: Perception is assembled through a small opening that shows only a fragment of the whole.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t3
+    text_en: The lecture says "the assembly point works like the hole of a camera obscura, only the hole is multidimensional".
+  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t4
+    text_en: The position of the assembly point is said to decide which part of reality a person perceives.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t5
+    text_en: The part of reality a person perceives is their "picture of the world".
+- statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
+  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t1
+    text_en: The lecture distinguishes degrees of shift.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t2
+    text_en: A slight shift changes opinions and is "easily achieved" through another person or even food.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t3
+    text_en: A stronger shift changes how the everyday world is seen and is linked to psychoactive substances.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t4
+    text_en: A very strong "shift" is said to move a person into another world.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t5
+    text_en: Madness is a "random and uncontrolled" shift.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t6
+    text_en: Magic is "conscious and controlled management" of shift.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t7
+    text_en: Three kinds of attention are listed after Castaneda.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t8
+    text_en: The second kind of attention has "up to 600 positions".
+- statement: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
+  revision: 3ff1babf03cfeb32bf2b4149813b2ecfd1e729d7e40a63fc5c14875544909df9
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t1
+    text_en: The lecture names "fragmentarity".
+  - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t2
+    text_en: After a strong shift the previous world and perception become unavailable.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t3
+    text_en: Only a memory remains, "or not even memories, if memory is not trained enough".
+  - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t4
+    text_en: In sleep, lucid dreaming, deep meditation or under psychotropic substances a person "may lose full self-identification together with memories".
+  - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t5
+    text_en: This loss is attributed to breaks in awareness, memory and perception.
+- statement: art-of-dreaming-first-gates-2020.assembly-point-substances
+  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t1
+    text_en: The lecture names psychoactive substances as a way of shifting the assembly point.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t2
+    text_en: Endogenous DMT is said to be produced during dreaming.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t3
+    text_en: The Japanese military stimulant philopon (methamphetamine) is said to have sharpened vision into the near infrared ("cat eyes").
+  - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t4
+    text_en: The lecture says "over one billion tablets" of philopon were produced in 1939-1945.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t5
+    text_en: These are the lecture's unreferenced claims.
+- statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
+  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t1
+    text_en: About half of the lecture is a Wikipedia-linked tour of the camera obscura in history (Mozi, Ibn al-Haytham, Roger Bacon).
+  - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t2
+    text_en: The same tour covers extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes).
+  - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t3
+    text_en: The lecture ends in the analogy "like a gravitating mass curving space, the assembly point gathers the world threads onto itself".
+  - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t4
+    text_en: The gravitating-mass passage is an analogy, not a derivation.
+- statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
+  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  theses:
+  - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda#t1
+    text_en: The assembly-point and cocoon lectures quote Carlos Castaneda at length ("The Wheel of Time", "The Power of Silence", "The Eagle's Gift").
+  - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda#t2
+    text_en: The assembly-point and cocoon lectures take the terms assembly point, cocoon, first/second/third attention and nagual from Castaneda.
+  - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda#t3
+    text_en: The Castaneda quotations are third-party copyrighted text.
+- statement: art-of-dreaming-first-gates-2020.cocoon-thesis
+  revision: 1b127d26a36f94171925977acd656d781c294964e564b89d9f1f89310c0002e8
+  theses:
+  - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t1
+    text_en: The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the universe.
+  - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t2
+    text_en: A living object's cocoon is mobile and has an assembly point.
+  - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t3
+    text_en: An inanimate object's cocoon is static.
+  - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t4
+    text_en: The world "consists of unevenly distributed information in space".
+  - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t5
+    text_en: The density gradient of that information forms the threads.
+- statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
+  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  theses:
+  - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t1
+    text_en: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical).
+  - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t2
+    text_en: The bodies from Anahata to Sahasrara form the "monad".
+  - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t3
+    text_en: The cocoon lecture refers to the author's tarot book and Udemy tarot course for the detail.
+  - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t4
+    text_en: The cocoon lecture embeds a four-part YouTube seminar "Basics of extrasensory perception".
+  - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t5
+    text_en: The cocoon lecture embeds the lecture "Tarot as a science" (Saint Petersburg).
+- statement: art-of-dreaming-first-gates-2020.cocoon-channels
+  revision: 112b4f6b23123779cd6a2725564576410defa854dd530017749bbf4ab40dc077
+  theses:
+  - id: art-of-dreaming-first-gates-2020.cocoon-channels#t1
+    text_en: The cocoon lecture states that the "15th system channel" exists only on Earth.
+  - id: art-of-dreaming-first-gates-2020.cocoon-channels#t2
+    text_en: The 15th system channel is one of 22 system channels making up the planet's "Genius".
+  - id: art-of-dreaming-first-gates-2020.cocoon-channels#t3
+    text_en: The 3rd channel leads outward to the "Genius of the Solar System".
+  - id: art-of-dreaming-first-gates-2020.cocoon-channels#t4
+    text_en: Each system channel is described by the glyphs of one Major Arcanum.
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
+  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  theses:
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis#t1
+    text_en: The lecture "Eleven or all twelve dimensions of your consciousness" has hub date 2020-09-28 and 560 lines.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis#t2
+    text_en: The lecture starts from the Blue Brain result in Frontiers in Computational Neuroscience (structures of up to 11 dimensions in a simulated cortical column).
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis#t3
+    text_en: The lecture itself explains that "dimension" there is a mathematical term for how many elements each element is connected to.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis#t4
+    text_en: The lecture presents the pineal gland as "the organ of multidimensional perception".
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis#t5
+    text_en: The lecture presents DMT made in REM sleep as the key to dreaming.
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
+  revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
+  theses:
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t1
+    text_en: The lecture gives a textbook-style account of the pineal gland.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t2
+    text_en: The lecture states the pineal gland is not above 10x6x3 mm in size.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t3
+    text_en: The lecture states melatonin is made at night from tryptophan via serotonin.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t4
+    text_en: The lecture states "a short light pulse is sufficient" to interrupt melatonin production.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t5
+    text_en: The lecture states peak melatonin secretion at puberty and decline with age.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t6
+    text_en: These parts are ordinary physiology retold without references.
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
+  revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
+  theses:
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t1
+    text_en: The lecture contains health claims that must not be repeated.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t2
+    text_en: The lecture claims fluoride in toothpaste and water "calcifies" the pineal gland.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t3
+    text_en: The lecture claims dental amalgam should be removed.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t4
+    text_en: The lecture claims vaccines "generally contain mercury derivatives" and should be analysed "especially for children".
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t5
+    text_en: The lecture claims mercury is removed "within two years" by daily chlorella, wheatgrass and spirulina.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t6
+    text_en: The lecture claims cilantro removes mercury from brain tissue.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t7
+    text_en: The lecture claims a Chizhevsky ioniser is "necessary for decalcification of the pineal gland".
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t8
+    text_en: The lecture mentions melatonin drugs in cancer treatment.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t9
+    text_en: These health claims are not supported by clinical evidence.
+- statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
+  revision: 42a828782d98d78a85f6c1f843f0d5811550789e0568d31b33453314da589361
+  theses:
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t1
+    text_en: The lecture calls DMT "a hormone generated by the pineal gland" active in REM sleep.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t2
+    text_en: The lecture retells the history of DMT (Manske 1931, Szara).
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t3
+    text_en: The lecture retells ayahuasca use.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t4
+    text_en: The lecture retells a placebo-controlled EEG study with 13 participants receiving intravenous DMT (alpha suppressed, theta increased).
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t5
+    text_en: The lecture retells cell-culture work attributed to A. Szabo on sigma-1 receptors and hypoxia.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t6
+    text_en: That the human pineal gland makes DMT in dream-relevant amounts is not established.
+  - id: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt#t7
+    text_en: The lecture states the pineal DMT claim as fact.
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-lecture
+  revision: db5ed2e4210b987b94fbc361e55ae14072267fc1056d6d0c951ded3a88661f00
+  theses:
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture#t1
+    text_en: The lecture "Adrenochrome or how to become a superhuman" has hub date 2020-09-25.
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture#t2
+    text_en: The lecture claims adrenochrome, an oxidation product of adrenaline, crosses the blood-brain barrier.
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture#t3
+    text_en: The lecture claims adrenochrome switches the brain into a "fourth basic working mode called the magical state".
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture#t4
+    text_en: The lecture claims the magical state is obtainable by lowering tissue oxygen after changing blood pH through controlled breathing.
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture#t5
+    text_en: 'The lecture lists four states studied in the course: wakefulness, sleep, lucid dreams, magical states.'
+- statement: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage
+  revision: 2cc4de080de9c82a73d7f2d77227db8d87df42f95c7fc63d055cd69c9da318ce
+  theses:
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage#t1
+    text_en: The adrenochrome lecture contains a passage alleging that a ruling elite obtains adrenochrome from the blood of terrorised children.
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage#t2
+    text_en: This passage is a known conspiracy narrative.
+  - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage#t3
+    text_en: The passage is a reputational hazard for any campaign that links to the hub.
+- statement: art-of-dreaming-first-gates-2020.consciousness-ans-lecture
+  revision: f466e9c489790040d13a1064cbeccf6b5193721a422b2b8db4d1ca314e00d947
+  theses:
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t1
+    text_en: The lecture "Consciousness, access to the subconscious and direct control of the body's autonomic nervous system" has hub date 2020-12-06.
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t2
+    text_en: The lecture builds on Kox et al., PNAS, "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans".
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t3
+    text_en: The lecture builds on a NeuroImage study of Wim Hof.
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t4
+    text_en: The lecture adds the story of Porfiry Ivanov.
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t5
+    text_en: The lecture concludes that access to the autonomic system has an "electrochemical nature".
+  - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t6
+    text_en: The lecture says this access is reached through hyperventilation, cold, breath-holding and meditation.

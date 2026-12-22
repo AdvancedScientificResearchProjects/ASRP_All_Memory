@@ -1,0 +1,119 @@
+format: asrp.memory/vnext-theses-1
+entity: school-hub-tech-and-research-articles-2025-2026
+statements:
+- statement: school-hub-tech-and-research-articles-2025-2026.what-it-is
+  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t1
+    text_en: This is a collection neuron for 21 hub items of 2025-2026 outside the esoteric layer.
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t2
+    text_en: The collection holds five beginner electronics lessons in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics).
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t3
+    text_en: 'The collection holds embedded-systems pieces: QNX profiling with Intel SEAPI, and the Japanese TRON OS.'
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t4
+    text_en: The collection holds nine AI-agent and LLM articles (Google ADK, Docling, LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure).
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t5
+    text_en: The collection holds four programmable-telephony articles (Jambonz voice AI and the "Production telephony systems" series).
+  - id: school-hub-tech-and-research-articles-2025-2026.what-it-is#t6
+    text_en: The collection holds one review article on neurointerfaces.
+- statement: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
+  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t1
+    text_en: Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first person by Mykhailo Kapustin.
+  - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t2
+    text_en: Mykhailo Kapustin introduces himself in these articles as co-founder and CTO of ASRP.
+  - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t3
+    text_en: Three telephony articles were added to the hub directly rather than migrated from the school CMS.
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
+  revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science#t1
+    text_en: The Docling article says the tool was explored while "automating academic submission workflows".
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science#t2
+    text_en: The Docling article says the workflows are for "a new-generation academic journal named ASRP.science".
+- statement: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
+  revision: a60b37a8e5872ae24b7c140370c746e16c818280e36ae7c71a7421c134ebe2a9
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course#t1
+    text_en: '"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects and testing LLM agents in EdTech.'
+  - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course#t2
+    text_en: The article invites readers to the author's course on building agents.
+- statement: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
+  revision: 0075efdfe3f6353f9c5f7c0dfca7c16655667abd20f3d04c41f3bcca0cb28d6f
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams#t1
+    text_en: The Jambonz article describes the author's research interests as artificial intelligence, neurointerfaces and cognitive technologies.
+  - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams#t2
+    text_en: The Jambonz article lists "including dream analysis and modeling human perception" among the author's research interests.
+- statement: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
+  revision: 2c698461b9a04d71f183ede2a6c3f33232c4d35b194fe3f8404286538d56c6a6
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t1
+    text_en: '"Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids" has no publish date in metadata and no author.'
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t2
+    text_en: The article is a literature review.
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t3
+    text_en: The article says implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial scarring.
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t4
+    text_en: The article says the Utah array records stably for 1-2 years with channels declining.
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t5
+    text_en: The article proposes biohybrid interfaces based on autologous neural organoids as a future direction.
+  - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review#t6
+    text_en: The article reports no ASRP experiment.
+- statement: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims
+  revision: 0e48901bff04e06a4142494b66beb0846f8426cdf6e90e2c964beba032d74fec
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t1
+    text_en: '"Time as medicine: prospective ASRP research in biomedicine" is a hub article of 76 lines with no publish date in metadata.'
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t2
+    text_en: 'The article describes "temporal medicine": carriers such as cells or blood plasma processed in "hyperbolically modulated fields" to change the local rate of biological processes.'
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t3
+    text_en: The article names regeneration, oncology, transplantology and physiotherapy as possible uses.
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t4
+    text_en: The article says "our pilot tests are striking".
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t5
+    text_en: The article says the concept is hypothetical and that "early-stage research requires verification in controlled trials".
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t6
+    text_en: The article says the concept draws on Kozyrev and on a "purely speculative" idea of Chernobrov.
+  - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims#t7
+    text_en: The article gives no data.
+- statement: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
+  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons#t1
+    text_en: The five Russian electronics lessons are short beginner texts with numbered references.
+  - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons#t2
+    text_en: Four of the five electronics lessons are dated 2025-08-10.
+  - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons#t3
+    text_en: Each electronics lesson is attached to a different course id (microelectronics, communication protocols, embedded systems).
+  - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons#t4
+    text_en: The electronics lessons carry no author.
+- statement: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
+  revision: bf98f063973427f794f4f9a7f8892ef440a26d7bb4b4d4b29ac666feec188153
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t1
+    text_en: The Docling article calls Docling an open-source project 'designed for linguists, researchers, and digital humanists'.
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t2
+    text_en: The Docling article describes a paper in Docling as a knowledge graph.
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t3
+    text_en: The Docling README describes a general document-conversion toolkit started by IBM Research Zurich.
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t4
+    text_en: The Docling README does not mention linguists.
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t5
+    text_en: The Docling README's documents link items to parents and children (a tree).
+  - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph#t6
+    text_en: The Docling README has no statement that any node can link to any other.
+- statement: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row
+  revision: 352d69e7d66e848b75d311d8cfd127dff7b92821d2567b954068e1f910747a64
+  theses:
+  - id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row#t1
+    text_en: The LM Studio guide's table gives '~8-12' tokens per second for a 27B 4-bit model on an RTX 4090.
+  - id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row#t2
+    text_en: The LM Studio guide names the model 'Gemini 2-27B (NVIDIA blog)'.
+  - id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row#t3
+    text_en: The NVIDIA blog cited shows 8.2 tokens/s at 90% GPU offload and 39 tokens/s at 100% for Gemma 2 27B.
+  - id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row#t4
+    text_en: The NVIDIA blog's CPU-only value is 2.1 tokens/s.
+  - id: school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row#t5
+    text_en: The NVIDIA blog shows no '8-12' range.

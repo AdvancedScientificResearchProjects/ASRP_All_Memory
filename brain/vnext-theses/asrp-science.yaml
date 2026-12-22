@@ -1,0 +1,174 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-science
+statements:
+- statement: asrp-science.self-published-journal
+  revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
+  theses:
+  - id: asrp-science.self-published-journal#t1
+    text_en: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082.
+  - id: asrp-science.self-published-journal#t2
+    text_en: An earlier README of the journal repository called the journal peer-reviewed.
+  - id: asrp-science.self-published-journal#t3
+    text_en: The journal repository holds no reviewer, editor, review report, submission date or acceptance date.
+  - id: asrp-science.self-published-journal#t4
+    text_en: No ISSN was found as of 2026-07.
+  - id: asrp-science.self-published-journal#t5
+    text_en: Peer review is not documented.
+  - id: asrp-science.self-published-journal#t6
+    text_en: 'RULE: do NOT write ''peer-reviewed''.'
+- statement: asrp-science.s-jrn-3
+  revision: e1a225e64eade8312c2d5ce91d1efd694a91ba1fc3ae48dd67a5451a9791a9da
+  theses:
+  - id: asrp-science.s-jrn-3#t1
+    text_en: 'Claim for article 001 (Inspira-X): statistically significant positive effect; ''practically unattainable by other methods''.'
+  - id: asrp-science.s-jrn-3#t2
+    text_en: Article 001 reports SpO2 94.2 to 98.0, N=77.
+  - id: asrp-science.s-jrn-3#t3
+    text_en: The article does not describe a comparison arm or statistical method.
+  - id: asrp-science.s-jrn-3#t4
+    text_en: The article provides no ethics statement or raw data.
+  - id: asrp-science.s-jrn-3#t5
+    text_en: 5 of 12 percentages do not recompute from their own before/after.
+- statement: asrp-science.s-jrn-4
+  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
+  theses:
+  - id: asrp-science.s-jrn-4#t1
+    text_en: 'Claim for article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent.'
+  - id: asrp-science.s-jrn-4#t2
+    text_en: The article's text itself says it is not proof.
+  - id: asrp-science.s-jrn-4#t3
+    text_en: The only significant blind detector has p=0.027, which does not survive Bonferroni.
+  - id: asrp-science.s-jrn-4#t4
+    text_en: External replication is excluded.
+  - id: asrp-science.s-jrn-4#t5
+    text_en: Section 10 of the article says no ethics-committee approval or documented donor consent is on record for the plasma line.
+  - id: asrp-science.s-jrn-4#t6
+    text_en: The patent is an application not granted.
+  - id: asrp-science.s-jrn-4#t7
+    text_en: OSF yeast is unavailable (HTTP 401).
+- statement: asrp-science.s-jrn-5
+  revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
+  theses:
+  - id: asrp-science.s-jrn-5#t1
+    text_en: 'Claim for article 002 (reincarnation): a scientific paradigm.'
+  - id: asrp-science.s-jrn-5#t2
+    text_en: The article admits 'absence of unambiguous empirical proof'.
+  - id: asrp-science.s-jrn-5#t3
+    text_en: The fifth aspect is self-declared speculative.
+  - id: asrp-science.s-jrn-5#t4
+    text_en: The article reports no experiment.
+  - id: asrp-science.s-jrn-5#t5
+    text_en: No full English text is available.
+- statement: asrp-science.oq-jrn-1
+  revision: 8ebba7bb90358740cb104e1b733159c73327a0932972e379ba70fecae7dc34e0
+  theses:
+  - id: asrp-science.oq-jrn-1#t1
+    text_en: 'Article 001: 5 of 12 percentages do not recompute from their own before/after (RR 32.00 % vs 27.6 %; QoL table 2 19.11 % vs 27.6 %; QoL table 3 28.48 % vs 33.2 % etc.).'
+  - id: asrp-science.oq-jrn-1#t2
+    text_en: Article 001 text says '>25 %' against -24.70 %.
+  - id: asrp-science.oq-jrn-1#t3
+    text_en: The Inspira-X row of table 4 differs from tables 1-2.
+  - id: asrp-science.oq-jrn-1#t4
+    text_en: The comparison 'arms' are undescribed.
+  - id: asrp-science.oq-jrn-1#t5
+    text_en: The article describes no statistical method.
+  - id: asrp-science.oq-jrn-1#t6
+    text_en: The article includes no ethics statement for a sample including children and older adults.
+  - id: asrp-science.oq-jrn-1#t7
+    text_en: The article date 13 September 2025 differs from the DOI year 2026 and the DB date 2026-04-11.
+- statement: asrp-science.oq-jrn-3
+  revision: aedf62d6baff1a5f31cd00c3adb8c06fc3a3ccba6bb100a5777e57f87062aeb8
+  theses:
+  - id: asrp-science.oq-jrn-3#t1
+    text_en: Article 003 says 'confirmed' in section 6 and reports loss of significance after correction in section 3.
+  - id: asrp-science.oq-jrn-3#t2
+    text_en: Article 003 says 'preregistered prior to data collection'.
+  - id: asrp-science.oq-jrn-3#t3
+    text_en: Reference [1] is a general framework registration and reference [2] (yeast) is unavailable.
+  - id: asrp-science.oq-jrn-3#t4
+    text_en: Figure 1 shows a Groq detector at 33.3 % not mentioned in the text.
+  - id: asrp-science.oq-jrn-3#t5
+    text_en: The dates are cover June, Crossref 2026-07-18 and DB 2026-07-19.
+  - id: asrp-science.oq-jrn-3#t6
+    text_en: Article 002 is labelled 'Issue No.2' while 003 labels it 'Issue 1 - Article 2'.
+  - id: asrp-science.oq-jrn-3#t7
+    text_en: Article 002 (May) cites empirical correlates in plants and plasma, while 003 (June) says plant photos carry no evidential force.
+- statement: asrp-science.site-no-editorial-pages
+  revision: cbbd0f77bcf1e5d6d3553fd5641b188762d4970d688f1130b3325dc277be037c
+  theses:
+  - id: asrp-science.site-no-editorial-pages#t1
+    text_en: The 2026-07-09 crawl of asrp.science found a 4-5 item navigation.
+  - id: asrp-science.site-no-editorial-pages#t2
+    text_en: The crawl found no editorial board, author instructions, issue archive or contacts page.
+- statement: asrp-science.003-patent-holder-wording
+  revision: 74d3b51dd1a3144d9d4a17fd18e1863fa7b658babd7007f85f1d72c6eec51ff3
+  theses:
+  - id: asrp-science.003-patent-holder-wording#t1
+    text_en: Article 003 section 11 discloses a conflict of interest.
+  - id: asrp-science.003-patent-holder-wording#t2
+    text_en: Article 003 says FBHFS is protected by patent application KZ 2025/1095.1 with 'rights holder ASRP LLP'.
+  - id: asrp-science.003-patent-holder-wording#t3
+    text_en: The applicants of the patent application are individuals.
+  - id: asrp-science.003-patent-holder-wording#t4
+    text_en: The 'rights holder ASRP LLP' wording contradicts the registry documents.
+- statement: asrp-science.header-date-2025-09-13
+  revision: c4d0f7ba80b1d85cacd375683767b9f476733d73c8f62df019b014338c7deb29
+  theses:
+  - id: asrp-science.header-date-2025-09-13#t1
+    text_en: The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025".
+  - id: asrp-science.header-date-2025-09-13#t2
+    text_en: The journal record of article 001 is dated 2026-04-11.
+- statement: asrp-science.three-doi-articles
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
+  theses:
+  - id: asrp-science.three-doi-articles#t1
+    text_en: The journal documents folder holds three articles.
+  - id: asrp-science.three-doi-articles#t2
+    text_en: The three DOIs are 10.66082/asrp-2026-001 (Inspira-X), 10.66082/asrp-2026-002 (reincarnation) and 10.66082/asrp-2026-003 (chrono-regulatory hyperbolic field).
+- statement: asrp-science.crossref-records-typed-dataset
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  theses:
+  - id: asrp-science.crossref-records-typed-dataset#t1
+    text_en: 'Web check 2026-11-20: Crossref prefix 10.66082 belongs to member ''Advanced Scientific Research Projects LLC'' (member id 55651).'
+  - id: asrp-science.crossref-records-typed-dataset#t2
+    text_en: The three DOIs resolve in Crossref with container title 'ASRP Science'.
+  - id: asrp-science.crossref-records-typed-dataset#t3
+    text_en: The three DOIs are typed as record type 'dataset', not 'journal-article'.
+  - id: asrp-science.crossref-records-typed-dataset#t4
+    text_en: The three Crossref records have no ISSN and no issue date.
+  - id: asrp-science.crossref-records-typed-dataset#t5
+    text_en: The three Crossref records have 0 deposited references and cited-by 0.
+  - id: asrp-science.crossref-records-typed-dataset#t6
+    text_en: Crossref registration is a paid membership service and is not a review or indexing of content.
+- statement: asrp-science.external-venues-summary-2026-11-20
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  theses:
+  - id: asrp-science.external-venues-summary-2026-11-20#t1
+    text_en: Web check 2026-11-20 covered the venues of six ASRP-authored papers published outside ASRP.science.
+  - id: asrp-science.external-venues-summary-2026-11-20#t2
+    text_en: The six venues are Brain and Nerves / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and Finance / Opast 2025.
+  - id: asrp-science.external-venues-summary-2026-11-20#t3
+    text_en: All six DOIs resolve in Crossref.
+  - id: asrp-science.external-venues-summary-2026-11-20#t4
+    text_en: None of the six journals is in DOAJ or has an NLM Catalog record.
+  - id: asrp-science.external-venues-summary-2026-11-20#t5
+    text_en: Crossref shows cited-by 0 for all six.
+  - id: asrp-science.external-venues-summary-2026-11-20#t6
+    text_en: The five papers with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33).
+  - id: asrp-science.external-venues-summary-2026-11-20#t7
+    text_en: Only the Moscow Economic Journal has a national listing (VAK K3, RINC).
+- statement: asrp-science.site-counters-2026-11-21
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  theses:
+  - id: asrp-science.site-counters-2026-11-21#t1
+    text_en: Live asrp.science (2026-11-21) lists the three DOI texts with three unlabeled counters each.
+  - id: asrp-science.site-counters-2026-11-21#t2
+    text_en: Counters for reincarnation (2026-05-17) are 0, 0, 71221.
+  - id: asrp-science.site-counters-2026-11-21#t3
+    text_en: Counters for chrono-regulatory report (2026-07-19) are 0, 0, 70321.
+  - id: asrp-science.site-counters-2026-11-21#t4
+    text_en: Counters for Inspira-X (2026-04-11) are 0, 0, 71748.
+  - id: asrp-science.site-counters-2026-11-21#t5
+    text_en: What the third counter measures is not stated.
+  - id: asrp-science.site-counters-2026-11-21#t6
+    text_en: The site does not call itself peer-reviewed.

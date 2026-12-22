@@ -1,0 +1,104 @@
+format: asrp.memory/vnext-theses-1
+entity: era-2020-school
+statements:
+- statement: era-2020-school.first-gates-course-2020
+  revision: 00b4031df7457d4451b45e40bd4a88e6b501b207ec69cba1f74b9aaeb0eeeb31
+  theses:
+  - id: era-2020-school.first-gates-course-2020#t1
+    text_en: The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-08-08.
+  - id: era-2020-school.first-gates-course-2020#t2
+    text_en: Later articles announce the course as a past event.
+- statement: era-2020-school.course-format-and-price
+  revision: e168bd4426a10882a6094af1c274ca336ba6e2eb93ff311e8e09ac9dffdf1dc2
+  theses:
+  - id: era-2020-school.course-format-and-price#t1
+    text_en: '"The Art of Dreaming - the First Gates" is a six-week weekend course.'
+  - id: era-2020-school.course-format-and-price#t2
+    text_en: '"The Art of Dreaming - the First Gates" has a stated price of 0.685 XAU (stated equivalent 999 GBP).'
+  - id: era-2020-school.course-format-and-price#t3
+    text_en: '"Artifacts | Amulets" is a four-week weekend course.'
+  - id: era-2020-school.course-format-and-price#t4
+    text_en: '"Artifacts | Amulets" has a stated price of 0.476 XAU (stated equivalent 699 GBP).'
+  - id: era-2020-school.course-format-and-price#t5
+    text_en: The article states prices in troy ounces of gold with a GBP equivalent.
+  - id: era-2020-school.course-format-and-price#t6
+    text_en: The article does not say payment was made in gold.
+- statement: era-2020-school.daat-artifact-auction-2020
+  revision: 9071e959edaf68ce984a0dc00f251bfd6870b201da975dc1db73e84759065105
+  theses:
+  - id: era-2020-school.daat-artifact-auction-2020#t1
+    text_en: In 2020 an artifact called "Daat or Artificial Sephira" was auctioned on Banchenko's personal Facebook profile.
+  - id: era-2020-school.daat-artifact-auction-2020#t2
+    text_en: This is the earliest located use of the name DAAT.
+  - id: era-2020-school.daat-artifact-auction-2020#t3
+    text_en: The text does not identify it with the later DAAT Crystal product.
+- statement: era-2020-school.covid-article-published-2020-10-09
+  revision: 32a521c994778640f791cb8acc0b4dea8c35ce87034bba01badfcea0ee9f5e3d
+  theses:
+  - id: era-2020-school.covid-article-published-2020-10-09#t1
+    text_en: The article describes the 2020 school and artifact auction.
+  - id: era-2020-school.covid-article-published-2020-10-09#t2
+    text_en: The article concerns Covid-19 and creating courses.
+  - id: era-2020-school.covid-article-published-2020-10-09#t3
+    text_en: The article is dated 2020-10-09 in the media archive metadata.
+- statement: era-2020-school.press-mentions-2021-2024
+  revision: c9d9c22220224df73bb0a5b6512146570fa7069ca85aede288f6155961d9b734
+  theses:
+  - id: era-2020-school.press-mentions-2021-2024#t1
+    text_en: The press archive holds 29 third-party mentions.
+  - id: era-2020-school.press-mentions-2021-2024#t2
+    text_en: The mentions are dated 2021-08-10 to 2024-06-10.
+  - id: era-2020-school.press-mentions-2021-2024#t3
+    text_en: The dates are in each mention's meta.yaml, line 5.
+- statement: era-2020-school.channels-17-15-daat-artifact
+  revision: 3c1510b4048f1a1646f9435f69e830f44a965ab625d174937ab01b7b34edd992
+  theses:
+  - id: era-2020-school.channels-17-15-daat-artifact#t1
+    text_en: A 2020-10-09 article says the artifact 'Daat or Artificial Sephira' contains the frequencies of two channels of the 'Earth Genius'.
+  - id: era-2020-school.channels-17-15-daat-artifact#t2
+    text_en: The two channels are the seventeenth and the fifteenth.
+  - id: era-2020-school.channels-17-15-daat-artifact#t3
+    text_en: The artifact was auctioned on the author's personal Facebook profile.
+  - id: era-2020-school.channels-17-15-daat-artifact#t4
+    text_en: The author writes that he had not planned practice on the fifteenth channel for his course 'Artifacts'.
+  - id: era-2020-school.channels-17-15-daat-artifact#t5
+    text_en: The author writes that he included the fifteenth channel because of his illness.
+- statement: era-2020-school.system-channels-are-arcana
+  revision: 5cb455c52f56c939a0b2ad7324f282967f9a7eaedb74b7a69bad416c3a505cc7
+  theses:
+  - id: era-2020-school.system-channels-are-arcana#t1
+    text_en: 2020-era school articles describe 22 numbered 'system channels' of the Earth.
+  - id: era-2020-school.system-channels-are-arcana#t2
+    text_en: Each system channel is shown by one Major Arcanum of the tarot.
+  - id: era-2020-school.system-channels-are-arcana#t3
+    text_en: The 15th and 17th channels are named explicitly.
+  - id: era-2020-school.system-channels-are-arcana#t4
+    text_en: The publish date of these documents is a bulk import time.
+  - id: era-2020-school.system-channels-are-arcana#t5
+    text_en: Only 'after 2020-08' is safe as a date, since the First Gates course is cited as past.
+- statement: era-2020-school.first-published-on-medium-facebook
+  revision: b416fb4b89455f3d6642a10dbfa5afcb3231cc2f732ab4d94b38ba05403b94de
+  theses:
+  - id: era-2020-school.first-published-on-medium-facebook#t1
+    text_en: The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles.
+  - id: era-2020-school.first-published-on-medium-facebook#t2
+    text_en: One example reads "first publication of this material was on Medium on 14 November 2020".
+  - id: era-2020-school.first-published-on-medium-facebook#t3
+    text_en: The hub publish dates of that layer share an identical time of day, a sign of bulk import.
+  - id: era-2020-school.first-published-on-medium-facebook#t4
+    text_en: Day-level dates for that layer are only approximate.
+- statement: era-2020-school.thread-2020-to-2026
+  revision: cfb2f392189f9155a0d45cefe1360c29e1bb1f8d1b38936fa0f8e10499708110
+  theses:
+  - id: era-2020-school.thread-2020-to-2026#t1
+    text_en: The same four ideas run from the 2020 school texts to the 2025-2026 research texts.
+  - id: era-2020-school.thread-2020-to-2026#t2
+    text_en: 'Idea one: a made object meant to have a "registrable" effect on a person (2020 artifact definition; 2026 DAAT study).'
+  - id: era-2020-school.thread-2020-to-2026#t3
+    text_en: 'Idea two: a crystal grown in a device (2020 "DAAT Ver. 2.0 grown in the magic machine"; 2026 "crystals grown under conditions that generate complex morphology").'
+  - id: era-2020-school.thread-2020-to-2026#t4
+    text_en: 'Idea three: numbered channels (2020 system channels as arcana; later channel numbering in field experiments).'
+  - id: era-2020-school.thread-2020-to-2026#t5
+    text_en: 'Idea four: the body''s centres (2020 chakras "like computer ports"; 2025 chakras as neuro-endocrine nodes).'
+  - id: era-2020-school.thread-2020-to-2026#t6
+    text_en: The tone changes from assertion in 2020 to hypothesis with stated limits in 2025-2026.

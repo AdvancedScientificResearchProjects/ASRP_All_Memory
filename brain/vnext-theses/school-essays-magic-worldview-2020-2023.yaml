@@ -1,0 +1,181 @@
+format: asrp.memory/vnext-theses-1
+entity: school-essays-magic-worldview-2020-2023
+statements:
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t1
+    text_en: This is a collection neuron for the essays of the 2020-2023 school layer on the hub.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t2
+    text_en: The collection covers essays that are neither course lessons with their own neuron nor the "way home" series.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t3
+    text_en: The collection holds worldview essays, the caste series, service descriptions and memoir pieces.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t4
+    text_en: All collected pieces are signed or attributable to Denis Banchenko by byline or first-person voice.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t5
+    text_en: The corpus digest files about 22 hub articles here.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t6
+    text_en: The corpus digest's essay table has 19 entries, counting the two parts of "For the chosen ones" separately.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t7
+    text_en: The corpus digest adds "Totem", "Know your caste" and "You have the right" to the essay table.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t8
+    text_en: The writer's count was 21.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t9
+    text_en: The pieces were first posted on Facebook/Medium.
+  - id: school-essays-magic-worldview-2020-2023.what-it-is#t10
+    text_en: Hub dates run 2020-09-18 to 2023-06-30.
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+    text_en: '"Does magic exist" (2023-02-20) argues that disbelief in magic is like disbelief in unseen radio waves.'
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+    text_en: Its earlier two-part Russian version "For the chosen ones" (2020-12-20, 2020-12-25) argues that disbelief in magic is like disbelief in unseen radio waves.
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+    text_en: '"Does magic exist" and its earlier version "For the chosen ones" give an expanded definition of magic as changing surrounding space and objects by one''s own means.'
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+    text_en: '"Does magic exist" and "For the chosen ones" retell the Semmelweis story as a parable of rejected knowledge.'
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+    text_en: '"Does magic exist" and "For the chosen ones" quote Castaneda''s four enemies (fear, clarity, strength, old age).'
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+    text_en: '"Does magic exist" and "For the chosen ones" say magic lacks people able to build "magical machines", artifacts and devices.'
+  - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+    text_en: '"Does magic exist" and "For the chosen ones" ask "how will you study bacteria without a microscope".'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+    text_en: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists as "facts" the Kaznacheev-Mikhailova book on ultra-weak emissions (1981).'
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+    text_en: The same text lists as "facts" the two-volume "Electromagnetic fields in the biosphere" (1984).
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+    text_en: The same text lists as "facts" a 2019 article in the Russian Defence Ministry's "Army Collection" on "metacommunication".
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+    text_en: The same text lists as "facts" a US Justice Department record on a psychic consultant.
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+    text_en: The text repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological communication systems into a single network... this is the dream space".
+  - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+    text_en: The text repeats the claim that the dream space is "used for training psychokinetic skills".
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
+    text_en: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of yoga, music, reading and film.'
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
+    text_en: 'The text states: "Castaneda kept a dream diary."'
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
+    text_en: The text states that by recording dreams in a special way, when read, they shift a person's assemblage point to a position corresponding to that specific dream.
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
+    text_en: The text states that by rereading dream diaries, a person destabilizes the position of the assemblage point.
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
+    text_en: The text says this eases mastery of the art of dreaming.
+  - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
+    text_en: The text says contact between worlds is made "through dreams, that is, through Sephirah Netzach".
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.totem-2021#t1
+    text_en: '"Totem or magical animal of power" (2021-03-13, Artifacts course id) says everything "has an informational nature".'
+  - id: school-essays-magic-worldview-2020-2023.totem-2021#t2
+    text_en: The text says animals of one species share a super-consciousness called a totem.
+  - id: school-essays-magic-worldview-2020-2023.totem-2021#t3
+    text_en: The text says "magical civilizations" made idols or animal figurines "of a specific material" as an "access terminal" to the totem.
+  - id: school-essays-magic-worldview-2020-2023.totem-2021#t4
+    text_en: 'The text includes personal stories: a teacher with shamanic roots, an owl the author raised, an earthquake in childhood.'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t1
+    text_en: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic voice phenomena.'
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t2
+    text_en: The history covers Jurgenson, Raudive ("Breakthrough", 1968), Bacci and George Meek's "Spiricom".
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t3
+    text_en: The history ends with Tesla and Crookes.
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t4
+    text_en: The author writes "I continue a series of articles-posts" on "Magical Technologies".
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t5
+    text_en: The 2021 "Magical technologies - part one" opens "I begin a series".
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t6
+    text_en: Part one tells of the Taraz TV tower.
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t7
+    text_en: Part one compares the anti-ballistic "defence towers" of the film "Inhabited Island" to TV towers.
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t8
+    text_en: Part one says a "magical technology" of broadcasting states to people is in the hands of others.
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t9
+    text_en: Part one says the aim of those others is to suppress and control people.
+  - id: school-essays-magic-worldview-2020-2023.evp-2020#t10
+    text_en: Part one presents I.V. Smirnov's "psychoecology".
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+    text_en: Four 2020 texts set out the "caste" doctrine.
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+    text_en: The doctrine has three castes of people (workers, merchants, warriors) and a fourth of magi.
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+    text_en: Each caste is tied to the position of the assembly point at a chakra.
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+    text_en: The texts claim each caste is tied to physical differences in brain structure.
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+    text_en: The texts say a higher-caste person is said to "lose energy" when communicating with a lower one.
+  - id: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+    text_en: A paid "Know your caste" service is described, done extrasensorily or with a tarot spread.
+- statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
+  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t1
+    text_en: '"Know your caste" says the tarot deck is an artifact.'
+  - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t2
+    text_en: The text says each card "has a fine-material structure linked by one part of its range to one of the system channels of Gaia and by the other to the physical object itself".
+  - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t3
+    text_en: The text says the reader working with the deck gains access to the collective unconscious.
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.covid-essay-2020#t1
+    text_en: '"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020.'
+  - id: school-essays-magic-worldview-2020-2023.covid-essay-2020#t2
+    text_en: The essay says one "very powerful crystal artifact" had been sold at auction and one remained.
+  - id: school-essays-magic-worldview-2020-2023.covid-essay-2020#t3
+    text_en: The essay says the artifact "helped me a lot".
+  - id: school-essays-magic-worldview-2020-2023.covid-essay-2020#t4
+    text_en: The essay says that after breathing and consciousness practices from the dreaming course "the immune system reacted much faster than usual".
+  - id: school-essays-magic-worldview-2020-2023.covid-essay-2020#t5
+    text_en: These are personal health claims of the author.
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+    text_en: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation".'
+  - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+    text_en: '"The seductive mummy" cites a withdrawn Russian paper on reincarnation experiments.'
+  - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+    text_en: '"I see you" (2020-12-03) explains "vision" as seeing the energetic side of the world once the assembly point is fixed above Anahata.'
+  - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+    text_en: '"I see you" gives origin stories of lost civilisations (Mu, Atlanteans).'
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+    text_en: '"When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation of Castaneda''s "The Art of Dreaming" changed the author''s understanding.'
+  - id: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+    text_en: '"When everything fell into place" tells how the reading started group experiments.'
+  - id: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+    text_en: '"Hard in learning, easy in space" (2023-06-30, RU, 3 long lines) is an unfinished memoir of moving to Baikonur.'
+  - id: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+    text_en: '"The path to the spirit, or the warrior''s way" (2022-08-07) mentions work on a comic script from the author''s life.'
+  - id: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+    text_en: '"Why am I so complicated" (2020-09-18) defends long, dense writing.'
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  theses:
+  - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t1
+    text_en: Three texts are service or payment pages.
+  - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t2
+    text_en: '"Liberate yourself" (2021-01-22) is a paid service for removing attachment to another person.'
+  - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t3
+    text_en: '"Philosophy and the secret meaning - donation" (2021-01-08) has payment methods.'
+  - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t4
+    text_en: '"You have the right" (2020-11-03) is about the copyright registration of the tarot book and course.'
+  - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t5
+    text_en: Prices and payment details are not recorded here.

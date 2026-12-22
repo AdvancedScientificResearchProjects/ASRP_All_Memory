@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: grivtsova-method
+statements:
+- statement: grivtsova-method.definition
+  revision: 1ab7a01a4de38dddfb5858b4fdfa0458aac5872d6725345cb6a4df025b25c784
+  theses:
+  - id: grivtsova-method.definition#t1
+    text_en: Grivtsova stress diagnostics is a stress diagnosis and management method.
+  - id: grivtsova-method.definition#t2
+    text_en: 'It is publication #4, DOI 10.58372/2835-6276.1206.'
+  - id: grivtsova-method.definition#t3
+    text_en: It is listed under centre 'Strategy'.

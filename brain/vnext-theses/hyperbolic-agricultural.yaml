@@ -1,0 +1,439 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-agricultural
+statements:
+- statement: hyperbolic-agricultural.c21-claim
+  revision: 5af588938f491a2fc07309aafb14bb217ace248a8c2cf5e13e2dc2e53be3cd28
+  theses:
+  - id: hyperbolic-agricultural.c21-claim#t1
+    text_en: 'Claim: live field trials, Day-4+ measurements, double-blind.'
+  - id: hyperbolic-agricultural.c21-claim#t2
+    text_en: 'Claim: the agricultural study is the commercial basis of HFAS.'
+- statement: hyperbolic-agricultural.c21-no-results
+  revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
+  theses:
+  - id: hyperbolic-agricultural.c21-no-results#t1
+    text_en: The repo states 'no quantitative results exist yet'.
+  - id: hyperbolic-agricultural.c21-no-results#t2
+    text_en: The repo status is 'Protocol Complete, Equipment Setup Pending'.
+  - id: hyperbolic-agricultural.c21-no-results#t3
+    text_en: The terms 'field trial', 'Day 4' and 'double-blind' do not occur in the repo.
+  - id: hyperbolic-agricultural.c21-no-results#t4
+    text_en: HFAS is not mentioned, and the study 'asserts no separate IP claim'.
+- statement: hyperbolic-agricultural.c21-pilot
+  revision: ea2282a1126d72865c61b8a985bf4893be0e10b94d824b965067c9eb61ca4ec6
+  theses:
+  - id: hyperbolic-agricultural.c21-pilot#t1
+    text_en: Pilot reports are proxies, not an RCT.
+  - id: hyperbolic-agricultural.c21-pilot#t2
+    text_en: The 03.07 report is a 'Preliminary signal - non-confirmatory' (:8).
+  - id: hyperbolic-agricultural.c21-pilot#t3
+    text_en: In the 03.07 report control and treated frames are distinguishable at frame level (:91).
+  - id: hyperbolic-agricultural.c21-pilot#t4
+    text_en: The 03.07 report's plausibility argument is 'not proof' (:82).
+  - id: hyperbolic-agricultural.c21-pilot#t5
+    text_en: The blind LLM panel scored 51 %.
+  - id: hyperbolic-agricultural.c21-pilot#t6
+    text_en: 'RCT v8.3 is a design; all 13 cells are empty in article #11.'
+  - id: hyperbolic-agricultural.c21-pilot#t7
+    text_en: The v8.3 protocol text is not in the repo.
+  - id: hyperbolic-agricultural.c21-pilot#t8
+    text_en: 15,600 seeds is a computed design number.
+- statement: hyperbolic-agricultural.s-agr-1
+  revision: faf0365dcdd730227c1f2ad15cfe85e811d6db905b3e690ec521b7f22d6c3240
+  theses:
+  - id: hyperbolic-agricultural.s-agr-1#t1
+    text_en: No quantitative RCT results exist.
+  - id: hyperbolic-agricultural.s-agr-1#t2
+    text_en: Target ranges (T50 -20-40 %, germination +10-20 %) are plans, not data.
+  - id: hyperbolic-agricultural.s-agr-1#t3
+    text_en: No photo is assigned to any of the 13 RCT bins.
+  - id: hyperbolic-agricultural.s-agr-1#t4
+    text_en: CH19 and CH21 have 0 photos.
+- statement: hyperbolic-agricultural.s-agr-2
+  revision: 3eb32d07995f5f97ff4e71b080311dea91696166a32675ebab75117320edc71c
+  theses:
+  - id: hyperbolic-agricultural.s-agr-2#t1
+    text_en: 'Radish: in 10 of 10 runs a blind LLM chose the treated side.'
+  - id: hyperbolic-agricultural.s-agr-2#t2
+    text_en: Pixel metrics did not confirm the choice.
+  - id: hyperbolic-agricultural.s-agr-2#t3
+    text_en: This is one model series on one frame; runs are not independent.
+  - id: hyperbolic-agricultural.s-agr-2#t4
+    text_en: The p value is descriptive only.
+- statement: hyperbolic-agricultural.s-agr-3
+  revision: a16bcac1e41a7e6500121aa70e2aa3795b5d62f5ae401884979f0fdd5eb890af
+  theses:
+  - id: hyperbolic-agricultural.s-agr-3#t1
+    text_en: Pattern analysis of 52 frames (34 control / 18 treated) gives balanced accuracy 0.921 with permutation p=0.001.
+  - id: hyperbolic-agricultural.s-agr-3#t2
+    text_en: The blind LLM panel scored 51 % (chance).
+  - id: hyperbolic-agricultural.s-agr-3#t3
+    text_en: The pattern analysis is frame-level with leakage, which is admitted.
+  - id: hyperbolic-agricultural.s-agr-3#t4
+    text_en: The report verdict is 'distinguishable but not proof of effect' (pseudoreplication).
+  - id: hyperbolic-agricultural.s-agr-3#t5
+    text_en: Greenness on 02.07 was not reproduced.
+- statement: hyperbolic-agricultural.s-agr-4
+  revision: 108809187cc1d177f21c8891cb396b43f185555f8252893abf740822e23a022a
+  theses:
+  - id: hyperbolic-agricultural.s-agr-4#t1
+    text_en: 'Claim: an RCT on 6 crops and 8 substrates (protocol v8.3).'
+  - id: hyperbolic-agricultural.s-agr-4#t2
+    text_en: 'Claim: 15,600 seeds (13 groups x 200 x 6).'
+  - id: hyperbolic-agricultural.s-agr-4#t3
+    text_en: The v8.3 protocol text is not in the repo.
+  - id: hyperbolic-agricultural.s-agr-4#t4
+    text_en: 15,600 is a design number, not an executed experiment.
+- statement: hyperbolic-agricultural.s-agr-5
+  revision: f5d1acffdd6b65c4cf01c78f6fa363fedc5518e328882bf599797ef58a735715
+  theses:
+  - id: hyperbolic-agricultural.s-agr-5#t1
+    text_en: 'Claim: channel 14 (new cultivars) with >80 % survival in Mars/Moon regolith.'
+  - id: hyperbolic-agricultural.s-agr-5#t2
+    text_en: 'Claim: a crystal-mediated arm.'
+  - id: hyperbolic-agricultural.s-agr-5#t3
+    text_en: There are no data at all for this claim.
+  - id: hyperbolic-agricultural.s-agr-5#t4
+    text_en: The claim does not state which crystal is used.
+- statement: hyperbolic-agricultural.s-agr-6
+  revision: 4a1e9fba075f863afa697b3f83e5e4d8b01fe6cd4bca14c2baf80674ec53a79b
+  theses:
+  - id: hyperbolic-agricultural.s-agr-6#t1
+    text_en: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions.'
+  - id: hyperbolic-agricultural.s-agr-6#t2
+    text_en: The impressions are subjective, with post-hoc codes, and not blind.
+  - id: hyperbolic-agricultural.s-agr-6#t3
+    text_en: The impressions have 'zero evidential value'.
+- statement: hyperbolic-agricultural.s-agr-7
+  revision: f0a95f743f15edcad118df8bc7ad9a9b9654a8cd9a759ee5d4e85d291eb7a01f
+  theses:
+  - id: hyperbolic-agricultural.s-agr-7#t1
+    text_en: 'Not done: exp29 (set up 2026-06-29) growth-stage result.'
+  - id: hyperbolic-agricultural.s-agr-7#t2
+    text_en: The schedule is about 7 months.
+  - id: hyperbolic-agricultural.s-agr-7#t3
+    text_en: 'Issues #4-#8 are open.'
+  - id: hyperbolic-agricultural.s-agr-7#t4
+    text_en: There is no result yet.
+- statement: hyperbolic-agricultural.oq-agr-1
+  revision: e605e391986e9ebde91b3bf80d9da0326425f17d33302b1c6664c524a374d079
+  theses:
+  - id: hyperbolic-agricultural.oq-agr-1#t1
+    text_en: The protocol v8.3 text is absent from the repo.
+  - id: hyperbolic-agricultural.oq-agr-1#t2
+    text_en: The 15,600-seed goals and design cannot be traced to protocol v8.3.
+  - id: hyperbolic-agricultural.oq-agr-1#t3
+    text_en: Which crystal is in arm G7 (DAAT or other) is unresolved.
+  - id: hyperbolic-agricultural.oq-agr-1#t4
+    text_en: Further folder security-level placements are unresolved.
+- statement: hyperbolic-agricultural.oq-agr-2
+  revision: 0ca250fdbbcf768eb02f388db9463e2ae4208ec3be3fe9b01adb24bb52a0f81e
+  theses:
+  - id: hyperbolic-agricultural.oq-agr-2#t1
+    text_en: The July 2026 README says 'Protocol Complete, Equipment Setup Pending'.
+  - id: hyperbolic-agricultural.oq-agr-2#t2
+    text_en: Exp29, microscopy and the radish panel are in the repo, so the README status lags the work.
+  - id: hyperbolic-agricultural.oq-agr-2#t3
+    text_en: 'The plan schedule (issues #4-#8, June 2026 start) conflicts with the recorded absence of the main experiment.'
+  - id: hyperbolic-agricultural.oq-agr-2#t4
+    text_en: Diagrams are hot-linked from the old repo name.
+- statement: hyperbolic-agricultural.oq-agr-3
+  revision: 9ca92a8662bc6c85a72cfbacab7ba7225b70229549d841e6229950591d8e5333
+  theses:
+  - id: hyperbolic-agricultural.oq-agr-3#t1
+    text_en: The README says 'no quantitative results', while three reports contain numbers (pilot proxies, not RCT).
+  - id: hyperbolic-agricultural.oq-agr-3#t2
+    text_en: For microscopy frames 07-02 the report says 8 (3/5), while blind_key.tsv has 9 rows (3/6).
+  - id: hyperbolic-agricultural.oq-agr-3#t3
+    text_en: A radish frame is not in the 23-photo manifest.
+  - id: hyperbolic-agricultural.oq-agr-3#t4
+    text_en: Exp29 mixes in an 'experiment 17' without protocol.
+  - id: hyperbolic-agricultural.oq-agr-3#t5
+    text_en: Exp29 uses three group-code systems.
+- statement: hyperbolic-agricultural.llm-blind-panel-2026-06-16
+  revision: cc5c97d84e7021c78a923ffae3934b34cedf109d2df69f7820fadf7fbfcfa7af
+  theses:
+  - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16#t1
+    text_en: On 2026-06-16 a blind LLM panel judged one radish frame.
+  - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16#t2
+    text_en: 10/10 runs picked the treated side.
+  - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16#t3
+    text_en: Pixel metrics did not confirm the choice.
+- statement: hyperbolic-agricultural.pattern-embedding-2026-07-03
+  revision: bfe4b45f62f2f19679420e6fedbfeeffa0cf655ff0c6418a653cd407dd09f168
+  theses:
+  - id: hyperbolic-agricultural.pattern-embedding-2026-07-03#t1
+    text_en: The 2026-07-03 pattern-embedding analysis used DINOv2 with balanced accuracy 0.921 and p=0.001 at frame level.
+  - id: hyperbolic-agricultural.pattern-embedding-2026-07-03#t2
+    text_en: The report calls the estimate inflated.
+- statement: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
+  revision: 013552d4d333e75b4e27632c8935e27caa0f211c3a66885c7a56fc7749168be3
+  theses:
+  - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study#t1
+    text_en: The GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study is public.
+  - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study#t2
+    text_en: The repository's role is исследование, its language is Python and its last push was 2026-07-18.
+  - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study#t3
+    text_en: The repository belongs to this entity.
+- statement: hyperbolic-agricultural.photo-window-2026
+  revision: 169994a53d7b89e6e8de006f54f32f9e0486a60933dec8a3bf37ec1bf9c9e837
+  theses:
+  - id: hyperbolic-agricultural.photo-window-2026#t1
+    text_en: Preliminary photos span 2026-05-02..2026-06-10.
+  - id: hyperbolic-agricultural.photo-window-2026#t2
+    text_en: The 2026-07-07 working summary covers 'censor' sessions before a blind plant protocol.
+  - id: hyperbolic-agricultural.photo-window-2026#t3
+    text_en: On 2026-07-08 a batch 'earlier samples' (frames 29.06-02.07) was received.
+- statement: hyperbolic-agricultural.photo-set-labelled-pair
+  revision: 886d3ce29385aff42857bbcd4703e8f5ca48d968596d91e838e611b60b1f5735
+  theses:
+  - id: hyperbolic-agricultural.photo-set-labelled-pair#t1
+    text_en: The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgreen trays with no measurements.
+  - id: hyperbolic-agricultural.photo-set-labelled-pair#t2
+    text_en: Only one in-frame labelled irradiated-versus-control pair exists (2026-06-04, single replicate, channel unspecified).
+  - id: hyperbolic-agricultural.photo-set-labelled-pair#t3
+    text_en: In the control frame of that pair the tray shows heavy white mould, an uncontrolled confound.
+  - id: hyperbolic-agricultural.photo-set-labelled-pair#t4
+    text_en: CH19 and CH21 have zero photographs.
+- statement: hyperbolic-agricultural.exp29-design
+  revision: 6a216c5914b5b43cbbe866c8e1915e13262b72f24ee43e170b37b526527c5757
+  theses:
+  - id: hyperbolic-agricultural.exp29-design#t1
+    text_en: 'Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary) x watering water (irradiated / ordinary).'
+  - id: hyperbolic-agricultural.exp29-design#t2
+    text_en: Experiment 29 has groups 29.1-29.4, a 12-hour soak and coconut substrate mixed with ordinary water for all groups.
+  - id: hyperbolic-agricultural.exp29-design#t3
+    text_en: Watering water is frozen in all groups.
+  - id: hyperbolic-agricultural.exp29-design#t4
+    text_en: Seed irradiation is described as a 12-hour process.
+  - id: hyperbolic-agricultural.exp29-design#t5
+    text_en: The repository holds 17 set-up files and a handwritten protocol photo.
+  - id: hyperbolic-agricultural.exp29-design#t6
+    text_en: Experiment 29 has no outcome.
+- statement: hyperbolic-agricultural.radish-frame-design
+  revision: 1d3a92622a3a17390fbda4ecffca1dfab6d99c4523784c5babe9d4255c8db3cf
+  theses:
+  - id: hyperbolic-agricultural.radish-frame-design#t1
+    text_en: The radish blind panel used one top-down tray frame captured 2026-05-11.
+  - id: hyperbolic-agricultural.radish-frame-design#t2
+    text_en: The frame shows treated (CH17) trays on the right and control on the left in the same photograph.
+  - id: hyperbolic-agricultural.radish-frame-design#t3
+    text_en: One model family (Claude Opus 4.8) was run 5 times on the original frame and 5 times on the mirrored frame.
+  - id: hyperbolic-agricultural.radish-frame-design#t4
+    text_en: The mean confidence was 67 of 100.
+  - id: hyperbolic-agricultural.radish-frame-design#t5
+    text_en: The report says harvested biomass is 'tracked separately' and not used.
+  - id: hyperbolic-agricultural.radish-frame-design#t6
+    text_en: No biomass file is in the repository.
+- statement: hyperbolic-agricultural.substrate-matrix
+  revision: 823a841b615706d2acc3f05e7b9b888a8049530b1bd2040567843fccbe59e754
+  theses:
+  - id: hyperbolic-agricultural.substrate-matrix#t1
+    text_en: The planned design lists 8 substrates S0-S7.
+  - id: hyperbolic-agricultural.substrate-matrix#t2
+    text_en: The substrates are germination base, nutrient gauze, poor, medium, rich and stony soil, Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1).
+  - id: hyperbolic-agricultural.substrate-matrix#t3
+    text_en: The design plans 200 seeds per group and crop.
+  - id: hyperbolic-agricultural.substrate-matrix#t4
+    text_en: None of the planned substrate runs has been run.
+- statement: hyperbolic-agricultural.microscopy-07-03-details
+  revision: b1dfff0646ee5d10338f8014b5a9ec28d1916605312054e927b617e324504d73
+  theses:
+  - id: hyperbolic-agricultural.microscopy-07-03-details#t1
+    text_en: In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146.
+  - id: hyperbolic-agricultural.microscopy-07-03-details#t2
+    text_en: The control set (34 frames) had median nuclear area fraction 0.094.
+  - id: hyperbolic-agricultural.microscopy-07-03-details#t3
+    text_en: A negative-control classifier on brightness, zoom and colour alone scored 0.418 (p=0.79).
+  - id: hyperbolic-agricultural.microscopy-07-03-details#t4
+    text_en: The treated set is labelled 'channels 17+19 + transferred fractal'.
+  - id: hyperbolic-agricultural.microscopy-07-03-details#t5
+    text_en: The incoming-batch manifest records the researcher's correction that the frames captioned 17+19+fractal were channel 17 only.
+- statement: hyperbolic-agricultural.incoming-batch-2026-07-08
+  revision: af782c9fe5396789d3ba9b28451aa779399a3970bfddc583e029994f20ac1173
+  theses:
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t1
+    text_en: The batch staged on 2026-07-08 holds 16 macro growth photos of 2026-06-29.
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t2
+    text_en: The batch holds one first-day tray photo of 2026-07-01; a 20 MB clip is kept off the repository.
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t3
+    text_en: The batch holds 8 extra microscopy items.
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t4
+    text_en: Two of the microscopy items were supplied unlabeled by the researcher as a blind test.
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t5
+    text_en: Group labels are in three inconsistent coding systems.
+  - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t6
+    text_en: The requested analysis is not done.
+- statement: hyperbolic-agricultural.no-backer-object
+  revision: c7dc5aa9288437940684acfb0691e66a289d14e8b812e5580e16e61aff6f955c
+  theses:
+  - id: hyperbolic-agricultural.no-backer-object#t1
+    text_en: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest.
+  - id: hyperbolic-agricultural.no-backer-object#t2
+    text_en: The crops photographed are pea, chickpea, radish and broccoli microgreens grown in shop trays.
+  - id: hyperbolic-agricultural.no-backer-object#t3
+    text_en: No seed variety, supplier or batch is recorded.
+- statement: hyperbolic-agricultural.live-repo-2026-11-20
+  revision: f41957aa5200619bcaad1a455609aa23e694465d6fafe3103d85a07b50b3cea2
+  theses:
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t1
+    text_en: On 2026-11-20 the live GitHub repository is public.
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t2
+    text_en: The main branch is 3 commits ahead of the memory snapshot (895b26d).
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t3
+    text_en: Pull request 32 changed wording on the README and two guide pages and build tools.
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t4
+    text_en: The PR 32 wording says protocol v8.3 is 'complete as the previous README states'.
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t5
+    text_en: The PR 32 wording says the protocol v8.3 text 'is not in this repository'.
+  - id: hyperbolic-agricultural.live-repo-2026-11-20#t6
+    text_en: No data or report changed in that update.
+- statement: hyperbolic-agricultural.own-article-read-as-not-circular
+  revision: d50fcd24d743440e410c189038cff1f021e2f57e7bebce5f9540f34314715f1d
+  theses:
+  - id: hyperbolic-agricultural.own-article-read-as-not-circular#t1
+    text_en: The study's knowledge corner reads ASRP article 10.66082/asrp-2026-003.
+  - id: hyperbolic-agricultural.own-article-read-as-not-circular#t2
+    text_en: Article 10.66082/asrp-2026-003 reports this same study's plant experiments.
+  - id: hyperbolic-agricultural.own-article-read-as-not-circular#t3
+    text_en: The study's own argument file calls that article 'not an independent check'.
+  - id: hyperbolic-agricultural.own-article-read-as-not-circular#t4
+    text_en: 'All 20 findings drawn from the review of that article are marked circular: ''no''.'
+  - id: hyperbolic-agricultural.own-article-read-as-not-circular#t5
+    text_en: The 20 findings record shared authors yes, ASRP-affiliated yes and independent sources 0.
+- statement: hyperbolic-agricultural.report-own-limits-and-fix
+  revision: b565e5ac8524613ae01ea465a55cbd2f42214eff16b404cc6bb61efd508775eb
+  theses:
+  - id: hyperbolic-agricultural.report-own-limits-and-fix#t1
+    text_en: The 2026-07-03 pattern-embedding report prints the blind model panel's forced classification at 51 % (chance) beside its classifier.
+  - id: hyperbolic-agricultural.report-own-limits-and-fix#t2
+    text_en: 'The report names pseudoreplication as the "First-order limitation": frame instead of leaf or plant as the unit.'
+  - id: hyperbolic-agricultural.report-own-limits-and-fix#t3
+    text_en: The report's fix is to label frames by leaf or plant for leave-one-leaf-out testing.
+  - id: hyperbolic-agricultural.report-own-limits-and-fix#t4
+    text_en: The report's fix is to standardise capture of control and treated in one session.
+- statement: hyperbolic-agricultural.k-thesis
+  revision: b3b21185dc515efbf908e22188ac39d0c59c6ec93d0ed9f09079d861388c4629
+  theses:
+  - id: hyperbolic-agricultural.k-thesis#t1
+    text_en: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on seed germination, plant growth and yield.
+  - id: hyperbolic-agricultural.k-thesis#t2
+    text_en: The study also has a small pilot layer whose signals are preliminary.
+  - id: hyperbolic-agricultural.k-thesis#t3
+    text_en: The pilot signals do not establish an effect.
+- statement: hyperbolic-agricultural.k-evidence
+  revision: e5376af46620bafc0702f650094e357c223b81d8fe406c4952c75d34a0f8332b
+  theses:
+  - id: hyperbolic-agricultural.k-evidence#t1
+    text_en: 'Knowledge corner hyperbolic-agricultural has 213 findings: E0 22, E1 183, E2 8, E3 0, E4 0.'
+  - id: hyperbolic-agricultural.k-evidence#t2
+    text_en: The corner has 3 critical premises, and 2 of them rest only on E0–E1.
+  - id: hyperbolic-agricultural.k-evidence#t3
+    text_en: The core has 35 findings, 7 of them on the source's own text.
+  - id: hyperbolic-agricultural.k-evidence#t4
+    text_en: 5 findings failed the strict check.
+- statement: hyperbolic-agricultural.k-design
+  revision: 8cb44b3dca2493bfb60d0b50b35ed7c250dba168ee60bbabad8e9d6b92e36fe7
+  theses:
+  - id: hyperbolic-agricultural.k-design#t1
+    text_en: The trial is fully specified on paper.
+  - id: hyperbolic-agricultural.k-design#t2
+    text_en: 'The design has 13 groups: 1 control plus channels 17, 19 and 21 in four exposure modes.'
+  - id: hyperbolic-agricultural.k-design#t3
+    text_en: The design has 6 crops and 8 substrates, with named primary and secondary measures.
+  - id: hyperbolic-agricultural.k-design#t4
+    text_en: The protocol v8.3 text, the emitter description and the identity of the crystal are not in the repository.
+- statement: hyperbolic-agricultural.k-no-rct-data
+  revision: fa16f4eb4ba30b3bad62d741f50dfbbc06a3ae883f502f4a7bd66ebfb5bb6ebb
+  theses:
+  - id: hyperbolic-agricultural.k-no-rct-data#t1
+    text_en: No randomized-trial data exist.
+  - id: hyperbolic-agricultural.k-no-rct-data#t2
+    text_en: All 13 group bins are empty.
+  - id: hyperbolic-agricultural.k-no-rct-data#t3
+    text_en: None of the planned measurements has been taken.
+  - id: hyperbolic-agricultural.k-no-rct-data#t4
+    text_en: No claim in the repository is confirmatory.
+  - id: hyperbolic-agricultural.k-no-rct-data#t5
+    text_en: Exp29, the one laid-down germination experiment, has no growth-stage result.
+- statement: hyperbolic-agricultural.k-pilot-preliminary
+  revision: 66238e2ad403eb5690a9978fcfed77d0f74ba616be94ee8da89e532feb2e5869
+  theses:
+  - id: hyperbolic-agricultural.k-pilot-preliminary#t1
+    text_en: The pilot layer gives only preliminary, non-confirmatory signals.
+  - id: hyperbolic-agricultural.k-pilot-preliminary#t2
+    text_en: One signal is frame-level separability of 52 micrographs.
+  - id: hyperbolic-agricultural.k-pilot-preliminary#t3
+    text_en: Another signal is a 10 of 10 blind LLM preference on one radish frame.
+  - id: hyperbolic-agricultural.k-pilot-preliminary#t4
+    text_en: The study itself rejects both signals as proof of a treatment effect.
+  - id: hyperbolic-agricultural.k-pilot-preliminary#t5
+    text_en: The earlier greenness signal did not replicate.
+- statement: hyperbolic-agricultural.k-sources
+  revision: bd3f830390b128d4a3a63c3fd2a5a04d8198adc73baf517911b9755e5621098d
+  theses:
+  - id: hyperbolic-agricultural.k-sources#t1
+    text_en: The core of hyperbolic-agricultural rests on 15 sources.
+  - id: hyperbolic-agricultural.k-sources#t2
+    text_en: All 15 sources are ASRP's own.
+  - id: hyperbolic-agricultural.k-sources#t3
+    text_en: All 15 sources were appraised; full-text 15.
+  - id: hyperbolic-agricultural.k-sources#t4
+    text_en: 'Source level: E0 1, E1 13, E2 1.'
+  - id: hyperbolic-agricultural.k-sources#t5
+    text_en: 'Citation fidelity: matches 14, not-checked 1.'
+  - id: hyperbolic-agricultural.k-sources#t6
+    text_en: 'Follow-up: none.'
+- statement: hyperbolic-agricultural.k-context
+  revision: 10d7e00ae495ba21804295d1a53c7675ab3d171026317db12bbeaa5edaed203b
+  theses:
+  - id: hyperbolic-agricultural.k-context#t1
+    text_en: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found.
+  - id: hyperbolic-agricultural.k-context#t2
+    text_en: The thesis rests on general methodology works.
+  - id: hyperbolic-agricultural.k-context#t3
+    text_en: Works on pseudoreplication and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an effect.
+  - id: hyperbolic-agricultural.k-context#t4
+    text_en: The works against the reading only soften how strictly pseudoreplication is judged.
+  - id: hyperbolic-agricultural.k-context#t5
+    text_en: None of the works tests the ASRP emitter or defends the pilot results.
+  - id: hyperbolic-agricultural.k-context#t6
+    text_en: Two magnetic-field reviews (2014, 2020) were removed in the semantic check, because they do not argue against the thesis.
+  - id: hyperbolic-agricultural.k-context#t7
+    text_en: The against list is thin and not exhaustive.
+  - id: hyperbolic-agricultural.k-context#t8
+    text_en: All items were judged from titles and abstracts only.
+- statement: hyperbolic-agricultural.reanalysis-coherence
+  revision: e7f2a1c8b6d9fa226e5f4e3998d4589adbb540bd51385893e7ce4da5abbbcf20
+  theses:
+  - id: hyperbolic-agricultural.reanalysis-coherence#t1
+    text_en: The published frame-level coherence p-value of 0.003 does not reproduce at three decimals.
+  - id: hyperbolic-agricultural.reanalysis-coherence#t2
+    text_en: The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373.
+  - id: hyperbolic-agricultural.reanalysis-coherence#t3
+    text_en: Frames are not independent trials.
+- statement: hyperbolic-agricultural.reanalysis-area
+  revision: c71a92b596ea8419218db3cf6a863bee8e86e5f10960fd3417b68d2f30467bdf
+  theses:
+  - id: hyperbolic-agricultural.reanalysis-area#t1
+    text_en: The area contrast depends on the adjustment across three metrics.
+  - id: hyperbolic-agricultural.reanalysis-area#t2
+    text_en: Adjusted p is 0.082916 under Bonferroni.
+  - id: hyperbolic-agricultural.reanalysis-area#t3
+    text_en: Adjusted p is 0.027639 under Holm.
+  - id: hyperbolic-agricultural.reanalysis-area#t4
+    text_en: Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+- statement: hyperbolic-agricultural.reanalysis-density
+  revision: ce88a2792609290a7d2bca18b6fbb1f829e70485d5b1080773b9cb50b82b7a5a
+  theses:
+  - id: hyperbolic-agricultural.reanalysis-density#t1
+    text_en: The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662).
+  - id: hyperbolic-agricultural.reanalysis-density#t2
+    text_en: This comparison does not establish a plant-level effect.
+- statement: hyperbolic-agricultural.reanalysis-panel
+  revision: 4535cfd964326c8285ebc264e04b047761225590809efd50a65b0d005a678f1d
+  theses:
+  - id: hyperbolic-agricultural.reanalysis-panel#t1
+    text_en: The 10/10 tally reproduces for repeated model judgements on one image pair.
+  - id: hyperbolic-agricultural.reanalysis-panel#t2
+    text_en: The 10/10 tally does not represent ten independent pairs.
