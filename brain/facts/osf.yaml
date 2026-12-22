@@ -13,6 +13,5 @@ facts:
   say_en: osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study.
   say_ru: osf.io/Jgt3h — проект OSF, созданный 28 марта 2026 г. (не регистрация), назван как исследование брожения дрожжей.
   supersedes: osf.prereg-jgt3h-2026-04-22@2026-12-20
-  origin: closed ASRP materials
   note: 'New version 2026-12-21 (round 3 verify, top-5 #2): OSF API record: category project, registration false, created
     2026-03-28.'

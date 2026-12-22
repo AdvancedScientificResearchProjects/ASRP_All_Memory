@@ -746,11 +746,13 @@ facts:
   as_of: '2026-12-14'
   checked: '2026-12-21'
   external: caveat
-  say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 third-party pieces and 25 ASRP publications.'
-  say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.'
+  say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications.
+    On 2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.'
+  say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP.
+    По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены.'
   supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
-  origin: agent:2026-12-19
+  origin: agent:2026-12-21
   note: 'Read from the press repository README as of 2026-12-19 (commit 874b695). The earlier count (29 mentions to 2024-06-10)
     was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11 New version 2026-12-21
     (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
-    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
+    fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both citation texts.'

@@ -3,127 +3,107 @@
   to: denis-banchenko
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: drift-patent
   type: filed_by
   to: mykhailo-kapustin
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-reincarnation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: asrp-science
   type: produces
   to: pub-chrono-regulatory
   source: closed ASRP materials
   status: proven
-  origin: closed ASRP materials
 - from: pub-banchenko-business-model
   type: published_in
   to: osf
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: authored_by
   to: irina-grivtsova
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-grivtsova-stress
   type: describes
   to: strategy-medical-center
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: 'registry: stitched to the Strategy partnership'
 - from: irina-grivtsova
   type: role
   to: strategy-medical-center
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: partner contact; also team member and co-author
 - from: pub-lucid-dreaming-induction
   type: describes
   to: banchenko-algorithm
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-forecasting-banchenko-technology
   type: cites
   to: pub-dream-synchronisation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: cited by wrong OSF DOI 10.17605/OSF.IO/BKFHX
 - from: asrp-journal-first-record-2026-04
   type: during
   to: era-2026-studies
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: theta-hackathon-berlin
   type: during
   to: era-2025-patents
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: ecp-2026-04-04-session
   type: during
   to: era-2026-studies
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: global-forecasting-system
   type: part_of
   to: gfs
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: study repo of the GFS project
 - from: banchenko-dream-research
   type: produces
   to: pub-dream-synchronisation
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: pub-banchenko-market
   type: describes
   to: banchenko-market
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: kapusta-money
   type: built_on
   to: quantum-resistant-ledger
   source: closed ASRP materials
   status: open
-  origin: closed ASRP materials
   note: design only; no source states Kapusta.money runs on QRL (C25)
 - from: asrp-exchange
   type: built_on
   to: mental-object
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
   note: design only, not implemented (C14)
 - from: gfs-patent
   type: protects
   to: gfs
   source: closed ASRP materials
   status: stated
-  origin: closed ASRP materials
 - from: denis-banchenko
   type: role
   to: asrp
@@ -1832,555 +1812,511 @@
 - from: asrp-drift
   type: contradicts
   to: asrp-art
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: asrp-drift
   type: supports
   to: asrp-art
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 7 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-patent-application-is-not-validation,
-    c-bci-review-vendor-specs-not-measured, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation,
-    c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 7 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-patent-application-is-not-validation, c-bci-review-vendor-specs-not-measured, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
 - from: asrp-drift
   type: contradicts
   to: banchenko-dream-research
-  source: sources/research-hub/knowledge/claims.yaml:872
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-dreams-forecast-events-unproven'
 - from: asrp-drift
   type: supports
   to: banchenko-dream-research
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-dataflows-asserted-not-documented,
-    c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-biosensor-input-to-gfs-not-implemented,
-    c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation
-    …'
+  note: 'agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation …'
 - from: asrp-drift
   type: contradicts
   to: global-forecasting-system
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: asrp-drift
   type: supports
   to: global-forecasting-system
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-patents-applications-not-granted,
-    c-gfs-patent-row-is-template-boilerplate, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring,
-    c-asrp-science-self-published-not-independent-validation'
+  note: 'agree on 6 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-biosensor-input-to-gfs-not-implemented, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation'
 - from: asrp-drift
   type: supports
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:839
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted,
-    c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 6 hub claim(s): c-ecosystem-dataflows-asserted-not-documented, c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
 - from: asrp-drift
   type: supports
   to: hyperbolic-agricultural
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-gfs-patent-row-is-template-boilerplate'
 - from: asrp-drift
   type: contradicts
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-drift
   type: supports
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-drift
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation,
-    c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
+  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
 - from: asrp-drift
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring,
-    c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
+  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
 - from: asrp-drift
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-drift
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-ecosystem-patents-applications-not-granted,
-    c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation'
+  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-science-self-published-not-independent-validation'
 - from: asrp-drift
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate,
-    c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data'
 - from: asrp-drift
   type: contradicts
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:698
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 3 hub claim(s): c-grivtsova-alpha-method-weak-design, c-dreams-forecast-events-unproven, c-grivtsova-alpha-method-evidence-weak'
 - from: asrp-drift
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 10 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-grivtsova-alpha-method-weak-design, c-alpha-eeg-audio-normalises-stress,
-    c-alpha-mechanism-no-unified-theory, c-stress-correction-prerequisite-for-lucid-dreaming, c-dreams-forecast-events-unproven,
-    c-uncontrolled-pilots-cannot-attribute-effect, c-bci-review-vendor-specs-not-measured …'
+  note: 'agree on 10 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-grivtsova-alpha-method-weak-design, c-alpha-eeg-audio-normalises-stress, c-alpha-mechanism-no-unified-theory, c-stress-correction-prerequisite-for-lucid-dreaming, c-dreams-forecast-events-unproven, c-uncontrolled-pilots-cannot-attribute-effect, c-bci-review-vendor-specs-not-measured …'
 - from: asrp-drift
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation'
 - from: asrp-art
   type: supports
   to: banchenko-dream-research
-  source: sources/research-hub/knowledge/claims.yaml:527
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-patent-application-is-not-validation,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 4 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation'
 - from: asrp-art
   type: supports
   to: global-forecasting-system
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 3 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-patent-applicants-individuals-not-llp,
-    c-ecosystem-patents-applications-not-granted'
+  note: 'agree on 3 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-patent-applicants-individuals-not-llp, c-ecosystem-patents-applications-not-granted'
 - from: asrp-art
   type: contradicts
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:662
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-gfs-patent-applicants-individuals-not-llp'
 - from: asrp-art
   type: supports
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation,
-    c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
 - from: asrp-art
   type: supports
   to: hyperbolic-agricultural
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ai-agent-reviews-are-not-independent-review'
 - from: asrp-art
   type: contradicts
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-art
   type: supports
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-art
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation,
-    c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
 - from: asrp-art
   type: contradicts
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: asrp-art
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data'
 - from: asrp-art
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: asrp-art
   type: contradicts
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: asrp-art
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-no-preregistration-or-ethics, c-ecosystem-patents-applications-not-granted,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-no-preregistration-or-ethics, c-ecosystem-patents-applications-not-granted, c-asrp-self-published-work-is-not-independent-validation'
 - from: asrp-art
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data'
 - from: asrp-art
   type: contradicts
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:662
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 2 hub claim(s): c-eeg-states-of-consciousness-measurable, c-percipient-and-psi-style-reports-unestablished'
 - from: asrp-art
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:527
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 5 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory,
-    c-bci-review-vendor-specs-not-measured, c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 5 hub claim(s): c-sync-pilot-measured-no-brain-signal, c-banchenko-algorithm-induces-lucid-dreams, c-alpha-mechanism-no-unified-theory, c-bci-review-vendor-specs-not-measured, c-asrp-self-published-work-is-not-independent-validation'
 - from: asrp-art
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1041
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-no-preregistration-or-ethics, c-percipient-and-psi-style-reports-unestablished, c-asrp-self-published-work-is-not-independent-validation'
 - from: banchenko-dream-research
   type: supports
   to: global-forecasting-system
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-asrp-papers-number-mismatches,
-    c-biosensor-input-to-gfs-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring,
-    c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …'
+  note: 'agree on 9 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-asrp-papers-number-mismatches, c-biosensor-input-to-gfs-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …'
 - from: banchenko-dream-research
   type: supports
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:553
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-ecosystem-dataflows-asserted-not-documented, c-dream-market-not-deployed,
-    c-patent-application-is-not-validation, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-ecosystem-dataflows-asserted-not-documented, c-dream-market-not-deployed, c-patent-application-is-not-validation, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation'
 - from: banchenko-dream-research
   type: supports
   to: hyperbolic-agricultural
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-classifier-validation-leaks-or-lacks-holdout'
 - from: banchenko-dream-research
   type: contradicts
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: banchenko-dream-research
   type: supports
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: banchenko-dream-research
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation,
-    c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
+  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent'
 - from: banchenko-dream-research
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 5 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation,
-    c-asrp-ecosystem-cross-references-not-independent, c-gfs-paper2-doi-and-attribution'
+  note: 'agree on 5 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-asrp-ecosystem-cross-references-not-independent, c-gfs-paper2-doi-and-attribution'
 - from: banchenko-dream-research
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature'
 - from: banchenko-dream-research
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 9 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources,
-    c-asrp-papers-number-mismatches, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation,
-    c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …'
+  note: 'agree on 9 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation …'
 - from: banchenko-dream-research
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: banchenko-dream-research
   type: contradicts
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:457
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 5 hub claim(s): c-dream-sync-changes-dream-content, c-dreams-forecast-events-unproven, c-dream-market-not-deployed,
-    c-red-light-restores-pineal-melatonin, c-banchenko-papers-misstate-duane-kline-kox'
+  note: 'disagree on 5 hub claim(s): c-dream-sync-changes-dream-content, c-dreams-forecast-events-unproven, c-dream-market-not-deployed, c-red-light-restores-pineal-melatonin, c-banchenko-papers-misstate-duane-kline-kox'
 - from: banchenko-dream-research
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:457
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 16 hub claim(s): c-dream-sync-changes-dream-content, c-dream-sync-pilot-confounded-no-control, c-sync-pilot-measured-no-brain-signal,
-    c-em-schumann-mechanism-is-hypothesis, c-banchenko-algorithm-induces-lucid-dreams, c-lucid-dreams-judged-without-eeg,
-    c-ai-dream-matching-unpublished, c-dream-market-not-deployed …'
+  note: 'agree on 16 hub claim(s): c-dream-sync-changes-dream-content, c-dream-sync-pilot-confounded-no-control, c-sync-pilot-measured-no-brain-signal, c-em-schumann-mechanism-is-hypothesis, c-banchenko-algorithm-induces-lucid-dreams, c-lucid-dreams-judged-without-eeg, c-ai-dream-matching-unpublished, c-dream-market-not-deployed …'
 - from: banchenko-dream-research
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation,
-    c-classifier-validation-leaks-or-lacks-holdout'
+  note: 'agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-classifier-validation-leaks-or-lacks-holdout'
 - from: global-forecasting-system
   type: contradicts
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: global-forecasting-system
   type: supports
   to: gms
-  source: sources/research-hub/knowledge/claims.yaml:1348
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 9 hub claim(s): c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-gms-gfs-single-shared-whitepaper,
-    c-ecosystem-patents-applications-not-granted, c-gfs-patent-depends-on-gms-without-gms-patent, c-kapusta-rating-substrate-not-implemented,
-    c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring …'
+  note: 'agree on 9 hub claim(s): c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-gms-gfs-single-shared-whitepaper, c-ecosystem-patents-applications-not-granted, c-gfs-patent-depends-on-gms-without-gms-patent, c-kapusta-rating-substrate-not-implemented, c-asrp-names-reused-for-different-things, c-asrp-doi-misattribution-recurring …'
 - from: global-forecasting-system
   type: supports
   to: hyperbolic-agricultural
-  source: sources/research-hub/knowledge/claims.yaml:1582
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-gfs-patent-row-is-template-boilerplate'
 - from: global-forecasting-system
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:2015
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation'
 - from: global-forecasting-system
   type: contradicts
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 2 hub claim(s): c-gfs-patent-applicants-individuals-not-llp, c-kletetschka-3d-time-as-asrp-theoretical-support'
 - from: global-forecasting-system
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:1582
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 5 hub claim(s): c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation,
-    c-kletetschka-3d-time-as-asrp-theoretical-support, c-gfs-paper2-doi-and-attribution'
+  note: 'agree on 5 hub claim(s): c-gfs-patent-row-is-template-boilerplate, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-kletetschka-3d-time-as-asrp-theoretical-support, c-gfs-paper2-doi-and-attribution'
 - from: global-forecasting-system
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:2015
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-asrp-texts-misreport-or-overstate-cited-literature'
 - from: global-forecasting-system
   type: contradicts
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:1467
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-gfs-patent-applicants-individuals-not-llp'
 - from: global-forecasting-system
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:1276
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-asrp-papers-number-mismatches, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring,
-    c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution'
+  note: 'agree on 6 hub claim(s): c-asrp-papers-number-mismatches, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-texts-misreport-or-overstate-cited-literature, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution'
 - from: global-forecasting-system
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:1512
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-ecosystem-patents-applications-not-granted, c-gfs-patent-row-is-template-boilerplate'
 - from: global-forecasting-system
   type: contradicts
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:2153
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 6 hub claim(s): c-anomalous-anticipation-psi-effects-contested, c-dream-event-forecasting-shown-by-asrp-paper,
-    c-paper2-fibonacci-beacons-dream-patterns, c-precognition-literature-cited-one-sidedly, c-dream-forecasting-mechanism-hypotheses-untested,
-    c-gms-rests-on-single-shared-whitepaper'
+  note: 'disagree on 6 hub claim(s): c-anomalous-anticipation-psi-effects-contested, c-dream-event-forecasting-shown-by-asrp-paper, c-paper2-fibonacci-beacons-dream-patterns, c-precognition-literature-cited-one-sidedly, c-dream-forecasting-mechanism-hypotheses-untested, c-gms-rests-on-single-shared-whitepaper'
 - from: global-forecasting-system
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:588
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 13 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-forecasting-paper-regression-null,
-    c-forecasting-paper-conclusion-overstated, c-dream-event-intervals-few-cases, c-asrp-papers-number-mismatches, c-gms-design-only-no-code,
-    c-whitepaper-implementation-claims-vs-no-code …'
+  note: 'agree on 13 hub claim(s): c-banchenko-algorithm-induces-lucid-dreams, c-gfs-no-forecast-accuracy-shown, c-forecasting-paper-regression-null, c-forecasting-paper-conclusion-overstated, c-dream-event-intervals-few-cases, c-asrp-papers-number-mismatches, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code …'
 - from: gms
   type: supports
   to: hyperbolic-agricultural
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: gms
   type: contradicts
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: gms
   type: supports
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: gms
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation,
-    c-studies-are-specifications-without-experimental-data'
+  note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-self-published-work-is-not-independent-validation, c-studies-are-specifications-without-experimental-data'
 - from: gms
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-studies-are-specifications-without-experimental-data'
 - from: gms
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: gms
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-asrp-doi-misattribution-recurring, c-asrp-self-published-work-is-not-independent-validation'
 - from: gms
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted, c-studies-are-specifications-without-experimental-data'
 - from: gms
   type: contradicts
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:907
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 2 hub claim(s): c-dream-market-not-deployed, c-gms-rests-on-single-shared-whitepaper'
 - from: gms
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:553
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-eeg-states-of-consciousness-measurable, c-dream-market-not-deployed,
-    c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-asrp-self-published-work-is-not-independent-validation,
-    c-gms-rests-on-single-shared-whitepaper'
+  note: 'agree on 7 hub claim(s): c-em-schumann-mechanism-is-hypothesis, c-eeg-states-of-consciousness-measurable, c-dream-market-not-deployed, c-gms-design-only-no-code, c-whitepaper-implementation-claims-vs-no-code, c-asrp-self-published-work-is-not-independent-validation, c-gms-rests-on-single-shared-whitepaper'
 - from: gms
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1971
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-asrp-self-published-work-is-not-independent-validation'
 - from: hyperbolic-agricultural
   type: contradicts
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:195
+  source: sources/research-hub/knowledge/claims.yaml:190-212
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 3 hub claim(s): c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-blinded-llm-scoring-position-and-orientation-confound'
 - from: hyperbolic-agricultural
   type: supports
   to: hyperbolic-blood-plasma
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: sources/research-hub/knowledge/claims.yaml:6-27
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 11 hub claim(s): c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory,
@@ -2389,40 +2325,35 @@
 - from: hyperbolic-agricultural
   type: contradicts
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:139
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 5 hub claim(s): c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-ch17-raises-plant-growth, c-patent-exam-stage-substantive-examination,
-    c-plant-classifier-92-percent-pseudoreplicated'
+  note: 'disagree on 5 hub claim(s): c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-ch17-raises-plant-growth, c-patent-exam-stage-substantive-examination, c-plant-classifier-92-percent-pseudoreplicated'
 - from: hyperbolic-agricultural
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-ch17-raises-plant-growth, c-no-direct-primary-endpoint-measured,
-    c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation,
-    c-uncontrolled-pilots-cannot-attribute-effect …'
+  note: 'agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-ch17-raises-plant-growth, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect …'
 - from: hyperbolic-agricultural
   type: contradicts
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 2 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting'
 - from: hyperbolic-agricultural
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 7 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured,
-    c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation,
-    c-gfs-patent-row-is-template-boilerplate'
+  note: 'agree on 7 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate'
 - from: hyperbolic-agricultural
   type: contradicts
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: sources/research-hub/knowledge/claims.yaml:35-61
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 5 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-patent-exam-stage-substantive-examination,
@@ -2430,7 +2361,7 @@
 - from: hyperbolic-agricultural
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: sources/research-hub/knowledge/claims.yaml:90-104
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured,
@@ -2439,28 +2370,28 @@
 - from: hyperbolic-agricultural
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect'
 - from: hyperbolic-agricultural
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate'
 - from: hyperbolic-agricultural
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect'
 - from: hyperbolic-agricultural
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: sources/research-hub/knowledge/claims.yaml:90-107
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 4 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-preregistration-did-not-fix-analysis-before-data,
@@ -2468,40 +2399,35 @@
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:195
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 4 hub claim(s): c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini,
-    c-ch19-faster-ch21-slower-direction-transfers-across-studies'
+  note: 'disagree on 4 hub claim(s): c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini, c-ch19-faster-ch21-slower-direction-transfers-across-studies'
 - from: hyperbolic-blood-plasma
   type: supports
   to: hyperbolic-daat-crystal
-  source: sources/research-hub/knowledge/claims.yaml:71
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 10 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-plasma-ch19-more-clotting,
-    c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation,
-    c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …'
+  note: 'agree on 10 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …'
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting, c-patent-application-is-not-validation,
-    c-plasma-clotting-ch19-ch21-blinded-gemini'
+  note: 'disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-plasma-ch19-more-clotting, c-patent-application-is-not-validation, c-plasma-clotting-ch19-ch21-blinded-gemini'
 - from: hyperbolic-blood-plasma
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 5 hub claim(s): c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured,
-    c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation'
+  note: 'agree on 5 hub claim(s): c-channel-meaning-undefined, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation'
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: sources/research-hub/knowledge/claims.yaml:35-61
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 7 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel19-accelerates-channel21-decelerates,
@@ -2510,209 +2436,196 @@
 - from: hyperbolic-blood-plasma
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:71
+  source: sources/research-hub/knowledge/claims.yaml:90-102
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured,
-    c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation,
-    c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …'
+  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-preregistration-before-data-not-established, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems, c-pseudoreplication-inflates-pilot-statistics …'
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: hyperbolic-blood-plasma
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: hyperbolic-blood-plasma
   type: contradicts
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: hyperbolic-blood-plasma
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: hyperbolic-blood-plasma
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:1946
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects'
 - from: hyperbolic-blood-plasma
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1922
+  source: sources/research-hub/knowledge/claims.yaml:90-107
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-preregistration-did-not-fix-analysis-before-data'
 - from: hyperbolic-daat-crystal
   type: contradicts
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting,
-    c-patent-exam-stage-substantive-examination, c-hyperbolic-field-theory-supports-biological-effect, c-plasma-clotting-ch19-ch21-blinded-gemini'
+  note: 'disagree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-patent-exam-stage-substantive-examination, c-hyperbolic-field-theory-supports-biological-effect, c-plasma-clotting-ch19-ch21-blinded-gemini'
 - from: hyperbolic-daat-crystal
   type: supports
   to: hyperbolic-platform
-  source: sources/research-hub/knowledge/claims.yaml:111
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured,
-    c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation,
-    c-studies-are-specifications-without-experimental-data …'
+  note: 'agree on 10 hub claim(s): c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-plasma-ch19-more-clotting, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-no-independent-replication-all-in-house, c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data …'
 - from: hyperbolic-daat-crystal
   type: contradicts
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel19-accelerates-channel21-decelerates,
-    c-yeast-ch17-more-cells, c-ch19-faster-ch21-slower-direction-transfers-across-studies'
+  note: 'disagree on 4 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel19-accelerates-channel21-decelerates, c-yeast-ch17-more-cells, c-ch19-faster-ch21-slower-direction-transfers-across-studies'
 - from: hyperbolic-daat-crystal
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:71
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-yeast-ch17-more-cells,
-    c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-exam-stage-substantive-examination,
-    c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems …'
+  note: 'agree on 12 hub claim(s): c-channel19-accelerates-channel21-decelerates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-exam-stage-substantive-examination, c-patent-application-is-not-validation, c-plasma-channel-precedent-carried-to-other-systems …'
 - from: hyperbolic-daat-crystal
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation,
-    c-asrp-texts-misreport-or-overstate-cited-literature, c-expectancy-and-placebo-explain-crystal-and-biofield-effects, c-asrp-science-self-published-not-independent-validation'
+  note: 'agree on 6 hub claim(s): c-patent-application-is-not-validation, c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation, c-asrp-texts-misreport-or-overstate-cited-literature, c-expectancy-and-placebo-explain-crystal-and-biofield-effects, c-asrp-science-self-published-not-independent-validation'
 - from: hyperbolic-daat-crystal
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-studies-are-specifications-without-experimental-data'
 - from: hyperbolic-daat-crystal
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects, c-asrp-self-published-work-is-not-independent-validation'
 - from: hyperbolic-daat-crystal
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation'
 - from: hyperbolic-platform
   type: contradicts
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 3 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-yeast-ch17-more-cells, c-patent-exam-stage-substantive-examination'
 - from: hyperbolic-platform
   type: supports
   to: hyperbolic-saccharomyces
-  source: sources/research-hub/knowledge/claims.yaml:4
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel-meaning-undefined, c-yeast-ch17-more-cells,
-    c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation'
+  note: 'agree on 6 hub claim(s): c-hfield-shifts-kinetics-across-substrates, c-channel-meaning-undefined, c-yeast-ch17-more-cells, c-no-direct-primary-endpoint-measured, c-all-asrp-results-preliminary-not-confirmatory, c-patent-application-is-not-validation'
 - from: hyperbolic-platform
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation,
-    c-gfs-paper2-doi-and-attribution'
+  note: 'agree on 4 hub claim(s): c-patent-application-is-not-validation, c-asrp-doi-misattribution-recurring, c-asrp-science-self-published-not-independent-validation, c-gfs-paper2-doi-and-attribution'
 - from: hyperbolic-platform
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-patent-application-is-not-validation, c-gfs-patent-row-is-template-boilerplate, c-studies-are-specifications-without-experimental-data'
 - from: hyperbolic-saccharomyces
   type: supports
   to: inspira-x
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-asrp-texts-misreport-or-overstate-cited-literature'
 - from: hyperbolic-saccharomyces
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-patent-application-is-not-validation'
 - from: hyperbolic-saccharomyces
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:1946
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects'
 - from: hyperbolic-saccharomyces
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1922
+  source: sources/research-hub/knowledge/claims.yaml:90-107
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 1 hub claim(s): c-preregistration-did-not-fix-analysis-before-data'
 - from: inspira-x
   type: supports
   to: qtdsa
-  source: sources/research-hub/knowledge/claims.yaml:934
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-patent-application-is-not-validation, c-ecosystem-patents-applications-not-granted'
 - from: inspira-x
   type: supports
   to: research-hub
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
-  note: 'agree on 4 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches,
-    c-asrp-self-published-work-is-not-independent-validation'
+  note: 'agree on 4 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-citations-misreport-sources, c-asrp-papers-number-mismatches, c-asrp-self-published-work-is-not-independent-validation'
 - from: inspira-x
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 3 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-no-preregistration-or-ethics, c-asrp-self-published-work-is-not-independent-validation'
 - from: research-hub
   type: contradicts
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1138
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-percipient-and-psi-style-reports-unestablished'
 - from: research-hub
   type: supports
   to: uap-reverse-engineering
-  source: sources/research-hub/knowledge/claims.yaml:1002
+  source: closed ASRP materials
   status: stated
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation'

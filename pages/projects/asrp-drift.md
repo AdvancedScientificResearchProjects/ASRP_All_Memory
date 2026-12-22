@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#asrpdrift-playone--asrp-drift)
 
+> Study history · [English](../../views/evolution/study-asrp-drift.md) · [Русский](../../views/ru/evolution/study-asrp-drift.md)
+
 <!-- /build_public:nav -->
 
 # ASRP.drift (PlayOne)
@@ -37,7 +39,7 @@ ASRP.drift (PlayOne) is an ASRP project in the consciousness direction. The neur
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
 | Publication | No own publication. Neighbouring record: BCI review, a technical report without a DOI [f:pub-bci-neural-review.no-doi](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.no-doi), dated October 2025 [f:pub-bci-neural-review.dated-2025-10](../../docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.dated-2025-10); peer-review record: not documented |
-| State | asrp.tech label Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). A channel for asrp.drift is listed as planned, not launched [f:pinterest-boards-planned.planned](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned). The neuron is linked to a patent neuron, [[drift-patent]]; no public fact gives its number or stage, and the Patents Hub documents no grant for any of its filings, which are applications, not patents [f:kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented) |
+| State | asrp.tech label Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). A channel for asrp.drift is listed as planned, not launched [f:pinterest-boards-planned.planned](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned). The Patents Hub lists [[drift-patent]] as application KZ 2026/0347.1 [f:drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number). The hub documents no grant for any of its filings [f:kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented) |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
@@ -56,7 +58,7 @@ Not documented in public facts.
 ## Not documented
 - What ASRP.drift does, who uses it, any product or result.
 - Any experiment, dataset or method.
-- Number, stage and status of its patent application.
+- Stage and status of its patent application: only the number is recorded here (KZ 2026/0347.1, as listed by the Patents Hub; the number alone does not establish a grant) [f:drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number).
 
 ## Built on
 - [[consciousness-dreams]], [[study-toolchain]], [[pub-dream-synchronisation]]

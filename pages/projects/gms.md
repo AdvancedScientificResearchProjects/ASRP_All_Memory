@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#global-mental-system-gms--gms)
 
+> Study history · [English](../../views/evolution/study-gms.md) · [Русский](../../views/ru/evolution/study-gms.md)
+
 <!-- /build_public:nav -->
 
 # Global Mental System (GMS)
@@ -36,7 +38,7 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 | Raw data public | Not documented in public facts |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
-| Publication | Whitepaper DOI 10.33140/JIBF.03.01.03 (Opast) as recorded by ASRP, not independently resolved; submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
+| Publication | GMS/GFS whitepaper in Journal of Investment, Banking and Finance [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01). DOI 10.33140/JIBF.03.01.03 (Opast) as recorded by ASRP, not independently resolved; submitted 2024-12-11, accepted 2025-01-13, published 2025-01 [f:pub-gms-gfs-whitepaper.doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi) [f:pub-gms-gfs-whitepaper.submit-accept-2024-12](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12). The term "Mental Objects" first appears in this whitepaper, published 2025-01-23 [f:mental-object.first-in-papers](../../docs/facts/mental-object.md#mental-object.first-in-papers). Peer-review record: not documented |
 | State | asrp.tech labels GMS Development [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine). Concept stage; whether anything is built: not documented in public facts |
 
 ## Reported numbers

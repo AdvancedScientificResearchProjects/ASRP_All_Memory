@@ -20,6 +20,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#dream-research-study--banchenko-dream-research) · [chronology](../chronology.md) (1 dated event) · research context: [Dream synchronisation](../context/dream-synchronisation.md)
 
+> Study history · [English](../../views/evolution/study-banchenko-dream-research.md) · [Русский](../../views/ru/evolution/study-banchenko-dream-research.md)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Experiment](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023) 2023-05 · [Dream imagery](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table) 2026-11-20 · [Lucid dream count](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise) 2026-11-20
 
 <!-- /build_public:nav -->

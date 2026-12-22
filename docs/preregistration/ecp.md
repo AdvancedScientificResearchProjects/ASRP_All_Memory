@@ -4,7 +4,7 @@
 
 # UAP · ECP agreement
 
-[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md)
+[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-ecp.md)
 
 **OSF Preregistration · Draft · Secondary analysis of existing data**
 

@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#yeast-study-saccharomyces-cerevisiae--hyperbolic-saccharomyces) · [chronology](../chronology.md) (3 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-saccharomyces.md) · [Русский](../../views/ru/evolution/study-hyperbolic-saccharomyces.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field yeast study

@@ -147,6 +147,55 @@ class Links:
         return self.check(src)[0]
 
 
+HUB_CLAIMS = "sources/research-hub/knowledge/claims.yaml"
+
+
+def public_hub_claims_text(root=ROOT):
+    """Text of the PUBLIC knowledge/claims.yaml at the pinned research-hub commit: the checked-out submodule file, else
+    `gh api` at the gitlink sha (maintainer tool, network). None when neither is available (never guessed)."""
+    root = Path(root)
+    f = root / HUB_CLAIMS
+    if f.exists():
+        return f.read_text(encoding="utf-8")
+    L = Links(root)
+    repo, sha = L.mods.get("sources/research-hub"), L.sha.get("sources/research-hub")
+    if not (repo and sha and repo.lower() in {r.lower() for r in L.closed_repos()}):
+        return None
+    r = subprocess.run(["gh", "api", f"repos/{ORG}/{repo}/contents/knowledge/claims.yaml?ref={sha}",
+                        "-H", "Accept: application/vnd.github.raw"], capture_output=True)
+    return r.stdout.decode("utf-8") if r.returncode == 0 and r.stdout else None
+
+
+_REC = re.compile(r"^-\s+id:\s*['\"]?([^'\"\s]+)['\"]?\s*$")
+
+
+def claim_ranges(text):
+    """{claim id: (first, last line)} of each record of a claims.yaml; trailing blank lines are not part of a record."""
+    ls = text.splitlines()
+    starts = [(i + 1, m.group(1)) for i, l in enumerate(ls) for m in [_REC.match(l)] if m]
+    out = {}
+    for k, (a, cid) in enumerate(starts):
+        b = (starts[k + 1][0] - 1) if k + 1 < len(starts) else len(ls)
+        while b > a and not ls[b - 1].strip():
+            b -= 1
+        out[cid] = (a, b)
+    return out
+
+
+def link_range(text, cid, corners):
+    """(first, last) line of claim `cid` for a link between `corners`: its `- id:` line through the `relation:` line of the
+    last member that belongs to one of the corners (the rule of the hand-made links of #147)."""
+    a, b = claim_ranges(text)[cid]
+    ls, last, mine = text.splitlines(), a, False
+    for n in range(a + 1, b + 1):
+        t = ls[n - 1].strip()
+        if t.startswith("- finding:"):
+            mine = t.split(":", 1)[1].strip().strip("'\"").split(":", 1)[0] in corners
+        elif mine and t.startswith("relation:"):
+            last = n
+    return a, last
+
+
 def export_errors(root, citations):
     """Check pinned public citations against committed exports before CI regenerates views.
 
@@ -183,3 +232,31 @@ def export_errors(root, citations):
         if (urls[fid] != [url] or refs[fid] != [url] or
                 f"- **Source:** {url}" not in section.splitlines()):
             yield f"{fid}: stale public citation, regenerate exports after committing pins"
+
+
+def kc_source_error(fid, source, text=None, n_lines=None):
+    """Why a `research-hub.kc-<slug>` fact's source is wrong, else None. The source must be `claims.yaml:<line>` holding
+    `- id: c-<slug>`; `text` (the public file, when checked out) enables the content check, else only `n_lines` (past EOF)."""
+    m = re.fullmatch(re.escape(HUB_CLAIMS) + r":(\d+)", str(source or ""))
+    if not m:
+        return f"source {source!r} is not {HUB_CLAIMS}:<line>"
+    n = int(m.group(1))
+    ls = text.splitlines() if text is not None else None
+    if ls is not None:
+        n_lines = len(ls)
+    if n_lines is not None and n > n_lines:
+        return f"line {n} is past the end of the public claims.yaml ({n_lines} lines)"
+    want = "c-" + fid.split(".kc-", 1)[1]
+    if ls is not None:
+        mm = _REC.match(ls[n - 1])
+        if not mm or not (mm.group(1) == want or (len(fid) >= 120 and mm.group(1).startswith(want))):
+            return f"line {n} does not hold `- id: {want}`"
+    return None
+
+
+def kc_public_text(root=ROOT):
+    """Public claims.yaml text for the kc check: checked-out file, else `gh api`; None (never an error) when unavailable."""
+    try:
+        return public_hub_claims_text(root)
+    except Exception:   # no gh, no network, no token: the checker warns, it does not fail
+        return None

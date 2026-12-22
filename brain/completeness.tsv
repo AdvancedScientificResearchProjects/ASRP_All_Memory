@@ -1,9 +1,9 @@
 row_type	schema_type	entity	property	numerator	denominator	property_rows
-type	application			1	6	1
-type_property	application		application_id	1	2	1
+type	application			2	6	2
+type_property	application		application_id	2	2	2
 type_property	application		application_stage	0	2	0
 type_property	application		filing_date	0	2	0
-entity_property	application	drift-patent	application_id	0	1	0
+entity_property	application	drift-patent	application_id	1	1	1
 entity_property	application	drift-patent	application_stage	0	1	0
 entity_property	application	drift-patent	filing_date	0	1	0
 entity_property	application	gfs-patent	application_id	1	1	1

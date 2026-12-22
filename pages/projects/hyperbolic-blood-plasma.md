@@ -21,6 +21,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#blood-plasma-study--hyperbolic-blood-plasma) · [chronology](../chronology.md) (2 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-blood-plasma.md) · [Русский](../../views/ru/evolution/study-hyperbolic-blood-plasma.md)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Data collection](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24) 2026-01-24 · [Reported vote](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2) 2026-11-19 · [Quoted p-value](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) 2026-11-19 · [Recalculation](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) 2026-12-21
 
 <!-- /build_public:nav -->
@@ -68,7 +70,7 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 - The registration is later than the first donor session; the primary outcomes it names were never measured; no manuscript, submission record or biochemistry data exists [f:hyperbolic-blood-plasma.s-blp-6](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-6) [f:hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8).
 - Memory records the registration as osf.io/8q42f with DOI 10.17605/OSF.IO/GWA9E in one fact and as osf.io/gwa9e in another [f:hyperbolic-blood-plasma.osf-prereg-8q42f](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f) [f:hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24); the relation between the two identifiers is not documented in public facts.
 - The yeast texts attribute channel meanings to this OSF record, but the registration text contains no channel numbers and no clot results [f:hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e).
-- The article reports no ethical approval and no informed consent of donors [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
+- The article does not state whether ethical approval or informed consent from donors was obtained [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 - Unresolved: the number of donors and operators behind the 19 triplets [f:hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated).
 
 ## What it does not show

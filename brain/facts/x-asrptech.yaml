@@ -12,6 +12,5 @@ facts:
   say_en: ASRP posts announcements on X.
   say_ru: ASRP публикует анонсы в X.
   supersedes: null
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   note: self-description
