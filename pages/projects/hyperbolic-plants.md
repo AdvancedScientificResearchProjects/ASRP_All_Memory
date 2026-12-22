@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `hyperbolic-plants` · kind `project` · 2 public facts (0 documented, 1 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-plants.yaml`](../../brain/facts/hyperbolic-plants.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-plants.md) · [Русский](../../views/ru/evolution/study-hyperbolic-plants.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field plants study

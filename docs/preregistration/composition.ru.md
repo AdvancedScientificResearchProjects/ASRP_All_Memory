@@ -4,7 +4,7 @@
 
 # Дрожжи · состав сводной таблицы
 
-[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md)
+[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-composition.md)
 
 **OSF Preregistration · Черновик · Вторичный анализ существующих данных**
 

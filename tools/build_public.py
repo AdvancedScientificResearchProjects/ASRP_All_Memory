@@ -37,6 +37,7 @@ import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
+import project_events  # noqa: E402
 import source_links  # noqa: E402
 from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage, fact_aliases  # noqa: E402
 from verify_freshness import iso_day, review_metadata, verified_at  # noqa: E402
@@ -478,7 +479,7 @@ def view_head(path: str, ru: bool) -> str:
     ru_p = path if ru else path.replace("views/", "views/ru/", 1)
     other = ROOT / (en_p if ru else ru_p)
     sw = ((f"**[English]({rel(path, en_p)}) | Русский**" if ru else f"**English | [Русский]({rel(path, ru_p)})**")
-          if other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
+          if other.parent.name == "evolution" or other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
     return sw + "\n\n" + nav(path, "ru" if ru else "en", "views")
 
 
@@ -1170,6 +1171,10 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         also = also_line(path, i)
         if also:
             lines.extend([also, ""])
+    if i in project_events.PROJECTS and path == f"pages/projects/{i}.md":
+        history = f"evolution/study-{i}.md"
+        lines.extend([f"> Study history · [English]({rel(path, 'views/' + history)}) · "
+                      f"[Русский]({rel(path, 'views/ru/' + history)})", ""])
     dates = fact_dates(D, path, fm)
     if dates:
         lines.extend([dates, ""])

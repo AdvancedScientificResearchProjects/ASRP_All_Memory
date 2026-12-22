@@ -6,7 +6,7 @@ import re
 import subprocess
 import unittest
 
-from tools import project_events
+from tools import agenda_history, project_events
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,7 +23,10 @@ class ProjectHistoryTest(unittest.TestCase):
     def setUpClass(cls):
         cls.raw = (ROOT / JOURNAL).read_bytes()
         cls.base = blob(BASE, JOURNAL)
-        cls.rows = list(map(json.loads, cls.raw[len(cls.base):].splitlines()))
+        appended = list(map(json.loads, cls.raw[len(cls.base):].splitlines()))
+        cls.rows = [r for r in appended if project_events.is_project_event(r)]
+        if any(not project_events.is_project_event(r) and not r["claim"].startswith("agenda.") for r in appended):
+            raise ValueError("unclassified event in project and agenda batch")
 
     def test_append_and_checkpoint(self):
         self.assertTrue(self.raw.startswith(self.base))
@@ -37,6 +40,20 @@ class ProjectHistoryTest(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         recorded = [date.fromisoformat(row["recorded"]) for row in all_rows]
         self.assertEqual(recorded, sorted(recorded))
+
+    def test_agenda_locators_match_historical_commits(self):
+        prior = {}
+        for revision, (day, changed) in agenda_history.REVISIONS.items():
+            data = blob(revision, agenda_history.SOURCE).decode()
+            cards = json.loads(data)
+            self.assertEqual(set(changed), {key for key in cards if cards[key] != prior.get(key)})
+            stamp = subprocess.check_output(["git", "show", "-s", "--format=%cs", revision], cwd=ROOT, text=True)
+            self.assertEqual(stamp.strip(), day)
+            for key, line in changed.items():
+                self.assertEqual(data.splitlines()[line - 1], f'  "{key}": {{')
+            prior = cards
+        self.assertEqual(prior, json.loads((ROOT / agenda_history.SOURCE).read_text()),
+                         "record the changed agenda entries in the journal and pin the source revision")
 
     def test_sources_support_exact_documentary_dates(self):
         for row in self.rows:

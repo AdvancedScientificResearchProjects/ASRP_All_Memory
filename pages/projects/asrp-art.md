@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#asrpart--asrp-art) · [research context](#research-context)
 
+> Study history · [English](../../views/evolution/study-asrp-art.md) · [Русский](../../views/ru/evolution/study-asrp-art.md)
+
 <!-- /build_public:nav -->
 
 # ASRP.art

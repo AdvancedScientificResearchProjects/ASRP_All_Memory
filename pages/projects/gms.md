@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#global-mental-system-gms--gms)
 
+> Study history · [English](../../views/evolution/study-gms.md) · [Русский](../../views/ru/evolution/study-gms.md)
+
 <!-- /build_public:nav -->
 
 # Global Mental System (GMS)

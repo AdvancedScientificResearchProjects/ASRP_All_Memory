@@ -4,7 +4,7 @@
 
 # UAP · согласие ECP
 
-[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md)
+[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-ecp.md)
 
 **OSF Preregistration · Черновик · Вторичный анализ существующих данных**
 

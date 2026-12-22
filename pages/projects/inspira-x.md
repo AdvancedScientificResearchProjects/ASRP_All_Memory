@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#inspira-x--inspira-x) · [chronology](../chronology.md) (1 dated event) · [research context](#research-context)
 
+> Study history · [English](../../views/evolution/study-inspira-x.md) · [Русский](../../views/ru/evolution/study-inspira-x.md)
+
 <!-- /build_public:nav -->
 
 # Inspira-X

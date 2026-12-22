@@ -16,6 +16,8 @@ visibility: public
 
 > Also: [definition](../definitions.md#hyperbolic-field-platform-study--hyperbolic-platform)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-platform.md) · [Русский](../../views/ru/evolution/study-hyperbolic-platform.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field platform study
