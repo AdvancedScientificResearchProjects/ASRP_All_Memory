@@ -388,6 +388,36 @@ def conflicts(fids, fext=None, fvis=None):
     return err, len(entries)
 
 
+def visibility_gate(root=None, deny=None, key=None):
+    """ADR-0009 D5: the same gate as `check_visibility.py --enforce` (deny list and key loaded the same way; V5 is skipped
+    without a key). Returns (errors, warnings), each prefixed "visibility:"."""
+    import check_visibility as cv
+    root = ROOT if root is None else root
+    if deny is None:
+        deny = cv.load_deny()
+    if key is None:
+        key = os.environ.get("MEMORY_DENY_KEY", "").encode() or None
+    e, w = cv.check(root, deny, key)
+    notice = cv.v7_notice(root)
+    return [f"visibility: {x}" for x in e], [f"visibility: {x}" for x in w] + ([notice] if notice else [])
+
+
+def vnext_theses_check(warn):
+    """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
+    import vnext_theses
+    e, w = vnext_theses.check(ROOT)
+    warn.extend(f"vnext-theses: {m}" for m in w)
+    return [f"vnext-theses: {m}" for m in e]
+
+
+def vnext_support_check(warn):
+    """ADR-0014: per-edge verdict sidecars brain/vnext-support/ (tools/vnext_support.py); warnings go to `warn`."""
+    import vnext_support
+    e, w = vnext_support.check(ROOT)
+    warn.extend(f"vnext-support: {m}" for m in w)
+    return [f"vnext-support: {m}" for m in e]
+
+
 def schema():
     import check_quotations
     import source_links
@@ -595,6 +625,11 @@ def schema():
             err.append(f"constraint input: {exc}")
     import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
+    err.extend(vnext_theses_check(warn))
+    err.extend(vnext_support_check(warn))
+    verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
+    err.extend(verr)
+    warn.extend(vwarn)
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"

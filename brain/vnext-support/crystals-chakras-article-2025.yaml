@@ -1,0 +1,560 @@
+format: asrp.memory/vnext-support-1
+entity: crystals-chakras-article-2025
+rows:
+- statement: crystals-chakras-article-2025.what-it-is
+  slot: source
+  position: 0
+  revision: 459954e0739f6b72c807dd2e8135342248053728e474fbda423975d5fb15e988
+  source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 139 lines; Artifacts course; no byline; line 8 published_at 2025-09-29; line 12 author_id null; title in
+    metadata'
+- statement: crystals-chakras-article-2025.what-it-is
+  slot: also
+  position: 0
+  revision: 459954e0739f6b72c807dd2e8135342248053728e474fbda423975d5fb15e988
+  source_id: s-aeea53e4eaee19b8b44363f16932037eff9a3c505e0379b4463d8bbc9ed3b6df
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 139 lines; Artifacts course; no byline; line 12 author_id: null; lines 8, 17-20 date and titles visible'
+- statement: crystals-chakras-article-2025.what-it-is
+  slot: also
+  position: 1
+  revision: 459954e0739f6b72c807dd2e8135342248053728e474fbda423975d5fb15e988
+  source_id: s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: course name Artifacts; 139 lines; no byline; line 13 only course_id; date, titles, author_id null nearby'
+- statement: crystals-chakras-article-2025.en-file-is-russian
+  slot: source
+  position: 0
+  revision: f46a302288f6652928166949ea12df916bcf217a9b8b0d5ba5004724e1a7d2ee
+  source_id: s-fe74e7c1d90019fae783bcfd84331b2d4a80e3b4c8445cbcd51e91ba58eb7def
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 139 lines identical to ru; metadata-only title; line 1 yes: file says English pending, text below is Russian;
+    other atoms not shown'
+- statement: crystals-chakras-article-2025.en-file-is-russian
+  slot: also
+  position: 0
+  revision: f46a302288f6652928166949ea12df916bcf217a9b8b0d5ba5004724e1a7d2ee
+  source_id: s-f200878e09b3b8bce88714df779cdeea26e90686ba05e0a471d527715593e8cf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: same 139 lines as en; no English body; line 1 yes: Russian text; en file comparison and line count not visible'
+- statement: crystals-chakras-article-2025.thesis
+  slot: source
+  position: 0
+  revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
+  source_id: s-ecd8090d4027c889c5bd976ce5095cca525ba82a6cb208928a29edb76becc244
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not mystical vortices; ultra-weak photon emission; piezoelectricity coupling; line 83 crystals as physical
+    model; piezo, EM resonance, quantum coherence; line 69 nerve plexuses'
+- statement: crystals-chakras-article-2025.thesis
+  slot: also
+  position: 0
+  revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
+  source_id: s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: crystals: piezoelectricity, EM resonance, quantum coherence; not mystical vortices; Line 43 plexuses plus
+    endocrine structures; lines 45-51 energy as EM fields, UPE, resonant modes'
+- statement: crystals-chakras-article-2025.thesis
+  slot: also
+  position: 1
+  revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
+  source_id: s-c03d1af5fb5f58071eeb85c59087015ab6384b6b58cf5b6b3eeda310e05a6ce5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: crystal model via piezo/resonance/coherence; not mystical vortices; line 45 energy as measurable quantities;
+    lines 47-51 EM fields, UPE, resonant modes; line 43 plexuses'
+- statement: crystals-chakras-article-2025.thesis
+  slot: also
+  position: 2
+  revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
+  source_id: s-ec7313617835c41edd128396f86d62893f2e37904ca51cd634651dbb8cdcf389
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: energy as measurable quantities; crystals as resonant model; Line 7: author rejects mystical vortices, proposes
+    neuro-endocrine centers (Miraglia paper as reported)'
+- statement: crystals-chakras-article-2025.seven-centres-table
+  slot: source
+  position: 0
+  revision: d692d32d052f63987a753702412871866eb0b80d939decfeaf52f0139fa16307
+  source_id: s-3c196daaeb8a846448067279bdebc7776e71a99a0972702eab12cb56d87fe749
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hypothesis based on co-location; must be treated carefully; lines 55-67: all seven centre-plexus-gland pairs
+    match'
+- statement: crystals-chakras-article-2025.seven-centres-table
+  slot: also
+  position: 0
+  revision: d692d32d052f63987a753702412871866eb0b80d939decfeaf52f0139fa16307
+  source_id: s-fa666abe348cc8d89d118deba959bf6c0742b2a0ba8c1790930a310aa9ba806d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hypothesis based on co-location; must be treated carefully; line 67 crown; lines 55-65 other six pairs match'
+- statement: crystals-chakras-article-2025.seven-centres-table
+  slot: also
+  position: 1
+  revision: d692d32d052f63987a753702412871866eb0b80d939decfeaf52f0139fa16307
+  source_id: s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: sacral to crown correlates beyond line 58; throat/cavernous plexus detail; Line 43 hypothesis from co-location,
+    must be treated carefully; lines 55-57 root, sacral pairs'
+- statement: crystals-chakras-article-2025.two-verifiable-crystal-properties
+  slot: source
+  position: 0
+  revision: eeaa96b7c0ff970057d707e839d0ea5288bce84c03bf338a2625b69c061bf214
+  source_id: s-a9dc8048ca0a991069edf05ff182866503bf0ac902fc87354801f64da0987548
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 87, 89: both properties match (quartz, tourmaline, Q-factor, QCM)'
+- statement: crystals-chakras-article-2025.two-verifiable-crystal-properties
+  slot: also
+  position: 0
+  revision: eeaa96b7c0ff970057d707e839d0ea5288bce84c03bf338a2625b69c061bf214
+  source_id: s-9f25bb73be284741784cce7a1085a4316c889af39cf0433c28b8fecf4510b361
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 89 Q-factor, QCM; line 87 piezoelectric property adjacent
+- statement: crystals-chakras-article-2025.four-testable-pathways
+  slot: source
+  position: 0
+  revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
+  source_id: s-5ed80db36d692708bfe569e6a0d11d65515a6faf4acb20e2bb29d4442dc599aa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 95-101: four pathways, introduced as experimentally testable (line 93)'
+- statement: crystals-chakras-article-2025.four-testable-pathways
+  slot: also
+  position: 0
+  revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
+  source_id: s-dab691cfb6c8ddc9393806c6cb4c56f8300ba4b41501c57136b9e2905fa83c48
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 97 resonant transfer; other three pathways lines 95, 99, 101 adjacent
+- statement: crystals-chakras-article-2025.four-testable-pathways
+  slot: also
+  position: 1
+  revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
+  source_id: s-8e943cce28a963e18601a010880f7257b60d3b4b67dc9b3a13c5516910963332
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 99 UPE modification; other three pathways adjacent lines 95-101
+- statement: crystals-chakras-article-2025.four-testable-pathways
+  slot: also
+  position: 2
+  revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
+  source_id: s-78cca1fdd7fb4cbc7c54f3c5c58f7bd1bfde6b83e0473a6381e626ec9f546db2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 101 afferent autonomic activation, neuro-endocrine; pathways 1-3 adjacent
+- statement: crystals-chakras-article-2025.own-limits-statement
+  slot: source
+  position: 0
+  revision: f1f450aa411f8243225dd587a1bbbe97eb70db8b812a78ffdc8025ecba594854
+  source_id: s-d37770e4ecb6ba3dd54928d4d03dcd9d419b05c4c6192d8d2b262cafe122de58
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Line 103: methodological differences, small sample, calibration prevent unambiguous conclusions; quantum coherence
+    claims remain disputed'
+- statement: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical
+  slot: source
+  position: 0
+  revision: e0dd9c528f04d69dc5ea76f049e62fb31ad680ec04db22604125dc8705fb56a4
+  source_id: s-fb44c76c21af8773b065f323b84ff94852a9e439d3953fea119a5b0f3e137015
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Line 105: gravitational/hyperbolic fields lack stable support, mark hypothetical; asrp.media link; PMC8981232 title
+    text leaked'
+- statement: crystals-chakras-article-2025.lai-2012-eeg-as-reported
+  slot: source
+  position: 0
+  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  source_id: s-d54ea71c016d3f9eb14616b96eb6391ce54ccc44ff7d5bd4ed6183a1505b35ee
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt (no control/blinding); line 121-123: Lai 2012, 32-ch EEG, 20 men 21-23,
+    60 s, 18/20, delta/alpha, 31/32'
+- statement: crystals-chakras-article-2025.lai-2012-eeg-as-reported
+  slot: also
+  position: 0
+  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  source_id: s-c98c4e92131b42c4eb2c0da3662e1ea2e9d03cff9d409835652914b6015db43c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt (no control/blinding); lines 119-123: Lai 2012 citation, design and results
+    match'
+- statement: crystals-chakras-article-2025.lai-2012-eeg-as-reported
+  slot: also
+  position: 1
+  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  source_id: s-78546b410b7ab9f609e5805431d4e4ecf1f955e8cc517e80f19653a766e56009
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt (no control/blinding); line 123: 90% (18/20), delta 1-4 Hz, alpha 8-12
+    Hz, 31 of 32 channels; design line 121'
+- statement: crystals-chakras-article-2025.vukovic-2023-as-reported
+  slot: source
+  position: 0
+  revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
+  source_id: s-20d0d093a1991349640f2025bd0c93f2814d63f9c6217775eb3e10b1baee5d5a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: article calls approach speculative; (text not quoted); electrical no-effect; line 135 yes: preprint, dowsing,
+    storage and transfer of colours; wording differs'
+- statement: crystals-chakras-article-2025.vukovic-2023-as-reported
+  slot: also
+  position: 0
+  revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
+  source_id: s-77bf9d3a0e81fe65961fd65adf490e62b49951bfd5757f64843140f77b654c27
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: article calls approach speculative; (text not quoted); electrical no-effect; line 129-135 yes: Vukovic 2023
+    preprint, dowsing, storage/transfer; wording differs'
+- statement: crystals-chakras-article-2025.vukovic-2023-as-reported
+  slot: also
+  position: 1
+  revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
+  source_id: s-0301ab218d62508c3c89d28a2687a5d3df36601ee496d9e238ed0a3339ed80e9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pendulum dowsing; no standard effects on instruments; Line 139: Vukovic speculative, subjective (dowsing),
+    requires very strict validation; line 133 colours, feelings stored'
+- statement: crystals-chakras-article-2025.tourmaline-claims
+  slot: source
+  position: 0
+  revision: 42e10ddf1a1ae24e67febb83d77f8d5d3dee654b8beeb35314dd60f3ee28dfc8
+  source_id: s-25278c1170f56817846ad5b7b6aa9d0db7d53edefd952fce156383097a506006
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'Line 111: tourmaline far-infrared, negative ions, membrane potential modulation, reduced oxidative stress, cited
+    papers'
+- statement: crystals-chakras-article-2025.strong-wording-fluids
+  slot: source
+  position: 0
+  revision: 66de94db8efface72e040cce4a19c5e3466c897c69916bb5d871129bb70293b2
+  source_id: s-67ce7083a94c21ded34fcc8af05d3fa1c09e70df70e5a92fd953c7dddcee5cfe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: (text not quoted) imbalance of fluids, spinal fluid; others not in excerpt'
+- statement: crystals-chakras-article-2025.strong-wording-fluids
+  slot: also
+  position: 0
+  revision: 66de94db8efface72e040cce4a19c5e3466c897c69916bb5d871129bb70293b2
+  source_id: s-f5f114484551688241c6c008ccc2b71c8acc2eb41b2b71218c2e0269f18b4b03
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: unambiguously manifest; fluids/CSF; metabolic efficiency; line 11: biofields-are-proof wording visible;
+    other two quoted phrases absent from excerpt'
+- statement: crystals-chakras-article-2025.strong-wording-fluids
+  slot: also
+  position: 1
+  revision: 66de94db8efface72e040cce4a19c5e3466c897c69916bb5d871129bb70293b2
+  source_id: s-25278c1170f56817846ad5b7b6aa9d0db7d53edefd952fce156383097a506006
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: unambiguously manifest CSF imbalance; biofields are proof; Line 111: oscillatory action raises efficiency
+    of metabolic and transport processes; other sentences elsewhere'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: source
+  position: 0
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-f5f114484551688241c6c008ccc2b71c8acc2eb41b2b71218c2e0269f18b4b03
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Fukada-Yasuda; Frohlich; Lai; Vukovic; Line 11 Hammerschlag et al. GAHM 2015; line 3 Miraglia; line 5 Popp,
+    Ahn; line 7 McEwen; lines 17-29 indology'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 0
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-1efb57b43e45cf5365fda1c4e5e1e98bbefdd166b08eca780ce6df9208582c74
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all sources except Miraglia; Line 3: Miraglia ResearchGate Biofield and Electric Body paper only'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 1
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-275b42daa4aefe7cf395cf4cd3bd2575f3505ea40d09c080b43e5d78779cd123
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all sources except Popp, Ahn; Line 5: Popp 1970s biophotons and Ahn 2008 skin conductance cited'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 2
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-9bd17a78233a5adb28ac6d82f3357d3ea40ff2e0bfdceee9164ca5301de78e91
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all sources except Fukada-Yasuda (and Frohlich line 81); Line 77: Fukada & Yasuda 1957 bone piezoelectricity;
+    Marino & Becker also cited'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 3
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-01fbe11aee9b2e713e01e66798708bc112d7c08a2a88d6a2fc94ce538ef69c6e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all sources except Frohlich 1968/1988; Line 81: Frohlich 1968; 1988 coherent vibrations hypothesis; Popp
+    1992 also cited'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 4
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-c98c4e92131b42c4eb2c0da3662e1ea2e9d03cff9d409835652914b6015db43c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: most listed sources; line 119: Lai W-D. et al., 2012; Vukovic 2023 at 129'
+- statement: crystals-chakras-article-2025.outside-sources
+  slot: also
+  position: 5
+  revision: 7b90d155904eea5f00d6005e5d1e734aa9d32ec7d46ee4feaa9724109f9c3a38
+  source_id: s-06b8d97ee0381a33f024702b02a588fd874275a0e51943edc672cd20f71e4d15
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Miraglia-to-Vukovic items outside indology chain; Lines 17-25: Monier-Williams 1899, White 1996, Olivelle
+    1998, Samuel, Avalon 1919 cited'
+- statement: crystals-chakras-article-2025.no-conclusion-no-product
+  slot: source
+  position: 0
+  revision: 7f4d6565e71d4cfc1badcb699db5afbeb6d63354ddb883372d09b6521bb2f86f
+  source_id: s-0301ab218d62508c3c89d28a2687a5d3df36601ee496d9e238ed0a3339ed80e9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt; Line 139 is last excerpt line, compares Lai and Vukovic; no conclusions
+    heading seen; whole-article absence unproven'
+- statement: crystals-chakras-article-2025.lai-2012-checked-against-primary
+  slot: source
+  position: 0
+  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
+  source_id: s-78546b410b7ab9f609e5805431d4e4ecf1f955e8cc517e80f19653a766e56009
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: primary paper: 11/7/2; conference paper, no control; line 123: ''90% субъектов (18 из 20)'' delta and alpha;
+    primary-paper side absent'
+- statement: crystals-chakras-article-2025.lai-2012-checked-against-primary
+  slot: also
+  position: 0
+  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
+  source_id: s-c98c4e92131b42c4eb2c0da3662e1ea2e9d03cff9d409835652914b6015db43c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: primary paper: 11/7/2; no control/blinding; line 119: Lai 2012 title, link to nccu PDF; 123 gives 18 of
+    20'
+- statement: crystals-chakras-article-2025.lai-2012-checked-against-primary
+  slot: also
+  position: 1
+  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
+  source_id: s-bdc083e87108a04f036b3edf6aaf2959f761a847acab720c61cdabbf6a47ba31
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: primary paper: 11/7/2; no control/blinding; line 125 conclusion; 123 gives 18 of 20; primary side absent'
+- statement: crystals-chakras-article-2025.pmc8981232-identified
+  slot: source
+  position: 0
+  revision: 01052b71d341c5d1d8d6e868a392a4d88a70407249e58c263ca24cb51c10a1ac
+  source_id: s-fb44c76c21af8773b065f323b84ff94852a9e439d3953fea119a5b0f3e137015
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Rowold/Hewson 2020 title; 20 practitioners, 24 students, 342 sets, 10 bands; not representative; Line 105:
+    leaked text >200 Hz voltage along spine and brain, PMC8981232 link'
+- statement: crystals-chakras-article-2025.hammerschlag-2015-verified
+  slot: source
+  position: 0
+  revision: c02fd8e5b7d2c206ea3e774b2e8e7a32e19b833d213467f329de7a2a7da35651
+  source_id: s-f5f114484551688241c6c008ccc2b71c8acc2eb41b2b71218c2e0269f18b4b03
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: volume 4 suppl.; Crossref check 2026-11-20; Line 11: authors, title, GAHM 2015, DOI in URL, review; is proof
+    wording overstated'
+- statement: crystals-chakras-article-2025.hammerschlag-2015-verified
+  slot: also
+  position: 0
+  revision: c02fd8e5b7d2c206ea3e774b2e8e7a32e19b833d213467f329de7a2a7da35651
+  source_id: s-15f7094e817f5a8e40b954f98b5f2cdc1ccf5aa50717d5d39c208c948ac4e6c9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: title; authors; ''proof'' overstatement; journal details; line 51: link with DOI 10.7453/gahmj.2015.015.suppl
+    as definition of biofields'

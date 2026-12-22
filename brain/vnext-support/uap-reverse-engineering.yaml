@@ -992,7 +992,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 19 sources/16 own; appraisal counts; follow-up counts; totals not checkable in excerpt; visible findings
+  note: 'missing: 19 sources, 16 own; appraisal counts; follow-up counts; totals not checkable in excerpt; visible findings
     show E0/E1 levels only'
 - statement: uap-reverse-engineering.k-sources
   slot: also

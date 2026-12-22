@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-laberge-2000-lucid-dreaming
+rows:
+- statement: ref-laberge-2000-lucid-dreaming.doi
+  slot: source
+  position: 0
+  revision: 0612edcb3e3db9162bf415f16e2a4ca90b89d35e6d10ca4274d197452f37b50c
+  source_id: s-caf6e7a06ed0a442edd14989c9dad396ecf90e4fef8c907f9451a6e221b8da89
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-laberge-2000-lucid-dreaming.doi
+  slot: also
+  position: 0
+  revision: 0612edcb3e3db9162bf415f16e2a4ca90b89d35e6d10ca4274d197452f37b50c
+  source_id: s-7525e53cde0610dfe5aa0efb6e65b66f20027d448a5a5ce08dba9904d99b3616
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-laberge-2000-lucid-dreaming.what-it-is
+  slot: source
+  position: 0
+  revision: 611d2e3307b4c3d1f1aa5a28299ce4821e8af5d1b552adbfe050df5b85ee5d38
+  source_id: s-caf6e7a06ed0a442edd14989c9dad396ecf90e4fef8c907f9451a6e221b8da89
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-laberge-2000-lucid-dreaming.what-it-is
+  slot: also
+  position: 0
+  revision: 611d2e3307b4c3d1f1aa5a28299ce4821e8af5d1b552adbfe050df5b85ee5d38
+  source_id: s-2aa5f31b5eb3b6222e7930402de8db894e50546f3c2d9b346bbfdfde12674784
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-laberge-2000-lucid-dreaming.what-it-is
+  slot: also
+  position: 1
+  revision: 611d2e3307b4c3d1f1aa5a28299ce4821e8af5d1b552adbfe050df5b85ee5d38
+  source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

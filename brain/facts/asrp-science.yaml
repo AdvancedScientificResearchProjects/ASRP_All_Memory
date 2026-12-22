@@ -10,6 +10,11 @@ facts:
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - closed ASRP materials
+  - sources/science-documents/guide/JOURNAL.md:9
+  - sources/science-documents/guide/JOURNAL.md:13
+  - sources/science-documents/guide/JOURNAL.md:16
+  - sources/science-documents/guide/JOURNAL.md:17
+  - sources/science-documents/guide/JOURNAL.md:18
   as_of: '2026-11-19'
   checked: '2026-12-22'
   external: ok
@@ -44,6 +49,8 @@ facts:
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - closed ASRP materials
+  - sources/science-documents/guide/ETHICS.md:15
+  - sources/science-documents/guide/ETHICS.md:16
   as_of: 2026-11-19
   checked: '2026-12-22'
   external: caveat
@@ -178,6 +185,7 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:600
   - sources/research-hub/metadata.yaml:615
+  - sources/science-documents/documents/README.md:13-15
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
