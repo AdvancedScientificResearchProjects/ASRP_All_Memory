@@ -71,6 +71,7 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 | `pages/ideas/` `pages/projects/` `pages/flows/` `pages/people/` | story pages: what it is, built on, leads to, honest status, how to say it outside |
 | `brain/entities.yaml` | all neurons: id, name, aliases, kind, direction, status, ids, home page |
 | `brain/facts/<id>.yaml` | all checkable facts, one home each |
+| [`docs/data/memory.json`](docs/data/memory.json) · [`docs/data/memory.jsonld`](docs/data/memory.jsonld) | generated: all public neurons, facts and links as one file (JSON; JSON-LD). Large; skipped by searches that honour `.ignore`, open by path |
 | `brain/links/strong.yaml` | curated links (closed types: built_on, part_of, grew_out_of, filed_by, …) |
 | `brain/links/weak.yaml` | **hypotheses** of links (weight, why, evidence) — hints where to look, never facts |
 | `rules/speech.yaml` | what must not be said outside, and the honest wording |
