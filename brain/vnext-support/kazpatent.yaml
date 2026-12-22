@@ -1,0 +1,65 @@
+format: asrp.memory/vnext-support-1
+entity: kazpatent
+rows:
+- statement: kazpatent.hub-7-applications-6-families
+  slot: source
+  position: 0
+  revision: b2c16f8b5ad0237bfc64feadfa51b0bfebb8f4459207c036f4c403fec01ba76f
+  source_id: s-d2ab421e13d3430421305dba41d4c565f56e62768cac8998179c187072b2fa79
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: six KZ application numbers; PCT number; withdrawn 2026-05-12; Line 7: 7 applications in 6 families, one
+    PCT via Kazpatent; line 13 one deemed withdrawn, no date'
+- statement: kazpatent.hub-7-applications-6-families
+  slot: also
+  position: 0
+  revision: b2c16f8b5ad0237bfc64feadfa51b0bfebb8f4459207c036f4c403fec01ba76f
+  source_id: s-b9d1ca79c757a3e36de22bf19afe18d16814d60b631be23f7f04f9b6990e4f15
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 7 applications in 6 families; KZ numbers; line 34: "Deemed withdrawn since 2026-05-12 (PCT Art. 14(3))";
+    office notice'
+- statement: kazpatent.pct-deemed-withdrawn-2026-05-12
+  slot: source
+  position: 0
+  revision: c16cf704a626d09c1099df2ef0166c4c7e0ec870b6af33e0820e608d7892dbcb
+  source_id: s-b9d1ca79c757a3e36de22bf19afe18d16814d60b631be23f7f04f9b6990e4f15
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 34: withdrawn since 2026-05-12, Art. 14(3); cabinet 2026-07-14 "Registration"'
+- statement: kazpatent.filed-by-individuals-no-assignment
+  slot: source
+  position: 0
+  revision: 8f6e0a533ff6b561430c34dfb4783a9a2c24e27fe8bc50bd0c054c9a7419751f
+  source_id: s-da5179226af5a4b77a766211b96c1af4931420117151d750845d618317256ce2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 23: filed as individuals; no assignment documented (as of 2026-06-06)'
+- statement: kazpatent.no-grant-documented
+  slot: source
+  position: 0
+  revision: c95fa20a4cf5aff5847b1235f9e8b2ed3892a88afb95488b3d66c4f31e0665e6
+  source_id: s-df71fb569ccfbc1cc0ecd525e5a23cb180d66a702302f751c48bc4421f565ee1
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 22: "No grant is documented"; line 7: 7 applications; line 13 latest 2026-07-14'
