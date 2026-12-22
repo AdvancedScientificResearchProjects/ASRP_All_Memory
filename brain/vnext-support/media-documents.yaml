@@ -9,7 +9,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L4
@@ -21,7 +21,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 10'
@@ -33,7 +33,7 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: Source excerpt.
@@ -45,7 +45,7 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: Source excerpt.
@@ -57,7 +57,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L4
@@ -69,7 +69,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 10'
@@ -81,7 +81,7 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: Source excerpt.
@@ -93,7 +93,7 @@ rows:
   support: not_supported
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: Source excerpt.
@@ -105,7 +105,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 2'
@@ -117,7 +117,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L67
@@ -129,7 +129,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L99
@@ -141,7 +141,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L158
@@ -153,7 +153,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L386
@@ -165,7 +165,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L419
@@ -177,7 +177,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L451
@@ -189,7 +189,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L513
@@ -201,7 +201,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L573
@@ -213,7 +213,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L614
@@ -225,7 +225,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L680
@@ -237,7 +237,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L723
@@ -249,7 +249,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L760
@@ -261,7 +261,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L967
@@ -273,7 +273,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 1012'
@@ -285,7 +285,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1043
@@ -297,7 +297,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1340
@@ -309,7 +309,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1427
@@ -321,7 +321,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1465
@@ -333,7 +333,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1508
@@ -345,7 +345,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6-luna + gpt-6.2-sol
+  judged_by: astra:gpt-6-luna_gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 1536'
@@ -357,7 +357,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1716
@@ -369,7 +369,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1751
@@ -381,7 +381,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1782
@@ -393,7 +393,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: L1862
