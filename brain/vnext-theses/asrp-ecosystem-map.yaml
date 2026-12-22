@@ -391,19 +391,6 @@ statements:
     text_en: The whitepaper page gives the GMS/GFS paper the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU.
   - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf#t4
     text_en: The research hub records citing the OSF project DOI as the whitepaper DOI among ASRP's recurring DOI misattributions.
-- statement: asrp-ecosystem-map.kc-market-work-contradicts-own-figures
-  revision: d90852204fae7b48a5d7c2f90d79a441da71616385ba1da4b7c744d2ab007b4e
-  theses:
-  - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures#t1
-    text_en: The repository's own market work sets its figures against sourced registers.
-  - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures#t2
-    text_en: On three pages the market work finds two figures contradicted.
-  - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures#t3
-    text_en: The art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025.
-  - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures#t4
-    text_en: The NFT 'now ~$10B' matches 2024, not 2025.
-  - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures#t5
-    text_en: Of 19 repository claims checked, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
 - statement: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
   revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
   theses:
@@ -417,15 +404,6 @@ statements:
     text_en: The cocoa rise after the Banchenko-Market article is unconfirmed.
   - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold#t5
     text_en: The NFT 'now' figure is contradicted.
-- statement: asrp-ecosystem-map.kc-40m-claim-graded-two-ways
-  revision: 56a41818cc6fe2c4d6251cb7b5436686e85c3ee8e3b4f1ff81843b1d8dc1f9fe
-  theses:
-  - id: asrp-ecosystem-map.kc-40m-claim-graded-two-ways#t1
-    text_en: The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in the claim table, the figure description and the claims file.
-  - id: asrp-ecosystem-map.kc-40m-claim-graded-two-ways#t2
-    text_en: One gap entry grades the same figure contradicted.
-  - id: asrp-ecosystem-map.kc-40m-claim-graded-two-ways#t3
-    text_en: The contradicting gap entry cites an AARO secondary statement that no such programme exists.
 - statement: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
   revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
   theses:
@@ -509,24 +487,6 @@ statements:
     text_en: 'At commit 957c07f the README counted 7 studies: 4 open repositories, 1 private, 2 planned preregistration.'
   - id: asrp-ecosystem-map.studies-seven-stated#t7
     text_en: At commit 957c07f the 7 studies included Plants and Fish Caviar and excluded QTDSA.
-- statement: asrp-ecosystem-map.stated-chocolate-60-bars
-  revision: a0d21985f2e52d77f48d25d5dfa137d0e82e21925f1d95776c52ff66d497ae3d
-  theses:
-  - id: asrp-ecosystem-map.stated-chocolate-60-bars#t1
-    text_en: The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold.
-  - id: asrp-ecosystem-map.stated-chocolate-60-bars#t2
-    text_en: The page states each bar was sold at 50 EUR.
-  - id: asrp-ecosystem-map.stated-chocolate-60-bars#t3
-    text_en: The page states the sales total about 3,240 USD (3,000 EUR).
-- statement: asrp-ecosystem-map.stated-product-revenue-38240
-  revision: 22bac89dfce425ee927eecd09ed2e2507e332a5f528e68f69f67292db5708e81
-  theses:
-  - id: asrp-ecosystem-map.stated-product-revenue-38240#t1
-    text_en: The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01).
-  - id: asrp-ecosystem-map.stated-product-revenue-38240#t2
-    text_en: The 38,240 USD figure is 10 DAAT crystals x 3,500 USD (contracts/prepayments, shipping pending) plus 60 chocolate bars x 50 EUR.
-  - id: asrp-ecosystem-map.stated-product-revenue-38240#t3
-    text_en: The 38,240 USD figure is owner-stated and not verified.
 - statement: asrp-ecosystem-map.model-repo-portfolio-1-81m
   revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
   theses:

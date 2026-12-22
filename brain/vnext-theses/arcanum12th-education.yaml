@@ -115,17 +115,6 @@ statements:
     text_en: Its passport records version 1.1.2 dated 2026-12-21.
   - id: arcanum12th-education.courses-catalog-repo-public#t5
     text_en: The repository describes the courses; lessons and materials are not part of it.
-- statement: arcanum12th-education.courses-catalog-from-courses-hub
-  revision: 5dcdd8ea5edfb7963310d2331814827bf75fb2edb7765f83ceebaf7ad3e3ca36
-  theses:
-  - id: arcanum12th-education.courses-catalog-from-courses-hub#t1
-    text_en: Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hub asrp.courses-hub into the public course catalog.
-  - id: arcanum12th-education.courses-catalog-from-courses-hub#t2
-    text_en: The course repositories, internal documents and tooling moved to a closed module private/.
-  - id: arcanum12th-education.courses-catalog-from-courses-hub#t3
-    text_en: A public clone does not fetch private/.
-  - id: arcanum12th-education.courses-catalog-from-courses-hub#t4
-    text_en: The repository became public on 2026-12-21 (release 1.1.0).
 - statement: arcanum12th-education.courses-catalog-licence
   revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
   theses:
