@@ -38288,7 +38288,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-jorgensen-tyers-2004-growth-division.md#ref-jorgensen-tyers-2004-growth-division.asrp-use"
    },
    "identifier": "ref-jorgensen-tyers-2004-growth-division.asrp-use",
-   "text": "These two papers are the only outside biology the yeast study cites for its mechanism: the density-analysis report uses them to say that faster division giving smaller cells without more biomass is \"biologically coherent\" in budding yeast. They are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).",
+   "text": "The density-analysis report of the yeast study cites these two papers (Di Talia 2007; Jorgensen & Tyers 2004) to say that faster division giving smaller cells is \"biologically coherent\" in budding yeast; the same paragraph cites two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells). The two papers are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-jorgensen-tyers-2004-growth-division"
    },

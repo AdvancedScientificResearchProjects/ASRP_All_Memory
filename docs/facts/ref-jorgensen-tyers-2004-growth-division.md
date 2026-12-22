@@ -9,7 +9,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-jorgensen-tyers-2004-growth-division.asrp-use`
 
-These two papers are the only outside biology the yeast study cites for its mechanism: the density-analysis report uses them to say that faster division giving smaller cells without more biomass is "biologically coherent" in budding yeast. They are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).
+The density-analysis report of the yeast study cites these two papers (Di Talia 2007; Jorgensen & Tyers 2004) to say that faster division giving smaller cells is "biologically coherent" in budding yeast; the same paragraph cites two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells). The two papers are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203
