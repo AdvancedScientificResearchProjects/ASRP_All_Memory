@@ -125,7 +125,7 @@ class RealFiles(unittest.TestCase):
         cp.write_text(t, encoding="utf-8")
         IC.put_block(cp, IC.LINK_MARK, block)
         self.assertEqual(cp.read_text(encoding="utf-8"), t)
-        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 252)
+        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 245)  # 252 before the 7 science-documents links got public sources
 
     def test_no_partial_write_when_one_file_lacks_marker(self):
         bad = self.d / "bad.yaml"
@@ -163,3 +163,71 @@ class MissingInput(unittest.TestCase):
         self.assertEqual(IC.kc_facts([], [], old), [])
         new = [{"id": "research-hub.kc-y"}]
         self.assertEqual(IC.kc_facts(new, [{"from": "a"}], old), new)
+
+
+def rec(frm, typ, to, day="2026-12-09"):
+    return {"from": frm, "type": typ, "to": to, "source": "s", "status": "stated", "origin": f"agent:{day}", "note": "n"}
+
+
+class PerCornerBlocks(unittest.TestCase):
+    """Content-corner link blocks: one marker pair per corner, a run rewrites only its own corner."""
+
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        self.ent_slug = {"media-documents": "media-documents", "asrp-press": "press"}
+        self.A = [rec("media-documents", "part_of", "asrp-media"), rec("r", "qualifies", "media-documents")]
+        self.P = [rec("asrp-press", "describes", "asrp"), rec("r", "undermines", "asrp-press")]
+        self.HAND = [rec("x", "built_on", "y"), rec("media-documents", "cites", "asrp-press")]
+
+    def legacy(self):
+        text = dump(self.A[:1]) + dump(self.HAND[:1]) + dump(self.P[:1]) + dump(self.A[1:]) + dump(self.P[1:]) \
+            + dump(self.HAND[1:])
+        write(self.d / "strong.yaml", text)
+        write(self.d / "weak.yaml", "")
+        return text
+
+    def test_adoption_moves_records_byte_identical_and_leaves_unattributed(self):
+        old = self.legacy()
+        rep = IC.adopt_legacy(self.d, self.ent_slug)
+        new = (self.d / "strong.yaml").read_text()
+        self.assertEqual(sorted(l for l in old.splitlines()), sorted(l for l in new.splitlines() if not l.startswith("#")))
+        self.assertEqual(rep["strong"]["media-documents"], 2)
+        self.assertEqual(rep["strong"]["press"], 2)
+        self.assertEqual(rep["strong"]["left"], ["x built_on y", "media-documents cites asrp-press"])
+        self.assertEqual(new.count(IC.BLOCK_END), 2)
+        self.assertIn(IC.link_mark("press"), new)
+        # the two left records stay above the blocks
+        self.assertLess(new.index("built_on"), new.index(IC.link_mark("media-documents")))
+        self.assertLess(new.index("cites"), new.index(IC.link_mark("media-documents")))
+
+    def test_per_corner_rewrite_touches_only_its_block_and_is_idempotent(self):
+        self.legacy()
+        IC.adopt_legacy(self.d, self.ent_slug)
+        p = self.d / "strong.yaml"
+        before = p.read_text()
+        IC.put_block(p, IC.link_mark("press"), self.P, end=True)
+        self.assertEqual(p.read_text(), before)   # same items: byte-identical
+        one = [rec("asrp-press", "describes", "asrp")]
+        IC.put_block(p, IC.link_mark("press"), one, end=True)
+        after = p.read_text()
+        self.assertIn(IC.link_mark("media-documents") + dump(self.A), after)   # untouched block
+        self.assertIn(dump(self.HAND[:1]), after)                              # hand-written record untouched
+        self.assertNotIn("undermines", after)
+        IC.put_block(p, IC.link_mark("press"), one, end=True)
+        self.assertEqual(p.read_text(), after)
+        self.assertEqual(after.count(IC.BLOCK_END), 2)
+
+    def test_new_block_gets_both_markers(self):
+        p = write(self.d / "s.yaml", dump(self.HAND))
+        IC.put_block(p, IC.link_mark("press"), self.P, end=True)
+        t = p.read_text()
+        self.assertTrue(t.endswith(IC.BLOCK_END))
+        IC.put_block(p, IC.link_mark("press"), self.P, end=True)
+        self.assertEqual(p.read_text(), t)
+
+    def test_missing_marker_with_legacy_records_is_an_error(self):
+        text = self.legacy()
+        with self.assertRaises(SystemExit) as cm:
+            IC.check_block(self.d / "strong.yaml", IC.link_mark("press"), self.P)
+        self.assertIn("marker is missing", str(cm.exception))
+        self.assertEqual((self.d / "strong.yaml").read_text(), text)

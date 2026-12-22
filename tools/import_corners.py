@@ -30,6 +30,7 @@ they resolve once the hub pin is bumped to a commit that contains the corners.
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -331,7 +332,7 @@ def check_block(path: Path, mark: str, items: list[dict]) -> None:
         refuse_duplicates(text, items, path)
 
 
-def put_block(path: Path, mark: str, items: list[dict]) -> None:
+def put_block(path: Path, mark: str, items: list[dict], end: bool = False) -> None:
     """Replace the generated block that starts with `mark` (up to the end marker, the next generated block or EOF);
     other text stays. With no items the marker stays (an empty block), so the next run still finds it."""
     text = path.read_text(encoding="utf-8") if path.exists() else ""
@@ -344,7 +345,7 @@ def put_block(path: Path, mark: str, items: list[dict]) -> None:
         return
     else:
         refuse_duplicates(text, items, path)
-        text = text.rstrip("\n") + "\n" + body
+        text = text.rstrip("\n") + "\n" + body + (BLOCK_END if end else "")
     path.write_text(text, encoding="utf-8")
     yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
 
@@ -366,7 +367,11 @@ def write_blocks(plan: dict) -> None:
 
 CONTENT_DAY = "2026-12-09"
 CONTENT_MARK = "# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---\n"
-CONTENT_LINK_MARK = "# --- content-corner links (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---\n"
+
+
+def link_mark(slug: str) -> str:
+    """Start marker of the link block of one content corner (one pair of markers per corner in strong.yaml and weak.yaml)."""
+    return f"# --- content-corner links: {slug} (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---\n"
 # corner slug → (memory neuron, path of the corner repo inside memory, new-neuron spec or None, parent link or None)
 CONTENT = {
     "arcanum12th-documents": ("arcanum12th-documents", "sources/knowledge/arcanum12th-documents",
@@ -584,68 +589,111 @@ def content_corner(slug: str, root: Path) -> dict:
             corner, mid = m["finding"].split(":", 1)
             if corner != slug:
                 research.append((c["id"], corner, m.get("relation", "same"), m["finding"]))
+    mod = re.search(r'path = %s\n\s*url = \.\./([\w.-]+?)(?:\.git)?\n' % re.escape(prefix),
+                    (ROOT / ".gitmodules").read_text(encoding="utf-8"))
+    if mod:   # public provenance (ADR-0010): the corner repo is the archive of its own counts
+        for f in facts:
+            f["provenance"] = {"author": "unknown", "publisher": "unknown",
+                               "archive": f"https://github.com/AdvancedScientificResearchProjects/{mod.group(1)}"}
     return {"slug": slug, "ent": ent, "prefix": prefix, "facts": facts, "kept": kept, "routed": routed,
             "research": research, "cp": cp, "root": root}
 
 
-def content_links(corners: list[dict], ids: set[str]) -> tuple[list[dict], list[dict]]:
-    """Strong links research ↔ corner from passing hub claims; weak links for `same` members and shared terms.
+def content_links(corners: list[dict], ids: set[str]) -> dict[str, tuple[list[dict], list[dict]]]:
+    """Per corner slug: (strong links, weak links) research <-> corner from passing hub claims.
 
-    explains → `describes` (corner → study: a retelling, never support, ADR-0008 D5); qualifies / undermines / supports /
-    hypothesis_source → that type, research → corner (the research finding narrows / cuts against / backs the corpus
-    statement); same → weak `semantic` (who backs whom is not settled by the registry)."""
-    strong, weak = {}, {}
+    explains -> `describes` (corner -> study: a retelling, never support, ADR-0008 D5); qualifies / undermines / supports /
+    hypothesis_source -> that type, research -> corner (the research finding narrows / cuts against / backs the corpus
+    statement); same -> weak `semantic` (who backs whom is not settled by the registry). Links between two content corners
+    are not generated: one corner run cannot see the other, so they stay hand-kept outside the blocks."""
+    out = {}
     for c in corners:
+        strong, weak = {}, {}
         src = lambda cid: f"{c['prefix']}/knowledge/claims.yaml:{line_of(c['cp'], cid)}"
         for cid, corner, rel, mem in c["research"]:
             tgt = STUDY_ENTITY.get(corner, corner)
             if tgt not in ids:
-                print(f"  skip link {c['slug']} ↔ {mem}: no neuron {tgt}"); continue
+                print(f"  skip link {c['slug']} <-> {mem}: no neuron {tgt}"); continue
             if rel == "explains":
                 key = (c["ent"], "describes", tgt)
             elif rel in ("qualifies", "undermines", "supports", "hypothesis_source"):
                 key = (tgt, rel, c["ent"])
             else:
-                weak.setdefault((c["ent"], tgt, "semantic"), {"ids": [], "ev": src(cid), "why": "same"})["ids"].append(cid)
+                weak.setdefault((c["ent"], tgt), {"ids": [], "ev": src(cid)})["ids"].append(cid)
                 continue
             strong.setdefault(key, {"ids": [], "src": src(cid)})["ids"].append(cid)
-    links = []
-    for (a, typ, b), v in sorted(strong.items()):
-        ids_ = sorted(set(v["ids"]))
-        links.append({"from": a, "type": typ, "to": b, "source": v["src"], "status": "stated",
-                      "origin": f"agent:{CONTENT_DAY}",
-                      "note": f"from passing hub claim(s): {', '.join(ids_)}"
-                              + (" — a retelling of the study, not support" if typ == "describes" else "")})
-    # shared research targets and shared outside figures between content corners → weak hypotheses
-    for i, a in enumerate(corners):
-        for b in corners[i + 1:]:
-            ta, tb = {m for _, _, _, m in a["research"]}, {m for _, _, _, m in b["research"]}
-            both = sorted(ta & tb)
-            if both:
-                weak[(a["ent"], b["ent"], "semantic")] = {"ids": both, "ev": a["prefix"] + "/knowledge/claims.yaml:1",
-                                                          "why": "research", "ev2": b["prefix"] + "/knowledge/claims.yaml:1"}
-            for term in SHARED_TERMS:
-                ca = [c["id"] for c in a["kept"] if term.lower() in c["claim_en"].lower()]
-                cb = [c["id"] for c in b["kept"] if term.lower() in c["claim_en"].lower()]
-                if ca and cb:
-                    w = weak.setdefault((a["ent"], b["ent"], "shared-term"),
-                                        {"ids": [], "ev": f"{a['prefix']}/knowledge/claims.yaml:{line_of(a['cp'], ca[0])}",
-                                         "ev2": f"{b['prefix']}/knowledge/claims.yaml:{line_of(b['cp'], cb[0])}",
-                                         "why": "term", "terms": []})
-                    w["ids"] += ca + cb; w["terms"].append(term.replace("assembl", "assembly point"))
-    wl = []
-    for (a, b, kind), v in sorted(weak.items()):
-        why = {"same": f"A passing hub claim of the corpus lists a research claim as the same statement "
-                       f"({', '.join(sorted(set(v['ids'])))}); whether the study backs the corpus or the corpus retells "
-                       "the study is not settled by the registry.",
-               "research": f"Passing hub claims of both corpora meet the same research claim(s): {', '.join(v['ids'])}.",
-               "term": f"Passing hub claims of both corpora rest on the same outside figure or term "
-                       f"({', '.join(dict.fromkeys(v.get('terms', [])))}): {', '.join(dict.fromkeys(v['ids']))}. "
-                       "No claim names the other corpus."}[v["why"]]
-        wl.append({"from": a, "to": b, "kind": kind, "weight": 0.3, "confidence": "low", "why": why,
-                   "evidence": [x for x in (v["ev"], v.get("ev2")) if x], "found_by": "script:import_corners",
-                   "found_at": CONTENT_DAY})
-    return links, wl
+        links = []
+        for (a, typ, b), v in sorted(strong.items()):
+            ids_ = sorted(set(v["ids"]))
+            links.append({"from": a, "type": typ, "to": b, "source": v["src"], "status": "stated",
+                          "origin": f"agent:{CONTENT_DAY}",
+                          "note": f"from passing hub claim(s): {', '.join(ids_)}"
+                                  + (" — a retelling of the study, not support" if typ == "describes" else "")})
+        wl = []
+        for (a, b), v in sorted(weak.items()):
+            why = (f"A passing hub claim of the corpus lists a research claim as the same statement "
+                   f"({', '.join(sorted(set(v['ids'])))}); whether the study backs the corpus or the corpus retells "
+                   "the study is not settled by the registry.")
+            wl.append({"from": a, "to": b, "kind": "semantic", "weight": 0.3, "confidence": "low", "why": why,
+                       "evidence": [v["ev"]], "found_by": "script:import_corners", "found_at": CONTENT_DAY})
+        out[c["slug"]] = (links, wl)
+    return out
+
+
+LINK_FILES = ("strong", "weak")
+
+
+def adopt_legacy(links_dir: Path, ent_slug: dict[str, str]) -> dict:
+    """One-time adoption of the content-corner links written before per-corner markers existed.
+
+    A record outside every generated block is moved, byte-identical, into the block of the corner it belongs to:
+    strong = `origin: agent:<CONTENT_DAY>` and exactly one end is a corner neuron; weak = `found_by: script:import_corners`,
+    `found_at: <CONTENT_DAY>` and exactly one end is a corner neuron. Anything else (including links between two corners)
+    stays where it is. Returns {file: {slug: count, "left": [records left outside]}}."""
+    report = {}
+    for name in LINK_FILES:
+        path = links_dir / f"{name}.yaml"
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+        # split into chunks: a record starts at a column-0 "- ", a comment line at column 0 ends the previous record
+        chunks, cur = [], None
+        for l in lines:
+            if l.startswith("- "):
+                cur = {"lines": [l], "rec": True}; chunks.append(cur)
+            elif l.startswith("#") or not l.strip():
+                chunks.append({"lines": [l], "rec": False}); cur = None
+            elif cur is not None:
+                cur["lines"].append(l)
+            else:
+                chunks.append({"lines": [l], "rec": False})
+        inblock, moved, left = False, {}, []
+        keep = []
+        for ch in chunks:
+            first = ch["lines"][0]
+            if not ch["rec"]:
+                if BLOCK_RE.match(first):
+                    inblock = not first.startswith("# --- end")
+                keep.append(ch); continue
+            if inblock:
+                keep.append(ch); continue
+            rec = yaml.safe_load("".join(ch["lines"]))[0]
+            if name == "strong":
+                gen = rec.get("origin") == f"agent:{CONTENT_DAY}"
+            else:
+                gen = rec.get("found_by") == "script:import_corners" and str(rec.get("found_at")) == CONTENT_DAY
+            ends = {ent_slug[x] for x in (rec.get("from"), rec.get("to")) if x in ent_slug}
+            if gen and len(ends) == 1:
+                moved.setdefault(next(iter(ends)), []).append(ch)
+            else:
+                if gen:
+                    left.append(f"{rec.get('from')} {rec.get('type') or rec.get('kind')} {rec.get('to')}")
+                keep.append(ch)
+        text = "".join("".join(c["lines"]) for c in keep).rstrip("\n") + "\n"
+        for slug in sorted(moved):
+            text += link_mark(slug) + "".join("".join(c["lines"]) for c in moved[slug]) + BLOCK_END
+        path.write_text(text, encoding="utf-8")
+        yaml.safe_load(text)
+        report[name] = {**{s: len(v) for s, v in sorted(moved.items())}, "left": left}
+    return report
 
 
 def content_main(args: list[str]) -> int:
@@ -653,7 +701,10 @@ def content_main(args: list[str]) -> int:
     ents_path = ROOT / "brain" / "entities.yaml"
     ents = yaml.safe_load(ents_path.read_text(encoding="utf-8"))
     ids = {e["id"] for e in ents} | set(STUDY_ENTITY.values())
-    corners, added, parents = [], [], []
+    if args[:1] == ["--adopt-legacy"]:   # one-time: wrap links written before per-corner markers
+        rep = adopt_legacy(ROOT / "brain" / "links", {v[0]: k for k, v in CONTENT.items()})
+        print(json.dumps(rep, indent=1, ensure_ascii=False)); return 0
+    corners, added, parents = [], [], {}
     for a in args:
         slug, _, path = a.partition("=")
         if slug not in CONTENT:
@@ -674,24 +725,36 @@ def content_main(args: list[str]) -> int:
         if parent:
             rl = next((i for i, l in enumerate((c["root"] / "knowledge" / "README.md").read_text().splitlines(), 1)
                        if "It covers" in l), 1)
-            parents.append({"from": ent, "type": parent[0], "to": parent[1],
+            parents[slug] = ({"from": ent, "type": parent[0], "to": parent[1],
                             "source": f"{prefix}/knowledge/README.md:{rl}", "status": "stated",
                             "origin": f"agent:{CONTENT_DAY}", "note": "the corner covers the texts of this channel"})
-        fp = ROOT / "brain" / "facts" / f"{ent}.yaml"
-        if not fp.exists():
-            fp.write_text(f"entity: {ent}\nfacts:\n", encoding="utf-8")
-        put_block(fp, CONTENT_MARK, c["facts"])
+        check_block(ROOT / "brain" / "facts" / f"{ent}.yaml", CONTENT_MARK, c["facts"])
         print(f"{slug} → {ent}: {len(c['facts'])} facts ({len(c['kept'])} hub claims), routed to owner {len(c['routed'])}: "
               + ", ".join(cl["id"] for cl, _ in c["routed"]))
+    per = content_links(corners, ids)
+    plan = []
+    for c in corners:
+        strong, weak = per[c["slug"]]
+        strong = ([parents[c["slug"]]] if c["slug"] in parents else []) + strong
+        plan += [(ROOT / "brain" / "links" / "strong.yaml", link_mark(c["slug"]), strong),
+                 (ROOT / "brain" / "links" / "weak.yaml", link_mark(c["slug"]), weak)]
+    for fp, mark, items in plan:   # dry run of every block first: nothing is written if one file lacks a marker
+        check_block(fp, mark, items)
     if added:
         have = {e["id"] for e in ents}
         with ents_path.open("a", encoding="utf-8") as fh:
             fh.write(yaml.safe_dump([e for e in added if e["id"] not in have], allow_unicode=True, sort_keys=False, width=120))
-    links, weak = content_links(corners, ids)
-    put_block(ROOT / "brain" / "links" / "strong.yaml", CONTENT_LINK_MARK, parents + links)
-    put_block(ROOT / "brain" / "links" / "weak.yaml", CONTENT_LINK_MARK, weak)
-    print(f"new neurons: {[e['id'] for e in added] or 'none'}; strong links {len(parents) + len(links)} "
-          f"({len(parents)} corner → channel); weak links {len(weak)}")
+    for c in corners:
+        fp = ROOT / "brain" / "facts" / f"{c['ent']}.yaml"
+        if not fp.exists():
+            fp.write_text(f"entity: {c['ent']}\nvisibility: public\nfacts:\n", encoding="utf-8")
+        put_block(fp, CONTENT_MARK, c["facts"], end=True)
+    for fp, mark, items in plan:
+        put_block(fp, mark, items, end=True)
+    for c in corners:
+        s, w = per[c["slug"]]
+        print(f"{c['slug']}: strong links {len(s) + (c['slug'] in parents)} ({int(c['slug'] in parents)} corner → channel); weak links {len(w)}")
+    print(f"new neurons: {[e['id'] for e in added] or 'none'}")
     return 0
 
 

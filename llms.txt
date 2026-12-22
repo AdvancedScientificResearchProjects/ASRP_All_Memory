@@ -1,7 +1,7 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1148 facts
-> with source (path:line) and status, 433 curated links and 229 hypotheses. documented means a
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1159 facts
+> with source (path:line) and status, 430 curated links and 228 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
@@ -46,7 +46,7 @@
 - Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.5 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.6 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.2 MB, raw file)
 
 ## Topic pages
@@ -1166,6 +1166,17 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | school-to-research-participants.biodata-claim-not-verified | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | school-to-research-participants.user-funnel-claim | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | school-to-research-participants.yeast-cohort-at-school | 2026-11-20 | 2026-11-20 | — | unverifiable |
+| science-documents.k-bridges | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.k-claims | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.k-corpus | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.k-evidence | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-articles-state-own-evidence-limits | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-documented-and-speculative-layers-kept-apart | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-plasma-ch19-result-and-its-limits | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-publication-labels-disagree | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-reference-lists-wider-than-their-use | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-reincarnation-leans-on-asrp-field-programme | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| science-documents.kc-statistical-reporting-uneven | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | security-ssh-debugging.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | security-ssh-debugging.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | sixth-channel-tarot-spread-article-2020.chakras-as-ports | 2020-09-23 | 2026-12-21 | — | unverifiable |
