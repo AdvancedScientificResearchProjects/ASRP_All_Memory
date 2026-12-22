@@ -2463,7 +2463,7 @@ statements:
     amount_public: true
     note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
-  revision: 22bac89dfce425ee927eecd09ed2e2507e332a5f528e68f69f67292db5708e81
+  revision: 957bbb340423c2b700fc63ad0dff136eb4a571fe6100b180c764c4d15a118ee0
   order:
   - id
   - claim
@@ -2486,10 +2486,12 @@ statements:
       x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
     status: stated
     external: caveat
-    say_en: The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped
-      plus about $3.2k of chocolate sales; not independently verified.
-    say_ru: По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы
-      DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+    say_en: The owner states about $38k of product orders and sales at list prices - $35k of DAAT crystal contracts or prepayments
+      not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds received and of
+      recognised revenue is not confirmed here.
+    say_ru: 'По словам владельца, заказы и продажи продуктов по прайсу - около $38 тыс.: $35 тыс. по договорам и предоплатам
+      за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных
+      средств и признанной выручки здесь не подтверждён.'
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
@@ -2674,7 +2676,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
 - id: asrp-ecosystem-map.model-base-scenario-4-6m
-  revision: 6eb432921c5588b4f4d22b0fd9032108f13c64c410f972603806903e9165be81
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
   order:
   - id
   - claim
@@ -2696,8 +2698,10 @@ statements:
       USD, and the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.'
     status: stated
     external: caveat
-    say_en: The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.
-    say_ru: Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.
+    say_en: The project's own valuation model gives a base scenario of $4-6M - a judgement range, not a transaction price
+      and not an independent valuation.
+    say_ru: Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не цена сделки и не независимая
+      оценка.
   qualifiers:
     as_of: '2026-12-01'
     checked: '2026-12-21'
@@ -2723,7 +2727,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
 - id: asrp-ecosystem-map.model-upside-scenario-10-22m
-  revision: a1967350ee29d4f79de577b076ef540203932a4c7a128b4eeab3c41c7593be50
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
   order:
   - id
   - claim
@@ -2743,8 +2747,10 @@ statements:
       are granted and B2G/B2B contracts land; the page says it is conditional, not a forecast, and grades it MODEL.'
     status: stated
     external: caveat
-    say_en: An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.
-    say_ru: Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.
+    say_en: An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast,
+      not a transaction price and not an independent valuation.
+    say_ru: Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз,
+      не цена сделки и не независимая оценка.
   qualifiers:
     as_of: '2026-12-01'
     checked: '2026-12-21'
@@ -2769,4 +2775,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 6fc4b6019fa52c9dc112b96b90a12528300773be2f27aa4c429bd4d77984fe1f
+checksum: 25eced0333515d2b7bef124c08d5d2311364d9c861c6c213b9c3edf0153f2c0a

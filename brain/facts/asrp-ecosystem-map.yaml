@@ -871,10 +871,12 @@ facts:
   value: 38240
   unit: USD
   amount_public: true
-  say_en: The owner states about $38k in product revenue - $35k of DAAT crystal contracts or prepayments not yet shipped plus
-    about $3.2k of chocolate sales; not independently verified.
-  say_ru: По словам владельца, выручка от продуктов - около $38 тыс. - $35 тыс. по договорам и предоплатам за кристаллы DAAT
-    (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено.
+  say_en: "The owner states about $38k of product orders and sales at list prices - $35k of DAAT crystal contracts or
+    prepayments not yet shipped plus about $3.2k of chocolate sales; not independently verified. The amount of funds
+    received and of recognised revenue is not confirmed here."
+  say_ru: "По словам владельца, заказы и продажи продуктов по прайсу - около $38 тыс.: $35 тыс. по договорам и
+    предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём
+    полученных средств и признанной выручки здесь не подтверждён."
   supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01
   origin: agent:2026-12-21
   note: Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at most
@@ -941,8 +943,10 @@ facts:
   checked: '2026-12-21'
   external: caveat
   amount_public: true
-  say_en: The project's own valuation model gives a base scenario of $4-6M - a judgement range, not an appraisal.
-  say_ru: Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не оценка рынка.
+  say_en: "The project's own valuation model gives a base scenario of $4-6M - a judgement range, not a transaction price
+    and not an independent valuation."
+  say_ru: "Собственная модель проекта даёт базовый сценарий $4-6 млн - экспертный диапазон, а не цена сделки и не
+    независимая оценка."
   origin: agent:2026-12-21
   supersedes: null
 - id: asrp-ecosystem-map.model-upside-scenario-10-22m
@@ -955,7 +959,9 @@ facts:
   checked: '2026-12-21'
   external: caveat
   amount_public: true
-  say_en: An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a forecast.
-  say_ru: Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз.
+  say_en: "An upside model scenario of $10-22M applies only if patents are granted and contracts are won; it is not a
+    forecast, not a transaction price and not an independent valuation."
+  say_ru: "Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не
+    прогноз, не цена сделки и не независимая оценка."
   origin: agent:2026-12-21
   supersedes: null
