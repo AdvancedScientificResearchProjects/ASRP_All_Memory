@@ -128,23 +128,27 @@ facts:
   note: 'Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
     sources/research-hub/metadata.yaml:553 -> 565'
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: banchenko-dream-research.k-content-change
   claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21
     to 55 and total dreams from 164 to 202.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: Opast Group LLC
+    archive: unknown
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:565
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after
-    it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from
-    164 to 202. These counts do not establish what caused the changes.
+  say_en: The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days
+    after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records
+    rose from 164 to 202. These counts do not establish what caused the changes.
   say_ru: В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации
-    с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а
-    общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
+    с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55,
+    а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
   note: 'Global id banchenko-dream-research:p-content-change; supports: banchenko-dream-research:f-p1-dream-sync-result-group-dreams,
     banchenko-dream-research:f-p1-dream-sync-result-dream-count, banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
@@ -156,7 +160,10 @@ facts:
   claim: 'In the pilot, synchronization did not raise the number of lucid dreams: it fell from 62 to 48, and lucid dreams
     among group-featuring dreams fell from 20 of 21 to 10 of 55.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: Opast Group LLC
+    archive: unknown
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:565
@@ -164,8 +171,8 @@ facts:
   checked: '2026-12-21'
   external: 'no'
   say_en: The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation
-    began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from
-    20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
+    began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell
+    from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
   say_ru: По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми
     30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных
     её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные
@@ -181,7 +188,10 @@ facts:
   claim: The study's own data is one small uncontrolled pilot (8 people, 6 countries, 366 dreams), so it cannot show that
     synchronization caused the change.
   status: stated
-  provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: Opast Group LLC
+    archive: unknown
   source: https://doi.org/10.33140/iimj.02.01.06
   also:
   - sources/research-hub/metadata.yaml:565
