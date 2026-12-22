@@ -15,7 +15,7 @@ Instagram @asrp.media is active (login-gated preview); cross-post.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/docs/MEDIA_AND_CHANNELS.md#L185
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L185
 - **Say (EN):** ASRP cross-posts on Instagram.
 - **Говорить (RU):** ASRP кросс-постит в Instagram.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

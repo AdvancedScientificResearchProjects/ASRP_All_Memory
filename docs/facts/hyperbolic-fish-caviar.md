@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-fish-caviar.md)
 The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned for 2026-04-22; its status is not recorded here'.
 
 - **Status:** proven · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/docs/families/hyperbolic-field.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/families/hyperbolic-field.md#L43
 - **Say (EN):** The fish-egg study is mentioned only as a planned registration whose status is not recorded.
 - **Говорить (RU):** Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
 - **Replaces:** `hyperbolic-fish-caviar.hub-readme-declared@2026-11-19`
