@@ -223,7 +223,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Era 2017-2019: founding and first copyrights</b> (1)</summary>
 
-- ASRP has existed since 2017, according to its owner; no registration document is cited. (caveat) <sub>[era-2017-founding.founded-2017-owner-statement](../../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement)</sub>
+- ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year. (caveat) <sub>[era-2017-founding.founded-2017-owner-statement](../../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement)</sub>
 
 </details>
 

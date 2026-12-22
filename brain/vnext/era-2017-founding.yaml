@@ -11,7 +11,7 @@ sources:
   s-f1af0cd9ee63cf5fb73e010f79fc887dfa134690b8743435107597c18856f15e: owner:2026-12-22
 statements:
 - id: era-2017-founding.founded-2017-owner-statement
-  revision: f2a8e60c962df613857a151a2737f3e064b06c74590e2a356db80da577efe9db
+  revision: eabc7be4b43f162acb7df094cfe19f11eb526d1243b7a5f4fb9dd196b2851de0
   order:
   - id
   - claim
@@ -28,11 +28,11 @@ statements:
   - note
   assertion:
     claim: ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding
-      document is cited for this year.
+      document for this year is cited in this memory.
     status: stated
     external: caveat
-    say_en: ASRP has existed since 2017, according to its owner; no registration document is cited.
-    say_ru: ASRP существует с 2017 года — по словам владельца; документ о регистрации не приведён.
+    say_en: ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year.
+    say_ru: ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён.
   qualifiers:
     as_of: '2026-12-22'
     checked: '2026-12-22'
@@ -58,4 +58,4 @@ statements:
       archive: unknown
     note: Owner statement passed through the orchestrator on 2026-12-22. Status stays stated until a founding document is
       cited.
-checksum: d658510bc7a5a85bb9c251651f1bd37f09740412cffd2968907e0ad4d2501540
+checksum: 715bb520ba6027180010d121775fe90f7aeb08440ca00ff21af37d8081fb0c6a

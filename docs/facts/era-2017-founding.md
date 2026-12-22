@@ -9,13 +9,13 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `era-2017-founding.founded-2017-owner-statement`
 
-ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding document is cited for this year.
+ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding document for this year is cited in this memory.
 
 - **Status:** stated · **as of** 2026-12-22 · checked 2026-12-22 · external: caveat
 - **Author:** ASRP owner
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** owner ruling 2026-12-22
-- **Say (EN):** ASRP has existed since 2017, according to its owner; no registration document is cited.
-- **Говорить (RU):** ASRP существует с 2017 года — по словам владельца; документ о регистрации не приведён.
+- **Say (EN):** ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year.
+- **Говорить (RU):** ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
