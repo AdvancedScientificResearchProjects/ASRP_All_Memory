@@ -1,0 +1,6 @@
+# Search tools that honour .ignore (ripgrep, ag, the search tools of most coding agents) skip the two
+# machine-readable copies of the whole memory. Every fact in them is also in brain/facts/ (source)
+# and docs/facts/ (cards), so a search of the tree loses nothing and returns one hit per place,
+# not a 2 MB line. Open the copies by path when the JSON itself is needed.
+docs/data/memory.json
+docs/data/memory.jsonld
