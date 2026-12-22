@@ -39,7 +39,7 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 0 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 6 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -420,7 +420,18 @@ No fact documents independent replication.
 </details>
 
 
-### Refuted claims - correction shown (0)
+### Refuted claims - correction shown (6)
+
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (6)</summary>
+
+- Original claim refuted. Correction — ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP's own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only. (caveat) <sub>[public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
+- Original claim refuted. Correction — ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not so: ASRP's own Habr report describes a presentation and names no prize. (caveat) <sub>[public-claims.gfs-hackathon-win](../../docs/facts/public-claims.md#public-claims.gfs-hackathon-win)</sub>
+- Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; by the article itself this is not a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — ASRP's Inspira-X article states that respiratory rate fell 'by more than 25%'; by the article's own Table 1 this is not so: the table gives -24.70 %. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
+- Original claim refuted. Correction — ASRP stated that ASRP.media has '13 languages, 100+ articles, 23+ authors'; by the media site itself this is not so: on 2026-11-21 it showed 31 articles and 12 writers, English only. (caveat) <sub>[public-claims.media-13-languages-100-articles](../../docs/facts/public-claims.md#public-claims.media-13-languages-100-articles)</sub>
+- Original claim refuted. Correction — ASRP.media called itself 'Medical Scientific Articles on Brain Research' in its landing title; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research. (caveat) <sub>[public-claims.media-medical-title](../../docs/facts/public-claims.md#public-claims.media-medical-title)</sub>
+
+</details>
 
 
 ### Raw data: what the facts say
@@ -723,7 +734,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 125 facts, not rated.
+Neurons without a direction: 127 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 

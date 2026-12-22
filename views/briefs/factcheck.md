@@ -9,7 +9,7 @@
 
 These records are marked external ok or caveat. Keep corrections, open questions and caveats together. Lines starting with "Claim:" quote the record's claim field: do not reuse those lines in isolation.
 
-## Refuted claims - correction shown (9)
+## Refuted claims - correction shown (17)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -20,6 +20,23 @@ These records are marked external ok or caveat. Keep corrections, open questions
 <details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
 - Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing. (caveat) <sub>[crystals-chakras-article-2025.lai-2012-checked-against-primary](../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary)</sub>
+
+</details>
+
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (6)</summary>
+
+- Original claim refuted. Correction — ASRP stated in a 2023 guest article that dream synchronisation was confirmed, including lucid dreams; by ASRP's own paper this is not so: lucid dreams did not increase and the mechanism is a hypothesis only. (caveat) <sub>[public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023)</sub>
+- Original claim refuted. Correction — ASRP stated on its GitHub profile that GFS won the Theta EuroCon 2025 hackathon; by the documents this is not so: ASRP's own Habr report describes a presentation and names no prize. (caveat) <sub>[public-claims.gfs-hackathon-win](../../docs/facts/public-claims.md#public-claims.gfs-hackathon-win)</sub>
+- Original claim refuted. Correction — ASRP published the Inspira-X article under the title 'Clinical Validation'; by the article itself this is not a clinical validation: it describes a before-and-after pilot observation outside a clinic and no comparison group. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — ASRP's Inspira-X article states that respiratory rate fell 'by more than 25%'; by the article's own Table 1 this is not so: the table gives -24.70 %. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
+- Original claim refuted. Correction — ASRP stated that ASRP.media has '13 languages, 100+ articles, 23+ authors'; by the media site itself this is not so: on 2026-11-21 it showed 31 articles and 12 writers, English only. (caveat) <sub>[public-claims.media-13-languages-100-articles](../../docs/facts/public-claims.md#public-claims.media-13-languages-100-articles)</sub>
+- Original claim refuted. Correction — ASRP.media called itself 'Medical Scientific Articles on Brain Research' in its landing title; by the site's own content this is not so: it publishes interviews and explainers on dreams, UAP, physics and art, not medical research. (caveat) <sub>[public-claims.media-medical-title](../../docs/facts/public-claims.md#public-claims.media-medical-title)</sub>
+
+</details>
+
+<details><summary><b>Grivtsova stress diagnostics & management</b> (1)</summary>
+
+- Original claim refuted. Correction — The DOI 10.31219/osf.io/trbq5 was given for the Grivtsova paper; on 2026-12-21 it returned HTTP 404 on doi.org and DataCite. OSF lists the registration under 10.17605/OSF.IO/JGUBD. (caveat) <sub>[pub-grivtsova-stress.osf-trbq5-dead](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead)</sub>
 
 </details>
 
@@ -44,6 +61,12 @@ These records are marked external ok or caveat. Keep corrections, open questions
 <details><summary><b>Open Science Framework (OSF)</b> (1)</summary>
 
 - Original claim refuted. Correction — osf.io/Jgt3h is an OSF project created 28 March 2026 (not a registration), titled as the yeast fermentation study. (caveat) <sub>[osf.prereg-jgt3h-2026-04-22](../../docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22)</sub>
+
+</details>
+
+<details><summary><b>Technological Transformations — GMS / GFS architectural whitepaper</b> (1)</summary>
+
+- Original claim refuted. Correction — The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03. (caveat) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
 
 </details>
 

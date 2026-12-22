@@ -96,7 +96,7 @@ statements:
       resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is
       private (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  revision: 5f14bdeb8cd0c1646636f2136fab2f08a1b1a1535c367362e95be1bcf402211a
+  revision: fd5c6827958b0f31df4f4bc30b7f458cd3a02ad55459eb5264b6a6450f8435ac
   order:
   - id
   - claim
@@ -112,9 +112,11 @@ statements:
   assertion:
     claim: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect. OSF identifies P9KHU as a registration.
     status: refuted
-    external: 'no'
-    say_en: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
-    say_ru: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+    external: caveat
+    say_en: The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies
+      an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+    say_ru: DOI 10.17605/OSF.IO/P9KHU приписывали журнальной статье; по данным OSF и DataCite это регистрация OSF. DOI журнальной
+      статьи — 10.33140/JIBF.03.01.03.
   qualifiers:
     as_of: '2026-12-21'
     checked: '2026-12-21'
@@ -323,4 +325,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 426313919b264c47d213a119149187911de7ef3fa3b47c57c49b262ed81119f3
+checksum: 150fbd6b074af22b1bea5f5a7231f0b09817ef80d413e1e8d63024e899825615

@@ -41,12 +41,12 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 
 ### `pub-gms-gfs-whitepaper.p9khu-not-article-doi`
 
-Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+Original claim refuted. Correction — The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
 
-- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://api.osf.io/v2/guids/p9khu/
-- **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+- **Say (EN):** Original claim refuted. Correction — The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — DOI 10.17605/OSF.IO/P9KHU приписывали журнальной статье; по данным OSF и DataCite это регистрация OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
 - **Replaces:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 

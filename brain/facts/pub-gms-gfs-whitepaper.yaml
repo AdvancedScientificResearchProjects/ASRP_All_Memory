@@ -35,9 +35,11 @@ facts:
   - https://api.crossref.org/works/10.33140/JIBF.03.01.03
   as_of: '2026-12-21'
   checked: '2026-12-21'
-  external: 'no'
-  say_en: 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
-  say_ru: 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+  external: caveat
+  say_en: The DOI 10.17605/OSF.IO/P9KHU was attributed to the journal article; OSF and DataCite show that it identifies
+    an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+  say_ru: DOI 10.17605/OSF.IO/P9KHU приписывали журнальной статье; по данным OSF и DataCite это регистрация OSF. DOI
+    журнальной статьи — 10.33140/JIBF.03.01.03.
   supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.'
