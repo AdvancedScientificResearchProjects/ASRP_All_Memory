@@ -1,0 +1,680 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-agricultural
+rows:
+- statement: hyperbolic-agricultural.c21-claim
+  slot: source
+  position: 0
+  revision: 5af588938f491a2fc07309aafb14bb217ace248a8c2cf5e13e2dc2e53be3cd28
+  source_id: s-a0a19242a7d60f0a49e7d079991ef440a314c99badac649a6f95eb10e841f4f1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: no field trials/Day 4/double-blind/HFAS in lines 60-76; line 60 says no quantitative results
+- statement: hyperbolic-agricultural.c21-no-results
+  slot: source
+  position: 0
+  revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
+  source_id: s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: status string; term absence; HFAS/no IP claim; line 60: no quantitative results exist yet'
+- statement: hyperbolic-agricultural.c21-no-results
+  slot: also
+  position: 0
+  revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
+  source_id: s-e5819e87597cec8253d30ef801a3c694272e9d5cf8346d0149f1beeb382b8b6e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no quantitative results; absence of terms; no separate IP claim; line 362: Status Protocol Complete, Equipment
+    Setup Pending'
+- statement: hyperbolic-agricultural.c21-no-results
+  slot: also
+  position: 1
+  revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
+  source_id: s-83396b176aa740c6b9054cad9d8c23cc92088dd44a16b2edcd1ea0a64745f099
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: no quantitative results; status string; term absence; line 241: study asserts no separate IP claim; HFAS
+    not named (FBHFS)'
+- statement: hyperbolic-agricultural.c21-pilot
+  slot: source
+  position: 0
+  revision: ea2282a1126d72865c61b8a985bf4893be0e10b94d824b965067c9eb61ca4ec6
+  source_id: s-7b53a8dba5678b743af78c61a5a9f5389e3a62f2c4c96b85ec8e7b29c10dcd8b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: RCT v8.3 13 empty cells; protocol not in repo; 15,600 seeds; line 8: preliminary non-confirmatory; 89: LLM
+    51%; 91 frame-level; 82 plausibility'
+- statement: hyperbolic-agricultural.c21-pilot
+  slot: also
+  position: 0
+  revision: ea2282a1126d72865c61b8a985bf4893be0e10b94d824b965067c9eb61ca4ec6
+  source_id: s-716d32782c13eeecd40f439eaff2f3ab4a7f4d359e464b20b082ccd8db3c0918
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: frame-level distinguishable (:91); RCT v8.3; 15,600 seeds; line 82: weak plausibility argument, not proof;
+    line 89 LLM 51% seen'
+- statement: hyperbolic-agricultural.c21-pilot
+  slot: also
+  position: 1
+  revision: ea2282a1126d72865c61b8a985bf4893be0e10b94d824b965067c9eb61ca4ec6
+  source_id: s-bb11202b93ec5eaf0429a6624daf6ea3374147ae03beb803954f4820458d227a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: RCT v8.3 13 empty cells; protocol not in repo; 15,600 seeds; line 91: distinguishable at frame level, not
+    proof; line 89: LLM 51%'
+- statement: hyperbolic-agricultural.s-agr-1
+  slot: source
+  position: 0
+  revision: faf0365dcdd730227c1f2ad15cfe85e811d6db905b3e690ec521b7f22d6c3240
+  source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: CH19 and CH21 0 photos; lines 33,21,39: no RCT results, 13 of 13 bins empty; 106-107 targets'
+- statement: hyperbolic-agricultural.s-agr-2
+  slot: source
+  position: 0
+  revision: 3eb32d07995f5f97ff4e71b080311dea91696166a32675ebab75117320edc71c
+  source_id: s-cdf5704c4cd1f9a5897b7a306ffbc7261488c68a1af96eb358ba22348120d4ea
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 80-82: 10/10 runs; line 102 pixel metrics not reproduced; lines 100, 104 one model, non-independent'
+- statement: hyperbolic-agricultural.s-agr-3
+  slot: source
+  position: 0
+  revision: a16bcac1e41a7e6500121aa70e2aa3795b5d62f5ae401884979f0fdd5eb890af
+  source_id: s-2825b8f225cb8d6546dcb8bb24319dff15aa271e5cc9df3d55860f2867ffee78
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 42, 55, 68: 0.921, p=0.001, 51%; line 49 leakage; line 71 greenness not replicated'
+- statement: hyperbolic-agricultural.s-agr-4
+  slot: source
+  position: 0
+  revision: 108809187cc1d177f21c8891cb396b43f185555f8252893abf740822e23a022a
+  source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'README lines 90-96: v8.3, 6 crops, 200 seeds, 15,600, 8 substrates; line 72: v8.3 text not in repository'
+- statement: hyperbolic-agricultural.s-agr-5
+  slot: source
+  position: 0
+  revision: f5d1acffdd6b65c4cf01c78f6fa363fedc5518e328882bf599797ef58a735715
+  source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: new cultivars; which crystal not stated (absence); lines 97,109,112: channel 14, >80% regolith, crystal
+    arm as plan targets; 33 no results'
+- statement: hyperbolic-agricultural.s-agr-6
+  slot: source
+  position: 0
+  revision: 4a1e9fba075f863afa697b3f83e5e4d8b01fe6cd4bca14c2baf80674ec53a79b
+  source_id: s-a3787689e5ac1f9b7d85b6a45d8e755d0fca6da8f870697eadbac9a44494fbad
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: not blind (plant session was blind to censor); line 16: n=3, post-hoc codes; line 49: fractal sessions not
+    blind, "ценности ноль"; plant session labelled blind'
+- statement: hyperbolic-agricultural.s-agr-7
+  slot: source
+  position: 0
+  revision: f0a95f743f15edcad118df8bc7ad9a9b9654a8cd9a759ee5d4e85d291eb7a01f
+  source_id: s-c8bb89dc4ad5abb4f6900e7b1b28b3ad21a18e397f2057bc2805457d70b7e397
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: ~7-month schedule; issues #4-#8; line 4: exp29 set up 2026-06-29, result awaited; no result recorded'
+- statement: hyperbolic-agricultural.oq-agr-1
+  slot: source
+  position: 0
+  revision: e605e391986e9ebde91b3bf80d9da0326425f17d33302b1c6664c524a374d079
+  source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: DAAT or other crystal unresolved; folder security placements; line 72: protocol text not in repository;
+    line 95: 15,600 seeds'
+- statement: hyperbolic-agricultural.oq-agr-2
+  slot: source
+  position: 0
+  revision: 0ca250fdbbcf768eb02f388db9463e2ae4208ec3be3fe9b01adb24bb52a0f81e
+  source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Equipment Setup Pending header; issues #4-#8; hot-linked diagrams; line 74: exp29 and microscopy present;
+    header text not in excerpt'
+- statement: hyperbolic-agricultural.oq-agr-3
+  slot: source
+  position: 0
+  revision: 9ca92a8662bc6c85a72cfbacab7ba7225b70229549d841e6229950591d8e5333
+  source_id: s-3f208cec4b2528836177a026b866b216c607ceb0265690c8e0dec9f827a2f17d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: report says 8 (3/5); README vs reports; radish frame; experiment 17; blind_key.tsv lines 2-10: 9 rows, 3
+    control and 6 treated'
+- statement: hyperbolic-agricultural.llm-blind-panel-2026-06-16
+  slot: source
+  position: 0
+  revision: cc5c97d84e7021c78a923ffae3934b34cedf109d2df69f7820fadf7fbfcfa7af
+  source_id: s-1cada7a9a44a1ac8cbd10a749e6d68fbf116aab660df0cc036a25e16b3b798aa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 95: 10/10 blind runs; line 102: not reproduced by pixel metrics; line 101: n=1 frame'
+- statement: hyperbolic-agricultural.pattern-embedding-2026-07-03
+  slot: source
+  position: 0
+  revision: bfe4b45f62f2f19679420e6fedbfeeffa0cf655ff0c6418a653cd407dd09f168
+  source_id: s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 42: balanced accuracy 0.921, p=0.001; line 49: 92% and p inflated by leakage'
+- statement: hyperbolic-agricultural.pattern-embedding-2026-07-03
+  slot: also
+  position: 0
+  revision: bfe4b45f62f2f19679420e6fedbfeeffa0cf655ff0c6418a653cd407dd09f168
+  source_id: s-1533ced5f7fc59ad18616047365ee57877d7e6aa6484a69af57a2003694f4e01
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: balanced accuracy 0.921 exact; lines 79,85: 92%, p=0.001, inflated by leakage'
+- statement: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
+  slot: source
+  position: 0
+  revision: 013552d4d333e75b4e27632c8935e27caa0f211c3a66885c7a56fc7749168be3
+  source_id: s-7b1d200488c2a819613b2fb404cff6a758add62508e5eb8688454c544b86feb6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: language Python; last push 2026-07-18; page opened: public repo whose description matches the study; language
+    and push date not readable'
+- statement: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
+  slot: also
+  position: 0
+  revision: 013552d4d333e75b4e27632c8935e27caa0f211c3a66885c7a56fc7749168be3
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-agricultural.photo-window-2026
+  slot: source
+  position: 0
+  revision: 169994a53d7b89e6e8de006f54f32f9e0486a60933dec8a3bf37ec1bf9c9e837
+  source_id: s-be93cd362be72a688e5f7c4875583d29d72c4e45974a501bffcaf51c6b1d2adc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'data/README.md line 47: photo date range 2026-05-02 to 2026-06-10'
+- statement: hyperbolic-agricultural.photo-window-2026
+  slot: also
+  position: 0
+  revision: 169994a53d7b89e6e8de006f54f32f9e0486a60933dec8a3bf37ec1bf9c9e837
+  source_id: s-e8ad8d8cad82b85cd4f88f1b23d3243053a689f45bdabd00dcc607cb53e20211
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: photo range 2026-05-02..06-10; 2026-07-08 batch; frames 29.06-02.07; line 1: working summary dated 2026-07-07
+    before blind plant protocol'
+- statement: hyperbolic-agricultural.photo-window-2026
+  slot: also
+  position: 1
+  revision: 169994a53d7b89e6e8de006f54f32f9e0486a60933dec8a3bf37ec1bf9c9e837
+  source_id: s-0ba4a6e0d221014eb888a1e5cb427ce77f64e1358dac36345927315f4cfeb4e3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: photo range; 2026-07-07 summary; line 3: earlier samples staged 2026-07-08, captured June 29 - July 2'
+- statement: hyperbolic-agricultural.photo-set-labelled-pair
+  slot: source
+  position: 0
+  revision: 886d3ce29385aff42857bbcd4703e8f5ca48d968596d91e838e611b60b1f5735
+  source_id: s-7af4346510b82a2e3ba48426c8ca123980aef2bb83d35596a01fd03c0456cbac
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 23,25,27: 23 photos 18+5, one pair 2026-06-04, heavy white mould, CH19/CH21 zero'
+- statement: hyperbolic-agricultural.exp29-design
+  slot: source
+  position: 0
+  revision: 6a216c5914b5b43cbbe866c8e1915e13262b72f24ee43e170b37b526527c5757
+  source_id: s-00a919928a62faac19bbf29779515fb785b52e77fde8bd855b9045d7e4361091
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 17 set-up files; no outcome; lines 12-19: 2x2, 29.1-29.4, frozen water, 12 h irradiation; line 26 coconut
+    substrate in ordinary water'
+- statement: hyperbolic-agricultural.radish-frame-design
+  slot: source
+  position: 0
+  revision: 1d3a92622a3a17390fbda4ecffca1dfab6d99c4523784c5babe9d4255c8db3cf
+  source_id: s-a075881d3b1d25b5091082eb89bc09777bc7cf4a748c0d78b3a0415bb55d397a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 2026-05-11 date; Claude Opus 4.8; mean confidence 67; no biomass file; line 35 biomass tracked separately;
+    lines 31-34 one frame, CH17 treated right; line 46 five runs per orientation'
+- statement: hyperbolic-agricultural.substrate-matrix
+  slot: source
+  position: 0
+  revision: 823a841b615706d2acc3f05e7b9b888a8049530b1bd2040567843fccbe59e754
+  source_id: s-187ae6a4f08de1f6848bd3c2f6f03919b77572df3c08adf835f5c41ad34586bf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: substrate names S0-S7; none run; line 17: 8 substrates, 200 seeds, 13 empty placeholders; substrate list
+    at line 31 outside excerpt'
+- statement: hyperbolic-agricultural.substrate-matrix
+  slot: also
+  position: 0
+  revision: 823a841b615706d2acc3f05e7b9b888a8049530b1bd2040567843fccbe59e754
+  source_id: s-5aeda2d70bc818a33eacdf4ccf6f24be0399e8515be44e8ea9999f0fb81fcc87
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 200 seeds per group and crop; none run; lines 35-42: S0-S7 list incl. JSC Mars-1 and LMS-1 matches'
+- statement: hyperbolic-agricultural.microscopy-07-03-details
+  slot: source
+  position: 0
+  revision: b1dfff0646ee5d10338f8014b5a9ec28d1916605312054e927b617e324504d73
+  source_id: s-84995906683a94eee55789f27cf7005d1285d6a1fc34e3fd18fa568aad9cd8d2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: channels 17+19+transferred fractal label; manifest correction; line 55: medians 0.094 and 0.146; line 44:
+    0.418, p=0.79; 34 vs 18 frames'
+- statement: hyperbolic-agricultural.incoming-batch-2026-07-08
+  slot: source
+  position: 0
+  revision: af782c9fe5396789d3ba9b28451aa779399a3970bfddc583e029994f20ac1173
+  source_id: s-dc613541007906754a8a08b3bb23048a39ed61da290d20c994addd7f1f92ef6d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: analysis not done; MANIFEST lines 10-41: 16 photos, firstday clip gitignored, 8 microscopy, two blindtest,
+    three coding systems'
+- statement: hyperbolic-agricultural.no-backer-object
+  slot: source
+  position: 0
+  revision: c7dc5aa9288437940684acfb0691e66a289d14e8b812e5580e16e61aff6f955c
+  source_id: s-94dcae05007d4d5e3d3bcf499527f0ae1af36e3f1fc12f7c2006fb9f1632e3f6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence not checkable in excerpt; chickpea/broccoli crop list; 2026-11-19 snapshot; locator line 21 is heading;
+    lines 23-27 describe pea/microgreen photos only'
+- statement: hyperbolic-agricultural.live-repo-2026-11-20
+  slot: source
+  position: 0
+  revision: f41957aa5200619bcaad1a455609aa23e694465d6fafe3103d85a07b50b3cea2
+  source_id: s-3dc132dc81391b3af5c93ff4addbb15fe981a66e08c9781d0f5f523205672dbc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: live repo public; 3 commits ahead; PR 32; line 15 covers protocol v8.3 text not in repo; no live-repo comparison
+    in STUDY.md'
+- statement: hyperbolic-agricultural.own-article-read-as-not-circular
+  slot: source
+  position: 0
+  revision: d50fcd24d743440e410c189038cff1f021e2f57e7bebce5f9540f34314715f1d
+  source_id: s-06cbb805ef72e7a4a7e956d9c53687bd6455d531932343d592921a8604533e57
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all 20 findings circular no; article DOI; line 1438: circular no; lines 1435-1437: independent_sources 0,
+    shared_authors yes, ASRP-affiliated yes (one finding)'
+- statement: hyperbolic-agricultural.own-article-read-as-not-circular
+  slot: also
+  position: 0
+  revision: d50fcd24d743440e410c189038cff1f021e2f57e7bebce5f9540f34314715f1d
+  source_id: s-e199ceaf127d66ba5b1b87a6e750479a7546c9bd4c27dc6dfba24258e12251d4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: all 20 findings circular no; shared authors etc.; lines 308-310: DOI asrp-2026-003, ASRP-affiliated, not
+    an independent check'
+- statement: hyperbolic-agricultural.own-article-read-as-not-circular
+  slot: also
+  position: 1
+  revision: d50fcd24d743440e410c189038cff1f021e2f57e7bebce5f9540f34314715f1d
+  source_id: s-fabfe617e922d933cdf5b6586fff6b7702f6cf47d91c8174f5fae2c161aa3159
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: argument file wording; 20 findings circular no; line 328 gives article reports plant experiments, ASRP-affiliated,
+    read in ARTICLE_REVIEW; circular flags not in excerpt'
+- statement: hyperbolic-agricultural.report-own-limits-and-fix
+  slot: source
+  position: 0
+  revision: b565e5ac8524613ae01ea465a55cbd2f42214eff16b404cc6bb61efd508775eb
+  source_id: s-7037de1f2655065491a7866b838ebeafb0ea5f7cb3708cef31a7d1d256db6d74
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 89, 94, 101, 102: 51% chance, First-order limitation, label by leaf/plant, standardized capture'
+- statement: hyperbolic-agricultural.report-own-limits-and-fix
+  slot: also
+  position: 0
+  revision: b565e5ac8524613ae01ea465a55cbd2f42214eff16b404cc6bb61efd508775eb
+  source_id: s-b390ae878a2c1608969229edf82696ee1feadfcaeac982aa2a9dbd0e90e05003
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: First-order limitation; leave-one-leaf-out fix; line 68 has 51% chance for blind panel; limitation and fix
+    not in excerpt'
+- statement: hyperbolic-agricultural.report-own-limits-and-fix
+  slot: also
+  position: 1
+  revision: b565e5ac8524613ae01ea465a55cbd2f42214eff16b404cc6bb61efd508775eb
+  source_id: s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: line 89 51% chance, line 94 First-order limitation, line 101 leaf labels, line 102 standardized capture
+- statement: hyperbolic-agricultural.report-own-limits-and-fix
+  slot: also
+  position: 2
+  revision: b565e5ac8524613ae01ea465a55cbd2f42214eff16b404cc6bb61efd508775eb
+  source_id: s-c01eb3884f0a251ff5f59526faa6f73134e5f9472e54347620ea7d76f4cca12a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 94, 101, 102 plus line 89 (51%) in excerpt cover all atoms
+- statement: hyperbolic-agricultural.k-thesis
+  slot: source
+  position: 0
+  revision: b3b21185dc515efbf908e22188ac39d0c59c6ec93d0ed9f09079d861388c4629
+  source_id: s-8adbe8e0a943ff8ef1e0ee742200ca46fdd1afdde5a7e6d123d268c67aee5505
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: argument.yaml lines 5-7 state this thesis claim verbatim
+- statement: hyperbolic-agricultural.k-evidence
+  slot: source
+  position: 0
+  revision: e5376af46620bafc0702f650094e357c223b81d8fe406c4952c75d34a0f8332b
+  source_id: s-9c1c5d3318b43720f8c2047c400c1aaaacb3cfa3acc325cc91c492c035036c43
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 213 findings; E-level counts; core 35 / 5 failed; line 2: corner hyperbolic-agricultural; only one finding
+    shown; no counts'
+- statement: hyperbolic-agricultural.k-evidence
+  slot: also
+  position: 0
+  revision: e5376af46620bafc0702f650094e357c223b81d8fe406c4952c75d34a0f8332b
+  source_id: s-75b3f1d602718bba5da432c2e66f03236945e6667043a2b822e32fc92895d46d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 213 findings and E counts; core 35; 5 failed strict check; line 115 critical: true for p-design; premises
+    begin at line 106; counts absent'
+- statement: hyperbolic-agricultural.k-design
+  slot: source
+  position: 0
+  revision: 8cb44b3dca2493bfb60d0b50b35ed7c250dba168ee60bbabad8e9d6b92e36fe7
+  source_id: s-631278b7b31a3ce41cf12c4881137b8a1b6c09d2e54b62139032590c55b8b56a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 108-110: premise text matches claim'
+- statement: hyperbolic-agricultural.k-no-rct-data
+  slot: source
+  position: 0
+  revision: fa16f4eb4ba30b3bad62d741f50dfbbc06a3ae883f502f4a7bd66ebfb5bb6ebb
+  source_id: s-d825234c1caaca94ee35bb61d3a957663e3bcd74c230a0f77aaf17f7b919750c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 143-145: premise p-no-rct-data matches claim'
+- statement: hyperbolic-agricultural.k-pilot-preliminary
+  slot: source
+  position: 0
+  revision: 66238e2ad403eb5690a9978fcfed77d0f74ba616be94ee8da89e532feb2e5869
+  source_id: s-308c28a349e610e0dbaa68f0848519ef26c1392687d560c2efe4d6813e2f3c12
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 180-182: premise p-pilot-preliminary matches claim'
+- statement: hyperbolic-agricultural.k-sources
+  slot: source
+  position: 0
+  revision: bd3f830390b128d4a3a63c3fd2a5a04d8198adc73baf517911b9755e5621098d
+  source_id: s-5a35bb360528614c1efdcaa228fa3b5434dc3346eadf91ec3ba3ceaef302d0e3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 15 sources / 15 own; appraisal counts; citation fidelity; line 2: corner hyperbolic-agricultural; first
+    source listed is outside (non-ASRP); no counts'
+- statement: hyperbolic-agricultural.k-context
+  slot: source
+  position: 0
+  revision: 10d7e00ae495ba21804295d1a53c7675ab3d171026317db12bbeaa5edaed203b
+  source_id: s-8adbe8e0a943ff8ef1e0ee742200ca46fdd1afdde5a7e6d123d268c67aee5505
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: OpenAlex search none found; pseudoreplication and leakage works; lines 5-7 thesis; line 14 Hurlbert pseudoreplication
+    supports; summary text outside excerpt'
+- statement: hyperbolic-agricultural.reanalysis-coherence
+  slot: source
+  position: 0
+  revision: e7f2a1c8b6d9fa226e5f4e3998d4589adbb540bd51385893e7ce4da5abbbcf20
+  source_id: s-ff99fa17535a04e694d9dd16d3e8250a73d0c6eb7c2ec373e14f0b1a1595814c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed p=0.002373; report line 57: coherence p=0.003; 34 vs 18 frames; reanalysis value absent'
+- statement: hyperbolic-agricultural.reanalysis-area
+  slot: source
+  position: 0
+  revision: c71a92b596ea8419218db3cf6a863bee8e86e5f10960fd3417b68d2f30467bdf
+  source_id: s-bfb86b30a427faa9bd5c0799d2623091d8da94cf6faed3ea11e890bed395c6fe
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: adjusted p 0.082916 / 0.027639; 4 of 52 omission checks; line 55: area fraction p=0.028; line 65: Bonferroni
+    marginal; exact adjusted values absent'
+- statement: hyperbolic-agricultural.reanalysis-density
+  slot: source
+  position: 0
+  revision: ce88a2792609290a7d2bca18b6fbb1f829e70485d5b1080773b9cb50b82b7a5a
+  source_id: s-252dcf27dc1812ed90900495ffe11b876c1b554573d3bb81a12bde8ab6648192
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: recomputed 0.001662; plant-level caveat; L56 density 0.002 MWU-p; L49 frame-level caveat; recomputed value
+    absent'
+- statement: hyperbolic-agricultural.reanalysis-panel
+  slot: source
+  position: 0
+  revision: 4535cfd964326c8285ebc264e04b047761225590809efd50a65b0d005a678f1d
+  source_id: s-8ce9477f96ada6cf1f93c2d4a75d0aeb01dc2facf3afe04f19fb8bb3e08937d9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L82 total 10/10; L70 single analyzed frame, 5+5 orientations
+- statement: hyperbolic-agricultural.reanalysis-classifier
+  slot: source
+  position: 0
+  revision: 8f34f9d3d33c488a204dbdc34572737287e29e14c3b87a4fd941a8a0715002d4
+  source_id: s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: non-recalculability from summaries; L42 LogReg 0.921 shown; no statement about recalculation'

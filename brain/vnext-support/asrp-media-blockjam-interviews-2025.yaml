@@ -1,0 +1,55 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-media-blockjam-interviews-2025
+rows:
+- statement: asrp-media-blockjam-interviews-2025.what
+  slot: source
+  position: 0
+  revision: fe0f62c5d2fb1917e10b4a395b84d5895ebcee6cd79422613730b9342ffa4cfa
+  source_id: s-3c3a1c00ac903507ed06fb642b756f4266978b346806cea2b817117a8ffa9da4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: publication dates 2025-09-10 and 2025-10-07; Piazolo interview (other file); L3: CTO, THETA EuroCon, Berlin;
+    same three questions visible only for Cao interview'
+- statement: asrp-media-blockjam-interviews-2025.what
+  slot: also
+  position: 0
+  revision: fe0f62c5d2fb1917e10b4a395b84d5895ebcee6cd79422613730b9342ffa4cfa
+  source_id: s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: publication dates; Chang Cao interview and its CTO/recorder; both-same-questions; L3: Piazolo, THETA EuroCon
+    BlockJam Berlin; Piazolo three questions visible only'
+- statement: asrp-media-blockjam-interviews-2025.five-days-incubator
+  slot: source
+  position: 0
+  revision: a45a60e73abb906acaa8c53df0b656f3819fdb70b500440d519cc44d234415dc
+  source_id: s-d85fe2fc0478979d03dcc044f27aac09e6fdb8fefc1a6b12d56a27960eebb365
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Prague first Theta Hackathon quote; bigger/organise-hackathon motive; L7: "instead of a 24- or 48-hour hackathon,
+    this is a 5-day event"; L15 six months incubator; no ASRP project mention; L23 says hackathon was first'
+- statement: asrp-media-blockjam-interviews-2025.five-days-incubator
+  slot: also
+  position: 0
+  revision: a45a60e73abb906acaa8c53df0b656f3819fdb70b500440d519cc44d234415dc
+  source_id: s-051fe6f5c34c680340f304719c8461cdde0e257ea55eb1669fa7717d7e2cf0f9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 24-48 hours; six months incubator with funding; L7: "five days instead of just like two or three days";
+    L23: "We saw the last year in Prague"; no ASRP project mention'

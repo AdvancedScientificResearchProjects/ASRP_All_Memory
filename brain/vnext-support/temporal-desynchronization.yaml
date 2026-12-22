@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: temporal-desynchronization
+rows:
+- statement: temporal-desynchronization.c8-pilot
+  slot: source
+  position: 0
+  revision: 720c89701eb2a981d03b17d1406b6e5ba4743cf6ada4556d8280b77fdb82a2ad
+  source_id: s-00b47d3f0f984381ed13bd9f3e3a8550086ac3faedc7f72dd7bbfdab21218250
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: hedge (text not quoted); no trials/third-party data; line 36 (text not quoted)'
+- statement: temporal-desynchronization.c8-pilot
+  slot: also
+  position: 0
+  revision: 720c89701eb2a981d03b17d1406b6e5ba4743cf6ada4556d8280b77fdb82a2ad
+  source_id: s-0b4aab91db093af3ac5d44e4a62ace3ecc8ced3a8a8312cc796aa3f13a4bb1c6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: pilot tests striking claim; absence of trials data; line 74 (text not quoted)'
