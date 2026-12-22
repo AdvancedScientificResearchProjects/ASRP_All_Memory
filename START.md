@@ -58,7 +58,7 @@ Top level: `pages/` (story pages, read these) · `brain/` (neurons, facts, links
 [catalog](views/catalog.md), [claims](views/claims.md), [open questions](views/open-questions.md), [briefs](views/briefs/)) ·
 `rules/` · `tools/` · `decisions/` · `sources/` (primary documents). **This is the public tree** (ADR-0009): only `public`
 records. Internal and closed records (and `owner/`) live in `private/`, the closed submodule — absent for most readers.
-README, `llms.txt`, index pages, `docs/` and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011).
+README, `llms.txt`, index pages, `docs/` and the nav regions of pages are generated: `python3 tools/build_public.py` (ADR-0011); it also refreshes `brain/vnext/`, the generated v-next copy of `brain/facts/` (ADR-0014, do not edit).
 
 | path | what |
 |---|---|
