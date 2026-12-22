@@ -265,7 +265,23 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
 # ---------------------------------------------------------------------------------------------------------------------
 # Content hubs (knowledge standard 1.2, ADR-0008): school, media, press, ecosystem map.
 # ---------------------------------------------------------------------------------------------------------------------
-BLOCK_RE = re.compile(r"^# --- .* do not edit ---\n", re.M)
+BLOCK_END = "# --- end of generated block ---\n"   # keeps hand-kept records that follow a block out of its replacement
+BLOCK_RE = re.compile(r"^# --- (?:.* do not edit|end of generated block) ---\n", re.M)
+
+
+def _ident(r: dict) -> tuple:
+    return (r["id"],) if "id" in r else (r.get("from"), r.get("type") or r.get("kind"), r.get("to"))
+
+
+def refuse_duplicates(text: str, items: list[dict], path) -> None:
+    """No marker to replace: appending would duplicate records that are already in the file, so stop instead."""
+    data = yaml.safe_load(text) or []
+    have = {_ident(r) for r in (data.get("facts") or [] if isinstance(data, dict) else data)}
+    clash = [_ident(i) for i in items if _ident(i) in have]
+    if clash:
+        raise SystemExit(f"{path}: generated-block marker is missing and {len(clash)} generated records are already in the file "
+                         f"(first: {clash[0]}); restore the marker at the start of the block (and {BLOCK_END.strip()} after it) "
+                         f"or delete those records, then run again")
 
 
 def put_block(path: Path, mark: str, items: list[dict]) -> None:
@@ -277,6 +293,7 @@ def put_block(path: Path, mark: str, items: list[dict]) -> None:
         nxt = BLOCK_RE.search(text, i + len(mark))
         text = text[:i] + body + (text[nxt.start():] if nxt else "")
     else:
+        refuse_duplicates(text, items, path)
         text = text.rstrip("\n") + "\n" + body
     path.write_text(text, encoding="utf-8")
     yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
@@ -647,6 +664,7 @@ def main() -> int:
         new = corner_facts(slug, rel, kdir, ent); n_facts += len(new)
         if slug == "research-hub":
             hub_facts = (fp, text, new)
+        refuse_duplicates(text, new, fp)
         fp.write_text(text + MARK + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
         yaml.safe_load(fp.read_text(encoding="utf-8"))  # must still parse
     closed = {}
@@ -667,6 +685,7 @@ def main() -> int:
         print(f"closed locators recorded in private/brain/closed-sources.yaml: {len(closed)}")
     if hub_facts and cfacts:
         fp, text, new = hub_facts
+        refuse_duplicates(text, new + cfacts, fp)
         fp.write_text(text + MARK + yaml.safe_dump(new + cfacts, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
         yaml.safe_load(fp.read_text(encoding="utf-8")); n_facts += len(cfacts)
     if links is None:

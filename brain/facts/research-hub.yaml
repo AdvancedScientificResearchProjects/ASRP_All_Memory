@@ -1,6 +1,7 @@
 entity: research-hub
 visibility: public
 facts:
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: research-hub.k-thesis
   claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
     and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift

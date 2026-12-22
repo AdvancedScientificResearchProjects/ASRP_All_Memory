@@ -1809,6 +1809,7 @@
   source: closed ASRP materials
   status: proven
   origin: agent:2026-11-21
+# --- knowledge-claims import (tools/import_corners.py, ADR-0007 D3): generated below, do not edit ---
 - from: asrp-drift
   type: contradicts
   to: asrp-art
@@ -2622,6 +2623,7 @@
   status: stated
   origin: hub-claims:2026-12-07
   note: 'disagree on 1 hub claim(s): c-percipient-and-psi-style-reports-unestablished'
+# --- end of generated block ---
 - from: research-hub
   type: supports
   to: uap-reverse-engineering
