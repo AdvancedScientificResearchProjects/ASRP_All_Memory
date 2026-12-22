@@ -102,8 +102,8 @@ def render(root, rows, visible, tr, prefix, directory, write):
             tr("| Commit date | Draft | Source |", "| Дата коммита | Черновик | Источник |"), "|---|---|---|",
         ]
         for event in group:
-            action = (tr("First version in memory", "Первая редакция в памяти") if event["event"] == "claimed"
-                      else tr("Revision", "Новая редакция"))
+            action = (tr("First draft in memory", "Первая редакция черновика в памяти") if event["event"] == "claimed"
+                      else tr("Revised draft", "Новая редакция черновика"))
             lines.append(f"| {event['date']} | {action} | [`{event['revision'][:7]}`]({event['link']}) |")
         lines += ["", tr("## History of cited statements", "## История цитируемых утверждений"), ""]
         if related[key]:

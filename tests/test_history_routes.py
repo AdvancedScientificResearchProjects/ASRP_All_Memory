@@ -37,6 +37,18 @@ class HistoryRoutes(unittest.TestCase):
                     self.assertEqual([e["link"] for e in entries], re.findall(r"\]\((https://[^)]+)\)", page))
                     self.assertNotIn("preferred", page)
 
+    def test_draft_rows_identify_the_document_without_the_table_heading(self):
+        for folder, first, later in (
+            (VIEWS, "First draft in memory", "Revised draft"),
+            (VIEWS / "ru", "Первая редакция черновика в памяти", "Новая редакция черновика"),
+        ):
+            for key, events in self.groups.items():
+                page = (folder / "evolution" / f"agenda-{key}.md").read_text()
+                rows = re.findall(r"(?m)^\| (\d{4}-\d{2}-\d{2}) \| ([^|]+) \|", page)
+                with self.subTest(key=key, folder=folder):
+                    self.assertEqual(rows, [(e["date"], first if i == 0 else later)
+                                            for i, e in enumerate(events)])
+
     def test_edited_drafts_are_not_positive_results(self):
         for group in self.groups.values():
             state = evolution.replay(group, group[-1]["recorded"], "caveat")

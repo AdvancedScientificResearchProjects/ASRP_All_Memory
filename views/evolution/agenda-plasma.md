@@ -15,8 +15,8 @@ The dates below track edits to the draft. No registration or test outcome follow
 
 | Commit date | Draft | Source |
 |---|---|---|
-| 2026-12-21 | First version in memory | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L80) |
-| 2026-12-22 | Revision | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
+| 2026-12-21 | First draft in memory | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L80) |
+| 2026-12-22 | Revised draft | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
 
 ## History of cited statements
 

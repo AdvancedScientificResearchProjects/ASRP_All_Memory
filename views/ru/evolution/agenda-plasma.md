@@ -15,8 +15,8 @@
 
 | Дата коммита | Черновик | Источник |
 |---|---|---|
-| 2026-12-21 | Первая редакция в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L80) |
-| 2026-12-22 | Новая редакция | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
+| 2026-12-21 | Первая редакция черновика в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L80) |
+| 2026-12-22 | Новая редакция черновика | [`56ffac1`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/56ffac10bd1afb1a8b8aa4706db7f3aaca4ea3dc/tools/research_agenda.json#L80) |
 
 ## История цитируемых утверждений
 
