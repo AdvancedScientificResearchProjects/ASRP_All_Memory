@@ -1,0 +1,75 @@
+format: asrp.memory/vnext-support-1
+entity: mental-object
+rows:
+- statement: mental-object.definition
+  slot: source
+  position: 0
+  revision: 867d7ff57f79649636812e1c4fc2a95504a143476a7dc0c8ceb3d6180badd491
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L25
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L29
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6-luna + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L11
+- statement: mental-object.first-in-papers
+  slot: source
+  position: 0
+  revision: 978b4de236b845a5c8a7076a53d906a7ec1270ecf71a579a81b7e7a7670e8e03
+  source_id: s-0ce189b389854ef9e43f4f2ab230257e6bf949a974ff3c3718a08f53ab2b1b6e
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: Binary source outside the text review.
+- statement: mental-object.first-in-papers
+  slot: also
+  position: 0
+  revision: 978b4de236b845a5c8a7076a53d906a7ec1270ecf71a579a81b7e7a7670e8e03
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

@@ -1,0 +1,39 @@
+format: asrp.memory/vnext-support-1
+entity: gms
+rows:
+- statement: gms.definition
+  slot: source
+  position: 0
+  revision: bf56d514f3bebf7a7e1c8449e6411394137e5ca29346a05724ff3695a7db8d5d
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: gms.k-3-whitepaper-mechanism
+  slot: source
+  position: 0
+  revision: fe5097ff7600c4281923c1eb0b402ef54abefd37c657de2121ff631e45d3b352
+  source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: gms.k-3-whitepaper-mechanism
+  slot: also
+  position: 0
+  revision: fe5097ff7600c4281923c1eb0b402ef54abefd37c657de2121ff631e45d3b352
+  source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol + gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text

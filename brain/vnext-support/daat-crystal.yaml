@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: daat-crystal
+rows:
+- statement: daat-crystal.definition
+  slot: source
+  position: 0
+  revision: ea2e5a72a3b062a0232fb687272b720d294726685c2c6a1ecb563d30202be40e
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra/fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
