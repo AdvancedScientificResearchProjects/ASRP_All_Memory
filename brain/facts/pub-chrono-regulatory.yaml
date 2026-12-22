@@ -87,11 +87,12 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-11-20'
   external: caveat
-  say_en: The planned randomized plant comparison has not been run. The article's abstract reports only plant
-    observations (a self-reported biomass measurement and microscopy), which it describes as preliminary.
-  say_ru: Запланированное рандомизированное сравнение на растениях не проведено. В аннотации статьи есть только
-    наблюдения на растениях (самоотчётный замер биомассы и микроскопия); статья называет их предварительными.
+  say_en: The article's abstract reports plant measurements (a preliminary self-reported biomass measurement and a microscopy
+    comparison it calls a preliminary, non-confirmatory signal); it gives no result of a randomized plant comparison.
+  say_ru: В аннотации статьи есть измерения на растениях (предварительный самоотчётный замер биомассы и сравнение по микроскопии,
+    которое статья называет предварительным, не подтверждающим сигналом); результата рандомизированного сравнения на растениях в ней нет.
   supersedes: null
+  verified_by: provenance-auditor
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: pub-chrono-regulatory.published-2026-07-19
