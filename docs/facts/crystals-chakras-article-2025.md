@@ -110,8 +110,8 @@ The article leans on: Miraglia (ResearchGate, "Biofield and Electric Body"); Ham
 
 - **Status:** proven · **as of** 2025-09-29 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11
-- **Say (EN):** The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study.
-- **Говорить (RU):** Статья опирается на опубликованную литературу по физиологии биополей и пьезоэлектричеству и на одно небольшое ЭЭГ-исследование.
+- **Say (EN):** The article cites Hammerschlag and colleagues’ paper “Biofield Physiology: A Framework for an Emerging Discipline”.
+- **Говорить (RU):** В статье приведена ссылка на работу Хаммершлага и соавторов «Biofield Physiology: A Framework for an Emerging Discipline».
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.own-limits-statement"></a>

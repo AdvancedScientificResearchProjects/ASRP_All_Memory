@@ -29,8 +29,8 @@ The UAP Reverse Engineering Study is a hub of 11 tracks; one is ASRP's own small
 
 Arithmetic checks use the cited snapshot. Matching the published calculation does not establish independent replication.
 
-- **Yes.** The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin. [f:uap-reverse-engineering.reanalysis-score](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [code](../../tools/reproductions/aggregate/reproduce.py)
-- **Depends on the analysis.** The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention. [f:uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **Yes.** The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin. [f:uap-reverse-engineering.reanalysis-score](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [code](../../tools/reproductions/aggregate/reproduce.py)
+- **Depends on the analysis.** The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores. [f:uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd) · [code](../../tools/reproductions/aggregate/reproduce.py)
 
 ## Study card
 | Field | Value |

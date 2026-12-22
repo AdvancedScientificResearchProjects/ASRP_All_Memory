@@ -15408,7 +15408,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-substances"
    },
    "identifier": "art-of-dreaming-first-gates-2020.assembly-point-substances",
-   "text": "Not for outside use (status: stated): Drug passages of the assembly-point lecture must not be used in any campaign.",
+   "text": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-art-of-dreaming-first-gates-2020"
    },
@@ -16084,7 +16084,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.magic-ahead-of-science"
    },
    "identifier": "artifacts.magic-ahead-of-science",
-   "text": "Not for outside use (status: documented): The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.",
+   "text": "Not for outside use (status: documented): The lecture presents magic as more advanced than academic science.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
    },
@@ -25080,7 +25080,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.mf59-title"
    },
    "identifier": "gfs.mf59-title",
-   "text": "Original claim refuted. Correction — The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.",
+   "text": "Original claim refuted. Correction — MONEY_FLOW uses the name “Global Forecasting System”. This entry does not establish the title in the copyright registry.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs"
    },
@@ -35948,7 +35948,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.employee-dream-prediction-2024"
    },
    "identifier": "public-claims.employee-dream-prediction-2024",
-   "text": "Not for outside use (status: open): NOT FOUND: no employee dream data set or validation exists in memory; surveillance implication.",
+   "text": "Not for outside use (status: open): A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36182,7 +36182,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.induction-leading-method-2024"
    },
    "identifier": "public-claims.induction-leading-method-2024",
-   "text": "Not for outside use (status: stated): Stated only: one self-report study with dropouts as the control group; no comparison with other methods.",
+   "text": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -42578,7 +42578,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score"
    },
    "identifier": "uap-reverse-engineering.reanalysis-score",
-   "text": "The published control summary gives z = 0.915995, matching 0.916. The image score lies inside the comparison range and cannot establish origin.",
+   "text": "The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
@@ -42604,7 +42604,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd"
    },
    "identifier": "uap-reverse-engineering.reanalysis-sd",
-   "text": "The reported SD of 0.1738 for five controls is compatible with division by n. Using n−1, the reported range and mean imply a minimum above 0.1924 even allowing for rounding. Individual scores are needed to verify the convention.",
+   "text": "The report labels the SD of 0.1738 for five controls as a population SD (divisor n). For a single unweighted set of controls, the reported range and mean imply an SD above 0.1924 with divisor n−1, even allowing for rounding. Verifying the reported SD requires the individual scores.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
