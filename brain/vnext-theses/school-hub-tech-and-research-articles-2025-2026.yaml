@@ -20,9 +20,11 @@ statements:
   revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
   theses:
   - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t1
-    text_en: The public catalogue of arcanum12th.education showed a card "Robotics" for the Robotics course on 2026-07-09.
+    text_en: Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first person by Mykhailo Kapustin.
   - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t2
-    text_en: The 2026-07-09 card showed 0 lessons and 0 students visible through the public API.
+    text_en: Mykhailo Kapustin introduces himself in these articles as co-founder and CTO of ASRP.
+  - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored#t3
+    text_en: Three telephony articles were added to the hub directly rather than migrated from the school CMS.
 - statement: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
   revision: f4f62637be9d5cbaa9b1545a29fedb355b5160066a1058e39555c2704ff711b5
   theses:

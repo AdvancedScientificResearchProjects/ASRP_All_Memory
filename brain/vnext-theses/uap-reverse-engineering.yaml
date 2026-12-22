@@ -99,7 +99,7 @@ statements:
   - id: uap-reverse-engineering.oq-uap-2#t5
     text_en: The AI result (dark echinoid 0.9870) is not reconciled with the 'biometal' reference.
   - id: uap-reverse-engineering.oq-uap-2#t6
-    text_en: The 0.98 (crop) vs 0.8912 (full photo) values differ.
+    text_en: The reported AI values are 0.98 (crop) versus 0.8912 (full photo).
 - statement: uap-reverse-engineering.oq-uap-4
   revision: 264b162a9fbdf13a6eff72984d0cdd7ca5477f1f0857e76fb3ad4edec702d44c
   theses:

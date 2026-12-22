@@ -375,7 +375,7 @@ statements:
   - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t3
     text_en: The README and the research-and-IP page grade these publication statements STATED.
   - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t4
-    text_en: Only the count of rows in the repository's own list is VERIFIED.
+    text_en: The README and the research-and-IP page grade only the count of rows in the repository's own list VERIFIED.
   - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t5
     text_en: ResearchGate refused the automated check.
   - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened#t6
@@ -431,7 +431,7 @@ statements:
   - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t4
     text_en: The media page and the README print, graded STATED, that TikTok @asrp.tech has 6 014 followers.
   - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder#t5
-    text_en: The media page and the README print, graded STATED, the other TikTok and YouTube channels as under 400 each.
+    text_en: The media page and the README print, graded STATED, the other TikTok and YouTube channels as under 400.
 - statement: asrp-ecosystem-map.kc-pages-limit-their-own-claims
   revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
   theses:

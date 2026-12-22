@@ -123,11 +123,9 @@ statements:
   revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
   theses:
   - id: qtdsa.self-stated-limits#t1
-    text_en: ASRP_Courses_Catalog lists the course "Robotics" as on sale on the Arcanum12th school website as of 2026-12-21.
+    text_en: The specification states 'Quartz is not absolute time. MCU is not a precision time source. Wireless link is not precise measurement'.
   - id: qtdsa.self-stated-limits#t2
-    text_en: 'ASRP_Courses_Catalog lists the course "Robotics" in group: engineering stack; frame: technical.'
-  - id: qtdsa.self-stated-limits#t3
-    text_en: Per the school page the course "Robotics" is a multi-module programme (4 modules, no lessons listed (0)).
+    text_en: The specification's principle is 'This system is not a clock - it is a detector of instability'.
 - statement: qtdsa.showcase-files-2026-11
   revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
   theses:

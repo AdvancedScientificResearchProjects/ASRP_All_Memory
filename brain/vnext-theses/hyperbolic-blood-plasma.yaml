@@ -428,7 +428,7 @@ statements:
   - id: hyperbolic-blood-plasma.reanalysis-tail#t2
     text_en: The published method for the 0.027 value is unclear.
   - id: hyperbolic-blood-plasma.reanalysis-tail#t3
-    text_en: These are model choices on images, not direct coagulation measurements.
+    text_en: The 11-of-19 results are model choices on images, not direct coagulation measurements.
 - statement: hyperbolic-blood-plasma.reanalysis-selection
   revision: 490e31d24b7c72f8f231e60698c7f1d08ebecd840357fccad54bcdc026e8f83f
   theses:
