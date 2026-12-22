@@ -224,8 +224,8 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
     from source_links import HUB_CLAIMS, claim_ranges, link_range
     existing = existing or {}
     cp = hub / "knowledge" / "claims.yaml"
-    if not cp.exists():
-        return [], []
+    if not cp.exists():   # no input: keep what is there (old facts, link block untouched)
+        return list((existing_facts or {}).values()), None
     claims = yaml.load(cp.read_text(encoding="utf-8"), Loader=Y12)["claims"]
     pub = claim_ranges(public_text) if public_text is not None else None
     existing_facts = existing_facts or {}
@@ -696,6 +696,12 @@ def content_main(args: list[str]) -> int:
 
 
 
+def kc_facts(cfacts: list[dict], links: list[dict] | None, old_kc: dict) -> list[dict]:
+    """Hub-claim facts to write. `links` None = no public text (or no claims.yaml): keep the kc facts already there.
+    Public text present (links a list, maybe empty): write exactly `cfacts`; stale public kc facts go."""
+    return list(old_kc.values()) if links is None else cfacts
+
+
 def main() -> int:
     if len(sys.argv) < 2:
         print(__doc__); return 2
@@ -739,7 +745,7 @@ def main() -> int:
     hub_fp = ROOT / "brain" / "facts" / "research-hub.yaml"
     if hub_fp in plan:   # corner facts + hub-claim facts form one block; with no claims keep the kc facts already there
         ent, new = plan[hub_fp]
-        plan[hub_fp] = (ent, new + (cfacts or list(old_kc.values())))
+        plan[hub_fp] = (ent, new + kc_facts(cfacts, links, old_kc))
         n_facts += len(cfacts)
     check_blocks(plan, lp, links)   # validate EVERY target before writing ANY of them
     if private_facts and (ROOT / "private/brain").is_dir():

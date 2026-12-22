@@ -1469,6 +1469,7 @@
   source: closed ASRP materials
   status: proven
   origin: verify:2026-11-21
+  note: 'merged agent:2026-11-21 record: cited "18/20" without direction (overstated)'
 - from: hyperbolic-daat-crystal
   type: cites
   to: ref-lakens-2017-equivalence-tests
@@ -1766,49 +1767,6 @@
   status: proven
   origin: agent:2026-11-21
   note: registration says "prior to creation of data"; data README dates the first session a day before registration
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-escola-gascon-2025-crystal-placebo
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-lai-2012-crystal-eeg
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-  note: cited as "18/20" without direction (overstated)
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-pavlov-2020-vacuum-diode
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-jain-mills-2010-biofield
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-radin-2006-water-crystals
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-montagnier-2009-dna-em
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
-- from: hyperbolic-daat-crystal
-  type: cites
-  to: ref-french-2001-crystal-power
-  source: closed ASRP materials
-  status: proven
-  origin: agent:2026-11-21
 # --- knowledge-claims import (tools/import_corners.py, ADR-0007 D3): generated below, do not edit ---
 - from: asrp-drift
   type: contradicts
