@@ -485,6 +485,7 @@
   direction: science
   status: unknown
   v1_status: draft
+  home: pages/projects/banchenko-dream-research.md
   visibility: public
 - id: banchenko-dream-research
   name: Banchenko Dream Research Study

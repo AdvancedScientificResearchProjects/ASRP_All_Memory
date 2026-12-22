@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1159 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 248 neurons, 1160 facts
 > with source (path:line) and status, 430 curated links and 228 hypotheses. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
@@ -538,6 +538,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | ecp-protocol.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | embedded-systems.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | embedded-systems.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
+| era-2017-founding.founded-2017-owner-statement | 2026-12-22 | 2026-12-22 | — | current |
 | era-2020-school.channels-17-15-daat-artifact | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.course-format-and-price | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.covid-article-published-2020-10-09 | 2020-10-09 | 2026-11-20 | — | current |
