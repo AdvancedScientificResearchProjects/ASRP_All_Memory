@@ -7,7 +7,7 @@ rows:
   revision: 6909dd0b3bb1b32d0537ebe8447a9aef8456d8baf0849cdd02b01bb1d3b8b9d8
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -31,7 +31,7 @@ rows:
   revision: 519ba24aa7557633e53c9f024a6f6e536c6807943e91a3d17e3b79ae01ef55e3
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'

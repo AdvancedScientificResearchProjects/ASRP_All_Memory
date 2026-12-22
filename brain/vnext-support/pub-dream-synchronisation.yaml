@@ -79,7 +79,7 @@ rows:
   revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
   source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
   support: partial
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol
   judged_at: '2026-12-22'

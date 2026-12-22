@@ -151,7 +151,7 @@ rows:
   revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
   source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
   support: partial
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol
   judged_at: '2026-12-22'
@@ -427,7 +427,7 @@ rows:
   revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -439,7 +439,7 @@ rows:
   revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'

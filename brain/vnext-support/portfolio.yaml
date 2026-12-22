@@ -7,7 +7,7 @@ rows:
   revision: 8cca69c5f4cd4cbffd57185668e5df9d42fb0af2b8313c9e010189b1d8ef3550
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -19,7 +19,7 @@ rows:
   revision: 8cca69c5f4cd4cbffd57185668e5df9d42fb0af2b8313c9e010189b1d8ef3550
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: gpt-6-luna + gpt-6.2-sol
   judged_at: '2026-12-22'
@@ -31,7 +31,7 @@ rows:
   revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -43,7 +43,7 @@ rows:
   revision: d60112b7448fc02c570e5f6fd54a8fbad4bdf8840ff90e942afaf99c547b8dd7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -55,7 +55,7 @@ rows:
   revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -67,7 +67,7 @@ rows:
   revision: 6edff4b9b7d088cb5d6d72a1295d094f8b22f3d843920805f3390845568e7bd7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -79,7 +79,7 @@ rows:
   revision: 2043b84baee20a7aa539039f355339ee409b2242dcd9844d8d6e138b48452a9b
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -91,7 +91,7 @@ rows:
   revision: 2043b84baee20a7aa539039f355339ee409b2242dcd9844d8d6e138b48452a9b
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -103,7 +103,7 @@ rows:
   revision: 4a07db80e4bdf82e4377508d6445e5f664a03bb8f7d5a31a02f3e865baf963a4
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -115,7 +115,7 @@ rows:
   revision: 4a07db80e4bdf82e4377508d6445e5f664a03bb8f7d5a31a02f3e865baf963a4
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
@@ -139,7 +139,7 @@ rows:
   revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
