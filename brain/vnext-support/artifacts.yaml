@@ -347,7 +347,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: second level price; third level; 99,000 GBP; l89 first level price 9-999 GBP; pointer second/third levels
+  note: 'missing: second level price; third level; (amount); l89 first level price 9-(amount); pointer second/third levels
     elsewhere'
 - statement: artifacts.market-three-levels
   slot: also
@@ -373,7 +373,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: first and third level prices; l147 second level 999-99,000 GBP, Healer and Alchemist Mages'
+  note: 'missing: first and third level prices; l147 second level 999-(amount), Healer and Alchemist Mages'
 - statement: artifacts.market-three-levels
   slot: also
   position: 2
@@ -385,7 +385,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: first and second level; extraterrestrial; l183 third level from 99,000 GBP, no upper limits'
+  note: 'missing: first and second level; extraterrestrial; l183 third level from (amount), no upper limits'
 - statement: artifacts.daat-ver-2-origin-story
   slot: source
   position: 0

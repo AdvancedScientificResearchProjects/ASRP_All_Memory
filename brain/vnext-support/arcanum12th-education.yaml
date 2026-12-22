@@ -369,8 +369,8 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 1.1.0 header/date 2026-12-21 not in excerpt; L41 1.0.0 2026-12-19; L44-45 hub became catalog; closed private/
-    not fetched; L30 repository is public'
+  note: 'missing: 1.1.0 header/date 2026-12-21 not in excerpt; L41 1.0.0 2026-12-19; L44-45 hub became catalog; closed ASRP
+    materials not fetched; L30 repository is public'
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
   position: 0
@@ -382,7 +382,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: L41 [1.0.0] 2026-12-19; L44-45 hub to catalog, closed module private/; L27 [1.1.0] 2026-12-21, L30 public
+  note: L41 [1.0.0] 2026-12-19; L44-45 hub to catalog, closed ASRP materials; L27 [1.1.0] 2026-12-21, L30 public
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
   position: 1
@@ -394,7 +394,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 1.1.0 header/date 2026-12-21 not in excerpt; L44-45 hub becomes catalog; closed module private/ not fetched;
+  note: 'missing: 1.1.0 header/date 2026-12-21 not in excerpt; L44-45 hub becomes catalog; closed ASRP materials not fetched;
     L41 1.0.0 2026-12-19'
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
@@ -407,8 +407,8 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 1.0.0 hub-to-catalog and private/ move lines (L44-45); L27 [1.1.0] 2026-12-21, L30 "The repository is public";
-    L41 [1.0.0] 2026-12-19'
+  note: 'missing: 1.0.0 hub-to-catalog and closed ASRP materials move lines (L44-45); L27 [1.1.0] 2026-12-21, L30 "The repository
+    is public"; L41 [1.0.0] 2026-12-19'
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
   position: 3
@@ -420,7 +420,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: L44-45 hub to catalog; private/ closed; L41 1.0.0 2026-12-19; L27 1.1.0 2026-12-21, L30 public
+  note: L44-45 hub to catalog; closed ASRP materials; L41 1.0.0 2026-12-19; L27 1.1.0 2026-12-21, L30 public
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
   position: 4
@@ -432,8 +432,8 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: release 1.0.0 date; hub conversion; public 2026-12-21; L3 private submodule url ../ASRP_Courses_Catalog_Sensitive.git,
-    update = none'
+  note: 'missing: release 1.0.0 date; hub conversion; public 2026-12-21; L3 private submodule url closed ASRP materials, update
+    = none'
 - statement: arcanum12th-education.courses-catalog-from-courses-hub
   slot: also
   position: 5
@@ -445,7 +445,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: 1.0.0 date; hub conversion; public on 2026-12-21; L11-12 private/ closed module not fetched by public clone'
+  note: 'missing: 1.0.0 date; hub conversion; public on 2026-12-21; L11-12 closed ASRP materials not fetched by public clone'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: source
   position: 0

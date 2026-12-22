@@ -24,8 +24,8 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: Artifacts price 0.476 XAU/699 GBP; absence of gold payment; line 161: six weeks, Sat/Sun, 0.685 XAU, 999
-    GBP; line 165 price cut off in excerpt'
+  note: 'missing: Artifacts price (amount); absence of gold payment; line 161: six weeks, Sat/Sun, (amount); line 165 price
+    cut off in excerpt'
 - statement: era-2020-school.course-format-and-price
   slot: also
   position: 0
@@ -37,8 +37,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: First Gates 0.685 XAU/999 GBP; absence of gold payment; line 165: four weeks, 0.476 XAU, 699 GBP; First
-    Gates price line truncated'
+  note: 'missing: First Gates (amount); absence of gold payment; line 165: four weeks, (amount); First Gates price line truncated'
 - statement: era-2020-school.daat-artifact-auction-2020
   slot: source
   position: 0
