@@ -55,8 +55,8 @@ The planned plant RCT was not run — all 13 cells are empty.
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The plant experiment has not been carried out.
-- **Говорить (RU):** Эксперимент на растениях не проведён.
+- **Say (EN):** The planned randomized plant comparison has not been run. The article's abstract reports only plant observations (a self-reported biomass measurement and microscopy), which it describes as preliminary.
+- **Говорить (RU):** Запланированное рандомизированное сравнение на растениях не проведено. В аннотации статьи есть только наблюдения на растениях (самоотчётный замер биомассы и микроскопия); статья называет их предварительными.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-yeast-ch17"></a>

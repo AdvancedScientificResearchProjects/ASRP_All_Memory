@@ -429,9 +429,9 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 ### `hyperbolic-blood-plasma.osf-prereg-8q42f`
 
-The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).
+The plasma study's registration file gives osf.io/8q42f as the OSF project ID and 10.17605/OSF.IO/GWA9E as the registration DOI (archived as osf-registrations-gwa9e-v1); the two identifiers differ.
 
-- **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** proven · **as of** 2026-11-19 · checked 2026-12-22 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L13
 - **Say (EN):** The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E).
 - **Говорить (RU):** У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E).

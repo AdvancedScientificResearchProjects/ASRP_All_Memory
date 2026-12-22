@@ -146,7 +146,7 @@ Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'a
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-002
-- **Say (EN):** Article 002 on reincarnation admits there is no unambiguous empirical proof and is speculative.
+- **Say (EN):** Article 002 on reincarnation admits there is no unambiguous empirical proof; its authors call its fifth aspect speculative.
 - **Говорить (RU):** Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
