@@ -365,7 +365,7 @@ def write_blocks(plan: dict) -> None:
         put_block(fp, MARK, items)
 
 
-CONTENT_DAY = "2026-12-09"
+CONTENT_DAY = "2026-12-09"   # day of the first content import: only adopt_legacy matches on it
 CONTENT_MARK = "# --- content-corner import (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---\n"
 
 
@@ -492,6 +492,15 @@ def _cnt(c: "collections.Counter", order=None) -> str:
     return ", ".join(f"{k} {c[k]}" for k in keys if c.get(k))
 
 
+def import_day(root: Path) -> str:
+    """Date of this import: the commit date of the corner checkout (stable, so a rerun is idempotent), else today."""
+    import datetime
+    import subprocess
+    r = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%cs"], capture_output=True, text=True)
+    d = r.stdout.strip()
+    return d if r.returncode == 0 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else datetime.date.today().isoformat()
+
+
 def content_corner(slug: str, root: Path) -> dict:
     """Read one content-hub corner; return counts, facts, routed claims and research members of passing claims."""
     import collections
@@ -524,8 +533,9 @@ def content_corner(slug: str, root: Path) -> dict:
                  f"(ядро {len(core)}, сырьё {len(fnd) - len(core)}; статус записи {_cnt(rs, rs_o)}; основа {_cnt(basis)}), "
                  f"источников {len(srcs)} (опознано {res['resolved']}, вероятно {res['probable']}, не опознано "
                  f"{res['unresolved']}; до слияния дублей {mc.get('sources_before_dedup', '?')}), записей прогонов {len(runs)}.")
-    base = {"status": "stated", "as_of": CONTENT_DAY, "checked": CONTENT_DAY, "external": "no", "supersedes": None,
-            "origin": f"agent:{CONTENT_DAY}"}
+    day = import_day(root)
+    base = {"status": "stated", "as_of": day, "checked": day, "external": "no", "supersedes": None,
+            "origin": f"agent:{day}"}
     facts = [dict(id=f"{ent}.k-corpus", claim=corpus, source=f"{prefix}/knowledge/manifest.yaml:{mline}", say_en=corpus,
                   say_ru=corpus_ru, note="Counted from the corner files (documents/, findings/, sources.yaml, runs/); "
                   "manifest.yaml agrees. The corner is agent-made and agent-verified (ADR-0006 D8).", **base)]
@@ -560,27 +570,43 @@ def content_corner(slug: str, root: Path) -> dict:
     # hub claims
     cp = k / "claims.yaml"
     claims = yaml.load(cp.read_text(encoding="utf-8"), Loader=Y12)["claims"] if cp.exists() else []
-    passing = [c for c in claims if (c.get("verification") or {}).get("semantic") == "pass"]
+    sem = lambda c: (c.get("verification") or {}).get("semantic")
+    passing = [c for c in claims if sem(c) == "pass"]
+    nfail, npend = sum(sem(c) == "fail" for c in claims), sum(sem(c) not in ("pass", "fail") for c in claims)
+    selfchk = lambda c: "self-check" in str((c.get("verification") or {}).get("verified_by") or "")
+    nself = sum(selfchk(c) for c in passing)
+    if not passing:
+        who, who_ru = "", ""
+    elif nself == len(passing):
+        who = " (all as a self-check by the writer of the claims, not by an independent verifier)"
+        who_ru = " (все — самопроверка автора утверждений, не независимый проверяющий)"
+    elif nself:
+        who = f" ({nself} as a self-check by the writer of the claims, the rest by another checker)"
+        who_ru = f" ({nself} — самопроверка автора утверждений, остальные — другим проверяющим)"
+    else:
+        who, who_ru = " (by another checker than the writer)", " (другим проверяющим, не автором)"
     route = ROUTE.get(slug, {})
     why = lambda c: route.get(c["id"], route.get("*"))
     routed = [(c, why(c)) for c in passing if why(c)]
     kept = [c for c in passing if not why(c)]
     if claims:
-        t = (f"Hub claim registry of {slug}: {len(claims)} claims; {len(passing)} passed the semantic check by a second "
-             f"agent, {len(claims) - len(passing)} failed and stay open; memory holds {len(kept)} passing claims as facts "
+        t = (f"Hub claim registry of {slug}: {len(claims)} claims; {len(passing)} passed the hub's semantic check"
+             f"{who}, {nfail} failed and stay open, {npend} pending; memory holds {len(kept)} passing claims as facts "
              f"and routes {len(routed)} to the owner (commerce, money, IP, legal, people).")
-        t_ru = (f"Реестр утверждений хаба {slug}: утверждений {len(claims)}; смысловую проверку вторым агентом прошли "
-                f"{len(passing)}, не прошли {len(claims) - len(passing)} (остаются open); в памяти фактами — {len(kept)}, "
+        t_ru = (f"Реестр утверждений хаба {slug}: утверждений {len(claims)}; смысловую проверку хаба прошли "
+                f"{len(passing)}{who_ru}, не прошли {nfail} (остаются open), ожидают {npend}; в памяти фактами — {len(kept)}, "
                 f"владельцу — {len(routed)} (коммерция, деньги, ИС, юридическое, люди).")
         facts.append(dict(id=f"{ent}.k-claims", claim=t, source=f"{prefix}/knowledge/claims.yaml:1", say_en=t, say_ru=t_ru,
-                          note="Open (failed) claims are leads, not findings; they are never imported.", **base))
+                          note="Failed and pending claims are leads, not findings; they are never imported.", **base))
     research = []   # (claim id, member corner, relation, member id)
     for c in kept:
         kind = _kind(c)
         facts.append(dict(
             id=f"{ent}.kc-{c['id'].removeprefix('c-')}"[:120], claim=c["claim_en"], source=src("claims.yaml", c["id"]),
-            say_en=f"Statement about the {slug} corpus ({kind}; written by one agent, passed by another): {c['claim_en']}",
-            say_ru=f"Утверждение о корпусе {slug} ({KIND_RU.get(kind, kind)}; записал один агент, подтвердил другой): "
+            say_en=f"Statement about the {slug} corpus ({kind}; "
+                   f"{'checked by its writer, not independently' if selfchk(c) else 'passed the hub semantic check'}): {c['claim_en']}",
+            say_ru=f"Утверждение о корпусе {slug} ({KIND_RU.get(kind, kind)}; "
+                   f"{'проверено автором, не независимо' if selfchk(c) else 'прошло смысловую проверку хаба'}): "
                    f"{c['claim_ru']}",
             note=f"Hub claim {slug}:{c['id']} ({len(c['members'])} member findings; verified by "
                  f"{(c.get('verification') or {}).get('verified_by')}). A statement about what the corpus says, "
@@ -595,7 +621,7 @@ def content_corner(slug: str, root: Path) -> dict:
         for f in facts:
             f["provenance"] = {"author": "unknown", "publisher": "unknown",
                                "archive": f"https://github.com/AdvancedScientificResearchProjects/{mod.group(1)}"}
-    return {"slug": slug, "ent": ent, "prefix": prefix, "facts": facts, "kept": kept, "routed": routed,
+    return {"slug": slug, "ent": ent, "prefix": prefix, "day": day, "facts": facts, "kept": kept, "routed": routed,
             "research": research, "cp": cp, "root": root}
 
 
@@ -626,16 +652,18 @@ def content_links(corners: list[dict], ids: set[str]) -> dict[str, tuple[list[di
         for (a, typ, b), v in sorted(strong.items()):
             ids_ = sorted(set(v["ids"]))
             links.append({"from": a, "type": typ, "to": b, "source": v["src"], "status": "stated",
-                          "origin": f"agent:{CONTENT_DAY}",
+                          "origin": f"agent:{c['day']}",
                           "note": f"from passing hub claim(s): {', '.join(ids_)}"
-                                  + (" — a retelling of the study, not support" if typ == "describes" else "")})
+                                  + (" — a retelling of the study, not support" if typ == "describes" else "")
+                                  + (" — supports a statement about the corpus, not the articles' own results"
+                                     if typ == "supports" else "")})
         wl = []
         for (a, b), v in sorted(weak.items()):
             why = (f"A passing hub claim of the corpus lists a research claim as the same statement "
                    f"({', '.join(sorted(set(v['ids'])))}); whether the study backs the corpus or the corpus retells "
                    "the study is not settled by the registry.")
             wl.append({"from": a, "to": b, "kind": "semantic", "weight": 0.3, "confidence": "low", "why": why,
-                       "evidence": [v["ev"]], "found_by": "script:import_corners", "found_at": CONTENT_DAY})
+                       "evidence": [v["ev"]], "found_by": "script:import_corners", "found_at": c["day"]})
         out[c["slug"]] = (links, wl)
     return out
 
@@ -651,6 +679,9 @@ def adopt_legacy(links_dir: Path, ent_slug: dict[str, str]) -> dict:
     `found_at: <CONTENT_DAY>` and exactly one end is a corner neuron. Anything else (including links between two corners)
     stays where it is. Returns {file: {slug: count, "left": [records left outside]}}."""
     report = {}
+    for name in LINK_FILES:
+        if "# --- content-corner links:" in (links_dir / f"{name}.yaml").read_text(encoding="utf-8"):
+            raise SystemExit(f"{name}.yaml already has per-corner link blocks: adoption is a one-time step and is refused")
     for name in LINK_FILES:
         path = links_dir / f"{name}.yaml"
         lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
@@ -727,7 +758,7 @@ def content_main(args: list[str]) -> int:
                        if "It covers" in l), 1)
             parents[slug] = ({"from": ent, "type": parent[0], "to": parent[1],
                             "source": f"{prefix}/knowledge/README.md:{rl}", "status": "stated",
-                            "origin": f"agent:{CONTENT_DAY}", "note": "the corner covers the texts of this channel"})
+                            "origin": f"agent:{c['day']}", "note": "the corner covers the texts of this channel"})
         check_block(ROOT / "brain" / "facts" / f"{ent}.yaml", CONTENT_MARK, c["facts"])
         print(f"{slug} → {ent}: {len(c['facts'])} facts ({len(c['kept'])} hub claims), routed to owner {len(c['routed'])}: "
               + ", ".join(cl["id"] for cl, _ in c["routed"]))

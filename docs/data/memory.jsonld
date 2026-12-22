@@ -40851,8 +40851,8 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml#L1",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.k-bridges",
    "sameAs": [],
    "isPartOf": {
@@ -40872,13 +40872,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.k-claims"
    },
    "identifier": "science-documents.k-claims",
-   "text": "Not for outside use (status: stated): Hub claim registry of science-documents: 8 claims; 7 passed the semantic check by a second agent, 1 failed and stay open; memory holds 7 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).",
+   "text": "Not for outside use (status: stated): Hub claim registry of science-documents: 8 claims; 7 passed the hub's semantic check (all as a self-check by the writer of the claims, not by an independent verifier), 0 failed and stay open, 1 pending; memory holds 7 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L1",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.k-claims",
    "sameAs": [],
    "isPartOf": {
@@ -40903,8 +40903,8 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/manifest.yaml#L4",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.k-corpus",
    "sameAs": [],
    "isPartOf": {
@@ -40929,8 +40929,8 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/README.md#L1",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.k-evidence",
    "sameAs": [],
    "isPartOf": {
@@ -40950,13 +40950,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-articles-state-own-evidence-limits"
    },
    "identifier": "science-documents.kc-articles-state-own-evidence-limits",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (presentation; written by one agent, passed by another): All three articles state limits on their own evidence in their own words: the chrono report calls its result a preliminary signal, not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth aspect speculative; Inspira-X calls itself a pilot observational study and words its mechanism as 'most likely'. Two conclusions then speak more strongly than these caveats.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (presentation; checked by its writer, not independently): All three articles state limits on their own evidence in their own words: the chrono report calls its result a preliminary signal, not proof; the reincarnation article says unambiguous empirical proof is absent and labels its fifth aspect speculative; Inspira-X calls itself a pilot observational study and words its mechanism as 'most likely'. Two conclusions then speak more strongly than these caveats.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L81",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-articles-state-own-evidence-limits",
    "sameAs": [],
    "isPartOf": {
@@ -40976,13 +40976,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-documented-and-speculative-layers-kept-apart"
    },
    "identifier": "science-documents.kc-documented-and-speculative-layers-kept-apart",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (presentation; written by one agent, passed by another): Both longer articles separate data, interpretation and speculation in so many words: the chrono report separates measurements, interpretation and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article keeps documented, academic and hypothetical layers apart, treats physical sources in its ontology as analogies only and derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of 'scientifically verified reincarnation', and section 8 makes 'architectural proposals' after saying it proposes no reforms.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (presentation; checked by its writer, not independently): Both longer articles separate data, interpretation and speculation in so many words: the chrono report separates measurements, interpretation and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article keeps documented, academic and hypothetical layers apart, treats physical sources in its ontology as analogies only and derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of 'scientifically verified reincarnation', and section 8 makes 'architectural proposals' after saying it proposes no reforms.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L369",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-documented-and-speculative-layers-kept-apart",
    "sameAs": [],
    "isPartOf": {
@@ -41002,13 +41002,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-plasma-ch19-result-and-its-limits"
    },
    "identifier": "science-documents.kc-plasma-ch19-result-and-its-limits",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (chain; written by one agent, passed by another): The chrono report carries the plasma line's headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027; clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads the same plasma data as not showing a field effect.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (chain; checked by its writer, not independently): The chrono report carries the plasma line's headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027; clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads the same plasma data as not showing a field effect.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L204",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-plasma-ch19-result-and-its-limits",
    "sameAs": [],
    "isPartOf": {
@@ -41028,13 +41028,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-publication-labels-disagree"
    },
    "identifier": "science-documents.kc-publication-labels-disagree",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (contradiction; written by one agent, passed by another): Two of the three articles carry publication labels that disagree with the hub's own metadata: Inspira-X prints 'Sept. 13, 2025' in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says 'Issue No. 2' while the live site shows 'Issue 1, Article 2', and its metadata records this as unresolved instead of choosing.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (contradiction; checked by its writer, not independently): Two of the three articles carry publication labels that disagree with the hub's own metadata: Inspira-X prints 'Sept. 13, 2025' in its header while the metadata gives 2026-04-11 under a 2026 DOI; the reincarnation PDF says 'Issue No. 2' while the live site shows 'Issue 1, Article 2', and its metadata records this as unresolved instead of choosing.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L36",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-publication-labels-disagree",
    "sameAs": [],
    "isPartOf": {
@@ -41054,13 +41054,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-reference-lists-wider-than-their-use"
    },
    "identifier": "science-documents.kc-reference-lists-wider-than-their-use",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (basis; written by one agent, passed by another): The articles' reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP's own education platform, and labels the non-academic entries itself.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (basis; checked by its writer, not independently): The articles' reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP's own education platform, and labels the non-academic entries itself.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L310",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-reference-lists-wider-than-their-use",
    "sameAs": [],
    "isPartOf": {
@@ -41080,13 +41080,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-reincarnation-leans-on-asrp-field-programme"
    },
    "identifier": "science-documents.kc-reincarnation-leans-on-asrp-field-programme",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (chain; written by one agent, passed by another): The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this does not confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive. The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical time, and calls its result a preliminary signal.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (chain; checked by its writer, not independently): The reincarnation article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the pace of processes, an empirical correlate of its 'channel 13' time-stop model, and says this does not confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive. The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical time, and calls its result a preliminary signal.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L256",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-reincarnation-leans-on-asrp-field-programme",
    "sameAs": [],
    "isPartOf": {
@@ -41106,13 +41106,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.kc-statistical-reporting-uneven"
    },
    "identifier": "science-documents.kc-statistical-reporting-uneven",
-   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (tension; written by one agent, passed by another): The two experimental articles report statistics very differently: the chrono report gives its p-value and says it does not survive multiplicity correction, treats the cycle (not the field) as the unit and warns of frame-level leakage, while Inspira-X claims statistical significance with no named test, p-value or interval. The reincarnation article fixes a falsification rule (p < 0.05, two-sided, three windows) for a prediction it has not tested.",
+   "text": "Not for outside use (status: stated): Statement about the science-documents corpus (tension; checked by its writer, not independently): The two experimental articles report statistics very differently: the chrono report gives its p-value and says it does not survive multiplicity correction, treats the cycle (not the field) as the unit and warns of frame-level leakage, while Inspira-X claims statistical significance with no named test, p-value or interval. The reincarnation article fixes a falsification rule (p < 0.05, two-sided, three windows) for a prediction it has not tested.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/5716cf37ff17a54e55904ce64b97c6f9e716c509/knowledge/claims.yaml#L146",
-   "dateCreated": "2026-12-09",
-   "dateModified": "2026-12-09",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/science-documents.kc-statistical-reporting-uneven",
    "sameAs": [],
    "isPartOf": {

@@ -231,3 +231,12 @@ class PerCornerBlocks(unittest.TestCase):
             IC.check_block(self.d / "strong.yaml", IC.link_mark("press"), self.P)
         self.assertIn("marker is missing", str(cm.exception))
         self.assertEqual((self.d / "strong.yaml").read_text(), text)
+
+    def test_adopt_legacy_refuses_when_blocks_exist(self):
+        self.legacy()
+        IC.adopt_legacy(self.d, self.ent_slug)
+        text = (self.d / "strong.yaml").read_text()
+        with self.assertRaises(SystemExit) as cm:
+            IC.adopt_legacy(self.d, self.ent_slug)
+        self.assertIn("one-time", str(cm.exception))
+        self.assertEqual((self.d / "strong.yaml").read_text(), text)

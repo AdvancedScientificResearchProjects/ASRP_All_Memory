@@ -2874,27 +2874,28 @@
   to: asrp-science
   source: sources/science-documents/knowledge/README.md:3
   status: stated
-  origin: agent:2026-12-09
+  origin: agent:2026-12-22
   note: the corner covers the texts of this channel
 - from: hyperbolic-blood-plasma
   type: undermines
   to: science-documents
   source: sources/science-documents/knowledge/claims.yaml:204
   status: stated
-  origin: agent:2026-12-09
+  origin: agent:2026-12-22
   note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
 - from: research-hub
   type: supports
   to: science-documents
   source: sources/science-documents/knowledge/claims.yaml:146
   status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-statistical-reporting-uneven'
+  origin: agent:2026-12-22
+  note: 'from passing hub claim(s): c-statistical-reporting-uneven — supports a statement about the corpus, not the articles''
+    own results'
 - from: research-hub
   type: undermines
   to: science-documents
   source: sources/science-documents/knowledge/claims.yaml:204
   status: stated
-  origin: agent:2026-12-09
+  origin: agent:2026-12-22
   note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
 # --- end of generated block ---
