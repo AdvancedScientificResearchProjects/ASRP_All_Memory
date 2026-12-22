@@ -21,6 +21,11 @@ COPY = {
 }
 
 
+def theses_doc(rev="r1"):
+    return {"format": "asrp.memory/vnext-theses-1", "entity": "e", "statements": [
+        {"statement": "e.one", "revision": rev, "theses": [{"id": "e.one#t1", "text_en": "a"}, {"id": "e.one#t2", "text_en": "b"}]}]}
+
+
 def row(st="e.one", slot="source", pos=0, sid="s-a", rev="r1", **kw):
     r = {"statement": st, "slot": slot, "position": pos, "revision": rev, "source_id": sid, "support": "supports",
          "availability": "available", "inferred": False, "judged_by": "fable:sonnet-judge",
@@ -36,7 +41,7 @@ def good():
 
 
 class T(unittest.TestCase):
-    def run_rows(self, rows, mutate=None, name="e", entity="e", copy=True, fmt=vs.FORMAT):
+    def run_rows(self, rows, mutate=None, name="e", entity="e", copy=True, fmt=vs.FORMAT, theses=None):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             (root / "brain/vnext").mkdir(parents=True)
@@ -44,6 +49,9 @@ class T(unittest.TestCase):
             if copy:
                 (root / f"brain/vnext/{name}.yaml").write_text(yaml.safe_dump(COPY), encoding="utf-8")
             data = {"format": fmt, "entity": entity, "rows": rows}
+            if theses is not None:
+                (root / "brain/vnext-theses").mkdir(parents=True)
+                (root / f"brain/vnext-theses/{name}.yaml").write_text(yaml.safe_dump(theses, sort_keys=False), encoding="utf-8")
             if mutate:
                 mutate(data)
             p = root / f"brain/vnext-support/{name}.yaml"
@@ -64,6 +72,7 @@ class T(unittest.TestCase):
 
     def test_format_entity_stem_copy(self):
         self.err(good(), "format must be", fmt="x")
+        self.assertEqual(self.run_rows(good(), fmt="asrp.memory/vnext-support-2"), ([], []))
         self.err(good(), "must equal the file stem", entity="other")
         self.err(good(), "does not exist", copy=False)
 
@@ -122,6 +131,31 @@ class T(unittest.TestCase):
 
     def test_thesis_null(self):
         self.err([row(thesis="t1")], "thesis")
+
+    def test_thesis_v1_must_be_null(self):
+        self.err([row(thesis="e.one#t1")], "must be null in", theses=theses_doc())
+
+    def test_thesis_v2(self):
+        v2 = dict(fmt="asrp.memory/vnext-support-2", theses=theses_doc())
+        rows = [row(thesis="e.one#t1"), row(thesis="e.one#t2"), row(slot="also", pos=0, sid="s-b", thesis="e.one#t2")]
+        self.assertEqual(self.run_rows(rows, **v2), ([], []))
+        # uncovered theses are fine
+        self.assertEqual(self.run_rows([row(thesis="e.one#t1")], **v2), ([], []))
+        self.err([row(thesis="e.one#t3")], "does not exist", **v2)
+        self.err([row(thesis="e.two#t1")], "prefix must equal", **v2)
+        self.err([row(thesis=5)], "thesis must be null or a string", **v2)
+        self.err([row(thesis=["x"])], "thesis must be null or a string", **v2)
+        self.err([row(thesis="e.one#t1")], "does not exist", fmt="asrp.memory/vnext-support-2")  # no theses file
+        self.err([row(thesis="e.one#t1"), row(thesis="e.one#t1")], "duplicate key", **v2)
+        self.assertEqual(self.run_rows([row(), row(slot="also", pos=0, sid="s-b", thesis="e.one#t1")], **v2), ([], []))
+
+    def test_thesis_mixing_edge(self):
+        v2 = dict(fmt="asrp.memory/vnext-support-2", theses=theses_doc())
+        self.err([row(), row(thesis="e.one#t1")], "not both", **v2)
+        self.err([row(thesis="e.one#t1"), row()], "not both", **v2)
+
+    def test_thesis_revision_warning(self):
+        self.warn([row(thesis="e.one#t1")], "theses file revision", fmt="asrp.memory/vnext-support-2", theses=theses_doc("old"))
 
     def test_note(self):
         self.err([row(note="x" * 501)], "note must be")
