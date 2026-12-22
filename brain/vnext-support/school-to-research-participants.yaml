@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: school-to-research-participants
+rows:
+- statement: school-to-research-participants.biodata-claim-not-verified
+  slot: source
+  position: 0
+  revision: e17097d64bdc71d0f62fd6ca023d18fa3e147bb2c82fd3e5ac31eb04b358b274
+  source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L164
+- statement: school-to-research-participants.user-funnel-claim
+  slot: source
+  position: 0
+  revision: c0d698e3bcd2f52705c1adeb00b79a265fe5625b8f6a37aedd54413d74598cc6
+  source_id: s-8188fe717d3d19191e3818aa71eea45169e54ae59cc3e1b0cd48c9e41e49f0f8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L112
+- statement: school-to-research-participants.yeast-cohort-at-school
+  slot: source
+  position: 0
+  revision: b70ffbdc392a5f3cc336effe6351c7cc133bb90b7548eec1ac379f63f782eeb8
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: school-to-research-participants.yeast-cohort-at-school
+  slot: also
+  position: 0
+  revision: b70ffbdc392a5f3cc336effe6351c7cc133bb90b7548eec1ac379f63f782eeb8
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L615

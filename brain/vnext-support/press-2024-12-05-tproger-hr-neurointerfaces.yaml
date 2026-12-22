@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: press-2024-12-05-tproger-hr-neurointerfaces
+rows:
+- statement: press-2024-12-05-tproger-hr-neurointerfaces.what
+  slot: source
+  position: 0
+  revision: 12ff15fde2965a8b89960f96560ec6050d1d018fe3a8453cf62bb292a6c7bf2a
+  source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: press-2024-12-05-tproger-hr-neurointerfaces.claims
+  slot: source
+  position: 0
+  revision: 9f1fcb4095c65ccaf3eb5884c0db3080e31db7b33bad871aeb12db3689310aab
+  source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
