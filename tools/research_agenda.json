@@ -324,7 +324,7 @@
       "title": "Inspira-X · comparative change",
       "prediction": "Relative RR decrease exceeds control by ≥5 pp.",
       "test": "Compare published group changes over equal periods.",
-      "record": "Uncontrolled before/after pilot, N = 77. No direct recording reported in the article.",
+      "record": "Before-and-after pilot, N = 77. The article describes neither a comparison group nor a direct recording.",
       "method": "Per independent cohort pair, subtract the control percentage decrease from the index decrease, each 100 × (1 − after/before) for mean respiratory rate over 4 weeks. Require positive baselines, common definitions, concurrent control and complete totals. Time trends remain possible. No clinical interpretation."
     },
     "ru": {
