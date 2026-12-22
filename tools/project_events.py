@@ -125,7 +125,7 @@ def validate_project(row):
         raise ValueError("source card is not associated with the event")
 
 
-def render_project_history(rows, visible_claims, tr, root_relative, pages=None):
+def render_project_history(rows, visible_claims, tr, root_relative, pages=None, levels=None):
     groups = {key: [] for key in (*PROJECTS, *REGISTRY_ONLY)}
     for row in rows:
         if is_project_event(row):
@@ -174,9 +174,18 @@ def render_project_history(rows, visible_claims, tr, root_relative, pages=None):
             lines.extend([tr("Related project", "Связанный проект") +
                           " · [`hyperbolic-agricultural`](study-hyperbolic-agricultural.md)", ""])
         if pages is not None:
+            if group:
+                if not levels or any(levels[row["claim"]] != "E1" for row in group):
+                    raise ValueError("expected documented project events")
+                level = tr("E1 applies only to the listed documentary events. This page does not rate the study result.",
+                           "E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.")
+            else:
+                level = tr("Event history · unknown · No evidence level can be assigned from this timeline.",
+                           "История событий · unknown · По этой хронологии определить ступень доказательности нельзя.")
             pages[key] = "\n".join([
                 f"# {journal} · {key}", "",
                 f"[{tr(*TITLE)}](research-projects.md#{key})", "",
+                level, "",
                 *lines[start:],
                 tr("Dates refer to documents. They do not establish an effect.",
                    "Даты относятся к документам. Они не подтверждают эффект."), "",

@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#uap-reverse-engineering)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`uap-reverse-engineering`](../../../pages/projects/uap-reverse-engineering.md)
 
 | Дата | Документальное событие | Источник |

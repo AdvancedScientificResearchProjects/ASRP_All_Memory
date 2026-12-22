@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#uap-reverse-engineering)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`uap-reverse-engineering`](../../pages/projects/uap-reverse-engineering.md)
 
 | Date | Documentary event | Source |

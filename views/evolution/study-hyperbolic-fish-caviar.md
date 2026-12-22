@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-fish-caviar)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-fish-caviar`](../../pages/projects/hyperbolic-fish-caviar.md)
 
 | Date | Documentary event | Source |

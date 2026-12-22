@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-blood-plasma)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`hyperbolic-blood-plasma`](../../../pages/projects/hyperbolic-blood-plasma.md)
 
 | Дата | Документальное событие | Источник |

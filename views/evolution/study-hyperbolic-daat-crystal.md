@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-daat-crystal)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-daat-crystal`](../../pages/projects/hyperbolic-daat-crystal.md)
 
 | Date | Documentary event | Source |

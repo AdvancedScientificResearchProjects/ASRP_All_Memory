@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#banchenko-dream-research)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`banchenko-dream-research`](../../../pages/projects/banchenko-dream-research.md)
 
 | Дата | Документальное событие | Источник |

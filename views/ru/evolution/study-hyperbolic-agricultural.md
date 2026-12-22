@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-agricultural)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`hyperbolic-agricultural`](../../../pages/projects/hyperbolic-agricultural.md)
 
 | Дата | Документальное событие | Источник |

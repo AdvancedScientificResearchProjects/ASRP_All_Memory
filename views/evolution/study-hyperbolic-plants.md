@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-plants)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-plants`](../../pages/projects/hyperbolic-plants.md)
 
 | Date | Documentary event | Source |

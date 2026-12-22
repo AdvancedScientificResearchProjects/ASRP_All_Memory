@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#banchenko-dream-research)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`banchenko-dream-research`](../../pages/projects/banchenko-dream-research.md)
 
 | Date | Documentary event | Source |

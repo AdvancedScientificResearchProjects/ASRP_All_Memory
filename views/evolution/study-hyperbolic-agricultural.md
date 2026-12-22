@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-agricultural)
 
+E1 applies only to the listed documentary events. This page does not rate the study result.
+
 Project card · [`hyperbolic-agricultural`](../../pages/projects/hyperbolic-agricultural.md)
 
 | Date | Documentary event | Source |

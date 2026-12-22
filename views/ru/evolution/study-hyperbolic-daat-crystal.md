@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-daat-crystal)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`hyperbolic-daat-crystal`](../../../pages/projects/hyperbolic-daat-crystal.md)
 
 | Дата | Документальное событие | Источник |

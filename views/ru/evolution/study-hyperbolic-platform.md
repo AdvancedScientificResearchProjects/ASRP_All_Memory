@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-platform)
 
+История событий · unknown · По этой хронологии определить ступень доказательности нельзя.
+
 Карточка проекта · [`hyperbolic-platform`](../../../pages/projects/hyperbolic-platform.md)
 
 В проверенных источниках нет подходящего события с полной датой.

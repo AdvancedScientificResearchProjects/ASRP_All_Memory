@@ -9,6 +9,8 @@
 
 [Хронология исследований](research-projects.md#hyperbolic-saccharomyces)
 
+E1 относится только к указанным документальным событиям. Ступень для результата исследования здесь не определена.
+
 Карточка проекта · [`hyperbolic-saccharomyces`](../../../pages/projects/hyperbolic-saccharomyces.md)
 
 | Дата | Документальное событие | Источник |

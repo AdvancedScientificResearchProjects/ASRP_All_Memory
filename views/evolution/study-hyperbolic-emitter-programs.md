@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-emitter-programs)
 
+Event history · unknown · No evidence level can be assigned from this timeline.
+
 [Public registry entry](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
 
 There is no separate project card in this memory.

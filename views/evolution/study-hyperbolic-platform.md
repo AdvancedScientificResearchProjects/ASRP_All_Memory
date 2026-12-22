@@ -9,6 +9,8 @@
 
 [Research project history](research-projects.md#hyperbolic-platform)
 
+Event history · unknown · No evidence level can be assigned from this timeline.
+
 Project card · [`hyperbolic-platform`](../../pages/projects/hyperbolic-platform.md)
 
 No eligible event with a full date in the checked sources.
