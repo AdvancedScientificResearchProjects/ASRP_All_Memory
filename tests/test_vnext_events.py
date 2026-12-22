@@ -136,13 +136,6 @@ class Row(unittest.TestCase):
         del r["thesis_sha"]
         self.assertTrue(errs(r))
 
-    def test_mixed_edge_is_error(self):
-        t = tev("t1")
-        self.assertEqual(ve.validate(rows(t, tev("t2", thesis="e.one#t2")), TODAY), [])
-        self.assertEqual(ve.validate(rows(ev("n1", sid=SA, occ=1), tev("t3", slot="also", pos=0, sid=SB, occs=2)), TODAY), [])
-        for pair in ((ev("n"), t), (t, ev("n"))):
-            self.assertTrue(any("mixes" in m for m in ve.validate(rows(*pair), TODAY)))
-
     def test_id(self):
         self.assertTrue(errs(ev(i="")))
         self.assertTrue(errs(ev(i="a b")))
@@ -268,12 +261,25 @@ class Replay(unittest.TestCase):
         _, orph = self.thesis_run([tev()], doc)
         self.assertEqual([w for _, w in orph], ["claim text changed"])
 
-    def test_mixed_after_alias_is_error(self):
-        doc = {"statements": [dict(DOC["statements"][0], id="e.new")]}
-        idx = ve.edge_index([doc], {"e.new": {"e.new#t1": T1}})
-        mixed_rows = [ev("n", claim="e.new"), tev()]
-        self.assertEqual(len(ve.mixed(mixed_rows, idx, {"e.one": "e.new"})), 1)
-        self.assertEqual(ve.mixed([tev()], idx, {"e.one": "e.new"}), [])
+    def test_mode_changes_by_latest_event(self):
+        whole1 = ev("w1", recorded="2026-12-02", support="partial")
+        th = [tev("t1", recorded="2026-12-10"), tev("t2", thesis="e.one#t2", text=T2, recorded="2026-12-10", support="partial")]
+        whole2 = ev("w2", recorded="2026-12-20", support="not_supported")
+        k0, k1, k2 = ("e.one", "source", 0, None), ("e.one", "source", 0, "e.one#t1"), ("e.one", "source", 0, "e.one#t2")
+        self.assertEqual(ve.validate(rows(whole1, *th, whole2), TODAY), [])
+        st, orph = self.thesis_run([whole1, *th])                    # whole -> theses
+        self.assertEqual((sorted(st, key=str), orph), ([k1, k2], []))
+        st, orph = self.thesis_run([*th, ev("w3", recorded="2026-12-11")])   # theses -> whole
+        self.assertEqual((list(st), orph), ([k0], []))
+        st, orph = self.thesis_run([whole1, *th, whole2])            # whole -> theses -> whole
+        self.assertEqual((list(st), st[k0]["event"], orph), ([k0], "w2", []))
+        st, orph = self.thesis_run([whole1, whole2, *th, tev("t3", recorded="2026-12-21", support="supports")])
+        self.assertEqual((sorted(st, key=str), st[k1]["event"]), ([k1], "t3"))
+
+    def test_mode_is_per_edge(self):
+        other = ev("o", slot="also", pos=0, occ=1, occs=2, sid=SB, recorded="2026-12-01")
+        st, orph = self.thesis_run([other, tev("t1", recorded="2026-12-10")])
+        self.assertEqual((len(st), orph), (2, []))
 
     def test_claim_change_orphans(self):
         doc = copy.deepcopy(DOC)

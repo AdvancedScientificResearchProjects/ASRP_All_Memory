@@ -167,7 +167,7 @@ def parse(raw):
 
 def validate(rows, today=None):
     """rows: [(line, event)] -> errors: row rules, unique id, recorded non-decreasing."""
-    errs, seen, last, kinds = [], set(), None, {}
+    errs, seen, last = [], set(), None
     for n, r in rows:
         errs.extend(f"line {n}: {m}" for m in validate_row(r, today))
         if not isinstance(r, dict):
@@ -176,31 +176,12 @@ def validate(rows, today=None):
             if r["id"] in seen:
                 errs.append(f"line {n}: duplicate id {r['id']}")
             seen.add(r["id"])
-        try:
-            edge = (r["claim"], r["slot"], r["source_id"], r["occurrence"], r["occurrences"])
-            kinds.setdefault(edge, {}).setdefault(r["thesis"] is None, n)
-        except (KeyError, TypeError):
-            pass
         rec = r.get("recorded")
         if _date(rec):
             if last is not None and rec < last:
                 errs.append(f"line {n}: recorded {rec} is earlier than the previous row's {last}")
             last = max(last or rec, rec)
-    for edge, k in kinds.items():
-        if len(k) == 2:
-            errs.append(f"line {max(k.values())}: edge {edge[0]} {edge[1]} {edge[3]} mixes thesis-null and thesis verdicts")
     return errs
-
-
-def mixed(rows, index, aliases=None):
-    """Errors for edges (resolved through aliases) whose applicable events mix thesis null and thesis rows."""
-    kinds = {}
-    for e in rows:
-        key, _ = resolve(e, index, aliases)
-        if key is not None:
-            kinds.setdefault(key[:3], set()).add(key[3] is None)
-    return [f"edge {k[0]} {k[1]} {k[2]} mixes thesis-null and thesis verdicts" for k, v in sorted(kinds.items(), key=str)
-            if len(v) == 2]
 
 
 def verify_prefix(raw, checkpoints=None):
@@ -272,9 +253,10 @@ def replay(rows, index, aliases=None, at=None):
     An event applies when the statement (through fact id aliases), the claim text (claim_sha), the slot and the
     occurrence of source_id still match; a thesis event also needs the thesis in brain/vnext-theses with the same
     thesis_sha (H(text_en)), otherwise it is an orphan (thesis removed / thesis text changed). Among applicable events the last by (recorded, file order) wins.
-    Edges with no applicable event are absent (unknown). orphans: [(event, reason)], never dropped.
+    Edges with no applicable event are absent (unknown). Per edge the latest applicable event decides the mode (whole
+    edge or per thesis); state keeps only events since the last change of mode, older ones are history, not orphans. orphans: [(event, reason)], never dropped.
     revision and the other history keys do not take part. at: ignore events recorded after that date."""
-    state, orphans, order = {}, [], sorted(enumerate(rows), key=lambda t: (t[1]["recorded"], t[0]))
+    state, orphans, modes, order = {}, [], {}, sorted(enumerate(rows), key=lambda t: (t[1]["recorded"], t[0]))
     for _, e in order:
         if at is not None and e["recorded"] > at:
             continue
@@ -286,6 +268,12 @@ def replay(rows, index, aliases=None, at=None):
         v["event"] = e["id"]
         if "note" in e:
             v["note"] = e["note"]
+        edge = key[:3]
+        if modes.get(edge, key[3] is None) != (key[3] is None):
+            # the latest applicable event decides whole-edge or per-thesis mode; earlier events of the other kind are history
+            for k in [k for k in state if k[:3] == edge]:
+                del state[k]
+        modes[edge] = key[3] is None
         state[key] = v
     # An applicable event overwritten by a later one is history, not an orphan.
     return state, orphans
@@ -329,8 +317,6 @@ def check(root=ROOT, today=None):
     raw = p.read_bytes()
     rows, errs = parse(raw)
     errs = errs + validate(rows, today) + verify_prefix(raw)
-    if not errs:
-        errs += mixed([r for _, r in rows], load_index(root), load_aliases(root))
     return [f"{JOURNAL}: {m}" for m in errs]
 
 
