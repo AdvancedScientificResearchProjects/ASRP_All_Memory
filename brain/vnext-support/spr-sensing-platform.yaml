@@ -7,7 +7,7 @@ rows:
   revision: 603e28d576c64bab3aebba531b8dfd972030b8989c81c98c2c8a6543986d8ae7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
-  availability: unavailable
+  availability: pointer_off
   inferred: null
   judged_by: astra/fetch
   judged_at: '2026-12-22'
