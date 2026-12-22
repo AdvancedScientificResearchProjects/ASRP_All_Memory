@@ -1,0 +1,330 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
+"""ADR-0014 step 3-6 prep: converter between verdict sidecars (brain/vnext-support/*.yaml) and the edge journal
+(brain/vnext-edge-events.jsonl). rules/schema.md § 10 "Конвертер (vnext_switch)".
+
+    python3 tools/vnext_switch.py [--dry-run] [--recorded DATE] [--link-sha SHA]   # report only (default)
+    python3 tools/vnext_switch.py --write PATH                                      # also write the events as JSONL
+    python3 tools/vnext_switch.py --to-sidecars JOURNAL [--out DIR]                 # rollback: events -> sidecar rows
+
+Dry-run converts every sidecar row to a `reviewed` event, validates the events with tools/vnext_events.py,
+replays them against the current copy and prints counts. Nothing is written without --write or --out.
+--write refuses paths inside brain/; the real switch (--switch) is not implemented here (step P8).
+The occurrence of the row's source_id in its slot and claim_sha are computed on the copy statement AT THE ROW'S
+revision (current copy first, then git history of brain/vnext/<entity>.yaml, then brain/facts/<entity>.yaml
+projected with migrate_vnext.forward). A row whose revision cannot be found is reported, never invented.
+Rows with a thesis (format vnext-support-2) are deferred: the journal reserves thesis as null.
+Reads only the public tree; private/ is never opened. Imports vnext_events and vnext_support, edits neither.
+"""
+import argparse
+import collections
+import datetime
+import json
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import migrate_vnext as m  # noqa: E402
+import vnext_events as ve  # noqa: E402
+import vnext_support as vs  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+SHA40 = re.compile(r"^[0-9a-f]{40}$")
+REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
+EVENT_ORDER = ("id", "claim", "event", "slot", "position", "occurrence", "occurrences", "source_id", "revision",
+               "claim_sha", "support", "availability", "inferred", "by", "date", "recorded", "source", "link",
+               "note", "thesis")
+ROW_ORDER = ("statement", "slot", "position", "revision", "source_id", "support", "availability", "inferred",
+             "judged_by", "judged_at", "thesis", "note")
+
+
+class History:
+    """Finds the copy statement with a given revision: current copy, git history of the copy, projected facts."""
+
+    def __init__(self, root):
+        self.root = Path(root)
+        self.cache = {}
+        self.docs = {}
+
+    def _git(self, *args):
+        try:
+            return subprocess.run(["git", "-C", str(self.root), *args], capture_output=True, check=True).stdout
+        except (subprocess.CalledProcessError, OSError):
+            return None
+
+    def _commits(self, path):
+        key = ("log", path)
+        if key not in self.cache:
+            out = self._git("log", "--format=%H", "--", path)
+            self.cache[key] = out.decode().split() if out else []
+        return self.cache[key]
+
+    def _blob(self, sha, path):
+        key = ("blob", sha, path)
+        if key not in self.cache:
+            self.cache[key] = self._git("show", f"{sha}:{path}")
+        return self.cache[key]
+
+    def _index(self, doc):
+        return ve.edge_index([doc])
+
+    def _find(self, doc, statement, revision):
+        st = self._index(doc).get(statement) if isinstance(doc, dict) else None
+        return st if st and st["revision"] == revision else None
+
+    def current(self, entity):
+        if entity not in self.docs:
+            p = self.root / ve.COPY / f"{entity}.yaml"
+            self.docs[entity] = yaml.safe_load(p.read_text(encoding="utf-8")) if p.is_file() else None
+        return self.docs[entity]
+
+    def lookup(self, entity, statement, revision):
+        """-> (statement index entry, where) or (None, reason)."""
+        key = ("hit", entity, statement, revision)
+        if key in self.cache:
+            return self.cache[key]
+        res = self._lookup(entity, statement, revision)
+        self.cache[key] = res
+        return res
+
+    def _lookup(self, entity, statement, revision):
+        cur = self.current(entity)
+        if cur is not None:
+            st = self._find(cur, statement, revision)
+            if st:
+                return st, "current copy"
+        path = f"{ve.COPY}/{entity}.yaml"
+        for sha in self._commits(path):
+            raw = self._blob(sha, path)
+            if raw is None:
+                continue
+            try:
+                doc = yaml.safe_load(raw)
+            except yaml.YAMLError:
+                continue
+            st = self._find(doc, statement, revision)
+            if st:
+                return st, f"copy history {sha[:8]}"
+        path = f"brain/facts/{entity}.yaml"
+        for sha in self._commits(path):
+            raw = self._blob(sha, path)
+            if raw is None:
+                continue
+            try:
+                doc = m.forward(m.load(raw))
+            except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
+                continue
+            st = self._find(doc, statement, revision)
+            if st:
+                return st, f"facts history {sha[:8]}"
+        return None, "revision not found in the copy or facts history"
+
+
+def row_lines(text):
+    """YAML text of a sidecar -> [1-based line of each row mapping]."""
+    node = yaml.compose(text)
+    for k, v in node.value:
+        if k.value == "rows" and isinstance(v, yaml.SequenceNode):
+            return [r.start_mark.line + 1 for r in v.value]
+    return []
+
+
+def event_id(statement, slot, position):
+    i = f"vs.{statement}.{slot}{position}"
+    return i if ve.ID.fullmatch(i) else "vs." + m.digest([statement, slot, position])[:32]
+
+
+def convert(root, link_sha, recorded, today=None):
+    """-> {'rows', 'events': [event], 'failures': [(entity, statement, slot, position, reason)], 'deferred': [...]}."""
+    root = Path(root)
+    hist = History(root)
+    out = {"rows": 0, "events": [], "failures": [], "deferred": [], "where": collections.Counter()}
+    d = root / vs.DIR
+    for f in sorted(d.glob("*.yaml")) if d.is_dir() else []:
+        entity = f.stem
+        text = f.read_text(encoding="utf-8")
+        data = yaml.safe_load(text)
+        lines = row_lines(text)
+        rows = data.get("rows") or []
+        rel = f"{vs.DIR}/{f.name}"
+        for n, r in enumerate(rows):
+            out["rows"] += 1
+            tag = (entity, r["statement"], r["slot"], r["position"])
+            if r.get("thesis") is not None:
+                out["deferred"].append(tag + (r["thesis"],))
+                continue
+            st, where = hist.lookup(entity, r["statement"], r["revision"])
+            if st is None:
+                out["failures"].append(tag + (where,))
+                continue
+            slot, pos, sid = r["slot"], r["position"], r["source_id"]
+            if slot == "source":
+                if (0, sid) not in st["edges"]["source"]:
+                    out["failures"].append(tag + ("source edge differs at that revision",))
+                    continue
+                occ = total = 1
+            else:
+                ids = dict(st["edges"]["also"])
+                if ids.get(pos) != sid:
+                    out["failures"].append(tag + ("also edge differs at that revision",))
+                    continue
+                occ = sum(1 for p, s in st["edges"]["also"] if p <= pos and s == sid)
+                total = sum(1 for p, s in st["edges"]["also"] if s == sid)
+            line = lines[n]
+            e = {"id": event_id(r["statement"], slot, pos), "claim": r["statement"], "event": "reviewed",
+                 "slot": slot, "position": pos, "occurrence": occ, "occurrences": total, "source_id": sid,
+                 "revision": r["revision"], "claim_sha": st["sha"], "support": r["support"],
+                 "availability": r["availability"], "inferred": r["inferred"], "by": r["judged_by"],
+                 "date": str(r["judged_at"]), "recorded": recorded, "source": f"{rel}:{line}",
+                 "link": f"{REPO_URL}/blob/{link_sha}/{rel}#L{line}"}
+            if "note" in r:
+                e["note"] = r["note"]
+            e["thesis"] = None
+            out["events"].append({k: e[k] for k in EVENT_ORDER if k in e})
+            out["where"][" ".join(where.split()[:2])] += 1
+    return out
+
+
+def to_sidecars(events):
+    """events -> {entity: [row]} in file order (by source line). The entity comes from the `source` path."""
+    by = collections.defaultdict(list)
+    for e in events:
+        mt = ve.SOURCE.fullmatch(e["source"])
+        entity = Path(mt["path"]).stem
+        row = {"statement": e["claim"], "slot": e["slot"], "position": e["position"], "revision": e["revision"],
+               "source_id": e["source_id"], "support": e["support"], "availability": e["availability"],
+               "inferred": e["inferred"], "judged_by": e["by"], "judged_at": e["date"], "thesis": e["thesis"]}
+        if "note" in e:
+            row["note"] = e["note"]
+        by[entity].append((int(mt["line"]), {k: row[k] for k in ROW_ORDER if k in row}))
+    return {ent: [r for _, r in sorted(rs, key=lambda t: t[0])] for ent, rs in by.items()}
+
+
+def _norm(row):
+    r = dict(row)
+    r["judged_at"] = str(r["judged_at"])
+    return r
+
+
+def expected_rows(root, conv):
+    """Original sidecar rows that produced an event (not deferred, not failed), per entity."""
+    skip = {(e, s, sl, p) for e, s, sl, p, *_ in conv["failures"]}
+    out = {}
+    for f in sorted((Path(root) / vs.DIR).glob("*.yaml")):
+        rows = [_norm(r) for r in yaml.safe_load(f.read_text(encoding="utf-8")).get("rows") or []
+                if r.get("thesis") is None and (f.stem, r["statement"], r["slot"], r["position"]) not in skip]
+        if rows:
+            out[f.stem] = rows
+    return out
+
+
+def round_trip_errors(root, conv):
+    got = {e: [_norm(r) for r in rs] for e, rs in to_sidecars(conv["events"]).items()}
+    want = expected_rows(root, conv)
+    errs = []
+    for ent in sorted(set(got) | set(want)):
+        if got.get(ent) != want.get(ent):
+            errs.append(f"round trip differs for {ent}")
+    return errs
+
+
+def dump_sidecar(entity, rows):
+    return yaml.safe_dump({"format": vs.FORMAT, "entity": entity, "rows": rows}, sort_keys=False,
+                          allow_unicode=True, width=1000)
+
+
+def inside_brain(root, path):
+    try:
+        return (Path(root).resolve() / "brain") in (Path(path).resolve(), *Path(path).resolve().parents)
+    except OSError:
+        return True
+
+
+def report(root, conv, recorded, today, verbose=False):
+    """-> (lines, errors)."""
+    rows = [(i + 1, e) for i, e in enumerate(conv["events"])]
+    errs = ve.validate(rows, today) + round_trip_errors(root, conv)
+    state, orphans = ve.replay([e for _, e in rows], ve.load_index(root), ve.load_aliases(root))
+    why = collections.Counter(w for _, w in orphans)
+    lines = [f"rows {conv['rows']}", f"events {len(conv['events'])}",
+             f"applicable {len(conv['events']) - len(orphans)}", f"edges with a verdict {len(state)}",
+             f"orphans {len(orphans)} " + json.dumps(dict(why), sort_keys=True),
+             f"history-lookup failures {len(conv['failures'])}", f"deferred: thesis {len(conv['deferred'])}",
+             "revision found in " + json.dumps(dict(conv["where"]), sort_keys=True), f"recorded {recorded}"]
+    for tag, items in (("FAILURE", conv["failures"]), ("DEFERRED", conv["deferred"])):
+        for it in items if verbose else items[:20]:
+            lines.append(f"{tag} " + " ".join(map(str, it)))
+    for e, w in orphans if verbose else orphans[:20]:
+        lines.append(f"ORPHAN {e['id']}: {w}")
+    return lines, errs
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--dry-run", action="store_true", help="report only (the default)")
+    ap.add_argument("--write", metavar="PATH", help="write the events as JSONL (not inside brain/)")
+    ap.add_argument("--switch", action="store_true", help="not implemented (step P8)")
+    ap.add_argument("--recorded", help="recorded date for every event, default today")
+    ap.add_argument("--link-sha", help="40-hex commit pinned in link, default HEAD")
+    ap.add_argument("--to-sidecars", metavar="JOURNAL", help="rollback: write sidecar rows from a journal")
+    ap.add_argument("--out", metavar="DIR", help="with --to-sidecars: directory for the sidecar files")
+    ap.add_argument("--root", default=str(ROOT))
+    ap.add_argument("-v", "--verbose", action="store_true")
+    a = ap.parse_args(argv)
+    root = Path(a.root).resolve()
+    if a.switch:
+        print("ERROR --switch is not implemented here; the switch is step P8")
+        return 2
+    if a.to_sidecars:
+        raw = Path(a.to_sidecars).read_bytes()
+        rows, errs = ve.parse(raw)
+        errs += ve.validate(rows)
+        if errs:
+            for e in errs:
+                print("ERROR", e)
+            return 1
+        sc = to_sidecars([e for _, e in rows])
+        print(f"events {len(rows)}, entities {len(sc)}")
+        if a.out:
+            if inside_brain(root, a.out):
+                print("ERROR --out inside brain/ is refused")
+                return 2
+            Path(a.out).mkdir(parents=True, exist_ok=True)
+            for ent, rs in sc.items():
+                (Path(a.out) / f"{ent}.yaml").write_text(dump_sidecar(ent, rs), encoding="utf-8")
+        return 0
+    today = datetime.date.today()
+    recorded = a.recorded or today.isoformat()
+    sha = a.link_sha
+    if not sha:
+        r = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True)
+        sha = r.stdout.strip()
+    if not SHA40.fullmatch(sha or ""):
+        print("ERROR --link-sha must be 40 hex characters")
+        return 2
+    if a.write and inside_brain(root, a.write):
+        print("ERROR --write inside brain/ is refused (the switch is step P8)")
+        return 2
+    t0 = time.time()
+    conv = convert(root, sha, recorded, today)
+    lines, errs = report(root, conv, recorded, today, a.verbose)
+    for ln in lines:
+        print(ln)
+    for e in errs[:50]:
+        print("ERROR", e)
+    print(f"time {time.time() - t0:.1f}s, {len(errs)} errors")
+    if a.write and not errs:
+        Path(a.write).write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in conv["events"]),
+                                 encoding="utf-8")
+        print(f"wrote {len(conv['events'])} events to {a.write}")
+    return 1 if errs else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
