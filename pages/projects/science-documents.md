@@ -20,7 +20,7 @@ visibility: public
 
 # ASRP.science documents (knowledge corner `science-documents`)
 
-**What it is.** Articles of the ASRP.science journal, read as a knowledge corner. Each statement below cites the published article by its DOI. The articles, their sources and editorial notes are in the public [journal hub](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).
+**What it is.** Articles of the ASRP.science journal, read as a knowledge corner. Each statement below cites the published article by its DOI. The public [journal hub](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents) holds the article texts (002 in full only as a Russian PDF), findings with sources, and editorial notes.
 
 ## The corpus
 - Three articles carry DOIs under ASRP's own Crossref prefix [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles); the journal is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).

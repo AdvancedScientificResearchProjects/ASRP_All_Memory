@@ -11,7 +11,10 @@ facts:
   also:
   - closed ASRP materials
   - sources/science-documents/guide/JOURNAL.md:9
+  - sources/science-documents/guide/JOURNAL.md:13
+  - sources/science-documents/guide/JOURNAL.md:16
   - sources/science-documents/guide/JOURNAL.md:17
+  - sources/science-documents/guide/JOURNAL.md:18
   as_of: '2026-11-19'
   checked: '2026-12-22'
   external: ok
@@ -47,6 +50,7 @@ facts:
   also:
   - closed ASRP materials
   - sources/science-documents/guide/ETHICS.md:15
+  - sources/science-documents/guide/ETHICS.md:16
   as_of: 2026-11-19
   checked: '2026-12-22'
   external: caveat
