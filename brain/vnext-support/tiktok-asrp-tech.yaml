@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: tiktok-asrp-tech
+rows:
+- statement: tiktok-asrp-tech.main-reach
+  slot: source
+  position: 0
+  revision: b60d835dbb5f83e69eeae2191ac2a9ccc018ac8e89b27a181e07dc7498f81dc0
+  source_id: s-2c9e208edf9bebde8469fea5b84b0e1a8a6d1bd118c83dab6d6fe79ac8a62f87
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L168
+- statement: tiktok-asrp-tech.main-reach
+  slot: also
+  position: 0
+  revision: b60d835dbb5f83e69eeae2191ac2a9ccc018ac8e89b27a181e07dc7498f81dc0
+  source_id: s-0d4d0d11d27ecbaa90206e9a3b9e622ad29f19b526ab5985260deb0a69d428c0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L214
+- statement: tiktok-asrp-tech.same-brand-as-asrptech
+  slot: source
+  position: 0
+  revision: 36513b3c687592f3c5df49ff60a444ac3d39e7e7e758d56e020afb42b177142f
+  source_id: s-5c4671d9b83e699696d7c8ba2be9bb6176002a413f647b487b13a2cc60394e31
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L152
+- statement: tiktok-asrp-tech.same-brand-as-asrptech
+  slot: also
+  position: 0
+  revision: 36513b3c687592f3c5df49ff60a444ac3d39e7e7e758d56e020afb42b177142f
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

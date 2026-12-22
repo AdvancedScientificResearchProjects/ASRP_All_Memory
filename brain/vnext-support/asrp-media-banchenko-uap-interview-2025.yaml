@@ -1,0 +1,153 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-media-banchenko-uap-interview-2025
+rows:
+- statement: asrp-media-banchenko-uap-interview-2025.what
+  slot: source
+  position: 0
+  revision: 28c2c7c9f9a41a9e22972c35643e9c8bf81216d528a1e55d89a5a3ab1b63a34e
+  source_id: s-bcce47ea94dac55b2fbd3129dd52027ce2ef40bafc785e41daf6ca63b8cad2f2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: publication_date 2025-08-10; topic tag; Body covers topics (e.g. line 7276 chars: Lucid Dreaming only in
+    link); metadata not in file text; no byline seen'
+- statement: asrp-media-banchenko-uap-interview-2025.what
+  slot: also
+  position: 0
+  revision: 28c2c7c9f9a41a9e22972c35643e9c8bf81216d528a1e55d89a5a3ab1b63a34e
+  source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: long first-person interview; topics list; no byline; house statement; metadata.yaml:5 topic: Lucid Dreaming;
+    :11 publication_date 2025-08-10'
+- statement: asrp-media-banchenko-uap-interview-2025.own-memes-method
+  slot: source
+  position: 0
+  revision: be9921260bd37328b1c710e5f3b576d7cc21f1ba9f0961cc705041ff996e2f67
+  source_id: s-1096ecd974164db7b0c93e5f340e61aa3e6eb7d06672b3c9d734a539373d1137
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L63-65: "we create our own memes ... our own jokes, our own short phrases, and took little-known works of art"'
+- statement: asrp-media-banchenko-uap-interview-2025.why-own-media
+  slot: source
+  position: 0
+  revision: db4129b2c868972e07940b0edaa24fed7e963b866af0d917ac28261202f5c913
+  source_id: s-18c2718ed8b906e19a8a2250c0e17490d69d6d9d8267aa828f3cf7295d408a45
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 33-35: journalists pressure; ''created its own media system to give a voice to everyone'''
+- statement: asrp-media-banchenko-uap-interview-2025.short-video-claims
+  slot: source
+  position: 0
+  revision: 4950a3ce387ca6fe1eeed00d91544a7d18d9e819acb13a89b9c3b222aeb182e0
+  source_id: s-f95f5befd61854e1bbedfb200cf842363d2eee3a0f027b9c6ab238a995db9190
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L54: (text not quoted); (text not quoted); arXiv 2302.03714, sites.brown.edu links'
+- statement: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
+  slot: source
+  position: 0
+  revision: ba67d1cbde751f563dbc835775bfd11d28d29209e213546e8e0a5e4efe58b29f
+  source_id: s-6c9575f1081d7395bdeb0861d9ebe2d2cabde2cddf45d021d9a261619669567d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L190: (text not quoted); L203 rarible link; L207 physical elimination; L235 implants'
+- statement: asrp-media-banchenko-uap-interview-2025.named-companies
+  slot: source
+  position: 0
+  revision: b6768017ab503064ebc078c4f2a0eb8d76f988dab37a578fdc6946cc44a9e63c
+  source_id: s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L258-266: EG&G heirs, "Presumably", URS 2002, AECOM 2014, Amentum 2020, JT3 with Raytheon Technical Services'
+- statement: asrp-media-banchenko-uap-interview-2025.public-events-cited
+  slot: source
+  position: 0
+  revision: 151ba1e77766673ce1bc8c27a0019f26bdb1c6fdf4163874ad0a36c6e968107d
+  source_id: s-6afb3f17f206ff8d4f2a314e4e9fe09a5bd0569def3792f76d685ff4a6bd7394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Galileo privately funded (NASA support inaccurate); Silurian paper is thought experiment; L244 Grusch 2023-07-26;
+    L246 UK MoD; L248 Galileo 2021 "support of NASA"; L82 Silurian "confirm"; accuracy judgments external'
+- statement: asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar
+  slot: source
+  position: 0
+  revision: fd1eb00b5ccf86b5327b0896128ad1039b2067b29b302432ef451a90e6d54bcb
+  source_id: s-eec0b8be415acfd1c1b1b81098096b798b2d9d29a8f69afb2158344c9f15e722
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: lines 280, 288, 226 contain all three quoted phrases
+- statement: asrp-media-banchenko-uap-interview-2025.art-civilisation-quote
+  slot: source
+  position: 0
+  revision: 556fc7cc54e5d0ada2fae24260a2463935a653fee091108b69252e3815d92b6f
+  source_id: s-e8bda57fa0827f9137939582b6649e0d5c27f59c9d0e124fe5887c29a5e65ae9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L286: "surviving works of art that we assess how far a civilization has actually progressed"; Mozart, Bach, Beethoven;
+    "we will be evaluated"'
+- statement: asrp-media-banchenko-uap-interview-2025.medicine-psionic
+  slot: source
+  position: 0
+  revision: 4ddb537d9db44900aa4773bd48ad5d485a4b946d93c6fbea5a15624dac779d2a
+  source_id: s-ce3233614e9ddf78f716c927c3a3ffc2fab72a716fc877c7843998afc12d32db
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'lines 129-136: cognitive-psionic, bioinformational model, competence criteria, extrasensory-lacking staff displaced;
+    PubMed and PMC links'
+- statement: asrp-media-banchenko-uap-interview-2025.gem-physics
+  slot: source
+  position: 0
+  revision: 6d92f92f3a92574206b25443258472da7296bb5f10c2ba58adeff19a291d684c
+  source_id: s-60e5f90152938021a3c3912ffd268ecbc8ba965ceadff4876f2e28e4a32f03ad
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'L299-303: GEM, Gravity Probe B; L301 "official science hides this topic"; electrogravity links; L290 "two types of
+    gravity"'
