@@ -151,10 +151,12 @@ def emit(root=ROOT):
             files[rel] = src.read_bytes()
     d = root / COPY
     for p in sorted(d.iterdir()) if d.is_dir() else []:
+        if not (p.is_file() and p.suffix == ".yaml"):
+            continue
         rel = f"{FACTS}/{p.stem}.yaml"
         try:
             files[rel] = emit_graph(m.load(p.read_bytes()))
-        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
+        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError, OSError):
             errs.append(f"{COPY}/{p.name}: cannot be emitted as v2")
     return files, errs
 
@@ -242,6 +244,8 @@ def emit_main(out):
         target = Path(out).resolve()
         if target == (ROOT / FACTS) or (ROOT / FACTS) in target.parents or target in (ROOT / FACTS).parents:
             return ["--out must not be brain/facts, inside it or above it"]
+        if (ROOT / "brain") == target or (ROOT / "brain") in target.parents:
+            return ["--out must not be inside brain/"]
     for rel, data in files.items():
         p = target / rel
         p.parent.mkdir(parents=True, exist_ok=True)

@@ -182,6 +182,14 @@ class Emit(unittest.TestCase):
     def test_emit_ignores_verdicts(self):
         tree(self.root, {"catalog.yaml": sample()})
         vc.write(self.root)
+        copy = self.root / "brain/vnext/catalog.yaml"
+        graph = m.load(copy.read_bytes())
+        for st in graph["statements"]:
+            st["rank"] = "preferred"
+            ev = st["evidence"]
+            for e in ([ev["source"]] if ev.get("source") else []) + list(ev.get("also") or []):
+                e.update(support="supports", availability="available", inferred=True)
+        copy.write_bytes(m.dump(self._seal(graph)))
         files, errs = vc.emit(self.root)
         self.assertEqual(errs, [])
         self.assertEqual(m.digest(m.load(files["brain/facts/catalog.yaml"])), m.digest(sample()))
@@ -189,6 +197,15 @@ class Emit(unittest.TestCase):
     def _seal(self, graph):
         graph["checksum"] = m.digest({k: v for k, v in graph.items() if k != "checksum"})
         return graph
+
+    def test_emit_skips_non_yaml_and_directories(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        (self.root / "brain/vnext/sub").mkdir()
+        (self.root / "brain/vnext/notes.txt").write_text("x")
+        files, errs = vc.emit(self.root)
+        self.assertEqual(errs, [])
+        self.assertEqual(list(files), ["brain/facts/catalog.yaml"])
 
     def test_sealed_tampered_copy_is_one_error(self):
         tree(self.root, {"catalog.yaml": sample()})

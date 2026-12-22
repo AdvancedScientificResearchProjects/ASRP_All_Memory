@@ -167,6 +167,78 @@ class History(Base):
         self.assertEqual((len(c["events"]), len(c["failures"])), (0, 1))
 
 
+class FactsHistory(Base):
+    def test_revision_only_in_facts_history(self):
+        from test_migrate_vnext import m as mv, sample
+        doc = sample()
+        graph = mv.forward(doc)
+        st = graph["statements"][0]
+        sid = st["evidence"]["source"]["source_id"]
+        (self.root / "brain/facts").mkdir(parents=True)
+        (self.root / "brain/facts/catalog.yaml").write_bytes(mv.dump(doc))
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "f1")
+        doc["facts"][0]["claim"] = "changed"
+        (self.root / "brain/facts/catalog.yaml").write_bytes(mv.dump(doc))
+        put(self.root, "catalog", [stmt(st["id"], "changed", "r-new", sid)],
+            [row(st["id"], rev=st["revision"], sid=sid)])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "f2")
+        c = self.conv()
+        self.assertEqual(c["failures"], [])
+        self.assertEqual(c["where"]["facts history"], 1)
+        self.assertEqual(c["events"][0]["claim_sha"], digest("α\nβ"))
+        self.assertNotEqual(c["events"][0]["claim_sha"], digest("changed"))
+
+
+class Gates(Base):
+    def _repo(self):
+        put(self.root, "e", [stmt()], [row()])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        return sha
+
+    def test_write_needs_explicit_recorded_and_sha(self):
+        sha = self._repo()
+        out = self.root / "out.jsonl"
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out)]), 2)
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out), "--recorded", REC]), 2)
+        self.assertFalse(out.exists())
+        self.assertEqual(sw.main(["--root", str(self.root), "--write", str(out), "--recorded", REC, "--link-sha", sha]), 0)
+        self.assertEqual(len(out.read_text().splitlines()), 1)
+
+    def test_write_refused_with_failures_or_deferred(self):
+        put(self.root, "e", [stmt()], [row(), row(thesis="e.one#t1")])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        out = self.root / "out.jsonl"
+        a = ["--root", str(self.root), "--write", str(out), "--recorded", REC, "--link-sha", sha]
+        self.assertEqual(sw.main(a), 1)
+        self.assertFalse(out.exists())
+
+    def test_sha_must_match_tree_and_be_on_main(self):
+        sha = self._repo()
+        self.assertEqual(sw.verify_sha(self.root, sha), [])
+        (self.root / "brain/vnext-support/e.yaml").write_text("dirty\n")
+        self.assertTrue(any("differs from" in e for e in sw.verify_sha(self.root, sha)))
+        git(self.root, "checkout", "-q", "--", ".")
+        (self.root / "brain/vnext/e.yaml").write_text("dirty: 1\n")
+        self.assertTrue(any("brain/vnext/e.yaml differs" in e for e in sw.verify_sha(self.root, sha)))
+        git(self.root, "checkout", "-q", "--", ".")
+        (self.root / "brain/vnext-theses").mkdir()
+        (self.root / "brain/vnext-theses/e.yaml").write_text("x: 1\n")
+        self.assertTrue(any("vnext-theses" in e and "file set" in e for e in sw.verify_sha(self.root, sha)))
+        (self.root / "brain/vnext-theses/e.yaml").unlink()
+        (self.root / "brain/vnext-theses").rmdir()
+        git(self.root, "update-ref", "-d", "refs/remotes/origin/main")
+        self.assertTrue(any("not an ancestor" in e or "unknown" in e or "ancestor" in e for e in sw.verify_sha(self.root, sha)))
+        self.assertTrue(sw.verify_sha(self.root, "0" * 40))
+
+
 class RoundTrip(Base):
     def test_events_to_sidecar_rows_equal_original(self):
         put(self.root, "e", [stmt(also=(SB, SB)), stmt("e.two", "Two.", "r2", SB)],
