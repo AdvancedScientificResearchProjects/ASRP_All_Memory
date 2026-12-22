@@ -9,9 +9,9 @@ metadata:
   visibility: public
 sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
+  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800: https://doi.org/10.66082/asrp-2026-002
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
   s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de: sources/research-hub/metadata.yaml:600
@@ -26,13 +26,14 @@ sources:
   s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c: https://asrp.science/
 statements:
 - id: asrp-science.self-published-journal
-  revision: 948f9eb9d31e658ab1fb063c83e93455cdecf6a2c8dc6a4fdcfd5c77e4d6c6bb
+  revision: 3b2379c8dffc4c6450ce28adddadb18f7a828257e611c2526ec9b88e04a72e28
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -42,20 +43,29 @@ statements:
   - note
   assertion:
     claim: ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082;
-      peer review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.
+      an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor,
+      review report, submission date or acceptance date, and no ISSN was found as of 2026-07 - peer review is not documented;
+      do NOT write 'peer-reviewed'.
     status: stated
     external: ok
     say_en: ASRP's journal is self-published; do not call it peer-reviewed.
     say_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-22'
   provenance:
     supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
       availability: unknown
@@ -121,13 +131,14 @@ statements:
     ledger: S-JRN-3
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
-  revision: 89525251c0b67c2d7b8abeded775e88284fd54d27dc5cadfa6e51e93b3768834
+  revision: 5dbb471bf0f1b5d97e97b218f49c45f86c2b0762880133c020291c3cf8c986b4
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -138,24 +149,31 @@ statements:
   assertion:
     claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
       says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;
-      the article does not state whether ethical approval or informed consent from donors was obtained; the patent is an application
-      not granted; OSF yeast unavailable (HTTP 401).'
+      the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the
+      plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
     status: stated
     external: caveat
     say_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is
       only an application.
     say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni;
-      внешняя репликация исключена; в статье не указано, получены ли этическое одобрение и информированное согласие доноров;
-      патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)'
+      внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия
+      доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)'
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-22'
   provenance:
     supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
       availability: unknown
@@ -760,4 +778,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: 447feafcf79606418b24adc4ee9b1ab15d1bb74d3b66de7f0dcfe49fc69a33f7
+checksum: c6554e01e7713de3f7b1eb5954439213debdcd7705fc90513b1274ca7a13d435

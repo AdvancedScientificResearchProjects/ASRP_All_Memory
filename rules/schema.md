@@ -11,6 +11,7 @@ related: ["[[ADR-0005-memory-v2-brain]]", "[[ADR-0006-knowledge-corners]]"]
 # Memory v2.1 schema (ADR-0005 D1–D2; phase 2 — finalised after the coverage inventory)
 
 Machine-checked by `tools/check.py --schema`. YAML everywhere; EN canon; RU only in `*_ru` / `say_ru` fields.
+In CI (GITHUB_ACTIONS=true) `check.py --schema` also runs the unit tests (`python3 -m unittest discover -s tests`, ~5 min in CI; failure = error; nothing is installed), `tools/page_drift.py` against the PR base (warning only) and `tools/conflicts_index.py --check` (error if it ran and failed); page_drift prints "skipped: no PR base (GITHUB_BASE_REF unset)" on push events, and page_drift and conflicts_index print "skipped: no base history (shallow checkout)" when history cannot be fetched; history tests skip with a printed reason on a shallow checkout. Unknown flags after `--schema` are an error. Locally these are off; `--with-tests` adds the tests. Details: docstring of `tools/check.py`.
 
 ## 1. Neurons — `brain/entities.yaml`
 One list, one row per thing you can think about. `id` is stable, kebab-case, never reused.
