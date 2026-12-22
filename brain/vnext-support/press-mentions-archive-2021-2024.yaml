@@ -436,7 +436,7 @@ rows:
 - statement: press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
   slot: source
   position: 0
-  revision: 1d4ec50cf4aafb7eeb69eee0f51c9fae67b3ab8e92b59f1237308bf060f409ed
+  revision: 4aaa6285f669f2482bf81c1a39c98a08640baf5e06e7d54c621cb862f63497db
   source_id: s-904d174369de79bd1701a9011988d3bda8f24b3117fbe5d40ce8c7bf269ef8f4
   support: supports
   availability: available
@@ -445,18 +445,6 @@ rows:
   judged_at: '2026-12-22'
   thesis: null
   note: L39
-- statement: press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
-  slot: also
-  position: 0
-  revision: 1d4ec50cf4aafb7eeb69eee0f51c9fae67b3ab8e92b59f1237308bf060f409ed
-  source_id: s-4e2d9bf7ff763d662abe7a7497b3c4036124ea79bacc2f67abffae3a404eff15
-  support: not_applicable
-  availability: pointer_off
-  inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines_gpt-6.2-sol_gpt-6.3-astra
-  judged_at: '2026-12-22'
-  thesis: null
-  note: Pointer leads to a different article.
 - statement: press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases
   slot: source
   position: 0
