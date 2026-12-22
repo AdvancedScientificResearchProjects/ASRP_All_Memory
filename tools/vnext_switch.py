@@ -241,7 +241,7 @@ def dump_sidecar(entity, rows):
 
 
 def verify_sha(root, sha, base="origin/main"):
-    """Errors unless `sha` is an ancestor of `base` and every working-tree sidecar equals `git show sha:path`."""
+    """Errors unless `sha` is an ancestor of `base` and every working-tree file of brain/vnext-support, brain/vnext and brain/vnext-theses equals `git show sha:path`."""
     root = Path(root)
 
     def git(*a):
@@ -253,16 +253,17 @@ def verify_sha(root, sha, base="origin/main"):
     r = git("merge-base", "--is-ancestor", sha, base)
     if r.returncode != 0:
         errs.append(f"{sha} is not an ancestor of {base}")
-    tree = git("ls-tree", "--name-only", f"{sha}:{vs.DIR}")
-    at_sha = set(tree.stdout.decode().split()) if tree.returncode == 0 else set()
-    d = root / vs.DIR
-    here = {p.name for p in d.glob("*.yaml")} if d.is_dir() else set()
-    for name in sorted(here ^ at_sha):
-        errs.append(f"{vs.DIR}/{name} differs between the working tree and {sha[:8]} (file set)")
-    for name in sorted(here & at_sha):
-        blob = git("show", f"{sha}:{vs.DIR}/{name}")
-        if blob.returncode != 0 or blob.stdout != (d / name).read_bytes():
-            errs.append(f"{vs.DIR}/{name} differs from {sha[:8]}")
+    for rel in (vs.DIR, ve.COPY, "brain/vnext-theses"):
+        tree = git("ls-tree", "--name-only", f"{sha}:{rel}")
+        at_sha = set(tree.stdout.decode().split()) if tree.returncode == 0 else set()
+        d = root / rel
+        here = {p.name for p in d.glob("*.yaml")} if d.is_dir() else set()
+        for name in sorted(here ^ at_sha):
+            errs.append(f"{rel}/{name} differs between the working tree and {sha[:8]} (file set)")
+        for name in sorted(here & at_sha):
+            blob = git("show", f"{sha}:{rel}/{name}")
+            if blob.returncode != 0 or blob.stdout != (d / name).read_bytes():
+                errs.append(f"{rel}/{name} differs from {sha[:8]}")
     return errs
 
 
