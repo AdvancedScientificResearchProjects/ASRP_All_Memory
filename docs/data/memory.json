@@ -11061,6 +11061,34 @@
   },
   {
    "amount_public": false,
+   "as_of": "2026-12-22",
+   "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2017-founding.founded-2017-owner-statement",
+   "checked": "2026-12-22",
+   "claim": "ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding document is cited for this year.",
+   "external": "caveat",
+   "id": "era-2017-founding.founded-2017-owner-statement",
+   "last_verified_at": "2026-12-22",
+   "neuron": "era-2017-founding",
+   "next_review_at": null,
+   "provenance": {
+    "archive": "unknown",
+    "author": "ASRP owner",
+    "publisher": "unknown"
+   },
+   "review_status": "current",
+   "say_en": "ASRP has existed since 2017, according to its owner; no registration document is cited.",
+   "say_ru": "ASRP существует с 2017 года — по словам владельца; документ о регистрации не приведён.",
+   "short_id": "asrp:fact/era-2017-founding.founded-2017-owner-statement",
+   "source": "owner:2026-12-22",
+   "source_url": "owner ruling 2026-12-22",
+   "status": "stated",
+   "supersedes": null,
+   "unit": null,
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement",
+   "value": null
+  },
+  {
+   "amount_public": false,
    "as_of": "2020-10-09",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.channels-17-15-daat-artifact",
    "checked": "2026-12-21",
@@ -35220,13 +35248,13 @@
  "meta": {
   "as_of": "2026-12-22",
   "counts": {
-   "facts": 1148,
+   "facts": 1149,
    "neurons": 248,
    "open": 74,
    "pages": 39,
    "proven": 421,
    "refuted": 29,
-   "stated": 624,
+   "stated": 625,
    "strong": 433,
    "weak": 229
   },
@@ -35257,7 +35285,7 @@
    "value": "headline number of the claim, if any (number)"
   },
   "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
-  "fingerprint": "db160d03fb1f",
+  "fingerprint": "c7137b32cd88",
   "generator": "tools/build_public.py",
   "licence": "CC-BY-4.0",
   "name": "ASRP memory map",
@@ -35266,19 +35294,19 @@
    "archive": {
     "missing": 0,
     "reported": 509,
-    "unknown": 115
+    "unknown": 116
    },
    "author": {
     "missing": 0,
-    "reported": 56,
+    "reported": 57,
     "unknown": 568
    },
    "publisher": {
     "missing": 0,
     "reported": 83,
-    "unknown": 541
+    "unknown": 542
    },
-   "stated": 624
+   "stated": 625
   },
   "review_as_of": "2026-12-22",
   "schema_version": "2.1",
@@ -35306,8 +35334,8 @@
    "name_ru": "ИИ-агенты — от теории к живым системам",
    "short_id": "asrp:entity/ai-agents",
    "status": "active",
-   "x": 250.0,
-   "y": 309.7
+   "x": 245.8,
+   "y": 309.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-bot",
@@ -35328,8 +35356,8 @@
    "name_ru": "Arcanum12th_BOT — дневник снов",
    "short_id": "asrp:entity/arcanum12th-bot",
    "status": "unknown",
-   "x": 460.4,
-   "y": 331.1
+   "x": 456.7,
+   "y": 328.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents",
@@ -35350,8 +35378,8 @@
    "name_ru": "Документы школы Arcanum12th (тексты школы; уголок знаний)",
    "short_id": "asrp:entity/arcanum12th-documents",
    "status": "active",
-   "x": 372.8,
-   "y": 405.1
+   "x": 375.4,
+   "y": 406.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education",
@@ -35372,8 +35400,8 @@
    "name_ru": "Arcanum12th.education — образовательная платформа",
    "short_id": "asrp:entity/arcanum12th-education",
    "status": "unknown",
-   "x": 352.6,
-   "y": 288.8
+   "x": 348.6,
+   "y": 289.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arecibo-response-claim",
@@ -35394,8 +35422,8 @@
    "name_ru": "Версия «ответа на Аресибо» (Чилболтон 2001, как в серии)",
    "short_id": "asrp:entity/arecibo-response-claim",
    "status": "unknown",
-   "x": 76.4,
-   "y": 315.8
+   "x": 67.8,
+   "y": 353.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-art-of-dreaming-first-gates-2020",
@@ -35416,8 +35444,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/art-of-dreaming-first-gates-2020",
    "status": "closed",
-   "x": 498.3,
-   "y": 263.8
+   "x": 488.7,
+   "y": 265.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts",
@@ -35438,8 +35466,8 @@
    "name_ru": "Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование",
    "short_id": "asrp:entity/artifacts",
    "status": "active",
-   "x": 322.1,
-   "y": 374.7
+   "x": 322.0,
+   "y": 375.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts-lecture-2020-03-22",
@@ -35482,7 +35510,7 @@
    "name_ru": "ASRP - Advanced Scientific Research Projects (компания целиком)",
    "short_id": "asrp:entity/asrp",
    "status": "active",
-   "x": 378.2,
+   "x": 367.2,
    "y": 276.7
   },
   {
@@ -35504,8 +35532,8 @@
    "name_ru": "ASRP.art — нейрофизиологическая оценка искусства",
    "short_id": "asrp:entity/asrp-art",
    "status": "unknown",
-   "x": 451.6,
-   "y": 391.3
+   "x": 453.0,
+   "y": 388.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-drift",
@@ -35548,8 +35576,8 @@
    "name_ru": "Карта экосистемы ASRP",
    "short_id": "asrp:entity/asrp-ecosystem-map",
    "status": "active",
-   "x": 422.6,
-   "y": 374.4
+   "x": 423.4,
+   "y": 375.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-exchange",
@@ -35636,8 +35664,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/asrp-llc-florida",
    "status": "unknown",
-   "x": 323.5,
-   "y": 157.1
+   "x": 282.5,
+   "y": 176.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media",
@@ -35658,8 +35686,8 @@
    "name_ru": "ASRP.media — официальное СМИ",
    "short_id": "asrp:entity/asrp-media",
    "status": "unknown",
-   "x": 465.3,
-   "y": 231.0
+   "x": 460.2,
+   "y": 230.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-2023-lucid-wave",
@@ -35680,8 +35708,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/asrp-media-2023-lucid-wave",
    "status": "active",
-   "x": 533.3,
-   "y": 199.9
+   "x": 525.9,
+   "y": 199.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-banchenko-uap-interview-2025",
@@ -35702,8 +35730,8 @@
    "name_ru": "Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10)",
    "short_id": "asrp:entity/asrp-media-banchenko-uap-interview-2025",
    "status": "active",
-   "x": 268.1,
-   "y": 448.3
+   "x": 273.1,
+   "y": 454.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-blockjam-interviews-2025",
@@ -35769,7 +35797,7 @@
    "short_id": "asrp:entity/asrp-media-grivtsova-stress-interview-2024",
    "status": "active",
    "x": 912.0,
-   "y": 389.8
+   "y": 366.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-blokhin",
@@ -35790,8 +35818,8 @@
    "name_ru": "Интервью ASRP.media с Ильёй Блохиным «Это дополненная реальность» (2023-04-26)",
    "short_id": "asrp:entity/asrp-media-interview-2023-blokhin",
    "status": "active",
-   "x": 574.2,
-   "y": 186.0
+   "x": 565.3,
+   "y": 183.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-dorokhov",
@@ -35812,8 +35840,8 @@
    "name_ru": "Интервью ASRP.media с проф. В. Б. Дороховым «Случайный совместный сон привёл к уникальному исследованию осознанных сновидений» (2023-04-18)",
    "short_id": "asrp:entity/asrp-media-interview-2023-dorokhov",
    "status": "active",
-   "x": 533.4,
-   "y": 139.3
+   "x": 501.6,
+   "y": 148.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-erlacher",
@@ -35834,8 +35862,8 @@
    "name_ru": "Интервью ASRP.media с проф. Даниэлем Эрлахером «Тренировка спортсменов во сне» (2023-11-06)",
    "short_id": "asrp:entity/asrp-media-interview-2023-erlacher",
    "status": "active",
-   "x": 538.7,
-   "y": 104.9
+   "x": 530.5,
+   "y": 102.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-gorelik",
@@ -35856,8 +35884,8 @@
    "name_ru": "Интервью ASRP.media с проф. Самуилом Гореликом «Кибернетика, космос и микрофлора» (2023-05-25)",
    "short_id": "asrp:entity/asrp-media-interview-2023-gorelik",
    "status": "active",
-   "x": 517.2,
-   "y": 150.4
+   "x": 482.3,
+   "y": 137.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-karkotis",
@@ -35878,8 +35906,8 @@
    "name_ru": "Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27)",
    "short_id": "asrp:entity/asrp-media-interview-2023-karkotis",
    "status": "active",
-   "x": 507.5,
-   "y": 131.2
+   "x": 525.9,
+   "y": 139.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-raduga",
@@ -35900,8 +35928,8 @@
    "name_ru": "Интервью ASRP.media с Михаилом Радугой «Соединить мир снов и реальность» (2023-03-10)",
    "short_id": "asrp:entity/asrp-media-interview-2023-raduga",
    "status": "active",
-   "x": 551.6,
-   "y": 151.5
+   "x": 543.9,
+   "y": 148.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-interview-2023-schredl",
@@ -35922,8 +35950,8 @@
    "name_ru": "Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10)",
    "short_id": "asrp:entity/asrp-media-interview-2023-schredl",
    "status": "active",
-   "x": 488.9,
-   "y": 142.2
+   "x": 504.5,
+   "y": 128.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-you-have-match-interview-2024",
@@ -35944,8 +35972,8 @@
    "name_ru": "Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)",
    "short_id": "asrp:entity/asrp-media-you-have-match-interview-2024",
    "status": "active",
-   "x": 603.3,
-   "y": 401.8
+   "x": 602.4,
+   "y": 395.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press",
@@ -35966,8 +35994,8 @@
    "name_ru": "Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)",
    "short_id": "asrp:entity/asrp-press",
    "status": "active",
-   "x": 399.7,
-   "y": 357.8
+   "x": 402.9,
+   "y": 354.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science",
@@ -35988,8 +36016,8 @@
    "name_ru": "ASRP.science — журнал (self-published; peer review не задокументирован)",
    "short_id": "asrp:entity/asrp-science",
    "status": "unknown",
-   "x": 421.2,
-   "y": 292.9
+   "x": 409.6,
+   "y": 294.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-shop",
@@ -36032,8 +36060,8 @@
    "name_ru": "asrp.tech — портфолио проектов и патентов",
    "short_id": "asrp:entity/asrp-tech",
    "status": "unknown",
-   "x": 390.2,
-   "y": 188.5
+   "x": 386.3,
+   "y": 188.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-too-pnir-kazakhstan",
@@ -36098,8 +36126,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/asrp-uk-entity",
    "status": "unknown",
-   "x": 269.6,
-   "y": 50.8
+   "x": 175.6,
+   "y": 105.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrpart-interview-2024-12",
@@ -36164,8 +36192,8 @@
    "name_ru": "Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)",
    "short_id": "asrp:entity/astanahub-asrp-blog-posts",
    "status": "unknown",
-   "x": 661.6,
-   "y": 303.3
+   "x": 657.2,
+   "y": 276.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-algorithm",
@@ -36179,15 +36207,15 @@
     "refuted": 0,
     "stated": 0
    },
-   "home": null,
+   "home": "pages/projects/banchenko-dream-research.md",
    "id": "banchenko-algorithm",
    "kind": "idea",
    "name": "Banchenko Algorithm",
    "name_ru": "Алгоритм Банченко",
    "short_id": "asrp:entity/banchenko-algorithm",
    "status": "unknown",
-   "x": 608.0,
-   "y": 238.3
+   "x": 601.3,
+   "y": 234.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-dream-research",
@@ -36208,8 +36236,8 @@
    "name_ru": "Banchenko Dream Research Study — исследование сновидений",
    "short_id": "asrp:entity/banchenko-dream-research",
    "status": "unknown",
-   "x": 475.5,
-   "y": 370.1
+   "x": 474.4,
+   "y": 367.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-market",
@@ -36230,8 +36258,8 @@
    "name_ru": "Banchenko-Market (концепция)",
    "short_id": "asrp:entity/banchenko-market",
    "status": "unknown",
-   "x": 612.1,
-   "y": 262.7
+   "x": 605.4,
+   "y": 259.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-tarot-book-2018",
@@ -36296,8 +36324,8 @@
    "name_ru": "Концепция «ячейки сновидений» Блохина",
    "short_id": "asrp:entity/blokhin-dreaming-cell",
    "status": "unknown",
-   "x": 654.8,
-   "y": 201.6
+   "x": 647.4,
+   "y": 197.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-bob-lazar",
@@ -36318,8 +36346,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/bob-lazar",
    "status": "unknown",
-   "x": 132.9,
-   "y": 408.9
+   "x": 130.3,
+   "y": 417.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-building",
@@ -36340,8 +36368,8 @@
    "name_ru": "Бодибилдинг: биомеханика, техника и тренировочный процесс",
    "short_id": "asrp:entity/body-building",
    "status": "active",
-   "x": 266.0,
-   "y": 253.1
+   "x": 262.9,
+   "y": 250.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-body-food-system",
@@ -36362,8 +36390,8 @@
    "name_ru": "Body Food System — персональное питание по генетике",
    "short_id": "asrp:entity/body-food-system",
    "status": "unknown",
-   "x": 392.0,
-   "y": 277.9
+   "x": 386.9,
+   "y": 278.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-brain-h-field-antenna",
@@ -36406,8 +36434,8 @@
    "name_ru": "Дыхательные практики",
    "short_id": "asrp:entity/breathing-practices",
    "status": "active",
-   "x": 373.6,
-   "y": 312.7
+   "x": 372.2,
+   "y": 311.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-channel-19-21-taxonomy",
@@ -36450,8 +36478,8 @@
    "name_ru": "Протоколы связи и телеметрия",
    "short_id": "asrp:entity/communication-protocols",
    "status": "active",
-   "x": 282.0,
-   "y": 313.6
+   "x": 277.1,
+   "y": 313.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-consciousness-dreams",
@@ -36582,8 +36610,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/crystals-chakras-article-2025",
    "status": "active",
-   "x": 343.8,
-   "y": 460.8
+   "x": 350.8,
+   "y": 461.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-daat-crystal",
@@ -36604,8 +36632,8 @@
    "name_ru": "DAAT Crystal — кристалл (название продукта)",
    "short_id": "asrp:entity/daat-crystal",
    "status": "unknown",
-   "x": 318.9,
-   "y": 441.5
+   "x": 320.7,
+   "y": 450.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-denis-banchenko",
@@ -36626,8 +36654,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/denis-banchenko",
    "status": "unknown",
-   "x": 323.5,
-   "y": 313.2
+   "x": 317.1,
+   "y": 311.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-direct-sales-daat",
@@ -36648,8 +36676,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/direct-sales-daat",
    "status": "unknown",
-   "x": 338.2,
-   "y": 389.9
+   "x": 337.4,
+   "y": 394.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-doe-los-alamos",
@@ -36714,8 +36742,8 @@
    "name_ru": "Патентная заявка ASRP.drift (Казахстан)",
    "short_id": "asrp:entity/drift-patent",
    "status": "unknown",
-   "x": 437.5,
-   "y": 309.9
+   "x": 433.7,
+   "y": 302.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ecp-2026-04-04-session",
@@ -36736,8 +36764,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ecp-2026-04-04-session",
    "status": "unknown",
-   "x": 367.8,
-   "y": 465.1
+   "x": 375.3,
+   "y": 466.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ecp-protocol",
@@ -36758,8 +36786,8 @@
    "name_ru": "Протокол сессий восприятия ECP",
    "short_id": "asrp:entity/ecp-protocol",
    "status": "unknown",
-   "x": 247.5,
-   "y": 472.2
+   "x": 251.8,
+   "y": 477.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-embedded-systems",
@@ -36780,8 +36808,8 @@
    "name_ru": "Программирование встроенных систем",
    "short_id": "asrp:entity/embedded-systems",
    "status": "active",
-   "x": 275.4,
-   "y": 301.5
+   "x": 271.0,
+   "y": 301.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2017-founding",
@@ -36793,7 +36821,7 @@
     "open": 0,
     "proven": 0,
     "refuted": 0,
-    "stated": 0
+    "stated": 1
    },
    "home": null,
    "id": "era-2017-founding",
@@ -36802,8 +36830,8 @@
    "name_ru": "Эра 2017-2019: основание и первые копирайты",
    "short_id": "asrp:entity/era-2017-founding",
    "status": "unknown",
-   "x": null,
-   "y": null
+   "x": 299.9,
+   "y": 274.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school",
@@ -36824,8 +36852,8 @@
    "name_ru": "Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе",
    "short_id": "asrp:entity/era-2020-school",
    "status": "closed",
-   "x": 377.9,
-   "y": 341.0
+   "x": 368.1,
+   "y": 348.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2023-dream-publications",
@@ -36846,8 +36874,8 @@
    "name_ru": "Эра 2023: исследования снов и первые публикации",
    "short_id": "asrp:entity/era-2023-dream-publications",
    "status": "unknown",
-   "x": 446.9,
-   "y": 261.5
+   "x": 436.0,
+   "y": 261.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2024-kz",
@@ -36934,8 +36962,8 @@
    "name_ru": "Нейроинженерия: метафизическая активация экстрасенсорного восприятия путём разблокировки малоактивных областей головного мозга",
    "short_id": "asrp:entity/extrasensory",
    "status": "active",
-   "x": 281.9,
-   "y": 330.0
+   "x": 278.1,
+   "y": 331.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-facebook-asrp-tech",
@@ -36956,8 +36984,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/facebook-asrp-tech",
    "status": "unknown",
-   "x": 394.8,
-   "y": 69.6
+   "x": 366.0,
+   "y": 79.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-finsler-geometry",
@@ -36978,8 +37006,8 @@
    "name_ru": "Финслерова геометрия",
    "short_id": "asrp:entity/finsler-geometry",
    "status": "active",
-   "x": 275.9,
-   "y": 235.7
+   "x": 296.9,
+   "y": 224.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-garry-nolan",
@@ -37022,8 +37050,8 @@
    "name_ru": "Эпизод с «генетическим браслетом» (рассказ автора)",
    "short_id": "asrp:entity/genetic-bracelet-episode",
    "status": "closed",
-   "x": 158.2,
-   "y": 333.4
+   "x": 151.7,
+   "y": 338.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs",
@@ -37044,8 +37072,8 @@
    "name_ru": "GFS — Глобальная система прогнозирования",
    "short_id": "asrp:entity/gfs",
    "status": "unknown",
-   "x": 480.0,
-   "y": 341.5
+   "x": 476.0,
+   "y": 338.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gfs-patent",
@@ -37066,8 +37094,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/gfs-patent",
    "status": "unknown",
-   "x": 451.0,
-   "y": 297.7
+   "x": 446.6,
+   "y": 292.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gitex-ai-central-asia-2026",
@@ -37110,8 +37138,8 @@
    "name_ru": "GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ",
    "short_id": "asrp:entity/global-forecasting-system",
    "status": "unknown",
-   "x": 470.4,
-   "y": 409.3
+   "x": 471.3,
+   "y": 405.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms",
@@ -37132,8 +37160,8 @@
    "name_ru": "Global Mental System (GMS) — мета-кластер",
    "short_id": "asrp:entity/gms",
    "status": "unknown",
-   "x": 481.1,
-   "y": 404.8
+   "x": 481.5,
+   "y": 401.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-grivtsova-method",
@@ -37154,8 +37182,8 @@
    "name_ru": "Метод диагностики и коррекции стресса Гривцовой",
    "short_id": "asrp:entity/grivtsova-method",
    "status": "unknown",
-   "x": 797.2,
-   "y": 378.3
+   "x": 794.7,
+   "y": 359.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural",
@@ -37176,8 +37204,8 @@
    "name_ru": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
    "short_id": "asrp:entity/hyperbolic-agricultural",
    "status": "unknown",
-   "x": 406.8,
-   "y": 430.0
+   "x": 410.8,
+   "y": 429.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma",
@@ -37198,8 +37226,8 @@
    "name_ru": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
    "short_id": "asrp:entity/hyperbolic-blood-plasma",
    "status": "unknown",
-   "x": 434.9,
-   "y": 427.5
+   "x": 442.6,
+   "y": 424.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-daat-crystal",
@@ -37220,8 +37248,8 @@
    "name_ru": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
    "short_id": "asrp:entity/hyperbolic-daat-crystal",
    "status": "planned",
-   "x": 389.8,
-   "y": 482.5
+   "x": 397.1,
+   "y": 482.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field",
@@ -37242,8 +37270,8 @@
    "name_ru": "Гиперболическое поле (направление исследований)",
    "short_id": "asrp:entity/hyperbolic-field",
    "status": "active",
-   "x": 366.1,
-   "y": 369.4
+   "x": 381.1,
+   "y": 365.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field-theory",
@@ -37264,8 +37292,8 @@
    "name_ru": "Теория гиперболического поля (H-поле)",
    "short_id": "asrp:entity/hyperbolic-field-theory",
    "status": "unknown",
-   "x": 442.1,
-   "y": 384.8
+   "x": 443.4,
+   "y": 383.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-fish-caviar",
@@ -37308,8 +37336,8 @@
    "name_ru": "Hyperbolic Field Plants Study — растения (OSF)",
    "short_id": "asrp:entity/hyperbolic-plants",
    "status": "unknown",
-   "x": 459.9,
-   "y": 492.0
+   "x": 449.5,
+   "y": 495.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-platform",
@@ -37352,8 +37380,8 @@
    "name_ru": "Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
    "short_id": "asrp:entity/hyperbolic-saccharomyces",
    "status": "unknown",
-   "x": 433.2,
-   "y": 410.3
+   "x": 435.0,
+   "y": 409.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hypercomplex-hyperbolic-math",
@@ -37440,8 +37468,8 @@
    "name_ru": "Inspira-X — двухканальный пневмограф + ЭКГ",
    "short_id": "asrp:entity/inspira-x",
    "status": "unknown",
-   "x": 460.3,
-   "y": 385.6
+   "x": 461.6,
+   "y": 383.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-instagram-asrp-media",
@@ -37462,8 +37490,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/instagram-asrp-media",
    "status": "unknown",
-   "x": 462.4,
-   "y": 109.5
+   "x": 453.7,
+   "y": 108.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-irina-grivtsova",
@@ -37506,8 +37534,8 @@
    "name_ru": "Детская встреча автора с НЛО в Джамбуле",
    "short_id": "asrp:entity/jambyl-childhood-encounter",
    "status": "closed",
-   "x": 75.0,
-   "y": 365.6
+   "x": 70.4,
+   "y": 328.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-jinr-dubna",
@@ -37550,8 +37578,8 @@
    "name_ru": "Kapusta.money — субстрат рейтинговой системы",
    "short_id": "asrp:entity/kapusta-money",
    "status": "unknown",
-   "x": 511.5,
-   "y": 356.7
+   "x": 507.9,
+   "y": 348.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kapustin-dream-match-search",
@@ -37572,8 +37600,8 @@
    "name_ru": "Kapustin Dream Match Search AI Model",
    "short_id": "asrp:entity/kapustin-dream-match-search",
    "status": "unknown",
-   "x": 208.3,
-   "y": 372.8
+   "x": 212.2,
+   "y": 383.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-kazpatent",
@@ -37660,8 +37688,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/linkedin-asrp-llc",
    "status": "unknown",
-   "x": 243.1,
-   "y": 65.2
+   "x": 197.2,
+   "y": 83.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-lucid-dreams",
@@ -37682,8 +37710,8 @@
    "name_ru": "Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…",
    "short_id": "asrp:entity/lucid-dreams",
    "status": "unknown",
-   "x": 577.1,
-   "y": 195.7
+   "x": 571.2,
+   "y": 194.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-market-of-magic-lecture-2020",
@@ -37726,8 +37754,8 @@
    "name_ru": "Документы ASRP.media (статьи и интервью; уголок знаний)",
    "short_id": "asrp:entity/media-documents",
    "status": "active",
-   "x": 418.9,
-   "y": 354.5
+   "x": 420.8,
+   "y": 353.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-media-to-journal",
@@ -37770,8 +37798,8 @@
    "name_ru": "Поток: один аккаунт для медиа, школы и журнала (заявление)",
    "short_id": "asrp:entity/media-to-school-to-journal",
    "status": "unknown",
-   "x": 211.7,
-   "y": 117.6
+   "x": 266.8,
+   "y": 90.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-medium-cto-blog",
@@ -37814,8 +37842,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/medium-lorddenisbanchenko",
    "status": "dormant",
-   "x": 187.5,
-   "y": 277.2
+   "x": 180.9,
+   "y": 277.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-medium-planned",
@@ -37858,8 +37886,8 @@
    "name_ru": "Ментальный объект (Mental Object)",
    "short_id": "asrp:entity/mental-object",
    "status": "unknown",
-   "x": 529.8,
-   "y": 382.0
+   "x": 528.3,
+   "y": 375.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-microelectronics",
@@ -37880,8 +37908,8 @@
    "name_ru": "Основы микроэлектроники и цифровой логики",
    "short_id": "asrp:entity/microelectronics",
    "status": "active",
-   "x": 253.1,
-   "y": 324.5
+   "x": 247.7,
+   "y": 323.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mnemonic-dream-synchronization",
@@ -37902,8 +37930,8 @@
    "name_ru": "Метод мнемонической синхронизации сновидений (Банченко)",
    "short_id": "asrp:entity/mnemonic-dream-synchronization",
    "status": "unknown",
-   "x": 612.8,
-   "y": 286.3
+   "x": 609.9,
+   "y": 283.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-mykhailo-kapustin",
@@ -37924,8 +37952,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/mykhailo-kapustin",
    "status": "unknown",
-   "x": 417.9,
-   "y": 232.4
+   "x": 405.2,
+   "y": 230.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-neurointerface",
@@ -37946,8 +37974,8 @@
    "name_ru": "Нейроинтерфейс (в терминологии ASRP)",
    "short_id": "asrp:entity/neurointerface",
    "status": "unknown",
-   "x": 473.5,
-   "y": 266.2
+   "x": 466.3,
+   "y": 257.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-neurosputnik",
@@ -37968,8 +37996,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/neurosputnik",
    "status": "unknown",
-   "x": 720.4,
-   "y": 538.4
+   "x": 730.0,
+   "y": 522.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-nswc-ihd-outreach",
@@ -38012,8 +38040,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/osf",
    "status": "unknown",
-   "x": 731.4,
-   "y": 411.8
+   "x": 731.7,
+   "y": 402.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-patrons",
@@ -38144,8 +38172,8 @@
    "name_ru": "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)",
    "short_id": "asrp:entity/portfolio",
    "status": "active",
-   "x": 294.9,
-   "y": 175.3
+   "x": 264.8,
+   "y": 191.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2021-08-10-aif-neurorevolution",
@@ -38167,7 +38195,7 @@
    "short_id": "asrp:entity/press-2021-08-10-aif-neurorevolution",
    "status": "active",
    "x": 0.0,
-   "y": 397.4
+   "y": 408.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2021-10-07-genetic-nutrition",
@@ -38232,8 +38260,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/press-2022-01-25-fund-lucid-dream-research",
    "status": "active",
-   "x": 696.1,
-   "y": 307.6
+   "x": 689.7,
+   "y": 279.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-02-22-future-belongs-to-dreams",
@@ -38254,8 +38282,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/press-2022-02-22-future-belongs-to-dreams",
    "status": "active",
-   "x": 692.1,
-   "y": 275.8
+   "x": 686.4,
+   "y": 307.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-12-21-mospravda-insomnia",
@@ -38298,8 +38326,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/press-2023-06-16-tproger-ai-lucid-dreams",
    "status": "active",
-   "x": 89.7,
-   "y": 432.5
+   "x": 106.7,
+   "y": 459.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-06-10-economy-of-dreams",
@@ -38320,8 +38348,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/press-2024-06-10-economy-of-dreams",
    "status": "active",
-   "x": 524.4,
-   "y": 256.5
+   "x": 516.7,
+   "y": 252.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-12-05-tproger-hr-neurointerfaces",
@@ -38342,8 +38370,8 @@
    "name_ru": "«Нейроинтерфейсы в HR: как технологии меняют подбор персонала», tproger.ru, 2024-12-05",
    "short_id": "asrp:entity/press-2024-12-05-tproger-hr-neurointerfaces",
    "status": "active",
-   "x": 735.9,
-   "y": 391.8
+   "x": 734.1,
+   "y": 387.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2024-12-09-tproger-vr-lucid-athletes",
@@ -38364,7 +38392,7 @@
    "name_ru": "«Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне», tproger.ru, 2024-12-09",
    "short_id": "asrp:entity/press-2024-12-09-tproger-vr-lucid-athletes",
    "status": "active",
-   "x": 579.8,
+   "x": 569.3,
    "y": 0.0
   },
   {
@@ -38386,8 +38414,8 @@
    "name_ru": "«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17",
    "short_id": "asrp:entity/press-2025-09-17-habr-gfs-hackathon",
    "status": "active",
-   "x": 630.3,
-   "y": 389.8
+   "x": 629.3,
+   "y": 380.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024",
@@ -38408,8 +38436,8 @@
    "name_ru": "Архив упоминаний в прессе, малые материалы 2021–2024 (комментарии эксперта, гостевые статьи, тексты без внешнего оригинала)",
    "short_id": "asrp:entity/press-mentions-archive-2021-2024",
    "status": "active",
-   "x": 544.0,
-   "y": 215.5
+   "x": 549.5,
+   "y": 208.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-progressive-aerospace-transport",
@@ -38430,8 +38458,8 @@
    "name_ru": "Прогрессивный аэрокосмический транспорт (ПАТ)",
    "short_id": "asrp:entity/progressive-aerospace-transport",
    "status": "unknown",
-   "x": 128.9,
-   "y": 377.6
+   "x": 125.9,
+   "y": 385.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-banchenko-business-model",
@@ -38452,8 +38480,8 @@
    "name_ru": "Бизнес-модель Банченко (NFT-финансирование)",
    "short_id": "asrp:entity/pub-banchenko-business-model",
    "status": "unknown",
-   "x": 847.9,
-   "y": 447.9
+   "x": 848.8,
+   "y": 433.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-banchenko-market",
@@ -38474,8 +38502,8 @@
    "name_ru": "Banchenko-Market — финансирование фундаментальной науки на блокчейне",
    "short_id": "asrp:entity/pub-banchenko-market",
    "status": "unknown",
-   "x": 552.7,
-   "y": 305.2
+   "x": 547.6,
+   "y": 301.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-bci-neural-review",
@@ -38496,8 +38524,8 @@
    "name_ru": "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)",
    "short_id": "asrp:entity/pub-bci-neural-review",
    "status": "unknown",
-   "x": 563.8,
-   "y": 321.3
+   "x": 559.3,
+   "y": 304.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-chrono-regulatory",
@@ -38518,8 +38546,8 @@
    "name_ru": "Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
    "short_id": "asrp:entity/pub-chrono-regulatory",
    "status": "unknown",
-   "x": 483.0,
-   "y": 313.7
+   "x": 476.6,
+   "y": 316.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-dream-synchronisation",
@@ -38540,8 +38568,8 @@
    "name_ru": "Метод мнемонической синхронизации сновидений Банченко",
    "short_id": "asrp:entity/pub-dream-synchronisation",
    "status": "unknown",
-   "x": 569.8,
-   "y": 292.8
+   "x": 563.6,
+   "y": 285.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-forecasting-banchenko-technology",
@@ -38562,8 +38590,8 @@
    "name_ru": "Прогнозирование социально-геополитических событий — Banchenko-Technology",
    "short_id": "asrp:entity/pub-forecasting-banchenko-technology",
    "status": "unknown",
-   "x": 538.9,
-   "y": 333.5
+   "x": 536.8,
+   "y": 329.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper",
@@ -38584,8 +38612,8 @@
    "name_ru": "Архитектурная статья GMS / GFS",
    "short_id": "asrp:entity/pub-gms-gfs-whitepaper",
    "status": "unknown",
-   "x": 567.1,
-   "y": 357.0
+   "x": 563.5,
+   "y": 349.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress",
@@ -38606,8 +38634,8 @@
    "name_ru": "Гривцова — диагностика и управление стрессом",
    "short_id": "asrp:entity/pub-grivtsova-stress",
    "status": "unknown",
-   "x": 621.2,
-   "y": 362.9
+   "x": 620.3,
+   "y": 353.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-inspira-x-validation",
@@ -38628,8 +38656,8 @@
    "name_ru": "Inspira-X — клиническая валидация (статья)",
    "short_id": "asrp:entity/pub-inspira-x-validation",
    "status": "unknown",
-   "x": 504.2,
-   "y": 322.4
+   "x": 500.4,
+   "y": 318.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-lucid-dreaming-induction",
@@ -38650,8 +38678,8 @@
    "name_ru": "Методы инициации осознанных сновидений (алгоритм Банченко)",
    "short_id": "asrp:entity/pub-lucid-dreaming-induction",
    "status": "unknown",
-   "x": 533.7,
-   "y": 322.4
+   "x": 530.2,
+   "y": 319.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-reincarnation",
@@ -38672,8 +38700,8 @@
    "name_ru": "Реинкарнация как объект междисциплинарного исследования",
    "short_id": "asrp:entity/pub-reincarnation",
    "status": "unknown",
-   "x": 492.4,
-   "y": 283.3
+   "x": 478.7,
+   "y": 296.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims",
@@ -38694,8 +38722,8 @@
    "name_ru": "Поток: публичные заявления ASRP (реестр)",
    "short_id": "asrp:entity/public-claims",
    "status": "active",
-   "x": 427.1,
-   "y": 169.6
+   "x": 440.5,
+   "y": 163.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa",
@@ -38716,8 +38744,8 @@
    "name_ru": "QTDSA — массив датчиков отклонения времени",
    "short_id": "asrp:entity/qtdsa",
    "status": "unknown",
-   "x": 458.6,
-   "y": 439.1
+   "x": 464.0,
+   "y": 436.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-quantum-resistant-ledger",
@@ -38782,8 +38810,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-aspy-2020-ildis",
    "status": "active",
-   "x": 654.7,
-   "y": 103.8
+   "x": 700.8,
+   "y": 154.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-babcock-2024-superradiance",
@@ -38804,8 +38832,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-babcock-2024-superradiance",
    "status": "active",
-   "x": 473.1,
-   "y": 578.7
+   "x": 317.8,
+   "y": 592.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-beevers-lipson-1934-cuso4",
@@ -38826,8 +38854,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-beevers-lipson-1934-cuso4",
    "status": "active",
-   "x": 453.2,
-   "y": 598.8
+   "x": 468.9,
+   "y": 591.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-button-2013-power-failure",
@@ -38848,8 +38876,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-button-2013-power-failure",
    "status": "active",
-   "x": 373.0,
-   "y": 601.2
+   "x": 481.6,
+   "y": 572.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-derakhshani-2022-orch-or-bounds",
@@ -38870,8 +38898,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-derakhshani-2022-orch-or-bounds",
    "status": "active",
-   "x": 363.3,
-   "y": 633.4
+   "x": 381.4,
+   "y": 634.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-erlacher-stumbrys-2020-wbtb-mild",
@@ -38892,8 +38920,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-erlacher-stumbrys-2020-wbtb-mild",
    "status": "active",
-   "x": 635.3,
-   "y": 89.8
+   "x": 633.6,
+   "y": 91.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-escola-gascon-2025-crystal-placebo",
@@ -38914,8 +38942,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-escola-gascon-2025-crystal-placebo",
    "status": "active",
-   "x": 288.5,
-   "y": 578.6
+   "x": 355.3,
+   "y": 573.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-french-2001-crystal-power",
@@ -38936,8 +38964,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-french-2001-crystal-power",
    "status": "active",
-   "x": 341.5,
-   "y": 595.9
+   "x": 324.8,
+   "y": 567.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-garfinkel-2015-interoception",
@@ -38958,8 +38986,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-garfinkel-2015-interoception",
    "status": "active",
-   "x": 330.6,
-   "y": 571.1
+   "x": 421.1,
+   "y": 608.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-hameroff-penrose-2014-orch-or",
@@ -38980,7 +39008,7 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-hameroff-penrose-2014-orch-or",
    "status": "active",
-   "x": 331.3,
+   "x": 355.6,
    "y": 710.0
   },
   {
@@ -39002,8 +39030,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-jain-mills-2010-biofield",
    "status": "active",
-   "x": 399.7,
-   "y": 609.3
+   "x": 445.4,
+   "y": 601.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-jorgensen-tyers-2004-growth-division",
@@ -39024,8 +39052,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-jorgensen-tyers-2004-growth-division",
    "status": "active",
-   "x": 517.6,
-   "y": 505.5
+   "x": 527.9,
+   "y": 497.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-kaptchuk-2010-open-label-placebo",
@@ -39046,8 +39074,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-kaptchuk-2010-open-label-placebo",
    "status": "active",
-   "x": 426.8,
-   "y": 608.3
+   "x": 342.5,
+   "y": 597.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-kekecs-2023-transparent-psi",
@@ -39112,8 +39140,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-konkoly-2021-dream-dialogue",
    "status": "active",
-   "x": 699.7,
-   "y": 134.6
+   "x": 680.4,
+   "y": 139.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-laberge-1981-volitional-communication",
@@ -39134,8 +39162,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-laberge-1981-volitional-communication",
    "status": "active",
-   "x": 680.2,
-   "y": 108.4
+   "x": 663.8,
+   "y": 99.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-laberge-2000-lucid-dreaming",
@@ -39178,8 +39206,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-lai-2012-crystal-eeg",
    "status": "active",
-   "x": 311.2,
-   "y": 526.0
+   "x": 322.8,
+   "y": 528.8
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-lakens-2017-equivalence-tests",
@@ -39200,8 +39228,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-lakens-2017-equivalence-tests",
    "status": "active",
-   "x": 417.5,
-   "y": 585.2
+   "x": 297.6,
+   "y": 576.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-montagnier-2009-dna-em",
@@ -39222,8 +39250,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-montagnier-2009-dna-em",
    "status": "active",
-   "x": 390.9,
-   "y": 580.3
+   "x": 421.0,
+   "y": 581.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-pavlov-2020-vacuum-diode",
@@ -39244,8 +39272,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-pavlov-2020-vacuum-diode",
    "status": "active",
-   "x": 444.2,
-   "y": 577.0
+   "x": 390.6,
+   "y": 576.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-radin-2006-water-crystals",
@@ -39266,8 +39294,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-radin-2006-water-crystals",
    "status": "active",
-   "x": 313.0,
-   "y": 592.0
+   "x": 449.2,
+   "y": 574.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-ritchie-2012-failing-the-future",
@@ -39310,8 +39338,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-rosa-1998-therapeutic-touch",
    "status": "active",
-   "x": 360.8,
-   "y": 575.6
+   "x": 370.0,
+   "y": 597.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-saunders-2016-incidence",
@@ -39332,8 +39360,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-saunders-2016-incidence",
    "status": "active",
-   "x": 704.5,
-   "y": 157.9
+   "x": 651.2,
+   "y": 116.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-storm-2017-dream-esp-meta",
@@ -39376,8 +39404,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-stumbrys-2012-induction-review",
    "status": "active",
-   "x": 674.0,
-   "y": 130.3
+   "x": 686.0,
+   "y": 120.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-task-force-1996-hrv",
@@ -39398,8 +39426,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-task-force-1996-hrv",
    "status": "active",
-   "x": 303.6,
-   "y": 561.4
+   "x": 396.9,
+   "y": 602.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-tegmark-2000-decoherence",
@@ -39420,8 +39448,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-tegmark-2000-decoherence",
    "status": "active",
-   "x": 339.5,
-   "y": 628.7
+   "x": 357.7,
+   "y": 630.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-tononi-2008-iit",
@@ -39486,8 +39514,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/ref-wager-atlas-2015-placebo",
    "status": "active",
-   "x": 275.5,
-   "y": 553.3
+   "x": 288.9,
+   "y": 556.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub",
@@ -39508,8 +39536,8 @@
    "name_ru": "Хаб исследований ASRP (исследования + отчёты)",
    "short_id": "asrp:entity/research-hub",
    "status": "active",
-   "x": 423.7,
-   "y": 399.8
+   "x": 426.2,
+   "y": 398.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-to-journal",
@@ -39574,8 +39602,8 @@
    "name_ru": "Робототехника",
    "short_id": "asrp:entity/robotics",
    "status": "active",
-   "x": 259.8,
-   "y": 337.5
+   "x": 254.1,
+   "y": 335.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-rtos-embedded-os",
@@ -39596,8 +39624,8 @@
    "name_ru": "RTOS и встраиваемые операционные системы",
    "short_id": "asrp:entity/rtos-embedded-os",
    "status": "active",
-   "x": 296.3,
-   "y": 227.9
+   "x": 277.2,
+   "y": 235.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-essays-magic-worldview-2020-2023",
@@ -39618,8 +39646,8 @@
    "name_ru": "Банченко Д., эссе о магии, кастах и личной истории в хабе школы (2020-2023; собрание из 21 статьи)",
    "short_id": "asrp:entity/school-essays-magic-worldview-2020-2023",
    "status": "closed",
-   "x": 403.9,
-   "y": 254.5
+   "x": 388.2,
+   "y": 256.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-hub-tech-and-research-articles-2025-2026",
@@ -39640,8 +39668,8 @@
    "name_ru": "Технические и исследовательские статьи в хабе школы (электроника, ИИ-агенты, телефония, нейроинтерфейсы; 2025-2026; собрание из 21 статьи)",
    "short_id": "asrp:entity/school-hub-tech-and-research-articles-2025-2026",
    "status": "active",
-   "x": 392.9,
-   "y": 211.0
+   "x": 380.9,
+   "y": 209.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-media-journal",
@@ -39662,8 +39690,8 @@
    "name_ru": "Направление: школа, медиа, журнал",
    "short_id": "asrp:entity/school-media-journal",
    "status": "active",
-   "x": 301.5,
-   "y": 206.3
+   "x": 329.5,
+   "y": 194.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-to-research-participants",
@@ -39684,8 +39712,8 @@
    "name_ru": "Поток: школа — участники исследований и данные",
    "short_id": "asrp:entity/school-to-research-participants",
    "status": "unknown",
-   "x": 189.6,
-   "y": 136.3
+   "x": 243.0,
+   "y": 107.4
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents",
@@ -39750,8 +39778,8 @@
    "name_ru": "Безопасность, SSH и отладка",
    "short_id": "asrp:entity/security-ssh-debugging",
    "status": "active",
-   "x": 237.0,
-   "y": 211.6
+   "x": 228.2,
+   "y": 219.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-sixth-channel-tarot-spread-article-2020",
@@ -39772,8 +39800,8 @@
    "name_ru": "Банченко Д., «Сила притяжения или 6-й системный канал \"Гения планеты Земля\" и расклад в \"Системе Таро\", отражающий его работу» (урок школы, 2020-09-23)",
    "short_id": "asrp:entity/sixth-channel-tarot-spread-article-2020",
    "status": "active",
-   "x": 311.1,
-   "y": 263.4
+   "x": 277.8,
+   "y": 369.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-spr-sensing-platform",
@@ -39794,8 +39822,8 @@
    "name_ru": "SPR — платформа считывания реакций",
    "short_id": "asrp:entity/spr-sensing-platform",
    "status": "unknown",
-   "x": 145.6,
-   "y": 299.7
+   "x": 137.8,
+   "y": 304.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-stanford-nolan",
@@ -39838,8 +39866,8 @@
    "name_ru": "Медицинский центр «Стратегия» (центр снятия стресса)",
    "short_id": "asrp:entity/strategy-medical-center",
    "status": "unknown",
-   "x": 695.1,
-   "y": 472.0
+   "x": 699.1,
+   "y": 456.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-study-hub",
@@ -39904,8 +39932,8 @@
    "name_ru": "Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…",
    "short_id": "asrp:entity/study-toolchain",
    "status": "active",
-   "x": 422.3,
-   "y": 384.9
+   "x": 420.2,
+   "y": 386.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-taraz-sighting-1998",
@@ -39926,8 +39954,8 @@
    "name_ru": "Наблюдение над Таразом, апрель 1998 (рассказ автора)",
    "short_id": "asrp:entity/taraz-sighting-1998",
    "status": "closed",
-   "x": 72.6,
-   "y": 340.5
+   "x": 71.3,
+   "y": 378.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-taro-app",
@@ -39970,8 +39998,8 @@
    "name_ru": "Курс по технологии взаимодействия и синергии в системе Таро как области исследования",
    "short_id": "asrp:entity/tarot",
    "status": "active",
-   "x": 375.4,
-   "y": 257.6
+   "x": 348.5,
+   "y": 321.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-telegram-asrpmedia",
@@ -40058,8 +40086,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/temporal-desynchronization",
    "status": "unknown",
-   "x": 455.9,
-   "y": 519.9
+   "x": 494.0,
+   "y": 511.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program",
@@ -40102,8 +40130,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/theta-hackathon-berlin",
    "status": "unknown",
-   "x": 749.4,
-   "y": 442.4
+   "x": 752.6,
+   "y": 428.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-three-dimensional-time",
@@ -40124,8 +40152,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/three-dimensional-time",
    "status": "unknown",
-   "x": 416.7,
-   "y": 464.4
+   "x": 446.4,
+   "y": 461.9
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tiktok-arcanum12th",
@@ -40234,8 +40262,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/tiktok-asrp-tech",
    "status": "unknown",
-   "x": 347.8,
-   "y": 75.0
+   "x": 388.3,
+   "y": 69.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-time-as-medicine-article-2026",
@@ -40322,8 +40350,8 @@
    "name_ru": "Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)",
    "short_id": "asrp:entity/uap-literature-base",
    "status": "active",
-   "x": 222.5,
-   "y": 421.3
+   "x": 224.0,
+   "y": 428.2
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-media-to-study",
@@ -40388,8 +40416,8 @@
    "name_ru": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
    "short_id": "asrp:entity/uap-reverse-engineering",
    "status": "unknown",
-   "x": 376.1,
-   "y": 382.6
+   "x": 374.8,
+   "y": 383.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-udemy-denis-banchenko",
@@ -40410,8 +40438,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/udemy-denis-banchenko",
    "status": "active",
-   "x": 195.0,
-   "y": 252.5
+   "x": 188.4,
+   "y": 253.6
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-us-copyrights",
@@ -40476,8 +40504,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/vadim-chernobrov",
    "status": "unknown",
-   "x": 145.8,
-   "y": 439.0
+   "x": 149.0,
+   "y": 447.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-valeria-ovseannicova",
@@ -40498,8 +40526,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/valeria-ovseannicova",
    "status": "unknown",
-   "x": 507.3,
-   "y": 293.3
+   "x": 497.7,
+   "y": 286.5
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-vidrush",
@@ -40564,8 +40592,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/waverox",
    "status": "unknown",
-   "x": 627.8,
-   "y": 497.3
+   "x": 633.3,
+   "y": 484.7
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-way-home-series",
@@ -40586,8 +40614,8 @@
    "name_ru": "Как я нашёл дорогу домой",
    "short_id": "asrp:entity/way-home-series",
    "status": "dormant",
-   "x": 209.6,
-   "y": 346.0
+   "x": 206.7,
+   "y": 353.1
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-woolf-university",
@@ -40608,8 +40636,8 @@
    "name_ru": "Woolf University",
    "short_id": "asrp:entity/woolf-university",
    "status": "unknown",
-   "x": 714.9,
-   "y": 572.3
+   "x": 726.1,
+   "y": 556.0
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-x-asrptech",
@@ -40630,8 +40658,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/x-asrptech",
    "status": "unknown",
-   "x": 326.4,
-   "y": 86.9
+   "x": 327.0,
+   "y": 88.3
   },
   {
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-youtube-arcanum12th",
@@ -40740,8 +40768,8 @@
    "name_ru": null,
    "short_id": "asrp:entity/youtube-asrptech",
    "status": "unknown",
-   "x": 370.3,
-   "y": 69.9
+   "x": 344.4,
+   "y": 71.0
   }
  ]
 }

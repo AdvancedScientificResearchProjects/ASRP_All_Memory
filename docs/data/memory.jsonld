@@ -3407,6 +3407,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2017-founding.founded-2017-owner-statement"
+     },
+     "value": "current"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.channels-17-15-daat-artifact"
      },
      "value": "current"
@@ -11268,7 +11276,8 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-banchenko-algorithm",
    "identifier": "banchenko-algorithm",
    "name": "Banchenko Algorithm",
-   "additionalType": "idea"
+   "additionalType": "idea",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/banchenko-dream-research.md"
   },
   {
    "@type": "Thing",
@@ -24418,6 +24427,32 @@
    },
    "keywords": [
     "status: documented",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2017-founding.founded-2017-owner-statement",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/era-2017-founding.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement"
+   },
+   "identifier": "era-2017-founding.founded-2017-owner-statement",
+   "text": "ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding document is cited for this year.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2017-founding"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "alternateName": "asrp:fact/era-2017-founding.founded-2017-owner-statement",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
     "external use: caveat"
    ]
   },
