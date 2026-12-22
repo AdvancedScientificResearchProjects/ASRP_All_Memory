@@ -80,13 +80,14 @@ rows:
   position: 0
   revision: b6768017ab503064ebc078c4f2a0eb8d76f988dab37a578fdc6946cc44a9e63c
   source_id: s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'L258-266: EG&G heirs, "Presumably", URS 2002, AECOM 2014, Amentum 2020, JT3 with Raytheon Technical Services'
+  note: 'missing: memory assessment: ordinary public history / attribution not evidenced; companies, presumably hedge, URS
+    2002/2014, Amentum 2020 at 258-272; evaluative part is memory''s'
 - statement: asrp-media-banchenko-uap-interview-2025.public-events-cited
   slot: source
   position: 0
