@@ -220,7 +220,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: source
   position: 0
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -232,7 +232,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: also
   position: 0
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -244,7 +244,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: also
   position: 1
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
   support: partial
   availability: available
@@ -280,7 +280,7 @@ rows:
 - statement: public-claims.inspira-x-rr-25-percent-2026
   slot: source
   position: 0
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
   support: unknown
   availability: unavailable
@@ -292,7 +292,7 @@ rows:
 - statement: public-claims.inspira-x-rr-25-percent-2026
   slot: also
   position: 0
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
   support: partial
   availability: available
@@ -532,7 +532,7 @@ rows:
 - statement: public-claims.gfs-hackathon-win
   slot: source
   position: 0
-  revision: c17293ca169e32ae7695d25ffc5c0591e196d0894daa1509ac93c7a062d2d5f2
+  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -544,7 +544,7 @@ rows:
 - statement: public-claims.gfs-hackathon-win
   slot: also
   position: 0
-  revision: c17293ca169e32ae7695d25ffc5c0591e196d0894daa1509ac93c7a062d2d5f2
+  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
   source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
   support: partial
   availability: available
@@ -628,7 +628,7 @@ rows:
 - statement: public-claims.media-medical-title
   slot: source
   position: 0
-  revision: 660024302dd2d27762798b9d2922c674459917dd33fea697dfbec7bc65dbf3d1
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -640,7 +640,7 @@ rows:
 - statement: public-claims.media-medical-title
   slot: also
   position: 0
-  revision: 660024302dd2d27762798b9d2922c674459917dd33fea697dfbec7bc65dbf3d1
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
   source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
   support: partial
   availability: available
@@ -652,7 +652,7 @@ rows:
 - statement: public-claims.media-13-languages-100-articles
   slot: source
   position: 0
-  revision: fbdad72e023585e9f0f3cd55971a71d02e06008517c8277871d94023b69cdbf0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -664,7 +664,7 @@ rows:
 - statement: public-claims.media-13-languages-100-articles
   slot: also
   position: 0
-  revision: fbdad72e023585e9f0f3cd55971a71d02e06008517c8277871d94023b69cdbf0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
   source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
   support: not_supported
   availability: available

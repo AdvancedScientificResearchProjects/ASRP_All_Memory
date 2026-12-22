@@ -91,6 +91,8 @@ The bot is presented in media as based on the research [f:arcanum12th-bot.origin
 | joy 10 to 1, fear 10 to 4, surprise 10 to 6, anger 0 to 5 | Emotion words in dream reports | 8 | The paper reads the fall as less attention to describing emotions [f:pub-dream-synchronisation.emotion-reporting-fell](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.emotion-reporting-fell) |
 | 21 days vs "16 days" | Length of the shared-viewing window | not applicable | The dates and the text disagree [f:banchenko-dream-research.sync-viewing-dates-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023) |
 
+> **Public use.** Use only de-identified aggregate results in public summaries. Consent for one pilot does not establish permission for another pilot, publication of diaries or individual maps, model training or commercial reuse. The materials reviewed do not establish those permissions.
+
 ## Built on
 - [[mnemonic-dream-synchronization]], [[ref-laberge-2000-lucid-dreaming]], [[ref-voss-2009-lucid-dreaming]].
 
@@ -104,4 +106,4 @@ The bot is presented in media as based on the research [f:arcanum12th-bot.origin
 
 ## How to say it outside
 "A 2023 pilot with a small group, published in 2024; results are self-reported and need controlled replication."
-Never quote the paper's lucid-dream percentage; quote the counts [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).
+Never quote the paper's lucid-dream percentage; quote only de-identified aggregate counts [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).

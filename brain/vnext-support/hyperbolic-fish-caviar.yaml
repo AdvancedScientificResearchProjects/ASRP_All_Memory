@@ -6,14 +6,13 @@ rows:
   position: 0
   revision: 42831d34e158cc6b5bd95b2d8627f4c7c4cb9ff0f71b395e267f8c67caeb66ce
   source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: covers fish-caviar; declared 2026-04-22; OSF node jgt3h is a yeast project, created 2026-03-28; no fish-caviar
-    mention'
+  note: 'OSF API for jgt3h: registration false, describes another object (cross-check reading of the live response)'
 - statement: hyperbolic-fish-caviar.osf-prereg-jgt3h
   slot: also
   position: 0

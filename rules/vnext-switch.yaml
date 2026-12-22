@@ -1,0 +1,6 @@
+# ADR-0014 step 4: which tree is canonical for facts. Validated by tools/vnext_corpus.py (check.py --schema, build_public.py --check).
+# v2     brain/facts is the source of truth; brain/vnext is a generated copy (today).
+# vnext  the copy + edge journal are canonical for verdicts and for fields that exist only in v-next; v2 fields are still edited
+#        in brain/facts and must equal emit(copy) (not enabled yet: the switching PR changes this value).
+# Only these two values are accepted. While the value is v2 nothing else changes behaviour.
+canonical: v2

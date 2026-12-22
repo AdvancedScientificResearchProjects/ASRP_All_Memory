@@ -31,7 +31,7 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/bc46cfb95d63b69f616b97e4b12983b8e7d59fea/README.md#L475
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
@@ -41,12 +41,12 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 
 ### `pub-gms-gfs-whitepaper.p9khu-not-article-doi`
 
-Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
+Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 
-- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://api.osf.io/v2/guids/p9khu/
-- **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU относится к регистрации OSF. DOI журнальной статьи — 10.33140/JIBF.03.01.03.
+- **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
 - **Replaces:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19`
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
 

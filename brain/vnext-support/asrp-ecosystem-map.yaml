@@ -792,7 +792,7 @@ rows:
 - statement: asrp-ecosystem-map.stated-product-revenue-38240
   slot: source
   position: 0
-  revision: 22bac89dfce425ee927eecd09ed2e2507e332a5f528e68f69f67292db5708e81
+  revision: 7b9fc51a63b8ec608a4eabf0c0964d33c42493aa80a2550217ec351291d53857
   source_id: s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041
   support: supports
   availability: available
@@ -840,7 +840,7 @@ rows:
 - statement: asrp-ecosystem-map.model-base-scenario-4-6m
   slot: source
   position: 0
-  revision: 6eb432921c5588b4f4d22b0fd9032108f13c64c410f972603806903e9165be81
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
   source_id: s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e
   support: partial
   availability: available
@@ -853,7 +853,7 @@ rows:
 - statement: asrp-ecosystem-map.model-upside-scenario-10-22m
   slot: source
   position: 0
-  revision: a1967350ee29d4f79de577b076ef540203932a4c7a128b4eeab3c41c7593be50
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
   source_id: s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53
   support: partial
   availability: available

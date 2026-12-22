@@ -295,40 +295,37 @@ rows:
   position: 0
   revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
   source_id: s-20d0d093a1991349640f2025bd0c93f2814d63f9c6217775eb3e10b1baee5d5a
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: article calls approach speculative; (text not quoted); electrical no-effect; line 135 yes: preprint, dowsing,
-    storage and transfer of colours; wording differs'
+  note: 'pointer off: line 131-139; all atoms present across 131,133,139 (full lines fetched)'
 - statement: crystals-chakras-article-2025.vukovic-2023-as-reported
   slot: also
   position: 0
   revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
   source_id: s-77bf9d3a0e81fe65961fd65adf490e62b49951bfd5757f64843140f77b654c27
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: article calls approach speculative; (text not quoted); electrical no-effect; line 129-135 yes: Vukovic 2023
-    preprint, dowsing, storage/transfer; wording differs'
+  note: 'pointer off: line 131-139; preprint, dowsing, no standard effects at 133, speculative/strict validation at 139'
 - statement: crystals-chakras-article-2025.vukovic-2023-as-reported
   slot: also
   position: 1
   revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
   source_id: s-0301ab218d62508c3c89d28a2687a5d3df36601ee496d9e238ed0a3339ed80e9
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: pendulum dowsing; no standard effects on instruments; Line 139: Vukovic speculative, subjective (dowsing),
-    requires very strict validation; line 133 colours, feelings stored'
+  note: 'pointer off: line 131-139; all atoms present across 131,133,139'
 - statement: crystals-chakras-article-2025.tourmaline-claims
   slot: source
   position: 0

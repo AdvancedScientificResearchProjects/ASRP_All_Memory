@@ -177,13 +177,13 @@ rows:
   position: 0
   revision: d40f8e2f343ff4401a8ec246d63dd669585c63716522ef5e58dfceee11e8acb3
   source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
-  support: partial
+  support: not_applicable
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: consent statement p.4; absence in 2024 paper; line 589 is DOI of induction paper only; no consent text'
+  note: registry record, not the text
 - statement: banchenko-dream-research.sync-map-figure
   slot: source
   position: 0
