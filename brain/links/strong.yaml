@@ -1337,12 +1337,6 @@
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
   status: proven
   origin: verify:2026-11-21
-- from: asrp-media-dubna-interview-2025
-  type: describes
-  to: jinr-dubna
-  source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1
-  status: proven
-  origin: verify:2026-11-21
 - from: press-2021-08-10-aif-neurorevolution
   type: describes
   to: progressive-aerospace-transport
@@ -1633,8 +1627,10 @@
   type: describes
   to: jinr-dubna
   source: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+  evidence:
+  - sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1
   status: stated
-  note: interviewee is unnamed; not an institute position
+  note: interviewee is unnamed; not an institute position; merged with the verify:2026-11-21 record (proven at :1) by orchestrator decision 2026-12-22, kept as stated
   origin: agent:2026-11-21
 - from: uap-proof-of-concept-berlin-2026
   type: part_of

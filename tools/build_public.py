@@ -1207,7 +1207,8 @@ def memory_json(D: dict) -> dict:
                         "doi": e["_doi"], "facts": {s: D["cnt"][i][s] for s in STATUSES}, "degree": D["degree"][i],
                         "x": xy[0] if xy else None, "y": xy[1] if xy else None})
     links = [{"from": l["from"], "to": l["to"], "type": l["type"], "status": l.get("status"), "source": open_text(l.get("source")),
-              "note": open_text(l.get("note"))} for l in D["strong"]]
+              "note": open_text(l.get("note")),
+              **({"evidence": [open_text(x) for x in l["evidence"]]} if l.get("evidence") else {})} for l in D["strong"]]
     hyps = [{"from": l["from"], "to": l["to"], "kind": l.get("kind"), "weight": l.get("weight"),
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
     facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
