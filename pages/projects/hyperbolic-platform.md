@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `hyperbolic-platform` · kind `study` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#hyperbolic-field-platform-study--hyperbolic-platform)
+
+> Study history · [English](../../views/evolution/study-hyperbolic-platform.md) · [Русский](../../views/ru/evolution/study-hyperbolic-platform.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field platform study

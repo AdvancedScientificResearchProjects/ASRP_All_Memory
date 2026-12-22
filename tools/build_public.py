@@ -37,6 +37,7 @@ import check_quotations as quotations  # noqa: E402
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
+import project_events  # noqa: E402
 import source_links  # noqa: E402
 from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage, fact_aliases  # noqa: E402
 from verify_freshness import iso_day, review_metadata, verified_at  # noqa: E402
@@ -265,6 +266,7 @@ def load(review_as_of=None) -> dict:
     ents = [e for e in ld(ROOT / "brain/entities.yaml") or [] if e.get("visibility") == "public"]
     E = {e["id"]: dict(e) for e in ents}
     facts = []
+    omitted_ids = set()
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
         for x in d.get("facts") or []:
@@ -273,6 +275,8 @@ def load(review_as_of=None) -> dict:
                 if errors:
                     raise ValueError(f"{f.name}:{x['id']}: {'; '.join(errors)}")
                 facts.append(dict(x, _e=d.get("entity", f.stem), _fact_file=f.name))
+            else:
+                omitted_ids.add(x.get("id"))
     F = {x["id"]: x for x in facts}
     by_e = defaultdict(list)
     for x in facts:
@@ -320,8 +324,14 @@ def load(review_as_of=None) -> dict:
     review_as_of = review_as_of or iso_day(as_of)
     for x in facts:
         x.update(review_metadata(x, E[x["_e"]], review_as_of))
-    alias_rows = ld(ROOT / "rules/id-aliases.yaml") or []
-    aliases, _ = fact_aliases([row for row in alias_rows if row.get("kind") == "fact"], F)
+    registry = ROOT / "rules/id-aliases.yaml"
+    alias_rows = ld(registry) if registry.exists() else []
+    if not isinstance(alias_rows, list) or not all(isinstance(row, dict) for row in alias_rows):
+        raise ValueError("Invalid fact aliases. Expected a list of records in rules/id-aliases.yaml.")
+    aliases, alias_errors = fact_aliases(
+        [row for row in alias_rows if row.get("kind") == "fact"], F, omitted_ids=omitted_ids)
+    if alias_errors:
+        raise ValueError("Invalid fact aliases. Check rules/id-aliases.yaml and supersedes before export.")
     aliases_by_fact = defaultdict(list)
     for old, target in sorted(aliases.items()):
         aliases_by_fact[target].append(old)
@@ -395,6 +405,8 @@ def derive(D: dict) -> None:
         doi = e["_doi"]
         dfact = next((x for x in D["by_e"].get(i, []) if doi.lower() in str(x["claim"]).lower()), None)
         yfact = next((x for x in sorted(D["by_e"].get(i, []), key=lambda x: x["id"]) if "published" in x["id"]), None)
+        if yfact and yfact.get("status") in ("proven", "stated") and yfact.get("external") in ("ok", "caveat") and yfact.get("venue"):
+            e["_venue"] = yfact["venue"]
         year = str(yfact["as_of"])[:4] if yfact else (str(e.get("since"))[:4] if e.get("since") else "")
         pubs.append({"id": i, "doi": doi, "glyph": e["_glyph"], "asrp": i.startswith("pub-"), "dfact": dfact,
                      "yfact": yfact, "year": year})
@@ -467,7 +479,7 @@ def view_head(path: str, ru: bool) -> str:
     ru_p = path if ru else path.replace("views/", "views/ru/", 1)
     other = ROOT / (en_p if ru else ru_p)
     sw = ((f"**[English]({rel(path, en_p)}) | Русский**" if ru else f"**English | [Русский]({rel(path, ru_p)})**")
-          if other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
+          if other.parent.name == "evolution" or other.exists() or other.name == "evidence-map.md" else ("**Русский**" if ru else "**English** (no Russian view yet)"))
     return sw + "\n\n" + nav(path, "ru" if ru else "en", "views")
 
 
@@ -645,9 +657,9 @@ def readme(D: dict, lang: str) -> str:
          T("Name and public role only", "Только имя и публичная роль")),
         ("views", L[lang]["views"], S("views"),
          T("Generated views: <a href=\"views/catalog.md\">catalog</a>, <a href=\"views/claims.md\">claims</a>, "
-           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/media.md\">briefs</a>",
+           "<a href=\"views/open-questions.md\">open questions</a>, <a href=\"views/conflicts.md\">conflicts</a>, <a href=\"views/timeline.md\">timeline</a>, <a href=\"views/briefs/media.md\">briefs</a>",
            "Генерируемые представления: <a href=\"views/ru/catalog.md\">каталог</a>, <a href=\"views/ru/claims.md\">утверждения</a>, "
-           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/timeline.md\">хронология</a>, <a href=\"views/ru/briefs/media.md\">справки</a>")),
+           "<a href=\"views/ru/open-questions.md\">открытые вопросы</a>, <a href=\"views/ru/conflicts.md\">противоречия</a>, <a href=\"views/ru/timeline.md\">хронология</a>, <a href=\"views/ru/briefs/media.md\">справки</a>")),
         ("graph", L[lang]["linkmap"], S("linkmap"),
          T("The public graph: static SVG and an offline viewer (keyboard and screen-reader path)",
            "Публичный граф: статичный SVG и офлайн-просмотрщик (с клавиатуры и для экранного диктора)")),
@@ -736,10 +748,10 @@ def readme(D: dict, lang: str) -> str:
     out += [T("## Publications", "## Публикации"), "", T(
         f"{len(own) + len(jr) + len(pp)} ASRP works with a DOI: {len(own)} in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), "
         f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} cited works with a DOI and "
-        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} in this map (applications, not granted patents; filed by researchers as individuals). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
+        f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the patent table in Publications). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
         f"Работ ASRP с DOI: {len(own) + len(jr) + len(pp)}: в asrp.science (собственный импринт ASRP, DOI-префикс `10.66082`) — {len(own)}, "
         f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также цитируемых работ с DOI — {len(refs)} и патентных "
-        f"заявок в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
+        f"заявок с нейроном в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица; в реестре Patents Hub заявок больше, см. примечание под таблицей заявок в «Публикациях»). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
     # People
     out += [T("## People in public roles", "## Люди в публичных ролях"), "", T("| Name | Public role |", "| Имя | Публичная роль |"), "|---|---|"]
     for p in D["people"]:
@@ -989,7 +1001,10 @@ def index_page(D: dict, key: str, lang: str) -> str:
             meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
             meta += related_osf_record(p['dfact'], lang)
-            out.append(f"| {gg[p['glyph']]} | {page_link(frm, e, lang)}{cav}<br>{meta} |")
+            work = page_link(frm, e, lang, full=bool(e.get("_venue")))
+            if e.get("_venue"):
+                work = T("Work: ", "Работа: ") + work + "<br>" + T("Journal: ", "Журнал: ") + esc(e["_venue"])
+            out.append(f"| {gg[p['glyph']]} | {work}{cav}<br>{meta} |")
         out += ["", T(f"asrp.science (DOI prefix `10.66082`) is ASRP's own imprint; {JOURNAL_EN}.",
                       f"asrp.science (DOI-префикс `10.66082`) — собственный импринт ASRP; {JOURNAL_RU}."), "",
                 T("## Patent applications", "## Патентные заявки"), "",
@@ -1001,10 +1016,18 @@ def index_page(D: dict, key: str, lang: str) -> str:
             sf = next((x for x in p["facts"] if re.search(r"stage|status|filed|подан", x["id"] + " " + str(x["claim"]), re.I)), None)
             stage = (f"{esc(sf.get('say_en' if en else 'say_ru') or sf['claim'])} ({T('as of', 'на')} {sf.get('as_of')}; "
                      + T(f"not confirmed after {sf.get('last_verified_at')}", f"после {sf.get('last_verified_at')} не подтверждено") + f"){fref(sf, frm)}"
-                     if sf else T(f"application; stage not documented publicly; not confirmed after {D['as_of']}",
-                                  f"заявка; стадия публично не задокументирована; после {D['as_of']} не подтверждено"))
-            num = f"`{p['num']}`" if p["num"] else T("number not public", "номер не публичен")
-            out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T(f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
+                     if sf else T(f"application; stage not recorded here; not confirmed after {D['as_of']}",
+                                  f"заявка; стадия здесь не указана; после {D['as_of']} не подтверждено"))
+            nf = next((x for x in p["facts"] if p["num"] and p["num"] in x["claim"]
+                       and x.get("external") in ("ok", "caveat") and x.get("status") == "proven"), None)
+            num = f"`{p['num']}`{fref(nf, frm)}" if p["num"] else T("number not recorded here", "номер здесь не указан")
+            out.append(f"| ▲ | {page_link(frm, e, lang)} · {num}<br>{stage} · " + T("1 fact" if e["nf"] == 1 else f"{e['nf']} facts", f"фактов: {e['nf']}") + " |")
+        hub = D["F"].get("kazpatent.hub-7-applications-6-families")
+        if hub and hub.get("external") in ("ok", "caveat"):  # the table lists neurons; the registry count lives in one fact
+            out += ["", T(f"This table lists only the applications that have a neuron of their own in this memory ({len(D['patents'])}). "
+                          f"The count and stages of all applications listed in the Patents Hub registry are in one fact:{fref(hub, frm)}.",
+                          f"В таблице только заявки, у которых в этой памяти есть собственный нейрон ({len(D['patents'])}). "
+                          f"Число и стадии всех заявок из реестра Patents Hub — в одном факте:{fref(hub, frm)}.")]
         out += ["", T("## Cited works with a DOI", "## Цитируемые работы с DOI"), "",
                 T("Works by others that ASRP texts or studies cite; listed so the citations can be followed.",
                   "Работы других авторов, на которые ссылаются тексты и исследования ASRP; перечислены, чтобы по ссылкам можно было пройти."), "",
@@ -1067,6 +1090,69 @@ def fact_dates(D: dict, path: str, fm: dict) -> str:
     return f"> {heading} " + " · ".join(entries)
 
 
+def gh_slug(heading: str) -> str:
+    """GitHub's anchor for a Markdown heading: lower case, punctuation dropped, each space a hyphen."""
+    return re.sub(r"[^\w\- ]", "", heading.strip().lower()).replace(" ", "-")
+
+
+_XREF = None
+
+
+def cross_refs() -> dict:
+    """neuron id -> where the reference layers speak about it: definition anchor, chronology rows, research-context pages.
+    Read from the reference pages themselves (headings and `[[id]]` marks, `[f:<id>.…]` refs), so it cannot drift from them."""
+    global _XREF
+    if _XREF is None:
+        x = {"def": {}, "chron": Counter(), "ctx": defaultdict(list), "story": defaultdict(list)}
+        d = ROOT / "pages/definitions.md"
+        if d.exists():
+            for h, i in re.findall(r"^### (.*\[\[([a-z0-9-]+)\]\].*)$", d.read_text(encoding="utf-8"), re.M):
+                x["def"].setdefault(i, gh_slug(h))
+        c = ROOT / "pages/chronology.md"
+        if c.exists():
+            for row in c.read_text(encoding="utf-8").splitlines():
+                if row.startswith("|"):
+                    for i in set(re.findall(r"\[\[([a-z0-9-]+)\]\]", row)):
+                        x["chron"][i] += 1
+        for f in sorted((ROOT / "pages/context").glob("*.md")):
+            if f.name.startswith("README") or f.name.endswith(".ru.md"):
+                continue
+            text = f.read_text(encoding="utf-8")
+            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
+            title = (m.group(1) if m else f.stem).replace('\\"', '"').split(":")[0]
+            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
+            for i in sorted(i for i, n in per.items() if n >= 2):  # one stray citation does not make the topic about the neuron
+                x["ctx"][i].append((title, f"pages/context/{f.name}"))
+        for f in sorted([ROOT / "pages/company.md", *(q for s in ("directions", "projects", "ideas", "flows")
+                                                         for q in (ROOT / "pages" / s).glob("*.md"))]):
+            if not f.exists() or f.name.startswith("README"):
+                continue
+            text = f.read_text(encoding="utf-8")
+            m = re.search(r'^title: "?(.*?)"?$', text, re.M)
+            title = (m.group(1) if m else f.stem).replace('\\"', '"')
+            per = Counter(r.split(".", 1)[0] for r in set(re.findall(r"\[f:([^\]\s]+)\]", text)))
+            for i, n in per.items():
+                if n >= 2:  # same threshold as the research context
+                    x["story"][i].append((-n, title, str(f.relative_to(ROOT))))
+        _XREF = x
+    return _XREF
+
+
+def also_line(path: str, i: str) -> str:
+    """One generated line on a story page: the same neuron in the definitions, the chronology and the research context."""
+    x, out = cross_refs(), []
+    if i in x["def"]:
+        out.append(f"[definition]({rel(path, 'pages/definitions.md')}#{x['def'][i]})")
+    if x["chron"][i]:
+        n = x["chron"][i]
+        out.append(f"[chronology]({rel(path, 'pages/chronology.md')}) ({n} dated event{'s' if n != 1 else ''})")
+    if x["ctx"].get(i):
+        out.append("research context: " + ", ".join(f"[{esc(t)}]({rel(path, to)})" for t, to in x["ctx"][i]))
+    elif (ROOT / path).exists() and re.search(r"^## Research context$", (ROOT / path).read_text(encoding="utf-8"), re.M):
+        out.append("[research context](#research-context)")  # the page has its own hand-written section
+    return "> Also: " + " · ".join(out) if out else ""
+
+
 def nav_region(D: dict, path: str, fm: dict) -> str:
     here, crumb = page_section(path)
     i = fm.get("id")
@@ -1081,6 +1167,14 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
+    if e:
+        also = also_line(path, i)
+        if also:
+            lines.extend([also, ""])
+    if i in project_events.PROJECTS and path == f"pages/projects/{i}.md":
+        history = f"evolution/study-{i}.md"
+        lines.extend([f"> Study history · [English]({rel(path, 'views/' + history)}) · "
+                      f"[Русский]({rel(path, 'views/ru/' + history)})", ""])
     dates = fact_dates(D, path, fm)
     if dates:
         lines.extend([dates, ""])
@@ -1146,17 +1240,17 @@ def memory_json(D: dict) -> dict:
 
 
 FACT_FIELDS = {
-    "id": "stable fact id <neuron>.<slug>; a new version keeps the id and names the old one in `supersedes` (id@as_of)",
+    "id": "stable fact id <neuron>.<slug>. Cite a Git commit with the id for exact wording.",
     "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
-    "as_of": "date the claim is true for", "checked": "legacy alias for last_verified_at",
+    "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
     "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
     "review_status": "scheduling state at meta.review_as_of. Unverifiable includes records without an applicable schedule.", "canonical_id": "permanent fact IRI",
     "short_id": "compact fact identifier", "provenance": "documented author, publisher and archive",
     "external": "ok | caveat | no — may it be said outside, and how", "say_en": "honest public wording", "say_ru": "the same in Russian",
     "value": "headline number of the claim, if any (number)", "unit": "unit of `value` (USD, count, families, …)",
-    "amount_public": "true when a money amount may be shown", "supersedes": "fact version this one replaces, id@as_of",
+    "amount_public": "true when a money amount may be shown", "supersedes": "predecessor reference (id@as_of or a retired id). The date alone cannot identify a revision or establish edit order.",
     "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
     "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
@@ -1196,16 +1290,25 @@ def fact_pages(D: dict) -> dict:
         L = [f"# {e['name']} — facts", "",
              f"Generated by `tools/build_public.py` from `brain/facts/{i}.yaml`; do not edit. Each fact keeps its anchor "
              f"`#<fact-id>` across versions. Status `proven` means a document shows it, not that the claim is true. "
-             "Cite **as of** for the claim. **Checked** is the source check date. **Review** tracks scheduling only. "
+             "Cite **as of** for the claim and date your answer by it. **Checked** is the date of the last check against the source. **Review schedule** tracks scheduling only. "
              "An `unverifiable` schedule can mean no review policy applies.", ""]
+        frm = f"docs/facts/{i}.md"
+        here = [f"[story page]({rel(frm, e['home'])})"] if e.get("home") and (ROOT / e["home"]).exists() else []
+        also = also_line(frm, i)  # the same neuron in the definitions, the chronology and the research context
+        here += [also[len("> Also: "):]] if also else []
+        told = [(t, to) for _n, t, to in sorted(cross_refs()["story"].get(i, [])) if to != e.get("home")][:3]
+        if told:  # story pages that cite these facts: the way from a card of a neuron with no page of its own
+            here.append("cited on: " + ", ".join(f"[{esc(t)}]({rel(frm, to)})" for t, to in told))
+        here.append(f"[how to find an answer]({rel(frm, 'START.md')}#route) (`START.md`, section \"How to answer a question\")")
+        L += ["Around these facts: " + " · ".join(here) + ". Facts with `external: no` (shown as \"Not for outside use\", or as the "
+              "correction of a refuted claim): read them, do not quote them outside.", ""]
         for x in fs:
             for alias in [x["id"], *D["aliases_by_fact"].get(x["id"], [])]:
                 L.append(f'<a id="f-{alias}"></a>')
                 if alias != x["id"]:
                     L.append(f'<a id="{alias}"></a>')
             L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
-                  f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}",
-                  f"- **Review ({D['review_as_of']}):** {x['review_status']} · next {x['next_review_at'] or '—'}"]
+                  f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
                 L.append(f"- **{field.title()}:** {value}")
             if x.get("value") is not None:
@@ -1221,6 +1324,8 @@ def fact_pages(D: dict) -> dict:
                 L.append(f"- **Говорить (RU):** {export_say(x, True)}")
             if x.get("supersedes"):
                 L.append(f"- **Replaces:** `{x.get('supersedes')}`")
+            # last, and labelled: readers took a date on the second line of a card for the date of the fact
+            L.append(f"- **Review schedule** (snapshot {D['review_as_of']}; not a date of the fact): {x['review_status']} · next {x['next_review_at'] or '—'}")
             L.append("")
         out[ROOT / "docs/facts" / f"{i}.md"] = "\n".join(L).rstrip() + "\n"
     return out
@@ -1263,6 +1368,8 @@ def memory_jsonld(D: dict) -> dict:
                 node["sameAs"] = f"https://orcid.org/{p['orcid']}"
         elif e["_doi"]:
             node["@type"] = "ScholarlyArticle"
+            if e.get("_venue"):
+                node["isPartOf"] = {"@type": "Periodical", "name": e["_venue"]}
             node["sameAs"] = f"https://doi.org/{e['_doi']}"
             node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "DOI", "value": e["_doi"]}]
             if e["_glyph"] == "own":
@@ -1273,7 +1380,7 @@ def memory_jsonld(D: dict) -> dict:
             node["additionalType"] = "patent application"
             kz = (e.get("ids") or {}).get("kz_patent")
             node["identifier"] = [i, {"@type": "PropertyValue", "propertyID": "KZ patent application", "value": kz}] if kz else [i]
-            node["description"] = f"Patent application, not a granted patent; stage not documented publicly; not confirmed after {D['as_of']}."
+            node["description"] = f"Patent application, not a granted patent; stage not recorded here; not confirmed after {D['as_of']}."
         elif e["kind"] in ("company",):
             node["sameAs"] = ROR
         if "name" in node:
@@ -1361,6 +1468,15 @@ def llms(D: dict, sizes: dict) -> str:
            b("README.md", "README", "overview, counts, honesty rules, start-here table (Russian: " + f"[README.ru.md]({BLOB}README.ru.md))"),
            b("AGENTS.md", "AGENTS", "the contract for any AI tool: where each kind of knowledge lives, the three processes, the laws"),
            b("pages/company.md", "Company", "the whole picture of ASRP"),
+           "", "## Before quoting a claim",
+           "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
+           "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- For `caveat`, keep every qualification. "
+           "For `ok`, external quotation is allowed.",
+           "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
+           "Never substitute the raw `text` or `claim`.",
+           "- Cite the source, `status` and `as_of`. For `refuted` with `ok` or `caveat`, quote only the correction with its verdict.",
+           "- Before publishing, run `python3 tools/check.py <file>` on the draft.",
            "", "## By audience"] + [
         f"- {who}: " + re.sub(r"\[([^\]]+)\]\((?!http)([^)#]+)\)", lambda m: f"[{m.group(1).replace(chr(96), '')}]({BLOB}{m.group(2)})", first)
         for who, first, _what, _then in AUDIENCES["en"]] + [
@@ -1531,6 +1647,8 @@ def viewer(D: dict, mj: dict) -> str:
 def render(review_as_of=None) -> dict[Path, str]:
     D = load(review_as_of)
     _E_REF.clear()
+    global _XREF
+    _XREF = None
     _E_REF.update(D["E"])
     out: dict[Path, str] = {}
     vis = ROOT / "docs/assets/visuals"

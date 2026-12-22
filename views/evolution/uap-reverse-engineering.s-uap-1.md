@@ -11,7 +11,9 @@
 
 The ECP session produced descriptive matches only; independent convergence is rejected by the report and blinding was broken.
 
-Recorded through 2026-12-21 · E1 · partial · ok · normal
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-22
+
+E1 · partial · ok · normal
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

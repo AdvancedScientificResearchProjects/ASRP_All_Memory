@@ -147,7 +147,7 @@
 
 <details><summary><b>Inspira-X — клиническая валидация (статья)</b> (7)</summary>
 
-- В статье об Inspira-X приведены результаты до и после для 77 участников пилотного исследования. Группа сравнения и статистический тест не описаны. <sub>[pub-inspira-x-validation.c18-design](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
+- Статья об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) — четырёхнедельный неконтролируемый пилот до/после на 77 людях без описанного статистического теста. <sub>[pub-inspira-x-validation.c18-design](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design)</sub>
 - Часть процентов в статье об Inspira-X не сходится с её собственными таблицами. (с оговоркой) <sub>[pub-inspira-x-validation.c18-percent](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
 - Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация. (с оговоркой) <sub>[pub-inspira-x-validation.doi](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi)</sub>
 - Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026. (с оговоркой) <sub>[pub-inspira-x-validation.journal-record-2026-04-11](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11)</sub>
@@ -297,7 +297,7 @@
 <details><summary><b>Архитектурная статья GMS / GFS</b> (3)</summary>
 
 - DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.doi)</sub>
-- Whitepaper GMS/GFS опубликован в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
+- Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.published-2025-01](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01)</sub>
 - Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025. (с оговоркой) <sub>[pub-gms-gfs-whitepaper.submit-accept-2024-12](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.submit-accept-2024-12)</sub>
 
 </details>
@@ -597,7 +597,7 @@
 - Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-groups](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
-- Публичный архив статей школы содержит 68 статей. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
+- В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
 - У половины курсов каталога на 2026-07-09 не было видимых уроков. (с оговоркой) <sub>[arcanum12th-education.lessons-zero-8-of-14](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.lessons-zero-8-of-14)</sub>
@@ -822,8 +822,8 @@
 - UAP появляется в медиа в 2025-08 как интервью. (с оговоркой) <sub>[asrp-media.ot-temnoj-2025-08-10](../../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
 - Внешние публикации ASRP — в основном региональные и IT-издания на русском; чаще всего АиФ-Самара и tproger.ru. (с оговоркой) <sub>[asrp-media.outlets-tally-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
 - С 2023 года ASRP.media взяло интервью примерно у десятка сторонних исследователей; они говорили о своих областях, и ни одно интервью не является одобрением методов ASRP. (с оговоркой) <sub>[asrp-media.outside-voices-register](../../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
-- Из 29 архивных упоминаний в прессе 24 подтверждены как доступные, 5 найти не удалось. (с оговоркой) <sub>[asrp-media.press-archive-24-live-5-not-found](../../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
-- Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. (с оговоркой) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
+- По данным архива, при проверке 2026-07-10 из 29 исходных упоминаний в прессе за 2021–2024 годы 24 были доступны, а 5 найти не удалось. (с оговоркой) <sub>[asrp-media.press-archive-24-live-5-not-found](../../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
+- Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены. (с оговоркой) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
 - Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях. (с оговоркой) <sub>[asrp-media.repetition-pattern-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
 - ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными» лучше говорить как «брало интервью у исследователей, таких как…». (с оговоркой) <sub>[asrp-media.site-about-scope](../../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
 - ASRP.media показывает 31 статью 12 авторов (счётчик сайта, ноябрь 2026); последняя — декабрь 2025. (с оговоркой) <sub>[asrp-media.site-live-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
@@ -835,10 +835,10 @@
 <details><summary><b>asrp.tech — портфолио проектов и патентов</b> (5)</summary>
 
 - На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны. (с оговоркой) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
-- GFS показывали на хакатоне в Берлине; награда не указана. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
+- На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP указывает девять публичных партнёров на странице сотрудничества. <sub>[asrp-tech.public-partner-count](../../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. (с оговоркой) <sub>[asrp-tech.site-about-scope](../../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
-- ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года. (с оговоркой) <sub>[asrp-tech.site-events-2025-2026](../../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
+- На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года. (с оговоркой) <sub>[asrp-tech.site-events-2025-2026](../../../docs/facts/asrp-tech.md#asrp-tech.site-events-2025-2026)</sub>
 
 </details>
 
@@ -1045,6 +1045,12 @@
 
 </details>
 
+<details><summary><b>Патентная заявка ASRP.drift (Казахстан)</b> (1)</summary>
+
+- В хабе патентов ASRP для ASRP.drift указана заявка KZ 2026/0347.1. Сам номер заявки не подтверждает выдачу патента. (с оговоркой) <sub>[drift-patent.application-number](../../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+
+</details>
+
 <details><summary><b>Статья ASRP.media «Дубна против или вместе с Area S4...» (интервью с неназванным представителем ОИЯИ, запись 2021-09-28; публикация 2025-12-09)</b> (4)</summary>
 
 - Физик в интервью ASRP.media сказал, что у 115-го элемента нет практического применения: получают единичные атомы, живущие доли секунды. (с оговоркой) <sub>[asrp-media-dubna-interview-2025.no-practical-use](../../../docs/facts/asrp-media-dubna-interview-2025.md#asrp-media-dubna-interview-2025.no-practical-use)</sub>
@@ -1064,7 +1070,7 @@
 <details><summary><b>Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях</b> (14)</summary>
 
 - Авторы аффилированы с заявителями; независимое воспроизведение невозможно. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-affiliation-proprietary](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-affiliation-proprietary)</sub>
-- В статье 003 не указано, получены ли этическое одобрение и информированное согласие доноров. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-no-ethics](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)</sub>
+- Этическое одобрение и согласие доноров не задокументированы. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-no-ethics](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics)</sub>
 - Результат по плазме — предварительный, без поправки на множественные сравнения. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-p-0.027-multiplicity](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity)</sub>
 - Эксперимент на растениях не проведён. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-plants-rct-empty](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty)</sub>
 - Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный. (с оговоркой) <sub>[pub-chrono-regulatory.caveat-yeast-ch17](../../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17)</sub>
@@ -1125,8 +1131,8 @@
 - ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
 - Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале». (с оговоркой) <sub>[asrp-science.external-venues-summary-2026-11-20](../../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г. (с оговоркой) <sub>[asrp-science.header-date-2025-09-13](../../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
-- В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
-- Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; в статье не указано, получены ли этическое одобрение и информированное согласие доноров; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401) (с оговоркой) <sub>[asrp-science.s-jrn-4](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
+- У заявленного значимого эффекта статьи 001 нет группы сравнения, метода, этики и сырых данных; 5 из 12 процентов не пересчитываются. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
+- Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni; внешняя репликация исключена; записей этики/согласия доноров нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401) (с оговоркой) <sub>[asrp-science.s-jrn-4](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
 - Статья признаёт «absence of unambiguous empirical proof»; пятый аспект самоопределён как спекулятивный; эксперимента нет; нет английского полного текста (с оговоркой) <sub>[asrp-science.s-jrn-5](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-5)</sub>
 - Журнал ASRP — самиздат; не называть его рецензируемым. <sub>[asrp-science.self-published-journal](../../../docs/facts/asrp-science.md#asrp-science.self-published-journal)</sub>
 - На сайте журнала нет редколлегии и архива выпусков. (с оговоркой) <sub>[asrp-science.site-no-editorial-pages](../../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages)</sub>

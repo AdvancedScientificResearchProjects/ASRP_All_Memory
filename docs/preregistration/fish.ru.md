@@ -4,7 +4,7 @@
 
 # Икра · доступность итогов
 
-[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md)
+[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-fish.md)
 
 **OSF Preregistration · Черновик · Вторичный анализ существующих данных**
 

@@ -9,7 +9,7 @@ facts:
     outside original found. Independent reporting about ASRP''s research by a journalist who was not given the text is not
     present; the closest items are the 2021 AiF article with two independent expert comments and the two digests.'
   status: proven
-  source: sources/press/press-mentions/README.md:5
+  source: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   as_of: '2026-07-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -280,7 +280,7 @@ facts:
     significant increase in accuracy"; links the preprint at osf.io/bkfhx.'
   status: stated
   provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:4-37
+  source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:1-41
   also:
   - sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:7
   as_of: '2023-09-05'

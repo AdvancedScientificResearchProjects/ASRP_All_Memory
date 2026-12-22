@@ -4,7 +4,7 @@
 
 # Растения · плановое сравнение
 
-[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md)
+[Черновики предрегистрации](README.ru.md) · [Исследовательская повестка](../../pages/research-agenda.ru.md) · [История](../../views/ru/evolution/agenda-plants.md)
 
 **OSF Preregistration · Черновик · Вторичный анализ существующих данных**
 

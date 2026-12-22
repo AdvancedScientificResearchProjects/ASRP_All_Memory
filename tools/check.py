@@ -24,6 +24,7 @@ import yaml
 
 from fact_metadata import SCHEMA_VERSION, fact_aliases, fact_errors
 from gen_views import has_card
+from source_links import parse as parse_citation
 
 def _excluded_re():
     """rules/excluded.yaml → one regex over source paths (owner rulings: never in memory)."""
@@ -62,20 +63,16 @@ def ld(p):
     return yaml.safe_load(p.read_text()) if p.exists() else None
 
 
-def resolve(src):
+def resolve(path):
     """sources/... → submodule file (this checkout, else main checkout); ext/<repo>/... → local clone cache."""
-    m = re.match(r"(sources/[^:]+|ext/[^:]+)(?::(\d+))?", src)
-    if not m:
-        return None, None
-    path, line = m.group(1), m.group(2)
     if path.startswith("ext/"):
         cands = [Path.home() / ".cache/asrp-memory-v2" / path]
     else:   # this checkout first (pinned commit), then the main checkout (old and new repo name)
         cands = [ROOT / path] + [Path.home() / "Projects/asrp" / n / path for n in ("ASRP_All_Memory", "asrp.memory")]
     for c in cands:
         if c.exists():
-            return c, int(line) if line else None
-    return False, None
+            return c
+    return None
 
 
 _GITLINKS = {}
@@ -111,7 +108,7 @@ def pinned_lines(path: str):
             return None
     if commit is None:
         return None
-    r = subprocess.run(["git", "-C", str(repo), "cat-file", "-p", f"{commit}:{rel}"], capture_output=True)
+    r = subprocess.run(["git", "-C", str(repo), "cat-file", "blob", f"{commit}:{rel}"], capture_output=True)
     if r.returncode != 0:
         known = subprocess.run(["git", "-C", str(repo), "cat-file", "-e", f"{commit}^{{commit}}"], capture_output=True)
         return False if known.returncode == 0 else None
@@ -135,25 +132,29 @@ def cites():
                 o = cmap.get(x.get("id")) or {}
                 srcs = [s for s in srcs if s != MASK] + [o.get("source")] + list(o.get("also") or [])
             for src in srcs:
-                src = str(src or "")
-                m = re.match(r"(sources/[^:]+)(?::(\d+))?", src)
-                if m and not m.group(1).endswith(".pdf"):
-                    n = pinned_lines(m.group(1))
-                    if n is False:
-                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (not in the pinned commit)"); continue
-                    if n is not None:
-                        if m.group(2) and int(m.group(2)) > n:
-                            bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines at the pin)"); continue
-                        ok += 1; continue
-                c, line = resolve(src)
-                if c is None:
+                src = str(src or "").strip()
+                if not src.startswith(("sources/", "ext/")):
                     continue
-                if c is False:
-                    unk += 1; continue
-                if line and c.suffix not in (".pdf",) and c.is_file():
-                    n = sum(1 for _ in c.open(errors="ignore"))
-                    if line > n:
-                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
+                parsed = parse_citation(src)
+                if not parsed:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: malformed citation"); continue
+                path, first, last = parsed
+                if first is not None and not 1 <= first <= last:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: invalid line range"); continue
+                n = pinned_lines(path) if path.startswith("sources/") and not path.endswith(".pdf") else None
+                if n is False:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (not in the pinned commit)"); continue
+                if n is None:
+                    c = resolve(path)
+                    if c is None:
+                        unk += 1; continue
+                    if not c.is_file():
+                        bad += 1; print(f"  BAD {f.name}:{x.get('id')}: expected a file"); continue
+                    if last is not None and c.suffix != ".pdf":
+                        with c.open(errors="ignore") as stream:
+                            n = sum(1 for _ in stream)
+                if last is not None and n is not None and last > n:
+                    bad += 1; print(f"  BAD {f.name}:{x.get('id')}: {src} (file has {n} lines)"); continue
                 ok += 1
     print(f"cites: {ok} ok, {bad} line beyond file, {unk} not resolvable locally (submodule not checked out / repo not cloned)")
     return 1 if bad else 0
@@ -181,8 +182,197 @@ def page_ref_links(f: Path, t: str, fent: dict) -> list:
     return out
 
 
+CONFLICT_STATUS = {"open", "resolved:A", "resolved:B", "resolved:A+B"}
+CONFLICT_FINDING = {"documented_disagreement", "open_question"}
+CONFLICT_IMPORTANCE = {"H", "M", "L", "L\u2013M"}
+CONFLICT_SOURCE_KIND = {"legacy-source", "crosscheck", "question-origin", "git-tree", "register-only"}
+CONFLICT_ID = re.compile(r"[PSWBRU]\d+|R3-F\d{4}")
+# local folders of a working machine: never in public data (ADR-0016 D3); written in parts so that this file itself holds none
+LOCAL_PATHS = ("memory-" + "quality/", "/Us" + "ers/", "GE" + "O/", "priv" + "ate/", "sources/" + "legal", "_Sens" + "itive", "/t" + "mp/", "scratch" + "pad")
+GITHUB_HOST = re.compile(r"(?i)github(?:usercontent)?\.(?:com|dev)|jsdelivr|ASRP_All_Memory[@/\\]")
+REGISTER_ROW = re.compile(r"^round-2 register, row \d+$")
+# one `;`-part of resolution_basis: a register row or a pinned GitHub link; `(reconstructed)` marks a basis rebuilt after the source register
+BASIS_PART = re.compile(r"^(round-2 register, row \d+|https://github\.com/AdvancedScientificResearchProjects/[^/\s]+/(?:blob|tree)/[0-9a-f]{40}/\S+)( \(reconstructed\))?$")
+def conflicts(fids, fext=None, fvis=None):
+    """brain/conflicts.yaml (ADR-0016): the registry of contradictions and open questions."""
+    p = ROOT / "brain/conflicts.yaml"
+    if not p.exists():
+        return [], 0
+    fext, fvis = fext or {}, fvis or {}
+    err = []
+    try:
+        doc = ld(p)
+    except yaml.YAMLError as ex:
+        return [f"conflicts: invalid YAML: {str(ex).splitlines()[0]}"], 0
+    if not isinstance(doc, dict):
+        return ["conflicts: top level must be a mapping"], 0
+    entries = doc.get("entries")
+    if not isinstance(entries, list):
+        return ["conflicts: `entries` must be a list"], 0
+    for sha in ("source_sha", "legacy_sha"):
+        if not re.fullmatch(r"[0-9a-f]{40}", str(doc.get(sha, ""))):
+            err.append(f"conflicts: {sha} must be a full 40-hex SHA")
+    cfg = ld(ROOT / "rules/public-repos.yaml") or {}
+    public_repos = set(cfg.get("public") or []) if isinstance(cfg, dict) else set()
+    import check_visibility, conflicts_index as ci  # V4 patterns (e-mail, phone, amount, ...) apply to every string of the registry, rendered or not
+    ip = ROOT / "rules/conflicts-fact-lines.yaml"
+    try:
+        idx = (ld(ip) or {}) if ip.exists() else {}
+    except yaml.YAMLError:
+        idx = {}
+    links = idx.get("links") if isinstance(idx, dict) and isinstance(idx.get("links"), dict) else {}
+    if ip.exists() and not links:
+        err.append("conflicts: rules/conflicts-fact-lines.yaml has no `links` mapping")
+    for k in sorted(set(links) - ci.memory_keys(doc)):
+        err.append(f"conflicts: rules/conflicts-fact-lines.yaml has an entry no registry link uses: {k[:90]} (run tools/conflicts_index.py)")
+    for k, ent in links.items():
+        m_ = re.fullmatch(r"([0-9a-f]{40}):([^#]+)(?:#(L\d+(?:-L\d+)?))?", str(k))
+        if not m_ or any(sg in ("", ".", "..") for sg in m_.group(2).split("/")) or "%" in k or not str(k).isascii():
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry key {str(k)[:90]!r} is not <40hex>:<canonical path>[#Ln[-Lm]]")
+        elif m_.group(1) not in (str(doc.get("source_sha")), str(doc.get("legacy_sha"))):
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry {str(k)[:90]} is at a commit that is neither source_sha nor legacy_sha")
+        if not isinstance(ent, dict) or not isinstance(ent.get("facts"), dict) or not all(isinstance(f_, str) and isinstance(v_, str) for f_, v_ in ent["facts"].items()):
+            err.append(f"conflicts: rules/conflicts-fact-lines.yaml: entry {str(k)[:90]} must hold `facts` as a mapping id -> external")
+    seen = set()
+
+    def text_ok(where, t):
+        for bad in LOCAL_PATHS:
+            if bad in t:
+                err.append(f"conflicts:{where}: local path {bad!r} in public data")
+        for kind, hit in check_visibility.leaks_in(t):
+            err.append(f"conflicts:{where}: V4 {kind} {check_visibility.mask(hit)}")
+
+    def check_fact_ref(where, f, why):
+        if fext.get(f) not in ("ok", "caveat"):
+            err.append(f"conflicts:{where}: {why} {f} has external {fext.get(f)!r} (only ok|caveat may be public)")
+        if fvis.get(f) not in (None, "public"):
+            err.append(f"conflicts:{where}: {why} {f} is in a file with visibility {fvis.get(f)!r}")
+
+    def check_source(where, x):
+        if not isinstance(x, dict):
+            err.append(f"conflicts:{where}: a source must be a mapping")
+            return
+        sk = x.get("source_kind")
+        if sk not in CONFLICT_SOURCE_KIND:
+            err.append(f"conflicts:{where}: source_kind {sk!r} not in {sorted(CONFLICT_SOURCE_KIND)}")
+        a = str(x.get("source_address", ""))
+        c = ci.canonical(a)
+        if c and x.get("source_pin") and x["source_pin"] != c[2]:
+            err.append(f"conflicts:{where}: source_pin differs from the SHA in {a}")
+        if sk == "register-only" and not REGISTER_ROW.match(a):
+            err.append(f"conflicts:{where}: register-only address must be 'round-2 register, row N'")
+
+    def check_links(where, rec):
+        """Every link-like string anywhere in a record (text, basis, sources, review_sources): ADR-0016 D3."""
+        for st in ci.walk(rec):
+            for h in ci.odd_hosts(st):
+                err.append(f"conflicts:{where}: link host {h[:60]!r} holds non-ASCII, invisible or %-encoded characters")
+            for u in ci.urls(st):
+                if not GITHUB_HOST.search(u):
+                    continue
+                c = ci.canonical(u)
+                if not c:
+                    err.append(f"conflicts:{where}: GitHub link is not canonical https://github.com/<org>/<repo>/blob|tree/<40hex>/<path>[#Ln[-Lm]]: {u[:120]}")
+                    continue
+                if c[0] not in public_repos:
+                    err.append(f"conflicts:{where}: repository {c[0]} is not in rules/public-repos.yaml: {u[:120]}")
+                if c[0] == "ASRP_All_Memory":
+                    ent = links.get(ci.key(c[2], c[3], c[4]))
+                    if not isinstance(ent, dict):
+                        err.append(f"conflicts:{where}: permalink has no entry in rules/conflicts-fact-lines.yaml (run tools/conflicts_index.py): {u[:120]}")
+                        continue
+                    if ent.get("file_visibility") not in (None, "public"):
+                        err.append(f"conflicts:{where}: {c[3]} had visibility {ent.get('file_visibility')!r} at the pin")
+                    for fid, ext_pin in (ent.get("facts") if isinstance(ent.get("facts"), dict) else {}).items():
+                        if ext_pin not in ("ok", "caveat"):
+                            err.append(f"conflicts:{where}: permalink covers fact {fid} with external {ext_pin!r} at the pin")
+                        if fid not in fext:
+                            err.append(f"conflicts:{where}: permalink covers fact {fid}, which does not exist now (run tools/conflicts_index.py)")
+                        else:
+                            check_fact_ref(where, fid, "permalink resolves to fact")
+
+    for n, e in enumerate(entries, 1):
+        i = e.get("id") if isinstance(e, dict) else None
+        if not isinstance(e, dict) or not isinstance(i, str) or not i:
+            err.append(f"conflicts: entry {n} has no string id")
+            continue
+        w = i
+        if not CONFLICT_ID.fullmatch(i):
+            err.append(f"conflicts:{w}: id must match [PSWBRU]\\d+ or R3-F\\d{{4}}")
+        if i in seen:
+            err.append(f"conflicts: duplicate id {i}")
+        seen.add(i)
+        st = e.get("status")
+        if st not in CONFLICT_STATUS:
+            err.append(f"conflicts:{w}: status {st!r} not in {sorted(CONFLICT_STATUS)}")
+        if str(st).startswith("resolved:") and not (e.get("resolution") and e.get("resolution_basis")):
+            err.append(f"conflicts:{w}: {st} needs `resolution` and `resolution_basis`")
+        if e.get("importance") not in CONFLICT_IMPORTANCE:
+            err.append(f"conflicts:{w}: importance {e.get('importance')!r} not in {sorted(CONFLICT_IMPORTANCE)}")
+        if not (isinstance(e.get("deciding_role"), str) and e["deciding_role"].strip()):
+            err.append(f"conflicts:{w}: deciding_role is missing")
+        if e.get("finding") is not None and e["finding"] not in CONFLICT_FINDING:
+            err.append(f"conflicts:{w}: finding {e['finding']!r} not in {sorted(CONFLICT_FINDING)}")
+        if e.get("register_row") is not None and not REGISTER_ROW.match(str(e["register_row"])):
+            err.append(f"conflicts:{w}: register_row must be 'round-2 register, row N'")
+        if e.get("resolution_basis") is not None:
+            for part in str(e["resolution_basis"]).split(";"):
+                if not BASIS_PART.match(part.strip()):
+                    err.append(f"conflicts:{w}: resolution_basis part {part.strip()[:60]!r} is neither 'round-2 register, row N' nor a pinned GitHub link")
+        sides = e.get("sides")
+        if not isinstance(sides, list) or [s.get("label") if isinstance(s, dict) else None for s in sides] != ["A", "B"]:
+            err.append(f"conflicts:{w}: sides must be labelled A then B")
+            sides = [s for s in sides if isinstance(s, dict)] if isinstance(sides, list) else []
+        if sides and all(s.get("withheld") for s in sides):
+            err.append(f"conflicts:{w}: both sides are withheld (a record without a public side is not published)")
+        if str(st).startswith("resolved:") and any(s.get("withheld") for s in sides):
+            err.append(f"conflicts:{w}: {st} rests on a withheld side (set status: open)")
+        for s in sides:
+            lab = f"{w}/{s.get('label')}"
+            pub = not s.get("withheld")
+            if s.get("withheld") and set(s) != {"label", "withheld"}:
+                err.append(f"conflicts:{lab}: a withheld side keeps only label and withheld")
+            fl = s.get("facts") or []
+            if not isinstance(fl, list):
+                err.append(f"conflicts:{lab}: facts must be a list")
+                fl = []
+            for f in fl:
+                if not isinstance(f, str):
+                    err.append(f"conflicts:{lab}: facts item must be a string id")
+                elif f not in fids:
+                    err.append(f"conflicts:{lab}: fact {f} does not exist")
+                elif pub:
+                    check_fact_ref(lab, f, "fact")
+            ss = s.get("sources") or []
+            if not isinstance(ss, list):
+                err.append(f"conflicts:{lab}: sources must be a list")
+                ss = []
+            for x in ss:
+                check_source(lab, x)
+        rs = e.get("review_sources") or []
+        if not isinstance(rs, list):
+            err.append(f"conflicts:{w}: review_sources must be a list")
+            rs = []
+        for x in rs:
+            check_source(f"{w}/review", x)
+        for fld in ("register_text", "snapshot"):
+            for s_ in sides:
+                if s_.get(fld) is not None and not isinstance(s_[fld], str):
+                    err.append(f"conflicts:{w}/{s_.get('label')}: {fld} must be a string")
+        for fld in ("resolution", "evidence_needed"):
+            if e.get(fld) is not None and not isinstance(e[fld], str):
+                err.append(f"conflicts:{w}: {fld} must be a string")
+        check_links(w, e)
+        text_ok(w, yaml.safe_dump(e, allow_unicode=True))
+    check_links("file", {k: v for k, v in doc.items() if k != "entries"})
+    text_ok("file", yaml.safe_dump({k: v for k, v in doc.items() if k != "entries"}, allow_unicode=True))
+    return err, len(entries)
+
+
 def schema():
     import check_quotations
+    import source_links
+    citations = {}
     err, warn = check_quotations.check(ROOT), []
     ents = ld(ROOT / "brain/entities.yaml") or []
     ids = set()
@@ -199,7 +389,7 @@ def schema():
         if e.get("home") and not (ROOT / e["home"]).exists():
             warn.append(f"entities:{i}: home {e['home']} missing")
     ap = ROOT / "rules/id-aliases.yaml"
-    al = (ld(ap) or []) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
+    al = ld(ap) if ap.exists() else []  # retired ids (ADR-0010 D3): never reused, always resolvable
     if not isinstance(al, list):
         err.append("rules/id-aliases.yaml: top level must be a list")
         al = []
@@ -225,6 +415,7 @@ def schema():
     fids = set()
     facts = {}
     fent = {}  # fact id -> entity (file `entity:` or stem); used to check linked page refs
+    fvis = {}  # fact id -> visibility of its file (None = public)
     fext = {}  # fact id -> external (ok | caveat | no); reference pages may cite only ok | caveat
     for f in sorted((ROOT / "brain/facts").glob("*.yaml")):
         d = ld(f) or {}
@@ -248,6 +439,7 @@ def schema():
             fids.add(fid)
             fent[fid] = eid
             fext[fid] = x.get("external")
+            fvis[fid] = d.get("visibility")
             if x.get("status") not in STATUS:
                 err.append(f"{f.name}:{fid}: status {x.get('status')!r}")
             if x.get("external") not in EXTERNAL:
@@ -255,6 +447,8 @@ def schema():
             if not x.get("claim"):
                 err.append(f"{f.name}:{fid}: empty claim")
             src = str(x.get("source") or "")
+            if public and src.startswith(("sources/", "ext/")) and eid in ids:
+                citations[fid] = (eid, src)
             if not SRC.match(src):
                 (err if x.get("status") == "proven" else warn).append(f"{f.name}:{fid}: source {src[:60]!r} not a path/URL")
             elif x.get("status") == "proven" and src.startswith("v1:"):
@@ -273,14 +467,14 @@ def schema():
                 err.append(f"{f.name}:{fid}: source is excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", src + " " + " ".join(map(str, x.get("also") or []))):
                 err.append(f"{f.name}:{fid}: source points into a data dump")
-            if not x.get("origin"):
-                warn.append(f"{f.name}:{fid}: no origin")
             blob = " ".join(str(x.get(k, "")) for k in ("claim", "say_en", "say_ru", "provenance"))
             for m in PII.finditer(blob):
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
+    err.extend(source_links.export_errors(ROOT, citations))
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
+    hub_lines = source_links.Links(ROOT)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
             for k in ("from", "to"):
@@ -294,6 +488,10 @@ def schema():
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites a source excluded by owner (rules/excluded.yaml)")
             if re.search(r"/raw_data", str(l.get("source", "")) + " ".join(map(str, l.get("evidence") or []))):
                 err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} points into a data dump")
+            m = re.match(re.escape(source_links.HUB_CLAIMS) + r":(\d+(?:-\d+)?)", str(l.get("source", "")))
+            if m and hub_lines.check(f"{source_links.HUB_CLAIMS}:{m.group(1)}")[1].startswith("line beyond EOF"):
+                err.append(f"brain/links/{name}: {l.get('from')}->{l.get('to')} cites {l.get('source')}, past the end of the public "
+                           f"claims.yaml at the pin: a claim only in the closed registry takes `{MASK}` + a private/brain/closed-sources.yaml entry")
             if name == "weak" and not l.get("why"):
                 err.append(f"brain/links/weak: {l.get('from')}→{l.get('to')} has no `why`")
     import check_osf_pages
@@ -341,6 +539,8 @@ def schema():
                 for sec in ("## Built on", "## Leads to"):
                     if sec not in t:
                         warn.append(f"{rel}: missing section {sec}")
+    cerr, ncon = conflicts(fids, fext, fvis)
+    err.extend(cerr)
     if not err:
         if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
                            "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
@@ -354,10 +554,18 @@ def schema():
             err.extend(check_constraints.check(*check_constraints.load()))
         except (KeyError, TypeError, ValueError, yaml.YAMLError) as exc:
             err.append(f"constraint input: {exc}")
+    import check_properties  # ADR-0017: typed properties of applications, courses, studies
+    err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")
-    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages — {len(err)} errors, {len(warn)} warnings")
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                       "-p", "test_history_routes.py"], cwd=ROOT).returncode:
+        err.append("study and hypothesis history checks failed")
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
+                       "-p", "test_evolution.py"], cwd=ROOT).returncode:
+        err.append("evidence replay checks failed")
+    print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
     for w in warn[:15]:

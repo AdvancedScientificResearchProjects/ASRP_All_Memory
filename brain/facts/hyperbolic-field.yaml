@@ -51,7 +51,6 @@ facts:
   say_ru: Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература,
     не публикация ASRP.
   supersedes: hyperbolic-field.zafar-doi-not-asrp@2026-12-20
-  origin: closed ASRP materials
   also:
   - https://api.crossref.org/works/10.3390/bios13060595
   - https://pubmed.ncbi.nlm.nih.gov/37366960/

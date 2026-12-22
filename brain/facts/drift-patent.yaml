@@ -1,0 +1,16 @@
+entity: drift-patent
+visibility: public
+facts:
+- id: drift-patent.application-number
+  claim: The ASRP Patents Hub lists ASRP.drift under Kazakhstan patent application number KZ 2026/0347.1.
+  status: proven
+  source: sources/legal/patents-hub/docs/applications/kz-2026-0347-1.md:9
+  also:
+  - sources/legal/patents-hub/docs/applications/kz-2026-0347-1.md:29
+  as_of: '2026-07-14'
+  checked: '2026-12-21'
+  external: caveat
+  say_en: The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant.
+  say_ru: В хабе патентов ASRP для ASRP.drift указана заявка KZ 2026/0347.1. Сам номер заявки не подтверждает выдачу патента.
+  supersedes: null
+  origin: agent:2026-12-21

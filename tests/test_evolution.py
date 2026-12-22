@@ -1,7 +1,7 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from tools.evolution import journal, replay, validate
+from tools.evolution import journal, replay, validate, record_dates
 
 
 def row(n=1, event="documented", **extra):
@@ -30,6 +30,24 @@ class HistoryTest(unittest.TestCase):
             self.assertIsNone(fold(row(), self.review, access=gate)["rank"])
         for patch in [dict(support="partial"), dict(availability="pointer_off"), dict(preferred=False)]:
             self.assertEqual(fold(row(), self.review | patch)["rank"], "normal")
+
+    def test_another_source_cannot_extend_an_editorial_choice(self):
+        later = self.review | row(3, "reviewed") | {
+            "source": "second", "link": "https://example.org/second", "preferred": False,
+        }
+        for due, expected in [(None, "normal"), ("2026-02-13", "normal"),
+                              ("2026-02-14", "normal"), ("2026-02-15", "preferred")]:
+            selected = self.review.copy()
+            if due:
+                selected["review_due"] = due
+            else:
+                del selected["review_due"]
+            with self.subTest(review_due=due):
+                state = fold(row(), selected, later)
+                self.assertEqual(state["freshness"], "fresh")
+                self.assertEqual(state["rank"], expected)
+                renewed = later | {"preferred": True}
+                self.assertEqual(fold(row(), selected, renewed)["rank"], "preferred")
 
     def test_retraction(self):
         old = [row(), self.review]
@@ -91,3 +109,24 @@ class HistoryTest(unittest.TestCase):
                 events = [row(i, event, registered_before_data=True)
                           for i, event in enumerate(scenario, start=1)]
                 self.assertEqual(fold(*events)["evidence"] == "E3", scenario == order)
+
+class EvidenceDates(unittest.TestCase):
+    def test_date_meanings_and_precision(self):
+        for ru in (False, True):
+            for as_of in ("2024", "2024-07", "2024-07-04"):
+                text = record_dates(dict(as_of=as_of, checked="2026-11-20"), "2026-12-21",
+                                    lambda en, translated: translated if ru else en)
+                self.assertEqual(text.split(" · "), [
+                    ("Дата факта" if ru else "Fact as of") + " (`as_of`) " + as_of,
+                    ("Сверка с источником" if ru else "Source checked") + " 2026-11-20",
+                    ("Срез журнала" if ru else "Journal cutoff") + " 2026-12-21"])
+
+    def test_no_substitution_or_invalid_dates(self):
+        en = lambda text, _: text
+        text = record_dates({}, "2026-12-21", en)
+        self.assertEqual(text.count("—"), 2)
+        self.assertIn("Source checked 2024-02-29", record_dates(
+            {"last_verified_at": "2024-02-29"}, "2026-12-21", en))
+        for invalid in ("2023-02-29", "2024-13", "2026 an annotation"):
+            with self.assertRaises(ValueError):
+                record_dates({"as_of": invalid}, "2026-12-21", en)

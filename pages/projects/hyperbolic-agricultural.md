@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `hyperbolic-agricultural` · kind `project` · 38 public facts (15 documented, 18 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-agricultural.yaml`](../../brain/facts/hyperbolic-agricultural.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#agricultural-study--hyperbolic-agricultural) · [chronology](../chronology.md) (4 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
+
+> Study history · [English](../../views/evolution/study-hyperbolic-agricultural.md) · [Русский](../../views/ru/evolution/study-hyperbolic-agricultural.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field agricultural study

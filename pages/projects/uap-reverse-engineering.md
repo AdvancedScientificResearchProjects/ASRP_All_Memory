@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `uap-reverse-engineering` · kind `project` · 34 public facts (14 documented, 15 stated, 5 open, 0 refuted) in [`brain/facts/uap-reverse-engineering.yaml`](../../brain/facts/uap-reverse-engineering.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#uap-reverse-engineering-study--uap-reverse-engineering) · [chronology](../chronology.md) (2 dated events) · research context: [Taraz sky observation (1998) and UAP archives](../context/taraz-sighting-and-archives.md), [ECP session with percipients](../context/uap-ecp-percipient-protocol.md), [Fragment UAP-FRAG-001](../context/uap-fragment-material-analysis.md)
+
+> Study history · [English](../../views/evolution/study-uap-reverse-engineering.md) · [Русский](../../views/ru/evolution/study-uap-reverse-engineering.md)
+
 <!-- /build_public:nav -->
 
 # UAP Reverse Engineering Study

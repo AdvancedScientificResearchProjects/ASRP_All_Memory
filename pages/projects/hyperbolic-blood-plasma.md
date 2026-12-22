@@ -19,6 +19,10 @@ visibility: public
 
 > Neuron `hyperbolic-blood-plasma` · kind `project` · 41 public facts (17 documented, 17 stated, 6 open, 1 refuted) in [`brain/facts/hyperbolic-blood-plasma.yaml`](../../brain/facts/hyperbolic-blood-plasma.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#blood-plasma-study--hyperbolic-blood-plasma) · [chronology](../chronology.md) (2 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md), [Vision-model image scoring in ASRP experiments](../context/llm-blind-image-scoring.md)
+
+> Study history · [English](../../views/evolution/study-hyperbolic-blood-plasma.md) · [Русский](../../views/ru/evolution/study-hyperbolic-blood-plasma.md)
+
 > Fact dates (`as_of`). The `updated` field dates the page. [Data collection](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24) 2026-01-24 · [Reported vote](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-2) 2026-11-19 · [Quoted p-value](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue) 2026-11-19 · [Recalculation](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) 2026-12-21
 
 <!-- /build_public:nav -->

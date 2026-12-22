@@ -1,0 +1,61 @@
+row_type	schema_type	entity	property	numerator	denominator	property_rows
+type	application			2	6	2
+type_property	application		application_id	2	2	2
+type_property	application		application_stage	0	2	0
+type_property	application		filing_date	0	2	0
+entity_property	application	drift-patent	application_id	1	1	1
+entity_property	application	drift-patent	application_stage	0	1	0
+entity_property	application	drift-patent	filing_date	0	1	0
+entity_property	application	gfs-patent	application_id	1	1	1
+entity_property	application	gfs-patent	application_stage	0	1	0
+entity_property	application	gfs-patent	filing_date	0	1	0
+type	course			35	42	51
+type_property	course		course_stage	14	14	16
+type_property	course		lesson_count	7	14	17
+type_property	course		module_count	14	14	18
+entity_property	course	ai-agents	course_stage	1	1	1
+entity_property	course	ai-agents	lesson_count	1	1	2
+entity_property	course	ai-agents	module_count	1	1	3
+entity_property	course	artifacts	course_stage	1	1	2
+entity_property	course	artifacts	lesson_count	1	1	2
+entity_property	course	artifacts	module_count	1	1	2
+entity_property	course	body-building	course_stage	1	1	1
+entity_property	course	body-building	lesson_count	0	1	1
+entity_property	course	body-building	module_count	1	1	1
+entity_property	course	breathing-practices	course_stage	1	1	2
+entity_property	course	breathing-practices	lesson_count	1	1	1
+entity_property	course	breathing-practices	module_count	1	1	2
+entity_property	course	communication-protocols	course_stage	1	1	1
+entity_property	course	communication-protocols	lesson_count	0	1	1
+entity_property	course	communication-protocols	module_count	1	1	1
+entity_property	course	embedded-systems	course_stage	1	1	1
+entity_property	course	embedded-systems	lesson_count	1	1	1
+entity_property	course	embedded-systems	module_count	1	1	1
+entity_property	course	extrasensory	course_stage	1	1	1
+entity_property	course	extrasensory	lesson_count	1	1	1
+entity_property	course	extrasensory	module_count	1	1	1
+entity_property	course	finsler-geometry	course_stage	1	1	1
+entity_property	course	finsler-geometry	lesson_count	0	1	1
+entity_property	course	finsler-geometry	module_count	1	1	1
+entity_property	course	lucid-dreams	course_stage	1	1	1
+entity_property	course	lucid-dreams	lesson_count	1	1	1
+entity_property	course	lucid-dreams	module_count	1	1	1
+entity_property	course	microelectronics	course_stage	1	1	1
+entity_property	course	microelectronics	lesson_count	0	1	2
+entity_property	course	microelectronics	module_count	1	1	1
+entity_property	course	robotics	course_stage	1	1	1
+entity_property	course	robotics	lesson_count	0	1	1
+entity_property	course	robotics	module_count	1	1	1
+entity_property	course	rtos-embedded-os	course_stage	1	1	1
+entity_property	course	rtos-embedded-os	lesson_count	0	1	1
+entity_property	course	rtos-embedded-os	module_count	1	1	1
+entity_property	course	security-ssh-debugging	course_stage	1	1	1
+entity_property	course	security-ssh-debugging	lesson_count	0	1	1
+entity_property	course	security-ssh-debugging	module_count	1	1	1
+entity_property	course	tarot	course_stage	1	1	1
+entity_property	course	tarot	lesson_count	1	1	1
+entity_property	course	tarot	module_count	1	1	1
+type	study			0	2	0
+type_property	study		study_stage	0	2	0
+entity_property	study	global-forecasting-system	study_stage	0	1	0
+entity_property	study	hyperbolic-platform	study_stage	0	1	0

@@ -39,3 +39,9 @@
 
 </details>
 
+<details><summary><b>Патентная заявка ASRP.drift (Казахстан)</b> (1)</summary>
+
+- В хабе патентов ASRP для ASRP.drift указана заявка KZ 2026/0347.1. Сам номер заявки не подтверждает выдачу патента. (на 2026-07-14, Patents Hub) <sub>[drift-patent.application-number](../../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+
+</details>
+

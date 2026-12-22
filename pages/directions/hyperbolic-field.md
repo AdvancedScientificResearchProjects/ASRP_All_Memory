@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `hyperbolic-field` · kind `direction` · 4 public facts (1 documented, 1 stated, 2 open, 0 refuted) in [`brain/facts/hyperbolic-field.yaml`](../../brain/facts/hyperbolic-field.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#hyperbolic-field-research-direction--hyperbolic-field) · [research context](#research-context)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field

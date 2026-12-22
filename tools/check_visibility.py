@@ -172,6 +172,9 @@ def check(root, deny=None, key=None):
             err.append(f"V3 {rel(f)}:{fid}: supersedes a fact that is not public")
     for i, e in t.ents.items():
         texts.append((f"entities:{i}", " ".join(walk_strings(e)), False))
+    cf = ld(t.root / "brain/conflicts.yaml")  # ADR-0016: every string of the registry, rendered in a view or not
+    if cf:
+        texts.append(("brain/conflicts.yaml", "\n".join(walk_strings(cf)), False))
     extra = [t.root / n for n in ("README.md", "README.ru.md", "START.md", "AGENTS.md", "CLAUDE.md", "llms.txt", "log.md", "CITATION.cff", "CHANGELOG.md")]
     skip = ("sources", "private", ".git", "brain", "pages", "views")
     for x in sorted(t.root.iterdir()):

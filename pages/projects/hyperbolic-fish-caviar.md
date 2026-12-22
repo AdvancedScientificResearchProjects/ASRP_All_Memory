@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `hyperbolic-fish-caviar` · kind `project` · 2 public facts (1 documented, 0 stated, 0 open, 1 refuted) in [`brain/facts/hyperbolic-fish-caviar.yaml`](../../brain/facts/hyperbolic-fish-caviar.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Study history · [English](../../views/evolution/study-hyperbolic-fish-caviar.md) · [Русский](../../views/ru/evolution/study-hyperbolic-fish-caviar.md)
+
 <!-- /build_public:nav -->
 
 # Hyperbolic field fish caviar study

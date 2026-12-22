@@ -36,6 +36,9 @@ One list, one row per thing you can think about. `id` is stable, kebab-case, nev
 `<corner>:<local-id>`, `home` = the corner's `knowledge/findings.yaml`; memory never edits it — ADR-0006 D1, D3,
 [knowledge standard](knowledge-standard.md) §11). A source stays kind `work`.
 
+`v1_extra` (and `v1`): paths of the neuron in the retired v1 map (`maps/…`, old `pages/…`); a record of origin. Most do
+not exist in this tree (there is no `maps/`); an old `pages/…` path may coincide with a current page — do not rely on them.
+
 Retired ids: a neuron folded into another keeps its id in the parent's `folded` list and in `rules/id-aliases.yaml`
 (`id`, `folded_into`, `name`, `kind`); the id is never reused (ADR-0010 D3; `tools/check.py` verifies).
 
@@ -51,7 +54,7 @@ facts:
                                          # open (unclear/contested) | refuted (documents contradict)
     source: sources/<submodule>/<file>.md:41
     also: [ext/<repo>/README.md:57]
-    as_of: 2026-06-06                    # date the claim is true for
+    as_of: 2026-06-06                    # date or period described by the record
     checked: 2026-11-19                  # last check against the source
     external: caveat                     # ok | caveat | no   — may it be said outside
     say_en: "Patent applications are filed by the inventors as individuals."
@@ -95,6 +98,11 @@ personal data — never (rules/memory-policy.md).
   Keep alias targets current. The export resolves public aliases through `fact_aliases` in JSON and
   `sameAs` in JSON-LD, and provides the retired ID anchor on the current fact card. Keep `id@as_of`
   in `supersedes` for a version of the same fact.
+- A dated reference records the intended predecessor. Several edits can share the same
+  `id@as_of`, and a correction can move `as_of` to an earlier date. The date describes the
+  subject of the record. Use Git history for the order of edits. To cite exact wording,
+  include the commit SHA and the fact ID. Check the predecessor in that revision before
+  attributing a previous status. A missing snapshot leaves the previous wording unknown.
 
 ## 3. Strong synapses — `brain/links/strong.yaml` (canon, curated)
 ```yaml
