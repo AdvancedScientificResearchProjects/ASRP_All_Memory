@@ -9,7 +9,7 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
   thesis: null
   note: URL response.
