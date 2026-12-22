@@ -2665,7 +2665,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-science.s-jrn-4"
      },
-     "value": "2027-05-18"
+     "value": "2027-06-20"
     },
     {
      "@type": "PropertyValue",
@@ -6313,7 +6313,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-chrono-regulatory.caveat-no-ethics"
      },
-     "value": "2027-12-20"
+     "value": "2027-12-22"
     },
     {
      "@type": "PropertyValue",
@@ -22012,13 +22012,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-science.md#asrp-science.s-jrn-4"
    },
    "identifier": "asrp-science.s-jrn-4",
-   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; the article does not state whether ethical approval or informed consent from donors was obtained; the patent is an application not granted; OSF yeast unavailable (HTTP 401).",
+   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-003",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/asrp-science.s-jrn-4",
    "sameAs": [],
    "isPartOf": {
@@ -22064,13 +22064,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-science.md#asrp-science.self-published-journal"
    },
    "identifier": "asrp-science.self-published-journal",
-   "text": "ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; peer review is stated but no reviewers, dates or ISSN are in the journal repo - do NOT write 'peer-reviewed'.",
+   "text": "ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review report, submission date or acceptance date, and no ISSN was found - peer review is not documented; do NOT write 'peer-reviewed'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-001",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/asrp-science.self-published-journal",
    "sameAs": [],
    "isPartOf": {
@@ -33166,13 +33166,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics"
    },
    "identifier": "pub-chrono-regulatory.caveat-no-ethics",
-   "text": "Article 003 does not state whether ethical approval or informed consent from donors was obtained.",
+   "text": "Article 003 says in its section 10 that no ethics-committee approval and no documented informed donor consent are on record for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-chrono-regulatory"
    },
    "citation": "https://doi.org/10.66082/asrp-2026-003",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-20",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/pub-chrono-regulatory.caveat-no-ethics",
    "sameAs": [],
    "isPartOf": {
