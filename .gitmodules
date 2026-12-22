@@ -62,3 +62,7 @@
 	url = ../ASRP_All_Memory_Sensitive.git
 	update = none
 	branch = main
+[submodule "sources/science-documents"]
+	path = sources/science-documents
+	url = ../ASRP_ASRP.science_Documents.git
+	update = none

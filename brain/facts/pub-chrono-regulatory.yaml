@@ -303,6 +303,7 @@ facts:
   source: https://doi.org/10.66082/asrp-2026-003
   also:
   - closed ASRP materials
+  - sources/science-documents/guide/ETHICS.md:15
   as_of: '2026-11-19'
   checked: '2026-12-22'
   external: caveat
