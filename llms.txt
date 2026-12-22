@@ -638,7 +638,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-blood-plasma.oq-blp-3 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-4 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.oq-blp-7 | 2026-11-19 | 2026-11-19 | — | unverifiable |
-| hyperbolic-blood-plasma.osf-prereg-8q42f | 2026-11-19 | 2026-11-20 | — | unverifiable |
+| hyperbolic-blood-plasma.osf-prereg-8q42f | 2026-11-19 | 2026-12-22 | — | unverifiable |
 | hyperbolic-blood-plasma.readme-no-coagulation-measure | 2026-11-20 | 2026-12-13 | — | unverifiable |
 | hyperbolic-blood-plasma.reanalysis-selection | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.reanalysis-tail | 2026-12-21 | 2026-12-21 | — | unverifiable |

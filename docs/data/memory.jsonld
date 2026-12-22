@@ -27030,13 +27030,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f"
    },
    "identifier": "hyperbolic-blood-plasma.osf-prereg-8q42f",
-   "text": "The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).",
+   "text": "The plasma study's registration file gives osf.io/8q42f as the OSF project ID and 10.17605/OSF.IO/GWA9E as the registration DOI (archived as osf-registrations-gwa9e-v1); the two identifiers differ.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/OSF_PREREGISTRATION.md#L13",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-22",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.osf-prereg-8q42f",
    "sameAs": [],
    "isPartOf": {

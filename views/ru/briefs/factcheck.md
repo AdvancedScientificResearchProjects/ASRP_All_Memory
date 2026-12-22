@@ -132,7 +132,7 @@
 </details>
 
 
-## Противоречия (15)
+## Противоречия (16)
 
 Факты, в тексте которых сказано, что источники расходятся, противоречат друг другу или не сведены (отобраны по формулировке).
 
@@ -158,6 +158,12 @@
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
 
 - В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции). (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
+
+- У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E). (с оговоркой) <sub>[hyperbolic-blood-plasma.osf-prereg-8q42f](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)</sub>
 
 </details>
 

@@ -2,12 +2,16 @@ entity: hyperbolic-blood-plasma
 visibility: public
 facts:
 - id: hyperbolic-blood-plasma.osf-prereg-8q42f
-  claim: The plasma registration is osf.io/8q42f (DOI 10.17605/OSF.IO/GWA9E).
+  claim: The plasma study's registration file gives osf.io/8q42f as the OSF project ID and 10.17605/OSF.IO/GWA9E as the
+    registration DOI (archived as osf-registrations-gwa9e-v1); the two identifiers differ.
   status: proven
   source: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:13
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:12
+  - sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md:20
   as_of: '2026-11-19'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  checked: '2026-12-22'
+  verified_by: agent:fable-audit-2026-12-22
   external: caveat
   say_en: The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E).
   say_ru: У исследования плазмы есть регистрация на OSF (10.17605/OSF.IO/GWA9E).

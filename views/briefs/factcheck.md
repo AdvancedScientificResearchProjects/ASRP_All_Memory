@@ -132,7 +132,7 @@ These records are marked external ok or caveat. Keep corrections, open questions
 </details>
 
 
-## Contradictions (15)
+## Contradictions (16)
 
 Facts whose text says that sources differ, contradict or are not reconciled (picked by wording).
 
@@ -170,6 +170,12 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 <details><summary><b>Hyperbolic field (research direction)</b> (1)</summary>
 
 - The yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21, while the plasma README says the studies are siblings and no code or data is imported; both can hold: a concept dependency, not a code import. (caveat) <sub>[hyperbolic-field.plasma-yeast-dependency](../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
+
+- The plasma study has an OSF registration (10.17605/OSF.IO/GWA9E). (caveat) <sub>[hyperbolic-blood-plasma.osf-prereg-8q42f](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.osf-prereg-8q42f)</sub>
 
 </details>
 
