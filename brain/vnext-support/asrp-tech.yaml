@@ -1,0 +1,147 @@
+format: asrp.memory/vnext-support-1
+entity: asrp-tech
+rows:
+- statement: asrp-tech.public-partner-count
+  slot: source
+  position: 0
+  revision: b078e0789df805a5a054fe6f16ee82b6be1dac3b7310ab3aee0517c57bfc8684
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.events-page-gfs-hackathon-demonstration
+  slot: source
+  position: 0
+  revision: 3c9f299bee1f3db275f5a0e812ce4afce7fc7cb51cbd34dcf64ca9923e810686
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-journal-called-peer-reviewed
+  slot: source
+  position: 0
+  revision: 4dad594cd41cd486c325234d835f9c0b289c0e0fe15599f7196a38c753ffa426
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-gfs-two-descriptions
+  slot: source
+  position: 0
+  revision: 93512f40a5b7950b28a03013d0d8442ebab9da4887ccb72b778eb6ff3c749107
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-gfs-two-descriptions
+  slot: also
+  position: 0
+  revision: 93512f40a5b7950b28a03013d0d8442ebab9da4887ccb72b778eb6ff3c749107
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-collaborations-listed
+  slot: source
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: asrp-tech.site-collaborations-listed
+  slot: also
+  position: 0
+  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-about-scope
+  slot: source
+  position: 0
+  revision: 7bcf515af5646a54e26ad2f2fa1bf316a38926c7e3b81efc2c504ede57457acb
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-about-scope
+  slot: also
+  position: 0
+  revision: 7bcf515af5646a54e26ad2f2fa1bf316a38926c7e3b81efc2c504ede57457acb
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.site-events-2025-2026
+  slot: source
+  position: 0
+  revision: b2713e4ad5a456c666f102d55d289ebfb92779c52b69834fc34d12294a9f0414
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: asrp-tech.about-podcast-embed-2026-11-21
+  slot: source
+  position: 0
+  revision: 82f25218c7ec4c57cd2de382fb1857827a1bb0a50b84f815eeb83ef97252cdd5
+  source_id: s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: asrp-tech.about-podcast-embed-2026-11-21
+  slot: also
+  position: 0
+  revision: 82f25218c7ec4c57cd2de382fb1857827a1bb0a50b84f815eeb83ef97252cdd5
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
