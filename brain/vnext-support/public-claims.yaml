@@ -532,7 +532,7 @@ rows:
 - statement: public-claims.gfs-hackathon-win
   slot: source
   position: 0
-  revision: c17293ca169e32ae7695d25ffc5c0591e196d0894daa1509ac93c7a062d2d5f2
+  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -544,7 +544,7 @@ rows:
 - statement: public-claims.gfs-hackathon-win
   slot: also
   position: 0
-  revision: c17293ca169e32ae7695d25ffc5c0591e196d0894daa1509ac93c7a062d2d5f2
+  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
   source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
   support: partial
   availability: available
@@ -628,7 +628,7 @@ rows:
 - statement: public-claims.media-medical-title
   slot: source
   position: 0
-  revision: 660024302dd2d27762798b9d2922c674459917dd33fea697dfbec7bc65dbf3d1
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -640,7 +640,7 @@ rows:
 - statement: public-claims.media-medical-title
   slot: also
   position: 0
-  revision: 660024302dd2d27762798b9d2922c674459917dd33fea697dfbec7bc65dbf3d1
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
   source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
   support: partial
   availability: available
@@ -652,7 +652,7 @@ rows:
 - statement: public-claims.media-13-languages-100-articles
   slot: source
   position: 0
-  revision: fbdad72e023585e9f0f3cd55971a71d02e06008517c8277871d94023b69cdbf0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -664,7 +664,7 @@ rows:
 - statement: public-claims.media-13-languages-100-articles
   slot: also
   position: 0
-  revision: fbdad72e023585e9f0f3cd55971a71d02e06008517c8277871d94023b69cdbf0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
   source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
   support: not_supported
   availability: available
