@@ -1,0 +1,366 @@
+format: asrp.memory/vnext-support-1
+entity: pub-chrono-regulatory
+rows:
+- statement: pub-chrono-regulatory.doi-first-hyperbolic-pub
+  slot: source
+  position: 0
+  revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.doi-first-hyperbolic-pub
+  slot: also
+  position: 0
+  revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: website since 2026-07-19; Crossref deposit 2026-07-18; first hyperbolic publication; L615 DOI; L610 title,
+    three studies; L618 four authors; L609 self-published, no issue date deposited'
+- statement: pub-chrono-regulatory.caveat-affiliation-proprietary
+  slot: source
+  position: 0
+  revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.caveat-affiliation-proprietary
+  slot: also
+  position: 0
+  revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.caveat-p-0.027-multiplicity
+  slot: source
+  position: 0
+  revision: c61e71e9a0c1d78d7f11f5ee3527a364184a3d7334d29ea1558bb2c970ab011f
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.caveat-p-0.027-multiplicity
+  slot: also
+  position: 0
+  revision: c61e71e9a0c1d78d7f11f5ee3527a364184a3d7334d29ea1558bb2c970ab011f
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: p=0.027; multiplicity; exploratory; 11/19; L622 text calls its result preliminary; no p-value or multiplicity
+    text'
+- statement: pub-chrono-regulatory.caveat-yeast-ch17
+  slot: source
+  position: 0
+  revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.caveat-yeast-ch17
+  slot: also
+  position: 0
+  revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.caveat-plants-rct-empty
+  slot: source
+  position: 0
+  revision: 5f45129b7b9c0ef4152b7a20c46f3c7dc6de0b4cf0baeb8165170b8c0c1bc19f
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.caveat-plants-rct-empty
+  slot: also
+  position: 0
+  revision: 5f45129b7b9c0ef4152b7a20c46f3c7dc6de0b4cf0baeb8165170b8c0c1bc19f
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.published-2026-07-19
+  slot: source
+  position: 0
+  revision: f4351cc356d66213fedf2984baaa2524bb5f9bb95982f1bb25d3fab9b19d41e4
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.self-verdict-not-proof
+  slot: source
+  position: 0
+  revision: 771f2bc040eea10797fc8abcd839719873817472ef93db8ead0a1c582adb2137
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.self-verdict-not-proof
+  slot: also
+  position: 0
+  revision: 771f2bc040eea10797fc8abcd839719873817472ef93db8ead0a1c582adb2137
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: quoted verdict wording; abstract and conclusion; expanded sample etc.; L622 caveat: text itself calls result
+    preliminary'
+- statement: pub-chrono-regulatory.plasma-method-as-stated
+  slot: source
+  position: 0
+  revision: c324edba8d047f2070f4d16682dcd076609130bd6067a4c2fede69ff79a39280
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.plasma-method-as-stated
+  slot: also
+  position: 0
+  revision: c324edba8d047f2070f4d16682dcd076609130bd6067a4c2fede69ff79a39280
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.priming-finding
+  slot: source
+  position: 0
+  revision: a2063c6077566931da055c0070e4abec8a78bcfecf7da3f74bacd1d7ecf20f90
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.priming-finding
+  slot: also
+  position: 0
+  revision: a2063c6077566931da055c0070e4abec8a78bcfecf7da3f74bacd1d7ecf20f90
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.yeast-numbers-and-negative
+  slot: source
+  position: 0
+  revision: ff0457c703ac4df20c56bb29046a8a8e33a2058ae1608a8cb0e6fa9cbe8ea333
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.yeast-numbers-and-negative
+  slot: also
+  position: 0
+  revision: ff0457c703ac4df20c56bb29046a8a8e33a2058ae1608a8cb0e6fa9cbe8ea333
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.plants-biomass-and-microscopy
+  slot: source
+  position: 0
+  revision: 28ef7fae0d2938ebad2507bc264b98a205e661d59169d75f99318861b33d80d7
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.plants-biomass-and-microscopy
+  slot: also
+  position: 0
+  revision: 28ef7fae0d2938ebad2507bc264b98a205e661d59169d75f99318861b33d80d7
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.percipient-at-chance
+  slot: source
+  position: 0
+  revision: 555cd122a28044f8fcfb022778a044685dd266efce0ea2a47cd06029a6e4e44a
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page returned only site shell, no article text
+- statement: pub-chrono-regulatory.percipient-at-chance
+  slot: also
+  position: 0
+  revision: 555cd122a28044f8fcfb022778a044685dd266efce0ea2a47cd06029a6e4e44a
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text
+- statement: pub-chrono-regulatory.scale-gap-radical-pair
+  slot: source
+  position: 0
+  revision: 8123df04aee6568d5fc530bb52f28c9fb5e98586df2bcb9d5afb857b4cacd760
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL is a JS page (no article text)
+- statement: pub-chrono-regulatory.scale-gap-radical-pair
+  slot: also
+  position: 0
+  revision: 8123df04aee6568d5fc530bb52f28c9fb5e98586df2bcb9d5afb857b4cacd760
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: radical pairs; 10 ppm; +83%/+55%; metadata.yaml:615 gives only DOI/title of article 003'
+- statement: pub-chrono-regulatory.rejects-water-memory-morphic
+  slot: source
+  position: 0
+  revision: a816b4f860b5832a4ad093632d922bbd995875f7cb68dd1ec4affa0cf7a956bb
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL is a JS page (no article text)
+- statement: pub-chrono-regulatory.rejects-water-memory-morphic
+  slot: also
+  position: 0
+  revision: a816b4f860b5832a4ad093632d922bbd995875f7cb68dd1ec4affa0cf7a956bb
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: section 7 content; Cowan 2005; Maddox 1981; metadata.yaml:615 gives only DOI/title; no section 7 text'
+- statement: pub-chrono-regulatory.nine-limitations
+  slot: source
+  position: 0
+  revision: 8c2d328d98de67c8ed094dc17bd47d5028391272ecd3c5472c4e30c4e1f25472
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL is a JS page (no article text)
+- statement: pub-chrono-regulatory.nine-limitations
+  slot: also
+  position: 0
+  revision: 8c2d328d98de67c8ed094dc17bd47d5028391272ecd3c5472c4e30c4e1f25472
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: nine limitations; 53 refs; closed emitter; metadata.yaml:615 gives only DOI/title; no section 8 text'
+- statement: pub-chrono-regulatory.caveat-no-ethics
+  slot: source
+  position: 0
+  revision: 37dbbe7e125fc1aabe454455b469ec9826e26234cb9e5b9293bab70b4ef512a0
+  source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL is a JS page (no article text)

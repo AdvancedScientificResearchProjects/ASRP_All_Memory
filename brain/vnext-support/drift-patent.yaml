@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: drift-patent
+rows:
+- statement: drift-patent.application-number
+  slot: source
+  position: 0
+  revision: 351def82f3455ab467e61d01963c171c878144614e89571bfd7390801a17c153
+  source_id: s-caa15b680eb766b3ebfc64ce73171522ab0fae3d6a24fc77eef59e86b96ef827
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 9 heading: KZ 2026/0347.1 - ASRP.drift'
+- statement: drift-patent.application-number
+  slot: also
+  position: 0
+  revision: 351def82f3455ab467e61d01963c171c878144614e89571bfd7390801a17c153
+  source_id: s-da1f10b504da757d9ecc79b2fc476321f890cf56a3ee68ab2f740c6d525e24dc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 29: Application number KZ 2026/0347.1; line 35 family ASRP.drift'
