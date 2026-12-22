@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-babcock-2024-superradiance
+rows:
+- statement: ref-babcock-2024-superradiance.record
+  slot: source
+  position: 0
+  revision: 66d8bad6d51f35e88ad6fd77b7cd69252c5be6f8ecaf4f36141dbdce5edf5985
+  source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-babcock-2024-superradiance.record
+  slot: also
+  position: 0
+  revision: 66d8bad6d51f35e88ad6fd77b7cd69252c5be6f8ecaf4f36141dbdce5edf5985
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: ref-babcock-2024-superradiance.finding
+  slot: source
+  position: 0
+  revision: dc8ede42d5cdeb0e49eb27f7bc7d8b8fbf77014f340d845f297a2b02570ce5f8
+  source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-babcock-2024-superradiance.finding
+  slot: also
+  position: 0
+  revision: dc8ede42d5cdeb0e49eb27f7bc7d8b8fbf77014f340d845f297a2b02570ce5f8
+  source_id: s-95018ef38fb67db0d289c3563e50f179234d6269921923c31a2cbb1045ede975
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-babcock-2024-superradiance.reading
+  slot: source
+  position: 0
+  revision: d66947406f13ac746a906330e02422aa2035360f1842b041ecb95ca960d25a62
+  source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

@@ -1,0 +1,115 @@
+format: asrp.memory/vnext-support-1
+entity: ai-agents
+rows:
+- statement: ai-agents.catalogue-card-2026-07-09
+  slot: source
+  position: 0
+  revision: 76c004db08d82bb74fafd9584aeb0257db05d6d38e6e928d2852a6e8b7d4d261
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: ai-agents.catalogue-card-2026-07-09
+  slot: also
+  position: 0
+  revision: 76c004db08d82bb74fafd9584aeb0257db05d6d38e6e928d2852a6e8b7d4d261
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-aba927bfa74aa771399a30cf19e205ecbcee1924fb6d35c6833d55edae21c03a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: 7 modules/26 lessons; 8-module discrepancy; site arcanum12th link; L6 "status: on-sale", L7-8 group ai,
+    frame technical; L10 arcanum12th URL'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-225846f559afbaf3ec5385af7b53b5aac230ee45ed9ecf7b23f489f0acea4d4a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale status; group/frame; 7 modules, 26 lessons; 8-module note; L10 url_en arcanum12th.education course
+    page'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-5b8f1145762066b4440ec00fbe99003dff9e3b6456f12c743e5f675f65c4ae79
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale status; group/frame; 8-module RU note; L46-50 lessons 26, modules 7, source: site'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-1bf363b8f9b93e871014ba827c4900f0fe9b7a08f2903737b81358fedd9fbdcd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale status; group/frame; 8-module RU note; L49 "value: 7" modules, source site; L46 lessons 26'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-4aed3bf62719dc04e210316f2f21bc77b361e6e79c1bb1cd53f2f744c3dd835e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale status; 26 lessons; 8-module note; L28 "source: site", L30-43 seven program items listed'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale status; group/frame; 7 modules, 26 lessons; 8-module note; L31 "counts re-checked on the school
+    website on 2026-12-21"'
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  slot: also
+  position: 5
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  source_id: s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on-sale; group/frame; catalog lists 7 modules 26 lessons figures; L173-175 both pages show/list 7 modules;
+    description says "8 модулей, 26 уроков"; catalog lists 7; checked 2026-12-21'

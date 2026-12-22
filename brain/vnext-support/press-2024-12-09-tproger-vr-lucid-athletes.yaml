@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: press-2024-12-09-tproger-vr-lucid-athletes
+rows:
+- statement: press-2024-12-09-tproger-vr-lucid-athletes.what
+  slot: source
+  position: 0
+  revision: 9c1578c38eb18fd449eb99b9f78d25e027d8c3c7e257923e0c3ead0b035b0de5
+  source_id: s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

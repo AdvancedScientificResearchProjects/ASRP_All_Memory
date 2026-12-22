@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: ref-voss-2009-lucid-dreaming
+rows:
+- statement: ref-voss-2009-lucid-dreaming.doi
+  slot: source
+  position: 0
+  revision: f605a9cd9d7dad183886f2a6692ebbc197be547b90e48b4eb7b4c82096629e7e
+  source_id: s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

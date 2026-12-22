@@ -172,6 +172,56 @@ def reverse(graph):
         raise Invalid("Неполная структура графа") from error
 
 
+VERDICTS = {
+    "support": ("supports", "partial", "not_supported", "unknown", "not_applicable"),
+    "availability": ("available", "unavailable", "pointer_off", "unknown"),
+    "inferred": (True, False, None),
+}
+RANKS = (None, "normal", "preferred", "deprecated")
+
+
+def one_of(value, allowed):
+    require(any(type(value) is type(a) and value == a for a in allowed))
+
+
+def default_verdicts(graph):
+    """Копия графа, где вердикты рёбер и ранг сброшены к значениям проекции. Значения проверяются."""
+    plain = deepcopy(graph)
+    for statement in plain["statements"]:
+        one_of(statement["rank"], RANKS)
+        statement["rank"] = None
+        evidence = statement["evidence"]
+        require(isinstance(evidence, dict))
+        for slot in ("source", "also"):
+            if slot not in evidence or evidence[slot] is None:
+                continue
+            edges = [evidence[slot]] if slot == "source" else evidence[slot]
+            require(isinstance(edges, list))
+            for edge in edges:
+                require(isinstance(edge, dict))
+                for name, allowed in VERDICTS.items():
+                    require(name in edge)
+                    one_of(edge[name], allowed)
+                edge.update(support="unknown", availability="unknown", inferred=None)
+    return plain
+
+
+def downgrade(graph):
+    """Как reverse, но без вердиктов рёбер (support, availability, inferred) и rank: v-next -> v2.
+
+    Контрольная сумма проверяется по входу. Всё остальное сверяется строго:
+    повторная проекция сравнивается с графом, где эти поля сброшены к умолчаниям.
+    """
+    try:
+        require(isinstance(graph, dict) and graph.get("format") == FORMAT)
+        require(digest({k: v for k, v in graph.items() if k != "checksum"}) == graph["checksum"])
+        plain = default_verdicts(graph)
+        plain["checksum"] = digest({k: v for k, v in plain.items() if k != "checksum"})
+        return reverse(plain)
+    except (KeyError, TypeError, IndexError) as error:
+        raise Invalid("Неполная структура графа") from error
+
+
 def transform(mode, data):
     if mode == "reverse":
         result = reverse(load(data))
