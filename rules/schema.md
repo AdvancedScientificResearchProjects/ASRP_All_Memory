@@ -328,6 +328,21 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
   оценка утверждения целиком). Они не отображаются на вердикты связей
   `evidence.*.support`.
 
+### Параллельная выдача v2 и флаг переключения (vnext-switch)
+
+Шаг 4 переноса. `python3 tools/vnext_corpus.py --emit [--out DIR]` собирает v2-дерево каждого публичного
+документа только из `brain/vnext` (`migrate_vnext.downgrade`: вердикты рёбер и ранг игнорируются;
+исключённые документы копируются как есть). Без `--out` выдача идёт во временный каталог и сравнивается
+с `brain/facts`; с `--out DIR` пишется `DIR/brain/facts/*.yaml`. `brain/facts` команда не перезаписывает никогда
+(`DIR` внутри `brain/facts` или выше него отклоняется).
+
+`check.py --schema` и `build_public.py --check` (через `vnext_corpus.check`) сверяют типизированное равенство
+`emit(копия)` и `brain/facts`: одна ошибка на расходящийся документ.
+
+`rules/vnext-switch.yaml`: единственный ключ `canonical`, значения `v2` или `vnext`; иное значение, лишний ключ
+или отсутствие файла дают ошибку проверки. Пока `canonical: v2`, поведение остальных инструментов не меняется.
+Значение `vnext` включает отдельный PR переключения (шаг 6).
+
 ### Вердикты по рёбрам (vnext-support)
 
 Вердикт «тезис — источник» хранится отдельно от копии: `brain/vnext-support/<entity>.yaml`,

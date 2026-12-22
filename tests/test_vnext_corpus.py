@@ -16,6 +16,7 @@ REAL = Path(__file__).resolve().parents[1]
 def tree(root, docs, exclusions=None):
     (root / "brain/facts").mkdir(parents=True)
     (root / "rules").mkdir()
+    (root / "rules/vnext-switch.yaml").write_text("canonical: v2\n", encoding="utf-8")
     for name, doc in docs.items():
         (root / "brain/facts" / name).write_bytes(m.dump(doc))
     if exclusions is not None:
@@ -29,6 +30,7 @@ class RealTree(unittest.TestCase):
         n = len(list((REAL / "brain/facts").glob("*.yaml")))
         self.assertEqual(metrics["documents"] + metrics["excluded"], n)
         self.assertEqual(metrics["h_equal"], metrics["documents"])
+        self.assertEqual((metrics["emit_mismatch"], metrics["canonical"]), (0, "v2"))
         self.assertLessEqual(metrics["byte_equal"], metrics["documents"])
 
 
@@ -161,6 +163,101 @@ class Synthetic(unittest.TestCase):
         self.assertTrue(vc.write(self.root))
         self.assertFalse((self.root / "brain/vnext").exists())
 
+
+class Emit(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name).resolve()
+        self.addCleanup(self.tmp.cleanup)
+
+    def test_real_corpus_emit_equals_facts(self):
+        files, errs = vc.emit(REAL)
+        self.assertEqual(errs, [])
+        paths, _ = vc.fact_files(REAL)
+        self.assertEqual(sorted(files), sorted(p.relative_to(REAL).as_posix() for p in paths))
+        for p in paths:
+            rel = p.relative_to(REAL).as_posix()
+            self.assertEqual(m.digest(m.load(files[rel])), m.digest(m.load(p.read_bytes())), rel)
+
+    def test_emit_ignores_verdicts(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        files, errs = vc.emit(self.root)
+        self.assertEqual(errs, [])
+        self.assertEqual(m.digest(m.load(files["brain/facts/catalog.yaml"])), m.digest(sample()))
+
+    def _seal(self, graph):
+        graph["checksum"] = m.digest({k: v for k, v in graph.items() if k != "checksum"})
+        return graph
+
+    def test_sealed_tampered_copy_is_one_error(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        copy = self.root / "brain/vnext/catalog.yaml"
+        graph = m.load(copy.read_bytes())
+        graph["statements"][0]["claim"] = "tampered"
+        copy.write_bytes(m.dump(self._seal(graph)))
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(len([e for e in errs if "brain/vnext/catalog.yaml" in e or "facts/catalog.yaml" in e]), 1)
+        self.assertEqual(metrics["reverse_mismatch"], 1)
+
+    def test_emit_mismatch_is_one_error_per_document(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        other = sample()
+        other["facts"][0]["claim"] = "other"
+        real = vc.emit_graph
+        vc.emit_graph = lambda graph: m.dump(other)
+        self.addCleanup(setattr, vc, "emit_graph", real)
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["emit_mismatch"], 1)
+        self.assertEqual([e for e in errs if "emit(" in e], [e for e in errs])
+        self.assertEqual(len(errs), 1)
+
+    def test_emit_out_dir_never_touches_facts(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        before = (self.root / "brain/facts/catalog.yaml").read_bytes()
+        files, _ = vc.emit(self.root)
+        self.assertEqual((self.root / "brain/facts/catalog.yaml").read_bytes(), before)
+        self.assertEqual(list(files), ["brain/facts/catalog.yaml"])
+
+    def test_excluded_source_is_copied_as_is(self):
+        bad = sample()
+        bad["facts"][0]["status"] = "bogus"
+        tree(self.root, {"catalog.yaml": sample(), "bad.yaml": bad},
+             "- path: brain/facts/bad.yaml\n  reason: unknown status\n")
+        vc.write(self.root)
+        files, errs = vc.emit(self.root)
+        self.assertEqual(errs, [])
+        self.assertEqual(files["brain/facts/bad.yaml"], (self.root / "brain/facts/bad.yaml").read_bytes())
+
+
+class Switch(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name).resolve()
+        self.addCleanup(self.tmp.cleanup)
+        (self.root / "rules").mkdir()
+
+    def put(self, text):
+        (self.root / "rules/vnext-switch.yaml").write_text(text, encoding="utf-8")
+        return vc.switch(self.root)
+
+    def test_real_flag_is_v2(self):
+        self.assertEqual(vc.switch(REAL), ("v2", []))
+
+    def test_valid_values(self):
+        self.assertEqual(self.put("canonical: vnext\n"), ("vnext", []))
+        self.assertEqual(self.put("canonical: v2\n"), ("v2", []))
+
+    def test_invalid_values(self):
+        for text in ("canonical: v3\n", "canonical: 2\n", "canonical:\n", "canonical: v2\nextra: 1\n",
+                     "- v2\n", "[unclosed\n", "other: v2\n"):
+            self.assertTrue(self.put(text)[1], text)
+
+    def test_missing_file_is_an_error(self):
+        self.assertTrue(vc.switch(self.root)[1])
 
 if __name__ == "__main__":
     unittest.main()
