@@ -515,7 +515,7 @@ statements:
   - id: asrp-ecosystem-map.model-asset-core-1-28m#t3
     text_en: 'Model estimate in the ecosystem valuation page: the asset core figures come from the sibling repositories'' valuation models of 2026-12-01.'
 - statement: asrp-ecosystem-map.model-base-scenario-4-6m
-  revision: 6eb432921c5588b4f4d22b0fd9032108f13c64c410f972603806903e9165be81
+  revision: 3c30999487230c9457d7878928898db8ab5db9c82cfa9ceb8c3f9e090f2e9b3e
   theses:
   - id: asrp-ecosystem-map.model-base-scenario-4-6m#t1
     text_en: 'Model scenario in the ecosystem valuation page: the ecosystem aggregate, base scenario, is 4-6 million USD.'
@@ -528,7 +528,7 @@ statements:
   - id: asrp-ecosystem-map.model-base-scenario-4-6m#t5
     text_en: In that README the conservative range appears as 0.8-1.5, 1.2-2 and 1.5-2.2 million USD in different places.
 - statement: asrp-ecosystem-map.model-upside-scenario-10-22m
-  revision: a1967350ee29d4f79de577b076ef540203932a4c7a128b4eeab3c41c7593be50
+  revision: 944f5487dc46c5e92b8b81b1b084e60952c84863282a0dd1edc5b9be3a59337d
   theses:
   - id: asrp-ecosystem-map.model-upside-scenario-10-22m#t1
     text_en: 'The ecosystem valuation page gives a conditional model scenario: an upside aggregate of 10-22 million USD.'

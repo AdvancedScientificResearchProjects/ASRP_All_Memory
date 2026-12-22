@@ -20,7 +20,7 @@ statements:
   - id: kazpatent.pct-deemed-withdrawn-2026-05-12#t2
     text_en: The Kazpatent cabinet of 2026-07-14 still showed 'Registration'.
 - statement: kazpatent.filed-by-individuals-no-assignment
-  revision: 8f6e0a533ff6b561430c34dfb4783a9a2c24e27fe8bc50bd0c054c9a7419751f
+  revision: e2a6f820ad7bc1a1f0e50f07b2a2613caf3279b5ea1acacb7ceb0b899bbf7cbf
   theses:
   - id: kazpatent.filed-by-individuals-no-assignment#t1
     text_en: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals.
