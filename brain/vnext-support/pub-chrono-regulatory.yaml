@@ -355,7 +355,7 @@ rows:
 - statement: pub-chrono-regulatory.caveat-no-ethics
   slot: source
   position: 0
-  revision: 0b484bc446d702e98588677f14fc866823bd6234a301ff3d9cc20488e61e0101
+  revision: 0f49d313c17b64001e59d2730b74706196317df51bafe07d4ecf05d5e21ca33a
   source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
   support: unknown
   availability: unavailable
@@ -367,7 +367,7 @@ rows:
 - statement: pub-chrono-regulatory.caveat-no-ethics
   slot: also
   position: 0
-  revision: 0b484bc446d702e98588677f14fc866823bd6234a301ff3d9cc20488e61e0101
+  revision: 0f49d313c17b64001e59d2730b74706196317df51bafe07d4ecf05d5e21ca33a
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
