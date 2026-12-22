@@ -30,13 +30,13 @@ rows:
   position: 0
   revision: ca48f57eaa6edc2dcd76149db1200dbbd77e6cbd7f46afa94bae0ecaee4c01bd
   source_id: s-04a890422cbfdb8bfbf43aaa7633ce340cffbb99b0ed192a0bd22fabe2a4c8f3
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: L1-3
 - statement: media-documents.k-checks-2026-12-13
   slot: source
   position: 0

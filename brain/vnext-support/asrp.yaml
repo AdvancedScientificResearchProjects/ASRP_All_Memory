@@ -150,10 +150,10 @@ rows:
   position: 0
   revision: 698142a6184132ced8472871fd8d55bd661d2e2fce5b9e2a55833baca1c58110
   source_id: s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8
-  support: supports
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: L43
+  note: L42-43
