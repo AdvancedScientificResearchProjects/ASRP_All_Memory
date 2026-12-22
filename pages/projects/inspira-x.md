@@ -38,7 +38,7 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 | Raw data public | The article describes no raw data [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3) |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
-| Publication | DOI 10.66082/asrp-2026-001, self-published by ASRP; not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). ASRP.science is ASRP's own journal; peer review is stated but no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
+| Publication | DOI 10.66082/asrp-2026-001, self-published by ASRP; not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). ASRP.science is ASRP's own journal; peer review is not documented: no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
 | State | Published self-published pilot article [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). Kazakh patent application KZ 2025/0914.1 filed 2025-09-20, formal examination passed 2025-12-11, later stages not confirmed; it is an application, not a granted patent [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open) |
 
 ## Reported numbers

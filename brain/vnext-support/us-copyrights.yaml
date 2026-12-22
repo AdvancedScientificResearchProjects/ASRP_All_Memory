@@ -1,0 +1,76 @@
+format: asrp.memory/vnext-support-1
+entity: us-copyrights
+rows:
+- statement: us-copyrights.four-registrations
+  slot: source
+  position: 0
+  revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
+  source_id: s-9cdd0c7b0988949906769e24643362fad665f35d4d39db5bdb37b6e86b3b721f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell with no record text
+- statement: us-copyrights.four-registrations
+  slot: also
+  position: 0
+  revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
+  source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell with no record text
+- statement: us-copyrights.four-registrations
+  slot: also
+  position: 1
+  revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
+  source_id: s-0a5440130fd325cfddb645eb2461fd3ac9477bc6f05e9a86289c020c95fdd537
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell with no record text
+- statement: us-copyrights.four-registrations
+  slot: also
+  position: 2
+  revision: fe0f594178540691ec5022d6f66849fcfa49c47f4bda0f2692c20df62e25e7b8
+  source_id: s-c47a652bef3a35fa97b01a8f40a0a2474648b7054b43bc77f245667d6946c182
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell with no record text
+- statement: us-copyrights.not-a-patent
+  slot: source
+  position: 0
+  revision: 912d350ff9d1960150752883f170a6041de06f69587d5aa09bef27065a9db71b
+  source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL returned JS shell with no record text
+- statement: us-copyrights.hub-three-related
+  slot: source
+  position: 0
+  revision: 63a6911313fec9a8d4dee963650ec8c0cbb1f8b4f3cdfa4752ac188ddaaca231
+  source_id: s-d34d6e8632c8eda111b7f14baa91dc5cfadfde0c7480d831b91e2f7a5dcdd9bf
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: other two registration numbers; tarot course not linked by hub; line 11: work not patent/application; only
+    TXu002114560 GFS entry shown (lines 15-25)'

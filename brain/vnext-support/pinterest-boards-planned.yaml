@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: pinterest-boards-planned
+rows:
+- statement: pinterest-boards-planned.planned
+  slot: source
+  position: 0
+  revision: bd82c9bb3fe1757aaa65429415b82a0eaeab9fe8d9669bf68167dff60824b04b
+  source_id: s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L187
+- statement: pinterest-boards-planned.planned
+  slot: also
+  position: 0
+  revision: bd82c9bb3fe1757aaa65429415b82a0eaeab9fe8d9669bf68167dff60824b04b
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

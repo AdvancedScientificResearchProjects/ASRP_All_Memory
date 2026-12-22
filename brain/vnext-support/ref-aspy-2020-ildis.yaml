@@ -1,0 +1,63 @@
+format: asrp.memory/vnext-support-1
+entity: ref-aspy-2020-ildis
+rows:
+- statement: ref-aspy-2020-ildis.record
+  slot: source
+  position: 0
+  revision: 44c6a2a6519345e9710b8bb4d4f9eca571904597f329e632ac2079f17a1191b1
+  source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-aspy-2020-ildis.finding
+  slot: source
+  position: 0
+  revision: 15218f4f2c7b2f2809c5f20e864df524d2e0994907beaf6a4b71e6780b62f96b
+  source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-aspy-2020-ildis.finding
+  slot: also
+  position: 0
+  revision: 15218f4f2c7b2f2809c5f20e864df524d2e0994907beaf6a4b71e6780b62f96b
+  source_id: s-65d1da5a67cc38b246edbb9fa77b8c388106cf4216c088feb9811df790349a99
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-aspy-2020-ildis.asrp-use
+  slot: source
+  position: 0
+  revision: 8800c08c679009b628a1a1b85d6e02079625b2052da60b5608d5fd8a835b7b59
+  source_id: s-a0f68d15f66f6fff66a9fb0f18967d671eeab6dcdcda6aa66a0532fbe8e67de8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
+- statement: ref-aspy-2020-ildis.asrp-use
+  slot: also
+  position: 0
+  revision: 8800c08c679009b628a1a1b85d6e02079625b2052da60b5608d5fd8a835b7b59
+  source_id: s-65d1da5a67cc38b246edbb9fa77b8c388106cf4216c088feb9811df790349a99
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.

@@ -10,6 +10,8 @@ metadata:
 sources:
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
 statements:
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
   revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
@@ -865,13 +867,14 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: pub-chrono-regulatory.caveat-no-ethics
-  revision: 37dbbe7e125fc1aabe454455b469ec9826e26234cb9e5b9293bab70b4ef512a0
+  revision: 0f49d313c17b64001e59d2730b74706196317df51bafe07d4ecf05d5e21ca33a
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -880,20 +883,36 @@ statements:
   - supersedes
   - verified_by
   assertion:
-    claim: Article 003 does not state whether ethical approval or informed consent from donors was obtained.
+    claim: Article 003 says in its section 10 that no ethics-committee approval and no documented informed donor consent are
+      on record for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.
     status: stated
     external: caveat
-    say_en: Article 003 does not state whether ethical approval or informed consent from donors was obtained.
-    say_ru: В статье 003 не указано, получены ли этическое одобрение и информированное согласие доноров.
+    say_en: Article 003 itself says no ethics-committee approval and no documented donor consent are on record for its plasma
+      experiment.
+    say_ru: В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта
+      с плазмой в записях нет.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-22'
   provenance:
     supersedes: null
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513
       relation: cited
       support: unknown
       availability: unknown
@@ -907,5 +926,5 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
-checksum: 9c597ae524793010fa98525fcb96c275784048b109444b650a547f2e3cbd7c64
+    verified_by: agent:fable-audit-2026-12-22
+checksum: b2b4494292c52e55ddb513ecbf9e93503b4ee10ec1120ca76cff8ba894d19330
