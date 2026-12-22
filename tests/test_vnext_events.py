@@ -23,8 +23,8 @@ DOC = {"statements": [
 ]}
 
 
-def ev(i="ev1", claim="e.one", slot="source", pos=0, occ=1, sid=SA, text="One claim.", **kw):
-    r = {"id": i, "claim": claim, "event": "reviewed", "slot": slot, "position": pos, "occurrence": occ,
+def ev(i="ev1", claim="e.one", slot="source", pos=0, occ=1, occs=1, sid=SA, text="One claim.", **kw):
+    r = {"id": i, "claim": claim, "event": "reviewed", "slot": slot, "position": pos, "occurrence": occ, "occurrences": occs,
          "source_id": sid, "revision": "r1", "claim_sha": digest(text), "support": "supports",
          "availability": "available", "inferred": False, "by": "fable:judge", "date": "2026-12-01",
          "recorded": "2026-12-02", "source": "brain/vnext-support/e.yaml:7",
@@ -69,6 +69,8 @@ class Row(unittest.TestCase):
         self.assertTrue(errs(ev(availability="pointer_off")))
         self.assertEqual(errs(ev(availability="pointer_off", support="unknown")), [])
         self.assertTrue(errs(ev(inferred="no")))
+        for bad in (1, 0, 1.0):
+            self.assertTrue(errs(ev(inferred=bad)))
         self.assertEqual(errs(ev(inferred=None)), [])
 
     def test_edge_key(self):
@@ -77,8 +79,11 @@ class Row(unittest.TestCase):
         self.assertTrue(errs(ev(pos=True)))
         self.assertTrue(errs(ev(occ=0)))
         self.assertTrue(errs(ev(slot="source", pos=1, occ=1)))
-        self.assertTrue(errs(ev(slot="also", pos=0, occ=2)))
-        self.assertEqual(errs(ev(slot="also", pos=2, occ=2)), [])
+        self.assertTrue(errs(ev(slot="also", pos=0, occ=2, occs=2)))
+        self.assertEqual(errs(ev(slot="also", pos=2, occ=2, occs=2)), [])
+        self.assertTrue(errs(ev(slot="also", pos=2, occ=2, occs=1)))
+        self.assertTrue(errs(ev(occs=0)))
+        self.assertTrue(errs(ev(occs=2)))
         self.assertTrue(errs(ev(sid="s-x")))
         self.assertTrue(errs(ev(claim_sha="abc")))
 
@@ -96,6 +101,20 @@ class Row(unittest.TestCase):
         self.assertTrue(errs(ev(link=ev()["link"].replace(SHA, "main"))))
         self.assertTrue(errs(ev(link=ev()["link"].replace("#L7", "#L8"))))
         self.assertTrue(errs(ev(link=ev()["link"].replace("support/e.yaml", "support/f.yaml"))))
+
+    def test_unhashable_values_do_not_raise(self):
+        for k in ("event", "slot", "support", "availability", "by", "inferred", "source_id", "claim_sha", "thesis"):
+            for bad in ([], {}):
+                r = ev()
+                r[k] = bad
+                self.assertTrue(errs(r), (k, bad))
+
+    def test_paths_limited_to_public_brain_files(self):
+        for path in ("brain/vnext-support/e.yaml", "brain/vnext/e.yaml"):
+            self.assertEqual(errs(ev(source=path + ":7", link=ev()["link"].replace("brain/vnext-support/e.yaml", path))), [])
+        for path in ("private/x.yaml", "brain/facts/e.yaml", "sources/x.md", "brain/vnext-support/../../private/x.yaml"):
+            r = ev(source=path + ":7", link=ev()["link"].replace("brain/vnext-support/e.yaml", path))
+            self.assertTrue(errs(r), path)
 
     def test_thesis_reserved(self):
         self.assertTrue(errs(ev(thesis="e.one#t1")))
@@ -181,15 +200,15 @@ class Replay(unittest.TestCase):
         self.assertEqual((st[("e.one", "source", 0)]["support"], orph), ("not_supported", []))
 
     def test_occurrence_separates_repeated_locator(self):
-        e1 = ev("a", slot="also", pos=0, occ=1, sid=SB, support="partial")
-        e2 = ev("b", slot="also", pos=1, occ=2, sid=SB, support="supports")
+        e1 = ev("a", slot="also", pos=0, occ=1, occs=2, sid=SB, support="partial")
+        e2 = ev("b", slot="also", pos=1, occ=2, occs=2, sid=SB, support="supports")
         st, orph = self.run_replay([e1, e2])
         self.assertEqual((st[("e.one", "also", 0)]["support"], st[("e.one", "also", 1)]["support"], orph), ("partial", "supports", []))
 
     def test_reorder_of_also_keeps_verdict(self):
         doc = copy.deepcopy(DOC)
         doc["statements"][0]["evidence"]["also"].insert(0, {"source_id": "s-" + "d" * 64})
-        st, orph = self.run_replay([ev("a", slot="also", pos=0, occ=1, sid=SB)], doc)
+        st, orph = self.run_replay([ev("a", slot="also", pos=0, occ=1, occs=2, sid=SB)], doc)
         self.assertEqual((list(st), orph), ([("e.one", "also", 1)], []))
 
     def test_claim_change_orphans(self):
@@ -203,8 +222,28 @@ class Replay(unittest.TestCase):
         doc["statements"][0]["evidence"]["source"]["source_id"] = "s-" + "e" * 64
         st, orph = self.run_replay([ev()], doc)
         self.assertEqual((st, [w for _, w in orph]), ({}, ["edge locator changed or removed"]))
-        st, orph = self.run_replay([ev(slot="also", pos=2, occ=3, sid=SB)])
+        st, orph = self.run_replay([ev(slot="also", pos=2, occ=3, occs=3, sid=SB)])
+        self.assertEqual([w for _, w in orph], ["occurrence count changed"])
+        st, orph = self.run_replay([ev(slot="also", pos=0, occ=1, occs=1, sid="s-" + "f" * 64)])
         self.assertEqual([w for _, w in orph], ["edge locator changed or removed"])
+
+    def test_masked_edges_shared_source_id(self):
+        m = "s-" + "8" * 64
+        doc = {"statements": [{"id": "e.m", "revision": "r", "assertion": {"claim": "M."},
+                               "evidence": {"source": {"source_id": SA}, "also": [{"source_id": m}, {"source_id": m}]}}]}
+        e = ev("m2", claim="e.m", slot="also", pos=1, occ=2, occs=2, sid=m, text="M.")
+        st, orph = self.run_replay([e], doc)
+        self.assertEqual((list(st), orph), ([("e.m", "also", 1)], []))
+        # an earlier masked edge is removed: the verdict must not slide onto another source
+        one = copy.deepcopy(doc)
+        one["statements"][0]["evidence"]["also"].pop()
+        st, orph = self.run_replay([e], one)
+        self.assertEqual((st, [w for _, w in orph]), ({}, ["occurrence count changed"]))
+        # a masked edge is added
+        three = copy.deepcopy(doc)
+        three["statements"][0]["evidence"]["also"].append({"source_id": m})
+        st, orph = self.run_replay([e], three)
+        self.assertEqual((st, [w for _, w in orph]), ({}, ["occurrence count changed"]))
 
     def test_other_fields_do_not_reset(self):
         doc = copy.deepcopy(DOC)

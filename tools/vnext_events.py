@@ -29,15 +29,15 @@ JOURNAL = "brain/vnext-edge-events.jsonl"
 COPY = "brain/vnext"
 ALIASES = "rules/id-aliases.yaml"
 EVENTS = {"reviewed"}
-KEYS = {"id", "claim", "event", "slot", "position", "occurrence", "source_id", "revision", "claim_sha",
+KEYS = {"id", "claim", "event", "slot", "position", "occurrence", "occurrences", "source_id", "revision", "claim_sha",
         "support", "availability", "inferred", "by", "date", "recorded", "source", "link", "note", "thesis"}
 REQUIRED = KEYS - {"note"}
 ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 SHA = re.compile(r"^[0-9a-f]{64}$")
 SOURCE_ID = re.compile(r"^s-[0-9a-f]{64}$")
-SOURCE = re.compile(r"^(?P<path>[^\s:#]+):(?P<line>[1-9][0-9]*)$")
+SOURCE = re.compile(r"^(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s:#]+):(?P<line>[1-9][0-9]*)$")
 LINK = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[0-9a-f]{40}/"
-                  r"(?P<path>[^\s#]+)#L(?P<line>[1-9][0-9]*)$")
+                  r"(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s#]+)#L(?P<line>[1-9][0-9]*)$")
 
 # Append a checkpoint (byte length, SHA-256) for each accepted batch, as in tools/evolution.py. Older prefixes must still match.
 CHECKPOINTS = []
@@ -65,7 +65,7 @@ def validate_row(r, today=None):
             errs.append(f"{k} must be a non-empty string")
     if isinstance(r["id"], str) and r["id"].strip() and not ID.fullmatch(r["id"]):
         errs.append("id must match [A-Za-z0-9][A-Za-z0-9._-]*")
-    if r["event"] not in EVENTS:
+    if not isinstance(r["event"], str) or r["event"] not in EVENTS:
         errs.append(f"event {r['event']!r} not in {sorted(EVENTS)}")
     slot, pos, occ = r["slot"], r["position"], r["occurrence"]
     isint = lambda v: isinstance(v, int) and not isinstance(v, bool)  # noqa: E731
@@ -79,6 +79,13 @@ def validate_row(r, today=None):
         errs.append("slot source needs position 0 and occurrence 1")
     if isint(pos) and isint(occ) and occ > pos + 1:
         errs.append("occurrence cannot exceed position + 1")
+    total = r["occurrences"]
+    if not isint(total) or total < 1:
+        errs.append("occurrences must be an integer >= 1")
+    elif isint(occ) and occ > total:
+        errs.append("occurrence cannot exceed occurrences")
+    elif slot == "source" and total != 1:
+        errs.append("slot source needs occurrences 1")
     if not isinstance(r["source_id"], str) or not SOURCE_ID.fullmatch(r["source_id"]):
         errs.append("source_id must be s- plus 64 hex characters")
     if not isinstance(r["claim_sha"], str) or not SHA.fullmatch(r["claim_sha"]):
@@ -91,7 +98,7 @@ def validate_row(r, today=None):
     if isinstance(sup, str) and isinstance(av, str) and sup in SUPPORT and av in AVAIL \
             and av != "available" and sup not in ("unknown", "not_applicable"):
         errs.append(f"availability {av} allows only support unknown or not_applicable, got {sup}")
-    if r["inferred"] not in (True, False, None):
+    if r["inferred"] is not None and not isinstance(r["inferred"], bool):
         errs.append("inferred must be true, false or null")
     if not isinstance(r["by"], str) or not JUDGED_BY.fullmatch(r["by"]):
         errs.append("by must look like agent:label")
@@ -210,8 +217,10 @@ def resolve(event, index, aliases=None):
     if event["claim_sha"] != st["sha"]:
         return None, "claim text changed"
     hits = [p for p, s in st["edges"][event["slot"]] if s == event["source_id"]]
-    if len(hits) < event["occurrence"]:
+    if not hits:
         return None, "edge locator changed or removed"
+    if len(hits) != event["occurrences"]:
+        return None, "occurrence count changed"
     return (sid, event["slot"], hits[event["occurrence"] - 1]), None
 
 
