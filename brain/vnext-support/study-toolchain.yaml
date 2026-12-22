@@ -1,0 +1,54 @@
+format: asrp.memory/vnext-support-1
+entity: study-toolchain
+rows:
+- statement: study-toolchain.provider-layer-lineage
+  slot: source
+  position: 0
+  revision: 93b7622ee5c4bd2b87c49f75655d343a0ee7561b2efb31cfdc6fa407085a0350
+  source_id: s-da06d145ca204b07a389560ee0a78d7afb7dccd88d5e6200c51b4f88c011e03b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: copy to yeast study; line 3: ''Adapted from asrp.science-llm''; line 4: 8 providers'
+- statement: study-toolchain.provider-layer-lineage
+  slot: also
+  position: 0
+  revision: 93b7622ee5c4bd2b87c49f75655d343a0ee7561b2efb31cfdc6fa407085a0350
+  source_id: s-ee280318dc90123f9ce7aaa9d98df9d2959af489b93b1ce204d7847e267e3357
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: adapted from ASRP app; 8 providers; line 4: ''Modeled on the BloodPlasma study''s provider layer''; only
+    Anthropic Claude Opus 4.8 active'
+- statement: study-toolchain.blind-photo-protocol
+  slot: source
+  position: 0
+  revision: 6bc6e2392daf69859eccc19b41b5a7a04efe6b93525610d8b843190fc25eafd5
+  source_id: s-b86f98abde018434af4dba63e1a03ada7c48a8b7b1f004a50be08df484fb132a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: yeast has no flip control; lines 7-12: A original, B horizontal flip, neutral filename, 5+5 runs; yeast
+    side absent'
+- statement: study-toolchain.blind-photo-protocol
+  slot: also
+  position: 0
+  revision: 6bc6e2392daf69859eccc19b41b5a7a04efe6b93525610d8b843190fc25eafd5
+  source_id: s-961c72fa5842b1e184a0afbe5fb99e12929c273e5bad2bbabf34ee3d53724ed2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: absence of flip not checkable in excerpt; meta line 4: ''neutral filename''; no flip mentioned in shown
+    part'
