@@ -71,7 +71,7 @@
 | id | имя | фактов | статус |
 |---|---|---|---|
 | `era-2020-school` | Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе | 9 | closed |
-| `era-2017-founding` | Эра 2017-2019: основание и первые копирайты | 0 | unknown |
+| `era-2017-founding` | Эра 2017-2019: основание и первые копирайты | 1 | unknown |
 | `era-2023-dream-publications` | Эра 2023: исследования снов и первые публикации | 2 | unknown |
 | `era-2024-kz` | Эра 2024: казахстанское юрлицо, медиа-лицензия | 0 | unknown |
 | `era-2025-patents` | Эра 2025: патентные подачи, аккредитации, восстановление LLC | 0 | unknown |
@@ -115,7 +115,7 @@
 | `spr-sensing-platform` | SPR — платформа считывания реакций | 1 | unknown |
 | `temporal-desynchronization` | Temporal-desynchronization hypothesis | 1 | unknown |
 | `three-dimensional-time` | Three-Dimensional Time framework | 4 | unknown |
-| `banchenko-algorithm` | Алгоритм Банченко | 1 | unknown |
+| `banchenko-algorithm` | [Алгоритм Банченко](../../pages/projects/banchenko-dream-research.md) | 1 | unknown |
 | `arecibo-response-claim` | Версия «ответа на Аресибо» (Чилболтон 2001, как в серии) | 5 | unknown |
 | `brain-h-field-antenna` | Гипотеза «мозг как антенна H-поля» | 0 | active |
 | `blokhin-dreaming-cell` | Концепция «ячейки сновидений» Блохина | 1 | unknown |
@@ -306,7 +306,7 @@
 | `press-2022-12-21-mospravda-insomnia` | Бодриенко А., «Сон в зимнюю ночь, или Как победить инсомнию» (интервью с Денисом Банченко), «Московская правда», 2022-12-21 | 5 | active |
 | `pub-grivtsova-stress` | [Гривцова — диагностика и управление стрессом](../../pages/projects/pub-grivtsova-stress.md) | 7 | unknown |
 | `media-documents` | [Документы ASRP.media (статьи и интервью; уголок знаний)](../../pages/projects/media-documents.md) | 33 | active |
-| `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 0 | active |
+| `science-documents` | [Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)](../../pages/projects/science-documents.md) | 11 | active |
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `breathing-practices` | Дыхательные практики | 2 | active |
 | `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | active |
