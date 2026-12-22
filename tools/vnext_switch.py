@@ -39,7 +39,7 @@ SHA40 = re.compile(r"^[0-9a-f]{40}$")
 REPO_URL = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
 EVENT_ORDER = ("id", "claim", "event", "slot", "position", "occurrence", "occurrences", "source_id", "revision",
                "claim_sha", "support", "availability", "inferred", "by", "date", "recorded", "source", "link",
-               "note", "thesis")
+               "note", "thesis", "thesis_sha")
 ROW_ORDER = ("statement", "slot", "position", "revision", "source_id", "support", "availability", "inferred",
              "judged_by", "judged_at", "thesis", "note")
 
@@ -186,6 +186,7 @@ def convert(root, link_sha, recorded, today=None):
             if "note" in r:
                 e["note"] = r["note"]
             e["thesis"] = None
+            e["thesis_sha"] = None
             out["events"].append({k: e[k] for k in EVENT_ORDER if k in e})
             out["where"][" ".join(where.split()[:2])] += 1
     return out

@@ -96,7 +96,7 @@ class Mapping(Base):
         put(self.root, "e", [stmt(also=(SM, SB, SA))])
         state, orphans = ve.replay(c["events"], ve.load_index(self.root))
         self.assertEqual(orphans, [])
-        self.assertEqual(list(state), [("e.one", "also", 2)])
+        self.assertEqual(list(state), [("e.one", "also", 2, None)])
 
     def test_link_and_source_point_at_sidecar_line(self):
         put(self.root, "e", [stmt(also=(SB,))], [row(), row(slot="also", pos=0, sid=SB)])

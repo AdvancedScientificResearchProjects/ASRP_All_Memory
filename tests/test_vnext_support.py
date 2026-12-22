@@ -102,6 +102,10 @@ class T(unittest.TestCase):
         self.err([row(support="yes")], "support")
         self.err([row(availability="maybe")], "availability")
         self.err([row(inferred="yes")], "inferred")
+        for bad in (1, 0, 1.0, 0.0):
+            self.err([row(inferred=bad)], "inferred")
+        for ok in (True, False, None):
+            self.assertEqual(self.run_rows([row(inferred=ok)]), ([], []), ok)
 
     def test_judged_by(self):
         for bad in ("fable", "Fable:x", "fable:", ":x", 5):
