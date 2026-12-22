@@ -91,7 +91,7 @@ rows:
   revision: dc9f97c5d826692ac781fb74d7de94221571d03afa39f23fa90c1791af21945b
   source_id: s-456cc5b155b0b0e43d45ecd5eb08f2a973261e321b4afa6be8613f839dc2f1f8
   support: supports
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol
   judged_at: '2026-12-22'
@@ -103,7 +103,7 @@ rows:
   revision: 0a0491ab8404561e321faadaaf79d505f07bcb51130b8076597b722e7dd6a53c
   source_id: s-8e7ef7c94e0668c13d0025ae4694bd1707a9e93c686fead5c04bd48473e81d23
   support: partial
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
   judged_at: '2026-12-22'
@@ -139,7 +139,7 @@ rows:
   revision: 3e95c5f358b89c4e426b60ec001a6c6f20135f5ac654a42ad581aad9eb71a19c
   source_id: s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b
   support: supports
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol
   judged_at: '2026-12-22'
@@ -151,7 +151,7 @@ rows:
   revision: 5c3fcebb3952e8b76a5ca846c4805a87683d3c82ad6f581573d7b41b748ee268
   source_id: s-66d4d90895a1c560dec42a93ec6a38fa69b7171bfeaf71366600595879beb19b
   support: supports
-  availability: pointer_off
+  availability: available
   inferred: null
   judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
   judged_at: '2026-12-22'
