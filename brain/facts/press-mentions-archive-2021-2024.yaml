@@ -10,6 +10,15 @@ facts:
     present; the closest items are the 2021 AiF article with two independent expert comments and the two digests.'
   status: proven
   source: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
+  also:
+  - sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:19
+  - sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:19
+  - sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:19
+  - sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:18
+  - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:19
+  - sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml:19
+  - sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:19
+  - sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
   as_of: '2026-07-10'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -19,7 +28,10 @@ facts:
   say_ru: Пресс-архив ASRP — в основном гостевые статьи и комментарии эксперта в русскоязычных изданиях; говорить «опубликовано
     в» или «процитирован», а не «о нас писали».
   note: 'Verifier 2026-11-21: "about half are authored texts" was wrong: the eight listed authored items are 8 of 28; group
-    sizes recounted from the media-press digest inventory (items 1-29).'
+    sizes recounted from the media-press digest inventory (items 1-29). 2026-12-22: the index lines (42-70) list
+    items, dates and outlets, not authorship; the eight authored items are located in `also`: seven item records carry
+    `attribution: asrp-publication` with an `author` line, the eighth (AiF Samara 2022-02-22) is marked third-party
+    in its record and counted as co-bylined per fact press-2022-02-22-future-belongs-to-dreams.what.'
   supersedes: null
   origin: agent:2026-11-20
 - id: press-mentions-archive-2021-2024.2021-09-21-aif-yenisei
