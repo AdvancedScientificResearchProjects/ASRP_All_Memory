@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: ref-lai-2012-crystal-eeg
+rows:
+- statement: ref-lai-2012-crystal-eeg.record
+  slot: source
+  position: 0
+  revision: 5f88637484e1f75bd771d938d279e092edc8d92536e5b5d577bbf55eb14dfbb1
+  source_id: s-6bc5c432548bcfb7192c0f32f038a3ff110ec05e84aed284beb51e83b43f6a21
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-lai-2012-crystal-eeg.record
+  slot: also
+  position: 0
+  revision: 5f88637484e1f75bd771d938d279e092edc8d92536e5b5d577bbf55eb14dfbb1
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

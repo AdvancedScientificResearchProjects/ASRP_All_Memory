@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: ref-kekecs-2023-transparent-psi
+rows:
+- statement: ref-kekecs-2023-transparent-psi.result
+  slot: source
+  position: 0
+  revision: d2a6adc294d265ccae59205565599056e80439d235b46d84f38f83b0a7fcc07f
+  source_id: s-bcc9f3736a91192225ec502569609b34a364fbbbde192cb1f10b155310554de3
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-kekecs-2023-transparent-psi.result
+  slot: also
+  position: 0
+  revision: d2a6adc294d265ccae59205565599056e80439d235b46d84f38f83b0a7fcc07f
+  source_id: s-52f1d4729d24b917a1999bf15278352b8de51c94fece4f11cf49500f15403b83
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: URL response.
