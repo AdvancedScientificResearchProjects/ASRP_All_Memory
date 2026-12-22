@@ -108,6 +108,7 @@ personal data — never (rules/memory-policy.md).
 ```yaml
 - {from: fbhfs, type: built_on, to: hyperbolic-field-theory, source: "path:line", status: proven}
 ```
+Optional `evidence` (list of `path:line`) holds further pointers behind the same link; it is exported with the link in `docs/data/memory.json`. Optional `note` qualifies the link.
 **`type` (closed, 30):**
 
 | type | meaning | typical from → to |

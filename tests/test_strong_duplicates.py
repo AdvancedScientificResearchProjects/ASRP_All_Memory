@@ -43,6 +43,7 @@ class StrongDuplicates(unittest.TestCase):
         out = run_schema([L, dict(L)], open_dups={KEY})
         self.assertIn(f"brain/links/strong: duplicate link {KEY}", out)
         self.assertIn(f"  warn  brain/links/strong: duplicate link {KEY}", out)
+        self.assertNotIn(f"  ERROR brain/links/strong: duplicate link {KEY}", out)
 
     def test_weak_duplicate_is_warning(self):
         out = run_schema([L], weak=[W, dict(W)])
