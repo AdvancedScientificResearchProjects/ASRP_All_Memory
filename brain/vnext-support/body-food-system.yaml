@@ -9,7 +9,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 25'
@@ -21,7 +21,7 @@ rows:
   support: unknown
   availability: pointer_off
   inferred: null
-  judged_by: astra/fetch
+  judged_by: astra:fetch
   judged_at: '2026-12-22'
   thesis: null
   note: No retrievable locator.
@@ -33,7 +33,7 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: gpt-6.2-sol + gpt-6.2-sol (full lines)
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
   judged_at: '2026-12-22'
   thesis: null
   note: 'pointer off: line 25'
