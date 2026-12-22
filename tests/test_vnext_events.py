@@ -29,9 +29,17 @@ def ev(i="ev1", claim="e.one", slot="source", pos=0, occ=1, occs=1, sid=SA, text
          "availability": "available", "inferred": False, "by": "fable:judge", "date": "2026-12-01",
          "recorded": "2026-12-02", "source": "brain/vnext-support/e.yaml:7",
          "link": f"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/{SHA}/brain/vnext-support/e.yaml#L7",
-         "thesis": None}
+         "thesis": None, "thesis_sha": None}
     r.update(kw)
     return r
+
+
+T1, T2 = "One part.", "Another part."
+
+
+def tev(i="t1", thesis="e.one#t1", text=T1, **kw):
+    kw.setdefault("thesis_sha", digest(text))
+    return ev(i, thesis=thesis, **kw)
 
 
 def rows(*events):
@@ -103,7 +111,7 @@ class Row(unittest.TestCase):
         self.assertTrue(errs(ev(link=ev()["link"].replace("support/e.yaml", "support/f.yaml"))))
 
     def test_unhashable_values_do_not_raise(self):
-        for k in ("event", "slot", "support", "availability", "by", "inferred", "source_id", "claim_sha", "thesis"):
+        for k in ("event", "slot", "support", "availability", "by", "inferred", "source_id", "claim_sha", "thesis", "thesis_sha"):
             for bad in ([], {}):
                 r = ev()
                 r[k] = bad
@@ -116,8 +124,24 @@ class Row(unittest.TestCase):
             r = ev(source=path + ":7", link=ev()["link"].replace("brain/vnext-support/e.yaml", path))
             self.assertTrue(errs(r), path)
 
-    def test_thesis_reserved(self):
-        self.assertTrue(errs(ev(thesis="e.one#t1")))
+    def test_thesis_fields(self):
+        self.assertEqual(errs(tev()), [])
+        self.assertTrue(errs(ev(thesis="e.one#t1")))                       # thesis without thesis_sha
+        self.assertTrue(errs(ev(thesis_sha=digest("x"))))                  # thesis_sha without thesis
+        self.assertTrue(errs(tev(thesis_sha=None)))
+        self.assertTrue(errs(tev(thesis_sha="abc")))
+        for bad in ("e.one", "e.one#t0", "e.one#t", "e.one#tx", "e.two#t1", "#t1", 5):
+            self.assertTrue(errs(tev(thesis=bad)), bad)
+        r = tev()
+        del r["thesis_sha"]
+        self.assertTrue(errs(r))
+
+    def test_mixed_edge_is_error(self):
+        t = tev("t1")
+        self.assertEqual(ve.validate(rows(t, tev("t2", thesis="e.one#t2")), TODAY), [])
+        self.assertEqual(ve.validate(rows(ev("n1", sid=SA, occ=1), tev("t3", slot="also", pos=0, sid=SB, occs=2)), TODAY), [])
+        for pair in ((ev("n"), t), (t, ev("n"))):
+            self.assertTrue(any("mixes" in m for m in ve.validate(rows(*pair), TODAY)))
 
     def test_id(self):
         self.assertTrue(errs(ev(i="")))
@@ -183,8 +207,8 @@ class Replay(unittest.TestCase):
     def test_applies(self):
         st, orph = self.run_replay([ev()])
         self.assertEqual(orph, [])
-        self.assertEqual(st[("e.one", "source", 0)]["support"], "supports")
-        self.assertEqual(st[("e.one", "source", 0)]["event"], "ev1")
+        self.assertEqual(st[("e.one", "source", 0, None)]["support"], "supports")
+        self.assertEqual(st[("e.one", "source", 0, None)]["event"], "ev1")
 
     def test_no_events_means_unknown(self):
         self.assertEqual(self.run_replay([]), ({}, []))
@@ -194,22 +218,62 @@ class Replay(unittest.TestCase):
         b = ev("b", recorded="2026-12-03", support="not_supported")
         c = ev("c", recorded="2026-12-03", support="supports", note="later line")
         st, _ = self.run_replay([a, b, c])
-        self.assertEqual(st[("e.one", "source", 0)]["event"], "c")
-        self.assertEqual(st[("e.one", "source", 0)]["note"], "later line")
+        self.assertEqual(st[("e.one", "source", 0, None)]["event"], "c")
+        self.assertEqual(st[("e.one", "source", 0, None)]["note"], "later line")
         st, orph = self.run_replay([a, b])
-        self.assertEqual((st[("e.one", "source", 0)]["support"], orph), ("not_supported", []))
+        self.assertEqual((st[("e.one", "source", 0, None)]["support"], orph), ("not_supported", []))
 
     def test_occurrence_separates_repeated_locator(self):
         e1 = ev("a", slot="also", pos=0, occ=1, occs=2, sid=SB, support="partial")
         e2 = ev("b", slot="also", pos=1, occ=2, occs=2, sid=SB, support="supports")
         st, orph = self.run_replay([e1, e2])
-        self.assertEqual((st[("e.one", "also", 0)]["support"], st[("e.one", "also", 1)]["support"], orph), ("partial", "supports", []))
+        self.assertEqual((st[("e.one", "also", 0, None)]["support"], st[("e.one", "also", 1, None)]["support"], orph), ("partial", "supports", []))
 
     def test_reorder_of_also_keeps_verdict(self):
         doc = copy.deepcopy(DOC)
         doc["statements"][0]["evidence"]["also"].insert(0, {"source_id": "s-" + "d" * 64})
         st, orph = self.run_replay([ev("a", slot="also", pos=0, occ=1, occs=2, sid=SB)], doc)
-        self.assertEqual((list(st), orph), ([("e.one", "also", 1)], []))
+        self.assertEqual((list(st), orph), ([("e.one", "also", 1, None)], []))
+
+    def thesis_run(self, events, doc=DOC, theses=None, aliases=None):
+        theses = {"e.one": {"e.one#t1": T1, "e.one#t2": T2}} if theses is None else theses
+        return ve.replay(events, ve.edge_index([doc], theses), aliases)
+
+    def test_thesis_verdicts_are_separate_states(self):
+        st, orph = self.thesis_run([tev("a", support="supports"), tev("b", thesis="e.one#t2", text=T2, support="partial"),
+                                    tev("c", support="not_supported", recorded="2026-12-03")])
+        self.assertEqual(orph, [])
+        self.assertEqual(st[("e.one", "source", 0, "e.one#t1")]["event"], "c")
+        self.assertEqual(st[("e.one", "source", 0, "e.one#t2")]["support"], "partial")
+        self.assertNotIn(("e.one", "source", 0, None), st)
+
+    def test_thesis_removed_orphans(self):
+        st, orph = self.thesis_run([tev(thesis="e.one#t3", text=T1)])
+        self.assertEqual((st, [w for _, w in orph]), ({}, ["thesis removed"]))
+        st, orph = self.thesis_run([tev()], theses={})
+        self.assertEqual((st, [w for _, w in orph]), ({}, ["thesis removed"]))
+
+    def test_thesis_text_change_orphans(self):
+        st, orph = self.thesis_run([tev()], theses={"e.one": {"e.one#t1": T1 + " Changed."}})
+        self.assertEqual((st, [w for _, w in orph]), ({}, ["thesis text changed"]))
+
+    def test_thesis_follows_fact_alias(self):
+        doc = {"statements": [dict(DOC["statements"][0], id="e.new")]}
+        st, orph = self.thesis_run([tev()], doc, {"e.new": {"e.new#t1": T1}}, {"e.one": "e.new"})
+        self.assertEqual((list(st), orph), ([("e.new", "source", 0, "e.new#t1")], []))
+
+    def test_thesis_event_still_needs_claim_and_edge(self):
+        doc = copy.deepcopy(DOC)
+        doc["statements"][0]["assertion"]["claim"] = "Changed."
+        _, orph = self.thesis_run([tev()], doc)
+        self.assertEqual([w for _, w in orph], ["claim text changed"])
+
+    def test_mixed_after_alias_is_error(self):
+        doc = {"statements": [dict(DOC["statements"][0], id="e.new")]}
+        idx = ve.edge_index([doc], {"e.new": {"e.new#t1": T1}})
+        mixed_rows = [ev("n", claim="e.new"), tev()]
+        self.assertEqual(len(ve.mixed(mixed_rows, idx, {"e.one": "e.new"})), 1)
+        self.assertEqual(ve.mixed([tev()], idx, {"e.one": "e.new"}), [])
 
     def test_claim_change_orphans(self):
         doc = copy.deepcopy(DOC)
@@ -233,7 +297,7 @@ class Replay(unittest.TestCase):
                                "evidence": {"source": {"source_id": SA}, "also": [{"source_id": m}, {"source_id": m}]}}]}
         e = ev("m2", claim="e.m", slot="also", pos=1, occ=2, occs=2, sid=m, text="M.")
         st, orph = self.run_replay([e], doc)
-        self.assertEqual((list(st), orph), ([("e.m", "also", 1)], []))
+        self.assertEqual((list(st), orph), ([("e.m", "also", 1, None)], []))
         # an earlier masked edge is removed: the verdict must not slide onto another source
         one = copy.deepcopy(doc)
         one["statements"][0]["evidence"]["also"].pop()
@@ -258,7 +322,7 @@ class Replay(unittest.TestCase):
         st, orph = self.run_replay([ev(claim="e.old", text="One claim.")])
         self.assertEqual([w for _, w in orph], ["statement is gone"])
         st, orph = self.run_replay([ev(claim="e.old", text="One claim.")], aliases={"e.old": "e.one"})
-        self.assertEqual((list(st), orph), ([("e.one", "source", 0)], []))
+        self.assertEqual((list(st), orph), ([("e.one", "source", 0, None)], []))
         st, orph = self.run_replay([ev(claim="e.a")], aliases={"e.a": "e.b", "e.b": "e.a"})  # alias loop terminates
         self.assertEqual(len(orph), 1)
 
@@ -271,7 +335,7 @@ class Replay(unittest.TestCase):
         a = ev("a", recorded="2026-12-02", support="partial")
         b = ev("b", recorded="2026-12-09", support="supports")
         st, _ = self.run_replay([a, b], at="2026-12-05")
-        self.assertEqual(st[("e.one", "source", 0)]["support"], "partial")
+        self.assertEqual(st[("e.one", "source", 0, None)]["support"], "partial")
 
     def test_replay_does_not_mutate_input(self):
         events = [ev()]

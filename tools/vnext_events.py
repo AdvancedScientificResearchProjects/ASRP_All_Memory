@@ -27,12 +27,14 @@ from vnext_support import AVAIL, JUDGED_BY, NEAR_NOTE, NOTE_MAX, SLOTS, SUPPORT 
 ROOT = Path(__file__).resolve().parent.parent
 JOURNAL = "brain/vnext-edge-events.jsonl"
 COPY = "brain/vnext"
+THESES = "brain/vnext-theses"
 ALIASES = "rules/id-aliases.yaml"
 EVENTS = {"reviewed"}
 KEYS = {"id", "claim", "event", "slot", "position", "occurrence", "occurrences", "source_id", "revision", "claim_sha",
-        "support", "availability", "inferred", "by", "date", "recorded", "source", "link", "note", "thesis"}
+        "support", "availability", "inferred", "by", "date", "recorded", "source", "link", "note", "thesis", "thesis_sha"}
 REQUIRED = KEYS - {"note"}
 ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+THESIS_ID = re.compile(r"^(?P<claim>.+)#t(?P<n>[1-9][0-9]*)$")
 SHA = re.compile(r"^[0-9a-f]{64}$")
 SOURCE_ID = re.compile(r"^s-[0-9a-f]{64}$")
 SOURCE = re.compile(r"^(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s:#]+):(?P<line>[1-9][0-9]*)$")
@@ -119,8 +121,18 @@ def validate_row(r, today=None):
         errs.append("link must be a pinned blob/<40 hex sha>/path#L<line> URL of this repository")
     if m and lm and (m["path"], m["line"]) != (lm["path"], lm["line"]):
         errs.append("link path and line must equal source")
-    if r["thesis"] is not None:
-        errs.append("thesis is reserved and must be null")
+    th, tsha = r["thesis"], r["thesis_sha"]
+    if th is None:
+        if tsha is not None:
+            errs.append("thesis_sha must be null when thesis is null")
+    else:
+        m = THESIS_ID.fullmatch(th) if isinstance(th, str) else None
+        if not m:
+            errs.append("thesis must be null or '<claim>#t<n>' with n >= 1")
+        elif isinstance(r["claim"], str) and m["claim"] != r["claim"]:
+            errs.append("thesis prefix must equal claim")
+        if not isinstance(tsha, str) or not SHA.fullmatch(tsha):
+            errs.append("thesis_sha must be 64 hex characters when thesis is set")
     note = r.get("note")
     if "note" in r:
         if not isinstance(note, str) or len(note) > NOTE_MAX:
@@ -155,7 +167,7 @@ def parse(raw):
 
 def validate(rows, today=None):
     """rows: [(line, event)] -> errors: row rules, unique id, recorded non-decreasing."""
-    errs, seen, last = [], set(), None
+    errs, seen, last, kinds = [], set(), None, {}
     for n, r in rows:
         errs.extend(f"line {n}: {m}" for m in validate_row(r, today))
         if not isinstance(r, dict):
@@ -164,12 +176,31 @@ def validate(rows, today=None):
             if r["id"] in seen:
                 errs.append(f"line {n}: duplicate id {r['id']}")
             seen.add(r["id"])
+        try:
+            edge = (r["claim"], r["slot"], r["source_id"], r["occurrence"], r["occurrences"])
+            kinds.setdefault(edge, {}).setdefault(r["thesis"] is None, n)
+        except (KeyError, TypeError):
+            pass
         rec = r.get("recorded")
         if _date(rec):
             if last is not None and rec < last:
                 errs.append(f"line {n}: recorded {rec} is earlier than the previous row's {last}")
             last = max(last or rec, rec)
+    for edge, k in kinds.items():
+        if len(k) == 2:
+            errs.append(f"line {max(k.values())}: edge {edge[0]} {edge[1]} {edge[3]} mixes thesis-null and thesis verdicts")
     return errs
+
+
+def mixed(rows, index, aliases=None):
+    """Errors for edges (resolved through aliases) whose applicable events mix thesis null and thesis rows."""
+    kinds = {}
+    for e in rows:
+        key, _ = resolve(e, index, aliases)
+        if key is not None:
+            kinds.setdefault(key[:3], set()).add(key[3] is None)
+    return [f"edge {k[0]} {k[1]} {k[2]} mixes thesis-null and thesis verdicts" for k, v in sorted(kinds.items(), key=str)
+            if len(v) == 2]
 
 
 def verify_prefix(raw, checkpoints=None):
@@ -187,8 +218,10 @@ def verify_prefix(raw, checkpoints=None):
     return errs
 
 
-def edge_index(docs):
-    """docs: [v-next copy documents] -> {statement id: {'sha', 'revision', 'edges': {slot: [(position, source_id)]}}}."""
+def edge_index(docs, theses=None):
+    """docs: [v-next copy documents]; theses: {statement id: {thesis id: text_en}} (brain/vnext-theses)
+    -> {statement id: {'sha', 'revision', 'edges': {slot: [(position, source_id)]}, 'theses': {thesis id: H(text_en)}}}."""
+    theses = theses or {}
     out = {}
     for doc in docs:
         for s in doc.get("statements") or []:
@@ -200,12 +233,13 @@ def edge_index(docs):
                 if isinstance(e, dict):
                     edges["also"].append((i, e.get("source_id")))
             out[s.get("id")] = {"sha": digest((s.get("assertion") or {}).get("claim")),
-                                "revision": s.get("revision"), "edges": edges}
+                                "revision": s.get("revision"), "edges": edges,
+                                "theses": {t: digest(x) for t, x in (theses.get(s.get("id")) or {}).items()}}
     return out
 
 
 def resolve(event, index, aliases=None):
-    """-> ((statement id, slot, position), None) or (None, reason). The edge is found by slot, source_id and occurrence."""
+    """-> ((statement id, slot, position, thesis id or None), None) or (None, reason). The edge is found by slot, source_id and occurrence."""
     sid = event["claim"]
     seen = set()
     while sid not in index and aliases and sid in aliases and sid not in seen:
@@ -221,15 +255,23 @@ def resolve(event, index, aliases=None):
         return None, "edge locator changed or removed"
     if len(hits) != event["occurrences"]:
         return None, "occurrence count changed"
-    return (sid, event["slot"], hits[event["occurrence"] - 1]), None
+    thesis = None
+    if event["thesis"] is not None:
+        thesis = sid + "#t" + event["thesis"].rsplit("#t", 1)[1]   # fact aliases carry the thesis prefix along
+        if thesis not in st["theses"]:
+            return None, "thesis removed"
+        if st["theses"][thesis] != event["thesis_sha"]:
+            return None, "thesis text changed"
+    return (sid, event["slot"], hits[event["occurrence"] - 1], thesis), None
 
 
 def replay(rows, index, aliases=None, at=None):
     """rows: validated events in file order -> (state, orphans).
 
-    state: {(statement id, slot, position): {support, availability, inferred, event, by, date, note?}}.
+    state: {(statement id, slot, position, thesis id or None): {support, availability, inferred, event, by, date, note?}}.
     An event applies when the statement (through fact id aliases), the claim text (claim_sha), the slot and the
-    occurrence of source_id still match. Among applicable events the last by (recorded, file order) wins.
+    occurrence of source_id still match; a thesis event also needs the thesis in brain/vnext-theses with the same
+    thesis_sha (H(text_en)), otherwise it is an orphan (thesis removed / thesis text changed). Among applicable events the last by (recorded, file order) wins.
     Edges with no applicable event are absent (unknown). orphans: [(event, reason)], never dropped.
     revision and the other history keys do not take part. at: ignore events recorded after that date."""
     state, orphans, order = {}, [], sorted(enumerate(rows), key=lambda t: (t[1]["recorded"], t[0]))
@@ -261,7 +303,22 @@ def load_aliases(root):
 def load_index(root):
     d = Path(root) / COPY
     docs = [yaml.safe_load(p.read_text(encoding="utf-8")) for p in sorted(d.glob("*.yaml"))] if d.is_dir() else []
-    return edge_index([x for x in docs if isinstance(x, dict)])
+    return edge_index([x for x in docs if isinstance(x, dict)], load_theses(root))
+
+
+def load_theses(root):
+    """{statement id: {thesis id: text_en}} from brain/vnext-theses/*.yaml (best effort, no validation)."""
+    d, out = Path(root) / THESES, {}
+    for p in sorted(d.glob("*.yaml")) if d.is_dir() else []:
+        try:
+            data = yaml.safe_load(p.read_text(encoding="utf-8"))
+        except (yaml.YAMLError, OSError, UnicodeDecodeError):
+            continue
+        for s in (data.get("statements") if isinstance(data, dict) else None) or []:
+            if isinstance(s, dict) and isinstance(s.get("theses"), list):
+                out[s.get("statement")] = {t["id"]: t["text_en"] for t in s["theses"]
+                                           if isinstance(t, dict) and isinstance(t.get("id"), str) and isinstance(t.get("text_en"), str)}
+    return out
 
 
 def check(root=ROOT, today=None):
@@ -272,6 +329,8 @@ def check(root=ROOT, today=None):
     raw = p.read_bytes()
     rows, errs = parse(raw)
     errs = errs + validate(rows, today) + verify_prefix(raw)
+    if not errs:
+        errs += mixed([r for _, r in rows], load_index(root), load_aliases(root))
     return [f"{JOURNAL}: {m}" for m in errs]
 
 
