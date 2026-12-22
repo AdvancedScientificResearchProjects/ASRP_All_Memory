@@ -799,14 +799,13 @@ rows:
   position: 0
   revision: 124cb7ed9ba3483c6cd27c57d309b9cdc94ac9d9cf1bcd34193e2921aa881304
   source_id: s-daa7bd0c632af60caa1b55ef93b0b7534d25354edaa033a0e40a9995a2b2cb4d
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'pointer off: line 100; missing: 1517 files; archive details; 11-scientists cluster; Line 100 table header only; rows
-    102-112 list 11 tracks, Lazar 1989-2026, Gershtein ~62, 11 scientists;'
+  note: 'pointer off: line 85 for 11 tracks/1517 files; table 102-112 covers all listed tracks'
 - statement: uap-reverse-engineering.tracks-eleven
   slot: also
   position: 0

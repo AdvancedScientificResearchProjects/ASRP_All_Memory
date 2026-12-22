@@ -25,7 +25,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Neuron | Facts | By status |
 |---|--:|---|
 | Arecibo reply claim<br>`unknown` | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
-| Banchenko Algorithm<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| [Banchenko Algorithm](../projects/banchenko-dream-research.md)<br>`unknown` | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | Blokhin's Dreaming Cell Concept<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Channel-19 / Channel-21 taxonomy<br>`unknown` | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Grivtsova stress diagnosis and correction method<br>`unknown` | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
