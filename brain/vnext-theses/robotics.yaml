@@ -5,9 +5,11 @@ statements:
   revision: be48eb654853d20f979a38b8d07d1226a841a304fe469bda3b68ec1b0d61be52
   theses:
   - id: robotics.catalogue-card-2026-07-09#t1
-    text_en: The public catalogue of arcanum12th.education showed a card "Robotics" for this course on 2026-07-09.
+    text_en: The claim is that the graph anchors the FBHFS patent to 'UAP-adjacent oncology' and a research-course-licence-patrons loop.
   - id: robotics.catalogue-card-2026-07-09#t2
-    text_en: The 2026-07-09 card showed 0 lessons and 0 students visible through the public API.
+    text_en: The README says there is no patent under the study.
+  - id: robotics.catalogue-card-2026-07-09#t3
+    text_en: The course in the graph's research-course-licence-patrons loop is not launched.
 - statement: robotics.public-catalog-entry-2026-12-21
   revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
   theses:

@@ -50,17 +50,17 @@ statements:
   - id: arcanum12th-education.hub-layers#t1
     text_en: By content the 68 hub articles fall into five layers.
   - id: arcanum12th-education.hub-layers#t2
-    text_en: Layer one is about 14 course lessons and fragments of the 2020-2021 school.
+    text_en: One of the five layers is about 14 course lessons and fragments of the 2020-2021 school.
   - id: arcanum12th-education.hub-layers#t3
-    text_en: Of layer one, dreaming accounts for 6 and artifacts for 4, including the 2025 crystals article; tarot accounts for 1, and totem and others make up the rest.
+    text_en: Among the about 14 course lessons and fragments of the 2020-2021 school, dreaming accounts for 6 and artifacts for 4, including the 2025 crystals article; tarot accounts for 1, and totem and others make up the rest.
   - id: arcanum12th-education.hub-layers#t4
-    text_en: Layer two is about 20 worldview, caste, service and memoir essays of 2020-2023.
+    text_en: One of the five layers is about 20 worldview, caste, service and memoir essays of 2020-2023.
   - id: arcanum12th-education.hub-layers#t5
-    text_en: Layer three is the 11-part "way home" series (June 2021).
+    text_en: One of the five layers is the 11-part "way home" series (June 2021).
   - id: arcanum12th-education.hub-layers#t6
-    text_en: Layer four is 2 parts of the 2026 crystal hypothesis.
+    text_en: One of the five layers is 2 parts of the 2026 crystal hypothesis.
   - id: arcanum12th-education.hub-layers#t7
-    text_en: Layer five is about 21 technical and research articles of 2025-2026.
+    text_en: One of the five layers is about 21 technical and research articles of 2025-2026.
   - id: arcanum12th-education.hub-layers#t8
     text_en: The split between lessons and essays is a reading judgement.
   - id: arcanum12th-education.hub-layers#t9
@@ -110,9 +110,9 @@ statements:
   - id: arcanum12th-education.courses-catalog-repo-public#t2
     text_en: The course list is at https://arcanum12th.education/en/courses.
   - id: arcanum12th-education.courses-catalog-repo-public#t3
-    text_en: Its passport records visibility public.
+    text_en: The repository's passport records visibility public.
   - id: arcanum12th-education.courses-catalog-repo-public#t4
-    text_en: Its passport records version 1.1.2 dated 2026-12-21.
+    text_en: The repository's passport records version 1.1.2 dated 2026-12-21.
   - id: arcanum12th-education.courses-catalog-repo-public#t5
     text_en: The repository describes the courses; lessons and materials are not part of it.
 - statement: arcanum12th-education.courses-catalog-licence
@@ -134,30 +134,30 @@ statements:
   - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
     text_en: ASRP_Courses_Catalog describes 15 courses.
   - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
-    text_en: 14 of the 15 courses are on sale on the Arcanum12th school website.
+    text_en: ASRP_Courses_Catalog describes 14 of the 15 courses as on sale on the Arcanum12th school website.
   - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
-    text_en: 1 course is in development and not on sale (UAP Reverse Engineering).
+    text_en: ASRP_Courses_Catalog describes 1 course as in development and not on sale (UAP Reverse Engineering).
   - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
-    text_en: Statuses were re-checked on the school website on 2026-12-21.
+    text_en: The catalogue's course statuses were re-checked on the school website on 2026-12-21.
 - statement: arcanum12th-education.courses-catalog-groups
   revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
   theses:
   - id: arcanum12th-education.courses-catalog-groups#t1
     text_en: The catalog groups the 15 courses into six groups.
   - id: arcanum12th-education.courses-catalog-groups#t2
-    text_en: 'The engineering stack group has 6 courses: microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging.'
+    text_en: 'The catalog puts 6 courses in the engineering stack group: microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging.'
   - id: arcanum12th-education.courses-catalog-groups#t3
-    text_en: The suggested order of the engineering stack is microelectronics, embedded systems, RTOS, protocols, then robotics or security.
+    text_en: The catalog's suggested order of the engineering stack is microelectronics, embedded systems, RTOS, protocols, then robotics or security.
   - id: arcanum12th-education.courses-catalog-groups#t4
-    text_en: The artificial intelligence group has 1 course (AI agents).
+    text_en: The catalog puts 1 course (AI agents) in the artificial intelligence group.
   - id: arcanum12th-education.courses-catalog-groups#t5
-    text_en: The mathematics and physics group has 1 course (Finsler geometry).
+    text_en: The catalog puts 1 course (Finsler geometry) in the mathematics and physics group.
   - id: arcanum12th-education.courses-catalog-groups#t6
-    text_en: The body and health practice group has 2 courses (breathing practices, bodybuilding).
+    text_en: The catalog puts 2 courses (breathing practices, bodybuilding) in the body and health practice group.
   - id: arcanum12th-education.courses-catalog-groups#t7
-    text_en: The consciousness and practice group has 4 courses (lucid dreams, tarot, extrasensory, artifacts).
+    text_en: The catalog puts 4 courses (lucid dreams, tarot, extrasensory, artifacts) in the consciousness and practice group.
   - id: arcanum12th-education.courses-catalog-groups#t8
-    text_en: The UAP studies group has 1 course (UAP reverse engineering).
+    text_en: The catalog puts 1 course (UAP reverse engineering) in the UAP studies group.
 - statement: arcanum12th-education.courses-catalog-frames
   revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
   theses:
@@ -179,27 +179,27 @@ statements:
   - id: arcanum12th-education.courses-catalog-editorial-rules#t1
     text_en: The catalog publishes no prices, currency, student counts, reviews, ratings or internal platform ids.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t2
-    text_en: Course titles are quoted as the school publishes them.
+    text_en: In the catalog, course titles are quoted as the school publishes them.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t3
-    text_en: What a course title promises is not confirmed.
+    text_en: In the catalog, what a course title promises is not confirmed.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t4
-    text_en: ASRP research is linked as explains or related, never as support.
+    text_en: In the catalog, ASRP research is linked as explains or related, never as support.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t5
-    text_en: A research link does not confirm a course's claims.
+    text_en: In the catalog, a research link does not confirm a course's claims.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t6
-    text_en: Lessons, exercises, homework and lecture text are never quoted or linked.
+    text_en: In the catalog, lessons, exercises, homework and lecture text are never quoted or linked.
   - id: arcanum12th-education.courses-catalog-editorial-rules#t7
-    text_en: Generated pages are tested to contain neither the spelling "Arcanum 12th" nor the honorific "Lord".
+    text_en: The catalog's generated pages are tested to contain neither the spelling "Arcanum 12th" nor the honorific "Lord".
 - statement: arcanum12th-education.courses-catalog-open-gaps
   revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
   theses:
   - id: arcanum12th-education.courses-catalog-open-gaps#t1
     text_en: ASRP_Courses_Catalog records four open gaps against the ASRP repository standard.
   - id: arcanum12th-education.courses-catalog-open-gaps#t2
-    text_en: No CI workflow runs its checks; they are run by hand.
+    text_en: ASRP_Courses_Catalog records that no CI workflow runs its checks; they are run by hand.
   - id: arcanum12th-education.courses-catalog-open-gaps#t3
-    text_en: There is no docs/agents/READING.md.
+    text_en: ASRP_Courses_Catalog records that it has no docs/agents/READING.md.
   - id: arcanum12th-education.courses-catalog-open-gaps#t4
-    text_en: There is no docs/agents/MAINTAINING.md.
+    text_en: ASRP_Courses_Catalog records that it has no docs/agents/MAINTAINING.md.
   - id: arcanum12th-education.courses-catalog-open-gaps#t5
-    text_en: Its knowledge locators cannot be checked from a public clone.
+    text_en: ASRP_Courses_Catalog records that its knowledge locators cannot be checked from a public clone.

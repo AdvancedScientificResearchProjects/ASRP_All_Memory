@@ -7,15 +7,15 @@ statements:
   - id: art-of-dreaming-first-gates-2020.course-shape#t1
     text_en: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00.
   - id: art-of-dreaming-first-gates-2020.course-shape#t2
-    text_en: Each session is lecture plus practice; the rest of the time is for self-practice.
+    text_en: The lecture fragments describe the classes as lecture plus practice, with the rest of the time for self-practice.
   - id: art-of-dreaming-first-gates-2020.course-shape#t3
-    text_en: Lectures are numbered by cycle.
+    text_en: In the lecture fragments, lectures are numbered by cycle.
   - id: art-of-dreaming-first-gates-2020.course-shape#t4
-    text_en: The first lecture of the first cycle is "What are dreams".
+    text_en: In the lecture fragments, the first lecture of the first cycle is "What are dreams".
   - id: art-of-dreaming-first-gates-2020.course-shape#t5
-    text_en: The second lecture of the second cycle is "Cocoon" and "Assembly point".
+    text_en: In the lecture fragments, the second lecture of the second cycle is "Cocoon" and "Assembly point".
   - id: art-of-dreaming-first-gates-2020.course-shape#t6
-    text_en: A closing lecture of the fourth cycle is on the pineal gland.
+    text_en: In the lecture fragments, a closing lecture of the fourth cycle is on the pineal gland.
   - id: art-of-dreaming-first-gates-2020.course-shape#t7
     text_en: Prices quoted in the fragments differ (1.00 and 2.00 XAU).
   - id: art-of-dreaming-first-gates-2020.course-shape#t8
@@ -92,69 +92,67 @@ statements:
   - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t1
     text_en: The lecture "Assembly point" explains the term through the camera obscura.
   - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t2
-    text_en: Perception is assembled through a small opening that shows only a fragment of the whole.
+    text_en: The lecture says perception is assembled through a small opening that shows only a fragment of the whole.
   - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t3
     text_en: The lecture says "the assembly point works like the hole of a camera obscura, only the hole is multidimensional".
   - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t4
-    text_en: The position of the assembly point is said to decide which part of reality a person perceives.
-  - id: art-of-dreaming-first-gates-2020.assembly-point-thesis#t5
-    text_en: The part of reality a person perceives is their "picture of the world".
+    text_en: The lecture is said to hold that the position of the assembly point decides which part of reality a person perceives (their "picture of the world").
 - statement: art-of-dreaming-first-gates-2020.assembly-point-degrees
   revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
   theses:
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t1
     text_en: The lecture distinguishes degrees of shift.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t2
-    text_en: A slight shift changes opinions and is "easily achieved" through another person or even food.
+    text_en: The lecture says a slight shift changes opinions and is "easily achieved" through another person or even food.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t3
-    text_en: A stronger shift changes how the everyday world is seen and is linked to psychoactive substances.
+    text_en: The lecture says a stronger shift changes how the everyday world is seen and is linked to psychoactive substances.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t4
     text_en: A very strong "shift" is said to move a person into another world.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t5
-    text_en: Madness is a "random and uncontrolled" shift.
+    text_en: The lecture says madness is a "random and uncontrolled" shift.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t6
-    text_en: Magic is "conscious and controlled management" of shift.
+    text_en: The lecture says magic is "conscious and controlled management" of shift.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t7
-    text_en: Three kinds of attention are listed after Castaneda.
+    text_en: The lecture lists three kinds of attention after Castaneda.
   - id: art-of-dreaming-first-gates-2020.assembly-point-degrees#t8
-    text_en: The second kind of attention has "up to 600 positions".
+    text_en: The lecture says the second kind of attention has "up to 600 positions".
 - statement: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
   revision: 3ff1babf03cfeb32bf2b4149813b2ecfd1e729d7e40a63fc5c14875544909df9
   theses:
   - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t1
     text_en: The lecture names "fragmentarity".
   - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t2
-    text_en: After a strong shift the previous world and perception become unavailable.
+    text_en: The lecture states that after a strong shift the previous world and perception become unavailable.
   - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t3
-    text_en: Only a memory remains, "or not even memories, if memory is not trained enough".
+    text_en: The lecture states that after a strong shift only a memory remains, "or not even memories, if memory is not trained enough".
   - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t4
-    text_en: In sleep, lucid dreaming, deep meditation or under psychotropic substances a person "may lose full self-identification together with memories".
+    text_en: The lecture states that in sleep, lucid dreaming, deep meditation or under psychotropic substances a person "may lose full self-identification together with memories".
   - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity#t5
-    text_en: This loss is attributed to breaks in awareness, memory and perception.
+    text_en: The lecture attributes this loss to breaks in awareness, memory and perception.
 - statement: art-of-dreaming-first-gates-2020.assembly-point-substances
   revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
   theses:
   - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t1
     text_en: The lecture names psychoactive substances as a way of shifting the assembly point.
   - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t2
-    text_en: Endogenous DMT is said to be produced during dreaming.
+    text_en: The lecture says endogenous DMT is produced during dreaming.
   - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t3
-    text_en: The Japanese military stimulant philopon (methamphetamine) is said to have sharpened vision into the near infrared ("cat eyes").
+    text_en: The lecture says the Japanese military stimulant philopon (methamphetamine) sharpened vision into the near infrared ("cat eyes").
   - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t4
     text_en: The lecture says "over one billion tablets" of philopon were produced in 1939-1945.
   - id: art-of-dreaming-first-gates-2020.assembly-point-substances#t5
-    text_en: These are the lecture's unreferenced claims.
+    text_en: The lecture's claims about endogenous DMT and philopon are unreferenced.
 - statement: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
   revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
   theses:
   - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t1
     text_en: About half of the lecture is a Wikipedia-linked tour of the camera obscura in history (Mozi, Ibn al-Haytham, Roger Bacon).
   - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t2
-    text_en: The same tour covers extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes).
+    text_en: The Wikipedia-linked tour in the lecture also covers extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes).
   - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t3
     text_en: The lecture ends in the analogy "like a gravitating mass curving space, the assembly point gathers the world threads onto itself".
   - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy#t4
-    text_en: The gravitating-mass passage is an analogy, not a derivation.
+    text_en: The lecture's gravitating-mass passage is an analogy, not a derivation.
 - statement: art-of-dreaming-first-gates-2020.assembly-point-castaneda
   revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
   theses:
@@ -170,20 +168,20 @@ statements:
   - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t1
     text_en: The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the universe.
   - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t2
-    text_en: A living object's cocoon is mobile and has an assembly point.
+    text_en: The lecture "What is Cocoon" says a living object's cocoon is mobile and has an assembly point.
   - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t3
-    text_en: An inanimate object's cocoon is static.
+    text_en: The lecture "What is Cocoon" says an inanimate object's cocoon is static.
   - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t4
-    text_en: The world "consists of unevenly distributed information in space".
+    text_en: The lecture "What is Cocoon" says the world "consists of unevenly distributed information in space".
   - id: art-of-dreaming-first-gates-2020.cocoon-thesis#t5
-    text_en: The density gradient of that information forms the threads.
+    text_en: The lecture "What is Cocoon" says the density gradient of that information forms the threads.
 - statement: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
   revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
   theses:
   - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t1
     text_en: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical).
   - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t2
-    text_en: The bodies from Anahata to Sahasrara form the "monad".
+    text_en: The cocoon lecture says the bodies from Anahata to Sahasrara form the "monad".
   - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t3
     text_en: The cocoon lecture refers to the author's tarot book and Udemy tarot course for the detail.
   - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies#t4
@@ -196,11 +194,11 @@ statements:
   - id: art-of-dreaming-first-gates-2020.cocoon-channels#t1
     text_en: The cocoon lecture states that the "15th system channel" exists only on Earth.
   - id: art-of-dreaming-first-gates-2020.cocoon-channels#t2
-    text_en: The 15th system channel is one of 22 system channels making up the planet's "Genius".
+    text_en: The cocoon lecture states that the 15th system channel is one of 22 system channels making up the planet's "Genius".
   - id: art-of-dreaming-first-gates-2020.cocoon-channels#t3
-    text_en: The 3rd channel leads outward to the "Genius of the Solar System".
+    text_en: The cocoon lecture states that the 3rd channel leads outward to the "Genius of the Solar System".
   - id: art-of-dreaming-first-gates-2020.cocoon-channels#t4
-    text_en: Each system channel is described by the glyphs of one Major Arcanum.
+    text_en: The cocoon lecture states that each system channel is described by the glyphs of one Major Arcanum.
 - statement: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
   revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
   theses:
@@ -218,7 +216,7 @@ statements:
   revision: f1d5502e7b4bb2a9229197a9826c113039ce4e7ac28875cc7c4b1953b619eefd
   theses:
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t1
-    text_en: The lecture gives a textbook-style account of the pineal gland.
+    text_en: The lecture gives a long textbook-style account of the pineal gland.
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t2
     text_en: The lecture states the pineal gland is not above 10x6x3 mm in size.
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t3
@@ -228,7 +226,7 @@ statements:
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t5
     text_en: The lecture states peak melatonin secretion at puberty and decline with age.
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology#t6
-    text_en: These parts are ordinary physiology retold without references.
+    text_en: The lecture's account of the pineal gland is ordinary physiology retold without references.
 - statement: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
   revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
   theses:
@@ -247,7 +245,7 @@ statements:
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t7
     text_en: The lecture claims a Chizhevsky ioniser is "necessary for decalcification of the pineal gland".
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t8
-    text_en: The lecture mentions melatonin drugs in cancer treatment.
+    text_en: The lecture contains a health claim about melatonin drugs in cancer treatment.
   - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims#t9
     text_en: These health claims are not supported by clinical evidence.
 - statement: art-of-dreaming-first-gates-2020.eleven-dimensions-dmt
@@ -303,4 +301,4 @@ statements:
   - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t5
     text_en: The lecture concludes that access to the autonomic system has an "electrochemical nature".
   - id: art-of-dreaming-first-gates-2020.consciousness-ans-lecture#t6
-    text_en: The lecture says this access is reached through hyperventilation, cold, breath-holding and meditation.
+    text_en: The lecture concludes that access to the autonomic system is reached through hyperventilation, cold, breath-holding and meditation.

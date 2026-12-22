@@ -17,7 +17,7 @@ statements:
   - id: school-essays-magic-worldview-2020-2023.what-it-is#t6
     text_en: The corpus digest's essay table has 19 entries, counting the two parts of "For the chosen ones" separately.
   - id: school-essays-magic-worldview-2020-2023.what-it-is#t7
-    text_en: The corpus digest adds "Totem", "Know your caste" and "You have the right" to the essay table.
+    text_en: The corpus digest's 22 articles include, in addition to the 19 essay-table entries, "Totem", "Know your caste" and "You have the right".
   - id: school-essays-magic-worldview-2020-2023.what-it-is#t8
     text_en: The writer's count was 21.
   - id: school-essays-magic-worldview-2020-2023.what-it-is#t9
@@ -47,41 +47,41 @@ statements:
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
     text_en: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists as "facts" the Kaznacheev-Mikhailova book on ultra-weak emissions (1981).'
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
-    text_en: The same text lists as "facts" the two-volume "Electromagnetic fields in the biosphere" (1984).
+    text_en: The text "Psychokinesis, psionics are myths and charlatan fabrications?" lists as "facts" the two-volume "Electromagnetic fields in the biosphere" (1984).
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
-    text_en: The same text lists as "facts" a 2019 article in the Russian Defence Ministry's "Army Collection" on "metacommunication".
+    text_en: The text "Psychokinesis, psionics are myths and charlatan fabrications?" lists as "facts" a 2019 article in the Russian Defence Ministry's "Army Collection" on "metacommunication".
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
-    text_en: The same text lists as "facts" a US Justice Department record on a psychic consultant.
+    text_en: The text "Psychokinesis, psionics are myths and charlatan fabrications?" lists as "facts" a US Justice Department record on a psychic consultant.
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
-    text_en: The text repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological communication systems into a single network... this is the dream space".
+    text_en: The text "Psychokinesis, psionics are myths and charlatan fabrications?" repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological communication systems into a single network... this is the dream space".
   - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
-    text_en: The text repeats the claim that the dream space is "used for training psychokinetic skills".
+    text_en: The text "Psychokinesis, psionics are myths and charlatan fabrications?" repeats the claim that the dream space is "used for training psychokinetic skills".
 - statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
   theses:
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
     text_en: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of yoga, music, reading and film.'
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
-    text_en: 'The text states: "Castaneda kept a dream diary."'
+    text_en: 'The "Secret spell known to all USSR citizens" text states: "Castaneda kept a dream diary."'
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
-    text_en: The text states that by recording dreams in a special way, when read, they shift a person's assemblage point to a position corresponding to that specific dream.
+    text_en: The "Secret spell known to all USSR citizens" text states that by recording dreams in a special way, when read, they shift a person's assemblage point to a position corresponding to that specific dream.
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
-    text_en: The text states that by rereading dream diaries, a person destabilizes the position of the assemblage point.
+    text_en: The "Secret spell known to all USSR citizens" text states that by rereading dream diaries, a person destabilizes the position of the assemblage point.
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
-    text_en: The text says this eases mastery of the art of dreaming.
+    text_en: The "Secret spell known to all USSR citizens" text says this eases mastery of the art of dreaming.
   - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
-    text_en: The text says contact between worlds is made "through dreams, that is, through Sephirah Netzach".
+    text_en: The "Secret spell known to all USSR citizens" text says contact between worlds is made "through dreams, that is, through Sephirah Netzach".
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
   theses:
   - id: school-essays-magic-worldview-2020-2023.totem-2021#t1
     text_en: '"Totem or magical animal of power" (2021-03-13, Artifacts course id) says everything "has an informational nature".'
   - id: school-essays-magic-worldview-2020-2023.totem-2021#t2
-    text_en: The text says animals of one species share a super-consciousness called a totem.
+    text_en: '"Totem or magical animal of power" says animals of one species share a super-consciousness called a totem.'
   - id: school-essays-magic-worldview-2020-2023.totem-2021#t3
-    text_en: The text says "magical civilizations" made idols or animal figurines "of a specific material" as an "access terminal" to the totem.
+    text_en: '"Totem or magical animal of power" says "magical civilizations" made idols or animal figurines "of a specific material" as an "access terminal" to the totem.'
   - id: school-essays-magic-worldview-2020-2023.totem-2021#t4
-    text_en: 'The text includes personal stories: a teacher with shamanic roots, an owl the author raised, an earthquake in childhood.'
+    text_en: '"Totem or magical animal of power" includes personal stories: a teacher with shamanic roots, an owl the author raised, an earthquake in childhood.'
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
   theses:
@@ -92,7 +92,7 @@ statements:
   - id: school-essays-magic-worldview-2020-2023.evp-2020#t3
     text_en: The history ends with Tesla and Crookes.
   - id: school-essays-magic-worldview-2020-2023.evp-2020#t4
-    text_en: The author writes "I continue a series of articles-posts" on "Magical Technologies".
+    text_en: The author of "How to call the other side, or the phenomenon of electronic voice" writes "I continue a series of articles-posts" on "Magical Technologies".
   - id: school-essays-magic-worldview-2020-2023.evp-2020#t5
     text_en: The 2021 "Magical technologies - part one" opens "I begin a series".
   - id: school-essays-magic-worldview-2020-2023.evp-2020#t6
@@ -126,9 +126,9 @@ statements:
   - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t1
     text_en: '"Know your caste" says the tarot deck is an artifact.'
   - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t2
-    text_en: The text says each card "has a fine-material structure linked by one part of its range to one of the system channels of Gaia and by the other to the physical object itself".
+    text_en: '"Know your caste" says each card "has a fine-material structure linked by one part of its range to one of the system channels of Gaia and by the other to the physical object itself".'
   - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t3
-    text_en: The text says the reader working with the deck gains access to the collective unconscious.
+    text_en: '"Know your caste" says the reader working with the deck gains access to the collective unconscious.'
 - statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
   revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
   theses:
@@ -172,7 +172,7 @@ statements:
   - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t1
     text_en: Three texts are service or payment pages.
   - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t2
-    text_en: '"Liberate yourself" (2021-01-22) is a paid service for removing attachment to another person.'
+    text_en: The article says the 6th channel's place "in the future relative to the physical world" on the Tree of Sephiroth is why it is called attraction, "not yet a complete interaction".
   - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t3
     text_en: '"Philosophy and the secret meaning - donation" (2021-01-08) has payment methods.'
   - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t4

@@ -5,9 +5,9 @@ statements:
   revision: 5af588938f491a2fc07309aafb14bb217ace248a8c2cf5e13e2dc2e53be3cd28
   theses:
   - id: hyperbolic-agricultural.c21-claim#t1
-    text_en: 'Claim: live field trials, Day-4+ measurements, double-blind.'
+    text_en: The claim asserts live field trials, Day-4+ measurements and a double-blind design.
   - id: hyperbolic-agricultural.c21-claim#t2
-    text_en: 'Claim: the agricultural study is the commercial basis of HFAS.'
+    text_en: The claim asserts that the agricultural study is the commercial basis of HFAS.
 - statement: hyperbolic-agricultural.c21-no-results
   revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
   theses:
@@ -55,11 +55,11 @@ statements:
   - id: hyperbolic-agricultural.s-agr-2#t1
     text_en: 'Radish: in 10 of 10 runs a blind LLM chose the treated side.'
   - id: hyperbolic-agricultural.s-agr-2#t2
-    text_en: Pixel metrics did not confirm the choice.
+    text_en: For radish, pixel metrics did not confirm the choice.
   - id: hyperbolic-agricultural.s-agr-2#t3
-    text_en: This is one model series on one frame; runs are not independent.
+    text_en: For radish, this is one model series on one frame; runs are not independent.
   - id: hyperbolic-agricultural.s-agr-2#t4
-    text_en: The p value is descriptive only.
+    text_en: For radish, the p value is descriptive only.
 - statement: hyperbolic-agricultural.s-agr-3
   revision: a16bcac1e41a7e6500121aa70e2aa3795b5d62f5ae401884979f0fdd5eb890af
   theses:
@@ -99,7 +99,7 @@ statements:
   revision: 4a1e9fba075f863afa697b3f83e5e4d8b01fe6cd4bca14c2baf80674ec53a79b
   theses:
   - id: hyperbolic-agricultural.s-agr-6#t1
-    text_en: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions.'
+    text_en: The claim concerns percipient impressions on plant trays (n=3) and 'censored' sessions.
   - id: hyperbolic-agricultural.s-agr-6#t2
     text_en: The impressions are subjective, with post-hoc codes, and not blind.
   - id: hyperbolic-agricultural.s-agr-6#t3
@@ -110,9 +110,9 @@ statements:
   - id: hyperbolic-agricultural.s-agr-7#t1
     text_en: 'Not done: exp29 (set up 2026-06-29) growth-stage result.'
   - id: hyperbolic-agricultural.s-agr-7#t2
-    text_en: The schedule is about 7 months.
+    text_en: 'Not done: the exp29 schedule of about 7 months.'
   - id: hyperbolic-agricultural.s-agr-7#t3
-    text_en: 'Issues #4-#8 are open.'
+    text_en: 'Not done: issues #4-#8 are open.'
   - id: hyperbolic-agricultural.s-agr-7#t4
     text_en: There is no result yet.
 - statement: hyperbolic-agricultural.oq-agr-1
@@ -165,7 +165,7 @@ statements:
   - id: hyperbolic-agricultural.pattern-embedding-2026-07-03#t1
     text_en: The 2026-07-03 pattern-embedding analysis used DINOv2 with balanced accuracy 0.921 and p=0.001 at frame level.
   - id: hyperbolic-agricultural.pattern-embedding-2026-07-03#t2
-    text_en: The report calls the estimate inflated.
+    text_en: The report on the 2026-07-03 pattern-embedding analysis calls the DINOv2 balanced accuracy estimate inflated.
 - statement: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
   revision: 013552d4d333e75b4e27632c8935e27caa0f211c3a66885c7a56fc7749168be3
   theses:
@@ -203,7 +203,7 @@ statements:
   - id: hyperbolic-agricultural.exp29-design#t2
     text_en: Experiment 29 has groups 29.1-29.4, a 12-hour soak and coconut substrate mixed with ordinary water for all groups.
   - id: hyperbolic-agricultural.exp29-design#t3
-    text_en: Watering water is frozen in all groups.
+    text_en: In Experiment 29 the watering water is frozen in all groups.
   - id: hyperbolic-agricultural.exp29-design#t4
     text_en: Seed irradiation is described as a 12-hour process.
   - id: hyperbolic-agricultural.exp29-design#t5
@@ -279,7 +279,7 @@ statements:
   - id: hyperbolic-agricultural.live-repo-2026-11-20#t1
     text_en: On 2026-11-20 the live GitHub repository is public.
   - id: hyperbolic-agricultural.live-repo-2026-11-20#t2
-    text_en: The main branch is 3 commits ahead of the memory snapshot (895b26d).
+    text_en: On 2026-11-20 the main branch of the live GitHub repository is 3 commits ahead of the memory snapshot (895b26d).
   - id: hyperbolic-agricultural.live-repo-2026-11-20#t3
     text_en: Pull request 32 changed wording on the README and two guide pages and build tools.
   - id: hyperbolic-agricultural.live-repo-2026-11-20#t4
@@ -329,9 +329,9 @@ statements:
   - id: hyperbolic-agricultural.k-evidence#t2
     text_en: The corner has 3 critical premises, and 2 of them rest only on E0–E1.
   - id: hyperbolic-agricultural.k-evidence#t3
-    text_en: The core has 35 findings, 7 of them on the source's own text.
+    text_en: The corner's core is 35, of which 7 are on the source's own text.
   - id: hyperbolic-agricultural.k-evidence#t4
-    text_en: 5 findings failed the strict check.
+    text_en: In the corner, 5 failed the strict check.
 - statement: hyperbolic-agricultural.k-design
   revision: 8cb44b3dca2493bfb60d0b50b35ed7c250dba168ee60bbabad8e9d6b92e36fe7
   theses:
@@ -368,7 +368,7 @@ statements:
   - id: hyperbolic-agricultural.k-pilot-preliminary#t4
     text_en: The study itself rejects both signals as proof of a treatment effect.
   - id: hyperbolic-agricultural.k-pilot-preliminary#t5
-    text_en: The earlier greenness signal did not replicate.
+    text_en: The study's earlier greenness signal did not replicate.
 - statement: hyperbolic-agricultural.k-sources
   revision: bd3f830390b128d4a3a63c3fd2a5a04d8198adc73baf517911b9755e5621098d
   theses:
@@ -379,30 +379,30 @@ statements:
   - id: hyperbolic-agricultural.k-sources#t3
     text_en: All 15 sources were appraised; full-text 15.
   - id: hyperbolic-agricultural.k-sources#t4
-    text_en: 'Source level: E0 1, E1 13, E2 1.'
+    text_en: Among the 15 appraised sources, source level is E0 1, E1 13, E2 1.
   - id: hyperbolic-agricultural.k-sources#t5
-    text_en: 'Citation fidelity: matches 14, not-checked 1.'
+    text_en: Among the 15 appraised sources, citation fidelity is matches 14, not-checked 1.
   - id: hyperbolic-agricultural.k-sources#t6
-    text_en: 'Follow-up: none.'
+    text_en: The core of hyperbolic-agricultural has no follow-up.
 - statement: hyperbolic-agricultural.k-context
   revision: 10d7e00ae495ba21804295d1a53c7675ab3d171026317db12bbeaa5edaed203b
   theses:
   - id: hyperbolic-agricultural.k-context#t1
     text_en: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found.
   - id: hyperbolic-agricultural.k-context#t2
-    text_en: The thesis rests on general methodology works.
+    text_en: The thesis (a planned, unexecuted trial plus preliminary pilot signals) rests on general methodology works.
   - id: hyperbolic-agricultural.k-context#t3
     text_en: Works on pseudoreplication and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an effect.
   - id: hyperbolic-agricultural.k-context#t4
-    text_en: The works against the reading only soften how strictly pseudoreplication is judged.
+    text_en: The works against the reading that frame-level pilot results cannot establish an effect only soften how strictly pseudoreplication is judged.
   - id: hyperbolic-agricultural.k-context#t5
-    text_en: None of the works tests the ASRP emitter or defends the pilot results.
+    text_en: None of the works found tests the ASRP emitter or defends the pilot results.
   - id: hyperbolic-agricultural.k-context#t6
-    text_en: Two magnetic-field reviews (2014, 2020) were removed in the semantic check, because they do not argue against the thesis.
+    text_en: Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check, because they do not argue against the thesis.
   - id: hyperbolic-agricultural.k-context#t7
-    text_en: The against list is thin and not exhaustive.
+    text_en: The against list of literature is thin and not exhaustive.
   - id: hyperbolic-agricultural.k-context#t8
-    text_en: All items were judged from titles and abstracts only.
+    text_en: All literature items were judged from titles and abstracts only.
 - statement: hyperbolic-agricultural.reanalysis-coherence
   revision: e7f2a1c8b6d9fa226e5f4e3998d4589adbb540bd51385893e7ce4da5abbbcf20
   theses:
@@ -429,7 +429,7 @@ statements:
   - id: hyperbolic-agricultural.reanalysis-density#t1
     text_en: The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662).
   - id: hyperbolic-agricultural.reanalysis-density#t2
-    text_en: This comparison does not establish a plant-level effect.
+    text_en: The frame-level density p-value comparison does not establish a plant-level effect.
 - statement: hyperbolic-agricultural.reanalysis-panel
   revision: 4535cfd964326c8285ebc264e04b047761225590809efd50a65b0d005a678f1d
   theses:

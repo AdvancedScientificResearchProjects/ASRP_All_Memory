@@ -5,13 +5,17 @@ statements:
   revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
   theses:
   - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t1
-    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' covers three experimental studies, has 4 authors, and is the first publication on the hyperbolic field.
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' covers three experimental studies.
   - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t2
-    text_en: The report has self-published DOI 10.66082/asrp-2026-003.
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' has 4 authors.
   - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t3
-    text_en: The report has been on the website since 2026-07-19.
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' is the first publication on the hyperbolic field.
   - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t4
-    text_en: The Crossref deposit date is 2026-07-18.
+    text_en: The report has self-published DOI 10.66082/asrp-2026-003.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t5
+    text_en: The report has been on the website since 2026-07-19.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t6
+    text_en: The report's Crossref deposit date is 2026-07-18.
 - statement: pub-chrono-regulatory.caveat-affiliation-proprietary
   revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
   theses:
@@ -77,9 +81,9 @@ statements:
   - id: pub-chrono-regulatory.priming-finding#t1
     text_en: The article reports label priming as a finding of its own.
   - id: pub-chrono-regulatory.priming-finding#t2
-    text_en: One model 'never selected the control (0/15)'.
+    text_en: The article reports that one model 'never selected the control (0/15)'.
   - id: pub-chrono-regulatory.priming-finding#t3
-    text_en: On identical photos in the blinded batch run, the same model gave '53% CH19' 'versus 0% in the unblinded mode'.
+    text_en: The article reports that on identical photos in the blinded batch run the same model gave '53% CH19' 'versus 0% in the unblinded mode'.
   - id: pub-chrono-regulatory.priming-finding#t4
     text_en: The article states 'unblinded prompts invert the verdicts'.
   - id: pub-chrono-regulatory.priming-finding#t5
@@ -98,7 +102,7 @@ statements:
   - id: pub-chrono-regulatory.yeast-numbers-and-negative#t5
     text_en: 'Yeast arm as stated, cycles 2-3: CH21 88 (-21 %) and CH19 118 (+5 %).'
   - id: pub-chrono-regulatory.yeast-numbers-and-negative#t6
-    text_en: 'The predicted elongation of CH19 cells was not found: ''The direct morphological test, however, did not confirm the prediction''.'
+    text_en: 'Yeast arm as stated: the predicted elongation of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction'').'
   - id: pub-chrono-regulatory.yeast-numbers-and-negative#t7
     text_en: 'Yeast arm as stated: cycle 1 inverts the order (CH21 densest, +74 %).'
   - id: pub-chrono-regulatory.yeast-numbers-and-negative#t8
@@ -170,4 +174,4 @@ statements:
   - id: pub-chrono-regulatory.caveat-no-ethics#t2
     text_en: Article 003 says in its section 10 that no documented informed donor consent is on record for the blood-plasma line.
   - id: pub-chrono-regulatory.caveat-no-ethics#t3
-    text_en: The authors do not claim an approval they cannot confirm.
+    text_en: The authors of article 003 do not claim an approval they cannot confirm.

@@ -11,7 +11,7 @@ statements:
   - id: hyperbolic-field-theory.definition#t3
     text_en: The effect of the hyperbolic field is not independently reproduced.
   - id: hyperbolic-field-theory.definition#t4
-    text_en: Field parameters are not disclosed.
+    text_en: Hyperbolic field parameters are not disclosed.
 - statement: hyperbolic-field-theory.first-appearance-asrp-text
   revision: a6cfe0725d023cfd89bb2bd4edfd7720f5cc5a875d210377d188b69090d314fb
   theses:
@@ -20,6 +20,6 @@ statements:
   - id: hyperbolic-field-theory.first-appearance-asrp-text#t2
     text_en: The forecasting paper has hypothesis 2 "brain as H-field antenna" (p12; ref 48, p15).
   - id: hyperbolic-field-theory.first-appearance-asrp-text#t3
-    text_en: The next ASRP text is the media interview of 2025-03-12.
+    text_en: The next ASRP text discussing these hyperbolic fields after the forecasting paper is the media interview of 2025-03-12.
   - id: hyperbolic-field-theory.first-appearance-asrp-text#t4
-    text_en: The next ASRP text after the media interview is the FBHFS filing of 2025-11-08.
+    text_en: The FBHFS filing of 2025-11-08 is the next ASRP text discussing these fields after the media interview.

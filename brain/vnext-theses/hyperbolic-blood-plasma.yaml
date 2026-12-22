@@ -16,13 +16,13 @@ statements:
   revision: a5317a6e4a6a600648fa1d2f327c9963472b79b01fff9cd3c6a8b60263b5657d
   theses:
   - id: hyperbolic-blood-plasma.c19-claim#t1
-    text_en: 'Claim: the hyperbolic field changes blood-plasma coagulation.'
+    text_en: The claim states that the hyperbolic field changes blood-plasma coagulation.
   - id: hyperbolic-blood-plasma.c19-claim#t2
-    text_en: 'Claim: p=0.027; -37 %/-42 %.'
+    text_en: The claim reports p=0.027 and -37 %/-42 %.
   - id: hyperbolic-blood-plasma.c19-claim#t3
-    text_en: 'Claim: ''Hypothesis Supported''.'
+    text_en: The claim labels the result 'Hypothesis Supported'.
   - id: hyperbolic-blood-plasma.c19-claim#t4
-    text_en: 'Claim: effect ''reproduced''.'
+    text_en: The claim describes the effect as 'reproduced'.
 - statement: hyperbolic-blood-plasma.c19-data
   revision: de524abf80d3393577ca854704779bac9b861bd6e582a44be10fc4c6e1bec75e
   theses:
@@ -86,13 +86,13 @@ statements:
   revision: 5540c4d945e905f3aface2dac99d03d9148c945bb2790d15698794d10caead27
   theses:
   - id: hyperbolic-blood-plasma.s-blp-5#t1
-    text_en: 'Claim: Issue 1 ''Hypothesis Supported''.'
+    text_en: Issue 1 states 'Hypothesis Supported'.
   - id: hyperbolic-blood-plasma.s-blp-5#t2
-    text_en: 'Claim: README p=0.027 ''Significant''.'
+    text_en: The README states p=0.027 'Significant'.
   - id: hyperbolic-blood-plasma.s-blp-5#t3
-    text_en: 'Claim: Issue 8 ''statistically significant findings ready for publication''.'
+    text_en: Issue 8 states 'statistically significant findings ready for publication'.
   - id: hyperbolic-blood-plasma.s-blp-5#t4
-    text_en: Behind these claims is unblinded CV/LLM with no inferential test.
+    text_en: Behind the Issue 1, README and Issue 8 statements is unblinded CV/LLM with no inferential test.
   - id: hyperbolic-blood-plasma.s-blp-5#t5
     text_en: The exact one-sided binomial for 11/19 at 1/3 is 0.024; the method for 0.027 is not stated and no stats script exists.
   - id: hyperbolic-blood-plasma.s-blp-5#t6
@@ -101,11 +101,11 @@ statements:
   revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
   theses:
   - id: hyperbolic-blood-plasma.s-blp-6#t1
-    text_en: 'Claim: peer-reviewed article April-May 2026.'
+    text_en: The claim is of a peer-reviewed article in April-May 2026.
   - id: hyperbolic-blood-plasma.s-blp-6#t2
-    text_en: 'Claim: preregistration ''before data collection''.'
+    text_en: The claim is of a preregistration made 'before data collection'.
   - id: hyperbolic-blood-plasma.s-blp-6#t3
-    text_en: 'Claim: biochemistry (fibrinogen r=0.72, D-dimer).'
+    text_en: The claim is of biochemistry results (fibrinogen r=0.72, D-dimer).
   - id: hyperbolic-blood-plasma.s-blp-6#t4
     text_en: There is no manuscript or submission record.
   - id: hyperbolic-blood-plasma.s-blp-6#t5
@@ -116,11 +116,11 @@ statements:
   revision: 7a4b82178f4a384412d12926ed809a966ca37871f3ad1e1cfa4be8bcbc9c115c
   theses:
   - id: hyperbolic-blood-plasma.s-blp-7#t1
-    text_en: 'Claim: ''reproducible signal across different models''.'
+    text_en: It is claimed that there is a 'reproducible signal across different models'.
   - id: hyperbolic-blood-plasma.s-blp-7#t2
-    text_en: 'Claim: ''time-lapse 1 frame/5 min''.'
+    text_en: It is claimed that there is 'time-lapse 1 frame/5 min'.
   - id: hyperbolic-blood-plasma.s-blp-7#t3
-    text_en: 'Claim: patent ''protects technology''.'
+    text_en: It is claimed that the patent 'protects technology'.
   - id: hyperbolic-blood-plasma.s-blp-7#t4
     text_en: Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %).
   - id: hyperbolic-blood-plasma.s-blp-7#t5
@@ -157,7 +157,7 @@ statements:
   - id: hyperbolic-blood-plasma.oq-blp-2#t4
     text_en: Because of the clock mismatch, a clotting-time axis cannot be built.
   - id: hyperbolic-blood-plasma.oq-blp-2#t5
-    text_en: The OSF date 25.01.2026 is later than an earlier donor log.
+    text_en: The OSF date 25.01.2026 is contrasted with an earlier donor log.
 - statement: hyperbolic-blood-plasma.oq-blp-3
   revision: 0a3de64902015964a97a30918df424c22abe6db0489a54b9d2a52652a2b9369f
   theses:
@@ -179,9 +179,9 @@ statements:
   - id: hyperbolic-blood-plasma.oq-blp-4#t3
     text_en: In the 03-12 report Gemini's row has control 26.3 % above ch21 15.8 %.
   - id: hyperbolic-blood-plasma.oq-blp-4#t4
-    text_en: Issue 5 says fibrinogen 'In Progress' yet reports r=0.72.
+    text_en: In the reports, issue 5 says fibrinogen 'In Progress' yet reports r=0.72.
   - id: hyperbolic-blood-plasma.oq-blp-4#t5
-    text_en: PT/APTT is marked 'Complete' with 'planned' folders.
+    text_en: In the reports, PT/APTT is marked 'Complete' with 'planned' folders.
   - id: hyperbolic-blood-plasma.oq-blp-4#t6
     text_en: The reports cite '8 LLM+CV models' vs 4 provider families.
 - statement: hyperbolic-blood-plasma.oq-blp-7
@@ -224,9 +224,9 @@ statements:
   - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t1
     text_en: The GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study is public.
   - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t2
-    text_en: The repository's role is исследование, its language is Jupyter Notebook and its last push was 2026-07-18.
+    text_en: The GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study has role исследование, language Jupyter Notebook and last push 2026-07-18.
   - id: hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study#t3
-    text_en: The repository belongs to this entity.
+    text_en: The GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study belongs to this entity.
 - statement: hyperbolic-blood-plasma.first-concept-text
   revision: f35a5e933e32293e181520e5ebc2218547eef728e1d462cde8104c6e95c62931
   theses:
@@ -235,7 +235,7 @@ statements:
   - id: hyperbolic-blood-plasma.first-concept-text#t2
     text_en: '"Time as Medicine" is a workspace record created 2026-01-26, with no publication date.'
   - id: hyperbolic-blood-plasma.first-concept-text#t3
-    text_en: The text was created two days after plasma data collection began (2026-01-24).
+    text_en: The "Time as Medicine" workspace record was created two days after plasma data collection began (2026-01-24).
 - statement: hyperbolic-blood-plasma.c19-data-unlocated
   revision: 67ef0fe19f4f9c1005b4865844fb7a6430bea0e22ee1ee7754ad3de24f006c10
   theses:
@@ -253,7 +253,7 @@ statements:
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t2
     text_en: The 0.027 quoted in reports has no stated method.
   - id: hyperbolic-blood-plasma.comparative-llm-p-exact#t3
-    text_en: No statistics script exists for the 0.027 value.
+    text_en: No statistics script exists.
 - statement: hyperbolic-blood-plasma.file-inventory-2026-11-19
   revision: 1ae8ea0d06bc96ec2c6f4178eaed8d6e991ec7512133f52567f02760332b294e
   theses:
@@ -281,7 +281,7 @@ statements:
   - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t3
     text_en: Pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools.
   - id: hyperbolic-blood-plasma.live-repo-2026-11-20#t4
-    text_en: No data file or report changed.
+    text_en: In the 3 commits ahead of the memory snapshot, no data file or report changed.
 - statement: hyperbolic-blood-plasma.gwa9e-timing-field
   revision: a87816bc67bcf9e630f9acab02ba28e6047f35dcd163f85813bb84b3492e0b08
   theses:

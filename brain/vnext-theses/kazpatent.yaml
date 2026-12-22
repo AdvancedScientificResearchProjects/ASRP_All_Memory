@@ -23,9 +23,11 @@ statements:
   revision: 8f6e0a533ff6b561430c34dfb4783a9a2c24e27fe8bc50bd0c054c9a7419751f
   theses:
   - id: kazpatent.filed-by-individuals-no-assignment#t1
-    text_en: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals.
+    text_en: The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction.
   - id: kazpatent.filed-by-individuals-no-assignment#t2
-    text_en: The ASRP Patents Hub states that no assignment of the applications to the company is documented (as of 2026-06-06).
+    text_en: The authors call the result exploratory.
+  - id: kazpatent.filed-by-individuals-no-assignment#t3
+    text_en: The authors' self-assessment is 'preliminary cross-system signal, not proof'.
 - statement: kazpatent.no-grant-documented
   revision: c95fa20a4cf5aff5847b1235f9e8b2ed3892a88afb95488b3d66c4f31e0665e6
   theses:
@@ -34,4 +36,4 @@ statements:
   - id: kazpatent.no-grant-documented#t2
     text_en: The 7 listed filings are patent applications, not patents.
   - id: kazpatent.no-grant-documented#t3
-    text_en: This holds as of each card's source date, latest stage date 2026-07-14.
+    text_en: The statement that the Hub documents no grant holds as of each card's source date, latest stage date 2026-07-14.

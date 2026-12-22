@@ -36,27 +36,27 @@ statements:
   - id: qtdsa.s-qtd-2#t1
     text_en: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks last.'
   - id: qtdsa.s-qtd-2#t2
-    text_en: These are design targets without hardware or measurements.
+    text_en: The minimum channels, resolution, delay model and phases of the claim are design targets without hardware or measurements.
   - id: qtdsa.s-qtd-2#t3
-    text_en: The formula is not validated.
+    text_en: The T_corrected delay formula is not validated.
   - id: qtdsa.s-qtd-2#t4
     text_en: No phase has started.
 - statement: qtdsa.s-qtd-3
   revision: bc6e3ba01a55d7981d2d3d363151eda9202914830cce87502cf5004409992a80
   theses:
   - id: qtdsa.s-qtd-3#t1
-    text_en: 'Claim: the term ''Quantum-Grade'' is in the name.'
+    text_en: The name contains the term 'Quantum-Grade'.
   - id: qtdsa.s-qtd-3#t2
     text_en: The term 'Quantum-Grade' is not defined in the text.
 - statement: qtdsa.s-qtd-4
   revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
   theses:
   - id: qtdsa.s-qtd-4#t1
-    text_en: Status is 'concept and design stage'.
+    text_en: 'Not done, per the README''s own status lines: QTDSA status is ''concept and design stage''.'
   - id: qtdsa.s-qtd-4#t2
-    text_en: The planned structure (hardware/firmware/software/docs) is not created.
+    text_en: 'Not done, per the README''s own status lines: the planned structure (hardware/firmware/software/docs) is not created.'
   - id: qtdsa.s-qtd-4#t3
-    text_en: Team composition is not published (the README's own status lines).
+    text_en: 'Not done, per the README''s own status lines: team composition is not published.'
 - statement: qtdsa.oq-qtd-1
   revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
   theses:
@@ -79,10 +79,12 @@ statements:
   revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
   theses:
   - id: qtdsa.oq-qtd-3#t1
-    text_en: Planned files (metadata.yaml, three docs/) are not created.
+    text_en: In the repo, the planned files (metadata.yaml, three docs/) are not created.
   - id: qtdsa.oq-qtd-3#t2
-    text_en: No creation date is given; 'Last Updated' is July 2026.
+    text_en: No creation date is given in the repo.
   - id: qtdsa.oq-qtd-3#t3
+    text_en: The repo's 'Last Updated' is July 2026.
+  - id: qtdsa.oq-qtd-3#t4
     text_en: The repo has no OPEN/FIGURES pages (only EVIDENCE).
 - statement: qtdsa.definition
   revision: 748e7d4723c38b4165a24de9229e04218683e8e121185953f954fc0ba1361e90
@@ -110,20 +112,22 @@ statements:
   - id: qtdsa.design-components#t1
     text_en: 'The specification lists as design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, and MCU clocks as an auxiliary experimental channel).'
   - id: qtdsa.design-components#t2
-    text_en: The specification lists a measurement core with FPGA and time-to-digital converter.
+    text_en: The specification lists as design values a measurement core with FPGA and time-to-digital converter.
   - id: qtdsa.design-components#t3
-    text_en: 'The specification lists references: GPSDO, rubidium standard, OCXO fallback.'
+    text_en: 'The specification lists as design values references: GPSDO, rubidium standard, OCXO fallback.'
   - id: qtdsa.design-components#t4
-    text_en: 'The specification lists output metrics: delta-f/f, phase deviation over time and Allan deviation.'
+    text_en: 'The specification lists as design values output metrics: delta-f/f, phase deviation over time and Allan deviation.'
   - id: qtdsa.design-components#t5
     text_en: None of the design components is built or measured.
 - statement: qtdsa.self-stated-limits
   revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
   theses:
   - id: qtdsa.self-stated-limits#t1
-    text_en: The specification states 'Quartz is not absolute time. MCU is not a precision time source. Wireless link is not precise measurement'.
+    text_en: ASRP_Courses_Catalog lists the course "Robotics" as on sale on the Arcanum12th school website as of 2026-12-21.
   - id: qtdsa.self-stated-limits#t2
-    text_en: The specification's principle is 'This system is not a clock - it is a detector of instability'.
+    text_en: 'ASRP_Courses_Catalog lists the course "Robotics" in group: engineering stack; frame: technical.'
+  - id: qtdsa.self-stated-limits#t3
+    text_en: Per the school page the course "Robotics" is a multi-module programme (4 modules, no lessons listed (0)).
 - statement: qtdsa.showcase-files-2026-11
   revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
   theses:
@@ -145,14 +149,14 @@ statements:
   - id: qtdsa.delay-model-three-terms-four-sources#t2
     text_en: The archived specification's list of delay sources has four entries (cables, connectors, FPGA latency, communication).
   - id: qtdsa.delay-model-three-terms-four-sources#t3
-    text_en: Connectors have no term of their own in the delay model.
+    text_en: In the archived specification's delay model, connectors have no term of their own.
 - statement: qtdsa.seven-inconsistencies-self-listed
   revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
   theses:
   - id: qtdsa.seven-inconsistencies-self-listed#t1
     text_en: The study guide lists seven inconsistencies inside its own repository.
   - id: qtdsa.seven-inconsistencies-self-listed#t2
-    text_en: 'The seven inconsistencies are: minimum channel count 8 vs 4-8; resolution "10-50 ps" vs "50 ps"; an atomic-clock phase vs the listed references; no security level assigned; planned files absent; team roster TBD; investment contact pending.'
+    text_en: 'The study guide''s seven inconsistencies are: minimum channel count 8 vs 4-8; resolution "10-50 ps" vs "50 ps"; an atomic-clock phase vs the listed references; no security level assigned; planned files absent; team roster TBD; investment contact pending.'
   - id: qtdsa.seven-inconsistencies-self-listed#t3
     text_en: The study guide says the inconsistencies are recorded and not fixed in the source.
 - statement: qtdsa.k-thesis
@@ -176,7 +180,7 @@ statements:
   - id: qtdsa.k-evidence#t3
     text_en: Knowledge corner qtdsa has core 20 (15 on the source's own text).
   - id: qtdsa.k-evidence#t4
-    text_en: Knowledge corner qtdsa has 10 findings that failed the strict check.
+    text_en: In knowledge corner qtdsa, 10 failed the strict check.
 - statement: qtdsa.k-principle
   revision: 4b023c1b349e244a98b46e197c96f78b83d1c27e03ac015eeffc7aa1bb19d5d5
   theses:

@@ -7,7 +7,7 @@ statements:
   - id: bob-lazar.series-account#t1
     text_en: The series reports Lazar's claims of work at site S-4 near Area 51.
   - id: bob-lazar.series-account#t2
-    text_en: The series reports Lazar's claim of nine disc craft in a hangar.
+    text_en: The article says that differing methods, small samples and calibration questions at chakra sites "prevent unambiguous conclusions".
   - id: bob-lazar.series-account#t3
     text_en: The series reports Lazar's claim of a reactor powered by element 115.
   - id: bob-lazar.series-account#t4
@@ -20,18 +20,18 @@ statements:
   - id: bob-lazar.author-confirmation-argument#t1
     text_en: The author argues that two Lazar claims were later confirmed.
   - id: bob-lazar.author-confirmation-argument#t2
-    text_en: The first confirmed claim is Area 51's existence.
+    text_en: The author argues that Area 51's existence, one of the Lazar claims, was later confirmed.
   - id: bob-lazar.author-confirmation-argument#t3
-    text_en: The second confirmed claim is element 115, synthesised at Dubna in 2003 and named Moscovium in 2015.
+    text_en: The author argues that Lazar's claim about element 115 was later confirmed, element 115 having been synthesised at Dubna in 2003 and named Moscovium in 2015.
 - statement: bob-lazar.1989-interview
   revision: 4b28aa155e9dd9337da3c17a19b6dcc1de6976c4515b81fecbb59aad024b1920
   theses:
   - id: bob-lazar.1989-interview#t1
     text_en: The series dates Lazar's public appearance to an interview with journalist George Knapp on KLAS-TV.
   - id: bob-lazar.1989-interview#t2
-    text_en: The interview is dated November 1989.
+    text_en: The series dates the interview to November 1989.
   - id: bob-lazar.1989-interview#t3
-    text_en: The series also gives May 1989 as a date.
+    text_en: The series also gives May 1989 as a date for the interview.
 - statement: bob-lazar.author-turning-point
   revision: 9ba5f19c9c0edf819b9a2031ba41da926029aab0f1389fc1a56f198e7afb5dd7
   theses:

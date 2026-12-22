@@ -31,9 +31,9 @@ statements:
   - id: uap-literature-base.half-life-range-sentence#t3
     text_en: The NUBASE2020 table gives 289Fl about 2.1 s.
   - id: uap-literature-base.half-life-range-sentence#t4
-    text_en: The sentence is wrong for the range.
+    text_en: The study text's sentence "no isotope in the 113-118 range exceeds ~1 s" is wrong for the 113-118 range.
   - id: uap-literature-base.half-life-range-sentence#t5
-    text_en: The sentence holds for element 115 only.
+    text_en: The study text's sentence holds for element 115 only.
 - statement: uap-literature-base.iupac-credit-sentence
   revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
   theses:
@@ -51,7 +51,7 @@ statements:
   - id: uap-literature-base.gsi-cause-overstated#t2
     text_en: The IUPAC report abstract and statement do not mention GSI or Lund.
   - id: uap-literature-base.gsi-cause-overstated#t3
-    text_en: The order in time is right, but the cause is not shown.
+    text_en: The time order of the August 2013 GSI Darmstadt / Lund University replication and IUPAC's acceptance is right, but the cause is not shown.
   - id: uap-literature-base.gsi-cause-overstated#t4
     text_en: The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.
 - statement: uap-literature-base.non-trivial-prediction-sentence
@@ -91,9 +91,9 @@ statements:
   - id: uap-literature-base.odni-report-counts#t3
     text_en: Of the 144 reports, one was identified as a deflating balloon.
   - id: uap-literature-base.odni-report-counts#t4
-    text_en: The 2022 annual report counted 510 reports as of 30 Aug 2022.
+    text_en: ODNI's 2022 annual report counted 510 reports as of 30 Aug 2022.
   - id: uap-literature-base.odni-report-counts#t5
-    text_en: Of the 366 newly identified reports in the 2022 annual report, 163 were characterised as balloon or balloon-like.
+    text_en: Of the 366 newly identified reports in ODNI's 2022 annual report, 163 were characterised as balloon or balloon-like.
 - statement: uap-literature-base.ubatuba-precedent
   revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
   theses:
@@ -113,9 +113,9 @@ statements:
   - id: uap-literature-base.aaro-quote-unchecked#t1
     text_en: The study prints a sentence in quotation marks from the AARO Historical Record Report Vol. I (March 2024) without a page.
   - id: uap-literature-base.aaro-quote-unchecked#t2
-    text_en: The printed sentence has not been compared with the report.
+    text_en: The printed sentence has not been compared with the AARO Historical Record Report Vol. I.
   - id: uap-literature-base.aaro-quote-unchecked#t3
-    text_en: The report could not be fetched by script (HTTP 403 / no answer).
+    text_en: The AARO Historical Record Report Vol. I could not be fetched by script (HTTP 403 / no answer).
 - statement: uap-literature-base.graph-layer
   revision: e3e666918a83c3a154067d3793111bc2f475be5c1260462e09545063be1a5e52
   theses:
@@ -124,6 +124,6 @@ statements:
   - id: uap-literature-base.graph-layer#t2
     text_en: The references layer holds 63 sources, 20 claims with status and basis, 8 experiment events, 4 clusters and roles, 2 datasets and 1 campaign.
   - id: uap-literature-base.graph-layer#t3
-    text_en: Session participants appear only as one role node.
+    text_en: In the references layer, session participants appear only as one role node.
   - id: uap-literature-base.graph-layer#t4
     text_en: The references layer is a separate file because the repository test gate forbids changing files that existed at tag pre-showcase-2026-11.

@@ -15,7 +15,7 @@ statements:
   - id: artifacts.hub-lessons#t5
     text_en: The EN file of "The society of magi" holds 50 of the 116 RU lines.
   - id: artifacts.hub-lessons#t6
-    text_en: The fourth lesson is the 2025 crystals-and-chakras article.
+    text_en: The 2025 crystals-and-chakras article is one of the four lessons.
   - id: artifacts.hub-lessons#t7
     text_en: The 2020 fragments name the author as Lord Denis Banchenko.
 - statement: artifacts.artifact-definition-2020
@@ -111,22 +111,22 @@ statements:
   - id: artifacts.copper-nmr-claim#t4
     text_en: The lecture presents a 1906 Mendeleev table with an element "ether" lighter than hydrogen.
   - id: artifacts.copper-nmr-claim#t5
-    text_en: The NMR statement is the lecture's own reading of a frequency table.
+    text_en: The lecture's NMR statement about copper is the lecture's own reading of a frequency table.
   - id: artifacts.copper-nmr-claim#t6
-    text_en: The NMR statement is not a recognised result.
+    text_en: The lecture's NMR statement about copper is not a recognised result.
 - statement: artifacts.market-three-levels
   revision: 63912d1acc94bb99c9acced8d7dfa490ee7e36737318a02f1aeaaa0716461555
   theses:
   - id: artifacts.market-three-levels#t1
     text_en: The lecture "Closed market of artifacts" describes a "market of magic" with three levels and price bands.
   - id: artifacts.market-three-levels#t2
-    text_en: The first level is 9-999 GBP (public esoteric shops, amulets made to order).
+    text_en: The lecture describes the first level of the "market of magic" as 9-999 GBP (public esoteric shops, amulets made to order).
   - id: artifacts.market-three-levels#t3
-    text_en: The second level is 999-99,000 GBP (closed, for "healer magi and alchemist magi").
+    text_en: The lecture describes the second level of the "market of magic" as 999-99,000 GBP (closed, for "healer magi and alchemist magi").
   - id: artifacts.market-three-levels#t4
-    text_en: The third level starts at 99,000 GBP with no upper limit.
+    text_en: The lecture describes the third level of the "market of magic" as starting at 99,000 GBP with no upper limit.
   - id: artifacts.market-three-levels#t5
-    text_en: The third level is said to be trade with "extraterrestrial or higher civilizations".
+    text_en: The lecture says the third level is trade with "extraterrestrial or higher civilizations".
   - id: artifacts.market-three-levels#t6
     text_en: The price bands are the lecture's statements, not records of sales.
 - statement: artifacts.daat-ver-2-origin-story
@@ -170,9 +170,9 @@ statements:
   - id: artifacts.market-dangerous-claims#t4
     text_en: The lecture gives a "Complete Invulnerability" thought-form said to protect for ten Earth hours against all weapons, including nuclear.
   - id: artifacts.market-dangerous-claims#t5
-    text_en: IBM, CERN, Los Alamos and EG&G are captioned as participants of the third level of the market.
+    text_en: In the market lecture, IBM, CERN, Los Alamos and EG&G are captioned as participants of the third level of the market.
   - id: artifacts.market-dangerous-claims#t6
-    text_en: IONS and the Monroe Institute are shown with encyclopedic captions among the second-level examples, and those two captions do not say "participant".
+    text_en: In the market lecture, IONS and the Monroe Institute are shown with encyclopedic captions among the second-level examples, and those two captions do not say "participant".
   - id: artifacts.market-dangerous-claims#t7
     text_en: The lecture offers "regenerative tablets" from "Extraterrestrial or Higher Civilizations", said to revive a recently deceased person (:171).
   - id: artifacts.market-dangerous-claims#t8
@@ -192,7 +192,7 @@ statements:
   - id: artifacts.society-of-magi-thesis#t1
     text_en: The fragment "The society of magi" says that above the 17th channel lies a "magical area".
   - id: artifacts.society-of-magi-thesis#t2
-    text_en: Magi work by tuning consciousness to channels through the settings described by the corresponding arcanum ("taking the arcanum").
+    text_en: The fragment says magi work by tuning consciousness to channels through the settings described by the corresponding arcanum ("taking the arcanum").
   - id: artifacts.society-of-magi-thesis#t3
     text_en: The fragment grades "healer magi" (4.2, assembly point at Vishuddha) and "alchemist magi" (4.3, at Ajna).
   - id: artifacts.society-of-magi-thesis#t4
@@ -207,19 +207,19 @@ statements:
   - id: artifacts.catalogue-card-2026-07-09#t1
     text_en: 'The public catalogue of arcanum12th.education showed a card "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production and Use" for this course on 2026-07-09.'
   - id: artifacts.catalogue-card-2026-07-09#t2
-    text_en: The card showed 1 lesson.
+    text_en: The public catalogue card showed 1 lesson on 2026-07-09, visible through the public API.
   - id: artifacts.catalogue-card-2026-07-09#t3
-    text_en: The card showed 15 students visible through the public API.
+    text_en: The public catalogue card showed 15 students on 2026-07-09, visible through the public API.
 - statement: artifacts.public-catalog-entry-2026-12-21
   revision: 0acef714e26f37957e0bc61c63327ff1543f78538ce88d94ea1afa00c8e54c82
   theses:
   - id: artifacts.public-catalog-entry-2026-12-21#t1
     text_en: ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21.
   - id: artifacts.public-catalog-entry-2026-12-21#t2
-    text_en: The catalog lists the course group as consciousness and practice and the frame as esoteric.
+    text_en: ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" in group consciousness and practice and frame esoteric.
   - id: artifacts.public-catalog-entry-2026-12-21#t3
-    text_en: Per the school page the course is an introductory lesson of 1 module and 1 lesson.
+    text_en: Per the school page the course "Artifacts as High-Tech Devices (full title on the school site)" is an introductory lesson (1 module, 1 lesson).
   - id: artifacts.public-catalog-entry-2026-12-21#t4
-    text_en: 'The programme is in development: the school website lists one introductory module.'
+    text_en: 'The programme of the course "Artifacts as High-Tech Devices (full title on the school site)" is in development: the school website lists one introductory module.'
   - id: artifacts.public-catalog-entry-2026-12-21#t5
     text_en: Repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).

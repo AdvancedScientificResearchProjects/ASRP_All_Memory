@@ -5,7 +5,7 @@ statements:
   revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
   theses:
   - id: theta-hackathon-berlin.c12-win#t1
-    text_en: 'Claim: GFS won the Theta EuroCon 2025 hackathon.'
+    text_en: It is claimed that GFS won the Theta EuroCon 2025 hackathon.
   - id: theta-hackathon-berlin.c12-win#t2
     text_en: The org-profile badge links to Devpost as proof.
   - id: theta-hackathon-berlin.c12-win#t3

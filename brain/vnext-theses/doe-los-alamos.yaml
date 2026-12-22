@@ -11,6 +11,6 @@ statements:
   - id: doe-los-alamos.c22-first-reader#t3
     text_en: DoE/LANL appears only as PURSUE records.
   - id: doe-los-alamos.c22-first-reader#t4
-    text_en: '''First reader'' is not found anywhere in the corpus.'
+    text_en: '''First reader'' is not found anywhere.'
   - id: doe-los-alamos.c22-first-reader#t5
-    text_en: Absence in the corpus is not refutation, since LinkedIn correspondence is possible.
+    text_en: Absence is not refutation (LinkedIn correspondence possible).

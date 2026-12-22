@@ -28,12 +28,12 @@ statements:
   - id: asrp-science.s-jrn-3#t4
     text_en: The article provides no ethics statement or raw data.
   - id: asrp-science.s-jrn-3#t5
-    text_en: 5 of 12 percentages do not recompute from their own before/after.
+    text_en: 5 of 12 percentages in article 001 do not recompute from their own before/after.
 - statement: asrp-science.s-jrn-4
   revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
   theses:
   - id: asrp-science.s-jrn-4#t1
-    text_en: 'Claim for article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent.'
+    text_en: 'The claim for article 003 (hyperbolic field) reads: ''confirmed, though preliminary, empirical line''; patent.'
   - id: asrp-science.s-jrn-4#t2
     text_en: The article's text itself says it is not proof.
   - id: asrp-science.s-jrn-4#t3
@@ -50,13 +50,13 @@ statements:
   revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
   theses:
   - id: asrp-science.s-jrn-5#t1
-    text_en: 'Claim for article 002 (reincarnation): a scientific paradigm.'
+    text_en: Article 002 (reincarnation) is claimed to be a scientific paradigm.
   - id: asrp-science.s-jrn-5#t2
-    text_en: The article admits 'absence of unambiguous empirical proof'.
+    text_en: Article 002 admits 'absence of unambiguous empirical proof'.
   - id: asrp-science.s-jrn-5#t3
-    text_en: The fifth aspect is self-declared speculative.
+    text_en: The fifth aspect of article 002 is self-declared speculative.
   - id: asrp-science.s-jrn-5#t4
-    text_en: The article reports no experiment.
+    text_en: Article 002 reports no experiment.
   - id: asrp-science.s-jrn-5#t5
     text_en: No full English text is available.
 - statement: asrp-science.oq-jrn-1
@@ -84,13 +84,13 @@ statements:
   - id: asrp-science.oq-jrn-3#t2
     text_en: Article 003 says 'preregistered prior to data collection'.
   - id: asrp-science.oq-jrn-3#t3
-    text_en: Reference [1] is a general framework registration and reference [2] (yeast) is unavailable.
+    text_en: In article 003, reference [1] is a general framework registration and reference [2] (yeast) is unavailable.
   - id: asrp-science.oq-jrn-3#t4
     text_en: Figure 1 shows a Groq detector at 33.3 % not mentioned in the text.
   - id: asrp-science.oq-jrn-3#t5
     text_en: The dates are cover June, Crossref 2026-07-18 and DB 2026-07-19.
   - id: asrp-science.oq-jrn-3#t6
-    text_en: Article 002 is labelled 'Issue No.2' while 003 labels it 'Issue 1 - Article 2'.
+    text_en: Article 002 is labelled 'Issue No.2' in one place and 'Issue 1 - Article 2' in another.
   - id: asrp-science.oq-jrn-3#t7
     text_en: Article 002 (May) cites empirical correlates in plants and plasma, while 003 (June) says plant photos carry no evidential force.
 - statement: asrp-science.site-no-editorial-pages
@@ -131,13 +131,13 @@ statements:
   - id: asrp-science.crossref-records-typed-dataset#t1
     text_en: 'Web check 2026-11-20: Crossref prefix 10.66082 belongs to member ''Advanced Scientific Research Projects LLC'' (member id 55651).'
   - id: asrp-science.crossref-records-typed-dataset#t2
-    text_en: The three DOIs resolve in Crossref with container title 'ASRP Science'.
+    text_en: 'Web check 2026-11-20: the three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title ''ASRP Science''.'
   - id: asrp-science.crossref-records-typed-dataset#t3
-    text_en: The three DOIs are typed as record type 'dataset', not 'journal-article'.
+    text_en: 'Web check 2026-11-20: the three DOIs 10.66082/asrp-2026-001, -002 and -003 are typed in Crossref as record type ''dataset'', not ''journal-article''.'
   - id: asrp-science.crossref-records-typed-dataset#t4
-    text_en: The three Crossref records have no ISSN and no issue date.
+    text_en: 'Web check 2026-11-20: the Crossref records of the three DOIs 10.66082/asrp-2026-001, -002 and -003 have no ISSN and no issue date.'
   - id: asrp-science.crossref-records-typed-dataset#t5
-    text_en: The three Crossref records have 0 deposited references and cited-by 0.
+    text_en: 'Web check 2026-11-20: the Crossref records of the three DOIs 10.66082/asrp-2026-001, -002 and -003 have 0 deposited references and cited-by 0.'
   - id: asrp-science.crossref-records-typed-dataset#t6
     text_en: Crossref registration is a paid membership service and is not a review or indexing of content.
 - statement: asrp-science.external-venues-summary-2026-11-20
@@ -148,27 +148,27 @@ statements:
   - id: asrp-science.external-venues-summary-2026-11-20#t2
     text_en: The six venues are Brain and Nerves / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and Finance / Opast 2025.
   - id: asrp-science.external-venues-summary-2026-11-20#t3
-    text_en: All six DOIs resolve in Crossref.
+    text_en: Web check 2026-11-20 found that all six DOIs resolve in Crossref.
   - id: asrp-science.external-venues-summary-2026-11-20#t4
-    text_en: None of the six journals is in DOAJ or has an NLM Catalog record.
+    text_en: Web check 2026-11-20 found that none of the six journals is in DOAJ or has an NLM Catalog record.
   - id: asrp-science.external-venues-summary-2026-11-20#t5
-    text_en: Crossref shows cited-by 0 for all six.
+    text_en: Web check 2026-11-20 found that Crossref shows cited-by 0 for all six.
   - id: asrp-science.external-venues-summary-2026-11-20#t6
-    text_en: The five papers with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33).
+    text_en: Web check 2026-11-20 found that the five papers with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33).
   - id: asrp-science.external-venues-summary-2026-11-20#t7
-    text_en: Only the Moscow Economic Journal has a national listing (VAK K3, RINC).
+    text_en: Web check 2026-11-20 found that only the Moscow Economic Journal has a national listing (VAK K3, RINC).
 - statement: asrp-science.site-counters-2026-11-21
   revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
   theses:
   - id: asrp-science.site-counters-2026-11-21#t1
     text_en: Live asrp.science (2026-11-21) lists the three DOI texts with three unlabeled counters each.
   - id: asrp-science.site-counters-2026-11-21#t2
-    text_en: Counters for reincarnation (2026-05-17) are 0, 0, 71221.
+    text_en: Live asrp.science (2026-11-21) lists counters 0, 0, 71221 for the reincarnation text (2026-05-17).
   - id: asrp-science.site-counters-2026-11-21#t3
-    text_en: Counters for chrono-regulatory report (2026-07-19) are 0, 0, 70321.
+    text_en: Live asrp.science (2026-11-21) lists counters 0, 0, 70321 for the chrono-regulatory report (2026-07-19).
   - id: asrp-science.site-counters-2026-11-21#t4
-    text_en: Counters for Inspira-X (2026-04-11) are 0, 0, 71748.
+    text_en: Live asrp.science (2026-11-21) lists counters 0, 0, 71748 for Inspira-X (2026-04-11).
   - id: asrp-science.site-counters-2026-11-21#t5
-    text_en: What the third counter measures is not stated.
+    text_en: What the third counter on asrp.science measures is not stated.
   - id: asrp-science.site-counters-2026-11-21#t6
-    text_en: The site does not call itself peer-reviewed.
+    text_en: The site asrp.science does not call itself peer-reviewed.

@@ -5,19 +5,19 @@ statements:
   revision: 5ce562329f04ef6798570c6fb17183219b67a1f21229495e6aeaea9ec217eca9
   theses:
   - id: body-building.catalogue-card-2026-07-09#t1
-    text_en: 'The public catalogue of arcanum12th.education showed a card "Bodybuilding for Women: A Comprehensive Approach" for this course on 2026-07-09.'
+    text_en: 'The public catalogue of arcanum12th.education showed a card "Bodybuilding for Women: A Comprehensive Approach" for the course of that name on 2026-07-09.'
   - id: body-building.catalogue-card-2026-07-09#t2
-    text_en: The card showed 0 lessons.
+    text_en: On 2026-07-09 the card showed 0 lessons visible through the public API.
   - id: body-building.catalogue-card-2026-07-09#t3
-    text_en: The card showed 0 students visible through the public API.
+    text_en: On 2026-07-09 the card showed 0 students visible through the public API.
 - statement: body-building.public-catalog-entry-2026-12-21
   revision: a36a9db5daf69b059be30f3cd67080a12034ffb05eebd3c119429ca639c73a49
   theses:
   - id: body-building.public-catalog-entry-2026-12-21#t1
     text_en: 'ASRP_Courses_Catalog lists the course "Bodybuilding for Women: A Comprehensive Approach" as on sale on the Arcanum12th school website as of 2026-12-21.'
   - id: body-building.public-catalog-entry-2026-12-21#t2
-    text_en: The catalog lists the course group as body and health practice and the frame as health.
+    text_en: 'ASRP_Courses_Catalog lists the course "Bodybuilding for Women: A Comprehensive Approach" with group body and health practice and frame health.'
   - id: body-building.public-catalog-entry-2026-12-21#t3
-    text_en: Per the school page the course is a multi-module programme of 6 modules.
+    text_en: 'Per the school page the course "Bodybuilding for Women: A Comprehensive Approach" is a multi-module programme of 6 modules.'
   - id: body-building.public-catalog-entry-2026-12-21#t4
-    text_en: The school page lists no lessons (0).
+    text_en: 'The school page for the course "Bodybuilding for Women: A Comprehensive Approach" lists no lessons (0).'

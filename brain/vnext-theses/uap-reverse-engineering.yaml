@@ -7,13 +7,13 @@ statements:
   - id: uap-reverse-engineering.s-uap-1#t1
     text_en: 'The ECP session gave only descriptive matches: 7 exact, 2 partial, 1 miss of 10 parameters.'
   - id: uap-reverse-engineering.s-uap-1#t2
-    text_en: The report itself rejects independent convergence.
+    text_en: The report on the ECP session itself rejects independent convergence.
   - id: uap-reverse-engineering.s-uap-1#t3
-    text_en: Blinding was broken for 2 of 3 percipients (group call).
+    text_en: In the ECP session blinding was broken for 2 of 3 percipients (group call).
   - id: uap-reverse-engineering.s-uap-1#t4
-    text_en: The first percipient saw the object earlier.
+    text_en: In the ECP session the first percipient saw the object earlier.
   - id: uap-reverse-engineering.s-uap-1#t5
-    text_en: There is no chance baseline.
+    text_en: The ECP session has no chance baseline.
 - statement: uap-reverse-engineering.s-uap-2
   revision: 0ee80f9e9c639b1d319b51f00e7e60d18b4bcf654d2d87ebe4a09512e95c4c8e
   theses:
@@ -51,7 +51,7 @@ statements:
   revision: 39fdf914bfad7304bd871625a64881a575f4bfb4160c8473c7cf29d10dbdb791
   theses:
   - id: uap-reverse-engineering.s-uap-5#t1
-    text_en: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json.'
+    text_en: Outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json.
   - id: uap-reverse-engineering.s-uap-5#t2
     text_en: The graph nodes for outreach and funding targets have no source field.
   - id: uap-reverse-engineering.s-uap-5#t3
@@ -121,7 +121,7 @@ statements:
   - id: uap-reverse-engineering.ai-control-2026-04-09#t1
     text_en: On 2026-04-09 an AI control of the UAP artefact was run.
   - id: uap-reverse-engineering.ai-control-2026-04-09#t2
-    text_en: The visual classifier does not distinguish the fossil from a non-biological double.
+    text_en: In the 2026-04-09 AI control of the UAP artefact, the visual classifier does not distinguish the fossil from a non-biological double.
 - statement: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
   revision: 8f210f4d6b5c8539c1deb3a4e32fbd31b96def396acbe28d9565216ce1d49502
   theses:
@@ -130,25 +130,27 @@ statements:
   - id: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study#t2
     text_en: The repository role is исследование, language HTML, last push 2026-10-09.
   - id: uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study#t3
-    text_en: The repository belongs to this entity.
+    text_en: The repository belongs to the uap-reverse-engineering entity.
 - statement: uap-reverse-engineering.timeline-2026-04-to-05
   revision: 23eab17152b8a7711b98fddd740a0fd0d4eb6190f79516a914e33e80e7ca9b2f
   theses:
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t1
-    text_en: The UAP study timeline lists the ECP-2026-04-04 session and the ECP v2.0 protocol, with the date 2026-04-06.
+    text_en: The UAP study timeline lists the ECP-2026-04-04 session.
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t2
-    text_en: Taxonomy session is dated 2026-04-06.
+    text_en: The UAP study timeline dates the ECP v2.0 protocol 2026-04-06.
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t3
-    text_en: OSINT working notes are dated 2026-04-26; scans of two public Amentum leaders are dated 2026-04-26.
+    text_en: Taxonomy session is dated 2026-04-06.
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t4
-    text_en: FBI consolidation of the 11-scientists case is dated 2026-04-19 (public sources).
+    text_en: OSINT working notes are dated 2026-04-26; scans of two public Amentum leaders are dated 2026-04-26.
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t5
-    text_en: PURSUE Release 01 is dated 2026-05-08 (161 records).
+    text_en: FBI consolidation of the 11-scientists case is dated 2026-04-19 (public sources).
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t6
-    text_en: PURSUE Release 02 is dated 2026-05-22 (64 records).
+    text_en: PURSUE Release 01 is dated 2026-05-08 (161 records).
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t7
-    text_en: JINR interview was recorded 2021-09-28 and published by ASRP.media 2025-12-09.
+    text_en: PURSUE Release 02 is dated 2026-05-22 (64 records).
   - id: uap-reverse-engineering.timeline-2026-04-to-05#t8
+    text_en: JINR interview was recorded 2021-09-28 and published by ASRP.media 2025-12-09.
+  - id: uap-reverse-engineering.timeline-2026-04-to-05#t9
     text_en: NSWC-IHD appears as author of an external 2026-05-02 post.
 - statement: uap-reverse-engineering.pursue-disk-counts
   revision: d3829ac2b3ebae4af462c9066da00bb476e8eb01df56fc05c11304e16941cc97
@@ -156,14 +158,16 @@ statements:
   - id: uap-reverse-engineering.pursue-disk-counts#t1
     text_en: 'Counted on disk on 2026-11-20 in the PURSUE archive: 222 per-document files (by prefix: DOW 131, FBI 57, NASA 21, DOS 7, DOE 3, CIA 1, ODNI 1, COMETA 1).'
   - id: uap-reverse-engineering.pursue-disk-counts#t2
-    text_en: The PURSUE archive has 10 thematic summaries and 8 diagram sources with 8 rendered PNG files.
+    text_en: 'Counted on disk on 2026-11-20 in the PURSUE archive: 10 thematic summaries.'
   - id: uap-reverse-engineering.pursue-disk-counts#t3
-    text_en: The PURSUE archive has 284 transcript files (184 text extracts and 100 metadata files).
+    text_en: 'Counted on disk on 2026-11-20 in the PURSUE archive: 8 diagram sources with 8 rendered PNG files.'
   - id: uap-reverse-engineering.pursue-disk-counts#t4
-    text_en: The PURSUE archive has a master synthesis of 9306 lines.
+    text_en: 'Counted on disk on 2026-11-20 in the PURSUE archive: 284 transcript files (184 text extracts and 100 metadata files).'
   - id: uap-reverse-engineering.pursue-disk-counts#t5
-    text_en: The archive README still gives the Release 01 figures (158 cards, 7 syntheses, 162 transcripts).
+    text_en: 'Counted on disk on 2026-11-20 in the PURSUE archive: a master synthesis of 9306 lines.'
   - id: uap-reverse-engineering.pursue-disk-counts#t6
+    text_en: The archive README still gives the Release 01 figures (158 cards, 7 syntheses, 162 transcripts).
+  - id: uap-reverse-engineering.pursue-disk-counts#t7
     text_en: The archive README gives '6 new cards' for Release 02.
 - statement: uap-reverse-engineering.pursue-r01-163-files-161-records
   revision: 0e2006f1efcce105e82fa6a26df1f4059d7bca078743843b6a35921651f26b29
@@ -225,7 +229,7 @@ statements:
   - id: uap-reverse-engineering.own-experiment-inventory#t5
     text_en: Own-experiment material includes 1 percipient sketch that its inventory forbids reproducing outside the study without consent.
   - id: uap-reverse-engineering.own-experiment-inventory#t6
-    text_en: The hardware folder is empty.
+    text_en: The repository's hardware folder is empty.
   - id: uap-reverse-engineering.own-experiment-inventory#t7
     text_en: There is no laboratory measurement of the object.
 - statement: uap-reverse-engineering.control-test-numbers
@@ -258,26 +262,26 @@ statements:
   - id: uap-reverse-engineering.repo-build-history#t1
     text_en: The public study repository has 100 commits on main, on 29 distinct days.
   - id: uap-reverse-engineering.repo-build-history#t2
-    text_en: 'Build history: initial structure 2026-04-01; 10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview archive 2026-04-14; Chernobrov archive 2026-04-19.'
+    text_en: 'Build history of the public study repository: initial structure 2026-04-01; 10-stage image pipeline and first AI report 2026-04-07; control images and control-test report 2026-04-10; Lazar interview archive 2026-04-14; Chernobrov archive 2026-04-19.'
   - id: uap-reverse-engineering.repo-build-history#t3
-    text_en: 'Build history: Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26; facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29.'
+    text_en: 'Build history of the public study repository: Dubna / element 115 archive 2026-04-24; OSINT and people layers 2026-04-26; facts-and-events graph 2026-04-27; corporate / economic layer 2026-04-29.'
   - id: uap-reverse-engineering.repo-build-history#t4
-    text_en: 'Build history: publications catalogue and patrons banner 2026-04-30; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23.'
+    text_en: 'Build history of the public study repository: publications catalogue and patrons banner 2026-04-30; Gershtein archive and PURSUE Release 01 2026-05-10; PURSUE Release 02 ingested 2026-05-23.'
   - id: uap-reverse-engineering.repo-build-history#t5
-    text_en: 'Build history: house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
+    text_en: 'Build history of the public study repository: house-template README 2026-07-18; showcase rewrite of the front page 2026-11-19; wording fix 2026-11-20.'
 - statement: uap-reverse-engineering.tracks-eleven
   revision: 124cb7ed9ba3483c6cd27c57d309b9cdc94ac9d9cf1bcd34193e2921aa881304
   theses:
   - id: uap-reverse-engineering.tracks-eleven#t1
     text_en: The front page lists 11 tracks and 1517 tracked files.
   - id: uap-reverse-engineering.tracks-eleven#t2
-    text_en: The tracks include 1 artefact investigation, the only experiment.
+    text_en: The front page lists among the tracks 1 artefact investigation, the only experiment.
   - id: uap-reverse-engineering.tracks-eleven#t3
-    text_en: The archive tracks cover outside material on Bob Lazar (interviews 1989-2026), Vadim Chernobrov (Kosmopoisk 1988-2017), Dubna / element 115 (ASRP.media JINR interview), Mikhail Gershtein (about 62 interviews) and the PURSUE declassified records.
+    text_en: The front page lists archives of outside material on Bob Lazar (interviews 1989-2026), Vadim Chernobrov (Kosmopoisk 1988-2017), Dubna / element 115 (ASRP.media JINR interview), Mikhail Gershtein (about 62 interviews) and the PURSUE declassified records.
   - id: uap-reverse-engineering.tracks-eleven#t4
-    text_en: The analysis layers cover the OSINT method, people (an 11-scientists cluster), corporate genealogy (EG&G to Amentum) and cross-archive synthesis.
+    text_en: The front page lists analysis layers for the OSINT method, people (an 11-scientists cluster), corporate genealogy (EG&G to Amentum) and cross-archive synthesis.
   - id: uap-reverse-engineering.tracks-eleven#t5
-    text_en: The tracks include a catalogue of UAP scientific publications.
+    text_en: The front page lists among the tracks a catalogue of UAP scientific publications.
 - statement: uap-reverse-engineering.patrons-and-course-loop
   revision: 57c4e70328e2284bc13f3f1f191b67f28a27dd7ca625f79e8d91195a0657ce20
   theses:
@@ -308,7 +312,7 @@ statements:
   - id: uap-reverse-engineering.k-thesis#t4
     text_en: 'By the study''s own account the results are descriptive, not validation: no preregistration, no patent, no lab analysis.'
   - id: uap-reverse-engineering.k-thesis#t5
-    text_en: The archive tracks record claims without validating them.
+    text_en: By the study's own account, the archive tracks record claims without validating them.
 - statement: uap-reverse-engineering.k-evidence
   revision: 33190110afe9a06807eae92d864dbf80132b8feddae15c59bf49f4565536e2ea
   theses:

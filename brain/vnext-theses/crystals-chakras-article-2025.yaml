@@ -51,24 +51,24 @@ statements:
   - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t1
     text_en: The article names two physically verifiable crystal properties it considers relevant.
   - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t2
-    text_en: 'Property (a): an ordered lattice without a centre of inversion in some minerals (alpha-quartz, tourmaline) gives a piezoelectric response.'
+    text_en: The article names as a physically verifiable crystal property that an ordered lattice without a centre of inversion in some minerals (alpha-quartz, tourmaline) gives a piezoelectric response.
   - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t3
-    text_en: 'Property (b): crystals have their own resonant modes and high Q-factor (the quartz resonator).'
+    text_en: The article names as a physically verifiable crystal property that crystals have their own resonant modes and high Q-factor (the quartz resonator).
   - id: crystals-chakras-article-2025.two-verifiable-crystal-properties#t4
-    text_en: Property (b) makes crystals sensitive to contact with biological layers, which is the basis of QCM biosensors.
+    text_en: The article states that the resonant modes and high Q-factor make crystals sensitive to contact with biological layers, which is the basis of QCM biosensors.
 - statement: crystals-chakras-article-2025.four-testable-pathways
   revision: 424953646466bed92345624e0a549450d24f9985b7f7ca5dab23c3eedefa7921
   theses:
   - id: crystals-chakras-article-2025.four-testable-pathways#t1
     text_en: The article lists four interaction pathways it calls experimentally testable.
   - id: crystals-chakras-article-2025.four-testable-pathways#t2
-    text_en: 'Pathway one: piezoelectric conversion of mechanical disturbance into local potentials.'
+    text_en: The article lists, among four experimentally testable pathways, piezoelectric conversion of mechanical disturbance into local potentials.
   - id: crystals-chakras-article-2025.four-testable-pathways#t3
-    text_en: 'Pathway two: resonant energy transfer when frequency components coincide.'
+    text_en: The article lists, among four experimentally testable pathways, resonant energy transfer when frequency components coincide.
   - id: crystals-chakras-article-2025.four-testable-pathways#t4
-    text_en: 'Pathway three: modification of ultra-weak photon emission.'
+    text_en: The article lists, among four experimentally testable pathways, modification of ultra-weak photon emission.
   - id: crystals-chakras-article-2025.four-testable-pathways#t5
-    text_en: 'Pathway four: secondary effects through afferent activation of the autonomic network and a neuro-endocrine response.'
+    text_en: The article lists, among four experimentally testable pathways, secondary effects through afferent activation of the autonomic network and a neuro-endocrine response.
 - statement: crystals-chakras-article-2025.own-limits-statement
   revision: f1f450aa411f8243225dd587a1bbbe97eb70db8b812a78ffdc8025ecba594854
   theses:
@@ -84,11 +84,11 @@ statements:
   - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t1
     text_en: The article says claims about "gravitational" interactions or "hyperbolic fields" not reducible to the electromagnetic/photon level have no stable experimental support at the present stage.
   - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t2
-    text_en: The article says these claims must be marked "hypothetical" for the academic community.
+    text_en: The article says claims about "gravitational" interactions or "hyperbolic fields" not reducible to the electromagnetic/photon level must be marked "hypothetical" for the academic community.
   - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t3
-    text_en: The same line links the asrp.media article on hyperbolic fields and the Giza pyramids.
+    text_en: The article's line containing this statement links the asrp.media article on hyperbolic fields and the Giza pyramids.
   - id: crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical#t4
-    text_en: 'The line is damaged in the hub: an HTML title attribute with a PMC8981232 abstract leaked into the text.'
+    text_en: 'That line of the article is damaged in the hub: an HTML title attribute with a PMC8981232 abstract leaked into the text.'
 - statement: crystals-chakras-article-2025.lai-2012-eeg-as-reported
   revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
   theses:
@@ -99,7 +99,7 @@ statements:
   - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t3
     text_en: The article reports that in 18 of 20 (90%) subjects delta (1-4 Hz) and alpha (8-12 Hz) power rose in 31 of 32 channels.
   - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t4
-    text_en: This is the article's account of an outside study.
+    text_en: The article's report of Lai W-D. et al. (2012) is its account of an outside study.
   - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported#t5
     text_en: The article does not mention a control object or blinding.
 - statement: crystals-chakras-article-2025.vukovic-2023-as-reported
@@ -108,7 +108,7 @@ statements:
   - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t1
     text_en: The article reports Vukovic M. (2023), a preprint in which the author claims to store and transfer colours and feelings in a quartz crystal.
   - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t2
-    text_en: The article reports that this was checked by pendulum dowsing.
+    text_en: The article reports that in the preprint the claimed storage and transfer was checked by pendulum dowsing.
   - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t3
     text_en: The article reports that electrical and magnetic instruments showed no standard effects.
   - id: crystals-chakras-article-2025.vukovic-2023-as-reported#t4
@@ -184,9 +184,9 @@ statements:
   - id: crystals-chakras-article-2025.pmc8981232-identified#t3
     text_en: The embedded abstract reports higher spectral power in practitioners.
   - id: crystals-chakras-article-2025.pmc8981232-identified#t4
-    text_en: The authors state the samples are not representative.
+    text_en: The authors of the abstract (Rowold and Hewson) state the samples are not representative.
   - id: crystals-chakras-article-2025.pmc8981232-identified#t5
-    text_en: The authors state the link to health is unknown.
+    text_en: The authors of the abstract (Rowold and Hewson) state the link to health is unknown.
 - statement: crystals-chakras-article-2025.hammerschlag-2015-verified
   revision: c02fd8e5b7d2c206ea3e774b2e8e7a32e19b833d213467f329de7a2a7da35651
   theses:

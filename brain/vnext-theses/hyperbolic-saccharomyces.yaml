@@ -38,7 +38,7 @@ statements:
   - id: hyperbolic-saccharomyces.c20-flip#t1
     text_en: Cycle 1 flips the order (CH21 densest, +74 %).
   - id: hyperbolic-saccharomyces.c20-flip#t2
-    text_en: The report states '2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)'.
+    text_en: The quoted text says '2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)'.
 - statement: hyperbolic-saccharomyces.c20-prereg
   revision: 0049f3c3933c820939d894a6391f1cdb7016a6a15103d9917ae9516c96b054cc
   theses:
@@ -67,7 +67,7 @@ statements:
   - id: hyperbolic-saccharomyces.s-sac-2#t1
     text_en: 'Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141.'
   - id: hyperbolic-saccharomyces.s-sac-2#t2
-    text_en: The report records the flip.
+    text_en: The report records the order flip in cycle 1.
   - id: hyperbolic-saccharomyces.s-sac-2#t3
     text_en: At least 5 cycles in one imaging protocol are needed.
 - statement: hyperbolic-saccharomyces.s-sac-3
@@ -83,7 +83,7 @@ statements:
   revision: a00a01ea6c155331703b43934b07973a70dffc7cd45827c6640e5cce4a40bbce
   theses:
   - id: hyperbolic-saccharomyces.s-sac-4#t1
-    text_en: 'Claim: ''reproducible directional effect''; CH19 accelerates division; ''CH17 in blue-whale studies''.'
+    text_en: 'The claim reads: ''reproducible directional effect''; CH19 accelerates division; ''CH17 in blue-whale studies''.'
   - id: hyperbolic-saccharomyces.s-sac-4#t2
     text_en: The report says 'not yet a reproducible effect'.
   - id: hyperbolic-saccharomyces.s-sac-4#t3
@@ -107,7 +107,7 @@ statements:
   revision: 430714b56e32e1600130eaa90a99bdaa483f48251f3fe96a1a5dbe666724aec3
   theses:
   - id: hyperbolic-saccharomyces.s-sac-6#t1
-    text_en: 'Claim: methylene-blue protocol registered.'
+    text_en: The claim is that the methylene-blue protocol was registered.
   - id: hyperbolic-saccharomyces.s-sac-6#t2
     text_en: The analysed batch was unstained (confirmed by the researcher).
   - id: hyperbolic-saccharomyces.s-sac-6#t3
@@ -203,7 +203,7 @@ statements:
   - id: hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study#t2
     text_en: 'The repository has role: исследование, language Python, last push 2026-07-18.'
   - id: hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study#t3
-    text_en: The repository belongs to this entity.
+    text_en: The repository belongs to the hyperbolic-saccharomyces entity.
 - statement: hyperbolic-saccharomyces.protocol-organism-batch
   revision: 2ada6553a29757bcba9593b2f324594bf551b17eddf2013b2ea0e76cdf23c211
   theses:
@@ -230,7 +230,7 @@ statements:
   - id: hyperbolic-saccharomyces.protocol-emitter-observable#t1
     text_en: 'The protocol''s equipment table gives the emitter only by observable parameters: 6 nodes, 60 W average / 144 W peak, ''clean sine wave''.'
   - id: hyperbolic-saccharomyces.protocol-emitter-observable#t2
-    text_en: Logging is by a Linux microprocessor at 1 measurement per minute (about 80 per session).
+    text_en: The protocol's equipment table gives logging by a Linux microprocessor at 1 measurement per minute (about 80 per session).
   - id: hyperbolic-saccharomyces.protocol-emitter-observable#t3
     text_en: No sensor log file is in the repository.
 - statement: hyperbolic-saccharomyces.protocol-schedule-vs-data
@@ -313,17 +313,17 @@ statements:
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t1
     text_en: Agent recomputation (2026-11-20, redone 2026-12-21 from the frames) splits the 100x counts of cycles 2-3 by medium, which the 2026-06-09 report does not show.
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t2
-    text_en: 'In neutral medium, mean per field: CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %).'
+    text_en: 'In the agent recomputation (2026-11-20, redone 2026-12-21), in neutral medium, mean per field: CH0 124, CH17 279 (+124.71 %), CH19 137, CH21 114 (-8.48 %).'
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t3
-    text_en: 'In nutrient medium, mean per field: CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %).'
+    text_en: 'In the agent recomputation (2026-11-20, redone 2026-12-21), in nutrient medium, mean per field: CH0 92, CH17 102 (+10.94 %), CH19 105, CH21 60 (-35.32 %).'
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t4
-    text_en: 'Dish means for CH17 in cycle 2: neutral 286 and 350, nutrient 104 and 119.'
+    text_en: 'In the agent recomputation (2026-11-20, redone 2026-12-21), dish means for CH17 in cycle 2: neutral 286 and 350, nutrient 104 and 119.'
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t5
-    text_en: 'Dish means for CH17 in cycle 3: neutral 237 and 269, nutrient 121 and 71.'
+    text_en: 'In the agent recomputation (2026-11-20, redone 2026-12-21), dish means for CH17 in cycle 3: neutral 237 and 269, nutrient 121 and 71.'
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t6
-    text_en: CH17 is above CH0 in both media, far more in the neutral medium.
+    text_en: In the agent recomputation (2026-11-20, redone 2026-12-21), CH17 is above CH0 in both media, far more in the neutral medium.
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t7
-    text_en: The CH21 deficit sits mainly in the nutrient dishes.
+    text_en: In the agent recomputation (2026-11-20, redone 2026-12-21), the CH21 deficit sits mainly in the nutrient dishes.
   - id: hyperbolic-saccharomyces.medium-split-recomputed#t8
     text_en: The medium split is not in any study document.
 - statement: hyperbolic-saccharomyces.focus-covaries-recomputed
@@ -332,13 +332,13 @@ statements:
   - id: hyperbolic-saccharomyces.focus-covaries-recomputed#t1
     text_en: 'Agent recomputation (2026-11-20): the focus_var column of white_counts.csv has mean 97 for CH0, 122 for CH17, 104 for CH19 and 95 for CH21 across the 398 counted fields.'
   - id: hyperbolic-saccharomyces.focus-covaries-recomputed#t2
-    text_en: The focus_var column correlates with cell count per field (Spearman 0.68 overall, 0.53-0.74 within each channel).
+    text_en: The agent recomputation (2026-11-20) finds that the focus_var column correlates with cell count per field (Spearman 0.68 overall, 0.53-0.74 within each channel).
   - id: hyperbolic-saccharomyces.focus-covaries-recomputed#t3
-    text_en: Sharper fields carry higher counts in every group.
+    text_en: The agent recomputation (2026-11-20) finds that sharper fields carry higher counts in every group.
   - id: hyperbolic-saccharomyces.focus-covaries-recomputed#t4
-    text_en: The data cannot say whether more cells make a field sharper or sharper focus raises the count.
+    text_en: The agent recomputation (2026-11-20) concludes that the data cannot say whether more cells make a field sharper or sharper focus raises the count.
   - id: hyperbolic-saccharomyces.focus-covaries-recomputed#t5
-    text_en: In the 24-image pilot key (results/llm_blind/KEY.json, 6 images per channel) mean focus is 15164 for CH17 against 10614 for control.
+    text_en: The agent recomputation (2026-11-20) finds that in the 24-image pilot key (results/llm_blind/KEY.json, 6 images per channel) mean focus is 15164 for CH17 against 10614 for control.
 - statement: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
   revision: aa5a6c31bcf518dbc61a61bc290330dd008af74f66669469a0032aff9e00b3f1
   theses:
@@ -347,26 +347,26 @@ statements:
   - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed#t2
     text_en: The report text gives only the CH0 and CH21 cycle 1 occupancy values.
   - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed#t3
-    text_en: By medium, cycle 1 occupancy in neutral medium is CH0 0.085, CH17 0.196, CH21 0.187.
+    text_en: By medium, the agent's recomputed cycle 1 mean texture occupancy in neutral medium is CH0 0.085, CH17 0.196, CH21 0.187.
   - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed#t4
-    text_en: By medium, cycle 1 occupancy in nutrient medium is CH0 0.198, CH17 0.184, CH21 0.305.
+    text_en: By medium, the agent's recomputed cycle 1 mean texture occupancy in nutrient medium is CH0 0.198, CH17 0.184, CH21 0.305.
 - statement: hyperbolic-saccharomyces.asset-inventory-2026-11-20
   revision: bd8cb4cddcd54308724dea7c76d5988eca95f4e81ea2ca349cc40c83e2816dd9
   theses:
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t1
     text_en: Visual files in the repository snapshot of 2026-11-19 include 972 eyepiece photos as JPG (data/photos/jpg).
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t2
-    text_en: The repository snapshot holds 990 originals (972 HEIC + 18 PNG).
+    text_en: The repository snapshot of 2026-11-19 holds 990 originals (972 HEIC + 18 PNG).
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t3
-    text_en: The repository snapshot holds 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout).
+    text_en: The repository snapshot of 2026-11-19 holds 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout).
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t4
-    text_en: The repository snapshot holds 3 microscope photos and 3 photos named 'stained' in data/microscopy/staining, although the analysed batch was unstained.
+    text_en: The repository snapshot of 2026-11-19 holds 3 microscope photos and 3 photos named 'stained' in data/microscopy/staining, although the analysed batch was unstained.
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t5
-    text_en: The repository snapshot holds 5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM).
+    text_en: The repository snapshot of 2026-11-19 holds 5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM).
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t6
-    text_en: No chart shows cycle 1.
+    text_en: In the repository snapshot of 2026-11-19, no chart shows cycle 1.
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t7
-    text_en: No photo shows the emitter, a dish in place, or a person.
+    text_en: In the repository snapshot of 2026-11-19, no photo shows the emitter, a dish in place, or a person.
 - statement: hyperbolic-saccharomyces.live-repo-2026-11-20
   revision: 51ca5560b6ad8c97c26c66e1fde62f701c8b88529de9da6d9430b5f2253bf600
   theses:
@@ -418,7 +418,7 @@ statements:
   - id: hyperbolic-saccharomyces.k-thesis#t3
     text_en: On the one analysed batch of static photographs, CH21 shows fewer cells than control in two of three cycles.
   - id: hyperbolic-saccharomyces.k-thesis#t4
-    text_en: The study itself calls this a preliminary directional signal and not a reproducible effect.
+    text_en: The study itself calls the CH17 and CH21 differences a preliminary directional signal and not a reproducible effect.
   - id: hyperbolic-saccharomyces.k-thesis#t5
     text_en: The CH19 division-rate hypothesis is not supported.
 - statement: hyperbolic-saccharomyces.k-evidence
@@ -440,7 +440,7 @@ statements:
   - id: hyperbolic-saccharomyces.k-density-order#t2
     text_en: In the two cycles that have cell counts (cycles 2 and 3), CH21 shows fewer yeast cells per 100x field than control (-21%).
   - id: hyperbolic-saccharomyces.k-density-order#t3
-    text_en: This order is the same in every analysis method.
+    text_en: The order of CH17 above control and CH21 below control is the same in every analysis method.
 - statement: hyperbolic-saccharomyces.k-order-reflects-channel
   revision: 4a9bb1d768a3b0ae965660baedc6cf39067f2278a103a127040e940bb7b6d2b2
   theses:
@@ -484,7 +484,7 @@ statements:
   - id: hyperbolic-saccharomyces.k-context#t4
     text_en: 1.5 T static, 0.5 T static and 900-2400 MHz exposures report no change in yeast growth or viability.
   - id: hyperbolic-saccharomyces.k-context#t5
-    text_en: This literature neither supports nor refutes the thesis for this emitter.
+    text_en: The related work on other fields neither supports nor refutes the thesis for this emitter.
   - id: hyperbolic-saccharomyces.k-context#t6
     text_en: The studies differ in field type, dose and endpoint.
 - statement: hyperbolic-saccharomyces.reanalysis-mix
@@ -506,7 +506,7 @@ statements:
   - id: hyperbolic-saccharomyces.reanalysis-count#t3
     text_en: Two alternative label assignments give +82.81%.
   - id: hyperbolic-saccharomyces.reanalysis-count#t4
-    text_en: This is not a rate measurement.
+    text_en: The +83% image count contrast is not a rate measurement.
 - statement: hyperbolic-saccharomyces.reanalysis-correlation
   revision: bbc207f9d590c440ba4b27136d77fa11b7b28c3773a1ac13c7b51ef7f75a2985
   theses:

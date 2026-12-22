@@ -14,10 +14,10 @@ statements:
   - id: microelectronics.public-catalog-entry-2026-12-21#t1
     text_en: ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digital Logic" as on sale on the Arcanum12th school website as of 2026-12-21.
   - id: microelectronics.public-catalog-entry-2026-12-21#t2
-    text_en: 'The course is in group: engineering stack; frame: technical.'
+    text_en: The catalog lists the course group as engineering stack and the frame as technical.
   - id: microelectronics.public-catalog-entry-2026-12-21#t3
     text_en: Per the school page it is a multi-module programme (4 modules, no lessons listed (0)).
   - id: microelectronics.public-catalog-entry-2026-12-21#t4
     text_en: The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09) showed 1 lesson.
   - id: microelectronics.public-catalog-entry-2026-12-21#t5
-    text_en: The school site now lists no lessons for this course.
+    text_en: As of 2026-12-21 the school site lists no lessons for this course.

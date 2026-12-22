@@ -62,13 +62,13 @@ statements:
   - id: gfs.paper-2024-dream-count-breakdown#t1
     text_en: The 2024 forecasting paper (p. 8) says 158 dreams were analysed.
   - id: gfs.paper-2024-dream-count-breakdown#t2
-    text_en: Of the 158 dreams, 86 related to the present, 34 to the recent past and 16 to the supposed near future.
+    text_en: The paper says that of the 158 dreams, 86 related to the present, 34 to the recent past and 16 to the supposed near future.
   - id: gfs.paper-2024-dream-count-breakdown#t3
     text_en: The three groups sum to 136.
   - id: gfs.paper-2024-dream-count-breakdown#t4
     text_en: The paper does not classify the other 22 dreams.
   - id: gfs.paper-2024-dream-count-breakdown#t5
-    text_en: The dream-activity observations run over three years from late 2017.
+    text_en: The dream-activity observations the paper describes run over three years from late 2017.
 - statement: gfs.paper-2024-self-critique
   revision: deeed2c95949bcd96b6a8b67423daeba01d7fee95036824cdc0d4cec5bd3fbbe
   theses:
@@ -77,10 +77,10 @@ statements:
   - id: gfs.paper-2024-self-critique#t2
     text_en: The paper says dream-event coincidences 'are most likely the result of extremely unlikely coincidences'.
   - id: gfs.paper-2024-self-critique#t3
-    text_en: The paper says these coincidences 'attract attention mainly because many other predictions do not come true and are simply forgotten'.
+    text_en: The paper says dream-event coincidences 'attract attention mainly because many other predictions do not come true and are simply forgotten'.
   - id: gfs.paper-2024-self-critique#t4
     text_en: The Discussion (p. 10) says correlations 'have been demonstrated'.
   - id: gfs.paper-2024-self-critique#t5
     text_en: The regression printed in the paper has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023.
   - id: gfs.paper-2024-self-critique#t6
-    text_en: The regression has no significant coefficient.
+    text_en: The regression printed in the paper has no significant coefficient.

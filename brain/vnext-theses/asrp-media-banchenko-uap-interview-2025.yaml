@@ -18,18 +18,18 @@ statements:
   revision: be9921260bd37328b1c710e5f3b576d7cc21f1ba9f0961cc705041ff996e2f67
   theses:
   - id: asrp-media-banchenko-uap-interview-2025.own-memes-method#t1
-    text_en: On the dream-synchronisation study he says the group used "meme theory" to synchronise groups.
+    text_en: On the dream-synchronisation study the interviewee says the group used "meme theory" to synchronise groups.
   - id: asrp-media-banchenko-uap-interview-2025.own-memes-method#t2
-    text_en: 'He says the group did not take existing memes: "we create our own memes ... In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art."'
+    text_en: 'The interviewee says the group did not take existing memes: "we create our own memes ... In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art."'
 - statement: asrp-media-banchenko-uap-interview-2025.why-own-media
   revision: db4129b2c868972e07940b0edaa24fed7e963b866af0d917ac28261202f5c913
   theses:
   - id: asrp-media-banchenko-uap-interview-2025.why-own-media#t1
-    text_en: He explains why ASRP built its own media.
+    text_en: The interviewee (Banchenko, in the ASRP media UAP interview 2025) explains why ASRP built its own media.
   - id: asrp-media-banchenko-uap-interview-2025.why-own-media#t2
-    text_en: He says journalists may not write about interesting topics under pressure.
+    text_en: The interviewee says journalists may not write about interesting topics under pressure.
   - id: asrp-media-banchenko-uap-interview-2025.why-own-media#t3
-    text_en: He says "our independent research group, our alliance, created its own media system to give a voice to everyone who has something to say".
+    text_en: The interviewee says "our independent research group, our alliance, created its own media system to give a voice to everyone who has something to say".
 - statement: asrp-media-banchenko-uap-interview-2025.short-video-claims
   revision: 4950a3ce387ca6fe1eeed00d91544a7d18d9e819acb13a89b9c3b222aeb182e0
   theses:
@@ -40,23 +40,25 @@ statements:
   - id: asrp-media-banchenko-uap-interview-2025.short-video-claims#t3
     text_en: He claims short videos worsen prospective memory "by ~40%".
   - id: asrp-media-banchenko-uap-interview-2025.short-video-claims#t4
-    text_en: The numbers are not checked against those sources here.
+    text_en: The numbers (15-45 seconds, ~40%) are not checked here against arXiv 2302.03714 or the Brown University student public-health journal page.
 - statement: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
   revision: ba67d1cbde751f563dbc835775bfd11d28d29209e213546e8e0a5e4efe58b29f
   theses:
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t1
     text_en: The interview states as "an established fact" the existence of highly developed extraterrestrial civilisations.
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t2
-    text_en: The interview states as established fact "sanctions" by extraterrestrial civilisations against Earth states and hidden bases.
+    text_en: The interview states as established fact "sanctions" by extraterrestrial civilisations against Earth states.
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t3
-    text_en: The interview states as established fact a "tertiary market for extraterrestrial artifacts".
+    text_en: The interview states as established fact the existence of hidden bases.
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t4
-    text_en: The link on "This market" goes to a rarible.com NFT token.
+    text_en: The interview states as established fact a "tertiary market for extraterrestrial artifacts".
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t5
-    text_en: The interview states as established fact implants installed during "uncontrolled captures".
+    text_en: The link on "This market" goes to a rarible.com NFT token.
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t6
-    text_en: The interview states as established fact control of time-travel knowledge "from the very future".
+    text_en: The interview states as established fact implants installed during "uncontrolled captures".
   - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t7
+    text_en: The interview states as established fact control of time-travel knowledge "from the very future".
+  - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t8
     text_en: The interview states as established fact physical elimination of journalists.
 - statement: asrp-media-banchenko-uap-interview-2025.named-companies
   revision: b6768017ab503064ebc078c4f2a0eb8d76f988dab37a578fdc6946cc44a9e63c
@@ -88,11 +90,11 @@ statements:
   revision: fd1eb00b5ccf86b5327b0896128ad1039b2067b29b302432ef451a90e6d54bcb
   theses:
   - id: asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar#t1
-    text_en: He describes ASRP.art as "a systemic platform for integrating earthly civilization into the interstellar economy through the objectification of the cognitive value of works of art".
+    text_en: Banchenko, in the 2025 UAP interview, describes ASRP.art as "a systemic platform for integrating earthly civilization into the interstellar economy through the objectification of the cognitive value of works of art".
   - id: asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar#t2
-    text_en: He says artworks with "objectified cognitive and energy-information value" may become "an analog of currency".
+    text_en: Banchenko, in the 2025 UAP interview, says artworks with "objectified cognitive and energy-information value" may become "an analog of currency".
   - id: asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar#t3
-    text_en: He says "The abnormally high cost of certain works of art is related to their energy-informational component".
+    text_en: Banchenko, in the 2025 UAP interview, says "The abnormally high cost of certain works of art is related to their energy-informational component".
 - statement: asrp-media-banchenko-uap-interview-2025.art-civilisation-quote
   revision: 556fc7cc54e5d0ada2fae24260a2463935a653fee091108b69252e3815d92b6f
   theses:
@@ -113,8 +115,8 @@ statements:
   revision: 6d92f92f3a92574206b25443258472da7296bb5f10c2ba58adeff19a291d684c
   theses:
   - id: asrp-media-banchenko-uap-interview-2025.gem-physics#t1
-    text_en: On gravity he presents gravitoelectromagnetism (weak-field GR analogy, frame dragging measured by Gravity Probe B) correctly as established.
+    text_en: On gravity the interviewee presents gravitoelectromagnetism (weak-field GR analogy, frame dragging measured by Gravity Probe B) correctly as established.
   - id: asrp-media-banchenko-uap-interview-2025.gem-physics#t2
-    text_en: He adds that "official science hides this topic" and links speculative electrogravity papers.
+    text_en: The interviewee adds that "official science hides this topic" and links speculative electrogravity papers.
   - id: asrp-media-banchenko-uap-interview-2025.gem-physics#t3
-    text_en: '"Two types of gravity" is his phrasing for the gravitoelectric and gravitomagnetic parts.'
+    text_en: '"Two types of gravity" is the interviewee''s phrasing for the gravitoelectric and gravitomagnetic parts.'
