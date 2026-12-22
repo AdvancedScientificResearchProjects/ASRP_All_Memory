@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-support-1
+entity: global-forecasting-system
+rows:
+- statement: global-forecasting-system.k-only-test-null
+  slot: source
+  position: 0
+  revision: 16fb0779397f02890d38cbca041f92855e15d6a5f59b83b9f9d80fa29c772d78
+  source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: global-forecasting-system.k-only-test-null
+  slot: also
+  position: 0
+  revision: 16fb0779397f02890d38cbca041f92855e15d6a5f59b83b9f9d80fa29c772d78
+  source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: registry record, not the text

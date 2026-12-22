@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: copyright-txu002114560
+rows:
+- statement: copyright-txu002114560.registration
+  slot: source
+  position: 0
+  revision: 46289ef65318d184fa888be4b50c9eda17fa017694b4d2dfbe9ece81386ad549
+  source_id: s-9cdd0c7b0988949906769e24643362fad665f35d4d39db5bdb37b6e86b3b721f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.

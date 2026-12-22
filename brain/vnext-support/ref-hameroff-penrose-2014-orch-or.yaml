@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: ref-hameroff-penrose-2014-orch-or
+rows:
+- statement: ref-hameroff-penrose-2014-orch-or.doi
+  slot: source
+  position: 0
+  revision: 2fd0dca6833f973ef97d8baa0d4c6b9b912b4f3cd88e0fc5d2d6d419bfdedc95
+  source_id: s-3d5a5fee179458bd0fd36435867200ead8fda9572fd6a350c1e61b5b461569d8
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-hameroff-penrose-2014-orch-or.criticism
+  slot: source
+  position: 0
+  revision: abb26ff11075381c882b2108d3b4b8281424669368f1175c3bd5e55adce59228
+  source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-hameroff-penrose-2014-orch-or.criticism
+  slot: also
+  position: 0
+  revision: abb26ff11075381c882b2108d3b4b8281424669368f1175c3bd5e55adce59228
+  source_id: s-9d347b9089701d7cc96eae8e83453660604196693368aa54d7a92038f6759f5f
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No readable response at review time.
+- statement: ref-hameroff-penrose-2014-orch-or.criticism
+  slot: also
+  position: 1
+  revision: abb26ff11075381c882b2108d3b4b8281424669368f1175c3bd5e55adce59228
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.

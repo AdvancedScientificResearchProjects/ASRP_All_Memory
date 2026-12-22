@@ -22,16 +22,16 @@ Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is pro
 
 ### `pub-chrono-regulatory.caveat-no-ethics`
 
-Article 003 does not state whether ethical approval or informed consent from donors was obtained.
+Article 003 says in its section 10 that no ethics-committee approval and no documented informed donor consent are on record for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.
 
-- **Status:** stated · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **as of** 2026-11-19 · checked 2026-12-22 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Article 003 does not state whether ethical approval or informed consent from donors was obtained.
-- **Говорить (RU):** В статье 003 не указано, получены ли этическое одобрение и информированное согласие доноров.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** Article 003 itself says no ethics-committee approval and no documented donor consent are on record for its plasma experiment.
+- **Говорить (RU):** В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет.
+- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-22
 
 <a id="f-pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
 <a id="pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
