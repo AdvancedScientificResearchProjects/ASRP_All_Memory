@@ -24,8 +24,8 @@ facts:
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
-  say_en: Media began as a lucid-dreaming outlet in 2023 and moved to deep-tech themes from late 2024.
-  say_ru: Медиа началось как издание о ясных снах (2023) и со второй половины 2024 перешло к deep-tech.
+  say_en: "ASRP.media lists 15 September 2023 as the publication date of its article on the Banchenko Algorithm."
+  say_ru: "В метаданных ASRP.media указана дата публикации статьи об алгоритме Банченко — 15 сентября 2023 года."
   supersedes: null
   origin: fill:G4
   verified_by: provenance-auditor

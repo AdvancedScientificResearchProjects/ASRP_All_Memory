@@ -238,8 +238,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The article builds on published biofield-physiology and piezoelectricity literature plus one small EEG study.
-  say_ru: Статья опирается на опубликованную литературу по физиологии биополей и пьезоэлектричеству и на одно небольшое ЭЭГ-исследование.
+  say_en: "The article cites Hammerschlag and colleagues’ paper “Biofield Physiology: A Framework for an Emerging Discipline”."
+  say_ru: "В статье приведена ссылка на работу Хаммершлага и соавторов «Biofield Physiology: A Framework for an Emerging Discipline»."
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.no-conclusion-no-product

@@ -49,8 +49,8 @@ Banchenko says the group tried to publish the market concept "in four countries:
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L11-L25
-- **Say (EN):** By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed it in August 2023.
-- **Говорить (RU):** По словам автора, статью о рынке снов отклонили в других странах, прежде чем её напечатал российский экономический журнал в августе 2023 года.
+- **Say (EN):** The author says they tried to publish their concept in four countries.
+- **Говорить (RU):** По словам автора, они пытались опубликовать свою концепцию в четырёх странах.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.padova-contact"></a>

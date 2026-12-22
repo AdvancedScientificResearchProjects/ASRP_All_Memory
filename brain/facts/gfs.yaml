@@ -13,8 +13,8 @@ facts:
   verified_by: provenance-auditor
   note: Line fixed 59->67 (also 44). external set to no (refuted wording).
   external: 'no'
-  say_en: The official copyright title is 'Global Foresight System'; 'Forecasting' is the working name.
-  say_ru: Официальное название в US Copyright - «Global Foresight System»; «Forecasting» - рабочее название.
+  say_en: "MONEY_FLOW uses the name “Global Forecasting System”. This entry does not establish the title in the copyright registry."
+  say_ru: "В MONEY_FLOW используется название «Global Forecasting System». По этой записи нельзя установить официальное название в реестре авторских прав."
   ledger: MF-stale
   supersedes: null
 - id: gfs.definition

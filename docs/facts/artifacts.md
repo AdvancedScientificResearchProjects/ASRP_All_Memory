@@ -160,12 +160,12 @@ The lecture explains how a "subtle component" is tied to a physical object by an
 
 ### `artifacts.magic-ahead-of-science`
 
-Not for outside use (status: documented): The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.
+Not for outside use (status: documented): The lecture presents magic as more advanced than academic science.
 
 - **Status:** proven · **as of** 2020-09-30 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91
-- **Say (EN):** Not for outside use (status: documented): The 2020 lecture places magic above academic science; ASRP's current line is the reverse - school ideas are submitted to measurement.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекция 2020 года ставит магию выше академической науки; нынешняя линия ASRP обратная - идеи школы отдаются на измерение.
+- **Say (EN):** Not for outside use (status: documented): The lecture presents magic as more advanced than academic science.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В лекции магия представлена как более развитая область знания, чем академическая наука.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-artifacts.market-dangerous-claims"></a>

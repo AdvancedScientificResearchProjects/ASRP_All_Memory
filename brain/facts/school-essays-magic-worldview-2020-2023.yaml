@@ -187,10 +187,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the
-    reader does the work.
-  say_ru: 'По словам самой школы, карта таро - физический предмет, связанный с одним каналом: карта - инструмент, работу делает
-    читающий.'
+  say_en: "The school’s essay describes each tarot card as having a subtle structure that links the physical card to one of the “system channels of Gaia”."
+  say_ru: "В эссе школы говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи»."
   supersedes: null
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.covid-essay-2020

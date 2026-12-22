@@ -93,15 +93,15 @@ About half of the lecture is a Wikipedia-linked tour of the camera obscura in hi
 
 ### `art-of-dreaming-first-gates-2020.assembly-point-substances`
 
-Not for outside use (status: stated): Drug passages of the assembly-point lecture must not be used in any campaign.
+Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
 
 - **Status:** stated · **as of** 2020-11-07 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L107
-- **Say (EN):** Not for outside use (status: stated): Drug passages of the assembly-point lecture must not be used in any campaign.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагменты лекции о веществах нельзя использовать ни в одной кампании.
+- **Say (EN):** Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-thesis"></a>
@@ -171,8 +171,8 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L93
-- **Say (EN):** The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response in volunteers.
-- **Говорить (RU):** Курс 2020 года ссылался на реальное исследование в PNAS, где тренированное дыхание и холод изменили иммунный ответ добровольцев.
+- **Say (EN):** The lecture cites a paper by Kox and colleagues on the sympathetic nervous system and the innate immune response in humans.
+- **Говорить (RU):** В лекции дана ссылка на статью Кокса и соавторов о симпатической нервной системе и врождённом иммунном ответе у человека.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.course-shape"></a>

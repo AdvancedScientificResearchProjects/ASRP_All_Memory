@@ -409,8 +409,8 @@ facts:
   as_of: '2024-12-18'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Stated only: one self-report study with dropouts as the control group; no comparison with other methods.'
-  say_ru: 'Только заявлено: одно исследование по самоотчётам, контроль — выбывшие участники.'
+  say_en: "The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment."
+  say_ru: "В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью."
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media and press vs ASRP paper
@@ -495,8 +495,8 @@ facts:
   as_of: '2024-10-06'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'NOT FOUND: no employee dream data set or validation exists in memory; surveillance implication.'
-  say_ru: 'НЕ НАЙДЕНО: данных о снах сотрудников и проверки нет.'
+  say_en: "A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction."
+  say_ru: "В материале ASRP.media исследователь предполагает, что по снам сотрудников можно выявить намерение уволиться. В этом отрывке нет подтверждения точности такого прогноза."
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media

@@ -147,8 +147,8 @@ Not for outside use (status: documented): Some 2020-2021 hub texts are paid-serv
 
 - **Status:** proven · **as of** 2020-11-03 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/know-your-caste/content.ru.md#L53
-- **Say (EN):** In the school's own words a tarot card is a physical object tied to one channel - the card is the instrument, the reader does the work.
-- **Говорить (RU):** По словам самой школы, карта таро - физический предмет, связанный с одним каналом: карта - инструмент, работу делает читающий.
+- **Say (EN):** The school’s essay describes each tarot card as having a subtle structure that links the physical card to one of the “system channels of Gaia”.
+- **Говорить (RU):** В эссе школы говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи».
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.totem-2021"></a>

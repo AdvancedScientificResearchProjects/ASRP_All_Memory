@@ -30,10 +30,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: By the author's own account the dream-market paper was declined elsewhere before a Russian economics journal printed
-    it in August 2023.
-  say_ru: По словам автора, статью о рынке снов отклонили в других странах, прежде чем её напечатал российский экономический
-    журнал в августе 2023 года.
+  say_en: "The author says they tried to publish their concept in four countries."
+  say_ru: "По словам автора, они пытались опубликовать свою концепцию в четырёх странах."
   supersedes: null
   origin: agent:2026-11-20
 - id: press-2024-06-10-economy-of-dreams.cocoa-shares-claim

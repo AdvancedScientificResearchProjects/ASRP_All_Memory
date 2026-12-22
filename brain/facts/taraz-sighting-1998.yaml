@@ -39,7 +39,7 @@ facts:
   as_of: '1998-04-22'
   checked: '2026-11-20'
   external: caveat
-  say_en: They calculated the object's size and altitude the next day.
+  say_en: "The next day they calculated the object's parameters."
   say_ru: На следующий день они рассчитали параметры объекта.
   supersedes: null
   origin: agent:bio-2026-11-20

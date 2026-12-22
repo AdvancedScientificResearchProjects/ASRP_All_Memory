@@ -185,8 +185,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: Drug passages of the assembly-point lecture must not be used in any campaign.
-  say_ru: Фрагменты лекции о веществах нельзя использовать ни в одной кампании.
+  say_en: "The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns."
+  say_ru: "В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях."
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
@@ -417,6 +417,7 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:93
   also:
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:9
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:17
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
   - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
@@ -424,9 +425,7 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2020 course cited a real PNAS study showing that trained breathing and cold exposure changed an immune response
-    in volunteers.
-  say_ru: Курс 2020 года ссылался на реальное исследование в PNAS, где тренированное дыхание и холод изменили иммунный ответ
-    добровольцев.
+  say_en: "The lecture cites a paper by Kox and colleagues on the sympathetic nervous system and the innate immune response in humans."
+  say_ru: "В лекции дана ссылка на статью Кокса и соавторов о симпатической нервной системе и врождённом иммунном ответе у человека."
   supersedes: null
   origin: agent:2026-11-20
