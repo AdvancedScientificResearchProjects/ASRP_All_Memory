@@ -4,7 +4,7 @@ rows:
 - statement: asrp-science.self-published-journal
   slot: source
   position: 0
-  revision: 3b2379c8dffc4c6450ce28adddadb18f7a828257e611c2526ec9b88e04a72e28
+  revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
   source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
   support: unknown
   availability: unavailable
@@ -16,7 +16,7 @@ rows:
 - statement: asrp-science.self-published-journal
   slot: also
   position: 0
-  revision: 3b2379c8dffc4c6450ce28adddadb18f7a828257e611c2526ec9b88e04a72e28
+  revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -40,7 +40,7 @@ rows:
 - statement: asrp-science.s-jrn-4
   slot: source
   position: 0
-  revision: 5dbb471bf0f1b5d97e97b218f49c45f86c2b0762880133c020291c3cf8c986b4
+  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
   source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
   support: unknown
   availability: unavailable
@@ -52,7 +52,7 @@ rows:
 - statement: asrp-science.s-jrn-4
   slot: also
   position: 0
-  revision: 5dbb471bf0f1b5d97e97b218f49c45f86c2b0762880133c020291c3cf8c986b4
+  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -185,7 +185,7 @@ rows:
 - statement: asrp-science.three-doi-articles
   slot: source
   position: 0
-  revision: 97a45744bf4c97b1b6d9e96b64ca152bbd376f33a3a53e6d41bcc5f41ac86712
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
   source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
   support: partial
   availability: available
@@ -198,7 +198,7 @@ rows:
 - statement: asrp-science.three-doi-articles
   slot: also
   position: 0
-  revision: 97a45744bf4c97b1b6d9e96b64ca152bbd376f33a3a53e6d41bcc5f41ac86712
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
   source_id: s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de
   support: partial
   availability: available
@@ -211,7 +211,7 @@ rows:
 - statement: asrp-science.three-doi-articles
   slot: also
   position: 1
-  revision: 97a45744bf4c97b1b6d9e96b64ca152bbd376f33a3a53e6d41bcc5f41ac86712
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
   source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
   support: partial
   availability: available
