@@ -13,7 +13,6 @@ facts:
   say_en: ASRP lists nine public partners on its collaborations page.
   say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
   supersedes: null
-  origin: closed ASRP materials
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
   claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
     the Hackathon') with six participants and no award listed.
@@ -22,10 +21,10 @@ facts:
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: ok
-  say_en: GFS was demonstrated at a hackathon in Berlin; no prize is listed on the page.
-  say_ru: GFS показывали на хакатоне в Берлине; награда не указана.
-  supersedes: null
-  origin: agent:whole-2026-11-20
+  say_en: The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award.
+  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается.
+  supersedes: asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09
+  origin: agent:2026-12-21
 - id: asrp-tech.site-journal-called-peer-reviewed
   claim: The asrp.tech projects page (crawl 2026-07-09) lists "ASRP.science - Peer-reviewed scientific journal and research
     platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
@@ -102,12 +101,11 @@ facts:
   source: closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: ASRP showed its forecasting system at a Theta Network hackathon in Berlin in September 2025.
-  say_ru: ASRP показало систему прогнозирования на хакатоне Theta Network в Берлине в сентябре 2025 года.
-  supersedes: null
-  origin: agent:2026-11-20
+  say_en: The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025.
+  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года.
+  supersedes: asrp-tech.site-events-2025-2026@2026-07-09
+  origin: agent:2026-12-21
 - id: asrp-tech.about-podcast-embed-2026-11-21
   claim: The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode
     title, outlet or date visible; no "They talk about us" press block is rendered on the page.

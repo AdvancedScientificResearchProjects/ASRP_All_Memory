@@ -115,6 +115,12 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 ## rnd
 
+<details><summary><b>ASRP.drift patent application (Kazakhstan)</b> (1)</summary>
+
+- The ASRP Patents Hub lists application KZ 2026/0347.1 for ASRP.drift. The number alone does not establish a grant. (caveat) <sub>[drift-patent.application-number](../../docs/facts/drift-patent.md#drift-patent.application-number)</sub>
+
+</details>
+
 <details><summary><b>Medical Center / Stress Relief Center «Strategy»</b> (1)</summary>
 
 - Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>[strategy-medical-center.partner-collaborations-page](../../docs/facts/strategy-medical-center.md#strategy-medical-center.partner-collaborations-page)</sub>
@@ -135,9 +141,9 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
 - Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>[public-claims.dream-matching-stack-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
-- Supported: presentation, not a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
+- ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
 - Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
-- Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent reporting about ASRP's research is absent. Say "published in" or "quoted by". (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- The original archive listed 29 press mentions from 2021–2024. Of the 28 reviewed, 8 were written or co-written by ASRP contributors. The review found no independent reporting on ASRP research in those 28 items. Use “published in” or “quoted by”. (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
 - Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain the rise in recorded dreams. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>

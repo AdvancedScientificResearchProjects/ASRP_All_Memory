@@ -6,8 +6,9 @@ from pathlib import Path
 import re
 
 if __package__:
-    from . import project_events
+    from . import agenda_history, project_events
 else:
+    import agenda_history
     import project_events
 
 EVENTS = {
@@ -197,7 +198,9 @@ def replay(events, at, disclosure="unknown"):
         elif (support == "supports" and life == "current" and fresh == "fresh"
               and not types & {"replication_failed", "reproduction_failed", "disputed"}
               and any(e.get("preferred") and e["event"] == "reviewed" and e.get("support") == "supports"
-                      and e.get("availability") == "available" for e in edges)):
+                      and e.get("availability") == "available"
+                      # A newer review of another source cannot renew this choice.
+                      and e.get("review_due", at) > at for e in edges)):
             rank = "preferred"
     if "refuted" in types or "withdrawn" in types or "retracted" in types:
         level = "unknown"
@@ -218,6 +221,20 @@ def record_dates(fact, cutoff, tr):
         tr("Source checked", "Сверка с источником") + " " + (str(day(str(checked))) if checked else "—"),
         tr("Journal cutoff", "Срез журнала") + " " + str(day(cutoff)),
     ))
+
+
+def history_levels(rows):
+    """One level per draft or dated event, never a grade for a project."""
+    groups = {}
+    for row in rows:
+        if row["claim"].startswith("agenda.") or project_events.is_project_event(row):
+            groups.setdefault(row["claim"], []).append(row)
+    levels = {}
+    for claim, group in groups.items():
+        state = replay(group, group[-1]["recorded"], "caveat")
+        require(state["rank"] is not None, "restricted research event")
+        levels[claim] = state["evidence"]
+    return levels
 
 
 def render(root, facts, public, out, write, tr):
@@ -259,7 +276,15 @@ def render(root, facts, public, out, write, tr):
             lines.append(f"| {e['date']} | {action} | [`{key}`]({e['link']}) |")
         write(out / "evolution" / (key + ".md"), "\n".join(lines) + "\n")
     root_relative = "../" * len(project_path.parent.relative_to(root).parts)
-    write(project_path, project_events.render_project_history(rows, visible_claims, tr, root_relative))
+    levels = history_levels(rows)
+    agenda_history.render(root, rows, visible_claims, tr, root_relative, project_path.parent, write, levels)
+    agenda = "../" * len(out.relative_to(root).parts) + "pages/research-agenda" + tr(".md", ".ru.md")
+    index.extend(["", f"[{tr('Hypothesis histories in the research agenda', 'Истории гипотез в повестке')}]({agenda})"])
+    study_pages = {}
+    summary = project_events.render_project_history(rows, visible_claims, tr, root_relative, study_pages, levels)
+    write(project_path, summary)
+    for key, text in study_pages.items():
+        write(project_path.parent / f"study-{key}.md", text)
     write(out / "evolution.md", "\n".join(index) + "\n")
 
 # Append a checkpoint for each accepted batch. Older prefixes must still match.
@@ -267,6 +292,9 @@ CHECKPOINTS = [
     (8976, "4c56c3eb5883b1a6241d8bf647fef2395e8533928f523e12eaa4b1b159e81800"),
     (15987, "f51fed712b767c880d90c35a3419f5f17f37cace8f5c34312c28992e1e33045a"),
     (21540, "e1ebbafa746c24670c1aa34964209eb8942055f79e5d4ceb21a6d95dec8aef9e"),
+    (38319, "cf9d0b1289fa0edba52fac5338335957ef00cc81b3ebee673bc53519f43d18d0"),
+    (38803, "c7614d4964b5aaf37148be937f3be8d49bab3cef271172eefd6cf969120a74e2"),
+    (39287, "847009bd5a3934c4bcd845b2cd9cd9d20b4d190700ce6e2ce11effde502e7083"),
 ]
 
 

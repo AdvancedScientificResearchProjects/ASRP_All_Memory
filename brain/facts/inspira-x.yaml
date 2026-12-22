@@ -28,8 +28,8 @@ facts:
   supersedes: inspira-x.k-2@2026-12-07
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
-  claim: The article is a 77-person before/after pilot with no control group and no device output, so it cannot show that
-    the device works; the hub judges the validation claim overstated.
+  claim: The article describes a 77-person before-and-after pilot. It reports neither a comparison group nor device readings,
+    so it cannot establish efficacy. The hub judges the validation claim overstated.
   status: stated
   provenance: {"author": "Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-001

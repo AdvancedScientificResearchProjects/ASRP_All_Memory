@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `inspira-x` · kind `project` · 3 public facts (1 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/inspira-x.yaml`](../../brain/facts/inspira-x.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#inspira-x--inspira-x) · [chronology](../chronology.md) (1 dated event) · [research context](#research-context)
+
+> Study history · [English](../../views/evolution/study-inspira-x.md) · [Русский](../../views/ru/evolution/study-inspira-x.md)
+
 <!-- /build_public:nav -->
 
 # Inspira-X
@@ -26,7 +30,7 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 |---|---|
 | Question as stated | Title: "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback" [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi) |
 | Kind | Empirical: pilot observational before/after study [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
-| Design | One group, before and after. Control, randomisation, blinding and statistical tests are not described; no ethics or conflict-of-interest sections [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
+| Design | The article reports a before-and-after pilot. It describes no comparison group, randomisation, blinding or statistical tests and includes no ethics or conflict-of-interest section. [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
 | Sample | The article reports 77 participants recruited outside a clinic [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The sample included five children. The article contains no ethics or consent statement [f:pub-inspira-x-validation.sample-composition](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.sample-composition). Completion count unknown |
 | Intervention | The article describes 4 weeks, 6-7 sessions a week of 10-20 minutes, in three breathing modes (static diaphragmatic breathing under visual control; slow paced diaphragmatic breathing; structured patterns 4-4-4-4 and 4-7-8) [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol) |
 | Outcome measures | Instrument-based and self-report: SpO2, respiratory rate, heart rate, FEV1, FVC, mMRC dyspnoea scale, 0-100 quality-of-life score, assessed before and after [f:pub-inspira-x-validation.training-protocol](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.training-protocol). The article names none of the instruments or who measured; it shows no recording from the device itself [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article) |
@@ -40,14 +44,14 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
 |---|---|---|---|
-| 77 | Participants in the pilot | 77 | Uncontrolled before/after pilot; no statistical test described [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
-| 94.2 to 98.0 | SpO2 before and after, as the article reports it | 77 | No described comparison arm, statistical method, ethics or raw data [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3) |
+| 77 | Participants in the pilot | 77 | Before-and-after pilot. The article describes neither a comparison group nor a statistical test [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
+| 94.2 to 98.0 | SpO2 before and after, as the article reports it | 77 | The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3) |
 | 5 of 12 | Table percentages that do not recompute from their own before/after values (one example: RR 32.00 % vs 27.6 %) | 12 percentages | The Inspira-X row of table 4 differs from tables 1-2 [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent) |
 | "statistically significant" | Wording of the article | 77 | Printed with no p-value [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design) |
 | 13 Sept. 2025 | Date in the article header | not applicable | The DOI carries the year 2026 [f:pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11) |
 
 ## Known problems recorded in memory
-- Title and substance differ: the article is not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi); it is an uncontrolled before/after pilot [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The reading "Inspira-X is clinically validated" is not supported.
+- Title and substance differ: the article is not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi); it describes a before-and-after pilot without reporting a comparison group [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The reading "Inspira-X is clinically validated" is not supported.
 - No output of the device itself is reported; every outcome comes from other, unnamed instruments [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article).
 - Percentages in the tables do not match the article's own values [f:pub-inspira-x-validation.c18-percent](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent).
 - Header date and DOI year differ [f:pub-inspira-x-validation.journal-record-2026-04-11](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.journal-record-2026-04-11).
@@ -56,14 +60,14 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 
 ## What it does not show
 - The pilot article shows no recording from the device itself [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article).
-- It is a 77-person uncontrolled before/after pilot with no statistical test described [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design).
+- The article reports a before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design).
 - The patent filing is an application, not a granted patent [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open).
 
 ## Not documented
 - Number of participants who completed the 4 weeks.
 - Names of the measuring instruments and who measured.
 - Hardware specification, accuracy or calibration of the device.
-- Ethics approval and consent statement.
+- The article does not say whether the study received ethics approval or participants gave informed consent.
 - Independent replication.
 
 ## Research context

@@ -14,6 +14,10 @@ visibility: public
 
 > Neuron `qtdsa` · kind `project` · 25 public facts (6 documented, 14 stated, 4 open, 1 refuted) in [`brain/facts/qtdsa.yaml`](../../brain/facts/qtdsa.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#qtdsa--qtdsa) · research context: [QTDSA oscillator-array concept](../context/time-deviation-qtdsa.md)
+
+> Study history · [English](../../views/evolution/study-qtdsa.md) · [Русский](../../views/ru/evolution/study-qtdsa.md)
+
 <!-- /build_public:nav -->
 
 # QTDSA (Quantum-Grade Time Deviation Sensor Array)

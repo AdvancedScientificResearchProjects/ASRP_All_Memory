@@ -267,10 +267,10 @@ facts:
   as_of: '2026-04-11'
   checked: '2026-11-21'
   external: 'no'
-  say_en: 'Contradicted by the article''s own methods: a pilot observational before/after study outside clinical settings,
-    no control, and no output of the device itself. Say "pilot observational study".'
-  say_ru: 'Опровергнуто собственными методами статьи: пилотное наблюдение до/после вне клиники, без контроля и без данных
-    самого прибора.'
+  say_en: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison
+    group or report readings from the device itself.
+  say_ru: Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены
+    показания самого устройства.
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (full text)
@@ -646,18 +646,23 @@ facts:
   refs:
   - asrp-media.site-live-2026-11-21
 - id: public-claims.press-third-party-mentions
-  claim: 'Public claim (asrp.tech "They talk about us" carousel and press index): 29 third-party press mentions, 2021-2024.'
+  claim: The archived press index describes the original set of 29 mentions from 2021–2024 as third-party coverage.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/README.md:5
+  source: sources/press/archive/README_pre-showcase_52b5a7a.md:52
+  also:
+  - sources/press/archive/README_pre-showcase_52b5a7a.md:87
+  - sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
-  say_en: 'Stated only (overstated): about half are guest articles by ASRP people and eight are expert comments; independent
-    reporting about ASRP''s research is absent. Say "published in" or "quoted by".'
-  say_ru: 'Только заявлено: около половины — гостевые статьи сотрудников ASRP; независимых репортажей нет.'
-  supersedes: null
-  origin: agent:2026-11-21
+  say_en: The original archive listed 29 press mentions from 2021–2024. Of the 28 reviewed, 8 were written or co-written
+    by ASRP contributors. The review found no independent reporting on ASRP research in those 28 items. Use “published in” or “quoted by”.
+  say_ru: В исходном архиве было 29 упоминаний в прессе за 2021–2024 годы. Из 28 изученных материалов 8 написаны авторами
+    ASRP или при их участии. В этих 28 материалах проверяющие не нашли независимых репортажей об исследованиях ASRP. Говорите «опубликовано в» или «процитирован».
+  supersedes: public-claims.press-third-party-mentions@2026-07-10
+  origin: agent:2026-12-21
+  note: The archived index documents the set. The 8 of 28 count comes from the linked typology review, not the index.
   basis: ASRP document (archive reading)
   support: stated only
   area: status
@@ -996,22 +1001,24 @@ facts:
   refs:
   - press-2023-06-16-tproger-ai-lucid-dreams.architecture
 - id: public-claims.gfs-presented-hackathon-2025
-  claim: 'Public claim (Habr report, 2025-09-17; asrp.tech events page): ASRP presented GFS at the Theta Network hackathon
-    in Berlin on 11 September 2025.'
-  status: proven
-  source: closed ASRP materials
+  claim: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
+  status: stated
+  provenance: {"author": "ASRP team member (first-person report)", "publisher": "habr.com", "archive": "unknown"}
+  note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
+  source: https://habr.com/ru/articles/947040/
   also:
-  - https://habr.com/ru/articles/947040/
+  - https://asrp.tech/en/chronology
   as_of: '2025-09-11'
-  checked: '2026-11-21'
+  checked: '2026-12-21'
   external: caveat
-  say_en: 'Supported: presentation, not a win.'
-  say_ru: 'Подтверждено: выступление, не победа.'
-  supersedes: null
-  origin: agent:2026-11-21
-  basis: web page
-  support: supported
+  say_en: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win.
+  say_ru: По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе.
+  supersedes: public-claims.gfs-presented-hackathon-2025@2025-09-11
+  origin: agent:2026-12-21
+  basis: ASRP team report on Habr
+  support: stated only
   area: status
   refs:
+  - press-2025-09-17-habr-gfs-hackathon.what
   - theta-hackathon-berlin.gfs-presented-2025-09-11
   - asrp-tech.events-page-gfs-hackathon-demonstration

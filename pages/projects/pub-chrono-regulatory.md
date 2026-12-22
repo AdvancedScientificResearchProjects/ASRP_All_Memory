@@ -14,6 +14,8 @@ visibility: public
 
 > Neuron `pub-chrono-regulatory` · kind `work` · 16 public facts (13 documented, 3 stated, 0 open, 0 refuted) in [`brain/facts/pub-chrono-regulatory.yaml`](../../brain/facts/pub-chrono-regulatory.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
+> Also: [definition](../definitions.md#article-003-chrono-regulatory-effects-of-the-hyperbolic-field--pub-chrono-regulatory) · [chronology](../chronology.md) (1 dated event) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md)
+
 <!-- /build_public:nav -->
 
 # Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
@@ -51,7 +53,7 @@ A combined report on three experimental studies by 4 authors, with self-publishe
 - The plasma p = 0.027 is one run of one model with fixed-order labels; other models are at chance [f:hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue).
 - The yeast effect appears in two of three cycles and the first reverses it [f:pub-chrono-regulatory.caveat-yeast-ch17](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17).
 - The planned plant RCT was not run [f:pub-chrono-regulatory.caveat-plants-rct-empty](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty).
-- No ethical approval or donor consent is documented [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
+- Article 003 does not state whether ethical approval or informed consent from donors was obtained [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 - Listed limitations: small samples, pseudoreplication, no independent biological reference, imaging confounds, label priming, the plant part, the closed emitter, the AI reading instrument, the scale gap [f:pub-chrono-regulatory.nine-limitations](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.nine-limitations).
 - The article sets aside "water memory" and "morphic resonance" as not used as evidence [f:pub-chrono-regulatory.rejects-water-memory-morphic](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.rejects-water-memory-morphic).
 

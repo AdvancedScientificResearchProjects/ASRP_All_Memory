@@ -13,6 +13,8 @@
 
 ## asrp-art
 
+[История исследования](study-asrp-art.md)
+
 Карточка проекта · [`asrp-art`](../../../pages/projects/asrp-art.md)
 
 | Дата | Документальное событие | Источник |
@@ -21,11 +23,28 @@
 
 ## asrp-drift
 
+[История исследования](study-asrp-drift.md)
+
 Карточка проекта · [`asrp-drift`](../../../pages/projects/asrp-drift.md)
 
 В проверенных источниках нет подходящего события с полной датой.
 
+## banchenko-dream-research
+
+[История исследования](study-banchenko-dream-research.md)
+
+Карточка проекта · [`banchenko-dream-research`](../../../pages/projects/banchenko-dream-research.md)
+
+| Дата | Документальное событие | Источник |
+|---|---|---|
+| 2023-03-24 | Опубликована статья об индукции осознанных сновидений | [`pages/projects/banchenko-dream-research.md:53`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L53) |
+| 2024-01-29 | Опубликована статья о синхронизации сновидений | [`pages/projects/banchenko-dream-research.md:69`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/banchenko-dream-research.md#L69) |
+
+История связанных утверждений · [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](pub-dream-synchronisation.lucid-dreams-did-not-rise.md)
+
 ## global-forecasting-system
+
+[История исследования](study-global-forecasting-system.md)
 
 Карточка проекта · [`global-forecasting-system`](../../../pages/projects/global-forecasting-system.md)
 
@@ -42,6 +61,8 @@
 
 ## gms
 
+[История исследования](study-gms.md)
+
 Карточка проекта · [`gms`](../../../pages/projects/gms.md)
 
 | Дата | Документальное событие | Источник |
@@ -50,6 +71,8 @@
 | 2025-01-13 | Указано принятие программной статьи | [`brain/facts/pub-gms-gfs-whitepaper.yaml:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/pub-gms-gfs-whitepaper.yaml#L48) |
 
 ## hyperbolic-agricultural
+
+[История исследования](study-hyperbolic-agricultural.md)
 
 Карточка проекта · [`hyperbolic-agricultural`](../../../pages/projects/hyperbolic-agricultural.md)
 
@@ -60,7 +83,21 @@
 
 История связанных утверждений · [`hyperbolic-agricultural.c21-pilot`](hyperbolic-agricultural.c21-pilot.md)
 
+## hyperbolic-blood-plasma
+
+[История исследования](study-hyperbolic-blood-plasma.md)
+
+Карточка проекта · [`hyperbolic-blood-plasma`](../../../pages/projects/hyperbolic-blood-plasma.md)
+
+| Дата | Документальное событие | Источник |
+|---|---|---|
+| 2026-01-25 | Запись OSF датирована позже указанного начала сбора данных | [`pages/projects/hyperbolic-blood-plasma.md:48`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/ebc97482672948d9381ff0131c0c395d44ce6157/pages/projects/hyperbolic-blood-plasma.md#L48) |
+
+История связанных утверждений · [`hyperbolic-blood-plasma.c19-data-unlocated`](hyperbolic-blood-plasma.c19-data-unlocated.md)
+
 ## hyperbolic-daat-crystal
+
+[История исследования](study-hyperbolic-daat-crystal.md)
 
 Карточка проекта · [`hyperbolic-daat-crystal`](../../../pages/projects/hyperbolic-daat-crystal.md)
 
@@ -72,6 +109,8 @@
 
 ## hyperbolic-fish-caviar
 
+[История исследования](study-hyperbolic-fish-caviar.md)
+
 Карточка проекта · [`hyperbolic-fish-caviar`](../../../pages/projects/hyperbolic-fish-caviar.md)
 
 | Дата | Документальное событие | Источник |
@@ -81,6 +120,8 @@
 
 ## hyperbolic-plants
 
+[История исследования](study-hyperbolic-plants.md)
+
 Карточка проекта · [`hyperbolic-plants`](../../../pages/projects/hyperbolic-plants.md)
 
 | Дата | Документальное событие | Источник |
@@ -88,15 +129,19 @@
 | 2026-04-22 | Целевая дата заявленного плана предрегистрации OSF, статус не зафиксирован | [`docs/families/hyperbolic-field.md:42`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/2f71a5c708d8b7a1c205d2a1375c4303eda0971a/docs/families/hyperbolic-field.md#L42) |
 | 2026-12-21 | Исправлена трактовка OSF: JGT3H — проект по дрожжам. Регистрация исследований рыбы и растений не подтверждена. | [`pages/projects/hyperbolic-plants.md:32`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/424bba515d3abd8c8dfbab1c8b225b496e9bec1f/pages/projects/hyperbolic-plants.md#L32) · [OSF JGT3H](https://api.osf.io/v2/nodes/jgt3h/) |
 
-Связанный проект · [`hyperbolic-agricultural`](#hyperbolic-agricultural)
+Связанный проект · [`hyperbolic-agricultural`](study-hyperbolic-agricultural.md)
 
 ## hyperbolic-platform
+
+[История исследования](study-hyperbolic-platform.md)
 
 Карточка проекта · [`hyperbolic-platform`](../../../pages/projects/hyperbolic-platform.md)
 
 В проверенных источниках нет подходящего события с полной датой.
 
 ## hyperbolic-saccharomyces
+
+[История исследования](study-hyperbolic-saccharomyces.md)
 
 Карточка проекта · [`hyperbolic-saccharomyces`](../../../pages/projects/hyperbolic-saccharomyces.md)
 
@@ -109,6 +154,8 @@
 
 ## inspira-x
 
+[История исследования](study-inspira-x.md)
+
 Карточка проекта · [`inspira-x`](../../../pages/projects/inspira-x.md)
 
 | Дата | Документальное событие | Источник |
@@ -116,6 +163,8 @@
 | 2025-09-13 | Дата в шапке статьи | [`pages/projects/inspira-x.md:47`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/pages/projects/inspira-x.md#L47) |
 
 ## qtdsa
+
+[История исследования](study-qtdsa.md)
 
 Карточка проекта · [`qtdsa`](../../../pages/projects/qtdsa.md)
 
@@ -127,6 +176,8 @@
 
 ## uap-reverse-engineering
 
+[История исследования](study-uap-reverse-engineering.md)
+
 Карточка проекта · [`uap-reverse-engineering`](../../../pages/projects/uap-reverse-engineering.md)
 
 | Дата | Документальное событие | Источник |
@@ -134,3 +185,13 @@
 | 2026-05-22 | Датированный выпуск внешнего архива | [`brain/facts/uap-reverse-engineering.yaml:262`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/71c395660950086d0c5e576f76c91514c7204f15/brain/facts/uap-reverse-engineering.yaml#L262) |
 
 История связанных утверждений · [`uap-reverse-engineering.s-uap-1`](uap-reverse-engineering.s-uap-1.md)
+
+## hyperbolic-emitter-programs
+
+[История исследования](study-hyperbolic-emitter-programs.md)
+
+[Запись публичного реестра](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/353b63eb93662feea057a93006ae67681517605e/metadata.yaml#L343)
+
+В памяти нет отдельной карточки этого проекта.
+
+В проверенных источниках нет подходящего события с полной датой.

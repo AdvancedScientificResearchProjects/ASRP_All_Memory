@@ -20,3 +20,5 @@ Dates mark the scope of the record and its check. A source check does not establ
 - [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md) · E1 · supports
 - [`qtdsa.c24-readme-only`](evolution/qtdsa.c24-readme-only.md) · E1 · partial
 - [`uap-reverse-engineering.s-uap-1`](evolution/uap-reverse-engineering.s-uap-1.md) · E1 · partial
+
+[Hypothesis histories in the research agenda](../pages/research-agenda.md)

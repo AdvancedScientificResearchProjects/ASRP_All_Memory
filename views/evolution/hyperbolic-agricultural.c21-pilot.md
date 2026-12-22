@@ -11,7 +11,7 @@
 
 Agricultural pilot reports are not proof of a treatment effect.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-21
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-20 · Journal cutoff 2026-12-22
 
 E1 · partial · ok · normal
 

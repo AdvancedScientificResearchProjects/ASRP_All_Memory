@@ -4,7 +4,7 @@
 
 # DAAT · recognition
 
-[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md)
+[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-daat.md)
 
 **OSF Preregistration · Draft · Secondary analysis of existing data**
 

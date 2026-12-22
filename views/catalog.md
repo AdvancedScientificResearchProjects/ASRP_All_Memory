@@ -7,7 +7,7 @@
 
 # Catalog of neurons (248)
 
-[Evidence history](evolution.md)
+[Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)
 
 ## channel (24)
 
@@ -175,7 +175,7 @@
 
 | id | name | facts | status |
 |---|---|---|---|
-| `drift-patent` | ASRP.drift patent application (Kazakhstan) | 0 | unknown |
+| `drift-patent` | ASRP.drift patent application (Kazakhstan) | 1 | unknown |
 | `gfs-patent` | GFS — Global Forecasting System (Kazpatent) | 0 | unknown |
 
 ## person (8)

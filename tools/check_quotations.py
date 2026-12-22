@@ -82,6 +82,28 @@ def quotation_errors(path, text, fact_ids=()):
             yield f"{path}:{line_no}: unsafe quotation"
 
 
+def index_correction(line, facts, ru=False, timeline=False):
+    """The verdict and correction must precede titles and links in refuted entries."""
+    matches = re.findall(r"\]\(((?:\.\./)+)docs/facts/([a-z0-9.-]+)\.md#([a-z0-9.-]+)\)", line)
+    if len(matches) != 1:
+        return False
+    up, neuron, fid = matches[0]
+    if up != ("../../" if ru else "../"):
+        return False
+    fact = facts.get(fid)
+    if not fact or fact.get("neuron") != neuron:
+        return False
+    if fact["status"] != "refuted":
+        return " _(refuted)_ " not in line
+    expected = say_text(fact, ru)
+    if not expected:
+        expected = verdict(fact, ru) + ("См. источник записи." if ru else "See the linked record.")
+    quote = expected.replace("|", r"\|").replace("\n", " ").strip()
+    if timeline:
+        return line.startswith(f"- **{fact['as_of']}** · {quote} _(refuted)_ · ")
+    return line.startswith(f"- {quote} [")
+
+
 def check(root):
     errors = []
     data = root / "docs/data"
@@ -114,6 +136,7 @@ def check(root):
                            (say and text != " ".join(say.split()))):
             errors.append(f"{fid}: verdict or wording lost on export")
     paths = [root / name for name in ("llms.txt", "views/claims.md", "views/ru/claims.md")]
+    by_id = {f["id"]: f for f in facts}
     for name in ("views/identifiers.md", "views/timeline.md", "views/ru/timeline.md"):
         path = root / name
         if path.is_file():
@@ -122,6 +145,8 @@ def check(root):
                 statement = re.sub(r"\]\([^)]*\)", "]", line)
                 if line.startswith("- ") and unsafe(statement):
                     errors.append(f"{name}:{number}: unsafe index quotation")
+                if line.startswith("- ") and not index_correction(line, by_id, "/ru/" in name, name.endswith("timeline.md")):
+                    errors.append(f"{name}:{number}: missing correction in index")
     for folder in ("views/briefs", "views/ru/briefs"):
         paths.extend(sorted((root / folder).glob("*.md")))
     fact_ids = {x["id"] for x in facts}

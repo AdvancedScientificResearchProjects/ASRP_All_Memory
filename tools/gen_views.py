@@ -9,6 +9,7 @@ catalog      — every neuron by kind, with page and facts file
 timeline     — dated facts (as_of) in order: what happened when
 claims       — what ASRP says vs what documents show (stated / refuted / open), with honest wording
 open-questions — open facts (what does not add up / waits for the owner)
+conflicts    — registry of contradictions and open questions, public sides only (brain/conflicts.yaml, ADR-0016)
 briefs/<role> — external-safe facts only (external ok|caveat) grouped by direction, in say_en / say_ru:
                 investor · grant · media · newcomer · partner
                 (role briefs); evidence · factcheck · student · patents · data (who-you-are briefs, see EXTRA)
@@ -93,10 +94,31 @@ def index_card(x, out, ru=False):
 
 def index_text(x, ru=False):
     claim = x.get("claim")
-    if quotations.unsafe(claim):
+    if x.get("status") == "refuted" or quotations.unsafe(claim):
         correction = quotations.say_text(x, ru) or ("См. источник записи." if ru else "See the linked record.")
         return quotations.verdict(x, ru) + correction
     return (x.get("say_ru") if ru else None) or claim
+
+
+def timeline_attribution(x, ru=False):
+    # This source attribution appeared only in the English timeline. Keep the
+    # introductory credit from the original record without repeating the claim.
+    if not ru and x["id"] == "public-claims.dream-sync-confirmed-2023":
+        credit, sep, _ = x["claim"].partition("): ")
+        if sep and credit.startswith("Public claim ("):
+            return esc(credit + ")") + " · "
+    return ""
+
+
+def open_item(body, external, ru=False):
+    """Keep the unresolved status and usage limit with a standalone list item."""
+    labels = {
+        "no": ("Open question. Do not cite externally.", "Открытый вопрос. Нельзя цитировать вовне."),
+        "caveat": ("Open question. Cite only with the caveat in the fact card.",
+                   "Открытый вопрос. Цитировать только с оговоркой из карточки."),
+        "ok": ("Open question. External citation allowed.", "Открытый вопрос. Внешнее цитирование разрешено."),
+    }
+    return f"- **{labels[external][int(ru)]}** {body}"
 
 
 def claim_row(x, entity, ru=False):
@@ -157,6 +179,85 @@ def write(path, text):
     OUT[path] = HEAD + head + crumb + "\n\n" + text
 
 
+def conflicts_view(ru, out, T, facts):
+    """views/conflicts.md and views/ru/conflicts.md from brain/conflicts.yaml (ADR-0016): public sides only.
+    The registry text is Russian: the RU view shows it, the EN view shows structure, links and the text marked (RU)."""
+    doc = yaml.safe_load((ROOT / "brain/conflicts.yaml").read_text()) if (ROOT / "brain/conflicts.yaml").exists() else None
+    if not doc:
+        return
+    ent_of = {x["id"]: x["_e"] for x in facts}
+    # a malformed record is reported by tools/check.py --schema; the view skips it instead of raising
+    entries = [e for e in (doc.get("entries") or []) if isinstance(e, dict) and isinstance(e.get("id"), str)
+               and isinstance(e.get("status"), str) and isinstance(e.get("sides"), list) and all(isinstance(x, dict) for x in e["sides"])]
+    tag = "" if ru else " (RU)"
+
+    def rt(x):  # Cyrillic text in the EN view is marked (RU)
+        x = esc(x)
+        return x + " (RU)" if not ru and re.search("[а-яёА-ЯЁ]", x) else x
+
+    def src(x):
+        a = str(x.get("source_address", ""))
+        m = re.match(r"https://github\.com/AdvancedScientificResearchProjects/(?:ASRP_)?([^/]+)/(?:blob|tree)/([0-9a-f]{7})[0-9a-f]{33}/(.*)$", a)
+        if m:
+            path, _, anchor = m.group(3).partition("#")
+            return f"[{m.group(1)}:{path.rsplit('/', 1)[-1] or '.'}{'#' + anchor if anchor else ''}]({a})"
+        return f"[{a}]({a})" if a.startswith("http") else a
+
+    def fact(fid):
+        return card({"id": fid, "_e": ent_of.get(fid, "")}, out)
+
+    lines = [f"# {T('Registry of contradictions and open questions', 'Реестр противоречий и открытых вопросов')}\n",
+             T("Places where memory or its sources disagree, and questions without evidence yet. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).",
+               "Места, где память или её источники расходятся, и вопросы, на которые пока нет свидетельства. Показаны только публичные стороны; сторона, которая опирается на непубличные материалы, помечена как скрытая. Открытая запись не говорит, какая сторона права. Схема: [`rules/conflicts-schema.md`](../../rules/conflicts-schema.md), решение: [ADR-0016](../../decisions/ADR-0016-conflicts-registry.md).")]
+    n_st = {}
+    for e in entries:
+        k = "open" if e.get("status") == "open" else "resolved"
+        n_st[k] = n_st.get(k, 0) + 1
+    lines.append(f"\n{T('Entries', 'Записей')}: {len(entries)} · {T('open', 'открытых')}: {n_st.get('open', 0)} · {T('resolved', 'решённых')}: {n_st.get('resolved', 0)}\n")
+    lines.append(f"| id | {T('type', 'тип')} | {T('importance', 'важность')} | {T('status', 'статус')} | {T('finding', 'вывод проверки')} |\n|---|---|---|---|---|")
+    for e in entries:
+        lines.append(f"| [`{e['id']}`](#{e['id'].lower()}) | {rt(e.get('type'))} | {e.get('importance')} | {e.get('status')} | {e.get('finding', '')} |")
+    for grp, title in (("resolved", T("Resolved", "Решённые")), ("open", T("Open", "Открытые"))):
+        sel = [e for e in entries if (e.get("status") == "open") == (grp == "open")]
+        lines.append(f"\n## {title} ({len(sel)})")
+        for e in sel:
+            lines.append(f"\n### {e['id']}\n")
+            lines.append(f"{T('type', 'тип')} `{rt(e.get('type'))}` · {T('importance', 'важность')} {e.get('importance')} · {T('status', 'статус')} `{e.get('status')}`" + (f" · `{e['finding']}`" if e.get("finding") else ""))
+            if e.get("register_row"):
+                lines.append(f"\n{T('Origin', 'Происхождение')}: {e['register_row']}")
+            snaps = [sd.get("snapshot") for sd in e.get("sides") or [] if not sd.get("withheld")]
+            same_snap = len(snaps) == 2 and snaps[0] == snaps[1]
+            if same_snap:
+                lines.append(f"\n{T('Snapshot', 'Снимок')}{tag}: {esc(snaps[0])}")
+            for sd in e.get("sides") or []:
+                if sd.get("withheld"):
+                    lines.append(f"\n- **{sd.get('label')}**: {T('withheld (rests on non-public material)', 'скрыта (опирается на непубличные материалы)')}")
+                    continue
+                lines.append(f"\n- **{sd.get('label')}**{tag}: {esc(sd.get('register_text'))}")
+                if sd.get("snapshot") and not same_snap:
+                    lines.append(f"  - {T('snapshot', 'снимок')}{tag}: {esc(sd['snapshot'])}")
+                if sd.get("facts"):
+                    lines.append(f"  - {T('facts', 'факты')}: " + ", ".join(fact(f) for f in sd["facts"] if isinstance(f, str)))
+                by_kind = {}
+                for x in [y for y in sd.get("sources") or [] if isinstance(y, dict)]:
+                    if x.get("evidence_missing"):
+                        lines.append(f"  - {x.get('source_kind')}: {src(x)} — {esc(x['evidence_missing'])}{tag}")
+                    else:
+                        by_kind.setdefault(str(x.get("source_kind")), []).append(src(x))
+                for k, v in by_kind.items():
+                    lines.append(f"  - {k}: " + " · ".join(v))
+                if sd.get("evidence_missing"):
+                    lines.append(f"  - {T('missing', 'не хватает')}{tag}: {esc(sd['evidence_missing'])}")
+            if e.get("resolution"):
+                lines.append(f"\n{T('Resolution', 'Решение')}{tag}: {esc(e['resolution'])}")
+                lines.append(f"\n{T('Basis', 'Основание')}: {rt(e.get('resolution_basis'))}")
+            if e.get("evidence_needed"):
+                lines.append(f"\n{T('Evidence needed', 'Что нужно')}{tag}: {esc(e['evidence_needed'])}")
+            if e.get("deciding_role"):
+                lines.append(f"\n{T('Deciding role', 'Отвечает')}{tag}: {esc(e['deciding_role'])}")
+    write(out / "conflicts.md", "\n".join(lines) + "\n")
+
+
 def render(*, check_export=False):
     """All views as {path: text}, written by main() or compared by tools/build_public.py --check."""
     OUT.clear()
@@ -174,7 +275,7 @@ def render(*, check_export=False):
         for e in ents.values():
             kinds[e.get("kind", "?")].append(e)
         lines = [f"# {T('Catalog of neurons', 'Каталог нейронов')} ({len(ents)})\n"]
-        lines.append(T("[Evidence history](evolution.md)", "[История свидетельств](evolution.md)"))
+        lines.append(T("[Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)", "[История свидетельств](evolution.md) · [Противоречия и открытые вопросы](conflicts.md)"))
         for k in sorted(kinds):
             lines.append(f"\n## {k} ({len(kinds[k])})\n\n| id | {T('name', 'имя')} | {T('facts', 'фактов')} | {T('status', 'статус')} |\n|---|---|---|---|")
             for e in sorted(kinds[k], key=lambda e: nm(e, ru).lower()):
@@ -197,7 +298,11 @@ def render(*, check_export=False):
                 lines.append(f"\n## {y}\n"); year = y
             e = ents.get(x["_e"], {"id": x["_e"]})
             txt = index_text(x, ru)
-            lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
+            if x.get("status") == "refuted":
+                # Put the verdict before a long title or URL so that short snippets retain it.
+                lines.append(f"- **{x['as_of']}** · {esc(txt)} _(refuted)_ · {timeline_attribution(x, ru)}{link(e, ru)} {index_card(x, out, ru)}{vis(x)}")
+            else:
+                lines.append(f"- **{x['as_of']}** · {link(e, ru)} — {esc(txt)} _({x.get('status')})_ {index_card(x, out, ru)}{vis(x)}")
         write(out / "timeline.md", "\n".join(lines) + "\n")
         # claims
         lines = [f"# {T('Claims vs documents', 'Заявления и документы')}\n",
@@ -212,8 +317,10 @@ def render(*, check_export=False):
             if x.get("status") == "open":
                 e = ents.get(x["_e"], {"id": x["_e"]})
                 txt = x.get("say_ru") if ru and x.get("say_ru") else x.get("claim")
-                lines.append(f"- {link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}")
+                body = f"{link(e, ru)} — {esc(txt)} {card(x, out)} ⟵ `{esc(x.get('source'))}`{vis(x)}"
+                lines.append(open_item(body, x["external"], ru))
         write(out / "open-questions.md", "\n".join(lines) + "\n")
+        conflicts_view(ru, out, T, facts)
         # briefs
         for role, (en, r, kinds_ok) in ROLES.items():
             groups = defaultdict(list)
@@ -260,7 +367,10 @@ def render(*, check_export=False):
     for x in facts:
         c = str(x.get("claim", ""))
         if re.search(r"10\.\d{4,5}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]|[TV]Xu\d{9}|VAu\d{9}", c):
-            lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
+            if x.get("status") == "refuted":
+                lines.append(f"- {esc(index_text(x))} {index_card(x, V)}")
+            else:
+                lines.append(f"- {index_card(x, V)} — {esc(index_text(x))}")
     write(V / "identifiers.md", "\n".join(lines) + "\n")
     return dict(OUT)
 
@@ -480,9 +590,9 @@ def extra_views(ents, facts):
         lines = [f"# {T('Student and course-buyer brief', 'Справка для студента и покупателя курса')}\n", _intro(T),
                  "\n" + T(f"This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; {excl_n} facts with health wording are left out.",
                            f"Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией; описания курсов взяты из каталога - проверяйте страницу школы; фактов с медицинской формулировкой исключено: {excl_n}."),
-                 f"\n## {T('Courses and status', 'Курсы и статус')} ({len(its['main'])})\n"]
+                 f"\n## {T('Courses and status', 'Курсы и статус')} ({T('facts', 'фактов')}: {len(its['main'])})\n"]
         _fact_block(lines, its["main"], ru, T, out)
-        lines.append(f"\n## {T('Language', 'Язык')} ({len(its['lang'])})\n")
+        lines.append(f"\n## {T('Language', 'Язык')} ({T('facts', 'фактов')}: {len(its['lang'])})\n")
         if its["lang"]:
             _fact_block(lines, its["lang"], ru, T, out)
         else:

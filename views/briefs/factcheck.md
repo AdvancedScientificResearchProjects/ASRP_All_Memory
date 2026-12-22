@@ -114,8 +114,8 @@ These records are marked external ok or caveat. Keep corrections, open questions
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
-- Claim: Canon date is 2023-03-24, but Crossref via the same repo gives year 2022; the two values are not reconciled. - Open: Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry (metadata.yaml:579) and published 2023-03-24 in the report metadata (reports/banchenko-lucid-dreaming-induction/metadata.yaml:12); the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. The year, 2022 or 2023, is not reconciled. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Claim: For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Open: The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Claim: Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. - Open: The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
@@ -188,7 +188,7 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 
 <details><summary><b>Research on methods of inducing lucid dreaming (Banchenko Algorithm)</b> (2)</summary>
 
-- Publication year 2022 or 2023 is unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved. (caveat) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
 - The article is in Brain and Nerves (DOI 10.15761/JBN.1000134); its publication year is unresolved: 2023 in the hub registry, 2022 in Crossref. (caveat) <sub>[pub-lucid-dreaming-induction.published-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>

@@ -17,7 +17,6 @@ facts:
     материалов не задокументированы (на 19.11.2026).
   ledger: C22
   supersedes: stanford-nolan.c22-admin-handoff@2026-11-20
-  origin: closed ASRP materials
   verified_by: provenance-auditor
   also:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L257

@@ -4,7 +4,7 @@
 
 # Hyperbolic field · replication
 
-[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md)
+[Registration drafts](README.md) · [Research agenda](../../pages/research-agenda.md) · [History](../../views/evolution/agenda-field.md)
 
 **OSF Preregistration · Draft · Secondary analysis of existing data**
 
