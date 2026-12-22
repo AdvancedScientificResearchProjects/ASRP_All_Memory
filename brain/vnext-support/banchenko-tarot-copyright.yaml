@@ -1,0 +1,28 @@
+format: asrp.memory/vnext-support-1
+entity: banchenko-tarot-copyright
+rows:
+- statement: banchenko-tarot-copyright.registration
+  slot: source
+  position: 0
+  revision: a43e32e29d640123b758e108203f1d698f4e4b17d3580f0fc6577bf26687e635
+  source_id: s-e65541823a37210980e3eff75e95024884debe9b14689f3cf5cbf4f5d2614594
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: official typo ''couse''; US Copyright Office record; line 39: TXu 2-122-428, October 23, 2018 yes; title
+    spelling ''couse'' absent (correct spelling)'
+- statement: banchenko-tarot-copyright.registration
+  slot: also
+  position: 0
+  revision: a43e32e29d640123b758e108203f1d698f4e4b17d3580f0fc6577bf26687e635
+  source_id: s-0a5440130fd325cfddb645eb2461fd3ac9477bc6f05e9a86289c020c95fdd537
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: JS-only Angular page; no record text returned

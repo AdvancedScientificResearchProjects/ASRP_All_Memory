@@ -1,0 +1,89 @@
+format: asrp.memory/vnext-support-1
+entity: lucid-dreams
+rows:
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-66995579ae177d58c8c1268492f16ab7ae0d2d49be66d893a25366187f9b05fd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 6 status: on-sale; group, frame, re-check date in header lines 3-8'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-e5893e1362e3e821f75799a7e365484928817801fcedf61066fe8f3438fa66d7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: modules/lessons counts; line 10 site url; status on-sale line 6, group, frame lines 7-8'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-f557ba83effef0711f019b29707fcce45c16b2e4c7eace732539e79a3caf262e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 59 value: 56 (source: site)'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-b7165455e10c55fd2c0d40099ebf32975278d96d0a5a91050295b5f6a965f808
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; date; line 62 value: 10 (source: site)'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-fbdffe1fcb9deb4eaf5388a37c23ec5c5566df2ee4f95158eda1680e78a98e39
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; modules/lessons counts; group; line 39 program source: site; no counts here'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; group/frame; modules/lessons; line 31: re-checked on school website on 2026-12-21; no per-course
+    data'
+- statement: lucid-dreams.public-catalog-entry-2026-12-21
+  slot: also
+  position: 5
+  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  source_id: s-a958c622fa3cdaa2727352d8f4b61fc72c70808b46f426bf1bcd7cb8758ba807
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: on sale; modules/lessons; group; line 31 is audience text; pointer off; only program source: site (line
+    41)'

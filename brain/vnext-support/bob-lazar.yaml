@@ -1,0 +1,137 @@
+format: asrp.memory/vnext-support-1
+entity: bob-lazar
+rows:
+- statement: bob-lazar.series-account
+  slot: source
+  position: 0
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  source_id: s-24f8a556194406b2d95d958548f38f730f674e16446a6c2840b28ad4d67ec5e9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Area 51; nine discs; element 115 reactor; line 11: S-4 only; rest of claim elsewhere'
+- statement: bob-lazar.series-account
+  slot: also
+  position: 0
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  source_id: s-74db1ee6683987a9c846b80d32ef9fccce4c547ed760e111be23ffecddc4f15e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: S-4 site; element 115; gravity lens; Zeta Reticuli; line 17: Area 51, nine disc aircraft in hangar'
+- statement: bob-lazar.series-account
+  slot: also
+  position: 1
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  source_id: s-a026b40a7815466d1898df29e65049bf1807ff18dfae293d61c877ff286f9246
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Area 51/S-4; nine discs; gravity lens; Zeta Reticuli; line 29: engine powered by element 115 decay'
+- statement: bob-lazar.series-account
+  slot: also
+  position: 2
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  source_id: s-2f151bda6d3a027e6a65650e2e5e7ef729962055b552015c5b52209cc21b68de
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: S-4; nine discs; element 115; gravity lens; line 53: Zeta Reticuli contacts documents, Area 51'
+- statement: bob-lazar.series-account
+  slot: also
+  position: 3
+  revision: 66c3ab349681551a83c94cc159ef7621331c2c0cbdce42093b8e42f9c14cec96
+  source_id: s-8df53dc7cc06330e19e3f6dee76d8d53192efea7afe9566fa2784e1899d1158e
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: S-4; nine discs; element 115; Zeta Reticuli; line 41: gravitational lens effect'
+- statement: bob-lazar.author-confirmation-argument
+  slot: source
+  position: 0
+  revision: 692d7ac1f438a19b9eea31f32fa9b2bf0eefcf53087ff1b4509f4c3cbb71ef62
+  source_id: s-7a9570686277195731871492cecec842e0a40af80fbf66f4414477bfa46efdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 35: 2003 synthesis at Dubna, named 2015, Area 51 and element 115 confirmed'
+- statement: bob-lazar.1989-interview
+  slot: source
+  position: 0
+  revision: 4b28aa155e9dd9337da3c17a19b6dcc1de6976c4515b81fecbb59aad024b1920
+  source_id: s-8225ca29448855bafc1566f952cc44f2965d9f39df35e005f70334ef9aab7057
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: May 1989; line 3: November 1989, Knapp, KLAS; May not in excerpt'
+- statement: bob-lazar.1989-interview
+  slot: also
+  position: 0
+  revision: 4b28aa155e9dd9337da3c17a19b6dcc1de6976c4515b81fecbb59aad024b1920
+  source_id: s-14066b6bc8354cd59b5f292e6e84092de45d73fbe94e5dbc4f8c4115a691e6ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 85: May and November 1989, Knapp, KLAS-TV'
+- statement: bob-lazar.author-turning-point
+  slot: source
+  position: 0
+  revision: 9ba5f19c9c0edf819b9a2031ba41da926029aab0f1389fc1a56f198e7afb5dd7
+  source_id: s-14066b6bc8354cd59b5f292e6e84092de45d73fbe94e5dbc4f8c4115a691e6ce
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'line 85: for long time nobody thought Area 51 related to extraterrestrials; everything changed with Lazar'
+- statement: bob-lazar.stable-115-claim
+  slot: source
+  position: 0
+  revision: 52e24b77c4bf31576368ba4cf8735fabaeeac1a71069558a4546c08bd60fa581
+  source_id: s-9549debce0acd2dd49a8d5d5c16d04fb08aadb42eae75a26c99d18fce90d3549
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: decay under 1 s and no stable isotope; testimony only; line 144: 115 stable, strictly extraterrestrial material
+    (KLAS-89b); measured half-lives absent'
+- statement: bob-lazar.stable-115-claim
+  slot: also
+  position: 0
+  revision: 52e24b77c4bf31576368ba4cf8735fabaeeac1a71069558a4546c08bd60fa581
+  source_id: s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: Lazar broadcast claim of stable isotope; lines 14-17: 287-290Mc half-lives 60-840 ms; line 24 no stable
+    isotope observed'
