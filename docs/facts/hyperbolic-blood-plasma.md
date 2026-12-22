@@ -462,7 +462,7 @@ For 19 independent uniform choices among three labels, 11 or more votes for a fi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/diagnostics.tsv#L2)
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md#L114
 - **Say (EN):** For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect.
 - **Говорить (RU):** Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -479,7 +479,7 @@ The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** no · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L8)
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30
 - **Say (EN):** The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
 - **Говорить (RU):** Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

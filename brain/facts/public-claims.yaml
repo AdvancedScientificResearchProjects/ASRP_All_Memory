@@ -662,7 +662,8 @@ facts:
     ASRP или при их участии. В этих 28 материалах проверяющие не нашли независимых репортажей об исследованиях ASRP. Говорите «опубликовано в» или «процитирован».
   supersedes: public-claims.press-third-party-mentions@2026-07-10
   origin: agent:2026-12-21
-  note: The archived index documents the set. The 8 of 28 count comes from the linked typology review, not the index.
+  note: The archived index documents the set. The 8 of 28 count comes from the typology review (fact press-mentions-archive-2021-2024.typology,
+    which locates the eight items), not the index.
   basis: ASRP document (archive reading)
   support: stated only
   area: status
