@@ -155,7 +155,7 @@ Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'a
 
 ### `asrp-science.self-published-journal`
 
-ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review report, submission date or acceptance date, and no ISSN was found - peer review is not documented; do NOT write 'peer-reviewed'.
+ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review report, submission date or acceptance date, and no ISSN was found as of 2026-07 - peer review is not documented; do NOT write 'peer-reviewed'.
 
 - **Status:** stated · **as of** 2026-11-19 · checked 2026-12-22 · external: ok
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin

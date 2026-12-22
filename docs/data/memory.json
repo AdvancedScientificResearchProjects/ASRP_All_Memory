@@ -8735,7 +8735,7 @@
    "as_of": "2026-11-19",
    "canonical_id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-science.self-published-journal",
    "checked": "2026-12-22",
-   "claim": "ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review report, submission date or acceptance date, and no ISSN was found - peer review is not documented; do NOT write 'peer-reviewed'.",
+   "claim": "ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but that repository holds no reviewer, editor, review report, submission date or acceptance date, and no ISSN was found as of 2026-07 - peer review is not documented; do NOT write 'peer-reviewed'.",
    "external": "ok",
    "id": "asrp-science.self-published-journal",
    "last_verified_at": "2026-12-22",
