@@ -1,0 +1,166 @@
+"""ADR-0014 step 1-2: committed v-next copy of the public fact corpus. Synthetic trees are built in a temp dir."""
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parents[1] / "tools"
+sys.path.insert(0, str(TOOLS))
+import vnext_corpus as vc  # noqa: E402
+from test_migrate_vnext import m, sample  # noqa: E402
+
+REAL = Path(__file__).resolve().parents[1]
+
+
+def tree(root, docs, exclusions=None):
+    (root / "brain/facts").mkdir(parents=True)
+    (root / "rules").mkdir()
+    for name, doc in docs.items():
+        (root / "brain/facts" / name).write_bytes(m.dump(doc))
+    if exclusions is not None:
+        (root / "rules/vnext-exclusions.yaml").write_text(exclusions, encoding="utf-8")
+
+
+class RealTree(unittest.TestCase):
+    def test_committed_copy_is_current_and_reverses(self):
+        errs, metrics = vc.check(REAL)
+        self.assertEqual(errs, [])
+        n = len(list((REAL / "brain/facts").glob("*.yaml")))
+        self.assertEqual(metrics["documents"] + metrics["excluded"], n)
+        self.assertEqual(metrics["h_equal"], metrics["documents"])
+        self.assertLessEqual(metrics["byte_equal"], metrics["documents"])
+
+
+class Synthetic(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name).resolve()
+        self.addCleanup(self.tmp.cleanup)
+
+    def test_write_then_check_clean(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        self.assertEqual(vc.write(self.root), [])
+        errs, metrics = vc.check(self.root)
+        self.assertEqual((errs, metrics["documents"], metrics["statements"], metrics["evidence_edges"]), ([], 1, 1, 4))
+        self.assertEqual(vc.write(self.root), [])  # deterministic
+
+    def test_missing_stale_extra(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["missing"], 1)
+        vc.write(self.root)
+        copy = self.root / "brain/vnext/catalog.yaml"
+        copy.write_bytes(copy.read_bytes().replace(b"catalog.entries", b"catalog.other", 1))
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["stale"], 1)
+        self.assertTrue(any("stale" in e for e in errs))
+        vc.write(self.root)
+        (self.root / "brain/vnext/ghost.yaml").write_text("x: 1\n")
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["extra"], 1)
+
+    def test_source_change_makes_copy_stale(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        doc = sample()
+        doc["facts"][0]["claim"] = "changed"
+        (self.root / "brain/facts/catalog.yaml").write_bytes(m.dump(doc))
+        errs, _ = vc.check(self.root)
+        self.assertTrue(any("stale" in e for e in errs))
+
+    def test_forged_copy_fails_reverse(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        other = sample()
+        other["facts"][0]["claim"] = "forged"
+        copy = self.root / "brain/vnext/catalog.yaml"
+        copy.write_bytes(m.dump(m.forward(other)))
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["reverse_mismatch"], 1)
+        self.assertTrue(any("differs" in e for e in errs))
+
+    def test_unprojectable_needs_exclusion(self):
+        bad = sample()
+        bad["facts"][0]["status"] = "bogus"
+        tree(self.root, {"catalog.yaml": sample(), "bad.yaml": bad})
+        self.assertTrue(vc.write(self.root))  # refuses to write
+        errs, _ = vc.check(self.root)
+        self.assertTrue(any("bad.yaml" in e and "cannot be projected" in e for e in errs))
+
+    def test_exclusion_honoured_and_validated(self):
+        bad = sample()
+        bad["facts"][0]["status"] = "bogus"
+        excl = "- path: brain/facts/bad.yaml\n  reason: unknown status\n"
+        tree(self.root, {"catalog.yaml": sample(), "bad.yaml": bad}, excl)
+        self.assertEqual(vc.write(self.root), [])
+        errs, metrics = vc.check(self.root)
+        self.assertEqual((errs, metrics["documents"], metrics["excluded"]), ([], 1, 1))
+        self.assertFalse((self.root / "brain/vnext/bad.yaml").exists())
+
+    def test_stale_or_bad_exclusion_entries(self):
+        excl = ("- path: brain/facts/catalog.yaml\n  reason: not needed\n"
+                "- path: brain/facts/gone.yaml\n  reason: missing file\n"
+                "- path: brain/facts/x.yaml\n")
+        tree(self.root, {"catalog.yaml": sample()}, excl)
+        errs, _ = vc.check(self.root)
+        joined = "\n".join(errs)
+        self.assertIn("projects fine", joined)
+        self.assertIn("gone.yaml does not exist", joined)
+        self.assertIn("needs path and reason", joined)
+
+    def test_duplicate_and_non_list_exclusions(self):
+        tree(self.root, {"catalog.yaml": sample()},
+             "- path: brain/facts/a.yaml\n  reason: r\n- path: brain/facts/a.yaml\n  reason: r\n")
+        self.assertIn("duplicate", "\n".join(vc.check(self.root)[0]))
+        (self.root / "rules/vnext-exclusions.yaml").write_text("path: x\n", encoding="utf-8")
+        self.assertIn("must be a list", "\n".join(vc.check(self.root)[0]))
+
+    def test_malformed_exclusions_is_an_error_line(self):
+        tree(self.root, {"catalog.yaml": sample()}, "- [unclosed\n")
+        errs, _ = vc.check(self.root)
+        self.assertTrue(any("cannot be read" in e for e in errs))
+
+    def test_non_public_document_in_exclusions_is_honoured(self):
+        doc = sample()
+        doc["visibility"] = "internal"
+        tree(self.root, {"hidden.yaml": doc, "catalog.yaml": sample()},
+             "- path: brain/facts/hidden.yaml\n  reason: internal document\n")
+        self.assertEqual(vc.write(self.root), [])
+        errs, metrics = vc.check(self.root)
+        self.assertEqual((errs, metrics["documents"], metrics["excluded"]), ([], 1, 1))
+
+    def test_header_and_one_error_per_stale_document(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        copy = self.root / "brain/vnext/catalog.yaml"
+        self.assertTrue(copy.read_bytes().startswith(b"# GENERATED by tools/vnext_corpus.py"))
+        copy.write_bytes(copy.read_bytes().replace(b"catalog.entries", b"catalog.other", 1))
+        errs, _ = vc.check(self.root)
+        self.assertEqual(len([e for e in errs if "catalog.yaml" in e]), 1)
+
+    def test_non_yaml_file_in_copy_dir_is_extra(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        vc.write(self.root)
+        (self.root / "brain/vnext/notes.txt").write_text("x")
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(metrics["extra"], 1)
+        vc.write(self.root)
+        self.assertEqual(vc.check(self.root)[0], [])
+
+    def test_symlink_in_corpus_is_an_error(self):
+        tree(self.root, {"catalog.yaml": sample()})
+        (self.root / "brain/facts/link.yaml").symlink_to(self.root / "brain/facts/catalog.yaml")
+        errs, _ = vc.check(self.root)
+        self.assertTrue(any("symlink" in e for e in errs))
+
+    def test_non_public_document_is_not_copied(self):
+        doc = sample()
+        doc["visibility"] = "internal"
+        tree(self.root, {"catalog.yaml": doc})
+        self.assertTrue(vc.write(self.root))
+        self.assertFalse((self.root / "brain/vnext").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,51 @@
+format: asrp.memory/vnext-support-1
+entity: banchenko-market
+rows:
+- statement: banchenko-market.definition
+  slot: source
+  position: 0
+  revision: 184abda605fadb38176851f742203e30a2ebb94dd550c865c43aebd51769edae
+  source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol-full-pdf
+  judged_at: '2026-12-22'
+  thesis: null
+  note: DOI page and full PDF.
+- statement: banchenko-market.first-appearance
+  slot: source
+  position: 0
+  revision: 3058e911f3d8f9c435de3939dba75ec9b3dba37fae3d9dc9e7cb6bba56b17d2e
+  source_id: s-c3067ae613310a5fff4fa0eed2e9cdada4de35adca3218d5df655937195adf27
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L5
+- statement: banchenko-market.first-appearance
+  slot: also
+  position: 0
+  revision: 3058e911f3d8f9c435de3939dba75ec9b3dba37fae3d9dc9e7cb6bba56b17d2e
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: No retrievable locator.
+- statement: banchenko-market.first-appearance
+  slot: also
+  position: 1
+  revision: 3058e911f3d8f9c435de3939dba75ec9b3dba37fae3d9dc9e7cb6bba56b17d2e
+  source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: astra:fetch
+  judged_at: '2026-12-22'
+  thesis: null
+  note: Binary source outside the text review.

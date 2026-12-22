@@ -1,0 +1,52 @@
+format: asrp.memory/vnext-support-1
+entity: hyperbolic-daat-crystal
+rows:
+- statement: hyperbolic-daat-crystal.osf-m9h6g
+  slot: source
+  position: 0
+  revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
+  source_id: s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: null
+  note: api.osf.io/v2/guids/m9h6g resolves to a user profile, not a project or protocol v1.3
+- statement: hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  slot: source
+  position: 0
+  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  slot: also
+  position: 0
+  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+  support: unknown
+  availability: pointer_off
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: closed ASRP materials
+- statement: hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  slot: also
+  position: 1
+  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  source_id: s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: null
+  note: 'missing: two-part hypothesis 2026-01-11; DAAT 2020-10-09; metadata.yaml line 8: published_at 2025-09-29 (crystals-chakras
+    article)'
