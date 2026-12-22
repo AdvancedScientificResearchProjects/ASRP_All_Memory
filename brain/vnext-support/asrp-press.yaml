@@ -102,13 +102,13 @@ rows:
   position: 0
   revision: 4056804c0a1ef4869627b53fba63a809adbad68092884e461f56cdeea0b7bf1d
   source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: L3-7
 - statement: asrp-press.k-corpus
   slot: source
   position: 0

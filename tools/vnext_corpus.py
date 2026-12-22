@@ -4,9 +4,12 @@
 """ADR-0014 step 1-2: a committed v-next copy of every public fact document with a whole-corpus round-trip check.
 
     python3 tools/vnext_corpus.py            # (re)write brain/vnext/<entity>.yaml, remove extra files
-    python3 tools/vnext_corpus.py --check    # stale/extra/missing copy, reverse(copy) == original, exit 1 on error
+    python3 tools/vnext_corpus.py --check    # stale/extra/missing copy, reverse(copy) == original, emit(copy) == original, exit 1 on error
+    python3 tools/vnext_corpus.py --emit [--out DIR]   # step 4: rebuild the v2 tree from brain/vnext only (downgrade), compare with brain/facts
 
 Read-only for brain/facts/: the projection is migrate_vnext.forward, unchanged. Nothing consumes the copy yet.
+--emit never writes brain/facts: without --out it emits to a temp dir and compares; with --out DIR it writes DIR/brain/facts/*.yaml
+(DIR must be outside brain/facts). The switch flag is rules/vnext-switch.yaml (canonical: v2|vnext); while it is v2 nothing else changes.
 Only documents of the public tree (brain/facts/*.yaml) are read; private/ is never opened.
 Documents that cannot be projected are listed with a reason in rules/vnext-exclusions.yaml.
 The file set (fact_files) and the symlink rule are shared with tests/test_migrate_vnext_corpus.py.
@@ -25,6 +28,23 @@ ROOT = Path(__file__).resolve().parent.parent
 FACTS = "brain/facts"
 COPY = "brain/vnext"
 EXCLUSIONS = "rules/vnext-exclusions.yaml"
+SWITCH = "rules/vnext-switch.yaml"
+CANONICAL = ("v2", "vnext")
+
+
+def switch(root):
+    """rules/vnext-switch.yaml -> (canonical, errors). Only `canonical: v2|vnext` is allowed; anything else is an error."""
+    p = root / SWITCH
+    try:
+        data = yaml.safe_load(p.read_text(encoding="utf-8"))
+    except (yaml.YAMLError, OSError, UnicodeDecodeError):
+        return "v2", [f"{SWITCH}: missing or cannot be read as YAML"]
+    if not (isinstance(data, dict) and set(data) == {"canonical"}):
+        return "v2", [f"{SWITCH}: must be a mapping with the single key `canonical`"]
+    c = data["canonical"]
+    if not (isinstance(c, str) and c in CANONICAL):
+        return "v2", [f"{SWITCH}: canonical must be one of {', '.join(CANONICAL)}, got {c!r}"[:200]]
+    return c, []
 
 
 def exclusions(root):
@@ -116,10 +136,38 @@ def build(root):
     return files, docs, errs, excl
 
 
+def emit_graph(graph):
+    """v-next graph (parsed copy) -> v2 document bytes. Verdicts and rank are ignored (migrate_vnext.downgrade)."""
+    return m.dump(m.downgrade(graph))
+
+
+def emit(root=ROOT):
+    """The v2 tree from brain/vnext only: ({brain/facts path: bytes}, errors). Excluded sources are copied as they are."""
+    excl, errs = exclusions(root)
+    files = {}
+    for rel in excl:
+        src = root / rel
+        if src.is_file():
+            files[rel] = src.read_bytes()
+    d = root / COPY
+    for p in sorted(d.iterdir()) if d.is_dir() else []:
+        if not (p.is_file() and p.suffix == ".yaml"):
+            continue
+        rel = f"{FACTS}/{p.stem}.yaml"
+        try:
+            files[rel] = emit_graph(m.load(p.read_bytes()))
+        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError, OSError):
+            errs.append(f"{COPY}/{p.name}: cannot be emitted as v2")
+    return files, errs
+
+
 def check(root=ROOT):
     """-> (errors, metrics)."""
     files, docs, errs, excl = build(root)
     errs = list(errs)
+    _, serrs = switch(root)
+    errs += serrs
+    emit_bad = 0
     copies = {p.relative_to(root).as_posix(): p for p in (root / COPY).iterdir() if p.is_file() or p.is_symlink()} \
         if (root / COPY).is_dir() else {}
     stale = missing = extra = reverse_bad = byte_equal = 0
@@ -135,13 +183,21 @@ def check(root=ROOT):
             stale += 1
             problems.append("stale copy")
         try:
-            restored = m.reverse(m.load(committed))
+            graph = m.load(committed)
+            restored = m.reverse(graph)
             if m.digest(restored) != m.digest(d["doc"]):
                 raise m.Invalid("not equal")
             byte_equal += m.dump(restored) == d["raw"]
         except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
             reverse_bad += 1
             problems.append("reverse(copy) differs from the source")
+            graph = None  # already reported: no second error for the same document
+        try:  # step 4: emit(copy) == brain/facts as typed data (the emitted bytes are parsed again); an unreadable copy is already reported
+            if graph is not None and m.digest(m.load(emit_graph(graph))) != m.digest(d["doc"]):
+                raise m.Invalid("not equal")
+        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
+            emit_bad += 1
+            errs.append(f"{rel}: emit({c}) differs from the source as typed data (ADR-0014 step 4)")
         if problems:
             errs.append(f"{c}: {' and '.join(problems)} for {rel}; run python3 tools/vnext_corpus.py")
     for c in sorted(set(copies) - set(files)):
@@ -152,6 +208,7 @@ def check(root=ROOT):
                "sources": sum(d["sources"] for d in docs.values()),
                "evidence_edges": sum(d["edges"] for d in docs.values()),
                "fields": sum(d["fields"] for d in docs.values()),
+               "emit_mismatch": emit_bad, "canonical": switch(root)[0],
                "stale": stale, "missing": missing, "extra": extra, "reverse_mismatch": reverse_bad,
                "h_equal": len(docs) - reverse_bad - missing, "byte_equal": byte_equal,
                "input_bytes": sum(len(d["raw"]) for d in docs.values()),
@@ -175,10 +232,64 @@ def write(root=ROOT):
     return []
 
 
+def emit_main(out):
+    """--emit: write the emitted v2 tree under `out` (default: a temp dir) and compare it with brain/facts. Never writes brain/facts."""
+    import tempfile
+    files, errs = emit()
+    tmp = None
+    if out is None:
+        tmp = tempfile.TemporaryDirectory()
+        target = Path(tmp.name)
+    else:
+        target = Path(out).resolve()
+        if target == (ROOT / FACTS) or (ROOT / FACTS) in target.parents or target in (ROOT / FACTS).parents:
+            return ["--out must not be brain/facts, inside it or above it"]
+        if (ROOT / "brain") == target or (ROOT / "brain") in target.parents:
+            return ["--out must not be inside brain/"]
+    for rel, data in files.items():
+        p = target / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(data)
+    paths, more = fact_files(ROOT)
+    errs += more
+    same = typed = 0
+    for src in paths:
+        rel = src.relative_to(ROOT).as_posix()
+        got = (target / rel)
+        if not got.is_file():
+            errs.append(f"{rel}: not emitted")
+            continue
+        raw = src.read_bytes()
+        try:
+            ok = m.digest(m.load(got.read_bytes())) == m.digest(m.load(raw))
+        except (ValueError, TypeError, OverflowError, RecursionError, yaml.YAMLError):
+            ok = False
+        if not ok:
+            errs.append(f"{rel}: emit differs from the source as typed data")
+            continue
+        typed += 1
+        same += got.read_bytes() == raw
+    for rel in sorted(set(files) - {p.relative_to(ROOT).as_posix() for p in paths}):
+        errs.append(f"{rel}: emitted without a source")
+    print(json.dumps({"emitted": len(files), "typed_equal": typed, "byte_equal": same, "out": str(target)}, sort_keys=True))
+    if tmp:
+        tmp.cleanup()
+    return errs
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--emit", action="store_true")
+    ap.add_argument("--out")
     a = ap.parse_args()
+    if a.out and not a.emit:
+        ap.error("--out needs --emit")
+    if a.emit:
+        errs = emit_main(a.out)
+        for e in errs:
+            print("ERROR", e)
+        return 1 if errs else 0
     if not a.check:
         errs = write()
         for e in errs:

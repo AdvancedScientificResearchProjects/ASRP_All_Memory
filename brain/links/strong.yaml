@@ -2652,201 +2652,6 @@
   origin: hub-claims:2026-12-07
   note: 'agree on 2 hub claim(s): c-uncontrolled-pilots-cannot-attribute-effect, c-asrp-self-published-work-is-not-independent-validation'
 # --- end of generated block ---
-- from: arcanum12th-documents
-  type: part_of
-  to: arcanum12th-education
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:3
-  status: stated
-  origin: agent:2026-12-09
-  note: the corner covers the texts of this channel
-- from: media-documents
-  type: part_of
-  to: asrp-media
-  source: sources/knowledge/media-documents/knowledge/README.md:3
-  status: stated
-  origin: agent:2026-12-09
-  note: the corner covers the texts of this channel
-- from: asrp-press
-  type: describes
-  to: asrp
-  source: sources/press/knowledge/README.md:3
-  status: stated
-  origin: agent:2026-12-09
-  note: the corner covers the texts of this channel
-- from: science-documents
-  type: part_of
-  to: asrp-science
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: the corner covers the texts of this channel
-- from: banchenko-dream-research
-  type: qualifies
-  to: media-documents
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result'
-- from: global-forecasting-system
-  type: undermines
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:692
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy'
-- from: hyperbolic-agricultural
-  type: undermines
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:607
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
-- from: hyperbolic-blood-plasma
-  type: undermines
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:607
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
-- from: hyperbolic-blood-plasma
-  type: undermines
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
-- from: hyperbolic-daat-crystal
-  type: qualifies
-  to: arcanum12th-documents
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1982
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-chakra-gland-map'
-- from: hyperbolic-daat-crystal
-  type: undermines
-  to: arcanum12th-documents
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1982
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-chakra-gland-map'
-- from: inspira-x
-  type: qualifies
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-reference-lists-wider-than-their-use'
-- from: inspira-x
-  type: undermines
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot'
-- from: media-documents
-  type: describes
-  to: research-hub
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits — a retelling
-    of the study, not support'
-- from: research-hub
-  type: qualifies
-  to: arcanum12th-documents
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:136
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-gaia-conscious-planet, c-planet-wide-brain-sync'
-- from: research-hub
-  type: qualifies
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:1273
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-gmsgfs-paper-dates-shared-doi-osf, c-grounded-in-own-publications, c-presented-as-sourced-does-not-hold'
-- from: research-hub
-  type: qualifies
-  to: asrp-press
-  source: sources/press/knowledge/claims.yaml:396
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dreams-carry-hidden-information,
-    c-lucid-dreaming-learnable-skill'
-- from: research-hub
-  type: qualifies
-  to: media-documents
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:512
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-algorithm-articles-stronger-than-study, c-arcanum12th-presented-as-research-product,
-    c-banchenko-algorithm-presented-as-working-method, c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits,
-    c-predictive-dreams-recur-without-accuracy'
-- from: research-hub
-  type: qualifies
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-publication-labels-disagree, c-reincarnation-leans-on-asrp-field-programme, c-yeast-ch17-up-ch21-down-two-of-three-cycles'
-- from: research-hub
-  type: supports
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-articles-state-own-evidence-limits, c-closed-emitter-blocks-independent-reproduction,
-    c-no-review-process-stated, c-statistical-reporting-uneven'
-- from: research-hub
-  type: undermines
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:443
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy, c-gms-exchange-listed-active-design-only, c-science-journal-framing-beyond-record,
-    c-study-stages-stronger-than-studies'
-- from: research-hub
-  type: undermines
-  to: asrp-press
-  source: sources/press/knowledge/claims.yaml:1146
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed'
-- from: research-hub
-  type: undermines
-  to: media-documents
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:759
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-sync-brain-rhythms-stronger-than-pilot'
-- from: research-hub
-  type: undermines
-  to: science-documents
-  source: closed ASRP materials
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-inspira-superiority-from-uncontrolled-pilot, c-plasma-ch19-result-and-its-limits'
-- from: uap-reverse-engineering
-  type: qualifies
-  to: arcanum12th-documents
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1694
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-lazar-reference-point'
-- from: uap-reverse-engineering
-  type: qualifies
-  to: asrp-ecosystem-map
-  source: sources/ecosystem-map/knowledge/claims.yaml:767
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-uap-line-beyond-checks'
-- from: uap-reverse-engineering
-  type: qualifies
-  to: media-documents
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1339
-  status: stated
-  origin: agent:2026-12-09
-  note: 'from passing hub claim(s): c-lazar-element-115-shared-frame'
 - from: asrp-science
   type: built_on
   to: asrp-tech
@@ -2910,3 +2715,187 @@
   status: proven
   origin: agent:2026-12-21
   note: co-author (2 of 7 as printed on the paper); full author list in the source
+# --- content-corner links: arcanum12th-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: arcanum12th-documents
+  type: part_of
+  to: arcanum12th-education
+  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: hyperbolic-daat-crystal
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1982
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-chakra-gland-map'
+- from: hyperbolic-daat-crystal
+  type: undermines
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1982
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-chakra-gland-map'
+- from: research-hub
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:136
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gaia-conscious-planet, c-planet-wide-brain-sync'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: arcanum12th-documents
+  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1694
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-lazar-reference-point'
+# --- end of generated block ---
+# --- content-corner links: ecosystem-map (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: global-forecasting-system
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:692
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy'
+- from: hyperbolic-agricultural
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:607
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
+- from: hyperbolic-blood-plasma
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:607
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-study-stages-stronger-than-studies'
+- from: research-hub
+  type: qualifies
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:1273
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gmsgfs-paper-dates-shared-doi-osf, c-grounded-in-own-publications, c-presented-as-sourced-does-not-hold'
+- from: research-hub
+  type: undermines
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:443
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-gfs-forecast-match-without-accuracy, c-gms-exchange-listed-active-design-only, c-science-journal-framing-beyond-record,
+    c-study-stages-stronger-than-studies'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: asrp-ecosystem-map
+  source: sources/ecosystem-map/knowledge/claims.yaml:767
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-uap-line-beyond-checks'
+# --- end of generated block ---
+# --- content-corner links: media-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: media-documents
+  type: part_of
+  to: asrp-media
+  source: sources/knowledge/media-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: banchenko-dream-research
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result'
+- from: media-documents
+  type: describes
+  to: research-hub
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits — a retelling
+    of the study, not support'
+- from: research-hub
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:512
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-algorithm-articles-stronger-than-study, c-arcanum12th-presented-as-research-product,
+    c-banchenko-algorithm-presented-as-working-method, c-dream-sync-retold-as-aim-not-result, c-grivtsova-method-retold-without-limits,
+    c-predictive-dreams-recur-without-accuracy'
+- from: research-hub
+  type: undermines
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:759
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-sync-brain-rhythms-stronger-than-pilot'
+- from: uap-reverse-engineering
+  type: qualifies
+  to: media-documents
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1339
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-lazar-element-115-shared-frame'
+# --- end of generated block ---
+# --- content-corner links: press (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: asrp-press
+  type: describes
+  to: asrp
+  source: sources/press/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-09
+  note: the corner covers the texts of this channel
+- from: research-hub
+  type: qualifies
+  to: asrp-press
+  source: sources/press/knowledge/claims.yaml:396
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dreams-carry-hidden-information,
+    c-lucid-dreaming-learnable-skill'
+- from: research-hub
+  type: undermines
+  to: asrp-press
+  source: sources/press/knowledge/claims.yaml:1146
+  status: stated
+  origin: agent:2026-12-09
+  note: 'from passing hub claim(s): c-banchenko-algorithm-paper-cited-for-different-things, c-dream-ai-model-accuracy-claimed'
+# --- end of generated block ---
+# --- content-corner links: science-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
+- from: science-documents
+  type: part_of
+  to: asrp-science
+  source: sources/science-documents/knowledge/README.md:3
+  status: stated
+  origin: agent:2026-12-22
+  note: the corner covers the texts of this channel
+- from: hyperbolic-blood-plasma
+  type: undermines
+  to: science-documents
+  source: sources/science-documents/knowledge/claims.yaml:204
+  status: stated
+  origin: agent:2026-12-22
+  note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
+- from: research-hub
+  type: supports
+  to: science-documents
+  source: sources/science-documents/knowledge/claims.yaml:146
+  status: stated
+  origin: agent:2026-12-22
+  note: 'from passing hub claim(s): c-statistical-reporting-uneven — supports a statement about the corpus, not the articles''
+    own results'
+- from: research-hub
+  type: undermines
+  to: science-documents
+  source: sources/science-documents/knowledge/claims.yaml:204
+  status: stated
+  origin: agent:2026-12-22
+  note: 'from passing hub claim(s): c-plasma-ch19-result-and-its-limits'
+# --- end of generated block ---
