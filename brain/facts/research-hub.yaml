@@ -1,12 +1,16 @@
 entity: research-hub
 visibility: public
 facts:
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: research-hub.k-thesis
   claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
     and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
     any claim above E1.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -24,7 +28,10 @@ facts:
   claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
     only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -41,7 +48,10 @@ facts:
     Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
     is feasible, and EEG-derived audio corrects stress states.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:87
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -64,13 +74,16 @@ facts:
   claim: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with the
     programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:127
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and reliance
-    on earlier ASRP work. The Hub does not count them as independent validation.
+  say_en: The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and
+    reliance on earlier ASRP work. The Hub does not count them as independent validation.
   say_ru: Научный хаб описывает отчёты как собственные публикации ASRP с общими с программой авторами и опорой на предыдущие
     работы ASRP. Хаб не считает их независимой валидацией.
   note: 'Global id research-hub:pr-self-published; supports: research-hub:f-p3-forecasting-asrp-self-citation-16-of-57, research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis,
@@ -83,7 +96,10 @@ facts:
     reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
     study examined the co-presence question it asks.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:155
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -98,8 +114,8 @@ facts:
     research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony, research-hub:f-p1-dream-sync-nft-literature-teacher-student,
     research-hub:f-p1-dream-sync-nft-duane-first-eeg, research-hub:f-p1-dream-sync-nft-voss-gamma-stimulation, research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune,
     research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital, research-hub:f-p3-forecasting-cardena-report, research-hub:f-p3-forecasting-mossbridge-report,
-    research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct. New version 2026-12-21 (round 3 verify): say_en/say_ru state the
-    verdict instead of the "Critical premise" template.'
+    research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct. New version 2026-12-21 (round 3 verify): say_en/say_ru state
+    the verdict instead of the "Critical premise" template.'
   supersedes: research-hub.k-pr-literature-adjacent@2026-12-07
   origin: corner:research-hub:pr-literature-adjacent
 - id: research-hub.k-pr-no-data-above-e1
@@ -107,16 +123,20 @@ facts:
     results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
     questionnaire or verification.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:211
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
   say_en: The Research Hub's assessment places the evidence for the programme's dream synchronisation, lucid-dream induction
-    and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or verification.
-  say_ru: По оценке научного хаба, уровень доказательной опоры тезисов программы о синхронизации снов, индукции осознанных сновидений
-    и прогнозировании не превышает E1. Хаб указывает на малые выборки или отсутствие контроля, нулевые результаты и пробелы
-    в измерениях или проверке.
+    and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or
+    verification.
+  say_ru: По оценке научного хаба, уровень доказательной опоры тезисов программы о синхронизации снов, индукции осознанных
+    сновидений и прогнозировании не превышает E1. Хаб указывает на малые выборки или отсутствие контроля, нулевые результаты
+    и пробелы в измерениях или проверке.
   note: 'Global id research-hub:pr-no-data-above-e1; supports: research-hub:f-p1-dream-sync-nft-no-field-measurement, research-hub:f-p1-dream-sync-nft-limitation-subjects,
     research-hub:f-p1-dream-sync-nft-caveat-recall-training, research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract,
     research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell, research-hub:f-p2-lucid-stress-lucid-no-eeg-limitation,
@@ -131,7 +151,10 @@ facts:
     1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3,
     unknown 2.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/sources.yaml:4-3553
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -157,7 +180,10 @@ facts:
     the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
     own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -182,7 +208,10 @@ facts:
   claim: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label position,
     image orientation or prompt content can carry the answer.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:6
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -201,7 +230,10 @@ facts:
   claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
     above-chance results are single runs or single frames.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:35
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -220,7 +252,10 @@ facts:
   claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
     direction, so only blinded runs carry any weight.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:70
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -239,7 +274,10 @@ facts:
   claim: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before
     the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:90
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -260,7 +298,10 @@ facts:
   claim: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale,
     timing), so image differences can come from capture rather than treatment.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:114
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -279,7 +320,10 @@ facts:
   claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
     baseline, so they can only generate hypotheses.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:143
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -298,7 +342,10 @@ facts:
   claim: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and
     cannot be read as inferential tests.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:164
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -316,7 +363,10 @@ facts:
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
   claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:190
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -331,6 +381,7 @@ facts:
     the study corners, by global id.
   supersedes: null
   origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
+# --- end of generated block ---
 - id: research-hub.registry-14-studies
   claim: The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
   status: proven

@@ -305,21 +305,63 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
 # ---------------------------------------------------------------------------------------------------------------------
 # Content hubs (knowledge standard 1.2, ADR-0008): school, media, press, ecosystem map.
 # ---------------------------------------------------------------------------------------------------------------------
-BLOCK_RE = re.compile(r"^# --- .* do not edit ---\n", re.M)
+BLOCK_END = "# --- end of generated block ---\n"   # keeps hand-kept records that follow a block out of its replacement
+BLOCK_RE = re.compile(r"^# --- (?:.* do not edit|end of generated block) ---\n", re.M)
+
+
+def _ident(r: dict) -> tuple:
+    return (r["id"],) if "id" in r else (r.get("from"), r.get("type") or r.get("kind"), r.get("to"))
+
+
+def refuse_duplicates(text: str, items: list[dict], path) -> None:
+    """No marker to replace: appending would duplicate records that are already in the file, so stop instead."""
+    data = yaml.safe_load(text) or []
+    have = {_ident(r) for r in (data.get("facts") or [] if isinstance(data, dict) else data)}
+    clash = [_ident(i) for i in items if _ident(i) in have]
+    if clash:
+        raise SystemExit(f"{path}: generated-block marker is missing and {len(clash)} generated records are already in the file "
+                         f"(first: {clash[0]}); restore the marker at the start of the block (and {BLOCK_END.strip()} after it) "
+                         f"or delete those records, then run again")
+
+
+def check_block(path: Path, mark: str, items: list[dict]) -> None:
+    """Dry run of put_block: stop (before anything is written) if the file has no marker but already holds these records."""
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    if mark not in text:
+        refuse_duplicates(text, items, path)
 
 
 def put_block(path: Path, mark: str, items: list[dict]) -> None:
-    """Replace the generated block that starts with `mark` (up to the next generated block or EOF); other text stays."""
+    """Replace the generated block that starts with `mark` (up to the end marker, the next generated block or EOF);
+    other text stays. With no items the marker stays (an empty block), so the next run still finds it."""
     text = path.read_text(encoding="utf-8") if path.exists() else ""
-    body = mark + yaml.safe_dump(items, allow_unicode=True, sort_keys=False, width=120) if items else ""
+    body = mark + (yaml.safe_dump(items, allow_unicode=True, sort_keys=False, width=120) if items else "")
     i = text.find(mark)
     if i >= 0:   # replace in place, so the order of blocks stays stable
         nxt = BLOCK_RE.search(text, i + len(mark))
         text = text[:i] + body + (text[nxt.start():] if nxt else "")
+    elif not items:
+        return
     else:
+        refuse_duplicates(text, items, path)
         text = text.rstrip("\n") + "\n" + body
     path.write_text(text, encoding="utf-8")
     yaml.safe_load(path.read_text(encoding="utf-8"))  # must still parse
+
+
+def check_blocks(plan: dict, lp: Path, links: list[dict] | None) -> None:
+    if links is not None:
+        check_block(lp, LINK_MARK, links)
+    for fp, (ent, items) in plan.items():
+        check_block(fp, MARK, items)
+
+
+def write_blocks(plan: dict) -> None:
+    """Facts path of main(): one generated block per entity file, replaced in place (hand-kept facts stay)."""
+    for fp, (ent, items) in plan.items():
+        if not fp.exists():
+            fp.write_text(f"entity: {ent}\nfacts:\n", encoding="utf-8")
+        put_block(fp, MARK, items)
 
 
 CONTENT_DAY = "2026-12-09"
@@ -665,7 +707,7 @@ def main() -> int:
     ents_path = ROOT / "brain" / "entities.yaml"
     ents = yaml.safe_load(ents_path.read_text(encoding="utf-8"))
     ids = {e["id"] for e in ents}
-    added_ents, n_facts, ent_of, hub_facts = [], 0, {}, None
+    added_ents, n_facts, ent_of, plan = [], 0, {}, {}   # plan: facts file -> (entity, generated facts)
     hf = ROOT / "brain" / "facts" / "research-hub.yaml"
     old_kc = {f["id"]: f for f in ((yaml.safe_load(hf.read_text(encoding="utf-8")) or {}).get("facts") or [])
               if str(f.get("id", "")).startswith("research-hub.kc-")} if hf.exists() else {}
@@ -684,14 +726,9 @@ def main() -> int:
             ents.append({"id": ent, "name": name, "name_ru": name_ru, "kind": kind, "direction": None,
                          "status": "active", "since": None}); ids.add(ent); added_ents.append(ent)
         fp = ROOT / "brain" / "facts" / f"{ent}.yaml"
-        text = fp.read_text(encoding="utf-8") if fp.exists() else f"entity: {ent}\nfacts:\n"
-        text = text.split(MARK)[0].rstrip("\n") + "\n"   # drop the previous import block; other facts stay byte-identical
         ent_of[slug] = ent
         new = corner_facts(slug, rel, kdir, ent); n_facts += len(new)
-        if slug == "research-hub":
-            hub_facts = (fp, text, new)
-        fp.write_text(text + MARK + yaml.safe_dump(new, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
-        yaml.safe_load(fp.read_text(encoding="utf-8"))  # must still parse
+        plan[fp] = (ent, new)
     closed, private_facts = {}, []
     from source_links import public_hub_claims_text
     lp = ROOT / "brain" / "links" / "strong.yaml"
@@ -699,6 +736,12 @@ def main() -> int:
                 if str(l.get("origin", "")).startswith("hub-claims:")}
     cfacts, links = claims_import(hub, ent_of, public_text=public_hub_claims_text(ROOT), closed=closed, existing=existing,
                                  existing_facts=old_kc, private_facts=private_facts)
+    hub_fp = ROOT / "brain" / "facts" / "research-hub.yaml"
+    if hub_fp in plan:   # corner facts + hub-claim facts form one block; with no claims keep the kc facts already there
+        ent, new = plan[hub_fp]
+        plan[hub_fp] = (ent, new + (cfacts or list(old_kc.values())))
+        n_facts += len(cfacts)
+    check_blocks(plan, lp, links)   # validate EVERY target before writing ANY of them
     if private_facts and (ROOT / "private/brain").is_dir():
         write_private_facts(ROOT / "private/brain/facts/research-hub.yaml", private_facts)
         print(f"closed hub-claim facts written to private/brain/facts/research-hub.yaml: {len(private_facts)}")
@@ -714,10 +757,7 @@ def main() -> int:
             cmap["links"][k] = {**(old or {}), **v}
         write_map(cmap, MAP)
         print(f"closed locators recorded in private/brain/closed-sources.yaml: {len(closed)}")
-    if hub_facts and cfacts:
-        fp, text, new = hub_facts
-        fp.write_text(text + MARK + yaml.safe_dump(new + cfacts, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
-        yaml.safe_load(fp.read_text(encoding="utf-8")); n_facts += len(cfacts)
+    write_blocks(plan)
     if links is None:
         print("warning: the public hub claims.yaml at the pin is not available (submodule not checked out, no gh): "
               "hub-claims links left untouched")

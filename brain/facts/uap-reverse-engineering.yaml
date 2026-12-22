@@ -462,6 +462,7 @@ facts:
   say_ru: Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
   supersedes: null
   origin: agent:2026-11-21
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: uap-reverse-engineering.k-thesis
   claim: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by
     combining percipient reports (one ECP session, 3 percipients, 7 of 10 reference parameters match, blinding compromised
@@ -469,7 +470,10 @@ facts:
     range of real echinoid fossils) and archives; by its own account the results are descriptive, not validation: no preregistration,
     no patent, no lab analysis, and the archive tracks record claims without validating them.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -491,7 +495,10 @@ facts:
   claim: 'Knowledge corner uap-reverse-engineering: 534 findings (E0 216, E1 312, E2 6, E3 0, E4 0); 4 critical premises,
     4 of them rest only on E0–E1; core 23 (6 on the source''s own text); 12 failed the strict check.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:3-27661
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -512,7 +519,10 @@ facts:
     the reference was scored after disclosure, three exact matches have no matching reference value, and blinding was compromised
     for two of three percipients.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:86
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -535,15 +545,18 @@ facts:
     of 0.98 is a crop score, the full photograph scores 0.89, inside the range of real fossils, and the control test neither
     confirms nor excludes anomalous origin.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:120
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
   say_en: In the UAP archive's machine-vision comparison, the headline score was for a crop. The full photograph scored within
     the range for ordinary echinoid fossils, leaving the object's origin unresolved.
-  say_ru: В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту. Балл
-    полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
+  say_ru: В сравнении методом машинного зрения из архива UAP основной приведённый балл относился к обрезанному фрагменту.
+    Балл полного снимка попал в диапазон для обычных ископаемых морских ежей, поэтому происхождение объекта осталось неустановленным.
   note: 'Global id uap-reverse-engineering:p-vision-no-discrimination; supports: uap-reverse-engineering:f-track1-experiment-ai-siglip-full-photo-0-89,
     uap-reverse-engineering:f-track1-experiment-ai-control-within-fossil-range, uap-reverse-engineering:f-track1-experiment-ai-control-neither-confirms-nor-excludes.
     New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
@@ -553,7 +566,10 @@ facts:
   claim: 'The study results are descriptive, not validation: no preregistration, no patent filing, no laboratory analysis,
     and the study itself limits ECP to hypothesis generation.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:150
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -573,14 +589,17 @@ facts:
     validating them: central testimony is unfalsifiable with public evidence, independent replication of its mechanisms is
     absent, and the released documents give no sensor data or hardware.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public evidence,
-    reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the released
-    materials.
+  say_en: The UAP archive records testimony and claims. Its review says the main testimony cannot be tested against public
+    evidence, reports no independent replication of the proposed mechanisms and identifies no sensor data or hardware in the
+    released materials.
   say_ru: Архив UAP фиксирует свидетельства и утверждения. В обзоре указано, что основные свидетельства нельзя проверить по
     открытым данным, предложенные механизмы не получили независимого воспроизведения, а опубликованные материалы не содержат
     данных датчиков или оборудования.
@@ -594,7 +613,10 @@ facts:
   claim: 'Core of uap-reverse-engineering rests on 19 sources, 16 of them ASRP''s own; appraised 19 (read: full-text 19; source
     level: E0 13, E1 3, E2 3; citation fidelity: matches 19); follow-up: replicated 1, unknown 1.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:4711-24248
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -619,7 +641,10 @@ facts:
     of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring
     against a late-disclosed reference, or SigLIP2 on this object was found.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
   source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -637,6 +662,7 @@ facts:
   note: 'Independent literature for the thesis: 5 for, 5 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:uap-reverse-engineering:t-main
+# --- end of generated block ---
 - id: uap-reverse-engineering.course-in-development-2026-12-21
   claim: 'ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school
     website, no purchase link); its module topics are not published; the catalog says claims about UAP propulsion, materials

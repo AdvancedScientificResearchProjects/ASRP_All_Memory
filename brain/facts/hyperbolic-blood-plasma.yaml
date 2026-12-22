@@ -473,6 +473,7 @@ facts:
     data collection''; the live site still says ''confirmed'' (see c19 facts).'
   supersedes: null
   origin: agent:2026-12-13
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-blood-plasma.k-thesis
   claim: 'An exploratory pilot (7 donors, 101 smartphone photographs of plasma split into control, hyperbolic-emitter channel
     19 and channel 21) asks whether the field changes plasma coagulation. The study''s own reports do not show it: the best
@@ -481,7 +482,10 @@ facts:
     p=0.1462), and no clotting-time, fibrinogen, D-dimer, PT or APTT measurement exists. The preregistered primary outcomes
     (OSF, 2026-01-25) were never measured. The patent link is a filed application, not a granted patent.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -505,7 +509,10 @@ facts:
   claim: 'Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5
     of them rest only on E0–E1; core 74 (67 on the source''s own text); 23 failed the strict check.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -525,14 +532,18 @@ facts:
   claim: No direct coagulation measurement (clotting time, fibrinogen, D-dimer, PT, APTT) exists in the study; the effect
     is judged only from photographs.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:46
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The plasma study record says coagulation was assessed solely from photographs. It reports no direct coagulation measurements.
-  say_ru: Согласно записи исследования плазмы, свёртывание оценивали только по фотографиям. Прямых измерений свёртывания в записи
-    нет.
+  say_en: The plasma study record says coagulation was assessed solely from photographs. It reports no direct coagulation
+    measurements.
+  say_ru: Согласно записи исследования плазмы, свёртывание оценивали только по фотографиям. Прямых измерений свёртывания в
+    записи нет.
   note: 'Global id hyperbolic-blood-plasma:p-direct-measurement-absent; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement,
     hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data,
     hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-visual-only-no-biochem, hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned,
@@ -544,20 +555,23 @@ facts:
   claim: The preregistered primary outcomes (fibrin clot formation time and clot degradation, OSF, dated 2026-01-25) were
     never measured, and the registration was made after the first donor session.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:76
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
   say_en: According to the plasma study record, registration followed the first donor session and the registered primary outcomes
     were never measured. The study did not verify the live registry entry against its local copy.
-  say_ru: Согласно записи исследования плазмы, регистрация состоялась после первой сессии с донором, а зарегистрированные первичные
-    исходы не измерялись. Авторы исследования не сверяли действующую запись реестра с её локальной копией.
+  say_ru: Согласно записи исследования плазмы, регистрация состоялась после первой сессии с донором, а зарегистрированные
+    первичные исходы не измерялись. Авторы исследования не сверяли действующую запись реестра с её локальной копией.
   note: 'Global id hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured; supports: hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-primary-outcomes-clot-time-degradation,
     hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25, hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured,
     hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection, hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-prereg-after-first-session,
-    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria. New version 2026-12-21 (round 3 verify): say_en/say_ru
-    state the verdict instead of the "Critical premise" template.'
+    hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-statistical-criteria. New version 2026-12-21 (round 3 verify):
+    say_en/say_ru state the verdict instead of the "Critical premise" template.'
   supersedes: hyperbolic-blood-plasma.k-prereg-outcomes-unmeasured@2026-12-07
   origin: corner:hyperbolic-blood-plasma:p-prereg-outcomes-unmeasured
 - id: hyperbolic-blood-plasma.k-best-llm-run-confounded
@@ -565,13 +579,16 @@ facts:
     an effect: the blind letter map is fixed (B is always channel 19), so a position preference mimics channel selection,
     and it is a single run mixing model variants.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:108
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
-  say_en: The plasma study record describes its strongest image-rating result as a single run that pooled model variants. A
-    fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
+  say_en: The plasma study record describes its strongest image-rating result as a single run that pooled model variants.
+    A fixed answer order could have favoured one position, so the result does not establish an effect on plasma.
   say_ru: В записи исследования плазмы самый сильный результат оценки изображений получен в одном запуске, объединившем варианты
     модели. Фиксированный порядок ответов мог дать преимущество одной позиции, поэтому результат не устанавливает эффект воздействия
     на плазму.
@@ -588,7 +605,10 @@ facts:
     19, "suggestive but inconclusive", p = 0.1462); apparent above-chance results rest on one provider at reduced resolution
     or on tube-context cues.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:152
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -613,7 +633,10 @@ facts:
     effect: the donor is the independent unit (7), there is no significance test, no segmentation validation (the study rejects
     its own detector), photo angles are not standardised, and the LLM rater was not blinded.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:224
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -640,7 +663,10 @@ facts:
   claim: 'Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP''s own; appraised 20 (read: abstract 1, full-text
     19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/findings.yaml:3
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -667,7 +693,10 @@ facts:
     or fibrinolysis (occupational, static magnetic) do not bear on whether this study shows an effect and were removed on
     review. OpenAlex was unavailable (daily budget used), so the search used PubMed, arXiv and DataCite only.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -687,6 +716,7 @@ facts:
   note: 'Independent literature for the thesis: 5 for, 0 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:hyperbolic-blood-plasma:t-main
+# --- end of generated block ---
 - id: hyperbolic-blood-plasma.donor-files-under-review
   claim: The study's donor-level files are under review; its showcase pages carry aggregates only.
   status: stated

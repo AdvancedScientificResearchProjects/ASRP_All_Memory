@@ -591,13 +591,17 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP document (literature base and reading notes)
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-saccharomyces.k-thesis
   claim: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae
     divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control
     in two of three cycles, which the study itself calls a preliminary directional signal and not a reproducible effect, and
     the CH19 division-rate hypothesis is not supported.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:5-9
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -610,22 +614,29 @@ facts:
     и брожение Saccharomyces cerevisiae; на единственной проанализированной партии статических снимков в двух циклах из трёх
     при CH17 клеток больше, а при CH21 меньше, чем в контроле; само исследование называет это предварительным направленным
     сигналом, а не воспроизводимым эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
-  note: "Thesis of knowledge corner hyperbolic-saccharomyces (asrp-knowledge/1.0), global id hyperbolic-saccharomyces:t-main; pointer fixed 2026-12-21 (round 3 verify): argument.yaml:4 -> argument.yaml:5-9"
+  note: 'Thesis of knowledge corner hyperbolic-saccharomyces (asrp-knowledge/1.0), global id hyperbolic-saccharomyces:t-main;
+    pointer fixed 2026-12-21 (round 3 verify): argument.yaml:4 -> argument.yaml:5-9'
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
 - id: hyperbolic-saccharomyces.k-evidence
-  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
-    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
+  claim: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0
+    61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source''s own text);
+    6 failed the strict check.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/findings.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
-  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises,
-    2 of them rest only on E0–E1; core 44 (23 on the source''s own text); 6 failed the strict check.'
-  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из
-    них 2 держатся только на E0–E1; ядро 44 (на тексте источника 23); строгую проверку не прошли 6.'
+  say_en: 'Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0
+    61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source''s own text);
+    6 failed the strict check.'
+  say_ru: 'Уголок знаний hyperbolic-saccharomyces: 232 вывода разных уровней доказательности, а не 232 независимых исследования
+    (E0 61, E1 167, E2 4, E3 0, E4 0); критичных посылок 4, из них 2 держатся только на E0–E1; ядро 44 (на тексте источника
+    23); строгую проверку не прошли 6.'
   note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
   supersedes: null
   origin: corner:hyperbolic-saccharomyces
@@ -633,27 +644,33 @@ facts:
   claim: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control
     (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
   say_en: The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than
     the control and the other had fewer. The ordering was the same across the analysis methods used.
-  say_ru: По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше, чем
-    в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
+  say_ru: По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше,
+    чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
   note: 'Global id hyperbolic-saccharomyces:p-density-order; supports: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83,
     hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21, hyperbolic-saccharomyces:f-p2-density-results-count-order,
     hyperbolic-saccharomyces:f-p2-density-results-percycle-rank, hyperbolic-saccharomyces:f-p2-density-results-order-all-methods,
-    hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x. New
-    version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x.
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
   supersedes: hyperbolic-saccharomyces.k-density-order@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-density-order
 - id: hyperbolic-saccharomyces.k-order-reflects-channel
   claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
     or analysis artefact.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:145
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -670,15 +687,18 @@ facts:
 - id: hyperbolic-saccharomyces.k-ch19-division-not-supported
   claim: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on this endpoint batch.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   as_of: '2026-12-07'
   checked: '2026-12-21'
   external: 'no'
   say_en: The yeast study record reports that this set of endpoint images did not support the hypothesis of faster division
     and thinner, more elongated cells.
-  say_ru: По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении и
-    о том, что клетки становятся тоньше и более вытянутыми.
+  say_ru: По записи исследования дрожжей, этот набор снимков в конечной точке не подтвердил гипотезу об ускоренном делении
+    и о том, что клетки становятся тоньше и более вытянутыми.
   note: 'Global id hyperbolic-saccharomyces:p-ch19-division-not-supported; supports: hyperbolic-saccharomyces:f-p2-density-results-ch19-verdict-unsupported,
     hyperbolic-saccharomyces:f-p2-density-results-count-ch19-equals-control, hyperbolic-saccharomyces:f-p2-density-results-ch19-budding-flat,
     hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated, hyperbolic-saccharomyces:f-p2-density-results-area-all-channels-smaller,
@@ -690,7 +710,10 @@ facts:
   claim: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics and viability are
     untested, and the registered programme has not yet produced data.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   as_of: '2026-12-07'
   checked: '2026-12-21'
@@ -711,7 +734,10 @@ facts:
   claim: 'Core of hyperbolic-saccharomyces rests on 9 sources, 5 of them ASRP''s own; appraised 9 (read: abstract 2, full-text
     7; source level: E0 1, E1 6, E2 2; citation fidelity: matches 8, not-checked 1); follow-up: not-tested 2, replicated 2.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -731,7 +757,10 @@ facts:
     T static, 0.5 T static and 900-2400 MHz exposures report none. This literature neither supports nor refutes the thesis
     for this emitter, and the studies differ in field type, dose and endpoint.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -749,6 +778,7 @@ facts:
   note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
   supersedes: null
   origin: corner:hyperbolic-saccharomyces:t-main
+# --- end of generated block ---
 - id: hyperbolic-saccharomyces.reanalysis-mix
   claim: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
     common class weights. Both use the same observations. The direction depends on composition.

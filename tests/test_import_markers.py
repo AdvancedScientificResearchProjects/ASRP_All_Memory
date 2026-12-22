@@ -1,0 +1,146 @@
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import import_corners as IC  # noqa: E402
+
+LINKS = [{"from": "a", "type": "supports", "to": "b", "origin": "hub-claims:x"},
+         {"from": "a", "type": "contradicts", "to": "c", "origin": "hub-claims:x"}]
+HAND = [{"from": "h", "type": "cites", "to": "i"}]
+FACTS = [{"id": "e.k-one", "claim": "x"}, {"id": "e.kc-two", "claim": "y"}]
+
+
+def dump(x):
+    return yaml.safe_dump(x, allow_unicode=True, sort_keys=False, width=120)
+
+
+def write(path, text):
+    path.write_text(text, encoding="utf-8")
+    return path
+
+
+class PutBlock(unittest.TestCase):
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+
+    def test_marked_file_is_idempotent_and_keeps_hand_records(self):
+        text = (dump([{"from": "z", "type": "cites", "to": "y"}]) + IC.LINK_MARK + dump(LINKS)
+                + IC.BLOCK_END + dump(HAND))
+        p = write(self.d / "strong.yaml", text)
+        IC.put_block(p, IC.LINK_MARK, LINKS)
+        self.assertEqual(p.read_text(), text)
+        IC.put_block(p, IC.LINK_MARK, LINKS)
+        self.assertEqual(p.read_text(), text)
+        data = yaml.safe_load(p.read_text())
+        self.assertEqual(len(data), 4)
+
+    def test_marked_file_replaces_block(self):
+        p = write(self.d / "s.yaml", IC.LINK_MARK + dump(LINKS) + IC.BLOCK_END + dump(HAND))
+        IC.put_block(p, IC.LINK_MARK, LINKS[:1])
+        self.assertEqual(yaml.safe_load(p.read_text()), LINKS[:1] + HAND)
+
+    def test_missing_marker_new_records_appended_once(self):
+        p = write(self.d / "s.yaml", dump(HAND))
+        IC.put_block(p, IC.LINK_MARK, LINKS)
+        IC.put_block(p, IC.LINK_MARK, LINKS)   # now marked: no second copy
+        self.assertEqual(yaml.safe_load(p.read_text()), HAND + LINKS)
+
+    def test_missing_marker_with_existing_generated_links_refuses(self):
+        text = dump(HAND + LINKS)
+        p = write(self.d / "s.yaml", text)
+        with self.assertRaises(SystemExit) as cm:
+            IC.put_block(p, IC.LINK_MARK, LINKS)
+        self.assertIn("marker is missing", str(cm.exception))
+        self.assertEqual(p.read_text(), text)
+
+    def test_missing_marker_with_existing_facts_refuses(self):
+        text = "entity: e\nfacts:\n" + dump(FACTS)
+        with self.assertRaises(SystemExit):
+            IC.refuse_duplicates(text, FACTS, "f")
+        IC.refuse_duplicates("entity: e\nfacts:\n- id: e.other\n  claim: z\n", FACTS, "f")   # no clash: fine
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class RealFiles(unittest.TestCase):
+    """The real data files: block boundaries, hand-kept records survive, an import of the same records changes nothing."""
+
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        self.plan = {}
+        for f in (ROOT / "brain/facts").glob("*.yaml"):
+            t = f.read_text(encoding="utf-8")
+            if IC.MARK not in t:
+                continue
+            i = t.index(IC.MARK) + len(IC.MARK)
+            n = IC.BLOCK_RE.search(t, i)
+            items = yaml.safe_load(t[i:n.start() if n else len(t)])
+            cp = self.d / f.name
+            cp.write_text(t, encoding="utf-8")
+            self.plan[cp] = (f.stem, items)
+
+    def test_block_holds_only_generated_facts(self):
+        for cp, (ent, items) in self.plan.items():
+            for x in items:
+                self.assertTrue(str(x.get("origin", "")).startswith(("corner:", "hub-claim")), (cp.name, x["id"]))
+            allf = yaml.safe_load(cp.read_text(encoding="utf-8"))["facts"]
+            gen = {x["id"] for x in items}
+            for x in allf:   # every generated-looking fact is inside the block
+                if str(x.get("origin", "")).startswith("corner:"):
+                    self.assertIn(x["id"], gen, (cp.name, x["id"]))
+
+    def test_facts_path_keeps_hand_kept_and_is_byte_identical(self):
+        before = {cp: cp.read_text(encoding="utf-8") for cp in self.plan}
+        IC.check_blocks(self.plan, self.d / "none.yaml", None)
+        IC.write_blocks(self.plan)
+        self.assertEqual({cp: cp.read_text(encoding="utf-8") for cp in self.plan}, before)
+        hub = yaml.safe_load((self.d / "research-hub.yaml").read_text(encoding="utf-8"))["facts"]
+        for k in ("14-studies", "8-families", "5-public-studies", "10-dois"):
+            self.assertIn(f"research-hub.registry-{k}", {x["id"] for x in hub})
+
+    def test_facts_path_replaces_generated_and_keeps_registry(self):
+        cp = self.d / "research-hub.yaml"
+        ent, items = self.plan[cp]
+        IC.write_blocks({cp: (ent, items[:3])})
+        ids = [x["id"] for x in yaml.safe_load(cp.read_text(encoding="utf-8"))["facts"]]
+        self.assertEqual(len(ids), 3 + 4)
+        self.assertTrue(all(i.startswith("research-hub.registry-") for i in ids[3:]))
+
+    def test_links_block_covers_all_hub_claims_links_and_is_byte_identical(self):
+        src = ROOT / "brain/links/strong.yaml"
+        t = src.read_text(encoding="utf-8")
+        i = t.index(IC.LINK_MARK) + len(IC.LINK_MARK)
+        n = IC.BLOCK_RE.search(t, i)
+        block = yaml.safe_load(t[i:n.start()])
+        allm = [l for l in yaml.safe_load(t) if str(l.get("origin", "")).startswith("hub-claims:")]
+        self.assertEqual(block, allm)
+        cp = self.d / "strong.yaml"
+        cp.write_text(t, encoding="utf-8")
+        IC.put_block(cp, IC.LINK_MARK, block)
+        self.assertEqual(cp.read_text(encoding="utf-8"), t)
+        self.assertEqual(sum(l.get("source") == "closed ASRP materials" for l in yaml.safe_load(t)), 259)
+
+    def test_no_partial_write_when_one_file_lacks_marker(self):
+        bad = self.d / "bad.yaml"
+        bad.write_text("entity: e\nfacts:\n- id: e.k-one\n  claim: x\n", encoding="utf-8")
+        cp = self.d / "research-hub.yaml"
+        before = cp.read_text(encoding="utf-8")
+        plan = {cp: (cp.stem, self.plan[cp][1][:1]), bad: ("e", [{"id": "e.k-one", "claim": "y"}])}
+        with self.assertRaises(SystemExit):
+            IC.check_blocks(plan, self.d / "none.yaml", None)
+        self.assertEqual(cp.read_text(encoding="utf-8"), before)
+
+    def test_empty_block_keeps_both_markers(self):
+        p = self.d / "s.yaml"
+        p.write_text(IC.LINK_MARK + dump(LINKS) + IC.BLOCK_END + dump(HAND), encoding="utf-8")
+        IC.put_block(p, IC.LINK_MARK, [])
+        self.assertEqual(p.read_text(encoding="utf-8"), IC.LINK_MARK + IC.BLOCK_END + dump(HAND))
+        IC.put_block(p, IC.LINK_MARK, LINKS)
+        self.assertEqual(yaml.safe_load(p.read_text()), LINKS + HAND)

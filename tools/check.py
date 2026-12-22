@@ -488,7 +488,12 @@ def schema():
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):
+        seen_links = set()
         for l in ld(ROOT / "brain/links" / f"{name}.yaml") or []:
+            lk = (l.get("from"), l.get(key), l.get("to"))
+            if lk in seen_links:
+                warn.append(f"brain/links/{name}: duplicate link {lk[0]}|{lk[1]}|{lk[2]}")   # warning: main already has 9
+            seen_links.add(lk)
             for k in ("from", "to"):
                 if l.get(k) not in ids and l.get(k) not in fids:
                     err.append(f"brain/links/{name}: unknown {k} {l.get(k)!r}")
