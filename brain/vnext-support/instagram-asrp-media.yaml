@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: instagram-asrp-media
+rows:
+- statement: instagram-asrp-media.crosspost
+  slot: source
+  position: 0
+  revision: f24cd7a6743e3fa2c5d04f981bdd12e2b3e830de197fb82cca7c2cc0975d98a1
+  source_id: s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L185

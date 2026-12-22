@@ -1,0 +1,15 @@
+format: asrp.memory/vnext-support-1
+entity: x-asrptech
+rows:
+- statement: x-asrptech.announcements
+  slot: source
+  position: 0
+  revision: 7c7e408d21f3ad2ef455f6eca970017de2b70e438a2c670464d1e24bca8fa4f4
+  source_id: s-4980f36223fb4b8da9d50e6caf3e6399edace2c0c42f4584e304f5f0b37c8b67
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: null
+  note: L184
