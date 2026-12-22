@@ -220,7 +220,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: source
   position: 0
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -232,7 +232,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: also
   position: 0
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
   support: unknown
   availability: pointer_off
@@ -244,7 +244,7 @@ rows:
 - statement: public-claims.inspira-x-clinical-validation-2026
   slot: also
   position: 1
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
   support: partial
   availability: available
@@ -280,7 +280,7 @@ rows:
 - statement: public-claims.inspira-x-rr-25-percent-2026
   slot: source
   position: 0
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
   support: unknown
   availability: unavailable
@@ -292,7 +292,7 @@ rows:
 - statement: public-claims.inspira-x-rr-25-percent-2026
   slot: also
   position: 0
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
   support: partial
   availability: available

@@ -34485,7 +34485,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi"
    },
    "identifier": "pub-gms-gfs-whitepaper.p9khu-not-article-doi",
-   "text": "Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU identifies an OSF registration. The journal article DOI is 10.33140/JIBF.03.01.03.",
+   "text": "Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
@@ -34499,7 +34499,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: no"
+    "external use: caveat"
    ]
   },
   {
@@ -36357,7 +36357,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026"
    },
    "identifier": "public-claims.inspira-x-clinical-validation-2026",
-   "text": "Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.",
+   "text": "Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36371,7 +36371,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: no"
+    "external use: caveat"
    ]
   },
   {
@@ -36383,7 +36383,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026"
    },
    "identifier": "public-claims.inspira-x-rr-25-percent-2026",
-   "text": "Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.",
+   "text": "Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
@@ -36397,7 +36397,7 @@
    },
    "keywords": [
     "status: refuted",
-    "external use: no"
+    "external use: caveat"
    ]
   },
   {

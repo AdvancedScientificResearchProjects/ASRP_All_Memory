@@ -52,7 +52,7 @@ rows:
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: source
   position: 0
-  revision: 5f14bdeb8cd0c1646636f2136fab2f08a1b1a1535c367362e95be1bcf402211a
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
   source_id: s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb
   support: supports
   availability: available
@@ -64,7 +64,7 @@ rows:
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: also
   position: 0
-  revision: 5f14bdeb8cd0c1646636f2136fab2f08a1b1a1535c367362e95be1bcf402211a
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
   source_id: s-c0f066d694312f661d013fb22977133d091cd58c725aed402c2062a6b29ff8ae
   support: supports
   availability: available
@@ -76,7 +76,7 @@ rows:
 - statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   slot: also
   position: 1
-  revision: 5f14bdeb8cd0c1646636f2136fab2f08a1b1a1535c367362e95be1bcf402211a
+  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
   source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
   support: partial
   availability: available

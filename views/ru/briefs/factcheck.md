@@ -9,7 +9,7 @@
 
 Записи с пометкой external ok или caveat. Сохраняйте поправки, открытые вопросы и оговорки. Строки «Утверждение (англ.)» цитируют поле claim записи: не приводите их отдельно.
 
-## Опровергнутые утверждения - дана поправка (9)
+## Опровергнутые утверждения - дана поправка (12)
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
@@ -47,11 +47,24 @@
 
 </details>
 
+<details><summary><b>Архитектурная статья GMS / GFS</b> (1)</summary>
+
+- Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
+
+</details>
+
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (3)</summary>
 
 - Исходное утверждение опровергнуто. Поправка — Ни один изотоп 115-го элемента не живёт дольше примерно секунды; некоторые соседние сверхтяжёлые ядра живут несколько секунд. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
 - Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
 - Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+
+</details>
+
+<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (2)</summary>
+
+- Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 

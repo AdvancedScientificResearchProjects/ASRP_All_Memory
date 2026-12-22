@@ -356,12 +356,12 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 ### `public-claims.inspira-x-clinical-validation-2026`
 
-Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
+Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
-- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены показания самого устройства.
+- **Say (EN):** Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-rr-25-percent-2026"></a>
@@ -369,12 +369,12 @@ Original claim refuted. Correction — The article describes a before-and-after 
 
 ### `public-claims.inspira-x-rr-25-percent-2026`
 
-Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
+Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто таблицей 1 самой статьи (-24,70 %).
+- **Say (EN):** Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-statistically-significant-2026"></a>

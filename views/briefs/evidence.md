@@ -39,7 +39,7 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
 | media | 38 | 11 | 0 | 0 | 0 | 0 |
 | rnd | 65 | 87 | 5 | 0 | 5 | 3 |
-| school-media-journal | 18 | 9 | 0 | 0 | 2 | 0 |
+| school-media-journal | 18 | 9 | 0 | 0 | 2 | 2 |
 | science | 13 | 18 | 3 | 0 | 0 | 1 |
 
 ## business-ip
@@ -420,7 +420,14 @@ No fact documents independent replication.
 </details>
 
 
-### Refuted claims - correction shown (0)
+### Refuted claims - correction shown (2)
+
+<details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (2)</summary>
+
+- Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described. (caveat) <sub>[public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy. (caveat) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
+
+</details>
 
 
 ### Raw data: what the facts say
@@ -723,7 +730,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 126 facts, not rated.
+Neurons without a direction: 127 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 
