@@ -251,13 +251,14 @@ rows:
   position: 0
   revision: 5540c4d945e905f3aface2dac99d03d9148c945bb2790d15698794d10caead27
   source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'Excerpt lines 1-120: none of 0.027, 0.024 binomial, -37/-42, Issue 1/8 claims appear'
+  note: 'missing: Issue 1/Issue 8 wording; README p=0.027; -37/-42 % figures; excerpt has Gemini 11/19 (114), no formal test
+    (364 in full file); quoted claims absent'
 - statement: hyperbolic-blood-plasma.s-blp-6
   slot: source
   position: 0
@@ -668,14 +669,13 @@ rows:
   position: 0
   revision: c3eb11e12e0d8d1e37fd73b0b5d309f864788fc1758599b667f1f52851391e80
   source_id: s-8b1908f7024ff4098e365b39e7b11a98b474742246199e9c6e057c00f5fdf387
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:cross-check
   judged_at: '2026-12-22'
   thesis: null
-  note: 'missing: p=0.1462; OSF 2026-01-25; patent application; line 5: claim_en matches start (7 donors, 101 photos, 11 of
-    19); line cut off'
+  note: 'pointer off: line 5; claim_en text identical to claim (full line fetched)'
 - statement: hyperbolic-blood-plasma.k-evidence
   slot: source
   position: 0
