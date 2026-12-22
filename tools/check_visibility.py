@@ -75,6 +75,43 @@ def walk_strings(o):
     elif o is not None and not isinstance(o, bool):
         yield str(o)
 
+# vnext public sidecars (ADR-0014): free text of verdicts, theses and the edge journal is public text too.
+SIDECAR_GLOBS = ("brain/vnext-support/*.yaml", "brain/vnext-theses/*.yaml", "brain/vnext-edge-events.jsonl")
+SIDECAR_ID_KEYS = {"revision", "source_id", "id", "statement", "judged_at", "slot", "position", "support", "availability", "inferred", "format", "entity"}
+
+
+def sidecar_strings(root):
+    """Yield (where, string) for every string value of the sidecar files, except pure identifier/enum keys."""
+    def walk(o, key=None):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                yield from walk(v, k)
+        elif isinstance(o, list):
+            for v in o:
+                yield from walk(v, key)
+        elif isinstance(o, str) and key not in SIDECAR_ID_KEYS:
+            yield key, o
+    root = Path(root)
+    for g in SIDECAR_GLOBS:
+        for f in sorted(root.glob(g)):
+            rel = str(f.relative_to(root))
+            try:
+                if f.suffix == ".jsonl":
+                    recs = [(n, json.loads(l)) for n, l in enumerate(f.read_text().splitlines(), 1) if l.strip()]
+                else:
+                    d = yaml.safe_load(f.read_text()) or {}
+                    if not isinstance(d, dict):
+                        d = {"value": d}
+                    recs = [("header", {k: v for k, v in d.items() if k not in ("rows", "theses")})]
+                    for key in ("rows", "theses"):
+                        recs += [(f"{'row' if key == 'rows' else 'thesis'} {n}", r) for n, r in enumerate(d.get(key) or [], 1)]
+            except (ValueError, yaml.YAMLError):
+                yield f"{rel}", None, None  # unparseable: reported by the caller
+                continue
+            for n, r in recs:
+                for k, sv in walk(r):
+                    yield f"{rel}:{n}", k, sv
+
 
 def mask(s):
     return f"{s[:2]}…({len(s)} chars)"
@@ -204,6 +241,13 @@ def check(root, deny=None, key=None):
             export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
             texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
+    for where, k, sv in sidecar_strings(t.root):
+        if k is None:
+            err.append(f"V4 {where}: unparseable sidecar (cannot be scanned)")
+            continue
+        texts.append((f"{where}:{k}", sv, False))
+        if CLOSED_SRC.search(sv):
+            err.append(f"V4 {where}:{k}: cites a closed source tree")
     for name in ("strong", "weak"):
         for n, l in enumerate(ld(t.root / "brain/links" / f"{name}.yaml") or [], 1):
             blob = " ".join(map(str, [l.get("source", "")] + list(l.get("evidence") or []) + [l.get("why", "")]))
@@ -228,8 +272,9 @@ def check(root, deny=None, key=None):
         recs += [(f"entities:{i}", e) for i, e in t.ents.items() if e.get("visibility", "public") == "public"]
         for name in ("strong", "weak"):
             recs += [(f"brain/links/{name}:{l.get('from')}->{l.get('to')}", l) for l in ld(t.root / "brain/links" / f"{name}.yaml") or []]
+        recs += [(f"{w}:{k}", sv) for w, k, sv in sidecar_strings(t.root) if k is not None]
         for where, rec in recs:
-            for s in walk_strings(rec):
+            for s in (walk_strings(rec) if isinstance(rec, dict) else [rec]):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
     # V5 deny-list (HMAC of closed names/terms)
