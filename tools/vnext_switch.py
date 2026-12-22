@@ -237,7 +237,33 @@ def round_trip_errors(root, conv):
 
 def dump_sidecar(entity, rows):
     return yaml.safe_dump({"format": vs.FORMAT, "entity": entity, "rows": rows}, sort_keys=False,
-                          allow_unicode=True, width=1000)
+                          allow_unicode=True, width=120)
+
+
+def verify_sha(root, sha, base="origin/main"):
+    """Errors unless `sha` is an ancestor of `base` and every working-tree sidecar equals `git show sha:path`."""
+    root = Path(root)
+
+    def git(*a):
+        return subprocess.run(["git", "-C", str(root), *a], capture_output=True)
+
+    errs = []
+    if git("cat-file", "-e", f"{sha}^{{commit}}").returncode != 0:
+        return [f"{sha} is not a commit of this repository"]
+    r = git("merge-base", "--is-ancestor", sha, base)
+    if r.returncode != 0:
+        errs.append(f"{sha} is not an ancestor of {base}")
+    tree = git("ls-tree", "--name-only", f"{sha}:{vs.DIR}")
+    at_sha = set(tree.stdout.decode().split()) if tree.returncode == 0 else set()
+    d = root / vs.DIR
+    here = {p.name for p in d.glob("*.yaml")} if d.is_dir() else set()
+    for name in sorted(here ^ at_sha):
+        errs.append(f"{vs.DIR}/{name} differs between the working tree and {sha[:8]} (file set)")
+    for name in sorted(here & at_sha):
+        blob = git("show", f"{sha}:{vs.DIR}/{name}")
+        if blob.returncode != 0 or blob.stdout != (d / name).read_bytes():
+            errs.append(f"{vs.DIR}/{name} differs from {sha[:8]}")
+    return errs
 
 
 def inside_brain(root, path):
@@ -271,8 +297,9 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true", help="report only (the default)")
     ap.add_argument("--write", metavar="PATH", help="write the events as JSONL (not inside brain/)")
     ap.add_argument("--switch", action="store_true", help="not implemented (step P8)")
-    ap.add_argument("--recorded", help="recorded date for every event, default today")
-    ap.add_argument("--link-sha", help="40-hex commit pinned in link, default HEAD")
+    ap.add_argument("--recorded", help="recorded date for every event, default today (--write needs it explicit)")
+    ap.add_argument("--link-sha", help="40-hex commit pinned in link, default HEAD; explicit values are verified against the "
+                    "working tree and origin/main (--write needs it explicit)")
     ap.add_argument("--to-sidecars", metavar="JOURNAL", help="rollback: write sidecar rows from a journal")
     ap.add_argument("--out", metavar="DIR", help="with --to-sidecars: directory for the sidecar files")
     ap.add_argument("--root", default=str(ROOT))
@@ -303,6 +330,9 @@ def main(argv=None):
     today = datetime.date.today()
     recorded = a.recorded or today.isoformat()
     sha = a.link_sha
+    if a.write and not (a.recorded and a.link_sha):
+        print("ERROR --write needs explicit --recorded and --link-sha")
+        return 2
     if not sha:
         r = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True)
         sha = r.stdout.strip()
@@ -313,6 +343,12 @@ def main(argv=None):
         print("ERROR --write inside brain/ is refused (the switch is step P8)")
         return 2
     t0 = time.time()
+    if a.link_sha:
+        bad = verify_sha(root, sha)
+        if bad:
+            for e in bad[:20]:
+                print("ERROR", e)
+            return 1
     conv = convert(root, sha, recorded, today)
     lines, errs = report(root, conv, recorded, today, a.verbose)
     for ln in lines:
@@ -320,6 +356,9 @@ def main(argv=None):
     for e in errs[:50]:
         print("ERROR", e)
     print(f"time {time.time() - t0:.1f}s, {len(errs)} errors")
+    if a.write and not errs and (conv["failures"] or conv["deferred"] or len(conv["events"]) != conv["rows"]):
+        print(f"ERROR --write refused: {len(conv['failures'])} failures, {len(conv['deferred'])} deferred (events must equal rows)")
+        return 1
     if a.write and not errs:
         Path(a.write).write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in conv["events"]),
                                  encoding="utf-8")
