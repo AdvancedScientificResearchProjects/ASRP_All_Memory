@@ -29,7 +29,7 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L1
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP's own paper infers health benefit from one participant's two blood tests, with dropouts as the 'control group'. Retitle.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Только заявлено: собственная статья ASRP выводит пользу для здоровья из двух анализов одного участника.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -55,7 +55,7 @@ Not for outside use (status: open): NOT FOUND: ASRP has no forecast track record
 Not for outside use (status: open): NOT FOUND: no valuation basis and no EEG pricing study.
 
 - **Status:** open · **as of** 2024-12-18 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L85
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no valuation basis and no EEG pricing study.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: основания оценки нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -183,7 +183,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
 
 - **Status:** refuted · **as of** 2025-12-09 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L9
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — Contradicted by the public record: first synthesis reported 2003-2004.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — первый синтез — 2003-2004.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -196,7 +196,7 @@ Original claim refuted. Correction — Contradicted by the public record: first 
 Not for outside use (status: open): NOT FOUND: no examination report; statement about a named institution. Editorial review recommended.
 
 - **Status:** open · **as of** 2025-12-09 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L99-L109
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no examination report; statement about a named institution. Editorial review recommended.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: заключения экспертизы нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -209,7 +209,7 @@ Not for outside use (status: open): NOT FOUND: no examination report; statement 
 Not for outside use (status: open): A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction.
 
 - **Status:** open · **as of** 2024-10-06 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/content.en.md#L7
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): A researcher quoted by ASRP.media suggests that employees’ dreams could reveal an intention to resign. The passage provides no validation of this prediction.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В материале ASRP.media исследователь предполагает, что по снам сотрудников можно выявить намерение уволиться. В этом отрывке нет подтверждения точности такого прогноза.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -222,7 +222,7 @@ Not for outside use (status: open): A researcher quoted by ASRP.media suggests t
 Not for outside use (status: open): NOT FOUND: no evidence; ASRP's own UAP study separates testimony from measurement and has no such finding.
 
 - **Status:** open · **as of** 2025-08-10 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190-L331
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no evidence; ASRP's own UAP study separates testimony from measurement and has no such finding.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: доказательств нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -235,7 +235,7 @@ Not for outside use (status: open): NOT FOUND: no evidence; ASRP's own UAP study
 Public claim (ASRP.media, 2023): ASRP.media interviewed outside dream researchers (Schredl, Raduga, Dorokhov, Blokhin, Gorelik, Erlacher, an anthropologist) in 2023.
 
 - **Status:** proven · **as of** 2023-03-10 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L1
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Supported: the interviews exist and are published; they are not endorsements of ASRP's methods.
 - **Говорить (RU):** Подтверждено: интервью опубликованы; это не одобрение методов ASRP.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -317,7 +317,7 @@ Not for outside use (status: open): NOT FOUND: no deployment record in HR or mil
 Not for outside use (status: open): NOT FOUND: no measurement; the same interviewee says the theory is not yet created ("we have only built separate bricks").
 
 - **Status:** open · **as of** 2025-03-12 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L127
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no measurement; the same interviewee says the theory is not yet created ("we have only built separate bricks").
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: измерений нет; тот же собеседник говорит, что теория не создана.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -333,7 +333,7 @@ Not for outside use (status: stated): The ASRP.media interview describes the Ban
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17-L123
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -398,7 +398,7 @@ Not for outside use (status: open): NOT FOUND: the article prints no test, p-val
 Not for outside use (status: open): NOT FOUND: no date or document; the tooltip misdescribes the institute.
 
 - **Status:** open · **as of** 2024-10-06 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/content.en.md#L91-L97
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no date or document; the tooltip misdescribes the institute.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: ни даты, ни документа.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -438,7 +438,7 @@ Not for outside use (status: open): NOT FOUND: the founder said this in a 2022 i
 Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no study of state transfer exists; the related paper says state transfer was not tested.
 
 - **Status:** open · **as of** 2024-10-06 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/you-have-match/content.en.md#L121-L127
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no study of state transfer exists; the related paper says state transfer was not tested.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: перенос состояний не исследовался.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -503,7 +503,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 Not for outside use (status: open): NOT FOUND: only the corporate lineage is public record. Statement about named organisations; editorial review recommended.
 
 - **Status:** open · **as of** 2025-08-10 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: only the corporate lineage is public record. Statement about named organisations; editorial review recommended.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: публична только корпоративная история.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -516,7 +516,7 @@ Not for outside use (status: open): NOT FOUND: only the corporate lineage is pub
 Not for outside use (status: open): NOT FOUND: no partnership document in memory.
 
 - **Status:** open · **as of** 2024-12-18 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L35-L41
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: no partnership document in memory.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документа о партнёрстве в памяти нет.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -605,7 +605,7 @@ Not for outside use (status: stated): Stated only: the paper is in Brain and Ner
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L1
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Stated only: the paper is in Brain and Nerves (OAText, DOI 10.15761/JBN.1000134); "prestigious" is ASRP's own adjective.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: статья в журнале Brain and Nerves (OAText, DOI 10.15761/JBN.1000134). «Престижный» — оценка самой ASRP.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
@@ -631,7 +631,7 @@ Not for outside use (status: open): NOT FOUND: no breakdown by profession has be
 Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND. Keep out of every outside text.
 
 - **Status:** open · **as of** 2025-08-10 · checked 2026-11-21 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L129-L136
+- **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND. Keep out of every outside text.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО. Не использовать вовне.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —

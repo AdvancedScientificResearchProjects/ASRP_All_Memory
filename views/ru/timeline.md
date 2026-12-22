@@ -3,9 +3,9 @@
 
 [Компания (EN)](../../pages/company.md) · [Направления](../../pages/directions/README.ru.md) · [Идеи](../../pages/ideas/README.ru.md) · [Проекты](../../pages/projects/README.ru.md) · [Публикации](../../publications/README.ru.md) · [Люди](../../pages/people/README.ru.md) · **Представления** · [Карта связей](../../docs/graph/README.ru.md)
 
-[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (597 датированных фактов)**
+[Карта памяти ASRP](../../README.ru.md) › [Представления](../../views/ru/catalog.md) › **Хронология (598 датированных фактов)**
 
-# Хронология (597 датированных фактов)
+# Хронология (598 датированных фактов)
 
 
 ## 1996
@@ -200,7 +200,7 @@
 - **2023-03-10** · Интервью ASRP.media с проф. Михаэлем Шредлем «Это реальный опыт» (2023-03-10) — Формулировки о лечении кошмаров из интервью нельзя подавать как утверждение ASRP. _(stated)_ [`asrp-media-interview-2023-schredl.nightmare-methods-wording`](../../docs/facts/asrp-media-interview-2023-schredl.md#asrp-media-interview-2023-schredl.nightmare-methods-wording)
 - **2023-03-10** · [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) — ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. _(proven)_ [`asrp-media.first-articles-2023-03-10`](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)
 - **2023-03-10** · Поток: публичные заявления ASRP (реестр) — Подтверждено: интервью опубликованы; это не одобрение методов ASRP. _(proven)_ [`public-claims.first-media-interviews-2023`](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)
-- **2023-03-24** · Алгоритм Банченко — Алгоритм Банченко опубликован в марте 2023 года. _(proven)_ [`banchenko-algorithm.first-appearance`](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)
+- **2023-03-24** · [Алгоритм Банченко](../../pages/projects/banchenko-dream-research.md) — Алгоритм Банченко опубликован в марте 2023 года. _(proven)_ [`banchenko-algorithm.first-appearance`](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)
 - **2023-03-24** · [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) — В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. _(proven)_ [`banchenko-dream-research.induction-paper-consent-line`](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)
 - **2023-03-24** · Методы инициации осознанных сновидений (алгоритм Банченко) — Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. _(open)_ [`pub-lucid-dreaming-induction.published-2023`](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)
 - **2023-03-24** · Методы инициации осознанных сновидений (алгоритм Банченко) — В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11). _(proven)_ [`pub-lucid-dreaming-induction.remaining-11-misprint`](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.remaining-11-misprint)
@@ -640,3 +640,4 @@
 - **2026-12-21** · Безопасность, SSH и отладка — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля); подробности и покупка — на сайте школы. _(proven)_ [`security-ssh-debugging.public-catalog-entry-2026-12-21`](../../docs/facts/security-ssh-debugging.md#security-ssh-debugging.public-catalog-entry-2026-12-21)
 - **2026-12-21** · Курс по технологии взаимодействия и синергии в системе Таро как области исследования — На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. _(proven)_ [`tarot.public-catalog-entry-2026-12-21`](../../docs/facts/tarot.md#tarot.public-catalog-entry-2026-12-21)
 - **2026-12-21** · [Valeria A. Ovseannicova](../../pages/people/valeria-ovseannicova.md) — Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (CBE). _(stated)_ [`valeria-ovseannicova.role-founder-cbe`](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe)
+- **2026-12-22** · Эра 2017-2019: основание и первые копирайты — ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён. _(stated)_ [`era-2017-founding.founded-2017-owner-statement`](../../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement)

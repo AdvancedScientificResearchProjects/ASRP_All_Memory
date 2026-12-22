@@ -762,13 +762,13 @@ rows:
   position: 0
   revision: beeaacee57c1af68817e8bed49a6c0984e35b73ca5301261ed0fcdc7b650eaae
   source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
-  support: not_supported
+  support: not_applicable
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: registry record, not the text
 - statement: asrp-media.outlets-tally-2026-11-21
   slot: source
   position: 0

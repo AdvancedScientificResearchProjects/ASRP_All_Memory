@@ -54,13 +54,13 @@ rows:
   position: 0
   revision: 0af452ac763bf8529201f70312d8c1c96bb1bec5197a011dd2e912e8d45fd144
   source_id: s-055c356937514fac42e9340aa782fd6f7dfce559be6807fed4b1996a21b19296
-  support: not_supported
+  support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra
+  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol_gpt-6.3-astra_gpt-6.3-astra
   judged_at: '2026-12-22'
   thesis: null
-  note: Source excerpt.
+  note: L487-499
 - statement: pub-inspira-x-validation.c18-validated
   slot: also
   position: 1

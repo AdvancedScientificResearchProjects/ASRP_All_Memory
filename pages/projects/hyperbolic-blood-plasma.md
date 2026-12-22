@@ -84,6 +84,8 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 - Donor consent and ethics approval.
 - Raw donor-level data (under review).
 
+> **Public use.** Report aggregate results only. A code does not guarantee anonymity. Do not redistribute individual logs, scans, sample photographs or image metadata. Do not send potentially identifiable images to external AI services without verifying the processing basis, recipient’s role and handling terms.
+
 ## Built on
 - [[hyperbolic-field]], [[hyperbolic-field-theory]], [[channel-19-21-taxonomy]], [[study-toolchain]]
 

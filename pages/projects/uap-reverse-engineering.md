@@ -81,6 +81,8 @@ Arithmetic checks use the cited snapshot. Matching the published calculation doe
 - Income from patrons or from the course; a live course.
 - Reviewer records for anything published.
 
+> **Public use.** Do not reproduce individual profiles, scans or recognisable personal accounts. Pseudonyms alone do not establish anonymity. Historical references do not establish current access or permission to republish.
+
 ## Built on
 - [[uap]], [[arcanum12th-education]], [[study-toolchain]], [[uap-literature-base]]
 
