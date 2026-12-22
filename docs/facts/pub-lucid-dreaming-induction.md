@@ -12,7 +12,7 @@ Around these facts: [definition](../../pages/definitions.md#lucid-dreaming-induc
 The paper's 'control group' is the participants who dropped out: 'those who completed the experiment and had induced lucid dreams ... are included in the main group, while those who dropped out are in the control group' (p. 5). There is no randomised or pre-defined comparison group and no data are reported for the dropouts.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The study had no real control group; the paper calls the people who dropped out its control group.
 - **Говорить (RU):** Настоящей контрольной группы не было: «контрольной» в статье названы выбывшие участники.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -52,7 +52,7 @@ Lucid dreaming induction (Banchenko Algorithm) DOI is 10.15761/JBN.1000134 (jour
 Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper makes no supported health claim; never present the routine as improving blood values or health.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обоснованных утверждений о здоровье в статье нет; не говорить, что практика улучшает анализы или здоровье.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -65,7 +65,7 @@ Not for outside use (status: documented): The paper makes no supported health cl
 The article is published open access under the Creative Commons Attribution License, copyright 2023 Banchenko DY (p. 8 footer); text and figures may be reused with credit to author and source.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2023 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -78,7 +78,7 @@ The article is published open access under the Creative Commons Attribution Lice
 Table 2 lists the seven completers with their lucid-dream counts over the 68 days: 1, 6, 3, 3, 3, 2, 1 (19 in total); the two counts of 1 are marked as recorded shortly after the end of the course (on video, not in the journal). Practice adherence is given per person as days out of 68 (for example diet 39 to 68 days, breathing 32 to 43 days).
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended.
 - **Говорить (RU):** Семеро дошедших до конца записали 19 осознанных сновидений за 68 дней, от одного до шести у каждого; два из них случились сразу после курса.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -91,7 +91,7 @@ Table 2 lists the seven completers with their lucid-dream counts over the 68 day
 Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
 
 - **Status:** open · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: open): Do not quote the 90 %/10 % figures: the paper gives no base for them.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Цифры 90 %/10 % не цитировать: в статье нет базы расчёта.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -104,7 +104,7 @@ Not for outside use (status: open): Do not quote the 90 %/10 % figures: the pape
 No EEG or other sleep recording was used. Lucidity was judged by self-report against Tholey's seven awareness criteria (Holzinger and Mayer 2020). The conclusions say the results 'can also be considered subjective' and propose further work 'with application of the necessary equipment including EEG'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective.
 - **Говорить (RU):** Осознанные сновидения фиксировались по самоотчёту по семи критериям осознанности; ЭЭГ не записывалась, авторы называют результаты субъективными.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -117,7 +117,7 @@ No EEG or other sleep recording was used. Lucidity was judged by self-report aga
 Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): Do not reproduce Tables 1-3 of the paper: they contain participants' names.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Таблицы 1-3 статьи не воспроизводить: в них имена участников.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -144,7 +144,7 @@ Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JB
 Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper reports no statistical test; do not say its results were statistically significant.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статистических тестов в статье нет; не говорить о статистической значимости её результатов.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -157,7 +157,7 @@ Not for outside use (status: documented): The paper reports no statistical test;
 Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 
 - **Status:** proven · **as of** 2023-03-24 · checked 2026-12-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The induction paper has a counting slip: it says 'the remaining 11' where 7 remained (18 started, 11 dropped out).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье об индукции опечатка в счёте: написано «из оставшихся 11», а осталось 7 (начали 18, выбыли 11).
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
@@ -170,7 +170,7 @@ Not for outside use (status: documented): The induction paper has a counting sli
 The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion, visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks.
 - **Говорить (RU):** Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером, рукописный дневник снов и ежечасные проверки реальности.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -183,7 +183,7 @@ The routine as the paper lists it: breathing practices (hyperventilation followe
 The paper reports a group of 18 volunteers (6 men, 12 women, aged 20 to 60, living in different countries) on a 68-day course; 11 dropped out before the midpoint and 7 completed. Table 1 marks 11 rows 'out'.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it.
 - **Говорить (RU):** Пилот 2023 года: 18 добровольцев начали 68-дневную программу, 7 дошли до конца.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
@@ -212,7 +212,7 @@ Article received 2023-03-10, accepted 2023-03-21, published 2023-03-24; Brain an
 Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 
 - **Status:** proven · **as of** 2026-11-20 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** Not for outside use (status: documented): The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21

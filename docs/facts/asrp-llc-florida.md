@@ -12,7 +12,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 The Crossref DOI prefix 10.66082 is registered to Advanced Scientific Research Projects LLC (ASRP as its own publisher).
 
 - **Status:** proven · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L88
 - **Say (EN):** DOIs under prefix 10.66082 are ASRP self-published.
 - **Говорить (RU):** DOI с префиксом 10.66082 — самоиздание ASRP.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
