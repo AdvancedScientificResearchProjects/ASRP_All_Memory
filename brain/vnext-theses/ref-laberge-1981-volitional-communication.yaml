@@ -1,0 +1,18 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-laberge-1981-volitional-communication
+statements:
+- statement: ref-laberge-1981-volitional-communication.record
+  revision: fc5ad6066f86fe5203c4f549a7db55c4a963e29232b460179a54bb697e59281f
+  theses:
+  - id: ref-laberge-1981-volitional-communication.record#t1
+    text_en: Crossref lists the article in Perceptual and Motor Skills 52(3):727-732.
+  - id: ref-laberge-1981-volitional-communication.record#t2
+    text_en: Crossref gives June 1981 as the publication date of the article in Perceptual and Motor Skills 52(3):727-732.
+  - id: ref-laberge-1981-volitional-communication.record#t3
+    text_en: Crossref spells the author of the article in Perceptual and Motor Skills 52(3):727-732 "La Berge".
+  - id: ref-laberge-1981-volitional-communication.record#t4
+    text_en: Crossref showed 176 citing works for the article in Perceptual and Motor Skills 52(3):727-732 on 2026-11-20.
+  - id: ref-laberge-1981-volitional-communication.record#t5
+    text_en: The abstract of the article in Perceptual and Motor Skills 52(3):727-732 was not opened in this check.
+  - id: ref-laberge-1981-volitional-communication.record#t6
+    text_en: The title of the article in Perceptual and Motor Skills 52(3):727-732 states that lucid dreaming was verified by volitional signals during REM sleep.

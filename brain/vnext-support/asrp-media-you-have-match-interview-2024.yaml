@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-you-have-match-interview-2024
 rows:
 - statement: asrp-media-you-have-match-interview-2024.what
@@ -30,13 +30,45 @@ rows:
   position: 0
   revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
   source_id: s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.outside-voice-limits#t1
+- statement: asrp-media-you-have-match-interview-2024.outside-voice-limits
+  slot: source
+  position: 0
+  revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
+  source_id: s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11
   support: supports
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L63-79
+  thesis: asrp-media-you-have-match-interview-2024.outside-voice-limits#t2
+- statement: asrp-media-you-have-match-interview-2024.outside-voice-limits
+  slot: source
+  position: 0
+  revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
+  source_id: s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.outside-voice-limits#t3
+- statement: asrp-media-you-have-match-interview-2024.outside-voice-limits
+  slot: source
+  position: 0
+  revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
+  source_id: s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.outside-voice-limits#t4
 - statement: asrp-media-you-have-match-interview-2024.science-repeatable-quote
   slot: source
   position: 0
@@ -47,8 +79,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L117-153
+  thesis: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t1
+- statement: asrp-media-you-have-match-interview-2024.science-repeatable-quote
+  slot: source
+  position: 0
+  revision: 51ef68081eea49b1abcfb4463db41fd9f68890bf50e414f819dfbe1a9d68729c
+  source_id: s-d8879999cbc6dfe90d9431685b111577cc05e1360fc5bb88be0f9fc43b5b47da
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t2
+- statement: asrp-media-you-have-match-interview-2024.science-repeatable-quote
+  slot: source
+  position: 0
+  revision: 51ef68081eea49b1abcfb4463db41fd9f68890bf50e414f819dfbe1a9d68729c
+  source_id: s-d8879999cbc6dfe90d9431685b111577cc05e1360fc5bb88be0f9fc43b5b47da
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.science-repeatable-quote#t3
 - statement: asrp-media-you-have-match-interview-2024.employee-dream-claim
   slot: source
   position: 0
@@ -81,10 +134,31 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L121
+  thesis: asrp-media-you-have-match-interview-2024.risky-health#t1
+- statement: asrp-media-you-have-match-interview-2024.risky-health
+  slot: source
+  position: 0
+  revision: 52b2629f80d51f483adb3a9a1e36e053381222b736a5fd07b4152445d4992af7
+  source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.risky-health#t2
+- statement: asrp-media-you-have-match-interview-2024.risky-health
+  slot: source
+  position: 0
+  revision: 52b2629f80d51f483adb3a9a1e36e053381222b736a5fd07b4152445d4992af7
+  source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.risky-health#t3
 - statement: asrp-media-you-have-match-interview-2024.rng-ions
   slot: source
   position: 0
@@ -93,7 +167,50 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L91
+  thesis: asrp-media-you-have-match-interview-2024.rng-ions#t1
+- statement: asrp-media-you-have-match-interview-2024.rng-ions
+  slot: source
+  position: 0
+  revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
+  source_id: s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.rng-ions#t2
+- statement: asrp-media-you-have-match-interview-2024.rng-ions
+  slot: source
+  position: 0
+  revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
+  source_id: s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.rng-ions#t3
+- statement: asrp-media-you-have-match-interview-2024.rng-ions
+  slot: source
+  position: 0
+  revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
+  source_id: s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.rng-ions#t4
+- statement: asrp-media-you-have-match-interview-2024.rng-ions
+  slot: source
+  position: 0
+  revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
+  source_id: s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-you-have-match-interview-2024.rng-ions#t5

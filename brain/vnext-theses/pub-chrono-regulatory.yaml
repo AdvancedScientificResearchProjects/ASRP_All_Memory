@@ -1,0 +1,177 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-chrono-regulatory
+statements:
+- statement: pub-chrono-regulatory.doi-first-hyperbolic-pub
+  revision: f5c2816d375e9b820c2516118aa1bafb43241f972a77e2e4e3d9d4fe4f938c7a
+  theses:
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t1
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' covers three experimental studies.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t2
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' has 4 authors.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t3
+    text_en: The combined report 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' is the first publication on the hyperbolic field.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t4
+    text_en: The report has self-published DOI 10.66082/asrp-2026-003.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t5
+    text_en: The report has been on the website since 2026-07-19.
+  - id: pub-chrono-regulatory.doi-first-hyperbolic-pub#t6
+    text_en: The report's Crossref deposit date is 2026-07-18.
+- statement: pub-chrono-regulatory.caveat-affiliation-proprietary
+  revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
+  theses:
+  - id: pub-chrono-regulatory.caveat-affiliation-proprietary#t1
+    text_en: Authors are affiliated with the KZ 2025/1095.1 applicants.
+  - id: pub-chrono-regulatory.caveat-affiliation-proprietary#t2
+    text_en: The emitter is proprietary.
+  - id: pub-chrono-regulatory.caveat-affiliation-proprietary#t3
+    text_en: Independent replication is excluded by the authors' own words.
+- statement: pub-chrono-regulatory.caveat-p-0.027-multiplicity
+  revision: c61e71e9a0c1d78d7f11f5ee3527a364184a3d7334d29ea1558bb2c970ab011f
+  theses:
+  - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t1
+    text_en: The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction.
+  - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t2
+    text_en: The authors call the result exploratory.
+  - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity#t3
+    text_en: The self-assessment is 'preliminary cross-system signal, not proof'.
+- statement: pub-chrono-regulatory.caveat-yeast-ch17
+  revision: df188114e610c410e25ae9d6899249d327bf380a9b6fc72b5569e952febd050a
+  theses:
+  - id: pub-chrono-regulatory.caveat-yeast-ch17#t1
+    text_en: Yeast CH17 +83% holds in 2 of 3 cycles.
+  - id: pub-chrono-regulatory.caveat-yeast-ch17#t2
+    text_en: Cycle 1 inverts the order.
+- statement: pub-chrono-regulatory.caveat-plants-rct-empty
+  revision: 5f45129b7b9c0ef4152b7a20c46f3c7dc6de0b4cf0baeb8165170b8c0c1bc19f
+  theses:
+  - id: pub-chrono-regulatory.caveat-plants-rct-empty#t1
+    text_en: The planned plant RCT was not run.
+  - id: pub-chrono-regulatory.caveat-plants-rct-empty#t2
+    text_en: All 13 cells of the planned plant RCT are empty.
+- statement: pub-chrono-regulatory.published-2026-07-19
+  revision: f4351cc356d66213fedf2984baaa2524bb5f9bb95982f1bb25d3fab9b19d41e4
+  theses:
+  - id: pub-chrono-regulatory.published-2026-07-19#t1
+    text_en: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19.'
+  - id: pub-chrono-regulatory.published-2026-07-19#t2
+    text_en: 'Publication #11 is the first publication on the hyperbolic field.'
+  - id: pub-chrono-regulatory.published-2026-07-19#t3
+    text_en: 'The Crossref deposit of publication #11 carries 2026-07-18.'
+- statement: pub-chrono-regulatory.self-verdict-not-proof
+  revision: 771f2bc040eea10797fc8abcd839719873817472ef93db8ead0a1c582adb2137
+  theses:
+  - id: pub-chrono-regulatory.self-verdict-not-proof#t1
+    text_en: The article's own verdict in the abstract is 'This is a reproducible but preliminary cross-system signal, not proof'.
+  - id: pub-chrono-regulatory.self-verdict-not-proof#t2
+    text_en: The article's own verdict in the conclusion is 'This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design'.
+- statement: pub-chrono-regulatory.plasma-method-as-stated
+  revision: c324edba8d047f2070f4d16682dcd076609130bd6067a4c2fede69ff79a39280
+  theses:
+  - id: pub-chrono-regulatory.plasma-method-as-stated#t1
+    text_en: 'Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, pooled and split into two controls (1.5 m from the emitters), one CH19 and one CH21 sample.'
+  - id: pub-chrono-regulatory.plasma-method-as-stated#t2
+    text_en: 'Plasma arm as stated: exposure about 1 h 12 min at 17 C; smartphone time-lapse, one frame per 5 min for 24-48 h; final dataset 101 photographs.'
+  - id: pub-chrono-regulatory.plasma-method-as-stated#t3
+    text_en: 'Plasma arm as stated: four analysis passes, the main one a blinded panel of language models (channels renamed A/B/C, 164 verdicts).'
+  - id: pub-chrono-regulatory.plasma-method-as-stated#t4
+    text_en: The headline 78 % / 65 % / 41 % clot frequencies come from the unblinded pass.
+- statement: pub-chrono-regulatory.priming-finding
+  revision: a2063c6077566931da055c0070e4abec8a78bcfecf7da3f74bacd1d7ecf20f90
+  theses:
+  - id: pub-chrono-regulatory.priming-finding#t1
+    text_en: The article reports label priming as a finding of its own.
+  - id: pub-chrono-regulatory.priming-finding#t2
+    text_en: The article reports that one model 'never selected the control (0/15)'.
+  - id: pub-chrono-regulatory.priming-finding#t3
+    text_en: The article reports that on identical photos in the blinded batch run the same model gave '53% CH19' 'versus 0% in the unblinded mode'.
+  - id: pub-chrono-regulatory.priming-finding#t4
+    text_en: The article states 'unblinded prompts invert the verdicts'.
+  - id: pub-chrono-regulatory.priming-finding#t5
+    text_en: The article concludes 'Blinding here is not a formality but a necessary condition'.
+- statement: pub-chrono-regulatory.yeast-numbers-and-negative
+  revision: ff0457c703ac4df20c56bb29046a8a8e33a2058ae1608a8cb0e6fa9cbe8ea333
+  theses:
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t1
+    text_en: 'Yeast arm as stated: 972 microscopy fields over three cycles.'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t2
+    text_en: 'Yeast arm as stated: fields were counted by three methods: Cellpose cyto2 at 100x on 398 fields, segmentation-free occupancy, and blind language-model scoring of 920 fields.'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t3
+    text_en: 'Yeast arm as stated: agreement between the counting methods is Spearman 0.81-0.89.'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t4
+    text_en: 'Yeast arm as stated, cycles 2-3: CH17 mean 205 cells per field against 112 for control (+83 %).'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t5
+    text_en: 'Yeast arm as stated, cycles 2-3: CH21 88 (-21 %) and CH19 118 (+5 %).'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t6
+    text_en: 'Yeast arm as stated: the predicted elongation of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction'').'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t7
+    text_en: 'Yeast arm as stated: cycle 1 inverts the order (CH21 densest, +74 %).'
+  - id: pub-chrono-regulatory.yeast-numbers-and-negative#t8
+    text_en: The article asks for 'at least five cycles under a unified imaging protocol'.
+- statement: pub-chrono-regulatory.plants-biomass-and-microscopy
+  revision: 28ef7fae0d2938ebad2507bc264b98a205e661d59169d75f99318861b33d80d7
+  theses:
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t1
+    text_en: 'Plant arm as stated: self-reported harvest biomass, three replicates per crop, kale about +34 % and radish about -21 % against control.'
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t2
+    text_en: The plant biomass has no weighing documentation and no units are specified; the article keeps the negative sign.
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t3
+    text_en: 'Plant arm as stated: epidermis microscopy of broccoli microgreens used 52 phone-through-eyepiece frames (34 control, 18 treated).'
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t4
+    text_en: 'Plant arm as stated: the classifier reached balanced accuracy 0.92 with permutation p = 0.001 at frame level.'
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t5
+    text_en: The article calls the classifier result inflated by pseudoreplication.
+  - id: pub-chrono-regulatory.plants-biomass-and-microscopy#t6
+    text_en: 'Plant arm as stated: a blind language-model panel was at chance (51 %).'
+- statement: pub-chrono-regulatory.percipient-at-chance
+  revision: 555cd122a28044f8fcfb022778a044685dd266efce0ea2a47cd06029a6e4e44a
+  theses:
+  - id: pub-chrono-regulatory.percipient-at-chance#t1
+    text_en: A blind 'percipient' survey on the same microscopy frames gave 6 of 10 correct treated/control calls from one person (p about 0.38).
+  - id: pub-chrono-regulatory.percipient-at-chance#t2
+    text_en: The channel named by the percipient did not match.
+  - id: pub-chrono-regulatory.percipient-at-chance#t3
+    text_en: The article states that this layer 'does not distinguish treated from control above chance'.
+- statement: pub-chrono-regulatory.scale-gap-radical-pair
+  revision: 8123df04aee6568d5fc530bb52f28c9fb5e98586df2bcb9d5afb857b4cacd760
+  theses:
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t1
+    text_en: The article places itself against mainstream physics.
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t2
+    text_en: The article states that the only accepted mechanism for weak-field bioeffects (radical pairs) bounds plausible effects at about 10 ppm or lower (Hore 2019, eLife 8:e44179).
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t3
+    text_en: The article states that this bound is 'orders of magnitude below the magnitudes observed here (+83% in yeast, +55% in nuclei)'.
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t4
+    text_en: The article states 'this scale gap remains unexplained'.
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t5
+    text_en: The article states the term 'hyperbolic field' has an established physical meaning only in hyperbolic metamaterials.
+  - id: pub-chrono-regulatory.scale-gap-radical-pair#t6
+    text_en: The article states the channel names 'are software identifiers, not physics'.
+- statement: pub-chrono-regulatory.rejects-water-memory-morphic
+  revision: a816b4f860b5832a4ad093632d922bbd995875f7cb68dd1ec4affa0cf7a956bb
+  theses:
+  - id: pub-chrono-regulatory.rejects-water-memory-morphic#t1
+    text_en: 'Section 7 explicitly sets aside popular notions: that intention, words or music alter freezing water, ''morphic resonance'' and the ''pyramid effect''.'
+  - id: pub-chrono-regulatory.rejects-water-memory-morphic#t2
+    text_en: Section 7 states these notions 'have no scientific confirmation and are not used here as evidence'.
+  - id: pub-chrono-regulatory.rejects-water-memory-morphic#t3
+    text_en: Section 7 cites Cowan et al. 2005 (hydrogen-bond correlations decay within about 50 fs), Ivanitskii and Narimanov 2002 and Maddox 1981.
+- statement: pub-chrono-regulatory.nine-limitations
+  revision: 8c2d328d98de67c8ed094dc17bd47d5028391272ecd3c5472c4e30c4e1f25472
+  theses:
+  - id: pub-chrono-regulatory.nine-limitations#t1
+    text_en: 'Section 8 lists nine limitations: small samples; pseudoreplication; no independent biological reference (no haematology, no OD600, no viability stain); imaging confounds; label priming; the plant part.'
+  - id: pub-chrono-regulatory.nine-limitations#t2
+    text_en: 'Section 8 lists as limitations the closed emitter: ''independent reproduction by an external group from the published data is precluded - this is the principal structural limitation''.'
+  - id: pub-chrono-regulatory.nine-limitations#t3
+    text_en: Section 8 lists as limitations the reading instrument (AI models that 'change and become obsolete') and the scale gap.
+  - id: pub-chrono-regulatory.nine-limitations#t4
+    text_en: The reference list has 53 entries.
+- statement: pub-chrono-regulatory.caveat-no-ethics
+  revision: 0f49d313c17b64001e59d2730b74706196317df51bafe07d4ecf05d5e21ca33a
+  theses:
+  - id: pub-chrono-regulatory.caveat-no-ethics#t1
+    text_en: Article 003 says in its section 10 that no ethics-committee approval is on record for the blood-plasma line (seven donors).
+  - id: pub-chrono-regulatory.caveat-no-ethics#t2
+    text_en: Article 003 says in its section 10 that no documented informed donor consent is on record for the blood-plasma line.
+  - id: pub-chrono-regulatory.caveat-no-ethics#t3
+    text_en: The authors of article 003 do not claim an approval they cannot confirm.

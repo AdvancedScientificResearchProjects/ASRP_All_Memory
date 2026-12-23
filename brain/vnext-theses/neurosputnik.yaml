@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: neurosputnik
+statements:
+- statement: neurosputnik.partner-collaborations-page
+  revision: dc844440a1b563cfd9e29c63631ef2a1a0935b89ae2d8338e9882280771e4c41
+  theses:
+  - id: neurosputnik.partner-collaborations-page#t1
+    text_en: The collaborations page lists NeuroSputnik (neurotechnology lab) in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive interfaces, collective intelligence).
+  - id: neurosputnik.partner-collaborations-page#t2
+    text_en: No repo docs are identified for NeuroSputnik (neurotechnology lab).

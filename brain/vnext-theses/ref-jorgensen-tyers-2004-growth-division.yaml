@@ -1,0 +1,35 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-jorgensen-tyers-2004-growth-division
+statements:
+- statement: ref-jorgensen-tyers-2004-growth-division.record
+  revision: 508c4b01f6e3dd3a839414f744b8d98cc7d6141e75f1e94b237e1eb29576b97b
+  theses:
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t1
+    text_en: Crossref lists the work in Current Biology 14(23):R1014-R1027.
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t2
+    text_en: Crossref dates the work in Current Biology 14(23):R1014-R1027 to Dec 2004.
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t3
+    text_en: Crossref records the work in Current Biology 14(23):R1014-R1027 as a review.
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t4
+    text_en: Crossref showed 522 citing works for the review in Current Biology 14(23):R1014-R1027 on 2026-11-20.
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t5
+    text_en: The ASRP text pairs the review in Current Biology 14(23):R1014-R1027 with Di Talia et al. 2007.
+  - id: ref-jorgensen-tyers-2004-growth-division.record#t6
+    text_en: The Di Talia et al. 2007 paper "The effects of molecular noise and size control on variability in the budding yeast cell cycle" (Nature 448:947-951, DOI 10.1038/nature06072) also resolves in Crossref.
+- statement: ref-jorgensen-tyers-2004-growth-division.asrp-use
+  revision: fdc68a7d5ca925b771bf5bb6ccd42f16f63bafac31932de1affdae5573a87abe
+  theses:
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t1
+    text_en: The yeast study's density-analysis report cites Di Talia 2007 and Jorgensen & Tyers 2004 to say that faster division giving smaller cells is "biologically coherent" in budding yeast.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t2
+    text_en: The paragraph of the yeast study's density-analysis report that cites Di Talia 2007 and Jorgensen & Tyers 2004 also cites the outside paper Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t3
+    text_en: The paragraph of the yeast study's density-analysis report that cites Di Talia 2007 and Jorgensen & Tyers 2004 also cites the outside paper Kato 2021 on area loss in dying cells.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t4
+    text_en: Di Talia 2007 and Jorgensen & Tyers 2004 cover textbook-level cell-size control.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t5
+    text_en: Di Talia 2007 and Jorgensen & Tyers 2004 say nothing about any field.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t6
+    text_en: The plasma and plant studies cite no outside literature in the files read.
+  - id: ref-jorgensen-tyers-2004-growth-division.asrp-use#t7
+    text_en: In the files read, the only DOIs in the plasma and plant studies are ASRP's own OSF records.

@@ -1,0 +1,85 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-forecasting-banchenko-technology
+statements:
+- statement: pub-forecasting-banchenko-technology.doi
+  revision: d4e37dc1605ba07242029716394170300b8c6e3ba095b8f4df9e1c6c6a248efe
+  theses:
+  - id: pub-forecasting-banchenko-technology.doi#t1
+    text_en: The Forecasting (Banchenko-Technology) article in the Japan Journal of Research has DOI 10.33425/2690-8077.1119.
+  - id: pub-forecasting-banchenko-technology.doi#t2
+    text_en: The Forecasting (Banchenko-Technology) article has ResearchGate identifier 381995064.
+- statement: pub-forecasting-banchenko-technology.published-2024
+  revision: cf192aa7f9a89d4cc662fd47efc7ae157c55d363cc8e4e9b021cf662603ba15b
+  theses:
+  - id: pub-forecasting-banchenko-technology.published-2024#t1
+    text_en: 'Publication #5 (Forecasting / Banchenko-Technology) has DOI 10.33425/2690-8077.1119.'
+  - id: pub-forecasting-banchenko-technology.published-2024#t2
+    text_en: 'Publication #5 (Forecasting / Banchenko-Technology) is dated 2024.'
+- statement: pub-forecasting-banchenko-technology.submit-accept-publish-2024
+  revision: 8fb845f70dccbae3b495f541d2f44494931bc7bc726606065b0880b4922c0504
+  theses:
+  - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t1
+    text_en: Paper 2 (forecasting methodology) was received on 2024-06-21.
+  - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t2
+    text_en: Paper 2 (forecasting methodology) was accepted on 2024-06-30.
+  - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024#t3
+    text_en: Paper 2 (forecasting methodology) was published on 2024-07-04.
+- statement: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020
+  revision: 01c7b38c7f2dc4d89e7349ee5fc99d12ce906f2a38fb1817a9b7dca0940c4c1d
+  theses:
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t1
+    text_en: The paper describes observations of 'ordinary dreams' in a group of 15 (Figures 1-3).
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t2
+    text_en: The paper's observations of 'ordinary dreams' span October 2017 to 2020 (Figures 1-3).
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t3
+    text_en: The paper identifies 13 January 2018 as an example of dream 'bursts', when 5 of 15 had a dream.
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t4
+    text_en: The paper states that the dream 'bursts' 'cannot be explained in any way from the point of view of probability theory'.
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t5
+    text_en: The paper states that 'presumably the signal is external' when discussing the dream 'bursts'.
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t6
+    text_en: The paper prints no test of the dream 'bursts' against chance.
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t7
+    text_en: The paper's 'beacons of time' about 30 years back come from the series of 'ordinary dreams' observations.
+  - id: pub-forecasting-banchenko-technology.dream-activity-series-2017-2020#t8
+    text_en: The paper's 'beacons of time' about 70-80 years back come from the series of 'ordinary dreams' observations.
+- statement: pub-forecasting-banchenko-technology.four-hypotheses
+  revision: 3339375b1586b96c8778cc42154bc98a068e2f9d1a7418ebf52685d75f606467
+  theses:
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t1
+    text_en: The Banchenko Technology forecasting paper offers four mechanism hypotheses.
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t2
+    text_en: The Banchenko Technology forecasting paper tests none of its mechanism hypotheses.
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t3
+    text_en: The Banchenko Technology forecasting paper hypothesizes that the planet is a superorganism (Gaia, Lovelock 1989).
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t4
+    text_en: The Banchenko Technology forecasting paper hypothesizes that the brain is an H-field antenna with 'brain sand' as a hyperbolic lens (Pavlov, Kokarev et al. 2012).
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t5
+    text_en: The Banchenko Technology forecasting paper proposes a mechanism hypothesis involving simulation theory (Vopson 2023) and 'consciousness strings'.
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t6
+    text_en: The Banchenko Technology forecasting paper proposes multidimensional consciousness as a mechanism hypothesis.
+  - id: pub-forecasting-banchenko-technology.four-hypotheses#t7
+    text_en: The Banchenko Technology forecasting paper says of the proposed mechanisms that 'this concept requires further research and verification'.
+- statement: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
+  revision: 8b14e641d8cb96fc92be11bff4654633c5a401fc26b2ef29095b5ba5f1cbf8d8
+  theses:
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t1
+    text_en: For 'event predictability', the paper leans on three outside reviews.
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t2
+    text_en: The paper paraphrases the abstracts of the outside reviews on 'event predictability' at length.
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t3
+    text_en: One of the paper's outside reviews for 'event predictability' is Cardeña 2018 (American Psychologist 73(5):663-677).
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t4
+    text_en: One of the paper's outside reviews for 'event predictability' is Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93).
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t5
+    text_en: One of the paper's outside reviews for 'event predictability' is Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188).
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t6
+    text_en: The Bem, Tressoldi, Rabeyron and Duggan 2015 review covers 90 experiments.
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t7
+    text_en: The Bem, Tressoldi, Rabeyron and Duggan 2015 review reports z = 6.40.
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t8
+    text_en: The Bem, Tressoldi, Rabeyron and Duggan 2015 review reports Hedges g = 0.09.
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t9
+    text_en: The paper's in-text numbers are shifted by one against the reference list, with the Bem passage correctly marked [36].
+  - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t10
+    text_en: The paper marks the Mossbridge passage [35].

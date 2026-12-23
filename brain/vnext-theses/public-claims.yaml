@@ -1,0 +1,89 @@
+format: asrp.memory/vnext-theses-1
+entity: public-claims
+statements:
+- statement: public-claims.algorithm-health-title-2023
+  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  theses:
+  - id: public-claims.algorithm-health-title-2023#t1
+    text_en: The ASRP.media explainer title dated 2023-09-15 describes the Banchenko Algorithm as a method for stimulating lucid dreaming.
+  - id: public-claims.algorithm-health-title-2023#t2
+    text_en: The ASRP.media explainer title dated 2023-09-15 claims that the Banchenko Algorithm "has a positive impact on health".
+  - id: public-claims.algorithm-health-title-2023#t3
+    text_en: The ASRP.media explainer dated 2023-09-15 was live on asrp.media 2026-11-21.
+  - id: public-claims.algorithm-health-title-2023#t4
+    text_en: The claimed positive impact on health of the Banchenko Algorithm in the ASRP.media explainer title dated 2023-09-15 is not supported by clinical evidence.
+- statement: public-claims.love-state-postpartum-2024
+  revision: 17e007b1bfd389870e5fd549d4e8807dd9a0f46b1b1a7448f3cdffbeda9cdeb9
+  theses:
+  - id: public-claims.love-state-postpartum-2024#t1
+    text_en: 'Public claim (ASRP.media conversation, 2024-10-06): "Porting the state of love" could help mothers with postpartum depression.'
+  - id: public-claims.love-state-postpartum-2024#t2
+    text_en: 'Public claim (tooltip in the ASRP.media conversation, 2024-10-06): The outside method can "halt or reverse neurodegeneration".'
+  - id: public-claims.love-state-postpartum-2024#t3
+    text_en: The claim that "porting the state of love" could help mothers with postpartum depression is unsupported by clinical evidence.
+  - id: public-claims.love-state-postpartum-2024#t4
+    text_en: The tooltip's claim that the outside method can "halt or reverse neurodegeneration" is unsupported by clinical evidence.
+- statement: public-claims.inspira-x-clinical-validation-2026
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
+  theses:
+  - id: public-claims.inspira-x-clinical-validation-2026#t1
+    text_en: 'Public claim (ASRP.science article title, record 2026-04-11, live 2026-11-21): The title describes the work as "Clinical Validation of the Inspira-X System".'
+  - id: public-claims.inspira-x-clinical-validation-2026#t2
+    text_en: 'Public claim (ASRP.science Inspira-X article abstract, record 2026-04-11, live 2026-11-21): The abstract reports "high effectiveness of the device''s corrective impact" for the Inspira-X System.'
+- statement: public-claims.induction-leading-method-2024
+  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  theses:
+  - id: public-claims.induction-leading-method-2024#t1
+    text_en: The public claims cited for the Banchenko Algorithm (ASRP.media ASRPART interview, 2024-12-18; tproger.ru, 2024-12-09) include the description “the leading method in this field” for lucid-dream induction.
+  - id: public-claims.induction-leading-method-2024#t2
+    text_en: The public claims cited for the Banchenko Algorithm (ASRP.media ASRPART interview, 2024-12-18; tproger.ru, 2024-12-09) include the description of the algorithm as a stable induction method.
+  - id: public-claims.induction-leading-method-2024#t3
+    text_en: The public claims cited for the Banchenko Algorithm (ASRP.media ASRPART interview, 2024-12-18; tproger.ru, 2024-12-09) describe its early results as promising.
+- statement: public-claims.hyperbolic-no-dark-matter-2025
+  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  theses:
+  - id: public-claims.hyperbolic-no-dark-matter-2025#t1
+    text_en: In the 2025-03-12 ASRP.media interview, the hyperbolic-field theorist states, "There is no dark matter".
+  - id: public-claims.hyperbolic-no-dark-matter-2025#t2
+    text_en: In the 2025-03-12 ASRP.media interview, the hyperbolic-field theorist states, "there is a new fundamental interaction, which we have named hyperbolic".
+  - id: public-claims.hyperbolic-no-dark-matter-2025#t3
+    text_en: The 2025-03-12 ASRP.media interview with the hyperbolic-field theorist presents pyramids as field "lenses".
+  - id: public-claims.hyperbolic-no-dark-matter-2025#t4
+    text_en: The 2025-03-12 ASRP.media interview with the hyperbolic-field theorist refers to thrust without useful mass.
+- statement: public-claims.journal-peer-reviewed
+  revision: 8433f20c69f72163eaa2b0b12a3cc479fcbd50e1dd77305b0334f32d4082e48c
+  theses:
+  - id: public-claims.journal-peer-reviewed#t1
+    text_en: 'Public claim (asrp.tech projects page, crawl 2026-07-09): ASRP.science is described as a "Peer-reviewed scientific journal".'
+  - id: public-claims.journal-peer-reviewed#t2
+    text_en: 'Public claim (asrp.tech projects page, crawl 2026-07-09): ASRP.science is described as a research platform.'
+- statement: public-claims.media-medical-title
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
+  theses:
+  - id: public-claims.media-medical-title#t1
+    text_en: 'Public claim (asrp.media landing page, crawl 2026-07-09 and again live 2026-11-21): The landing page title reads "Scientific Articles on the Latest Medical Brain Research".'
+  - id: public-claims.media-medical-title#t2
+    text_en: 'Public claim (asrp.media landing page, crawl 2026-07-09 and again live 2026-11-21): The landing page hero reads "Medical Scientific Articles on Brain Research".'
+- statement: public-claims.media-13-languages-100-articles
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
+  theses:
+  - id: public-claims.media-13-languages-100-articles#t1
+    text_en: The school landing page's cross-promotion block says ASRP.media has "13 languages".
+  - id: public-claims.media-13-languages-100-articles#t2
+    text_en: The school landing page's cross-promotion block says ASRP.media has "100+ articles".
+  - id: public-claims.media-13-languages-100-articles#t3
+    text_en: The school landing page's cross-promotion block says ASRP.media has "23+ authors".
+- statement: public-claims.neurointerface-partner-logo-2024
+  revision: 6d80705d1fafa443cf79db872ee639a780cc67e114a7d2f80a1f69d91d13f833
+  theses:
+  - id: public-claims.neurointerface-partner-logo-2024#t1
+    text_en: The 2024-12-18 ASRP.media ASRPART interview includes a partner-logo strip with a neurointerface maker.
+  - id: public-claims.neurointerface-partner-logo-2024#t2
+    text_en: The 2024-12-18 ASRP.media ASRPART interview says the ASRPART project uses portable neurointerfaces from the maker featured in the partner-logo strip.
+- statement: public-claims.first-media-interviews-2023
+  revision: b7e97c51d0b73c265a4e37dd9f15caa321d67b9bbb2796f00312226d73d5a613
+  theses:
+  - id: public-claims.first-media-interviews-2023#t1
+    text_en: 'Public claim (ASRP.media, 2023): ASRP.media interviewed outside dream researchers Schredl, Raduga, Dorokhov and Blokhin in 2023.'
+  - id: public-claims.first-media-interviews-2023#t2
+    text_en: 'Public claim (ASRP.media, 2023): ASRP.media interviewed outside dream researchers Gorelik, Erlacher and an anthropologist in 2023.'

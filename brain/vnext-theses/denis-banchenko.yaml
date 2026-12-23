@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: denis-banchenko
+statements:
+- statement: denis-banchenko.childhood-reading
+  revision: 086be746a38e2961f4d0dcd2cb6f96eba9b0dc7d12de11db18dfa404203c27ba
+  theses:
+  - id: denis-banchenko.childhood-reading#t1
+    text_en: The author says he read Soviet popular-science magazines as a child.
+  - id: denis-banchenko.childhood-reading#t2
+    text_en: The author says he was fascinated by brochures of the Znanie publishing house.
+  - id: denis-banchenko.childhood-reading#t3
+    text_en: The author says his first brochure from the Znanie publishing house was on the destroyer 'Eldridge' in the 'Question Mark' series.
+- statement: denis-banchenko.long-term-uap-interest
+  revision: cccbf4c7cf3b05ee920076473ab8623e21983967ed3d99170e0e0fedad9f0e41
+  theses:
+  - id: denis-banchenko.long-term-uap-interest#t1
+    text_en: The author says that after the childhood event he 'immersed himself in the topic completely'.
+  - id: denis-banchenko.long-term-uap-interest#t2
+    text_en: The author says that years after the childhood event he studied the Arecibo-reply issue 'as part of a serious scientific study'.

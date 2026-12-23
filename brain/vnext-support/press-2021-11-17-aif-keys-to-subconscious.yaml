@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: press-2021-11-17-aif-keys-to-subconscious
 rows:
 - statement: press-2021-11-17-aif-keys-to-subconscious.what
@@ -42,49 +42,321 @@ rows:
   position: 0
   revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
   source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t1
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t2
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t3
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t4
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t5
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t6
+  note: 'pointer off: line 25'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: source
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-3ad035678d09b4c62fc2c390f5e36bedd1eaea4465738a408880ddf2228b3112
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t7
+  note: 'pointer off: line 21'
 - statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
   slot: also
   position: 0
   revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
   source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t1
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t2
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t3
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t4
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t5
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t6
+  note: 'pointer off: line 25'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 0
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-f657abc62e829b2c17bcd938885c20c7e2ed687bbfbea906a4265593c4d45bef
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t7
 - statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
   slot: also
   position: 1
   revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
   source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L17
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t1
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t2
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t3
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t4
+  note: 'pointer off: line 17'
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t5
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t6
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 1
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-4eefc633dc32e09b3da179072ce0236f9676aca980bda24a03df629d493cfba0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t7
+  note: 'pointer off: line 21'
 - statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
   slot: also
   position: 2
   revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
   source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L41
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t1
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t2
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t3
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t4
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t5
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t6
+- statement: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  slot: also
+  position: 2
+  revision: 4cdc3d7dd0f7a42b5bb66da1c6aeefe0fb25643829db51af11d05d80266f8103
+  source_id: s-7ae853ae75eb577ecd35a3f727cf6fe1d1acc2b349fdd6332d6468ff9c915241
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: press-2021-11-17-aif-keys-to-subconscious.banchenko-claims#t7
 - statement: press-2021-11-17-aif-keys-to-subconscious.dali-pushkin
   slot: source
   position: 0

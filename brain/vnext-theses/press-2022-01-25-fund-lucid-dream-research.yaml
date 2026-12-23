@@ -1,0 +1,52 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2022-01-25-fund-lucid-dream-research
+statements:
+- statement: press-2022-01-25-fund-lucid-dream-research.what
+  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  theses:
+  - id: press-2022-01-25-fund-lucid-dream-research.what#t1
+    text_en: digital-report.ru published an essay by Denis Banchenko on 2022-01-25.
+  - id: press-2022-01-25-fund-lucid-dream-research.what#t2
+    text_en: The original 2022-01-25 digital-report.ru essay by Denis Banchenko was found manually.
+  - id: press-2022-01-25-fund-lucid-dream-research.what#t3
+    text_en: The archive marks the original 2022-01-25 digital-report.ru essay by Denis Banchenko live on 2026-07-10.
+  - id: press-2022-01-25-fund-lucid-dream-research.what#t4
+    text_en: The 2022-01-25 digital-report.ru essay by Denis Banchenko is an authored piece in an outside outlet.
+  - id: press-2022-01-25-fund-lucid-dream-research.what#t5
+    text_en: The 2022-01-25 digital-report.ru essay by Denis Banchenko is not independent reporting about ASRP.
+- statement: press-2022-01-25-fund-lucid-dream-research.history-refs
+  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  theses:
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t1
+    text_en: The essay references Hervey de Saint-Denys’s 1867 French book on dreams and how to direct them.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t2
+    text_en: The essay gives the title of Hervey de Saint-Denys’s 1867 French book in translation.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t3
+    text_en: The essay references Freud’s "Die Traumdeutung" (1900).
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t4
+    text_en: The essay references Frederik van Eeden’s 1913 "A Study of Dreams" in connection with the term "lucid dream".
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t5
+    text_en: The original of Frederik van Eeden’s 1913 "A Study of Dreams" gives a count of 352 dreams.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t6
+    text_en: The essay gives 52 as the number of dreams in Frederik van Eeden’s 1913 "A Study of Dreams".
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t7
+    text_en: The essay references historian Jacqueline Carroy’s "Nuits savantes".
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t8
+    text_en: The essay cites the PLOS ONE paper on galantamine only by a link to 10.1371/journal.pone.0201246.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t9
+    text_en: Crossref lists LaBerge, LaMarca, Baird as the authors of 10.1371/journal.pone.0201246.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t10
+    text_en: Crossref gives 2018 as the year for 10.1371/journal.pone.0201246.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t11
+    text_en: The essay cites the Current Biology paper on real-time dialogue only by a link to 10.1016/j.cub.2021.01.026.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t12
+    text_en: Crossref lists Konkoly et al. for 10.1016/j.cub.2021.01.026.
+  - id: press-2022-01-25-fund-lucid-dream-research.history-refs#t13
+    text_en: Crossref gives 2021 as the year for 10.1016/j.cub.2021.01.026.
+- statement: press-2022-01-25-fund-lucid-dream-research.obe-claim
+  revision: ac8575271685762487bd6085d09787f7907d4c1040ca21ac2c72d5b1d9b256a2
+  theses:
+  - id: press-2022-01-25-fund-lucid-dream-research.obe-claim#t1
+    text_en: The essay says scientific articles describe subjects who after a lucid dream "recounted with remarkable accuracy" an adjacent room they had never entered.
+  - id: press-2022-01-25-fund-lucid-dream-research.obe-claim#t2
+    text_en: The essay gives no reference for the claim about subjects recounting an adjacent room they had never entered after a lucid dream.

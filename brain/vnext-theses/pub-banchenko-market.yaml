@@ -1,0 +1,70 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-banchenko-market
+statements:
+- statement: pub-banchenko-market.full-text-located
+  revision: 3c08f6a9173374f561654dd995ce51bcd5ba621349f9c3af8cbd8327f6c053ac
+  theses:
+  - id: pub-banchenko-market.full-text-located#t1
+    text_en: The full text of the article is available in the memory sources as a PDF in the axionetic-art study's docs folder.
+  - id: pub-banchenko-market.full-text-located#t2
+    text_en: The full-text article PDF in the axionetic-art study's docs folder has 27 pages.
+  - id: pub-banchenko-market.full-text-located#t3
+    text_en: The body of the full-text article PDF in the axionetic-art study's docs folder is in English.
+  - id: pub-banchenko-market.full-text-located#t4
+    text_en: The abstract of the full-text article PDF in the axionetic-art study's docs folder is in Russian.
+  - id: pub-banchenko-market.full-text-located#t5
+    text_en: The full-text article PDF in the axionetic-art study's docs folder has 48 references.
+  - id: pub-banchenko-market.full-text-located#t6
+    text_en: The full-text article PDF in the axionetic-art study's docs folder lists six authors.
+  - id: pub-banchenko-market.full-text-located#t7
+    text_en: The axionetic-art study's reports folder holds a README for the article.
+  - id: pub-banchenko-market.full-text-located#t8
+    text_en: The axionetic-art study's reports folder holds two figures for the article.
+  - id: pub-banchenko-market.full-text-located#t9
+    text_en: The axionetic-art study's reports folder holds nothing else for the article besides the README and figures.
+- statement: pub-banchenko-market.induction-result-as-restated
+  revision: c687526e5c4693cc44ecf7485bd5046dd5fdf55d2cadc90ea116cb3006b53bc0
+  theses:
+  - id: pub-banchenko-market.induction-result-as-restated#t1
+    text_en: The article's restatement of the 2023 induction pilot reports 18 participants.
+  - id: pub-banchenko-market.induction-result-as-restated#t2
+    text_en: The article's restatement of the 2023 induction pilot says that 7 participants were able to achieve a lucid dream state.
+  - id: pub-banchenko-market.induction-result-as-restated#t3
+    text_en: The article's restatement of the 2023 induction pilot says that 5 participants achieved a lucid dream state 2 to 6 times during the study.
+  - id: pub-banchenko-market.induction-result-as-restated#t4
+    text_en: Table 2 of the induction paper gives counts of 6, 3, 3, 3, 2 for five people.
+  - id: pub-banchenko-market.induction-result-as-restated#t5
+    text_en: Table 2 of the induction paper gives a count of one each for two people.
+  - id: pub-banchenko-market.induction-result-as-restated#t6
+    text_en: Table 2 of the induction paper matches the article's restatement of the 2023 induction pilot.
+- statement: pub-banchenko-market.weak-citations-herbs-foods
+  revision: 47b263c036faf045dfcf9f20661b3e9f36d76a94f805d184a1c51bc24d005786
+  theses:
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t1
+    text_en: The article describes Pouchong as a 'traditional Tibetan tea'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t2
+    text_en: The review of oolong tea chemistry cited for Pouchong (ref 25) does not support the article's health statement about Pouchong.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t3
+    text_en: The article refers to a '2012 green tea study'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t4
+    text_en: The source cited for the '2012 green tea study' (ref 28) is a 2008 web article.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t5
+    text_en: The cited web article (ref 28) does not support the article's health statement about green tea.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t6
+    text_en: The article refers to a '2011 mugwort study'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t7
+    text_en: The IUCN Red List entry cited for the '2011 mugwort study' (ref 29) covers Achillea millefolium, a different plant from mugwort.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t8
+    text_en: The cited IUCN Red List entry (ref 29) does not support the article's health statement about mugwort.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t9
+    text_en: The Wikipedia page cited for galangal (ref 27) does not support the article's health statement about galangal.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t10
+    text_en: The article claims egg yolks, bananas, dairy, nuts and oatmeal 'can promote the induction of lucid dreams'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t11
+    text_en: There is no study behind the article's claim that egg yolks, bananas, dairy, nuts and oatmeal 'can promote the induction of lucid dreams'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t12
+    text_en: The article claims that a genetic-code diet helps 'more effective generation of lucid dreams'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t13
+    text_en: There is no study behind the article's claim that a genetic-code diet helps 'more effective generation of lucid dreams'.
+  - id: pub-banchenko-market.weak-citations-herbs-foods#t14
+    text_en: The article adds that 'these products do not guarantee the induction of lucid dreaming'.

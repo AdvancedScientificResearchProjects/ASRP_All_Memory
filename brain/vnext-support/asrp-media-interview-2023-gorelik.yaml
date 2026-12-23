@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-interview-2023-gorelik
 rows:
 - statement: asrp-media-interview-2023-gorelik.what
@@ -9,10 +9,77 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L107
+  thesis: asrp-media-interview-2023-gorelik.what#t1
+  note: 'pointer off: line 98'
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t2
+  note: 'pointer off: line 98'
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t3
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t4
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t5
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t6
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: source
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-539c707644dc25d54f5d42e95270db725d6fc4d2e717e7f4c1a5f0e55667d9fa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t7
 - statement: asrp-media-interview-2023-gorelik.what
   slot: also
   position: 0
@@ -21,10 +88,76 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L78
+  thesis: asrp-media-interview-2023-gorelik.what#t1
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t2
+  note: 'pointer off: line 67'
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t3
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t4
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t5
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t6
+- statement: asrp-media-interview-2023-gorelik.what
+  slot: also
+  position: 0
+  revision: 1f8be004865e807beec6672d1b8f056b39188bb9bd6f2d6c5f045b93cbe7c686
+  source_id: s-d946aff6bfd363f4e17bcf6641690863c912f998e040145255c759a2a82828f7
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.what#t7
 - statement: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream
   slot: source
   position: 0
@@ -35,8 +168,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L24
+  thesis: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t1
+- statement: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream
+  slot: source
+  position: 0
+  revision: 0c04c441e6ba225f0922af9de26db0823489dbe4b0886545fa28d8c033dd4dbc
+  source_id: s-356153f57849a4805c3f972bc8ad806f4d44f132514f8c88a790000ce1b6d33a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t2
+- statement: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream
+  slot: source
+  position: 0
+  revision: 0c04c441e6ba225f0922af9de26db0823489dbe4b0886545fa28d8c033dd4dbc
+  source_id: s-356153f57849a4805c3f972bc8ad806f4d44f132514f8c88a790000ce1b6d33a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.skeptic-on-shared-dream#t3
 - statement: asrp-media-interview-2023-gorelik.rhythms-accepted
   slot: source
   position: 0
@@ -47,8 +201,62 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L25
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t1
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  slot: source
+  position: 0
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t2
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  slot: source
+  position: 0
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t3
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  slot: source
+  position: 0
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t4
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  slot: source
+  position: 0
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t5
+- statement: asrp-media-interview-2023-gorelik.rhythms-accepted
+  slot: source
+  position: 0
+  revision: 63456ff9adf98e85f96fc89c8e0250dd74971b7bf2cd8ef931082ed2f514e81d
+  source_id: s-d97ccfde4e12af1e5f441b2727e3b0f92e48fee5677b7b1d652be82c6e9f35c5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.rhythms-accepted#t6
 - statement: asrp-media-interview-2023-gorelik.astrology-no
   slot: source
   position: 0
@@ -59,8 +267,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L55
+  thesis: asrp-media-interview-2023-gorelik.astrology-no#t1
+- statement: asrp-media-interview-2023-gorelik.astrology-no
+  slot: source
+  position: 0
+  revision: 19da0f6cbaff38bbc13771bea24c772bf7b1c728e18ad30b9dfc25b968f43fb0
+  source_id: s-4f6953b78175a70b04f99e64a2c6f07a0be32758ae74b579723eac959d2a0ab3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-gorelik.astrology-no#t2
 - statement: asrp-media-interview-2023-gorelik.do-not-gamble
   slot: source
   position: 0

@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: embedded-systems
+statements:
+- statement: embedded-systems.catalogue-card-2026-07-09
+  revision: 0d5030aefb065dcb9c2898bcad6f89579343234ea00d2424f6b34bae540b6a6d
+  theses:
+  - id: embedded-systems.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue card 'Programming of Embedded Systems' covers C/C++ for Arduino, ESP32 and STM32.
+  - id: embedded-systems.catalogue-card-2026-07-09#t2
+    text_en: The card showed 0 lessons on 2026-07-09.
+  - id: embedded-systems.catalogue-card-2026-07-09#t3
+    text_en: The card showed 0 students on 2026-07-09.
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  theses:
+  - id: embedded-systems.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Programming of Embedded Systems" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: embedded-systems.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as engineering stack and the frame as technical.
+  - id: embedded-systems.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is a multi-module programme of 15 modules.
+  - id: embedded-systems.public-catalog-entry-2026-12-21#t4
+    text_en: Per the school page the course has 52 lessons.

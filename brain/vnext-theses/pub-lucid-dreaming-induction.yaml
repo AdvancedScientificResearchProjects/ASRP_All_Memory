@@ -1,0 +1,232 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-lucid-dreaming-induction
+statements:
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  theses:
+  - id: pub-lucid-dreaming-induction.date-2023-vs-2022#t1
+    text_en: The publisher gives 2023-03-24 as the publication date for DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.date-2023-vs-2022#t2
+    text_en: Crossref lists 2022 for the issued field of DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.date-2023-vs-2022#t3
+    text_en: Crossref lists 2022 for the published-online field of DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.date-2023-vs-2022#t4
+    text_en: The publisher and Crossref disagree on the publication year for DOI 10.15761/JBN.1000134.
+- statement: pub-lucid-dreaming-induction.published-2023
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  theses:
+  - id: pub-lucid-dreaming-induction.published-2023#t1
+    text_en: 'The hub registry dates Publication #8, ''Lucid dreaming induction (Banchenko Algorithm)'', DOI 10.15761/JBN.1000134, to 2023-03.'
+  - id: pub-lucid-dreaming-induction.published-2023#t2
+    text_en: The report metadata gives 2023-03-24 as the publication date of 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.published-2023#t3
+    text_en: The Crossref API (read 2026-12-21) gives 2022 for the issued field of DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.published-2023#t4
+    text_en: The Crossref API (read 2026-12-21) gives 2022 for the published-online field of DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.published-2023#t5
+    text_en: The Crossref API (read 2026-12-21) gives 2023-05-19 as the record creation date for DOI 10.15761/JBN.1000134.
+  - id: pub-lucid-dreaming-induction.published-2023#t6
+    text_en: The publication year of 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, remains unreconciled between 2022 and 2023.
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  theses:
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t1
+    text_en: The lucid-dreaming induction article was received 2023-03-10.
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t2
+    text_en: The lucid-dreaming induction article was accepted 2023-03-21.
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t3
+    text_en: The lucid-dreaming induction article was published 2023-03-24.
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t4
+    text_en: The lucid-dreaming induction article appeared in Brain and Nerves (OAText).
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t5
+    text_en: The lucid-dreaming induction article appeared in Brain and Nerves (OAText) vol. 8.
+  - id: pub-lucid-dreaming-induction.submit-accept-publish-2023#t6
+    text_en: The lucid-dreaming induction article in Brain and Nerves (OAText) is cited as pp. 1-8.
+- statement: pub-lucid-dreaming-induction.sample-and-dropout
+  revision: 4111b551fab2aca4bbe5fd79287ed39860ee170deeb1a7ce9509f5bb4b3c00ff
+  theses:
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t1
+    text_en: The paper reports a group of 18 volunteers.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t2
+    text_en: The paper reports that the volunteers were on a 68-day course.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t3
+    text_en: The paper reports that 6 volunteers were men.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t4
+    text_en: The paper reports that 12 volunteers were women.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t5
+    text_en: The paper reports that the volunteers were aged 20 to 60.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t6
+    text_en: The paper reports that the volunteers lived in different countries.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t7
+    text_en: The paper reports that 11 volunteers dropped out before the midpoint of the course.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t8
+    text_en: The paper reports that 7 volunteers completed the course.
+  - id: pub-lucid-dreaming-induction.sample-and-dropout#t9
+    text_en: The paper's Table 1 marks 11 rows 'out'.
+- statement: pub-lucid-dreaming-induction.control-group-is-dropouts
+  revision: 5155bf465c133f9f3a21a9bac031966955537c1c328f46c7ac21b4f32748b7e4
+  theses:
+  - id: pub-lucid-dreaming-induction.control-group-is-dropouts#t1
+    text_en: On p. 5, the paper defines its main group as participants who completed the experiment and had induced lucid dreams.
+  - id: pub-lucid-dreaming-induction.control-group-is-dropouts#t2
+    text_en: On p. 5, the paper defines its 'control group' as the participants who dropped out.
+  - id: pub-lucid-dreaming-induction.control-group-is-dropouts#t3
+    text_en: The study had no randomised comparison group.
+  - id: pub-lucid-dreaming-induction.control-group-is-dropouts#t4
+    text_en: The study had no pre-defined comparison group.
+  - id: pub-lucid-dreaming-induction.control-group-is-dropouts#t5
+    text_en: The paper reports no data for the participants who dropped out.
+- statement: pub-lucid-dreaming-induction.lucid-dream-counts-table2
+  revision: 52533b50bd0a79c76a7dd777efb75d9c559a0bbaa10e2969705fdc27bc065a9b
+  theses:
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t1
+    text_en: The paper's Table 2 lists lucid-dream counts for the seven completers.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t2
+    text_en: The paper's Table 2 presents lucid-dream counts for the 68-day course, with two counts of 1 marked as recorded shortly after the course ended.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t3
+    text_en: The first completer listed in the paper's Table 2 has a lucid-dream count of 1, marked as recorded shortly after the course ended.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t4
+    text_en: The second completer listed in Table 2 has a lucid-dream count of 6.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t5
+    text_en: The third completer listed in Table 2 has a lucid-dream count of 3.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t6
+    text_en: The fourth completer listed in Table 2 has a lucid-dream count of 3.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t7
+    text_en: The fifth completer listed in Table 2 has a lucid-dream count of 3.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t8
+    text_en: The sixth completer listed in Table 2 has a lucid-dream count of 2.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t9
+    text_en: The last completer listed in the paper's Table 2 has a lucid-dream count of 1, marked as recorded shortly after the course ended.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t10
+    text_en: The lucid-dream counts in the paper's Table 2 total 19.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t11
+    text_en: The two lucid-dream counts of 1 in Table 2 are marked as recorded shortly after the end of the course.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t12
+    text_en: The two lucid-dream counts of 1 in Table 2 are marked as recorded on video, not in the journal.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t13
+    text_en: The paper gives practice adherence per person as days out of 68.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t14
+    text_en: The paper gives diet adherence of 39 to 68 days as an example of per-person practice adherence.
+  - id: pub-lucid-dreaming-induction.lucid-dream-counts-table2#t15
+    text_en: The paper gives breathing adherence of 32 to 43 days as an example of per-person practice adherence.
+- statement: pub-lucid-dreaming-induction.no-eeg-self-report
+  revision: 1aacfbee7a8571582992b9ec31ad2526c5509798038df46cb3bb605e11d5e05c
+  theses:
+  - id: pub-lucid-dreaming-induction.no-eeg-self-report#t1
+    text_en: The study used no EEG or other sleep recording.
+  - id: pub-lucid-dreaming-induction.no-eeg-self-report#t2
+    text_en: The study judged lucidity by self-report against Tholey's seven awareness criteria (Holzinger and Mayer 2020).
+  - id: pub-lucid-dreaming-induction.no-eeg-self-report#t3
+    text_en: The study's conclusions say the results 'can also be considered subjective'.
+  - id: pub-lucid-dreaming-induction.no-eeg-self-report#t4
+    text_en: The study's conclusions propose further work 'with application of the necessary equipment including EEG'.
+- statement: pub-lucid-dreaming-induction.ninety-ten-base-unstated
+  revision: 86f496812e425ee7c8727e5524be249c2c427500ddc2d5e0bc419f6dcf53219a
+  theses:
+  - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t1
+    text_en: On p. 7, discussing Figure 4, the lucid-dreaming induction paper says '90% of the participants experienced an improvement in sleep quality and more vivid dreams'.
+  - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t2
+    text_en: On p. 7, discussing Figure 4, the lucid-dreaming induction paper says '10% experienced increased anxiety'.
+  - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t3
+    text_en: The lucid-dreaming induction paper gives no base for the participant shares reported in connection with Figure 4.
+  - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t4
+    text_en: In the lucid-dreaming induction study, 10 % of the 7 completers is not a whole number of participants.
+  - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t5
+    text_en: The participant shares reported in connection with Figure 4 cannot be recomputed from the lucid-dreaming induction paper.
+- statement: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
+  revision: 7fd5d7d9063244ab464cb33b23f4405dc88ce261a7226986be353d1e7e93a3e6
+  theses:
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t1
+    text_en: The paper states twelve hypotheses.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t2
+    text_en: The paper's hypotheses include pineal calcification, endogenous DMT and melatonin, visual after-image work, interhemispheric finger exercises, and a low-sugar diet.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t3
+    text_en: The paper's hypotheses include chlorella/spirulina and methylmercury, daylight plus red light, and reality checks.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t4
+    text_en: The paper presents 10,000 steps forward as a hypothesis topic.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t5
+    text_en: The paper presents 10,000 steps backward as a hypothesis topic.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t6
+    text_en: The paper presents the combined 'Algorithm' as a hypothesis topic.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t7
+    text_en: The study reported in the paper did not measure any of its biological hypotheses.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t8
+    text_en: The paper's conclusions say the theobromine hypothesis 'was partially proven indirectly, but requires further research in laboratory conditions'.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t9
+    text_en: The paper's conclusions say hypotheses 2-7 received 'indirect confirmation'.
+  - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t10
+    text_en: The paper's discussion says 'Blood tests for hormone levels and general analysis did not reflect subsequent research results'.
+- statement: pub-lucid-dreaming-induction.routine-components
+  revision: 43ac32ecbd7ebdf2e8af8b9b1d86f1d7f02204d588c135950194d309d565c813
+  theses:
+  - id: pub-lucid-dreaming-induction.routine-components#t1
+    text_en: The paper lists breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, and a handwritten dream journal with markers, mandalas and text as parts of the routine.
+  - id: pub-lucid-dreaming-induction.routine-components#t2
+    text_en: The paper lists 10,000 steps forward as part of the routine.
+  - id: pub-lucid-dreaming-induction.routine-components#t3
+    text_en: The paper lists 10,000 steps backward as part of the routine.
+  - id: pub-lucid-dreaming-induction.routine-components#t4
+    text_en: The paper lists red light before sleep, shared viewing of media with discussion, and visual exercises with negative after-images as parts of the routine.
+  - id: pub-lucid-dreaming-induction.routine-components#t5
+    text_en: The paper lists an hourly ten-action reality check as part of the routine.
+  - id: pub-lucid-dreaming-induction.routine-components#t6
+    text_en: The paper lists daily self-measurements of 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio as parts of the routine.
+- statement: pub-lucid-dreaming-induction.pwb-five-of-seven
+  revision: 379edca8db1caee70b23046e9664f1d18fe040994243bc53672ad4e16dee7f78
+  theses:
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t1
+    text_en: The paper reports that a well-being questionnaire (34 + 16 + 18 items) was filled in.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t2
+    text_en: The paper reports that the well-being questionnaire was filled in over two months.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t3
+    text_en: Figure 2 of the paper shows the well-being questionnaire for five participants.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t4
+    text_en: The paper says lucid dreams 'statistically significantly coincide' with above-average self-assessment.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t5
+    text_en: The paper prints no test for the claimed association between lucid dreams and above-average self-assessment.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t6
+    text_en: The paper prints no statistic for the claimed association between lucid dreams and above-average self-assessment.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t7
+    text_en: The paper prints no p-value for the claimed association between lucid dreams and above-average self-assessment.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t8
+    text_en: The paper says the contents of the well-being questionnaire 'are not described'.
+  - id: pub-lucid-dreaming-induction.pwb-five-of-seven#t9
+    text_en: The paper says the processing of the well-being questionnaire data is not described.
+- statement: pub-lucid-dreaming-induction.remaining-11-misprint
+  revision: 645ceefd5c90d6bb60de7c7079bed11bce47b47302fe3775cb4ffcf4af677f2e
+  theses:
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t1
+    text_en: The paper says 18 volunteers started.
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t2
+    text_en: The paper says 11 volunteers dropped out before the midpoint.
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t3
+    text_en: The paper then says 'Of the remaining 11 participants, 7 completed the project'.
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t4
+    text_en: Subtracting the 11 dropouts from the 18 starters leaves 7 participants.
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t5
+    text_en: The paper's phrase 'remaining 11' is a misprint.
+  - id: pub-lucid-dreaming-induction.remaining-11-misprint#t6
+    text_en: The paper's counts of 11 dropouts and 7 completions agree given 18 starters.
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  theses:
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t1
+    text_en: 'The paper''s header for DOI 10.15761/JBN.1000134 prints ''Volume 8: 1-8''.'
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t2
+    text_en: The paper's header for DOI 10.15761/JBN.1000134 prints 'Brain Nerves, 2023'.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t3
+    text_en: The paper's header for DOI 10.15761/JBN.1000134 gives 2023-03-10 as the receipt date.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t4
+    text_en: The paper's header for DOI 10.15761/JBN.1000134 gives 2023-03-21 as the acceptance date.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t5
+    text_en: The paper's header for DOI 10.15761/JBN.1000134 gives 2023-03-24 as the publication date.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t6
+    text_en: The Crossref record for DOI 10.15761/JBN.1000134 (re-queried 2026-12-12) gives volume 6.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t7
+    text_en: The Crossref record for DOI 10.15761/JBN.1000134 (re-queried 2026-12-12) gives issue 2.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t8
+    text_en: The Crossref record for DOI 10.15761/JBN.1000134 (re-queried 2026-12-12) gives 2022 as the issued year.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t9
+    text_en: The Crossref record for DOI 10.15761/JBN.1000134 (re-queried 2026-12-12) gives 2022 as the online year.
+  - id: pub-lucid-dreaming-induction.volume-and-year-records-differ#t10
+    text_en: The conflicting volume and year in the paper and Crossref records for DOI 10.15761/JBN.1000134 remain unresolved.

@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-lai-2012-crystal-eeg
+statements:
+- statement: ref-lai-2012-crystal-eeg.record
+  revision: 5f88637484e1f75bd771d938d279e092edc8d92536e5b5d577bbf55eb14dfbb1
+  theses:
+  - id: ref-lai-2012-crystal-eeg.record#t1
+    text_en: Crossref lists the paper in the IEEE conference proceedings of the 2012 International Conference on Systems and Informatics, pp. 143-147.
+  - id: ref-lai-2012-crystal-eeg.record#t2
+    text_en: Crossref gives May 2012 as the publication date of the paper in the IEEE proceedings of the 2012 International Conference on Systems and Informatics, pp. 143-147.
+  - id: ref-lai-2012-crystal-eeg.record#t3
+    text_en: Crossref showed the paper in the 2012 International Conference on Systems and Informatics proceedings as cited once on 2026-11-20.
+  - id: ref-lai-2012-crystal-eeg.record#t4
+    text_en: The paper in the 2012 International Conference on Systems and Informatics proceedings is an outside work.

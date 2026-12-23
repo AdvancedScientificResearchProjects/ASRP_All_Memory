@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-voss-2009-lucid-dreaming
+statements:
+- statement: ref-voss-2009-lucid-dreaming.doi
+  revision: f605a9cd9d7dad183886f2a6692ebbc197be547b90e48b4eb7b4c82096629e7e
+  theses:
+  - id: ref-voss-2009-lucid-dreaming.doi#t1
+    text_en: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 has DOI 10.1093/sleep/32.9.1191.'
+  - id: ref-voss-2009-lucid-dreaming.doi#t2
+    text_en: Crossref verification on 2026-07-14 found that the title, author, and year match for DOI 10.1093/sleep/32.9.1191.
+  - id: ref-voss-2009-lucid-dreaming.doi#t3
+    text_en: 'Voss et al.''s "Lucid Dreaming: a State of Consciousness..." is described as an external classic.'
+  - id: ref-voss-2009-lucid-dreaming.doi#t4
+    text_en: 'Voss et al.''s "Lucid Dreaming: a State of Consciousness..." is cited in the axionetic-art reference DB.'
+  - id: ref-voss-2009-lucid-dreaming.doi#t5
+    text_en: 'Voss et al.''s "Lucid Dreaming: a State of Consciousness..." is NOT an ASRP work.'

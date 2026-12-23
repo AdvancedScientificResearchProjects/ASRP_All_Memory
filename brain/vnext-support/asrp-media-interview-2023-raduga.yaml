@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-interview-2023-raduga
 rows:
 - statement: asrp-media-interview-2023-raduga.what
@@ -23,8 +23,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L16
+  thesis: asrp-media-interview-2023-raduga.prevalence-88#t1
+- statement: asrp-media-interview-2023-raduga.prevalence-88
+  slot: source
+  position: 0
+  revision: 0f40c49186079091fe3dadad7a878aa84a30412cea82199a601c0bb124bacbaa
+  source_id: s-959894d4fd27230d3ba2c22e88260510e6c7ffa1cba9bc6eb3110ea80aaf5d14
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.prevalence-88#t2
+- statement: asrp-media-interview-2023-raduga.prevalence-88
+  slot: source
+  position: 0
+  revision: 0f40c49186079091fe3dadad7a878aa84a30412cea82199a601c0bb124bacbaa
+  source_id: s-959894d4fd27230d3ba2c22e88260510e6c7ffa1cba9bc6eb3110ea80aaf5d14
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.prevalence-88#t3
 - statement: asrp-media-interview-2023-raduga.niche-until-device
   slot: source
   position: 0
@@ -47,8 +68,29 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L20-24
+  thesis: asrp-media-interview-2023-raduga.alternative-reality-quote#t1
+- statement: asrp-media-interview-2023-raduga.alternative-reality-quote
+  slot: source
+  position: 0
+  revision: a3c1da303e21ad2a51af883495be263e4330517816484f5f1af2ce898b656d84
+  source_id: s-a828a001e0d80cf4d90c2110135cb9a9eb748a997415b2602077c813915af891
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.alternative-reality-quote#t2
+- statement: asrp-media-interview-2023-raduga.alternative-reality-quote
+  slot: source
+  position: 0
+  revision: a3c1da303e21ad2a51af883495be263e4330517816484f5f1af2ce898b656d84
+  source_id: s-a828a001e0d80cf4d90c2110135cb9a9eb748a997415b2602077c813915af891
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.alternative-reality-quote#t3
 - statement: asrp-media-interview-2023-raduga.researcher-count-question
   slot: source
   position: 0
@@ -59,5 +101,26 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L28-32
+  thesis: asrp-media-interview-2023-raduga.researcher-count-question#t1
+- statement: asrp-media-interview-2023-raduga.researcher-count-question
+  slot: source
+  position: 0
+  revision: d31c8ff9b009911200ecbf40b80dbc561dbf668e8d70822d63a9b7c39be47ab4
+  source_id: s-f22379082cdc5d3362dd264c1bf1c343c8fb21b8fbe2fb667bd6e8bdfeef7b35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.researcher-count-question#t2
+- statement: asrp-media-interview-2023-raduga.researcher-count-question
+  slot: source
+  position: 0
+  revision: d31c8ff9b009911200ecbf40b80dbc561dbf668e8d70822d63a9b7c39be47ab4
+  source_id: s-f22379082cdc5d3362dd264c1bf1c343c8fb21b8fbe2fb667bd6e8bdfeef7b35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: asrp-media-interview-2023-raduga.researcher-count-question#t3

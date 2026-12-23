@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: facebook-asrp-tech
+statements:
+- statement: facebook-asrp-tech.crosspost
+  revision: 56f95b812f3538f44d5dd8417042281fd1a35a3d622ada879084cee5d2e2177f
+  theses:
+  - id: facebook-asrp-tech.crosspost#t1
+    text_en: The Facebook page facebook.com/asrp.tech ('ASRP. AI technologies') is active.
+  - id: facebook-asrp-tech.crosspost#t2
+    text_en: The Facebook page facebook.com/asrp.tech ('ASRP. AI technologies') cross-posts content.
+  - id: facebook-asrp-tech.crosspost#t3
+    text_en: The Facebook page facebook.com/asrp.tech ('ASRP. AI technologies') has no unique content.

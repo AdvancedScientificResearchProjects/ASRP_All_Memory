@@ -1,0 +1,32 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-babcock-2024-superradiance
+statements:
+- statement: ref-babcock-2024-superradiance.record
+  revision: 66d8bad6d51f35e88ad6fd77b7cd69252c5be6f8ecaf4f36141dbdce5edf5985
+  theses:
+  - id: ref-babcock-2024-superradiance.record#t1
+    text_en: Crossref and PubMed (PMID 38641327) list the paper in The Journal of Physical Chemistry B 128(17):4035-4046.
+  - id: ref-babcock-2024-superradiance.record#t2
+    text_en: Crossref and PubMed (PMID 38641327) date the paper to 19 April 2024.
+  - id: ref-babcock-2024-superradiance.record#t3
+    text_en: Crossref lists 94 citing works for the paper indexed in PubMed as PMID 38641327 on 2026-11-20.
+- statement: ref-babcock-2024-superradiance.finding
+  revision: dc8ede42d5cdeb0e49eb27f7bc7d8b8fbf77014f340d845f297a2b02570ce5f8
+  theses:
+  - id: ref-babcock-2024-superradiance.finding#t1
+    text_en: The abstract reports a theoretical prediction of strongly superradiant states in organised networks of more than 10^5 tryptophan dipoles in microtubule architectures.
+  - id: ref-babcock-2024-superradiance.finding#t2
+    text_en: The abstract describes enhanced fluorescence quantum yield as "confirmed by our experiments" on tubulin structures at thermal equilibrium.
+  - id: ref-babcock-2024-superradiance.finding#t3
+    text_en: The abstract on superradiant tryptophan networks in microtubule architectures says nothing about consciousness, crystals or fields.
+- statement: ref-babcock-2024-superradiance.reading
+  revision: d66947406f13ac746a906330e02422aa2035360f1842b041ecb95ca960d25a62
+  theses:
+  - id: ref-babcock-2024-superradiance.reading#t1
+    text_en: The paper concerns collective optical (superradiant) states of tryptophan networks in protein architectures.
+  - id: ref-babcock-2024-superradiance.reading#t2
+    text_en: The paper on collective optical (superradiant) states of tryptophan networks in protein architectures does not concern mass superposition or gravity-related collapse.
+  - id: ref-babcock-2024-superradiance.reading#t3
+    text_en: The paper on collective optical states of tryptophan networks in protein architectures provides evidence about optics.
+  - id: ref-babcock-2024-superradiance.reading#t4
+    text_en: The paper on collective optical states of tryptophan networks in protein architectures provides no evidence about consciousness.

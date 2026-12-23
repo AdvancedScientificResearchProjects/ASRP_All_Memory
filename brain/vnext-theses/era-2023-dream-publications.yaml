@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: era-2023-dream-publications
+statements:
+- statement: era-2023-dream-publications.media-wave-2023
+  revision: f63f8ecc91dd7ccf4e5acefc65aa488f8c0d574a941b8b9b47585277abdd15a5
+  theses:
+  - id: era-2023-dream-publications.media-wave-2023#t1
+    text_en: 20 of 29 media-document folders carry a 2023 publication_date (metadata.yaml line 11).
+  - id: era-2023-dream-publications.media-wave-2023#t2
+    text_en: The 2023 media wave consists of dream and lucid-dreaming content.
+- statement: era-2023-dream-publications.media-chronology
+  revision: 2039741022c5a0be2b8564f76032285f9d7a90cd16cd53aa3affefa3b657781a
+  theses:
+  - id: era-2023-dream-publications.media-chronology#t1
+    text_en: Of 29 media articles with a publication_date, 20 are dated 2023.
+  - id: era-2023-dream-publications.media-chronology#t2
+    text_en: Of 29 media articles with a publication_date, 3 are dated 2024.
+  - id: era-2023-dream-publications.media-chronology#t3
+    text_en: Of 29 media articles with a publication_date, 6 are dated 2025.
+  - id: era-2023-dream-publications.media-chronology#t4
+    text_en: The media articles dated 2023 cover lucid-dreaming topics.
+  - id: era-2023-dream-publications.media-chronology#t5
+    text_en: The deep-tech items you-have-match, asrpart and hyperbolic fields fall in 2024-10 to 2025-12.
+  - id: era-2023-dream-publications.media-chronology#t6
+    text_en: The deep-tech items UAP interview, Blockjam and Dubna fall in 2024-10 to 2025-12.

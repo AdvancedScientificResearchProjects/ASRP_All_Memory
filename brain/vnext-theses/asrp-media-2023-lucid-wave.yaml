@@ -1,0 +1,160 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-2023-lucid-wave
+statements:
+- statement: asrp-media-2023-lucid-wave.nelin-interview
+  revision: a0df04413bc557a1c08bf8da72d277249ef1e702e5c494896d2e9a9634cd36b6
+  theses:
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t1
+    text_en: The interview "Exiting the sandbox" (2023-05-18) is with a Russian-language author of lucid-dream fiction and courses.
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t2
+    text_en: The interview "Exiting the sandbox" (2023-05-18) defines the "Sandbox" as the dreamer's inner personal world inside a lucid dream.
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t3
+    text_en: The interview "Exiting the sandbox" (2023-05-18) lists "archetypal locations" from dream-hacker maps (Bridge, Arena, Eternal City and others).
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t4
+    text_en: The interview "Exiting the sandbox" (2023-05-18) lists portal techniques.
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t5
+    text_en: In both the English and the Russian text of "Exiting the sandbox" (2023-05-18), all three answers are labelled with a different person's name (the interviewee of another article).
+  - id: asrp-media-2023-lucid-wave.nelin-interview#t6
+    text_en: The attribution of the answers in "Exiting the sandbox" (2023-05-18) to another article's interviewee is identified as an editing or migration error.
+- statement: asrp-media-2023-lucid-wave.algorithm-explainer
+  revision: 779b0e13e61ae4785f79a5c07788398eadc2b2b14d2417d484b49e3276174ee8
+  theses:
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t1
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) lists seven components of the method.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t2
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) lists special diet, daily routine, breathing practices, motor activity, and hand and visual exercises as components of the method.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t3
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) lists a dream diary as a component of the method.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t4
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) lists "repeating 10 unreal actions and checking for reality" as a component of the method.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t5
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) says the method needs no prior training.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t6
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) says the method can be combined with everyday duties.
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t7
+    text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) ends with "benefits for your physical and psychological well-being".
+  - id: asrp-media-2023-lucid-wave.algorithm-explainer#t8
+    text_en: The title of the explainer "The Banchenko Algorithm..." (2023-09-15) says "positive impact on health".
+- statement: asrp-media-2023-lucid-wave.prestigious-journal-wording
+  revision: 0a1f4e6f69c3af23c95ae291be51eb4e9801cc13b4072f2ecfe296c18f985861
+  theses:
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t1
+    text_en: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British scientific journal 'Brain and Nerves'".
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t2
+    text_en: The tproger texts say "an article from a British journal" about the induction study publication.
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t3
+    text_en: The induction study paper is in Brain and Nerves (OAText).
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t4
+    text_en: The DOI of the induction study paper in Brain and Nerves is 10.15761/JBN.1000134.
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t5
+    text_en: The induction study paper's publication metadata was Crossref-checked 2026-11-20.
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t6
+    text_en: The issue of Brain and Nerves carrying the induction study paper is dated 2022.
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t7
+    text_en: Brain and Nerves is an open-access publisher's journal.
+  - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t8
+    text_en: The dream-dictionary explainer uses its own adjective "prestigious" to describe Brain and Nerves.
+- statement: asrp-media-2023-lucid-wave.dream-dictionary-bot
+  revision: 0fcc871246a88c92e1ba6ee8cdd7064962602aad33969cc59a9e6e2efabbe214
+  theses:
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t1
+    text_en: The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t2
+    text_en: The dream-dictionary explainer says the Arcanum12th Telegram bot stores dreams.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t3
+    text_en: The dream-dictionary explainer says the Arcanum12th Telegram bot keeps statistics.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t4
+    text_en: The dream-dictionary explainer says the Arcanum12th Telegram bot compares a user's dreams with those of other users.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t5
+    text_en: The dream-dictionary explainer says the Arcanum12th Telegram bot shows shared symbols.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t6
+    text_en: The dream-dictionary explainer says the Arcanum12th Telegram bot "can also draw your attention to suppressed emotional state or stress".
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t7
+    text_en: The gadgets explainer (2023-09-20) dates the release of the Arcanum12th Telegram bot to 2023.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t8
+    text_en: The gadgets explainer (2023-09-20) lists the Arcanum12th Telegram bot ninth.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t9
+    text_en: The gadgets explainer (2023-09-20) lists masks, EEG headbands, audio devices, apps and trackers among the entries preceding the Arcanum12th Telegram bot.
+  - id: asrp-media-2023-lucid-wave.dream-dictionary-bot#t10
+    text_en: The gadgets explainer (2023-09-20) also lists smart masks, VR and "dream manipulation devices" before the Arcanum12th Telegram bot.
+- statement: asrp-media-2023-lucid-wave.history-explainers
+  revision: 6c6d5389a617b1dd0ba0ed8bb436a3a21f5a8b50712da33bc501f28d39f26452
+  theses:
+  - id: asrp-media-2023-lucid-wave.history-explainers#t1
+    text_en: The corpus contains four history explainers of September 2023.
+  - id: asrp-media-2023-lucid-wave.history-explainers#t2
+    text_en: '"The history of lucid dreaming research" (2023-09-16) covers Freud and LaBerge.'
+  - id: asrp-media-2023-lucid-wave.history-explainers#t3
+    text_en: '"Stephen LaBerge" (2023-09-27) covers MILD, reality checks and wake-back-to-sleep.'
+  - id: asrp-media-2023-lucid-wave.history-explainers#t4
+    text_en: One September 2023 history explainer covers Aristotle (2023-09-17).
+  - id: asrp-media-2023-lucid-wave.history-explainers#t5
+    text_en: One September 2023 history explainer covers Ibn al-Haytham (2023-09-21).
+  - id: asrp-media-2023-lucid-wave.history-explainers#t6
+    text_en: '"Stephen LaBerge" (2023-09-27) says LaBerge''s experiments showed that participants could "communicate with researchers from a state of lucid dreaming".'
+  - id: asrp-media-2023-lucid-wave.history-explainers#t7
+    text_en: The account in "Stephen LaBerge" (2023-09-27) of participants communicating with researchers during lucid dreaming matches the eye-signal studies.
+- statement: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+  revision: b7fb9ced0f2717e277ebdd7968b540aca8c6d0f3521beacd9b83a99ada9cd7dd
+  theses:
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t1
+    text_en: The Ibn al-Haytham explainer identifies Ibn al-Haytham's "Book of Experiments" as also known as Kitab al-Manazir.
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t2
+    text_en: The Ibn al-Haytham explainer says Kitab al-Manazir has a section on lucid dreaming.
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t3
+    text_en: The Ibn al-Haytham explainer says that in the claimed section of Kitab al-Manazir, Ibn al-Haytham describes flying and teleporting in a dream he knew to be a dream.
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t4
+    text_en: The Ibn al-Haytham explainer calls the claimed dream account in Kitab al-Manazir "one of the first such descriptions in history".
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t5
+    text_en: Kitab al-Manazir is the Book of Optics.
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t6
+    text_en: No section like the lucid-dreaming section asserted by the Ibn al-Haytham explainer is known in the scholarly literature on Kitab al-Manazir.
+  - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified#t7
+    text_en: The Ibn al-Haytham explainer gives no reference for the claimed lucid-dreaming section in Kitab al-Manazir.
+- statement: asrp-media-2023-lucid-wave.aristotle-partly-wrong
+  revision: c47325bf3e36d3210ad4513522795f74dc6a738fb618bf6534f9a67108274458
+  theses:
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t1
+    text_en: 'Public claim in the Aristotle explainer: Aristotle described memory consolidation during sleep.'
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t2
+    text_en: The Aristotle explainer attributes to Aristotle the view that slower regular breathing is a sign of restoration.
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t3
+    text_en: The Aristotle explainer attributes to Aristotle a state named "enypnion".
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t4
+    text_en: 'Public claim in the Aristotle explainer: Aristotle held that "consciousness can control the course of events" from the state the explainer calls "enypnion".'
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t5
+    text_en: Aristotle's On Dreams says that a sleeper sometimes perceives that what appears is only a dream.
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t6
+    text_en: The Aristotle explainer's claim that Aristotle described conscious control over the course of dream events is not accurate.
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t7
+    text_en: The Aristotle explainer's attribution of memory consolidation during sleep to Aristotle is not accurate.
+  - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong#t8
+    text_en: The Greek title the Aristotle explainer gives for On Divination in Sleep is not accurate.
+- statement: asrp-media-2023-lucid-wave.methods-explainer
+  revision: 664030d22e7001b366ee31340a4082ddbde0d6d4d8f9319693b053c09f55a077
+  theses:
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t1
+    text_en: 'The explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) lists MRI, fNIRS, EMG, fMRI and ECoG.'
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t2
+    text_en: 'The explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) gives one general sentence per listed method.'
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t3
+    text_en: 'The explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) gives no references.'
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t4
+    text_en: 'The explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) ends with "in the future, dreams may be prescribed as medicine".'
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t5
+    text_en: The six-life-hacks piece (2023-10-09) repeats its first section twice.
+  - id: asrp-media-2023-lucid-wave.methods-explainer#t6
+    text_en: The six-life-hacks piece (2023-10-09) recommends reality checks, MILD, meditation and reminder devices.
+- statement: asrp-media-2023-lucid-wave.bylines
+  revision: 603d1947a8e5a181eb304f76fc4633856e8560603feb14798cd050b170bab9c0
+  theses:
+  - id: asrp-media-2023-lucid-wave.bylines#t1
+    text_en: The public bylines of the 2023 wave include several named ASRP authors.
+  - id: asrp-media-2023-lucid-wave.bylines#t2
+    text_en: The public bylines of the 2023 wave include Denis Banchenko as a co-author of the Blokhin interview.
+  - id: asrp-media-2023-lucid-wave.bylines#t3
+    text_en: 'In the 2023 wave, 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin".'
+  - id: asrp-media-2023-lucid-wave.bylines#t4
+    text_en: The public translator credit for the Raduga interview in the 2023 wave reads "Mikhail Kapustin".
+  - id: asrp-media-2023-lucid-wave.bylines#t5
+    text_en: The dream-dictionary explainer in the 2023 wave carries no translator line.

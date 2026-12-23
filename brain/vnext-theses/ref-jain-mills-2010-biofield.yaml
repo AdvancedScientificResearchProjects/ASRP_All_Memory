@@ -1,0 +1,40 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-jain-mills-2010-biofield
+statements:
+- statement: ref-jain-mills-2010-biofield.record
+  revision: a07a9e4e1925d9c766f10dda5709363570d2d4525e17697e586c0d20a97e9b2e
+  theses:
+  - id: ref-jain-mills-2010-biofield.record#t1
+    text_en: Crossref and PubMed (PMID 19856109) list the article in International Journal of Behavioral Medicine 17(1):1-16.
+  - id: ref-jain-mills-2010-biofield.record#t2
+    text_en: Crossref and PubMed (PMID 19856109) give 24 Oct 2009 as the article's online publication date.
+  - id: ref-jain-mills-2010-biofield.record#t3
+    text_en: PubMed lists an erratum for the article with PMID 19856109 in Int J Behav Med 2011;18(1):79-82.
+- statement: ref-jain-mills-2010-biofield.finding
+  revision: 7fe7248cbb623facf7ffc85697258a9ed5bb0053aefe6d55177cc880f7df2c58
+  theses:
+  - id: ref-jain-mills-2010-biofield.finding#t1
+    text_en: The abstract reports a systematic review of 66 clinical studies of biofield therapies.
+  - id: ref-jain-mills-2010-biofield.finding#t2
+    text_en: The biofield therapies in the systematic review include Reiki, therapeutic touch and healing touch.
+  - id: ref-jain-mills-2010-biofield.finding#t3
+    text_en: The biofield therapies review abstract says the studies "overall are of medium quality".
+  - id: ref-jain-mills-2010-biofield.finding#t4
+    text_en: The biofield therapies review abstract reports strong evidence for reduced pain intensity in pain populations.
+  - id: ref-jain-mills-2010-biofield.finding#t5
+    text_en: The biofield therapies review abstract reports moderate evidence for pain in hospitalised and cancer populations.
+  - id: ref-jain-mills-2010-biofield.finding#t6
+    text_en: The biofield therapies review abstract reports moderate evidence for anxiety in hospitalised patients.
+  - id: ref-jain-mills-2010-biofield.finding#t7
+    text_en: The biofield therapies review abstract reports equivocal evidence elsewhere.
+  - id: ref-jain-mills-2010-biofield.finding#t8
+    text_en: The biofield therapies review abstract concludes that more high-quality studies are needed.
+- statement: ref-jain-mills-2010-biofield.reading
+  revision: f980189844e1e0bc6d488b30ed663b6defe3322b53cd5b244622282d3eead4be
+  theses:
+  - id: ref-jain-mills-2010-biofield.reading#t1
+    text_en: The review covers practitioner-delivered biofield therapies, including Reiki, therapeutic touch and healing touch.
+  - id: ref-jain-mills-2010-biofield.reading#t2
+    text_en: The review of practitioner-delivered biofield therapies gives no evidence about crystals or devices.
+  - id: ref-jain-mills-2010-biofield.reading#t3
+    text_en: 'RULE: Do not cite the review of practitioner-delivered biofield therapies for a crystal claim in either direction.'

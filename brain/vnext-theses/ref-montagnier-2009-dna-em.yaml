@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-montagnier-2009-dna-em
+statements:
+- statement: ref-montagnier-2009-dna-em.record
+  revision: c65fbc8111ab1f1a4669734607ab384074343c8a988a0a9df7ed89b9e5c9477a
+  theses:
+  - id: ref-montagnier-2009-dna-em.record#t1
+    text_en: 'Crossref and PubMed (PMID 20640822) list the article in Interdisciplinary Sciences: Computational Life Sciences 1(2):81-90.'
+  - id: ref-montagnier-2009-dna-em.record#t2
+    text_en: Crossref and PubMed (PMID 20640822) give 4 March 2009 as the article's online publication date.
+  - id: ref-montagnier-2009-dna-em.record#t3
+    text_en: The abstract indexed under PMID 20640822 claims that some bacterial DNA sequences induce low-frequency electromagnetic waves at high aqueous dilutions.

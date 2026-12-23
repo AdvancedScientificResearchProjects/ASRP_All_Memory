@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: school-media-journal
+statements:
+- statement: school-media-journal.flows-evidence
+  revision: b386c968045ef466bf60ff278b5787a334f37d142cfcf9265897b3f3a31a640c
+  theses:
+  - id: school-media-journal.flows-evidence#t1
+    text_en: The article text shows only the media-to-bot call-to-action among the cross-links between media, school and journal.
+  - id: school-media-journal.flows-evidence#t2
+    text_en: The account link among the claimed connections between media, school and journal has no supporting evidence.
+  - id: school-media-journal.flows-evidence#t3
+    text_en: The claimed links from media to the journal have no supporting evidence.
+  - id: school-media-journal.flows-evidence#t4
+    text_en: The claimed flow of biodata from the school to the study has no supporting evidence.

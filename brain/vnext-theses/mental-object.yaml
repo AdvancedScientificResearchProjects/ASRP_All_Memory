@@ -1,0 +1,41 @@
+format: asrp.memory/vnext-theses-1
+entity: mental-object
+statements:
+- statement: mental-object.first-appearance
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  theses:
+  - id: mental-object.first-appearance#t1
+    text_en: The earliest located use of the term 'mental object' in the corpus is in the ASRPART interview dated 2024-12-18.
+  - id: mental-object.first-appearance#t2
+    text_en: The ASRPART interview dated 2024-12-18 describes a mental object attached to a physical carrier (a mandala, a canvas).
+  - id: mental-object.first-appearance#t3
+    text_en: The ASRPART interview dated 2024-12-18 cites the GMS/GFS whitepaper.
+  - id: mental-object.first-appearance#t4
+    text_en: The GMS/GFS whitepaper is dated 2025-01 elsewhere.
+  - id: mental-object.first-appearance#t5
+    text_en: The order of the ASRPART interview and the GMS/GFS whitepaper remains open because the interview cites the whitepaper despite the dates given.
+  - id: mental-object.first-appearance#t6
+    text_en: Earlier 2023 texts are not in the pinned sources.
+- statement: mental-object.first-in-papers
+  revision: 978b4de236b845a5c8a7076a53d906a7ec1270ecf71a579a81b7e7a7670e8e03
+  theses:
+  - id: mental-object.first-in-papers#t1
+    text_en: The claim places the first appearance of the term Mental Objects in the keywords on p2 of the GMS/GFS whitepaper.
+  - id: mental-object.first-in-papers#t2
+    text_en: The GMS/GFS whitepaper was published on 2025-01-23.
+  - id: mental-object.first-in-papers#t3
+    text_en: The 2023 market paper contains no occurrence of "mental object".
+  - id: mental-object.first-in-papers#t4
+    text_en: The 2023 market paper contains no occurrence of QRL.
+  - id: mental-object.first-in-papers#t5
+    text_en: The 2024 forecasting paper contains no occurrence of "mental object".
+  - id: mental-object.first-in-papers#t6
+    text_en: The 2024 forecasting paper contains no occurrence of QRL.
+  - id: mental-object.first-in-papers#t7
+    text_en: The 2024 dream synchronisation paper contains no occurrence of "mental object".
+  - id: mental-object.first-in-papers#t8
+    text_en: The 2024 dream synchronisation paper contains no occurrence of QRL.
+  - id: mental-object.first-in-papers#t9
+    text_en: The 2024 stress paper contains no occurrence of "mental object".
+  - id: mental-object.first-in-papers#t10
+    text_en: The 2024 stress paper contains no occurrence of QRL.

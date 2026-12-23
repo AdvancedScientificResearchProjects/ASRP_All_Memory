@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: microelectronics
+statements:
+- statement: microelectronics.catalogue-card-2026-07-09
+  revision: 93f97b652e9d24630276e228973080e4def5135f79a80b35d67135ce67bbc5ad
+  theses:
+  - id: microelectronics.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Fundamentals of Microelectronics and Digital Logic" for this course on 2026-07-09.
+  - id: microelectronics.catalogue-card-2026-07-09#t2
+    text_en: The 2026-07-09 card showed 1 lessons and 0 students visible through the public API.
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  theses:
+  - id: microelectronics.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digital Logic" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: microelectronics.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as engineering stack and the frame as technical.
+  - id: microelectronics.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is a multi-module programme (4 modules, no lessons listed (0)).
+  - id: microelectronics.public-catalog-entry-2026-12-21#t4
+    text_en: The 2026-07-09 card in memory (microelectronics.catalogue-card-2026-07-09) showed 1 lesson.
+  - id: microelectronics.public-catalog-entry-2026-12-21#t5
+    text_en: As of 2026-12-21 the school site lists no lessons for this course.

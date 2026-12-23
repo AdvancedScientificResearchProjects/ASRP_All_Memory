@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: osf
+statements:
+- statement: osf.prereg-jgt3h-2026-04-22
+  revision: fcdab285e5a01d9bcbff579772cb3713b4d21b22dfee166e6bff7a12e184d7a5
+  theses:
+  - id: osf.prereg-jgt3h-2026-04-22#t1
+    text_en: OSF pre-registration osf.io/Jgt3h is dated 2026-04-22.
+  - id: osf.prereg-jgt3h-2026-04-22#t2
+    text_en: OSF pre-registration osf.io/Jgt3h is a pre-registration, not a publication.

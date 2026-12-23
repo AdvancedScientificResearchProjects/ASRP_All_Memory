@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: rtos-embedded-os
+statements:
+- statement: rtos-embedded-os.catalogue-card-2026-07-09
+  revision: d14b802c601a736a29233b3d871cf72920d53d2edb4934b3265fac23a1460c0a
+  theses:
+  - id: rtos-embedded-os.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "RTOS and Embedded Operating Systems" for this course on 2026-07-09.
+  - id: rtos-embedded-os.catalogue-card-2026-07-09#t2
+    text_en: The 2026-07-09 card showed 0 lessons and 0 students visible through the public API.
+- statement: rtos-embedded-os.public-catalog-entry-2026-12-21
+  revision: 188ddbd0b051192eb911f38eb1b093b6f09bffc05dfe52850179181ae3f0fcee
+  theses:
+  - id: rtos-embedded-os.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "RTOS and Embedded Operating Systems" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: rtos-embedded-os.public-catalog-entry-2026-12-21#t2
+    text_en: 'ASRP_Courses_Catalog lists the course in group: engineering stack; frame: technical.'
+  - id: rtos-embedded-os.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course "RTOS and Embedded Operating Systems" is a multi-module programme (4 modules, no lessons listed (0)).

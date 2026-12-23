@@ -1,0 +1,40 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-rosa-1998-therapeutic-touch
+statements:
+- statement: ref-rosa-1998-therapeutic-touch.record
+  revision: 8d56529abcdc3a94f0e27ed971e10b87d099bfe8635de5850fe1dbb7143aac78
+  theses:
+  - id: ref-rosa-1998-therapeutic-touch.record#t1
+    text_en: Crossref and PubMed (PMID 9533499) list the article in JAMA 279(13):1005-1010.
+  - id: ref-rosa-1998-therapeutic-touch.record#t2
+    text_en: Crossref and PubMed (PMID 9533499) give 1 April 1998 as the article's publication date.
+  - id: ref-rosa-1998-therapeutic-touch.record#t3
+    text_en: PubMed (PMID 9533499) lists twelve published comments on the article.
+  - id: ref-rosa-1998-therapeutic-touch.record#t4
+    text_en: PubMed (PMID 9533499) lists an author reply in JAMA 280(22).
+  - id: ref-rosa-1998-therapeutic-touch.record#t5
+    text_en: PubMed (PMID 9533499) lists December 1998 as the publication date of the author reply.
+- statement: ref-rosa-1998-therapeutic-touch.finding
+  revision: edf449f1aed108e27320c94958c1039124cbe5016c059dee478927aaaf85fc63
+  theses:
+  - id: ref-rosa-1998-therapeutic-touch.finding#t1
+    text_en: The abstract reports that 21 Therapeutic Touch practitioners were tested blind on which of their hands was nearer the investigator's unseen hand.
+  - id: ref-rosa-1998-therapeutic-touch.finding#t2
+    text_en: The abstract reports that the Therapeutic Touch practitioners were tested in 280 trials.
+  - id: ref-rosa-1998-therapeutic-touch.finding#t3
+    text_en: The abstract reports that the Therapeutic Touch practitioners correctly identified which of their hands was nearer the investigator's unseen hand in 123 trials.
+  - id: ref-rosa-1998-therapeutic-touch.finding#t4
+    text_en: The abstract reports that the Therapeutic Touch practitioners were correct in 44 % of trials.
+  - id: ref-rosa-1998-therapeutic-touch.finding#t5
+    text_en: The abstract reports that the Therapeutic Touch practitioners' percentage of correct responses was close to the 50 % expected by chance.
+- statement: ref-rosa-1998-therapeutic-touch.reading
+  revision: b18af523e249c3cc7d75316a79fa3c646af75e2666f8578705ac7b296d800790
+  theses:
+  - id: ref-rosa-1998-therapeutic-touch.reading#t1
+    text_en: The study is a template for checking whether a person can distinguish a target from a sham without seeing which is presented.
+  - id: ref-rosa-1998-therapeutic-touch.reading#t2
+    text_en: PubMed lists twelve published comments on the blinded detection study.
+  - id: ref-rosa-1998-therapeutic-touch.reading#t3
+    text_en: PubMed lists an author reply on the blinded detection study.
+  - id: ref-rosa-1998-therapeutic-touch.reading#t4
+    text_en: No retraction is attached to the blinded detection study's record.

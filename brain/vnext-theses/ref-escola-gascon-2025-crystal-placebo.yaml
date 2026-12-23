@@ -1,0 +1,75 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-escola-gascon-2025-crystal-placebo
+statements:
+- statement: ref-escola-gascon-2025-crystal-placebo.record
+  revision: b05606d659918df4af00868535894bb945d8e97d9383a454ee231e98bc4f42e0
+  theses:
+  - id: ref-escola-gascon-2025-crystal-placebo.record#t1
+    text_en: Crossref and PubMed (PMID 40855750) list Escolà-Gascón, Dagnall, Drinkwater, Denovan, Benito-León as the paper's authors.
+  - id: ref-escola-gascon-2025-crystal-placebo.record#t2
+    text_en: Crossref and PubMed (PMID 40855750) list the paper in CNS Spectrums 30(1):e70.
+  - id: ref-escola-gascon-2025-crystal-placebo.record#t3
+    text_en: Crossref and PubMed (PMID 40855750) give 26 Aug 2025 as the paper's publication date.
+  - id: ref-escola-gascon-2025-crystal-placebo.record#t4
+    text_en: The Crossref record for the paper indexed in PubMed as PMID 40855750 shows no retraction or correction notice on 2026-11-20.
+  - id: ref-escola-gascon-2025-crystal-placebo.record#t5
+    text_en: The paper indexed in PubMed as PMID 40855750 is an outside work, not ASRP.
+- statement: ref-escola-gascon-2025-crystal-placebo.finding
+  revision: 8e1e6f1cbb225c9373dd25d3cfa7b0c53685453a2daa1b71547f29d471ff2828
+  theses:
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t1
+    text_en: The abstract reports a randomised controlled study of rose quartz and a visually matched placebo crystal.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t2
+    text_en: The abstract reports that the rose quartz and placebo crystal study included 138 adults.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t3
+    text_en: The abstract reports that adults in the rose quartz and placebo crystal study were classified as believers or non-believers.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t4
+    text_en: The abstract reports assignment to rose quartz or a visually matched placebo crystal in the randomised controlled study.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t5
+    text_en: The abstract reports that the rose quartz or visually matched placebo crystal assignment lasted 14 days.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t6
+    text_en: The abstract identifies the Beck Anxiety Inventory and Kuwait University Anxiety Scale as the anxiety measures in the rose quartz and placebo crystal study.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t7
+    text_en: The abstract reports that anxiety in the rose quartz and placebo crystal study fell only among believers, regardless of which crystal they had.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t8
+    text_en: The abstract reports no between-group difference in anxiety in the rose quartz and placebo crystal study.
+  - id: ref-escola-gascon-2025-crystal-placebo.finding#t9
+    text_en: The abstract reports that Bayesian estimates favoured the null for a specific crystal effect on anxiety.
+- statement: ref-escola-gascon-2025-crystal-placebo.status
+  revision: dcb3d5fab3ac9853e33b9546969ae79c0a514f59885482f7a4b6d36772ff607c
+  theses:
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t1
+    text_en: The evidence described comes from a single rose quartz study.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t2
+    text_en: The rose quartz study was published in August 2025.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t3
+    text_en: No independent replication of the rose quartz study was found.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t4
+    text_en: Crossref lists 1 citing work for the rose quartz study on 2026-11-20.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t5
+    text_en: The rose quartz study measured anxiety, not physiology.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t6
+    text_en: The study examined rose quartz, not a copper-sulfate crystal.
+  - id: ref-escola-gascon-2025-crystal-placebo.status#t7
+    text_en: The rose quartz study does not test the DAAT question directly.
+- statement: ref-escola-gascon-2025-crystal-placebo.not-described-blinded
+  revision: 56a0eeab9ddd0a68dca4b3b8275bf6fac7dc1aae76a474ed51b4957d3e6b0649
+  theses:
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t1
+    text_en: The full-text reading on 2026-11-20 found that the rose quartz article does not call itself blinded.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t2
+    text_en: The full-text reading on 2026-11-20 reports 138 non-clinical adults in the rose quartz trial.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t3
+    text_en: The full-text reading on 2026-11-20 reports 70 believers in the rose quartz trial.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t4
+    text_en: The full-text reading on 2026-11-20 reports 68 non-believers in the rose quartz trial.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t5
+    text_en: The full-text reading on 2026-11-20 reports random assignment within each belief group to rose quartz or a glass look-alike.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t6
+    text_en: The full-text reading on 2026-11-20 reports that the rose quartz or glass look-alike assignment lasted 14 days.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t7
+    text_en: The full-text reading on 2026-11-20 reports that anxiety fell only in believers, regardless of stone.
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t8
+    text_en: 'RULE: ASRP texts should not call the rose quartz trial blinded or double-blind.'
+  - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded#t9
+    text_en: The word 'blinded' in 'no blinded test has found a crystal effect' rests on French 2001.

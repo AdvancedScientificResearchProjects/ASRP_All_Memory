@@ -1,0 +1,30 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-interview-2023-raduga
+statements:
+- statement: asrp-media-interview-2023-raduga.prevalence-88
+  revision: 0f40c49186079091fe3dadad7a878aa84a30412cea82199a601c0bb124bacbaa
+  theses:
+  - id: asrp-media-interview-2023-raduga.prevalence-88#t1
+    text_en: Raduga says publications in his field almost doubled year on year.
+  - id: asrp-media-interview-2023-raduga.prevalence-88#t2
+    text_en: Raduga says lucid dreams and related dissociative phenomena (sleep paralysis, false awakenings, out-of-body experiences) are extremely common.
+  - id: asrp-media-interview-2023-raduga.prevalence-88#t3
+    text_en: Raduga says up to 88% have encountered lucid dreams or related dissociative phenomena at least once.
+- statement: asrp-media-interview-2023-raduga.alternative-reality-quote
+  revision: a3c1da303e21ad2a51af883495be263e4330517816484f5f1af2ce898b656d84
+  theses:
+  - id: asrp-media-interview-2023-raduga.alternative-reality-quote#t1
+    text_en: Raduga describes the dream world as “a full-fledged alternative reality”.
+  - id: asrp-media-interview-2023-raduga.alternative-reality-quote#t2
+    text_en: Raduga says the dream world has all sensations, unlike virtual reality.
+  - id: asrp-media-interview-2023-raduga.alternative-reality-quote#t3
+    text_en: Raduga names communication between people in lucid dreams and access "through a button" as the most fantastic technology.
+- statement: asrp-media-interview-2023-raduga.researcher-count-question
+  revision: d31c8ff9b009911200ecbf40b80dbc561dbf668e8d70822d63a9b7c39be47ab4
+  theses:
+  - id: asrp-media-interview-2023-raduga.researcher-count-question#t1
+    text_en: The interviewer asserts in a question that there are “no more than 20” serious lucid-dream researchers in the world and in Russia.
+  - id: asrp-media-interview-2023-raduga.researcher-count-question#t2
+    text_en: Raduga does not confirm the interviewer's figure of “no more than 20” serious lucid-dream researchers in the world and in Russia.
+  - id: asrp-media-interview-2023-raduga.researcher-count-question#t3
+    text_en: In response to the interviewer's question about serious lucid-dream researchers, Raduga says that uniting for its own sake makes no sense.

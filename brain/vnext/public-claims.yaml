@@ -764,7 +764,7 @@ statements:
     refs:
     - asrp-media-you-have-match-interview-2024.risky-health
 - id: public-claims.inspira-x-clinical-validation-2026
-  revision: 0fd09bd0d0f4f3cbf37a0c199f6516ca5b75ba4ab5709c05fa71bad1bd76c876
+  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
   order:
   - id
   - claim
@@ -786,11 +786,11 @@ statements:
     claim: 'Public claim (ASRP.science article title and abstract, record 2026-04-11, live 2026-11-21): "Clinical Validation
       of the Inspira-X System"; the abstract reports "high effectiveness of the device''s corrective impact".'
     status: refuted
-    external: 'no'
-    say_en: The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison
-      group or report readings from the device itself.
-    say_ru: Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены
-      показания самого устройства.
+    external: caveat
+    say_en: The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after
+      pilot, and no comparison group is described.
+    say_ru: Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до
+      и после, группа сравнения не описана.
   qualifiers:
     as_of: '2026-04-11'
     checked: '2026-11-21'
@@ -891,7 +891,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.inspira-x-rr-25-percent-2026
-  revision: 334d21ff7f82e0422f97b8927b6950d85eeec290406ca5d67ac06c2b751a3f2c
+  revision: 3292297ab890c0aae8ea5229b49f5a09277515b94f5e4317cbd0aa1b14a83874
   order:
   - id
   - claim
@@ -913,9 +913,11 @@ statements:
   assertion:
     claim: 'Public claim (ASRP.science Inspira-X article, results text): respiratory rate fell "by more than 25%".'
     status: refuted
-    external: 'no'
-    say_en: Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-    say_ru: Опровергнуто таблицей 1 самой статьи (-24,70 %).
+    external: caveat
+    say_en: Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of
+      treatment efficacy.
+    say_ru: В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство
+      лечебной эффективности.
   qualifiers:
     as_of: '2026-04-11'
     checked: '2026-11-21'
@@ -1514,7 +1516,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: c17293ca169e32ae7695d25ffc5c0591e196d0894daa1509ac93c7a062d2d5f2
+  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
   order:
   - id
   - claim
@@ -1536,8 +1538,8 @@ statements:
     claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
     status: refuted
     external: 'no'
-    say_en: 'Contradicted: Devpost shows no award; ASRP''s own Habr report and events page claim no prize, only a presentation.'
-    say_ru: 'Опровергнуто: на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.'
+    say_en: The available report describes a presentation; this source contains no information about an award.
+    say_ru: В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
   qualifiers:
     as_of: 2025-09
     checked: '2026-11-21'
@@ -1757,7 +1759,7 @@ statements:
     refs:
     - asrp-tech.site-journal-called-peer-reviewed
 - id: public-claims.media-medical-title
-  revision: 660024302dd2d27762798b9d2922c674459917dd33fea697dfbec7bc65dbf3d1
+  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
   order:
   - id
   - claim
@@ -1780,8 +1782,10 @@ statements:
       on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
     status: refuted
     external: 'no'
-    say_en: 'Contradicted: the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.'
-    say_ru: 'Опровергнуто: издание публикует интервью и популярные тексты, не медицинские исследования.'
+    say_en: The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of
+      original clinical research.
+    say_ru: В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных
+      клинических исследований.
   qualifiers:
     as_of: '2026-11-21'
     checked: '2026-11-21'
@@ -1815,7 +1819,7 @@ statements:
     - asrp-media.site-landing-medical-title
     - asrp-media.site-live-2026-11-21
 - id: public-claims.media-13-languages-100-articles
-  revision: fbdad72e023585e9f0f3cd55971a71d02e06008517c8277871d94023b69cdbf0
+  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
   order:
   - id
   - claim
@@ -1837,9 +1841,10 @@ statements:
     claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
     status: refuted
     external: 'no'
-    say_en: 'Contradicted: the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21);
-      the archive holds 29 articles in EN and RU.'
-    say_ru: 'Опровергнуто: сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).'
+    say_en: The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector.
+      This is a dated observation of one site; current numbers and languages were not re-checked.
+    say_ru: Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное
+      наблюдение одного сайта; текущие числа и языки не перепроверялись.
   qualifiers:
     as_of: '2026-11-21'
     checked: '2026-11-21'
@@ -2959,4 +2964,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: c5504eab10f2270a8418644474a885a6005385ab9f2d4ec199d360647ef57c5e
+checksum: 4f1601fca23879638e2b4d37daacb596a5236ceacf61273e2cf977c121205afa
