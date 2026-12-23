@@ -166,10 +166,10 @@ class Journal(unittest.TestCase):
         cp = [(len(raw), hashlib.sha256(raw).hexdigest())]
         self.assertEqual(ve.verify_prefix(b"", []), [])
         self.assertEqual(ve.verify_prefix(raw, cp), [])
-        self.assertTrue(ve.verify_prefix(raw + b"x\n", cp))  # appended without a checkpoint
+        self.assertEqual(ve.verify_prefix(raw + b"x\n", cp), [])  # routine appends need no checkpoint (merge-base check)
         self.assertTrue(ve.verify_prefix(b"abd\n", cp))      # edited
         self.assertTrue(ve.verify_prefix(b"ab\n", cp))       # truncated
-        self.assertTrue(ve.verify_prefix(raw, []))           # no checkpoint for a non-empty file
+        self.assertEqual(ve.verify_prefix(raw, []), [])      # no milestone: nothing to compare here
         raw2 = raw + b"def\n"
         cp2 = cp + [(len(raw2), hashlib.sha256(raw2).hexdigest())]
         self.assertEqual(ve.verify_prefix(raw2, cp2), [])
@@ -183,12 +183,14 @@ class Journal(unittest.TestCase):
             p.write_bytes(b"")
             self.assertEqual(ve.check(d, TODAY), [])  # empty file
             p.write_bytes((json.dumps(ev()) + "\n").encode())
-            self.assertTrue(any("checkpoint" in m for m in ve.check(d, TODAY)))
+            self.assertEqual(ve.check(d, TODAY), [])  # no checkpoint needed for a routine batch
             old = ve.CHECKPOINTS
             try:
                 raw = p.read_bytes()
                 ve.CHECKPOINTS = [(len(raw), hashlib.sha256(raw).hexdigest())]
                 self.assertEqual(ve.check(d, TODAY), [])
+                p.write_bytes(raw.replace(b"supports", b"partial", 1))  # milestone prefix edited
+                self.assertTrue(any("history changed" in m for m in ve.check(d, TODAY)))
             finally:
                 ve.CHECKPOINTS = old
 

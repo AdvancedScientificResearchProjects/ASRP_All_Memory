@@ -6,15 +6,17 @@
     python3 tools/vnext_events.py             # validate the journal, print counts
     python3 tools/vnext_events.py --orphans   # list events that no longer match an edge; exit 0
 
-validate(rows) -> errors; verify_prefix(raw) -> errors (append-only via CHECKPOINTS);
+validate(rows) -> errors; verify_prefix(raw) -> errors (milestone CHECKPOINTS); check_base(root) -> (errors, note);
 replay(rows, index, aliases) -> (state, orphans). A missing or empty journal is valid.
 Reads only the public tree (brain/vnext/, rules/id-aliases.yaml). private/ is never opened.
-Also called from tools/check.py --schema (validation only; the journal does not affect levels or ranks).
+Also called from tools/check.py --schema (validation only; the journal does not affect levels or ranks)
+check_base (append-only against the merge base, needs git history) is called from check.py only.
 """
 import datetime
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -41,7 +43,8 @@ SOURCE = re.compile(r"^(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s:#]+
 LINK = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[0-9a-f]{40}/"
                   r"(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s#]+)#L(?P<line>[1-9][0-9]*)$")
 
-# Append a checkpoint (byte length, SHA-256) for each accepted batch, as in tools/evolution.py. Older prefixes must still match.
+# Milestones only (for example the P8 import): (byte length, SHA-256) of an accepted prefix. Routine verdicts append without
+# touching this list; their append-only property is checked against the merge base (check_base). Older prefixes must still match.
 CHECKPOINTS = []
 
 
@@ -185,18 +188,39 @@ def validate(rows, today=None):
 
 
 def verify_prefix(raw, checkpoints=None):
-    """Append-only: every accepted prefix keeps its hash, the file ends at the last checkpoint."""
+    """Milestones: every listed prefix keeps its hash. Bytes after the last checkpoint are allowed (see check_base)."""
     cps = CHECKPOINTS if checkpoints is None else checkpoints
-    errs = []
     for length, expected in cps:
-        if hashlib.sha256(raw[:length]).hexdigest() != expected:
-            errs.append("accepted edge event history changed")
-            break
-    else:
-        last = cps[-1][0] if cps else 0
-        if len(raw) != last:
-            errs.append("append a checkpoint for the new batch" if len(raw) > last else "accepted edge event history changed")
-    return errs
+        if hashlib.sha256(raw[:length]).hexdigest() != expected or len(raw) < length:
+            return ["accepted edge event history changed"]
+    return []
+
+
+def _git(root, *args):
+    try:
+        r = subprocess.run(["git", "-C", str(root), *args], capture_output=True)
+    except OSError:
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def check_base(root, ref="origin/main"):
+    """Append-only without checkpoints: the journal at the merge base with `ref` must be a byte prefix of the working journal.
+    -> (errors, note). note is a message when the check was skipped (no git history or no `ref`)."""
+    base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
+    if not base:
+        return [], f"vnext-edge-events: append-only check against {ref} skipped (no merge base: shallow clone or no {ref})"
+    old = _git(root, "show", f"{base}:{JOURNAL}") or b""
+    p = Path(root) / JOURNAL
+    new = p.read_bytes() if p.is_file() else b""
+    if not new.startswith(old):
+        return [f"{JOURNAL}: the journal at merge base {base[:8]} is not a prefix of this journal (history edited, only appends are allowed)"], None
+    return [], None
+
+
+def committed_journal(root):
+    """Journal bytes at HEAD (empty when absent)."""
+    return _git(root, "show", f"HEAD:{JOURNAL}") or b""
 
 
 def edge_index(docs, theses=None):

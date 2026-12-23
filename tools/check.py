@@ -410,10 +410,14 @@ def vnext_theses_check(warn):
     return [f"vnext-theses: {m}" for m in e]
 
 
-def vnext_events_check():
-    """ADR-0014: edge verdict journal brain/vnext-edge-events.jsonl (tools/vnext_events.py); validation only."""
+def vnext_events_check(warn=None):
+    """ADR-0014: edge verdict journal brain/vnext-edge-events.jsonl (tools/vnext_events.py): format, milestones, append-only vs the merge base."""
     import vnext_events
-    return [f"vnext-events: {m}" for m in vnext_events.check(ROOT)]
+    errs = vnext_events.check(ROOT)
+    more, note = vnext_events.check_base(ROOT)
+    if note and warn is not None:
+        warn.append(note)
+    return [f"vnext-events: {m}" for m in errs + more]
 
 
 def vnext_support_check(warn):
@@ -633,7 +637,7 @@ def schema():
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
-    err.extend(vnext_events_check())
+    err.extend(vnext_events_check(warn))
     verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
     err.extend(verr)
     warn.extend(vwarn)
