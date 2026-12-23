@@ -1,0 +1,30 @@
+format: asrp.memory/vnext-theses-1
+entity: inspira-x
+statements:
+- statement: inspira-x.k-2
+  revision: a99932c6b22e167e668bb3a8dc7cd51cdcdeac90ac0998dd207a27405f574a54
+  theses:
+  - id: inspira-x.k-2#t1
+    text_en: The Research Hub lists one publication for Inspira-X.
+  - id: inspira-x.k-2#t2
+    text_en: The publication is an ASRP Science article without independent review (DOI 10.66082/asrp-2026-001).
+- statement: inspira-x.k-3
+  revision: cd902153e834d9ff8fed37caba31edc339b684dca4f0eddf15104084057b9ac3
+  theses:
+  - id: inspira-x.k-3#t1
+    text_en: The article describes a 77-person before-and-after pilot.
+  - id: inspira-x.k-3#t2
+    text_en: The article reports neither a comparison group nor device readings, so it cannot establish efficacy.
+  - id: inspira-x.k-3#t3
+    text_en: The hub judges the validation claim overstated.
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  theses:
+  - id: inspira-x.kz-2025-0914-1-filing-open#t1
+    text_en: Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20.
+  - id: inspira-x.kz-2025-0914-1-filing-open#t2
+    text_en: Inspira-X national application KZ 2025/0914.1 passed formal examination 2025-12-11.
+  - id: inspira-x.kz-2025-0914-1-filing-open#t3
+    text_en: The start of substantive examination is not documented (per office documents as of 2025-12-17; not confirmed after).
+  - id: inspira-x.kz-2025-0914-1-filing-open#t4
+    text_en: KZ 2025/0914.1 is an application, not a granted patent.

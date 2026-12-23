@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-daat-crystal
+statements:
+- statement: hyperbolic-daat-crystal.osf-m9h6g
+  revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
+  theses:
+  - id: hyperbolic-daat-crystal.osf-m9h6g#t1
+    text_en: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026).
+  - id: hyperbolic-daat-crystal.osf-m9h6g#t2
+    text_en: osf.io/m9h6g is not live-checked in memory.
+- statement: hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  theses:
+  - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras#t1
+    text_en: The Artifacts-course article on crystals and chakras was published 2025-09-29.
+  - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras#t2
+    text_en: The two-part crystal-biology hypothesis text is dated 2026-01-11.
+  - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras#t3
+    text_en: The DAAT study lists the crystal-and-centres texts as its ASRP articles.
+  - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras#t4
+    text_en: The name DAAT is older (2020-10-09).

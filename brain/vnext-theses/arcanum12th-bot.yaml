@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: arcanum12th-bot
+statements:
+- statement: arcanum12th-bot.origin-2023-media
+  revision: f9029639ba7284f137189adb744ec1b85727826a32a24b9756438955f9430e44
+  theses:
+  - id: arcanum12th-bot.origin-2023-media#t1
+    text_en: A media article states that in 2023 ASRP released the Arcanum12thBot Telegram bot.
+  - id: arcanum12th-bot.origin-2023-media#t2
+    text_en: The media article states the bot was developed by Mikhail Kapustin "based on the research of Denis Banchenko".
+  - id: arcanum12th-bot.origin-2023-media#t3
+    text_en: The media article states the bot works as a dream journal.
+  - id: arcanum12th-bot.origin-2023-media#t4
+    text_en: The media article states the bot interprets dreams.
+  - id: arcanum12th-bot.origin-2023-media#t5
+    text_en: The media article states the bot finds similarities between users' dreams with statistics of matches.
+- statement: arcanum12th-bot.media-chain
+  revision: 26ff1ab5c869cfcfc79d541c13d813f860018fa56166fc019b03180ceaa626c4
+  theses:
+  - id: arcanum12th-bot.media-chain#t1
+    text_en: 'Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article.'
+  - id: arcanum12th-bot.media-chain#t2
+    text_en: The dream-dictionary article ends with a step "Go to the Arcanum12th bot".

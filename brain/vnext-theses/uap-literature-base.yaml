@@ -1,0 +1,129 @@
+format: asrp.memory/vnext-theses-1
+entity: uap-literature-base
+statements:
+- statement: uap-literature-base.verdict-totals
+  revision: 193e62cb0357fe8096ba886532acb92187df96d1adef33b79ee1ce17612e04c2
+  theses:
+  - id: uap-literature-base.verdict-totals#t1
+    text_en: Each outside source that an ASRP text cites was compared with that text.
+  - id: uap-literature-base.verdict-totals#t2
+    text_en: 'Totals in the base README: 15 matches, 2 overstated, 8 misreported, 3 not checked, 8 context sources that no ASRP text cites.'
+  - id: uap-literature-base.verdict-totals#t3
+    text_en: The record file sources.json carries the verdict "not checked (no full text)" on 5 records.
+  - id: uap-literature-base.verdict-totals#t4
+    text_en: The 5 records carry that verdict because some notes cover more than one record.
+- statement: uap-literature-base.moscovium-half-lives
+  revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
+  theses:
+  - id: uap-literature-base.moscovium-half-lives#t1
+    text_en: Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc.
+  - id: uap-literature-base.moscovium-half-lives#t2
+    text_en: The measured half-lives run from 20 ms (286Mc, 2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020).
+  - id: uap-literature-base.moscovium-half-lives#t3
+    text_en: No stable isotope of moscovium has been observed.
+- statement: uap-literature-base.half-life-range-sentence
+  revision: 5bd70fb8c91ede0e0131497c4a4652a0609980e8252e6318b7463c0a9d95b673
+  theses:
+  - id: uap-literature-base.half-life-range-sentence#t1
+    text_en: 'The study text says: "no isotope in the 113-118 range exceeds ~1 s."'
+  - id: uap-literature-base.half-life-range-sentence#t2
+    text_en: The NUBASE2020 table gives 286Nh about 12 s (recommended 9.5 s).
+  - id: uap-literature-base.half-life-range-sentence#t3
+    text_en: The NUBASE2020 table gives 289Fl about 2.1 s.
+  - id: uap-literature-base.half-life-range-sentence#t4
+    text_en: The study text's sentence "no isotope in the 113-118 range exceeds ~1 s" is wrong for the 113-118 range.
+  - id: uap-literature-base.half-life-range-sentence#t5
+    text_en: The study text's sentence holds for element 115 only.
+- statement: uap-literature-base.iupac-credit-sentence
+  revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
+  theses:
+  - id: uap-literature-base.iupac-credit-sentence#t1
+    text_en: The study text says moscovium is "credited to JINR / JINR+LLNL".
+  - id: uap-literature-base.iupac-credit-sentence#t2
+    text_en: 'The IUPAC statement of 30 Dec 2015 names three institutions for element 115: JINR (Dubna), Lawrence Livermore National Laboratory and Oak Ridge National Laboratory.'
+  - id: uap-literature-base.iupac-credit-sentence#t3
+    text_en: Oak Ridge is missing from the study text.
+- statement: uap-literature-base.gsi-cause-overstated
+  revision: 0902bdbcf9fbcbca9d798bc3a62b945106a9a197ff5f7be643f738cd4af2166c
+  theses:
+  - id: uap-literature-base.gsi-cause-overstated#t1
+    text_en: The study text says IUPAC "accepted it following the August 2013 GSI Darmstadt / Lund University independent replication".
+  - id: uap-literature-base.gsi-cause-overstated#t2
+    text_en: The IUPAC report abstract and statement do not mention GSI or Lund.
+  - id: uap-literature-base.gsi-cause-overstated#t3
+    text_en: The time order of the August 2013 GSI Darmstadt / Lund University replication and IUPAC's acceptance is right, but the cause is not shown.
+  - id: uap-literature-base.gsi-cause-overstated#t4
+    text_en: The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.
+- statement: uap-literature-base.non-trivial-prediction-sentence
+  revision: 64d0c962232559b7b122c17f45fc7847e91c008736b950eb3ac19c86d3ec5483
+  theses:
+  - id: uap-literature-base.non-trivial-prediction-sentence#t1
+    text_en: The study text calls the 1989 element-115 claim "a non-trivial 1989 prediction".
+  - id: uap-literature-base.non-trivial-prediction-sentence#t2
+    text_en: An island of long-lived superheavy nuclei around Z = 114, N = 184 was in print from 1966 (Giuliani et al. 2019 review), so the novelty part is contradicted.
+  - id: uap-literature-base.non-trivial-prediction-sentence#t3
+    text_en: The new part of the 1989 claim, a stable isotope in weighable amounts, is contradicted by measurement.
+- statement: uap-literature-base.track9-card-errors
+  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  theses:
+  - id: uap-literature-base.track9-card-errors#t1
+    text_en: Six source cards of the Track 9 publications catalogue carry wrong bibliographic data.
+  - id: uap-literature-base.track9-card-errors#t2
+    text_en: The Szydagis et al. 2025 card gives the DOI of another article in the same issue and wrong first names.
+  - id: uap-literature-base.track9-card-errors#t3
+    text_en: The Lomas, Vallee, Grosvenor and Medina cards give author first names not on the papers.
+  - id: uap-literature-base.track9-card-errors#t4
+    text_en: The Powell et al. 2022 card files a Journal of Scientific Exploration article as a grey-literature SCU/Zenodo report.
+- statement: uap-literature-base.nasa-2023-no-et-source
+  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  theses:
+  - id: uap-literature-base.nasa-2023-no-et-source#t1
+    text_en: 'NASA''s UAP Independent Study Team report (14 Sep 2023) states: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial source" (PDF p. 35).'
+  - id: uap-literature-base.nasa-2023-no-et-source#t2
+    text_en: The NASA report states that analysis "is hampered by poor sensor calibration, the lack of multiple measurements, the lack of sensor metadata, and the lack of baseline data" (PDF p. 5).
+- statement: uap-literature-base.odni-report-counts
+  revision: a77d1c72ece8ee7f1b5b8f5a9838e324f97429d52171e97918ada76297a9eb5d
+  theses:
+  - id: uap-literature-base.odni-report-counts#t1
+    text_en: ODNI's preliminary assessment (25 Jun 2021) covered 144 reports from US government sources.
+  - id: uap-literature-base.odni-report-counts#t2
+    text_en: Of the 144 reports, 80 had multiple sensors.
+  - id: uap-literature-base.odni-report-counts#t3
+    text_en: Of the 144 reports, one was identified as a deflating balloon.
+  - id: uap-literature-base.odni-report-counts#t4
+    text_en: ODNI's 2022 annual report counted 510 reports as of 30 Aug 2022.
+  - id: uap-literature-base.odni-report-counts#t5
+    text_en: Of the 366 newly identified reports in ODNI's 2022 annual report, 163 were characterised as balloon or balloon-like.
+- statement: uap-literature-base.ubatuba-precedent
+  revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
+  theses:
+  - id: uap-literature-base.ubatuba-precedent#t1
+    text_en: The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full is Powell et al. 2022, Journal of Scientific Exploration 36(1):39-48.
+  - id: uap-literature-base.ubatuba-precedent#t2
+    text_en: In Powell et al. 2022, two commercial laboratories in 2017-2018 found magnesium isotope ratios "within terrestrial limits".
+  - id: uap-literature-base.ubatuba-precedent#t3
+    text_en: In Powell et al. 2022, trace-element results were inconclusive.
+  - id: uap-literature-base.ubatuba-precedent#t4
+    text_en: The authors of Powell et al. 2022 say neither laboratory was expert in the isotopes measured.
+  - id: uap-literature-base.ubatuba-precedent#t5
+    text_en: The authors of Powell et al. 2022 say the sample is not conclusively tied to a UFO event.
+- statement: uap-literature-base.aaro-quote-unchecked
+  revision: efa93d2b5e8dbf4ed8ccfa7f687340d21003496a18adb47601d29afa1272b11f
+  theses:
+  - id: uap-literature-base.aaro-quote-unchecked#t1
+    text_en: The study prints a sentence in quotation marks from the AARO Historical Record Report Vol. I (March 2024) without a page.
+  - id: uap-literature-base.aaro-quote-unchecked#t2
+    text_en: The printed sentence has not been compared with the AARO Historical Record Report Vol. I.
+  - id: uap-literature-base.aaro-quote-unchecked#t3
+    text_en: The AARO Historical Record Report Vol. I could not be fetched by script (HTTP 403 / no answer).
+- statement: uap-literature-base.graph-layer
+  revision: e3e666918a83c3a154067d3793111bc2f475be5c1260462e09545063be1a5e52
+  theses:
+  - id: uap-literature-base.graph-layer#t1
+    text_en: A separate references layer for the study graph (graph/uap_references_kumu.json, built by graph/build_references_layer.py) adds 98 elements and 245 connections to the unchanged base graph of 499 elements and 896 connections.
+  - id: uap-literature-base.graph-layer#t2
+    text_en: The references layer holds 63 sources, 20 claims with status and basis, 8 experiment events, 4 clusters and roles, 2 datasets and 1 campaign.
+  - id: uap-literature-base.graph-layer#t3
+    text_en: In the references layer, session participants appear only as one role node.
+  - id: uap-literature-base.graph-layer#t4
+    text_en: The references layer is a separate file because the repository test gate forbids changing files that existed at tag pre-showcase-2026-11.

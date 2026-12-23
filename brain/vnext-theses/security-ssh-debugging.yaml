@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: security-ssh-debugging
+statements:
+- statement: security-ssh-debugging.catalogue-card-2026-07-09
+  revision: 6769c9b76be7e9d61f30c2495d4526dac8b067b7a33df33445fdfe5829ce978a
+  theses:
+  - id: security-ssh-debugging.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Security, SSH and Debugging" for this course on 2026-07-09.
+  - id: security-ssh-debugging.catalogue-card-2026-07-09#t2
+    text_en: The 2026-07-09 card showed 0 lessons and 0 students visible through the public API.
+- statement: security-ssh-debugging.public-catalog-entry-2026-12-21
+  revision: 45bc003fe5665b15bfa558028e91ea4f1657176f20e18b2749d4bcf45d658c6b
+  theses:
+  - id: security-ssh-debugging.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Security, SSH and Debugging" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: security-ssh-debugging.public-catalog-entry-2026-12-21#t2
+    text_en: 'ASRP_Courses_Catalog gives the course "Security, SSH and Debugging" as of 2026-12-21 as group: engineering stack; frame: technical.'
+  - id: security-ssh-debugging.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page, the course "Security, SSH and Debugging" is a multi-module programme (4 modules, no lessons listed (0)), as of 2026-12-21.

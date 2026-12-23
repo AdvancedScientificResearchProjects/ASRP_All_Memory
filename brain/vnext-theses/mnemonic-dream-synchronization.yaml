@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: mnemonic-dream-synchronization
+statements:
+- statement: mnemonic-dream-synchronization.definition
+  revision: 098ee810980cbc0b6ab5f363572f9b40358fe1070ab61eb65fb0483bf77c14d4
+  theses:
+  - id: mnemonic-dream-synchronization.definition#t1
+    text_en: Banchenko Dream Synchronization Mnemonics is a mnemonic method for synchronising dreams.
+  - id: mnemonic-dream-synchronization.definition#t2
+    text_en: 'Banchenko Dream Synchronization Mnemonics is publication #6 with OSF mgpxn.'

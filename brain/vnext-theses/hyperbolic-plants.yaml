@@ -1,0 +1,21 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-plants
+statements:
+- statement: hyperbolic-plants.osf-prereg-jgt3h
+  revision: b9d05b704edef8e1acbc04854b2a23acdde5cd95117bf24d9c8fd74ca283bc17
+  theses:
+  - id: hyperbolic-plants.osf-prereg-jgt3h#t1
+    text_en: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22) is a pre-registration, not a publication.
+  - id: hyperbolic-plants.osf-prereg-jgt3h#t2
+    text_en: The existence of OSF pre-registration osf.io/Jgt3h is confirmed (resolves 200, direct-verify 2026-07-14).
+- statement: hyperbolic-plants.pilot-data-lives-in-agricultural
+  revision: 6c3d80baac856a3dc69bac60790ea697f4561b7b3064aaa4936919a827aca045
+  theses:
+  - id: hyperbolic-plants.pilot-data-lives-in-agricultural#t1
+    text_en: All plant material found in the memory on 2026-11-20 sits in the agricultural study repository.
+  - id: hyperbolic-plants.pilot-data-lives-in-agricultural#t2
+    text_en: The plant material found in the memory includes tray photos, the radish frame, experiment 29 and broccoli microscopy.
+  - id: hyperbolic-plants.pilot-data-lives-in-agricultural#t3
+    text_en: No plant material file found in the memory on 2026-11-20 is attributed to a separate 'Plants Study'.
+  - id: hyperbolic-plants.pilot-data-lives-in-agricultural#t4
+    text_en: Whether the agricultural study repository and the 'Plants Study' are one study is recorded as open elsewhere in the memory.

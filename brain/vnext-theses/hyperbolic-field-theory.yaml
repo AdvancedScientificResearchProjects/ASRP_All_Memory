@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: hyperbolic-field-theory
+statements:
+- statement: hyperbolic-field-theory.definition
+  revision: 877f72c961d41c20031732d7eab36fb6ae109b9f3ca77794aa8c11cff4bf0bf9
+  theses:
+  - id: hyperbolic-field-theory.definition#t1
+    text_en: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast, plants).'
+  - id: hyperbolic-field-theory.definition#t2
+    text_en: The effect of the hyperbolic field is not proven.
+  - id: hyperbolic-field-theory.definition#t3
+    text_en: The effect of the hyperbolic field is not independently reproduced.
+  - id: hyperbolic-field-theory.definition#t4
+    text_en: Hyperbolic field parameters are not disclosed.
+- statement: hyperbolic-field-theory.first-appearance-asrp-text
+  revision: a6cfe0725d023cfd89bb2bd4edfd7720f5cc5a875d210377d188b69090d314fb
+  theses:
+  - id: hyperbolic-field-theory.first-appearance-asrp-text#t1
+    text_en: The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) fields is the forecasting paper published 2024-07-04.
+  - id: hyperbolic-field-theory.first-appearance-asrp-text#t2
+    text_en: The forecasting paper has hypothesis 2 "brain as H-field antenna" (p12; ref 48, p15).
+  - id: hyperbolic-field-theory.first-appearance-asrp-text#t3
+    text_en: The next ASRP text discussing these hyperbolic fields after the forecasting paper is the media interview of 2025-03-12.
+  - id: hyperbolic-field-theory.first-appearance-asrp-text#t4
+    text_en: The FBHFS filing of 2025-11-08 is the next ASRP text discussing these fields after the media interview.

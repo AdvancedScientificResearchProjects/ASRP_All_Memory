@@ -1,0 +1,30 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-banchenko-business-model
+statements:
+- statement: pub-banchenko-business-model.osf-doi
+  revision: 6cb5e002c5e8818dfc3a744c58f65b0441215463a189f228fcdb6b149718d983
+  theses:
+  - id: pub-banchenko-business-model.osf-doi#t1
+    text_en: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn.
+  - id: pub-banchenko-business-model.osf-doi#t2
+    text_en: Banchenko Business Model (NFT-funding variant) has no other DOI.
+- statement: pub-banchenko-business-model.osf-2024
+  revision: d93c521fbef2febfa7bbcff0feda3d4a822fa148d9d0a5cd0abce1521404e63a
+  theses:
+  - id: pub-banchenko-business-model.osf-2024#t1
+    text_en: 'Publication #10 is Banchenko Business Model.'
+  - id: pub-banchenko-business-model.osf-2024#t2
+    text_en: 'Publication #10 has OSF 3k7tn.'
+  - id: pub-banchenko-business-model.osf-2024#t3
+    text_en: 'Publication #10 is listed under 2024.'
+- statement: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
+  revision: a2a9c8ffd757e11062f1ec5caa5b9e0790f6d5ef1ef3cb65e677e97124ad7efa
+  theses:
+  - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27#t1
+    text_en: 'Web check 2026-11-20: DOI 10.31219/osf.io/3k7tn is registered in Crossref by the Center for Open Science as posted content (a preprint, not a journal article).'
+  - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27#t2
+    text_en: 'Web check 2026-11-20: the Crossref registration of DOI 10.31219/osf.io/3k7tn is dated 2024-06-27.'
+  - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27#t3
+    text_en: 'Web check 2026-11-20: the Crossref title of DOI 10.31219/osf.io/3k7tn begins ''The "Banchenko Business Model": Funding of fundamental academic research based on NFTs''.'
+  - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27#t4
+    text_en: A preprint server does not review submissions.
