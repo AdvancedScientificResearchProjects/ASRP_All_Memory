@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: breathing-practices
+statements:
+- statement: breathing-practices.catalogue-card-2026-07-09
+  revision: b4eaec5d72585738a0c3bc491970177125dee2f93c4bdacd1a5fe98d42568b13
+  theses:
+  - id: breathing-practices.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Breathing Practices" for this course on 2026-07-09.
+  - id: breathing-practices.catalogue-card-2026-07-09#t2
+    text_en: The card showed 1 lesson.
+  - id: breathing-practices.catalogue-card-2026-07-09#t3
+    text_en: The card showed 127 students visible through the public API.
+- statement: breathing-practices.public-catalog-entry-2026-12-21
+  revision: d1e23ea4d9909b00dc4b72a0ae6d2d9edce054a2871988cd141a0faba7eafff5
+  theses:
+  - id: breathing-practices.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Breathing Practices" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: breathing-practices.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as body and health practice and the frame as health.
+  - id: breathing-practices.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is an introductory lesson of 1 module and 1 lesson.
+  - id: breathing-practices.public-catalog-entry-2026-12-21#t4
+    text_en: 'The programme is in development: the school website lists one introductory module.'
+  - id: breathing-practices.public-catalog-entry-2026-12-21#t5
+    text_en: Repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).

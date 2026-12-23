@@ -258,12 +258,12 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
+Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 
 - **Status:** refuted · **as of** 2025-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — Devpost shows no award; ASRP's own Habr report and events page claim no prize, only a presentation.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — на Devpost награды нет; собственный отчёт на Habr и страница событий говорят только о выступлении.
+- **Say (EN):** Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.gfs-presented-hackathon-2025"></a>
@@ -356,12 +356,12 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 ### `public-claims.inspira-x-clinical-validation-2026`
 
-Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
+Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
-- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — The article describes a before-and-after observational pilot outside a clinic. It does not describe a comparison group or report readings from the device itself.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья описывает пилотное наблюдение до и после вне клиники. В ней не описана группа сравнения и не приведены показания самого устройства.
+- **Say (EN):** Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-rr-25-percent-2026"></a>
@@ -369,12 +369,12 @@ Original claim refuted. Correction — The article describes a before-and-after 
 
 ### `public-claims.inspira-x-rr-25-percent-2026`
 
-Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
+Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** refuted · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
-- **Say (EN):** Original claim refuted. Correction — Contradicted by the article's own Table 1 (-24.70 %); 5 of 12 percentages in the tables do not recompute.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто таблицей 1 самой статьи (-24,70 %).
+- **Say (EN):** Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.inspira-x-statistically-significant-2026"></a>
@@ -461,12 +461,12 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.media-13-languages-100-articles`
 
-Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
+Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — the media site itself shows 31 articles and 12 writers, English only in its language selector (2026-11-21); the archive holds 29 articles in EN and RU.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — сам сайт медиа показывает 31 статью и 12 авторов, только английский (2026-11-21).
+- **Say (EN):** Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное наблюдение одного сайта; текущие числа и языки не перепроверялись.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.media-medical-title"></a>
@@ -474,12 +474,12 @@ Original claim refuted. Correction — the media site itself shows 31 articles a
 
 ### `public-claims.media-medical-title`
 
-Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
+Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 
 - **Status:** refuted · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — the outlet publishes interviews and explainers on dreams, UAP, physics and art, no medical research.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — издание публикует интервью и популярные тексты, не медицинские исследования.
+- **Say (EN):** Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных клинических исследований.
 - **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.melatonin-pills-cancer-2023"></a>

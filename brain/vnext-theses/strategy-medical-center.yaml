@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: strategy-medical-center
+statements:
+- statement: strategy-medical-center.partner-collaborations-page
+  revision: fcbc06cbf07922dc107fbb92628319d4a0d9d67f0a351024a6689f30bc8bf710
+  theses:
+  - id: strategy-medical-center.partner-collaborations-page#t1
+    text_en: Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asrp.tech collaborations page.
+  - id: strategy-medical-center.partner-collaborations-page#t2
+    text_en: The listing is ASRP's own statement and is not confirmed by the centre.
+  - id: strategy-medical-center.partner-collaborations-page#t3
+    text_en: The centre's method is the subject of publication 10.58372/2835-6276.1206.

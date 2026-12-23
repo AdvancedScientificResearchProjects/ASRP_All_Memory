@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: robotics
+statements:
+- statement: robotics.catalogue-card-2026-07-09
+  revision: be48eb654853d20f979a38b8d07d1226a841a304fe469bda3b68ec1b0d61be52
+  theses:
+  - id: robotics.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Robotics" for this course on 2026-07-09.
+  - id: robotics.catalogue-card-2026-07-09#t2
+    text_en: The 2026-07-09 card showed 0 lessons and 0 students visible through the public API.
+- statement: robotics.public-catalog-entry-2026-12-21
+  revision: e030a0517acd3762674596ec068a02c541ebcfd9194187e3e1b772787c372dc3
+  theses:
+  - id: robotics.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Robotics" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: robotics.public-catalog-entry-2026-12-21#t2
+    text_en: 'The course is in group: engineering stack; frame: technical.'
+  - id: robotics.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page it is a multi-module programme (4 modules, no lessons listed (0)).

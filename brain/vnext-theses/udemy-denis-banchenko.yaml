@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: udemy-denis-banchenko
+statements:
+- statement: udemy-denis-banchenko.profile
+  revision: df1311174064da893212065e55bcc651f32b1e899abb0af320881ae0425e648b
+  theses:
+  - id: udemy-denis-banchenko.profile#t1
+    text_en: Udemy udemy.com/user/denis-banchenko has 180 students and 2 courses.
+  - id: udemy-denis-banchenko.profile#t2
+    text_en: Udemy udemy.com/user/denis-banchenko has rating 4.7 (35 reviews).
+  - id: udemy-denis-banchenko.profile#t3
+    text_en: Udemy is an external course platform.

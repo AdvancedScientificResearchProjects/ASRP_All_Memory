@@ -1,0 +1,86 @@
+format: asrp.memory/vnext-theses-1
+entity: gfs
+statements:
+- statement: gfs.mf59-title
+  revision: 60ee49600cc7b603d61fd4a04164f433d7b9b0825f9f1839ce3ea00acb90453a
+  theses:
+  - id: gfs.mf59-title#t1
+    text_en: MONEY_FLOW:44/67 writes 'Global Forecasting System'.
+  - id: gfs.mf59-title#t2
+    text_en: The official US-Copyright title is 'Global Foresight System' (identifiers.md).
+- statement: gfs.definition
+  revision: b23a0d591aa3ceea09544107226e41ebccbd6a4d704938feae3388fe6998d31a
+  theses:
+  - id: gfs.definition#t1
+    text_en: 'GFS stands for Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B).'
+  - id: gfs.definition#t2
+    text_en: The rating substrate Kapusta.money is marked [design].
+  - id: gfs.definition#t3
+    text_en: Biosensor input and forecast API routes are C9/C10.
+- statement: gfs.idea-first-text-2024-10-06
+  revision: 8b2e0e7a54bf6b68eb047f2f48b8ffe14528bedce8c6f2dea995cfb816e80555
+  theses:
+  - id: gfs.idea-first-text-2024-10-06#t1
+    text_en: The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06).
+  - id: gfs.idea-first-text-2024-10-06#t2
+    text_en: Banchenko says that when processing employees' dreams "before a person consciously makes a decision ... their subconscious has already formed certain intentions".
+  - id: gfs.idea-first-text-2024-10-06#t3
+    text_en: Banchenko says these intentions can be "predicted in advance".
+  - id: gfs.idea-first-text-2024-10-06#t4
+    text_en: The interview predates the GFS Kazpatent application KZ 2025/1096.1.
+  - id: gfs.idea-first-text-2024-10-06#t5
+    text_en: The GFS Kazpatent application KZ 2025/1096.1 was filed 2025-11-08 per the Patents Hub card.
+- statement: gfs.media-precursor-2024-06-10
+  revision: 21228d07c074cc30696f7860f56c19e72e5d637e1ee359d44f58d0508c396386
+  theses:
+  - id: gfs.media-precursor-2024-06-10#t1
+    text_en: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states".
+  - id: gfs.media-precursor-2024-06-10#t2
+    text_en: The interview links dreams to global markets.
+  - id: gfs.media-precursor-2024-06-10#t3
+    text_en: The interview is 24 days before the forecasting paper.
+  - id: gfs.media-precursor-2024-06-10#t4
+    text_en: The interview is 118 days before the media text "you-have-match" (2024-10-06).
+  - id: gfs.media-precursor-2024-06-10#t5
+    text_en: The memory counts the "you-have-match" text as the first predict-from-dreams statement.
+- statement: gfs.publication-chain-cites
+  revision: 2aa689c7b62c29d9a16fcd4b7a24e0c956100ecd8b4aa0a0b259ab5a232cc5c9
+  theses:
+  - id: gfs.publication-chain-cites#t1
+    text_en: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30).
+  - id: gfs.publication-chain-cites#t2
+    text_en: The 2024 forecasting paper cites the dream-synchronisation paper (ref 31).
+  - id: gfs.publication-chain-cites#t3
+    text_en: The 2024 forecasting paper cites the Moscow Economic Journal Banchenko-Market paper (ref 32).
+  - id: gfs.publication-chain-cites#t4
+    text_en: The 2025 GMS/GFS whitepaper's abstract calls itself 'a logical continuation of our previous work [1]'.
+  - id: gfs.publication-chain-cites#t5
+    text_en: Ref 1 of the whitepaper is the 2023 Banchenko-Market paper.
+- statement: gfs.paper-2024-dream-count-breakdown
+  revision: 355e15f4ddff08a07d44288ba2d4e6c36989c0debf68a83c9fb49fb752853006
+  theses:
+  - id: gfs.paper-2024-dream-count-breakdown#t1
+    text_en: The 2024 forecasting paper (p. 8) says 158 dreams were analysed.
+  - id: gfs.paper-2024-dream-count-breakdown#t2
+    text_en: The paper says that of the 158 dreams, 86 related to the present, 34 to the recent past and 16 to the supposed near future.
+  - id: gfs.paper-2024-dream-count-breakdown#t3
+    text_en: The three groups sum to 136.
+  - id: gfs.paper-2024-dream-count-breakdown#t4
+    text_en: The paper does not classify the other 22 dreams.
+  - id: gfs.paper-2024-dream-count-breakdown#t5
+    text_en: The dream-activity observations the paper describes run over three years from late 2017.
+- statement: gfs.paper-2024-self-critique
+  revision: deeed2c95949bcd96b6a8b67423daeba01d7fee95036824cdc0d4cec5bd3fbbe
+  theses:
+  - id: gfs.paper-2024-self-critique#t1
+    text_en: The 2024 forecasting paper states the deflationary reading (p. 9).
+  - id: gfs.paper-2024-self-critique#t2
+    text_en: The paper says dream-event coincidences 'are most likely the result of extremely unlikely coincidences'.
+  - id: gfs.paper-2024-self-critique#t3
+    text_en: The paper says dream-event coincidences 'attract attention mainly because many other predictions do not come true and are simply forgotten'.
+  - id: gfs.paper-2024-self-critique#t4
+    text_en: The Discussion (p. 10) says correlations 'have been demonstrated'.
+  - id: gfs.paper-2024-self-critique#t5
+    text_en: The regression printed in the paper has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023.
+  - id: gfs.paper-2024-self-critique#t6
+    text_en: The regression printed in the paper has no significant coefficient.

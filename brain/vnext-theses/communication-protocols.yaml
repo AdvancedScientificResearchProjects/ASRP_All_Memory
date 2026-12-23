@@ -1,0 +1,23 @@
+format: asrp.memory/vnext-theses-1
+entity: communication-protocols
+statements:
+- statement: communication-protocols.catalogue-card-2026-07-09
+  revision: 0acec18ed56f7dee8bc9c9ceac4f7a64e15ce7d9bc6cffa9d4651e67e0f8b8eb
+  theses:
+  - id: communication-protocols.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Communication Protocols and Telemetry" for this course on 2026-07-09.
+  - id: communication-protocols.catalogue-card-2026-07-09#t2
+    text_en: The card showed 0 lessons.
+  - id: communication-protocols.catalogue-card-2026-07-09#t3
+    text_en: The card showed 0 students visible through the public API.
+- statement: communication-protocols.public-catalog-entry-2026-12-21
+  revision: d57ee65bd5ae3047a809f0e3bf0ca2d851b872270477975e1a24b8029b46e4dc
+  theses:
+  - id: communication-protocols.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Communication Protocols and Telemetry" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: communication-protocols.public-catalog-entry-2026-12-21#t2
+    text_en: As of 2026-12-21, ASRP_Courses_Catalog lists the course "Communication Protocols and Telemetry" with group engineering stack and frame technical.
+  - id: communication-protocols.public-catalog-entry-2026-12-21#t3
+    text_en: As of 2026-12-21, per the Arcanum12th school page, the course "Communication Protocols and Telemetry" is a multi-module programme of 4 modules.
+  - id: communication-protocols.public-catalog-entry-2026-12-21#t4
+    text_en: As of 2026-12-21, per the Arcanum12th school page, the course "Communication Protocols and Telemetry" has no lessons listed (0).

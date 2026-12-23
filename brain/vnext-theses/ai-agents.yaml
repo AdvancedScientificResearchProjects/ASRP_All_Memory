@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-theses-1
+entity: ai-agents
+statements:
+- statement: ai-agents.catalogue-card-2026-07-09
+  revision: 76c004db08d82bb74fafd9584aeb0257db05d6d38e6e928d2852a6e8b7d4d261
+  theses:
+  - id: ai-agents.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "AI Agents — From Theory to Living Systems" for this course on 2026-07-09.
+  - id: ai-agents.catalogue-card-2026-07-09#t2
+    text_en: The card showed 0 lessons.
+  - id: ai-agents.catalogue-card-2026-07-09#t3
+    text_en: The card showed 0 students visible through the public API.
+- statement: ai-agents.public-catalog-entry-2026-12-21
+  revision: ff9ad0674fafb53afa631c57161eef2c23d8cdc4880b3101dc7cbc8294892740
+  theses:
+  - id: ai-agents.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "AI Agents — From Theory to Living Systems" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: ai-agents.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as artificial intelligence and the frame as technical.
+  - id: ai-agents.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is a multi-module programme of 7 modules and 26 lessons.
+  - id: ai-agents.public-catalog-entry-2026-12-21#t4
+    text_en: The course pages show and list 7 modules.
+  - id: ai-agents.public-catalog-entry-2026-12-21#t5
+    text_en: The Russian description embedded in the course pages says "8 modules, 26 lessons".
+  - id: ai-agents.public-catalog-entry-2026-12-21#t6
+    text_en: The catalog lists 7 modules (checked 2026-12-21).
