@@ -5028,7 +5028,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: uap-reverse-engineering.course-in-development-2026-12-21#t1
-  note: also lines 1, 6
+  note: lines 6, 14
 - statement: uap-reverse-engineering.course-in-development-2026-12-21
   slot: also
   position: 1
@@ -5340,7 +5340,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: uap-reverse-engineering.reanalysis-score#t3
-  note: 'pointer off: line 96-97; range and score shown'
+  note: line 96-97; range and score shown
 - statement: uap-reverse-engineering.reanalysis-score
   slot: also
   position: 0

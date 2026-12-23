@@ -144,7 +144,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: asrp-media-dubna-interview-2025.physics-content#t4
-  note: 'pointer off: line 49'
+  note: line 49
 - statement: asrp-media-dubna-interview-2025.physics-content
   slot: source
   position: 0

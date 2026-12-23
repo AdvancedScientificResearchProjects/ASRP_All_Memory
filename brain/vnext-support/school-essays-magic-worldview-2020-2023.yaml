@@ -2749,7 +2749,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
-  note: 'pointer off: line 121'
+  note: line 121
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 4

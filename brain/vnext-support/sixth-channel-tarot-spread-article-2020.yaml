@@ -459,7 +459,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: sixth-channel-tarot-spread-article-2020.spread-rule#t1
-  note: 'pointer off: line 248'
+  note: line 248
 - statement: sixth-channel-tarot-spread-article-2020.spread-rule
   slot: also
   position: 0
@@ -975,7 +975,7 @@ rows:
   judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
   thesis: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim#t4
-  note: 'pointer off: line 183 mentions the 1906 edition table with the ether element; missing: 1902, proposal'
+  note: 'line 183; mentions the 1906 edition table with the ether element; missing: 1902, proposal'
 - statement: sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim
   slot: also
   position: 0

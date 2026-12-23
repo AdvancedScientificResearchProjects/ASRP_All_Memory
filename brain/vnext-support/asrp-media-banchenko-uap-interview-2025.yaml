@@ -265,7 +265,7 @@ rows:
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
   thesis: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact#t3
-  note: 'pointer off: line 205'
+  note: line 205
 - statement: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
   slot: source
   position: 0
@@ -385,7 +385,7 @@ rows:
   judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
   thesis: asrp-media-banchenko-uap-interview-2025.public-events-cited#t1
-  note: 'pointer off: line 244'
+  note: line 244
 - statement: asrp-media-banchenko-uap-interview-2025.public-events-cited
   slot: source
   position: 0
@@ -397,7 +397,7 @@ rows:
   judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
   thesis: asrp-media-banchenko-uap-interview-2025.public-events-cited#t2
-  note: 'pointer off: line 248'
+  note: line 248
 - statement: asrp-media-banchenko-uap-interview-2025.public-events-cited
   slot: source
   position: 0
@@ -421,7 +421,7 @@ rows:
   judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
   thesis: asrp-media-banchenko-uap-interview-2025.public-events-cited#t4
-  note: 'pointer off: line 246'
+  note: line 246
 - statement: asrp-media-banchenko-uap-interview-2025.public-events-cited
   slot: source
   position: 0

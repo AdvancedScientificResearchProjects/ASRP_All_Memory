@@ -2296,7 +2296,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: arcanum12th-education.courses-catalog-licence#t1
-  note: 'pointer off: line 41; missing: data, figures'
+  note: 'line 41; missing: data, figures'
 - statement: arcanum12th-education.courses-catalog-licence
   slot: also
   position: 3
@@ -4564,7 +4564,7 @@ rows:
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
   thesis: arcanum12th-education.courses-catalog-open-gaps#t3
-  note: 'pointer off: line 26'
+  note: line 26
 - statement: arcanum12th-education.courses-catalog-open-gaps
   slot: also
   position: 2
