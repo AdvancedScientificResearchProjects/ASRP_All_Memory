@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: embedded-systems
 rows:
 - statement: embedded-systems.catalogue-card-2026-07-09
@@ -30,49 +30,217 @@ rows:
   position: 0
   revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
   source_id: s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 15 modules; 52 lessons; line 6 status on-sale; group/frame lines 7-8; counts not in excerpt'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 3, 10, 12'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: embedded-systems.public-catalog-entry-2026-12-21
   slot: also
   position: 0
   revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
   source_id: s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 15 modules; 52 lessons; line 10 school url; status/group/frame lines 6-8; counts absent'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 3-12'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: embedded-systems.public-catalog-entry-2026-12-21
   slot: also
   position: 1
   revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
   source_id: s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 76 lessons 52, line 79 modules 15, source site'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: 'pointer off: line 78-80'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: ''
 - statement: embedded-systems.public-catalog-entry-2026-12-21
   slot: also
   position: 2
   revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
   source_id: s-13b39d59933b176b149dabd559032712421484ad3d93de35ee14c6d8b63baf82
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 79 modules 15; lessons 52 line 76; source site'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-13b39d59933b176b149dabd559032712421484ad3d93de35ee14c6d8b63baf82
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-13b39d59933b176b149dabd559032712421484ad3d93de35ee14c6d8b63baf82
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: ''
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-13b39d59933b176b149dabd559032712421484ad3d93de35ee14c6d8b63baf82
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: 'pointer off: line 75-77'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-e670bb9d9caeb97329fff54594faa8a44499eb76ee32e32f6b285c5f297f46ff
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-e670bb9d9caeb97329fff54594faa8a44499eb76ee32e32f6b285c5f297f46ff
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
 - statement: embedded-systems.public-catalog-entry-2026-12-21
   slot: also
   position: 3
@@ -81,10 +249,22 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:opus-dispute
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; counts; line 37 program.source: site; counts at lines 76,79'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: 'line 37 program from site, items listed; missing: count of 15 modules (list cut)'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-e670bb9d9caeb97329fff54594faa8a44499eb76ee32e32f6b285c5f297f46ff
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: embedded-systems.public-catalog-entry-2026-12-21
   slot: also
   position: 4
@@ -93,7 +273,43 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; counts; line 31: counts re-checked on school website on 2026-12-21'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t1
+  note: 'line 31 confirms statuses re-checked 2026-12-21; missing: this course, on-sale status'
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: embedded-systems.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 4849e786f6bd2228c7b0cab05870872ddd59dd34643a67e5b318dbed3bbd4023
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: embedded-systems.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt

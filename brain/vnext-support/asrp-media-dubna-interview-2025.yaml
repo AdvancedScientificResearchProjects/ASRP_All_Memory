@@ -1,6 +1,42 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-media-dubna-interview-2025
 rows:
+- statement: asrp-media-dubna-interview-2025.what
+  slot: source
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t1
+  note: not in excerpt; no publication date or topic label
+- statement: asrp-media-dubna-interview-2025.what
+  slot: source
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t2
+  note: line 1 and 13
+- statement: asrp-media-dubna-interview-2025.what
+  slot: source
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t3
+  note: line 13
 - statement: asrp-media-dubna-interview-2025.what
   slot: source
   position: 0
@@ -11,22 +47,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: publication_date 2025-12-09; topic UAP and Cosmology; L1,L13: JINR representative interview; recorded September
-    28, 2021; "concealing the names of the participants"; no byline'
+  thesis: asrp-media-dubna-interview-2025.what#t4
+  note: line 13 says names concealed; absence of byline not checkable in excerpt
 - statement: asrp-media-dubna-interview-2025.what
   slot: also
   position: 0
   revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
   source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: JINR representative; recorded 2021-09-28; names concealed; no byline; metadata.yaml:11 publication_date
-    2025-12-09; :5 topic UAP and Cosmology'
+  thesis: asrp-media-dubna-interview-2025.what#t1
+  note: 'pointer off: line 5 for topic; date on line 11'
+- statement: asrp-media-dubna-interview-2025.what
+  slot: also
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t2
+  note: not in excerpt
+- statement: asrp-media-dubna-interview-2025.what
+  slot: also
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t3
+  note: not in excerpt
+- statement: asrp-media-dubna-interview-2025.what
+  slot: also
+  position: 0
+  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.what#t4
+  note: not in excerpt
 - statement: asrp-media-dubna-interview-2025.physics-content
   slot: source
   position: 0
@@ -35,10 +105,82 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 21,23,33,41,49,65,124-126,150: all atoms present'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t1
+  note: line 21 and 65
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t2
+  note: line 23
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t3
+  note: line 33
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t4
+  note: 'pointer off: line 49'
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t5
+  note: line 41
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t6
+  note: line 150
+- statement: asrp-media-dubna-interview-2025.physics-content
+  slot: source
+  position: 0
+  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.physics-content#t7
+  note: line 124-126
 - statement: asrp-media-dubna-interview-2025.no-practical-use
   slot: source
   position: 0
@@ -49,8 +191,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 73-115: no practical application; 10^23 atoms statement at line 115'
+  thesis: asrp-media-dubna-interview-2025.no-practical-use#t1
+  note: lines 69-75, 95
+- statement: asrp-media-dubna-interview-2025.no-practical-use
+  slot: source
+  position: 0
+  revision: 29b6dbc42dca695fdb55c1daa9ab5fa678613050e04675f76b844a09979a7569
+  source_id: s-3a1c02b5e6edc0e18f2f5bf35a00f4db8cc33a36fea627d5d5a4d7e2ead1eca0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.no-practical-use#t2
+  note: line 75
+- statement: asrp-media-dubna-interview-2025.no-practical-use
+  slot: source
+  position: 0
+  revision: 29b6dbc42dca695fdb55c1daa9ab5fa678613050e04675f76b844a09979a7569
+  source_id: s-3a1c02b5e6edc0e18f2f5bf35a00f4db8cc33a36fea627d5d5a4d7e2ead1eca0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.no-practical-use#t3
+  note: line 115; number garbled in source
+- statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
+  slot: source
+  position: 0
+  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  source_id: s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t1
+  note: question line 95, note lines 99-109, answer line 113
+- statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
+  slot: source
+  position: 0
+  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  source_id: s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t2
+  note: lines 101, 103
+- statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
+  slot: source
+  position: 0
+  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  source_id: s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t3
+  note: line 107
 - statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
   slot: source
   position: 0
@@ -59,36 +261,118 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge-x2
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: title linking JINR to reverse-engineering project; lines 99-109 note and 115 denial present; document title
-    not in excerpt'
+  thesis: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t4
+  note: line 115 says practical application not yet possible; plain denial is an interpretation
+- statement: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
+  slot: source
+  position: 0
+  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  source_id: s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note#t5
+  note: not in excerpt
 - statement: asrp-media-dubna-interview-2025.intro-errors
   slot: source
   position: 0
   revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
   source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
-  support: partial
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.intro-errors#t1
+  note: line 9
+- statement: asrp-media-dubna-interview-2025.intro-errors
+  slot: source
+  position: 0
+  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 2003-2004 first synthesis; 117 in 2010 (correction); lines 5,9,33: 2010, Unaptanium, shocked, 155th present;
-    correction facts not in excerpt'
+  thesis: asrp-media-dubna-interview-2025.intro-errors#t2
+  note: line 9 gives 2010 for element 115; 2003-2004 and element 117 not in excerpt
+- statement: asrp-media-dubna-interview-2025.intro-errors
+  slot: source
+  position: 0
+  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.intro-errors#t3
+  note: line 5
+- statement: asrp-media-dubna-interview-2025.intro-errors
+  slot: source
+  position: 0
+  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.intro-errors#t4
+  note: line 5
+- statement: asrp-media-dubna-interview-2025.intro-errors
+  slot: source
+  position: 0
+  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.intro-errors#t5
+  note: line 33
 - statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
   slot: source
   position: 0
   revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
   source_id: s-d0e4c92191fe0c8304fb2b69a11a1328cb7b6ff4ddc4ce6a1e2aa26b549800bd
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: published paper figures 55/6 chains; 40 days unchecked; line 37: approximately 70 atoms in 40 days'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t1
+  note: line 37; first experiment line 33, interviewee line 38
+- statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  slot: source
+  position: 0
+  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  source_id: s-d0e4c92191fe0c8304fb2b69a11a1328cb7b6ff4ddc4ce6a1e2aa26b549800bd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t2
+  note: not in excerpt
+- statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  slot: source
+  position: 0
+  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  source_id: s-d0e4c92191fe0c8304fb2b69a11a1328cb7b6ff4ddc4ce6a1e2aa26b549800bd
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t3
+  note: not in excerpt
 - statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
   slot: also
   position: 0
@@ -99,5 +383,29 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'line 14: 55 chains 288Mc, 6 of 289Mc; lines 10, 26: 40 days not checkable; line 19 quotes 70/40'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t1
+  note: 'pointer off: line 19'
+- statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  slot: also
+  position: 0
+  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  source_id: s-20b6099f9c85aceaad59e93b0bc0210b262bbd9b231e5436187823104018fa39
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t2
+  note: line 14, source line 5
+- statement: asrp-media-dubna-interview-2025.seventy-atoms-figure
+  slot: also
+  position: 0
+  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  source_id: s-20b6099f9c85aceaad59e93b0bc0210b262bbd9b231e5436187823104018fa39
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-media-dubna-interview-2025.seventy-atoms-figure#t3
+  note: 'pointer off: line 26'

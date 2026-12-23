@@ -1,6 +1,18 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: qtdsa
 rows:
+- statement: qtdsa.c24-biochronal
+  slot: source
+  position: 0
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-a074c51701df6728b10403f9a5f73b996a77b6f28d811898ec374d470272a5b8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t1
+  note: not in excerpt
 - statement: qtdsa.c24-biochronal
   slot: source
   position: 0
@@ -11,9 +23,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: absence of ''biochronal'' not checkable; hyperbolic platform; line 5: multi-channel time/frequency deviation
-    measurement, oscillator arrays'
+  thesis: qtdsa.c24-biochronal#t2
+  note: 'line 5, 11; missing: instability detector'
+- statement: qtdsa.c24-biochronal
+  slot: source
+  position: 0
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-a074c51701df6728b10403f9a5f73b996a77b6f28d811898ec374d470272a5b8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t3
+  note: absence not checkable in excerpt
+- statement: qtdsa.c24-biochronal
+  slot: also
+  position: 0
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-56d8c047b1e08395f306f57483d39039d3e2a27a4eefea0e60ba90f64947c963
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t1
+  note: not in excerpt
+- statement: qtdsa.c24-biochronal
+  slot: also
+  position: 0
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-56d8c047b1e08395f306f57483d39039d3e2a27a4eefea0e60ba90f64947c963
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t2
+  note: line 56-71
 - statement: qtdsa.c24-biochronal
   slot: also
   position: 0
@@ -24,9 +71,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: absence of ''biochronal'' not checkable; hyperbolic platform; lines 56-71: hardware concept, detector of
-    instability, oscillator array'
+  thesis: qtdsa.c24-biochronal#t3
+  note: absence not checkable in excerpt
+- statement: qtdsa.c24-biochronal
+  slot: also
+  position: 1
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-ac8edea90723f78a407a77097d6ea682bf2fc0e09570b71776db21955705a76e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t1
+  note: not in excerpt
+- statement: qtdsa.c24-biochronal
+  slot: also
+  position: 1
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  source_id: s-ac8edea90723f78a407a77097d6ea682bf2fc0e09570b71776db21955705a76e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-biochronal#t2
+  note: 'pointer off: line 87-90'
 - statement: qtdsa.c24-biochronal
   slot: also
   position: 1
@@ -37,9 +107,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: ''biochronal'' absence; hyperbolic platform; metrology concept; line 98: time deviation inferred from instability
-    across oscillators'
+  thesis: qtdsa.c24-biochronal#t3
+  note: absence not checkable in excerpt
+- statement: qtdsa.c24-readme-only
+  slot: source
+  position: 0
+  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-readme-only#t1
+  note: not in excerpt
 - statement: qtdsa.c24-readme-only
   slot: source
   position: 0
@@ -50,9 +131,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 409 lines; DOI/OSF absence; single README; lines 333-336: no patent, no Kazpatent tie; hardware/data not
-    in this excerpt'
+  thesis: qtdsa.c24-readme-only#t2
+  note: only patent absence, line 333; rest absence not checkable
+- statement: qtdsa.c24-readme-only
+  slot: source
+  position: 0
+  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-readme-only#t3
+  note: ''
+- statement: qtdsa.c24-readme-only
+  slot: also
+  position: 0
+  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  source_id: s-92612f497a51439f77f06ce4cd294d4b4e3b2e75c6f22034964736f1ceafab50
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-readme-only#t1
+  note: not in excerpt
 - statement: qtdsa.c24-readme-only
   slot: also
   position: 0
@@ -63,9 +167,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 409 lines; no DOI/OSF; no firmware/data; lines 333-335: no patent filing, no Kazpatent tie; pointer on 335
-    ok'
+  thesis: qtdsa.c24-readme-only#t2
+  note: only patent absence, line 333; rest absence not checkable
+- statement: qtdsa.c24-readme-only
+  slot: also
+  position: 0
+  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  source_id: s-92612f497a51439f77f06ce4cd294d4b4e3b2e75c6f22034964736f1ceafab50
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.c24-readme-only#t3
+  note: ''
+- statement: qtdsa.s-qtd-1
+  slot: source
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t1
+  note: not in excerpt
 - statement: qtdsa.s-qtd-1
   slot: source
   position: 0
@@ -76,9 +203,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: one README tracked; hardware not built; firmware; data; lines 333-336: no patent filing yet; rest outside
-    excerpt'
+  thesis: qtdsa.s-qtd-1#t2
+  note: absence not checkable in excerpt
+- statement: qtdsa.s-qtd-1
+  slot: source
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t3
+  note: line 333
+- statement: qtdsa.s-qtd-1
+  slot: source
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t4
+  note: 'line 333 concept stage; missing: not built, not written, not collected'
+- statement: qtdsa.s-qtd-1
+  slot: also
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t1
+  note: not in excerpt
 - statement: qtdsa.s-qtd-1
   slot: also
   position: 0
@@ -89,8 +251,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: one README only; no patent; firmware/data not built; line 11: status badge concept/design stage only'
+  thesis: qtdsa.s-qtd-1#t2
+  note: absence not checkable in excerpt
+- statement: qtdsa.s-qtd-1
+  slot: also
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t3
+  note: not in excerpt
+- statement: qtdsa.s-qtd-1
+  slot: also
+  position: 0
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-1#t4
+  note: 'line 11 status concept stage; missing: not built, not written, not collected'
 - statement: qtdsa.s-qtd-2
   slot: source
   position: 0
@@ -101,8 +287,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: T_corrected model; four phases; no phase started; lines 126-127,134: 8 min, 16-64 target, <=10-50 ps'
+  thesis: qtdsa.s-qtd-2#t1
+  note: lines 126, 127, 134 match; missing delay model, 4 phases, atomic clocks
+- statement: qtdsa.s-qtd-2
+  slot: source
+  position: 0
+  revision: b39b3a1947df00ba568b0bba901545bc32e08487938bf77a64c1178ecd51eb77
+  source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-2#t2
+  note: minimum channels and resolution as targets (lines 126, 134); delay model, phases, no hardware missing
+- statement: qtdsa.s-qtd-2
+  slot: source
+  position: 0
+  revision: b39b3a1947df00ba568b0bba901545bc32e08487938bf77a64c1178ecd51eb77
+  source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-2#t3
+  note: not in excerpt
+- statement: qtdsa.s-qtd-2
+  slot: source
+  position: 0
+  revision: b39b3a1947df00ba568b0bba901545bc32e08487938bf77a64c1178ecd51eb77
+  source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-2#t4
+  note: not in excerpt
+- statement: qtdsa.s-qtd-3
+  slot: source
+  position: 0
+  revision: bc6e3ba01a55d7981d2d3d363151eda9202914830cce87502cf5004409992a80
+  source_id: s-6ee8d6a42bc0dc08bf28ff8ea4cbf42e4b7100034e8e2e0ff38cb0a02e878938
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-3#t1
+  note: ''
 - statement: qtdsa.s-qtd-3
   slot: source
   position: 0
@@ -113,20 +347,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: absence of definition not checkable; line 1: Quantum-Grade in title; excerpt cannot show it is undefined'
+  thesis: qtdsa.s-qtd-3#t2
+  note: absence not checkable in excerpt
 - statement: qtdsa.s-qtd-4
   slot: source
   position: 0
   revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
   source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: planned structure not created; team not published; line 11: status badge concept/design stage only'
+  thesis: qtdsa.s-qtd-4#t1
+  note: ''
+- statement: qtdsa.s-qtd-4
+  slot: source
+  position: 0
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t2
+  note: not in excerpt
+- statement: qtdsa.s-qtd-4
+  slot: source
+  position: 0
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t3
+  note: not in excerpt
 - statement: qtdsa.s-qtd-4
   slot: also
   position: 0
@@ -135,11 +393,34 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:opus-dispute
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: ''concept and design stage'' wording; docs in structure; lines 41,44: structure planned not created; team
-    not yet published'
+  thesis: qtdsa.s-qtd-4#t1
+  note: line 39-40 give concept defined, no hardware built; exact status words concept and design stage not in excerpt
+- statement: qtdsa.s-qtd-4
+  slot: also
+  position: 0
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-69063babdb2f13a9701a6e04216bb3aec5b392c249cfea447f9ebcf74d1317a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t2
+  note: ''
+- statement: qtdsa.s-qtd-4
+  slot: also
+  position: 0
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-69063babdb2f13a9701a6e04216bb3aec5b392c249cfea447f9ebcf74d1317a0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t3
+  note: 'pointer off: line 44'
 - statement: qtdsa.s-qtd-4
   slot: also
   position: 1
@@ -150,8 +431,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: ''concept and design stage'' wording; lines 41,44: structure planned not created; team not yet published'
+  thesis: qtdsa.s-qtd-4#t1
+  note: lines 39-40 concept defined, no hardware built; exact status phrase not shown
+- statement: qtdsa.s-qtd-4
+  slot: also
+  position: 1
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-839f117b9ed3877776a43341b6585ba1c3df016197997881e23a0bb0b7876aae
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t2
+  note: line 41 structure planned, not yet created
+- statement: qtdsa.s-qtd-4
+  slot: also
+  position: 1
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  source_id: s-839f117b9ed3877776a43341b6585ba1c3df016197997881e23a0bb0b7876aae
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.s-qtd-4#t3
+  note: line 44 team not yet published
 - statement: qtdsa.oq-qtd-1
   slot: source
   position: 0
@@ -162,8 +467,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Phase 1 4-8; issue template >=8; <=50 ps; Phase 4; lines 126,134,139-141: min 8, <=10-50 ps, GPSDO/rubidium/OCXO'
+  thesis: qtdsa.oq-qtd-1#t1
+  note: line 126 gives spec minimum; Phase 1 and issue template values not shown
+- statement: qtdsa.oq-qtd-1
+  slot: source
+  position: 0
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t2
+  note: 'pointer off: line 134; the other resolution value not shown'
+- statement: qtdsa.oq-qtd-1
+  slot: source
+  position: 0
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t3
+  note: 'pointer off: line 139-141; Phase 4 atomic clocks not shown'
 - statement: qtdsa.oq-qtd-1
   slot: also
   position: 0
@@ -174,9 +503,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: spec 8 channels; issue template; resolution wording; lines 218,221: Phase 1 4-8 channels; Phase 4 atomic
-    clock integration'
+  thesis: qtdsa.oq-qtd-1#t1
+  note: line 218 gives Phase 1 range; spec and issue template values not shown
+- statement: qtdsa.oq-qtd-1
+  slot: also
+  position: 0
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-e4a3e6a5c75e14afe552ad576801d89fbaf9b7160646d550d76cba56b2332d47
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t2
+  note: not in excerpt
+- statement: qtdsa.oq-qtd-1
+  slot: also
+  position: 0
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-e4a3e6a5c75e14afe552ad576801d89fbaf9b7160646d550d76cba56b2332d47
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t3
+  note: line 221 gives Phase 4 atomic clocks; the reference list not shown
 - statement: qtdsa.oq-qtd-1
   slot: also
   position: 1
@@ -187,8 +539,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: spec 8; Phase 1 4-8; Phase 4 vs references; lines 275-276: >=8 channels; <=50 ps'
+  thesis: qtdsa.oq-qtd-1#t1
+  note: line 275 gives issue template minimum; spec and Phase 1 values not shown
+- statement: qtdsa.oq-qtd-1
+  slot: also
+  position: 1
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-c10d4de60a1eed30a738cd55eab18c20198c4e854f8261b6b9e1d4e830dbb579
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t2
+  note: line 276 gives the issue template value; the other resolution value not shown
+- statement: qtdsa.oq-qtd-1
+  slot: also
+  position: 1
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  source_id: s-c10d4de60a1eed30a738cd55eab18c20198c4e854f8261b6b9e1d4e830dbb579
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-1#t3
+  note: not in excerpt
 - statement: qtdsa.oq-qtd-2
   slot: source
   position: 0
@@ -199,8 +575,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: investment pending; none assigned not checkable; lines 314,322-327: team TBD; four levels defined'
+  thesis: qtdsa.oq-qtd-2#t1
+  note: four levels at lines 322-327; none assigned is absence not checkable in excerpt
+- statement: qtdsa.oq-qtd-2
+  slot: source
+  position: 0
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-0288967bbdb1753054c6430635a22a82d3fe282b1d5e6dbe075eb68dd025157c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t2
+  note: line 314; owner to fill at lines 307-310
+- statement: qtdsa.oq-qtd-2
+  slot: source
+  position: 0
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-0288967bbdb1753054c6430635a22a82d3fe282b1d5e6dbe075eb68dd025157c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t3
+  note: not in excerpt
 - statement: qtdsa.oq-qtd-2
   slot: also
   position: 0
@@ -211,8 +611,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: team TBD; investment pending; none assigned; lines 322-327: four data classification levels defined'
+  thesis: qtdsa.oq-qtd-2#t1
+  note: four levels at lines 322-327; none assigned is absence not checkable in excerpt
+- statement: qtdsa.oq-qtd-2
+  slot: also
+  position: 0
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-dc6611ff9305c652a9b22c9ce7417c7f63ea0df02897120eff10f9288e712a54
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t2
+  note: 'pointer off: line 307-314'
+- statement: qtdsa.oq-qtd-2
+  slot: also
+  position: 0
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-dc6611ff9305c652a9b22c9ce7417c7f63ea0df02897120eff10f9288e712a54
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t3
+  note: not in excerpt
+- statement: qtdsa.oq-qtd-2
+  slot: also
+  position: 1
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-dbd1ac4f06ec3106a317b50ec12b7e7051533f05cbb18186c34a596156446909
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t1
+  note: not in excerpt
 - statement: qtdsa.oq-qtd-2
   slot: also
   position: 1
@@ -223,8 +659,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: four levels; team TBD; line 29: investment inquiries pending; line 44 team not yet published'
+  thesis: qtdsa.oq-qtd-2#t2
+  note: 'missing: TBD marker, who fills; line 44 says not yet published'
+- statement: qtdsa.oq-qtd-2
+  slot: also
+  position: 1
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  source_id: s-dbd1ac4f06ec3106a317b50ec12b7e7051533f05cbb18186c34a596156446909
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-2#t3
+  note: line 29
+- statement: qtdsa.oq-qtd-3
+  slot: source
+  position: 0
+  revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
+  source_id: s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-3#t1
+  note: not in excerpt
 - statement: qtdsa.oq-qtd-3
   slot: source
   position: 0
@@ -235,8 +695,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: planned files not created; no OPEN/FIGURES; line 396: Last Updated July 2026'
+  thesis: qtdsa.oq-qtd-3#t2
+  note: absence not checkable in excerpt
+- statement: qtdsa.oq-qtd-3
+  slot: source
+  position: 0
+  revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
+  source_id: s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-3#t3
+  note: line 396
+- statement: qtdsa.oq-qtd-3
+  slot: source
+  position: 0
+  revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
+  source_id: s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.oq-qtd-3#t4
+  note: absence not checkable in excerpt
 - statement: qtdsa.definition
   slot: source
   position: 0
@@ -254,13 +738,49 @@ rows:
   position: 0
   revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
   source_id: s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t1
+  note: page shows Public
+- statement: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
+  slot: source
+  position: 0
+  revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
+  source_id: s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: last push 2026-07-18; entity link; page opens, public repo, concept/design-stage description'
+  thesis: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t2
+  note: page describes concept/design-stage spec; role label and push date not visible
+- statement: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
+  slot: source
+  position: 0
+  revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
+  source_id: s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t3
+  note: repo name QTDSA matches; ownership is memory link
+- statement: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
+  slot: source
+  position: 0
+  revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
+  source_id: s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t4
+  note: link to memory path not on page
 - statement: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
   slot: also
   position: 0
@@ -278,13 +798,109 @@ rows:
   position: 0
   revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
   source_id: s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t1
+  note: line 30-35
+- statement: qtdsa.design-components
+  slot: source
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: TDC; GPSDO refs; metrics; none built; lines 30-33,45: sensors list, FPGA; no references/metrics in excerpt'
+  thesis: qtdsa.design-components#t2
+  note: 'pointer off: line 45 FPGA required; time-to-digital converter not in excerpt'
+- statement: qtdsa.design-components
+  slot: source
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t3
+  note: references not in excerpt
+- statement: qtdsa.design-components
+  slot: source
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t4
+  note: output metrics not in excerpt
+- statement: qtdsa.design-components
+  slot: source
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t5
+  note: not in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-cedb7c75bdb4e9b8c65f89d59528e3b73ebb419adc745414e72091ad5348efa3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t1
+  note: not in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-cedb7c75bdb4e9b8c65f89d59528e3b73ebb419adc745414e72091ad5348efa3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t2
+  note: 'pointer off: line 45-46'
+- statement: qtdsa.design-components
+  slot: also
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-cedb7c75bdb4e9b8c65f89d59528e3b73ebb419adc745414e72091ad5348efa3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t3
+  note: line 52-54
+- statement: qtdsa.design-components
+  slot: also
+  position: 0
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-cedb7c75bdb4e9b8c65f89d59528e3b73ebb419adc745414e72091ad5348efa3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t4
+  note: not in excerpt
 - statement: qtdsa.design-components
   slot: also
   position: 0
@@ -295,8 +911,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: sensors; metrics; none built/measured; lines 45-54: FPGA, TDC, GPSDO, rubidium, OCXO fallback'
+  thesis: qtdsa.design-components#t5
+  note: line 64-65 delay model not validated; absence not checkable in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 1
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-bd1b49fb55bf898ff9527c2e3a5d157b9e97cd9bd1ba92b0d14a5762d04b7964
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t1
+  note: not in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 1
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-bd1b49fb55bf898ff9527c2e3a5d157b9e97cd9bd1ba92b0d14a5762d04b7964
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t2
+  note: not in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 1
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-bd1b49fb55bf898ff9527c2e3a5d157b9e97cd9bd1ba92b0d14a5762d04b7964
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t3
+  note: not in excerpt
+- statement: qtdsa.design-components
+  slot: also
+  position: 1
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  source_id: s-bd1b49fb55bf898ff9527c2e3a5d157b9e97cd9bd1ba92b0d14a5762d04b7964
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.design-components#t4
+  note: ''
 - statement: qtdsa.design-components
   slot: also
   position: 1
@@ -307,32 +971,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: sensors; FPGA/TDC; references; none built; line 77: metrics df/f, dphi(t), Allan deviation'
+  thesis: qtdsa.design-components#t5
+  note: line 64-65 delay model not validated; absence not checkable in excerpt
 - statement: qtdsa.self-stated-limits
   slot: source
   position: 0
   revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
   source_id: s-b33d2912fbf6178d26de618b0117e24e001623fabe855f952bcfab19cd8b6e49
-  support: partial
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: principle: not a clock; line 207: Quartz/MCU/wireless limits stated'
+  thesis: qtdsa.self-stated-limits#t1
+  note: ''
+- statement: qtdsa.self-stated-limits
+  slot: source
+  position: 0
+  revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
+  source_id: s-b33d2912fbf6178d26de618b0117e24e001623fabe855f952bcfab19cd8b6e49
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.self-stated-limits#t2
+  note: not in excerpt
 - statement: qtdsa.self-stated-limits
   slot: also
   position: 0
   revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
   source_id: s-f3b5aa93b243ea2df70d4e915b253d58db2b4ec5f602b2b0fd88649beb433a9a
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: limits (quartz, MCU, wireless); line 71: not a clock, detector of instability'
+  thesis: qtdsa.self-stated-limits#t1
+  note: not in excerpt
+- statement: qtdsa.self-stated-limits
+  slot: also
+  position: 0
+  revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
+  source_id: s-f3b5aa93b243ea2df70d4e915b253d58db2b4ec5f602b2b0fd88649beb433a9a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.self-stated-limits#t2
+  note: ''
+- statement: qtdsa.showcase-files-2026-11
+  slot: source
+  position: 0
+  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  source_id: s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.showcase-files-2026-11#t1
+  note: not in excerpt
 - statement: qtdsa.showcase-files-2026-11
   slot: source
   position: 0
@@ -343,8 +1043,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 24 files; head 791127a; 2026-11-20 reword; four diagrams; line 18: tag tracked one README.md; no code/data/hardware/firmware'
+  thesis: qtdsa.showcase-files-2026-11#t2
+  note: line 18 names guide, tools, tests, archive; page list and diagrams not shown
+- statement: qtdsa.showcase-files-2026-11
+  slot: source
+  position: 0
+  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  source_id: s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.showcase-files-2026-11#t3
+  note: line 18-19 describe the tag state; current head not covered
+- statement: qtdsa.showcase-files-2026-11
+  slot: source
+  position: 0
+  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  source_id: s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.showcase-files-2026-11#t4
+  note: not in excerpt
+- statement: qtdsa.showcase-files-2026-11
+  slot: source
+  position: 0
+  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  source_id: s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.showcase-files-2026-11#t5
+  note: not in excerpt
 - statement: qtdsa.delay-model-three-terms-four-sources
   slot: source
   position: 0
@@ -353,10 +1089,58 @@ rows:
   support: supports
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t1
+  note: line 148 formula with three subtracted terms
+- statement: qtdsa.delay-model-three-terms-four-sources
+  slot: source
+  position: 0
+  revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
+  source_id: s-2277204ca4c74eeca00f53763f41e8bbba3bbb8d59503c1b7a62af7a94169b4a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t2
+  note: 'pointer off: line 153-156 four listed sources'
+- statement: qtdsa.delay-model-three-terms-four-sources
+  slot: source
+  position: 0
+  revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
+  source_id: s-2277204ca4c74eeca00f53763f41e8bbba3bbb8d59503c1b7a62af7a94169b4a
+  support: partial
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 148,153-156: three terms; four sources; no connector term'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t3
+  note: line 148 shows three terms; absence not checkable in excerpt
+- statement: qtdsa.delay-model-three-terms-four-sources
+  slot: also
+  position: 0
+  revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
+  source_id: s-038e3befa1392248820888c004d9c09e914b3f6f7cc73897606fc190b0853d1b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t1
+  note: 'pointer off: line 148 formula with three subtracted terms'
+- statement: qtdsa.delay-model-three-terms-four-sources
+  slot: also
+  position: 0
+  revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
+  source_id: s-038e3befa1392248820888c004d9c09e914b3f6f7cc73897606fc190b0853d1b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t2
+  note: line 153-156 four listed sources
 - statement: qtdsa.delay-model-three-terms-four-sources
   slot: also
   position: 0
@@ -367,8 +1151,8 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 148,153-156: three terms; four sources; no connector term'
+  thesis: qtdsa.delay-model-three-terms-four-sources#t3
+  note: 'pointer off: line 148, formula has cable, hw, comm terms only'
 - statement: qtdsa.seven-inconsistencies-self-listed
   slot: source
   position: 0
@@ -379,8 +1163,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 48-62: seven listed items; not fixed in source'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t1
+  note: line 48; items on lines 50-62
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: source
+  position: 0
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-100b4cda7349c46284410ff99a8a76066ba6c529fd69d3c3c28882d29dcc7128
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t2
+  note: 'pointer off: line 50-62'
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: source
+  position: 0
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-100b4cda7349c46284410ff99a8a76066ba6c529fd69d3c3c28882d29dcc7128
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t3
+  note: line 48
 - statement: qtdsa.seven-inconsistencies-self-listed
   slot: also
   position: 0
@@ -391,8 +1199,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 48-62: seven listed items; not fixed in source'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t1
+  note: 'pointer off: line 48, 50-62'
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: also
+  position: 0
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-386d6c799615e3743ee178b80243aa1f5159c58a03e28d5d6cd01203a7621fc9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t2
+  note: 'pointer off: line 50-62'
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: also
+  position: 0
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-386d6c799615e3743ee178b80243aa1f5159c58a03e28d5d6cd01203a7621fc9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t3
+  note: 'pointer off: line 48'
 - statement: qtdsa.seven-inconsistencies-self-listed
   slot: also
   position: 1
@@ -403,8 +1235,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 48-62: seven listed items; not fixed in source'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t1
+  note: 'pointer off: line 48, 50-62'
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: also
+  position: 1
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-7ae9a17a88020e208bcf6ede69fc60fb897f340455ed01e06c44b4a73b47784f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t2
+  note: lines 50-62, all seven listed
+- statement: qtdsa.seven-inconsistencies-self-listed
+  slot: also
+  position: 1
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  source_id: s-7ae9a17a88020e208bcf6ede69fc60fb897f340455ed01e06c44b4a73b47784f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.seven-inconsistencies-self-listed#t3
+  note: 'pointer off: line 48'
 - statement: qtdsa.k-thesis
   slot: source
   position: 0
@@ -413,10 +1269,82 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'lines 4-6: claim_en matches thesis text; RU says numbers are design goals'
+  thesis: qtdsa.k-thesis#t1
+  note: line 5
+- statement: qtdsa.k-thesis
+  slot: source
+  position: 0
+  revision: 58cb23239af17969ca884229ed089a5a88a90e029dc17853f8c15017431927f5
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-thesis#t2
+  note: line 5
+- statement: qtdsa.k-thesis
+  slot: source
+  position: 0
+  revision: 58cb23239af17969ca884229ed089a5a88a90e029dc17853f8c15017431927f5
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-thesis#t3
+  note: line 5
+- statement: qtdsa.k-thesis
+  slot: source
+  position: 0
+  revision: 58cb23239af17969ca884229ed089a5a88a90e029dc17853f8c15017431927f5
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-thesis#t4
+  note: 'pointer off: line 5'
+- statement: qtdsa.k-evidence
+  slot: source
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-7828b06141047051cfbf26cc55e0d74c34ebc394529d205ad06045aa7563af49
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t1
+  note: not in excerpt
+- statement: qtdsa.k-evidence
+  slot: source
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-7828b06141047051cfbf26cc55e0d74c34ebc394529d205ad06045aa7563af49
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t2
+  note: not in excerpt
+- statement: qtdsa.k-evidence
+  slot: source
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-7828b06141047051cfbf26cc55e0d74c34ebc394529d205ad06045aa7563af49
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t3
+  note: not in excerpt
 - statement: qtdsa.k-evidence
   slot: source
   position: 0
@@ -427,9 +1355,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: total not checkable in excerpt (49, E-level counts, 5 premises, core 20, 10 failed); lines 3-2576 file of
-    findings; only 4 entries visible, no totals line; sample levels E0/E1 only, line 2568 semantic fail'
+  thesis: qtdsa.k-evidence#t4
+  note: excerpt shows one failed semantic check at line 553; count 10 and strict check label missing; file truncated
+- statement: qtdsa.k-evidence
+  slot: also
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-9b9b34f1d27fcac01a294d1ad4f91ca6a7e688469fdc997161ea65846446c136
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t1
+  note: not in excerpt
 - statement: qtdsa.k-evidence
   slot: also
   position: 0
@@ -438,10 +1377,34 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t2
+  note: 5 critical premises visible; E0-E1 basis not shown
+- statement: qtdsa.k-evidence
+  slot: also
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-9b9b34f1d27fcac01a294d1ad4f91ca6a7e688469fdc997161ea65846446c136
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-evidence#t3
+  note: not in excerpt
+- statement: qtdsa.k-evidence
+  slot: also
+  position: 0
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  source_id: s-9b9b34f1d27fcac01a294d1ad4f91ca6a7e688469fdc997161ea65846446c136
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 49 findings; E0 17/E1 32; core 20; lines 23-157 show 5 critical premises only; no finding counts'
+  thesis: qtdsa.k-evidence#t4
+  note: not in excerpt
 - statement: qtdsa.k-principle
   slot: source
   position: 0
@@ -452,8 +1415,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 25; claim_en matches verbatim'
+  thesis: qtdsa.k-principle#t1
+  note: 'pointer off: line 25'
+- statement: qtdsa.k-principle
+  slot: source
+  position: 0
+  revision: 4b023c1b349e244a98b46e197c96f78b83d1c27e03ac015eeffc7aa1bb19d5d5
+  source_id: s-9884ff51114cf8a041ec40e8fa3c8ea9a422cc348e362fe753ef976854310456
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-principle#t2
+  note: 'pointer off: line 25'
 - statement: qtdsa.k-heterogeneous-array
   slot: source
   position: 0
@@ -464,8 +1439,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 49 claim_en matches
+  thesis: qtdsa.k-heterogeneous-array#t1
+  note: 'pointer off: line 49'
+- statement: qtdsa.k-heterogeneous-array
+  slot: source
+  position: 0
+  revision: e405ccbc3709eeeea76ca2354c1453391efca359b0c09be63e285844e1e8df45
+  source_id: s-e2e838342526fae965394e665d18bf41362a39ee3997d6a0280f1c76e26a1afa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-heterogeneous-array#t2
+  note: 'pointer off: line 49'
+- statement: qtdsa.k-heterogeneous-array
+  slot: source
+  position: 0
+  revision: e405ccbc3709eeeea76ca2354c1453391efca359b0c09be63e285844e1e8df45
+  source_id: s-e2e838342526fae965394e665d18bf41362a39ee3997d6a0280f1c76e26a1afa
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-heterogeneous-array#t3
+  note: 'pointer off: line 49'
 - statement: qtdsa.k-delay-compensation
   slot: source
   position: 0
@@ -476,8 +1475,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 77 claim_en matches
+  thesis: qtdsa.k-delay-compensation#t1
+  note: 'pointer off: line 77'
+- statement: qtdsa.k-delay-compensation
+  slot: source
+  position: 0
+  revision: 0206913696a4caaa0b0b127d1e7b1f28e8cd2abfbf3ba12711bd46e29ed0e112
+  source_id: s-f4589d3e47a98f799cc2868da3edade47f574aa0b611deb568b6dabe9e8d957a
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-delay-compensation#t2
+  note: 'pointer off: line 77'
 - statement: qtdsa.k-measurement-core
   slot: source
   position: 0
@@ -488,8 +1499,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 101 claim_en matches
+  thesis: qtdsa.k-measurement-core#t1
+  note: 'pointer off: line 101'
+- statement: qtdsa.k-measurement-core
+  slot: source
+  position: 0
+  revision: 11874647594c9a0f41d8ff41a8ba7228cffaae35af133f899a9d081bb38a8e04
+  source_id: s-5cb02880e4e012139e9f416d9d5c5979c709206d1d5ef3817ef4ee5b2b6b4f4e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-measurement-core#t2
+  note: 'pointer off: line 101'
 - statement: qtdsa.k-concept-stage
   slot: source
   position: 0
@@ -500,8 +1523,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 131 claim_en matches
+  thesis: qtdsa.k-concept-stage#t1
+  note: 'pointer off: line 131'
+- statement: qtdsa.k-concept-stage
+  slot: source
+  position: 0
+  revision: 171e0d94ed46995e157251876486e4c57cfd2bcab3545bb35a62d8ab2efce124
+  source_id: s-38bd44196a11acdfff87c258a45b81d93329ee1a022752144a0dfffd04b204e3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-concept-stage#t2
+  note: 'pointer off: line 131'
+- statement: qtdsa.k-concept-stage
+  slot: source
+  position: 0
+  revision: 171e0d94ed46995e157251876486e4c57cfd2bcab3545bb35a62d8ab2efce124
+  source_id: s-38bd44196a11acdfff87c258a45b81d93329ee1a022752144a0dfffd04b204e3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-concept-stage#t3
+  note: 'pointer off: line 131'
 - statement: qtdsa.k-sources
   slot: source
   position: 0
@@ -512,9 +1559,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 3 sources count; appraisal stats; follow-up none; only first source (own-publication) visible, lines 1-16;
-    pointer shows header'
+  thesis: qtdsa.k-sources#t1
+  note: line 5 first source is own publication; counts 3 and 3 not in excerpt
+- statement: qtdsa.k-sources
+  slot: source
+  position: 0
+  revision: b3164bfd48827686530ba56a6ba2112a26b036fcfc56a54340083f783f5dc0eb
+  source_id: s-b3a492308905de49df99d408d770553bc457c09bfc8f7a71426e5c878d008438
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-sources#t2
+  note: not in excerpt
+- statement: qtdsa.k-sources
+  slot: source
+  position: 0
+  revision: b3164bfd48827686530ba56a6ba2112a26b036fcfc56a54340083f783f5dc0eb
+  source_id: s-b3a492308905de49df99d408d770553bc457c09bfc8f7a71426e5c878d008438
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-sources#t3
+  note: not in excerpt
 - statement: qtdsa.k-context
   slot: source
   position: 0
@@ -523,10 +1593,82 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: fable:cross-check
+  judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 19; summary_en identical to claim (full line fetched)'
+  thesis: qtdsa.k-context#t1
+  note: 'pointer off: line 19'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t2
+  note: 'pointer off: line 19'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t3
+  note: 'pointer off: line 19; line 12-13 titles; line 19 cut off after 3-26 ps'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t4
+  note: 'pointer off: line 19'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t5
+  note: 'pointer off: line 19'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t6
+  note: 'pointer off: line 19'
+- statement: qtdsa.k-context
+  slot: source
+  position: 0
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: qtdsa.k-context#t7
+  note: 'pointer off: line 19'
 - statement: qtdsa.reanalysis-readout
   slot: source
   position: 0
@@ -537,5 +1679,17 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: no measurement series; absence not checkable in excerpt; line 134 "Resolution ≤ 10–50 ps" is a spec target'
+  thesis: qtdsa.reanalysis-readout#t1
+  note: design targets at lines 126-134; absence of measurements not checkable in excerpt
+- statement: qtdsa.reanalysis-readout
+  slot: source
+  position: 0
+  revision: bb39f52470d86ccad7fc16c15485bc42ca1f995f272b1a0bcd49ae6f9ec4aaf2
+  source_id: s-8f8e68020ff562f037c6f9eb6f090c267bd60b6db29862b098f26bbae5aca2d6
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: qtdsa.reanalysis-readout#t2
+  note: resolution at line 134; absence of readings not checkable in excerpt

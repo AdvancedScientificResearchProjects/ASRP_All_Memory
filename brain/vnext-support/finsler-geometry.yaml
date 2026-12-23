@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: finsler-geometry
 rows:
 - statement: finsler-geometry.catalogue-card-2026-07-09
@@ -35,8 +35,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: modules/lessons counts; line 6 status: on-sale; group, frame, re-check date in header lines 3-8'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: on-sale, site url and re-check date 2026-12-21 for titles, counts, program shown; date not tied to status
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8'
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: finsler-geometry.public-catalog-entry-2026-12-21
   slot: also
   position: 0
@@ -47,8 +83,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: modules/lessons counts; line 10 site url; status on-sale line 6, group, frame lines 7-8'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 6; on-sale and site url shown; date 2026-12-21 stated for titles, counts, program, not status'
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 5-13 group, frame, title; line 3 re-checked 2026-12-21'
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: modules mentioned at line 16 but count 3 not shown
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: lesson count 0 not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
 - statement: finsler-geometry.public-catalog-entry-2026-12-21
   slot: also
   position: 1
@@ -57,22 +153,94 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 46 value: 0 (source: site)'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: 'modules value 3 at line 49, three program items; missing: as-of date 2026-12-21'
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: 'lessons value 0 at line 46; missing: as-of date 2026-12-21'
 - statement: finsler-geometry.public-catalog-entry-2026-12-21
   slot: also
   position: 2
   revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
   source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
-  support: partial
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; line 49 value: 3 (source: site)'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: ''
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: 'pointer off: line 46'
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-0b9bf44cc6e6ed0d48e9f9018fd711ccb30c4b29324f51cfa97afee265a09ee3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-0b9bf44cc6e6ed0d48e9f9018fd711ccb30c4b29324f51cfa97afee265a09ee3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: title, group and frame not in excerpt
 - statement: finsler-geometry.public-catalog-entry-2026-12-21
   slot: also
   position: 3
@@ -83,8 +251,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; modules/lessons counts; group; line 33 program source: site; no counts here'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: 3 program items listed (line 35-43); module count, format type and as-of date not shown
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-0b9bf44cc6e6ed0d48e9f9018fd711ccb30c4b29324f51cfa97afee265a09ee3
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: lessons value 0, source site (line 45-47); as-of date not shown
 - statement: finsler-geometry.public-catalog-entry-2026-12-21
   slot: also
   position: 4
@@ -93,8 +273,43 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t1
+  note: line 31 gives the 2026-12-21 recheck date; course and on-sale status not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; modules/lessons; line 31: re-checked on school website on 2026-12-21; no per-course
-    data'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: finsler-geometry.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: be16a7bff1b949e10e878a09117ab504f1336d94cf8f84d9c25032cab5e13a53
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: finsler-geometry.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt

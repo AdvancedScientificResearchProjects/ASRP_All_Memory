@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: inspira-x
 rows:
 - statement: inspira-x.k-2
@@ -18,14 +18,25 @@ rows:
   position: 0
   revision: a99932c6b22e167e668bb3a8dc7cd51cdcdeac90ac0998dd207a27405f574a54
   source_id: s-0e2078a5e500e0364c70ed855febe820fcff8e32929c51621e480b74b8ee9c1f
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: only one publication for Inspira-X; L490, L497-499 DOI, self-published, not independently reviewed; list-count
-    not checkable; external no, no quotes'
+  thesis: inspira-x.k-2#t1
+  note: line 495 only first entry has studies inspira-x
+- statement: inspira-x.k-2
+  slot: also
+  position: 0
+  revision: a99932c6b22e167e668bb3a8dc7cd51cdcdeac90ac0998dd207a27405f574a54
+  source_id: s-0e2078a5e500e0364c70ed855febe820fcff8e32929c51621e480b74b8ee9c1f
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: inspira-x.k-2#t2
+  note: line 486-499
 - statement: inspira-x.k-3
   slot: source
   position: 0
@@ -43,14 +54,37 @@ rows:
   position: 0
   revision: cd902153e834d9ff8fed37caba31edc339b684dca4f0eddf15104084057b9ac3
   source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.k-3#t1
+  note: not in excerpt
+- statement: inspira-x.k-3
+  slot: also
+  position: 0
+  revision: cd902153e834d9ff8fed37caba31edc339b684dca4f0eddf15104084057b9ac3
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.k-3#t2
+  note: not in excerpt
+- statement: inspira-x.k-3
+  slot: also
+  position: 0
+  revision: cd902153e834d9ff8fed37caba31edc339b684dca4f0eddf15104084057b9ac3
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 497; missing: 77-person pilot; no comparison group/device readings; L497-502 caveat: not independently
-    reviewed, not clinical validation; no quotes'
+  thesis: inspira-x.k-3#t3
+  note: 'pointer off: line 497-499; caveat says not a clinical validation in the regulatory sense; word overstated absent'
 - statement: inspira-x.kz-2025-0914-1-filing-open
   slot: source
   position: 0
@@ -61,8 +95,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: L33 filed 2025-09-20; L34 formal exam 2025-12-11, substantive start not documented; L19 application not patent
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t1
+  note: 'pointer off: line 33'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: source
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4885041fc52c07f0e15e18114d746111cc2f5bf27faf1a4f0cf2d670441e06bc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t2
+  note: ''
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: source
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4885041fc52c07f0e15e18114d746111cc2f5bf27faf1a4f0cf2d670441e06bc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t3
+  note: ''
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: source
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4885041fc52c07f0e15e18114d746111cc2f5bf27faf1a4f0cf2d670441e06bc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t4
+  note: 'pointer off: line 19'
 - statement: inspira-x.kz-2025-0914-1-filing-open
   slot: also
   position: 0
@@ -73,8 +143,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'Whole claim visible nearby: L33, L34, L19; L27 itself only application number'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t1
+  note: 'pointer off: line 33'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-974f05aa20f12d6d853edf278f174e271c51d7e463e8196c964dc7afae7c82f2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t2
+  note: 'pointer off: line 34'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-974f05aa20f12d6d853edf278f174e271c51d7e463e8196c964dc7afae7c82f2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t3
+  note: 'pointer off: line 34-35'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 0
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-974f05aa20f12d6d853edf278f174e271c51d7e463e8196c964dc7afae7c82f2
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t4
+  note: 'pointer off: line 19'
 - statement: inspira-x.kz-2025-0914-1-filing-open
   slot: also
   position: 1
@@ -85,21 +191,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: L33 filing date; stage L34; L19 application not granted patent
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t1
+  note: ''
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 1
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4130fd255f6e14801ab0a857a388b1bf101e5e80f1065f2f1f55cc88e0cd3bd5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t2
+  note: 'pointer off: line 34'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 1
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4130fd255f6e14801ab0a857a388b1bf101e5e80f1065f2f1f55cc88e0cd3bd5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t3
+  note: 'pointer off: line 34-35'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 1
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-4130fd255f6e14801ab0a857a388b1bf101e5e80f1065f2f1f55cc88e0cd3bd5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t4
+  note: 'pointer off: line 19'
 - statement: inspira-x.kz-2025-0914-1-filing-open
   slot: also
   position: 2
   revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
   source_id: s-02b9b8ea0045e76b719ea632176e186c6c0256a55f50054b3534df3c83c4aa2b
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: not a granted patent; L33-35 filing, formal exam 2025-12-11, as of 2025-12-17; grant status not in excerpt
-    lines'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t1
+  note: 'pointer off: line 33'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 2
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-02b9b8ea0045e76b719ea632176e186c6c0256a55f50054b3534df3c83c4aa2b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t2
+  note: 'pointer off: line 34'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 2
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-02b9b8ea0045e76b719ea632176e186c6c0256a55f50054b3534df3c83c4aa2b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t3
+  note: 'pointer off: line 34'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 2
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-02b9b8ea0045e76b719ea632176e186c6c0256a55f50054b3534df3c83c4aa2b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t4
+  note: 'pointer off: line 19'
 - statement: inspira-x.kz-2025-0914-1-filing-open
   slot: also
   position: 3
@@ -110,5 +287,41 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: filing date; formal exam; not granted; L667 gives only KZ 2025/0914.1 number and Inspira-X name'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t1
+  note: 'line 667 gives the application number; missing: filing date'
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 3
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-979d81835c2b80ce25075e4f106a779990a53277f04d61dde69fad836dc7be65
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t2
+  note: not in excerpt
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 3
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-979d81835c2b80ce25075e4f106a779990a53277f04d61dde69fad836dc7be65
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t3
+  note: not in excerpt
+- statement: inspira-x.kz-2025-0914-1-filing-open
+  slot: also
+  position: 3
+  revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
+  source_id: s-979d81835c2b80ce25075e4f106a779990a53277f04d61dde69fad836dc7be65
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: inspira-x.kz-2025-0914-1-filing-open#t4
+  note: not in excerpt

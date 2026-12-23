@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: asrp-science
 rows:
 - statement: asrp-science.self-published-journal
@@ -174,14 +174,25 @@ rows:
   position: 0
   revision: c4d0f7ba80b1d85cacd375683767b9f476733d73c8f62df019b014338c7deb29
   source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.header-date-2025-09-13#t1
+  note: registry record, not the text
+- statement: asrp-science.header-date-2025-09-13
+  slot: also
+  position: 0
+  revision: c4d0f7ba80b1d85cacd375683767b9f476733d73c8f62df019b014338c7deb29
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: header text Sept. 13, 2025; record date 2026-04-11; line 490 gives DOI 001 and Inspira-X, date: 2026 only;
-    no Issue No. 1 header'
+  thesis: asrp-science.header-date-2025-09-13#t2
+  note: line 494 gives year 2026 only; missing month and day
 - statement: asrp-science.three-doi-articles
   slot: source
   position: 0
@@ -192,9 +203,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DOIs -002 and -003 in excerpt; documents folder; line 490: doi 10.66082/asrp-2026-001, journal_document
-    inspira-x; others outside excerpt'
+  thesis: asrp-science.three-doi-articles#t1
+  note: journal_document path on line 496; folder contents and count not shown
+- statement: asrp-science.three-doi-articles
+  slot: source
+  position: 0
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
+  source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.three-doi-articles#t2
+  note: 001 Inspira-X visible; 002 and 003 not in excerpt
 - statement: asrp-science.three-doi-articles
   slot: also
   position: 0
@@ -205,9 +227,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DOI -001 and -003 in excerpt; three-article count; line 600: doi 10.66082/asrp-2026-002 reincarnation, journal_document
-    path'
+  thesis: asrp-science.three-doi-articles#t1
+  note: journal_document path on lines 605; folder contents and count three not shown
+- statement: asrp-science.three-doi-articles
+  slot: also
+  position: 0
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
+  source_id: s-2a284843ec5b081e42bf93e8f69aaff19a522497d675695b3e98e4c46a1d06de
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.three-doi-articles#t2
+  note: 002 (line 600) and 003 (line 615) visible; 001 Inspira-X not in excerpt
 - statement: asrp-science.three-doi-articles
   slot: also
   position: 1
@@ -218,8 +251,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DOI -001; three-article count; line 615: doi 10.66082/asrp-2026-003 chrono-regulatory; line 600 shows -002'
+  thesis: asrp-science.three-doi-articles#t1
+  note: journal_document paths on lines 605, 621; folder contents and count not shown
+- statement: asrp-science.three-doi-articles
+  slot: also
+  position: 1
+  revision: fe053ee4de862d818b3e3953531bf1710611fb0a145211b7c509ba45fa2dc999
+  source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.three-doi-articles#t2
+  note: 002 and 003 visible; 001 Inspira-X not in excerpt
 - statement: asrp-science.crossref-records-typed-dataset
   slot: source
   position: 0
@@ -242,9 +287,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prefix member name/id; DOIs -001, -002; web check date; paid-service remark; Crossref JSON for 003: type
-    dataset, container ASRP Science, no ISSN, issued [null], reference-count 0, cited-by 0'
+  thesis: asrp-science.crossref-records-typed-dataset#t1
+  note: member id, publisher name, prefix visible; check date not visible
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 0
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t2
+  note: only -003 fetched; container title matches; -001 and -002 not checked
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 0
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t3
+  note: only -003 fetched, type dataset; -001 and -002 not checked
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 0
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t4
+  note: only -003 fetched, no ISSN, issued date empty; -001 and -002 not checked
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 0
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t5
+  note: only -003 fetched, 0 references, cited-by 0; -001 and -002 not checked
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 0
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t6
+  note: not in excerpt
 - statement: asrp-science.crossref-records-typed-dataset
   slot: also
   position: 1
@@ -255,9 +359,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: three DOIs record details; paid-membership remark; member 55651, name "Advanced Scientific Research Projects
-    LLC" for prefix 10.66082'
+  thesis: asrp-science.crossref-records-typed-dataset#t1
+  note: member id and name visible; check date not visible
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 1
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t2
+  note: url not readable
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 1
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t3
+  note: url not readable
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 1
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t4
+  note: url not readable
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 1
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t5
+  note: url not readable
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 1
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-cc2887d35fb5913204be7e16aa524686b8897fa550d87f851edb0641db87de25
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t6
+  note: not in excerpt
 - statement: asrp-science.crossref-records-typed-dataset
   slot: also
   position: 2
@@ -268,9 +431,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prefix member; DOIs -002, -003; paid-membership remark; Crossref JSON for 001: type dataset, ASRP Science,
-    no ISSN, no issue date, refs 0, cited-by 0'
+  thesis: asrp-science.crossref-records-typed-dataset#t1
+  note: member id, publisher name, prefix visible; check date not visible
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 2
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t2
+  note: 'record for -001 only: container ASRP Science; -002, -003 and check date not verified'
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 2
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t3
+  note: record for -001 is type dataset; -002, -003 not verified
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 2
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t4
+  note: -001 has no ISSN and empty issued date; -002, -003 not verified
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 2
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t5
+  note: -001 has 0 references and 0 cited-by; -002, -003 not verified
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 2
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t6
+  note: not in excerpt
 - statement: asrp-science.crossref-records-typed-dataset
   slot: also
   position: 3
@@ -281,9 +503,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: prefix member; DOIs -001, -003; paid-membership remark; Crossref JSON for 002: type dataset, ASRP Science,
-    no ISSN, no issue date, refs 0, cited-by 0'
+  thesis: asrp-science.crossref-records-typed-dataset#t1
+  note: member id, publisher name, prefix visible; check date not visible
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 3
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-bd2344c657031acf8f19e7af688a2e22b4a1b683b82af98528bee5a795f25964
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t2
+  note: 'only record asrp-2026-002 checked: container ASRP Science; other two DOIs not read'
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 3
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-bd2344c657031acf8f19e7af688a2e22b4a1b683b82af98528bee5a795f25964
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t3
+  note: 'only record asrp-2026-002 checked: type dataset; other two not read'
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 3
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-bd2344c657031acf8f19e7af688a2e22b4a1b683b82af98528bee5a795f25964
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t4
+  note: 'only record asrp-2026-002 checked: no ISSN, issued date empty; other two not read'
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 3
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-bd2344c657031acf8f19e7af688a2e22b4a1b683b82af98528bee5a795f25964
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t5
+  note: 'only record asrp-2026-002 checked: reference count 0, cited-by 0; other two not read'
+- statement: asrp-science.crossref-records-typed-dataset
+  slot: also
+  position: 3
+  revision: fdf908654f3a038a518d8a62cb4b5032e3888006c8ea7053187da8ea3ffc0621
+  source_id: s-bd2344c657031acf8f19e7af688a2e22b4a1b683b82af98528bee5a795f25964
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.crossref-records-typed-dataset#t6
+  note: not in excerpt
 - statement: asrp-science.external-venues-summary-2026-11-20
   slot: source
   position: 0
@@ -301,14 +582,97 @@ rows:
   position: 0
   revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
   source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t1
+  note: registry record, not the text; no web-check statement
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other five journals; DOAJ/NLM; receipt-acceptance days; VAK K3; JIBF Crossref JSON: journal-article, cited-by
-    0, ISSN 2997-2256; no received/accepted dates'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t2
+  note: record shows the journal and publisher for 2025; other five venues missing
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t3
+  note: only one of six DOIs seen in Crossref; 2026-11-20 check not shown
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t4
+  note: registry record, not the text; DOAJ/NLM not in record
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t5
+  note: cited-by 0 for one DOI only
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t6
+  note: registry record, not the text
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 0
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t7
+  note: registry record, not the text
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t1
+  note: registry record, not the text; no web-check statement
 - statement: asrp-science.external-venues-summary-2026-11-20
   slot: also
   position: 1
@@ -319,9 +683,80 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other five journals; Crossref cited-by; receipt-acceptance days; VAK; OpenAlex JIBF: "is_in_doaj":false,
-    nlm null'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t2
+  note: record names the journal; other five venues missing
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t3
+  note: record covers one journal; no DOI or Crossref data
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t4
+  note: record shows one journal not in DOAJ and no NLM id; other five not covered
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t5
+  note: not in excerpt
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t6
+  note: not in excerpt
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 1
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t7
+  note: not in excerpt
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t1
+  note: not in page
 - statement: asrp-science.external-venues-summary-2026-11-20
   slot: also
   position: 2
@@ -332,9 +767,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: DOAJ/NLM; Crossref cited-by; acceptance days; other five journals; qje.su Moscow Economic Journal: "РИНЦ
-    ВАК К3"; absence of other national listings not checkable'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t2
+  note: page names the Moscow Economic Journal; year and other five venues missing
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t3
+  note: page has a DOI for this journal only; no Crossref check shown
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t4
+  note: not in page text
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t5
+  note: not in page text
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t6
+  note: not in page text
+- statement: asrp-science.external-venues-summary-2026-11-20
+  slot: also
+  position: 2
+  revision: cb14f18c5f4cc951d8a1eb70cc242429fff8159296b0fa3bdbdbb753ffc17280
+  source_id: s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.external-venues-summary-2026-11-20#t7
+  note: page lists RINC and VAK K3 for this journal; only, other five, and check date missing
 - statement: asrp-science.site-counters-2026-11-21
   slot: source
   position: 0
@@ -345,6 +839,65 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: exact counter values 71221/70321/71748; not peer-reviewed statement; live page counters differ from claimed
-    (third counters drifted); dates match; no peer-review wording: yes'
+  thesis: asrp-science.site-counters-2026-11-21#t1
+  note: live page lists three texts with three bare counters each; snapshot date 2026-11-21 not checkable on live page
+- statement: asrp-science.site-counters-2026-11-21
+  slot: source
+  position: 0
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.site-counters-2026-11-21#t2
+  note: url not readable
+- statement: asrp-science.site-counters-2026-11-21
+  slot: source
+  position: 0
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.site-counters-2026-11-21#t3
+  note: url not readable
+- statement: asrp-science.site-counters-2026-11-21
+  slot: source
+  position: 0
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.site-counters-2026-11-21#t4
+  note: url not readable
+- statement: asrp-science.site-counters-2026-11-21
+  slot: source
+  position: 0
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.site-counters-2026-11-21#t5
+  note: url not readable
+- statement: asrp-science.site-counters-2026-11-21
+  slot: source
+  position: 0
+  revision: 63e39c740d3fdf6eddd4fdcdaa62c7b3d32370c413ed4ad7236de374293e9742
+  source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
+  support: unknown
+  availability: unavailable
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: asrp-science.site-counters-2026-11-21#t6
+  note: url not readable

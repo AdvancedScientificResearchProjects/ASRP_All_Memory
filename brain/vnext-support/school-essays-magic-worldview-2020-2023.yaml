@@ -1,6 +1,114 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: school-essays-magic-worldview-2020-2023
 rows:
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t7
+  note: registry record, not the text
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: source
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t9
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.what-it-is
   slot: source
   position: 0
@@ -11,8 +119,116 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 22-article count; byline/authorship; essay set; published_at 2020-09-18 (line 8); hub range start only'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t10
+  note: start date 2020-09-18 at line 8; end date 2023-06-30 not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 0
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t9
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.what-it-is
   slot: also
   position: 0
@@ -23,20 +239,188 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 22-article count; byline/authorship; essay set; published_at 2023-06-30 (line 8); range end only'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t10
+  note: end date 2023-06-30 at line 8; start date 2020-09-18 not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.what-it-is
   slot: also
   position: 1
   revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
   source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 22-article count; byline/authorship; essay set; published_at 2023-02-20 (line 8); in range, no count/byline'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.what-it-is
+  slot: also
+  position: 1
+  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.what-it-is#t10
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: source
   position: 0
@@ -45,10 +429,22 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: radio waves; Semmelweis; Castaneda; line 130: magical machines, artifacts, microscope part only'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: line 130 supports it for this text; earlier version not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: source
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: line 130 has the microscope question for this text; earlier version not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: also
   position: 0
@@ -57,10 +453,118 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Semmelweis; Castaneda; machines; line 26: radio waves analogy; other parts absent'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: line 26 radio-wave argument; date not shown
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: line 20 promises a definition; its content and earlier version not shown
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 0
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: also
   position: 1
@@ -69,10 +573,94 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: radio waves; Castaneda; machines; line 167: Semmelweis story as rejected knowledge'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: 'pointer off: line 152-167; Semmelweis story told in "Does magic exist"; earlier version not shown'
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 1
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: also
   position: 2
@@ -81,10 +669,58 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: radio waves; Semmelweis; machines; line 200: Castaneda fear enemy; strength/old age not in excerpt'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: fear and clarity shown (lines 200, 211); strength and old age missing
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 2
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: also
   position: 3
@@ -93,10 +729,58 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: radio waves; Semmelweis; Castaneda; line 145: replaces definition with changing surrounding space and objects'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: line 145 redefines manipulating reality as changing space and objects; by one's own means not stated
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 3
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   slot: also
   position: 4
@@ -105,11 +789,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t1
+  note: line 13 unseen-phenomena analogy uses electricity; radio waves, date missing
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t2
+  note: line 13 unseen-phenomena analogy uses electricity; radio waves, dates missing
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
+  slot: also
+  position: 4
+  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.does-magic-exist-2023#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: source
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: source
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Semmelweis; Castaneda; machines; line 13: nobody observes magic directly; radio waves not named (electricity
-    analogy at 9)'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: source
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: source
   position: 0
@@ -120,8 +911,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: books; article; DoJ record; line 150: REM sleepers united into network, dream space; training at 156'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: 'pointer off: line 136-140; justice record on a psychic is visible, listing as facts is not'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: source
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: source
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: ''
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: also
   position: 0
@@ -130,10 +945,82 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 1984 volumes; Army article; DoJ record; line 15: Kaznacheev-Mikhailova work published 1981'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: 'line 15 names the 1981 book; missing: 2021-10-19 date'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: book name and volume 1 shown in lines 23-29; two-volume and 1984 not tied to it
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 0
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 1
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: also
   position: 1
@@ -142,10 +1029,70 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: 1981 book; Army article; REM claim; line 39: Electromagnetic Fields in the Biosphere two volumes 1978/1984'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: 'line 39: two volumes, 1984; missing: listed as facts'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 1
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: 'line 51: 2019 article; missing: listed as facts'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 1
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 1
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 1
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 2
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: also
   position: 2
@@ -156,8 +1103,92 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: books; DoJ record; REM claim; line 51: Army Collection 26 Feb 2019, Metacommunication'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: line 39 names the two volumes, 1978 and 1984; no "facts" listing visible
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 2
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: line 51 has the 2019 article on metacommunication; no "facts" listing visible
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 2
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 2
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 2
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 3
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 3
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 3
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: also
   position: 3
@@ -166,22 +1197,107 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: books; Army article; REM claim; line 140: Dorothy Allison police help; NCJRS abstract nearby'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: record on psychic consultant cited (line 126-140); listed as facts and department not shown
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 3
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: 'pointer off: line 150'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 3
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: 'pointer off: line 150 links psychokinetic abilities to mastering dreaming and dream space; training wording and document
+    title not in excerpt'
 - statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
   slot: also
   position: 4
   revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
   source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 4
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: books; articles; DoJ record; line 156: dream space used for training psychokinetic skills'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 4
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 4
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 4
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t5
+  note: 'pointer off: line 150 REM right hemispheres of all sleepers united into one network, dream space'
+- statement: school-essays-magic-worldview-2020-2023.psychokinesis-2021
+  slot: also
+  position: 4
+  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.psychokinesis-2021#t6
+  note: line 156 states the state is used for training psychokinetic skills
 - statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   slot: source
   position: 0
@@ -190,10 +1306,70 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
+  note: 'pointer off: line 236; yoga, music, book, then film (line 241); title and date not in excerpt'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: source
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: contact via dreams Netzach; line 249: Castaneda dream diary quote; chain yoga/music/book/film at 236-241'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: source
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: source
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: source
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: source
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   slot: also
   position: 0
@@ -202,10 +1378,130 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
+  note: yoga, music, book at line 236 and cinema at line 241 seen; title and date not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: dream diary; Netzach; film; line 236: yoga, music, book shifts assemblage point'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
+  note: 'pointer off: line 249'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
+  note: 'pointer off: line 249'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
+  note: 'pointer off: line 249'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
+  note: 'pointer off: line 249'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 0
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 1
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
+  note: 'line 99: books shift the point; yoga, music, film sequence and date missing'
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 1
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 1
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 1
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 1
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   slot: also
   position: 1
@@ -216,8 +1512,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: shift by yoga/music; dream diary; line 109: contact through dreams, Sephirah Netzach'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
+  note: stated as a supposition ("suppose"), not as fact
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 2
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t1
+  note: line 99 says books, music, art shift the assembly point; yoga, film, sequence missing
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 2
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 2
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 2
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
+  slot: also
+  position: 2
+  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   slot: also
   position: 2
@@ -228,9 +1584,20 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: dream diary; assembly-point sequence; line 105: transitions via machines and artifacts; Netzach in line
-    109'
+  thesis: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary#t6
+  note: 'pointer off: line 109; stated as a supposition ("Suppose"), not as a plain claim'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: source
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-679489b285b44f16d821ac0df2882480b789e356f15c601895afe81c41586be0
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: source
   position: 0
@@ -241,8 +1608,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; totem; stories; line 109: idols/animal figurines of specific material as access terminal'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: 'totems mentioned (lines 101, 109); missing: species-wide super-consciousness definition'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: source
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-679489b285b44f16d821ac0df2882480b789e356f15c601895afe81c41586be0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: 'pointer off: line 101'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: source
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-679489b285b44f16d821ac0df2882480b789e356f15c601895afe81c41586be0
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: 'teacher with shamanic roots (line 115) and earthquake (line 121); missing: raised owl'
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 0
@@ -251,34 +1642,154 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: line 13 informational nature; title date and course id not shown
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-2219d9a08b0d139535809541cc3b69ce78c0c5cf342fa2f85e1932d587c88f0b
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: totem; idols; personal stories; line 13: everything has informational nature'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-2219d9a08b0d139535809541cc3b69ce78c0c5cf342fa2f85e1932d587c88f0b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 0
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-2219d9a08b0d139535809541cc3b69ce78c0c5cf342fa2f85e1932d587c88f0b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 1
   revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
   source_id: s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 1
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; idols; stories; line 57: animals united in super-consciousness Totem'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: line 57; species at line 63
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 1
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 1
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 2
   revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
   source_id: s-ea793cef507f6607363482632cf62df438379d91a5087c1ba370dbe336500eda
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 2
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-ea793cef507f6607363482632cf62df438379d91a5087c1ba370dbe336500eda
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; idols; stories; line 63: Totem controls all animals of same species'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: line 63; super-consciousness at line 57
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 2
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-ea793cef507f6607363482632cf62df438379d91a5087c1ba370dbe336500eda
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 2
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-ea793cef507f6607363482632cf62df438379d91a5087c1ba370dbe336500eda
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 3
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-01d948c7719348298efc3afbf73c98cc39bcc757fbf9855f3cb36f51f49037fc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 3
@@ -289,8 +1800,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; totem; stories; line 101: magical civilizations created devices to control Totems'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: 'pointer off: line 91 collective animal consciousness; "super-consciousness" and species-wide totem not stated'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 3
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-01d948c7719348298efc3afbf73c98cc39bcc757fbf9855f3cb36f51f49037fc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: 'pointer off: line 109 idols or animal figurines of specific material, access terminal; line 101 magical civilizations'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 3
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-01d948c7719348298efc3afbf73c98cc39bcc757fbf9855f3cb36f51f49037fc
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: line 115 teacher with shamanic roots; owl and earthquake not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 4
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-8947af91b1e8cc3e25280533359987501df6af3c65a0c8461cb6fc30f17dad7b
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 4
@@ -301,8 +1848,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; totem; idols; line 115: teacher with shamanic roots, snake totem story'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: 'pointer off: line 109, 125; totem tied to animal groups, shared species super-consciousness not stated'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 4
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-8947af91b1e8cc3e25280533359987501df6af3c65a0c8461cb6fc30f17dad7b
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: 'pointer off: line 101, 109'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 4
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-8947af91b1e8cc3e25280533359987501df6af3c65a0c8461cb6fc30f17dad7b
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: line 115 teacher with shamanic roots, line 121 earthquake; owl not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 5
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-0da890495b7cc8973da97ee38605462c6b0b275f0e86c886f9e5acdc5cf65ea4
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 5
@@ -313,8 +1896,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; totem; idols; line 121: earthquake in childhood story'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: 'pointer off: line 109, 125; totem tied to animal groups, shared species super-consciousness not stated'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 5
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-0da890495b7cc8973da97ee38605462c6b0b275f0e86c886f9e5acdc5cf65ea4
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: 'pointer off: line 101, 109'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 5
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-0da890495b7cc8973da97ee38605462c6b0b275f0e86c886f9e5acdc5cf65ea4
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: line 115 teacher with shamanic roots, line 121 earthquake; owl not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 6
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-bb570587ee2ffb1cfb179b6ede106faa39147e2a9587715ec968b1df407c9fa5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 6
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-bb570587ee2ffb1cfb179b6ede106faa39147e2a9587715ec968b1df407c9fa5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 6
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-bb570587ee2ffb1cfb179b6ede106faa39147e2a9587715ec968b1df407c9fa5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 6
@@ -323,10 +1966,10 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: informational nature; totem; idols; line 137: owl Phil raised and released'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: owl story only (line 137); teacher; earthquake story
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 7
@@ -337,8 +1980,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: quotes; totem claims; stories; metadata line 8: published_at 2021-03-13'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: registry gives publication date 2021-03-13 and a course id; informational nature statement and course name absent
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 7
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-4809e658951dfd4bd7ee483f134e86daab353aaa12d4d2f32b099899f1d5381c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: 'pointer off: line 20-21'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 7
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-4809e658951dfd4bd7ee483f134e86daab353aaa12d4d2f32b099899f1d5381c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: registry record, not the text
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 7
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-4809e658951dfd4bd7ee483f134e86daab353aaa12d4d2f32b099899f1d5381c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: registry record, not the text
 - statement: school-essays-magic-worldview-2020-2023.totem-2021
   slot: also
   position: 8
@@ -349,8 +2028,44 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: date; quotes; totem claims; metadata line 13: course_id present; course name not shown'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t1
+  note: 'pointer off: line 8; registry gives publication date 2021-03-13 and a course id; informational nature statement absent'
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 8
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t2
+  note: line 20 says collective consciousness of a species; super-consciousness wording not there; metadata record
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 8
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.totem-2021
+  slot: also
+  position: 8
+  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.totem-2021#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: source
   position: 0
@@ -359,10 +2074,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: History of the Issue section starts line 21; date and line count missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: Jurgenson at line 33; Raudive, Bacci, Spiricom missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: history; names; 2021 part one; line 19: I continue a series of articles-posts, Magical Technologies'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: source
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 0
@@ -371,10 +2194,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: electronic voice history visible at lines 63-71; date and 428 lines not shown
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: Jurgenson and Raudive Breakthrough 1968 shown; Bacci and Spiricom not shown
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: series; Jurgenson; Meek; Tesla; line 71: Raudive Breakthrough 1968'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 0
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 1
@@ -383,10 +2314,166 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: lines 112-138 tell the history of voice-phenomena research; title, date, line count not shown
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: lines 124-132 cover the spiricom group; other named researchers not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: series; Raudive; Tesla; line 124: George Meek, Metascience Foundation; Spiricom later'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 1
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: line 3 says the author begins the series, not continues
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 2
@@ -395,10 +2482,130 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: line 3 opens a series; year 2021 missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 2
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: EVP history; Taraz tower; psychoecology; line 3: I begin a series on Magical technologies'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 3
@@ -407,10 +2614,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: line 71 tells of a TV tower; place name Taraz missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: film shown at lines 57-69; defence-tower comparison missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: line 77 describes broadcast influence; magical technology and who holds it missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: line 77 gives control as the aim; suppress missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 3
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: excerpt is a different text; not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: series opening; film towers; psychoecology; line 71: TV tower story; Tonkurush district'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 4
@@ -419,10 +2734,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: TV towers discussed (line 121); Taraz not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: EVP history; Taraz; psychoecology; line 121: Inhabited Island anti-ballistic towers resemble TV towers'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: 'pointer off: line 121'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: 'pointer off: line 125'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: 'pointer off: line 125'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 4
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: 'pointer off: line 135'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 5
@@ -431,22 +2854,178 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: line 121 TV tower mentioned; Taraz not named
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: EVP history; Taraz; psychoecology; line 125: technology in others'' hands, aim to suppress and control'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: 'pointer off: line 121'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 5
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: 'pointer off: line 135'
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 6
   revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
   source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: not_supported
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: EVP history; Taraz; towers; line 135: I.V. Smirnov, psychoecology'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: 'pointer off: line 121'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: 'pointer off: line 125'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: 'pointer off: line 125'
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 6
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: ''
 - statement: school-essays-magic-worldview-2020-2023.evp-2020
   slot: also
   position: 7
@@ -455,10 +3034,118 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t1
+  note: history of voice phenomena visible; date, line count, title not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t2
+  note: three of four names visible (line 75, 88); Spiricom and its author missing
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Jurgenson; Raudive; Meek; Tesla; line 88: Marcello Bacci experiments from 1970s'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t6
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t7
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t8
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t9
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.evp-2020
+  slot: also
+  position: 7
+  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.evp-2020#t10
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.caste-series-2020
   slot: source
   position: 0
@@ -467,10 +3154,70 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+  note: caste doctrine in this text (line 63-67); four texts and year 2020 not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: source
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: fourth caste; assembly point; brain; service; line 67: three castes workers, merchants, warriors'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+  note: 'line 67; pointer off: line 65 for magi caste'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: source
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: source
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: source
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: source
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.caste-series-2020
   slot: also
   position: 0
@@ -479,10 +3226,70 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+  note: line 15 states castes doctrine; four texts, 2020 not shown
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+  note: line 15 has three castes of people and one of magi; names merchants, warriors missing
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: assembly point chakra; energy loss; service; line 11: four castes; physical brain structure'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+  note: 'pointer off: line 1'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 0
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.caste-series-2020
   slot: also
   position: 1
@@ -491,10 +3298,70 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+  note: 'caste doctrine present; missing: four texts, 2020'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 1
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+  note: only First and Third Caste mentioned; workers, merchants, warriors, fourth of magi missing
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 1
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+  note: line 121 ties caste to assembly point position; chakra missing
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 1
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+  note: 'pointer off: line 107'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 1
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: castes; brain structure; service; line 121: higher caste loses energy communicating with lower'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 1
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.caste-series-2020
   slot: also
   position: 2
@@ -503,10 +3370,94 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: castes doctrine; energy loss; paid service; line 45: extrasensory determination of caste; tarot at 57'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+  note: 'line 37-41 list three caste articles; missing: count of four, year 2020'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 2
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 2
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+  note: 'pointer off: line 49; caste matches chakra range where assembly point sits'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 2
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 2
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 2
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+  note: 'pointer off: line 35-53; service with two methods (extrasensory, tarot layout); paid status and title not shown'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 3
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 3
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t2
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.caste-series-2020
   slot: also
   position: 3
@@ -515,11 +3466,46 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t3
+  note: 'line 77 links caste to assembly point position; missing: chakra'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 3
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 77; missing: castes, chakra assembly point, lose energy, paid service; structure of brain and assembly
-    point only, line 85 on Vision'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t4
+  note: 'pointer off: line 77'
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 3
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t5
+  note: line 79 says the reverse, low caste exhausts itself on higher tasks
+- statement: school-essays-magic-worldview-2020-2023.caste-series-2020
+  slot: also
+  position: 3
+  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.caste-series-2020#t6
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
   slot: source
   position: 0
@@ -530,8 +3516,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 53 matches; line 57 access to collective unconscious
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t1
+  note: line 53
+- statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
+  slot: source
+  position: 0
+  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  source_id: s-6a429e06901b6028f577ab860b5cac688fd104eeb6c420e1e287c64f7f7dc8d0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t2
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
+  slot: source
+  position: 0
+  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  source_id: s-6a429e06901b6028f577ab860b5cac688fd104eeb6c420e1e287c64f7f7dc8d0
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t3
+  note: 'pointer off: line 57'
 - statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
   slot: also
   position: 0
@@ -542,8 +3552,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: line 57 access to collective unconscious; fine-material structure at line 53 in excerpt
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t1
+  note: line 57
+- statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
+  slot: also
+  position: 0
+  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  source_id: s-f1e4e1116857d8ceaaadb8e03d5a83b2f04ad9280d31c55a411d42ff4f77687d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t2
+  note: 'pointer off: line 53'
+- statement: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
+  slot: also
+  position: 0
+  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  source_id: s-f1e4e1116857d8ceaaadb8e03d5a83b2f04ad9280d31c55a411d42ff4f77687d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact#t3
+  note: ''
 - statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
   slot: source
   position: 0
@@ -552,11 +3586,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t1
+  note: first-person illness at line 131 and second at lines 139, 143; date and title not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: source
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-43ba39c77e7cb635f9a9b04fec71b573d8506254c415f49374718616835c15d5
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: immune system quote, two illnesses, dreaming course practices; line 131 sold one artifact, one remained;
-    line 135 helped a lot'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t2
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: source
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-43ba39c77e7cb635f9a9b04fec71b573d8506254c415f49374718616835c15d5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t3
+  note: 'pointer off: line 135'
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: source
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-43ba39c77e7cb635f9a9b04fec71b573d8506254c415f49374718616835c15d5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t4
+  note: exact statement not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: source
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-43ba39c77e7cb635f9a9b04fec71b573d8506254c415f49374718616835c15d5
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t5
+  note: 'pointer off: line 131-135'
 - statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
   slot: also
   position: 0
@@ -565,11 +3646,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t1
+  note: first-person, two illnesses (lines 131, 139); date 2020-10-09 not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t2
+  note: 'pointer off: line 131'
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: immune system reacted faster, breathing practices from dreaming course; lines 131,135 confirm artifact sold
-    and helped; line 135 mentions immune system restart only'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t3
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t4
+  note: 'pointer off: line 147'
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 0
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t5
+  note: author's own first-person health claims, lines 135 and 147
 - statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
   slot: also
   position: 1
@@ -578,11 +3706,58 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t1
+  note: first-person illness account visible lines 139-147; date and two illnesses not fully shown
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 1
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d55c3718d894b363637559f98d5d2310d6a9e2eaba2b0573ef89349de6ea3bfd
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t2
+  note: line 133 auction of artifact; crystal, sold and one remained not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 1
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d55c3718d894b363637559f98d5d2310d6a9e2eaba2b0573ef89349de6ea3bfd
+  support: supports
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: artifact sold at auction and one remained; line 147 immune system reacted faster, breathing and consciousness;
-    auction sale not in excerpt'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t3
+  note: 'pointer off: line 135'
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 1
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d55c3718d894b363637559f98d5d2310d6a9e2eaba2b0573ef89349de6ea3bfd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t4
+  note: ''
+- statement: school-essays-magic-worldview-2020-2023.covid-essay-2020
+  slot: also
+  position: 1
+  revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
+  source_id: s-d55c3718d894b363637559f98d5d2310d6a9e2eaba2b0573ef89349de6ea3bfd
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.covid-essay-2020#t5
+  note: lines 135-147 first-person health statements
 - statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   slot: source
   position: 0
@@ -591,24 +3766,118 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: withdrawn Russian paper, I see you article, Mu and Atlanteans; line 13 mummification as consciousness preservation
-    only'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+  note: line 13 presents mummification as consciousness preservation; date not shown
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: source
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-0cafad4893d8821b47030cccb563f11b0738a341f9488ada23cd5d8367bb358a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: source
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-0cafad4893d8821b47030cccb563f11b0738a341f9488ada23cd5d8367bb358a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: source
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-0cafad4893d8821b47030cccb563f11b0738a341f9488ada23cd5d8367bb358a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   slot: also
   position: 0
   revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
   source_id: s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7
-  support: partial
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7
+  support: supports
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: mummification as consciousness preservation, I see you article; line 58 retraction of reincarnation experiments
-    article; line 56 Journal of Experimental Biology and Medicine'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+  note: 'lines 44-58: Russian experiments article, withdrawn'
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 0
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 1
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-3fa4e3f9636e885b306b0e8ef8fc500d042f53af680cc3e0312bd5cf00cca432
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 1
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-3fa4e3f9636e885b306b0e8ef8fc500d042f53af680cc3e0312bd5cf00cca432
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   slot: also
   position: 1
@@ -617,11 +3886,46 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: mummy article, assembly point above Anahata, Mu, Atlanteans; line 45 vision as energetic aspect; line 53
-    assembly point above Anahata at same article'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+  note: 'pointer off: line 53; vision with assembly point above Anahata (line 45, 53); date not shown'
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 1
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-3fa4e3f9636e885b306b0e8ef8fc500d042f53af680cc3e0312bd5cf00cca432
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+  note: line 35 says the talk is not about civilisation origins; no Mu or Atlanteans
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 2
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-1ee4afe53d0a344522d69202fb12e543182d22e6d13731d3d2eb4c095d09c590
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 2
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-1ee4afe53d0a344522d69202fb12e543182d22e6d13731d3d2eb4c095d09c590
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   slot: also
   position: 2
@@ -630,11 +3934,58 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: mummy article, vision as energetic side, Mu, Atlanteans; line 53 assembly point above Anahata; line 45 energetic
-    aspect in excerpt'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+  note: 'pointer off: line 45; vision and assembly point above Anahata at line 53; date 2020-12-03 missing'
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 2
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-1ee4afe53d0a344522d69202fb12e543182d22e6d13731d3d2eb4c095d09c590
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 3
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-811b6cdcea5dff701e1740df0f099c68b4fd3cfcbe8332941cff856c4a66c627
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 3
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-811b6cdcea5dff701e1740df0f099c68b4fd3cfcbe8332941cff856c4a66c627
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
+  slot: also
+  position: 3
+  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  source_id: s-811b6cdcea5dff701e1740df0f099c68b4fd3cfcbe8332941cff856c4a66c627
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
   slot: also
   position: 3
@@ -643,10 +3994,10 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: mummy article, vision, Atlanteans; line 13 civilization Mu origin of African peoples; vision not in excerpt'
+  thesis: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays#t4
+  note: Mu named line 13; Atlanteans not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.memoir-pieces
   slot: source
   position: 0
@@ -655,11 +4006,58 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: group experiments, other three texts; line 13 Castaneda Art of Dreaming translation read; change of understanding
-    not in excerpt lines'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+  note: lines 5, 13, 23 night, translation, effect on author; date 2021-05-04 missing
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: source
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: source
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: source
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: source
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.memoir-pieces
   slot: also
   position: 0
@@ -668,11 +4066,82 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+  note: ninth book and one night of reading at lines 17, 29; date and translation not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 0
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 1
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: group experiments, other three texts; line 29 one night of reading changed everything; group experiments
-    not seen'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 1
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.memoir-pieces
   slot: also
   position: 1
@@ -683,9 +4152,68 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: unfinished, other three texts, 2023 date; line 3 memoir of leaving for Baikonur and Russian citizenship;
-    one long line'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+  note: 'line 3 prologue about moving to Baikonur; missing: date 2023-06-30, unfinished'
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 1
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 1
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 2
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 2
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 2
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.memoir-pieces
   slot: also
   position: 2
@@ -694,10 +4222,70 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other three texts; line 7 comic script from real life; yes for that text'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+  note: line 7 mentions comic script from real life; date not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 2
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 3
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 3
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 3
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.memoir-pieces
+  slot: also
+  position: 3
+  revision: 75b7a7eeace9a2f4604566c20bf730ba4d5fc1ef5fc2d3c59536ae4e6331a792
+  source_id: s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t4
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.memoir-pieces
   slot: also
   position: 3
@@ -706,10 +4294,10 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: other three texts; line 7 author defends writing complex long texts and long videos'
+  thesis: school-essays-magic-worldview-2020-2023.memoir-pieces#t5
+  note: line 7 author on complex text; title and date 2020-09-18 not shown
 - statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
   slot: source
   position: 0
@@ -718,11 +4306,58 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: donation text, You have the right text, paid status; line 7 service to free from attachment to another person;
-    price absence not checkable'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t1
+  note: line 7 shows one service text; the other two and payment nature not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: source
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t2
+  note: line 7 describes the service; paid and date 2021-01-22 not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: source
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t3
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: source
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: source
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t5
+  note: absence not checkable in excerpt
 - statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
   slot: also
   position: 0
@@ -731,11 +4366,94 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Liberate yourself, You have the right, payment methods list; line 9 donation text mentions requisites for
-    payment; no methods listed in excerpt'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t1
+  note: only the donation text is in excerpt (line 9 mentions payment details); other two texts not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t3
+  note: line 9 mentions payment requisites; date and payment methods list not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t4
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 0
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x3
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t5
+  note: absence not checkable in excerpt; line 9 mentions asking for payment details
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 1
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t1
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 1
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t2
+  note: not in excerpt
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 1
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t3
+  note: not in excerpt
 - statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
   slot: also
   position: 1
@@ -744,8 +4462,19 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: fable:sonnet-judge
+  judged_by: fable:sonnet-judge-x2
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: Liberate yourself, donation text; line 7 and 11 copyright registration of book and course in 2019; tarot
-    course'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t4
+  note: copyright registration of book and course (lines 7, 11); date 2020-11-03 not shown
+- statement: school-essays-magic-worldview-2020-2023.service-and-donation-texts
+  slot: also
+  position: 1
+  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  source_id: s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: school-essays-magic-worldview-2020-2023.service-and-donation-texts#t5
+  note: absence not checkable in excerpt

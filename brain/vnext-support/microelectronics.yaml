@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: microelectronics
 rows:
 - statement: microelectronics.catalogue-card-2026-07-09
@@ -30,14 +30,85 @@ rows:
   position: 0
   revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
   source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 3'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
   support: partial
   availability: available
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: modules/lessons counts; 2026-07-09 card 1 lesson comparison; line 6 status: on-sale; group, frame, re-check
-    date in header lines 3-8'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: 'pointer off: line 16-18; four programme items listed, module count and zero lessons not stated'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: source
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-fcc211fb52d7dc6d4093b98802fe74a866e4f3874024a3a41685ea80aa4f0c35
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: 'pointer off: line 3, 6'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: 'pointer off: line 7-8'
 - statement: microelectronics.public-catalog-entry-2026-12-21
   slot: also
   position: 0
@@ -46,11 +117,82 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:opus-dispute
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: 'pointer off: line 16-18 lists four programme topics per school page; explicit 4 modules and 0 lessons not in excerpt'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: modules/lessons counts; 2026-07-09 card 1 lesson comparison; line 10 site url; status on-sale line 6, group,
-    frame lines 7-8'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 0
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-14e3f5eb1c433d7360bc66283c5e69759937d5d3ed76cf0e32d7832bcb9be8dc
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: lines 47-51
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 1
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-a201652e4eccbda289a8ec97769e8074d6c20a4ae314fd44f6846045dbd18f72
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: microelectronics.public-catalog-entry-2026-12-21
   slot: also
   position: 1
@@ -61,8 +203,56 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; 2026-07-09 card 1 lesson; line 47 value: 0 (source: site)'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: 'line 47: lessons 0 source site; missing: date 2026-12-21'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: 'lines 46-51: lessons 0 and modules 4, source site'
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 2
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-74c94c460f595342d4f98181eb0570333b0303212e5c5e8634bc9a39c4fb2bfe
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
 - statement: microelectronics.public-catalog-entry-2026-12-21
   slot: also
   position: 2
@@ -73,8 +263,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; date; 2026-07-09 card 1 lesson; line 50 value: 4 (source: site)'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: lines 46-48 lessons 0 source site; date 2026-12-21 not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: group and frame not in excerpt
 - statement: microelectronics.public-catalog-entry-2026-12-21
   slot: also
   position: 3
@@ -85,9 +299,32 @@ rows:
   inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; modules/lessons counts; group; 2026-07-09 card 1 lesson comparison; line 31 program source: site;
-    no counts here'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: 4 modules from site at lines 31-44; lessons count missing
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 3
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-38be2ce3fb59fd153ee2768d8471a59f8ae280c9307e5e152b74890ba3456b76
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: lessons value not in excerpt
 - statement: microelectronics.public-catalog-entry-2026-12-21
   slot: also
   position: 4
@@ -96,8 +333,55 @@ rows:
   support: partial
   availability: available
   inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t1
+  note: line 31 confirms re-check on 2026-12-21; course and on-sale status not named
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
   judged_by: fable:sonnet-judge
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'missing: on sale; group/frame; modules/lessons; 2026-07-09 card 1 lesson; line 31: re-checked on school website on
-    2026-12-21; no per-course data'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t2
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t3
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge-x2
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t4
+  note: not in excerpt
+- statement: microelectronics.public-catalog-entry-2026-12-21
+  slot: also
+  position: 4
+  revision: 2e2c8c8a8e9f06162cf945bf300f7bcd9335b677808c1f085d124af652589438
+  source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: fable:sonnet-judge
+  judged_at: '2026-12-22'
+  thesis: microelectronics.public-catalog-entry-2026-12-21#t5
+  note: not in excerpt
