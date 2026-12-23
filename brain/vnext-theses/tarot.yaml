@@ -1,0 +1,19 @@
+format: asrp.memory/vnext-theses-1
+entity: tarot
+statements:
+- statement: tarot.catalogue-card-2026-07-09
+  revision: 5be2cf5b727d6651be84f5940fbececcc5d69d1d44f964f682b11122ba1a8abe
+  theses:
+  - id: tarot.catalogue-card-2026-07-09#t1
+    text_en: The public catalogue of arcanum12th.education showed a card "Course on the technology of interaction and synergy in the Tarot system as a field of study (...)" for this course on 2026-07-09.
+  - id: tarot.catalogue-card-2026-07-09#t2
+    text_en: The 2026-07-09 card showed 25 lessons and 96 students visible through the public API.
+- statement: tarot.public-catalog-entry-2026-12-21
+  revision: 3a696ec9f32704ec8363fd56de628b2afbed7bab86816bed60343fc3aa961e62
+  theses:
+  - id: tarot.public-catalog-entry-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog lists the course "Tarot course (semiotics and hermeneutics; full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21.
+  - id: tarot.public-catalog-entry-2026-12-21#t2
+    text_en: 'ASRP_Courses_Catalog gives the course "Tarot course (semiotics and hermeneutics; full title on the school site)" as of 2026-12-21 as group: consciousness and practice; frame: esoteric.'
+  - id: tarot.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page, the course "Tarot course (semiotics and hermeneutics; full title on the school site)" is a multi-module programme (6 modules, 25 lessons), as of 2026-12-21.

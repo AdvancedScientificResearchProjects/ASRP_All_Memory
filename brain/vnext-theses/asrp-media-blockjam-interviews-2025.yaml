@@ -1,0 +1,25 @@
+format: asrp.memory/vnext-theses-1
+entity: asrp-media-blockjam-interviews-2025
+statements:
+- statement: asrp-media-blockjam-interviews-2025.what
+  revision: fe0f62c5d2fb1917e10b4a395b84d5895ebcee6cd79422613730b9342ffa4cfa
+  theses:
+  - id: asrp-media-blockjam-interviews-2025.what#t1
+    text_en: Two short English-language interviews were recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon in Berlin.
+  - id: asrp-media-blockjam-interviews-2025.what#t2
+    text_en: The interviews were published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo).
+  - id: asrp-media-blockjam-interviews-2025.what#t3
+    text_en: Both organisers answer the same three questions about the hackathon.
+- statement: asrp-media-blockjam-interviews-2025.five-days-incubator
+  revision: a45a60e73abb906acaa8c53df0b656f3819fdb70b500440d519cc44d234415dc
+  theses:
+  - id: asrp-media-blockjam-interviews-2025.five-days-incubator#t1
+    text_en: The organisers say the hackathon ran five days instead of the usual 24-48 hours.
+  - id: asrp-media-blockjam-interviews-2025.five-days-incubator#t2
+    text_en: The organisers say winners get six months in an incubator "with funding and our support".
+  - id: asrp-media-blockjam-interviews-2025.five-days-incubator#t3
+    text_en: One organiser says they "saw the last year in Prague" the first Theta Hackathon.
+  - id: asrp-media-blockjam-interviews-2025.five-days-incubator#t4
+    text_en: That organiser says this year they wanted to make everything bigger and organise a hackathon themselves.
+  - id: asrp-media-blockjam-interviews-2025.five-days-incubator#t5
+    text_en: Neither interview mentions ASRP's project or result.

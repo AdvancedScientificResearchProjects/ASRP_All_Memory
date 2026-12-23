@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: woolf-university
+statements:
+- statement: woolf-university.partner-collaborations-page
+  revision: d9aa4ee12156bfd7637022f550f98cefe58e4a687ec6c06130ee5f73ed737c7b
+  theses:
+  - id: woolf-university.partner-collaborations-page#t1
+    text_en: Woolf University (education / accreditation) is listed as a partner on the collaborations page.
+  - id: woolf-university.partner-collaborations-page#t2
+    text_en: The repo 'woolf' is a dump of vendored external projects (code).
+  - id: woolf-university.partner-collaborations-page#t3
+    text_en: The repo 'woolf' is NOT part of memory.
+  - id: woolf-university.partner-collaborations-page#t4
+    text_en: The partnership with Woolf University is recorded in this memory.

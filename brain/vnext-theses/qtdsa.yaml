@@ -1,0 +1,253 @@
+format: asrp.memory/vnext-theses-1
+entity: qtdsa
+statements:
+- statement: qtdsa.c24-biochronal
+  revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
+  theses:
+  - id: qtdsa.c24-biochronal#t1
+    text_en: 'Claim: QTDSA is the biochronal sensor line of the hyperbolic platform.'
+  - id: qtdsa.c24-biochronal#t2
+    text_en: The repo describes a metrology hardware concept, an instability detector for an oscillator array.
+  - id: qtdsa.c24-biochronal#t3
+    text_en: The word 'biochronal' does not occur in the repo.
+- statement: qtdsa.c24-readme-only
+  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  theses:
+  - id: qtdsa.c24-readme-only#t1
+    text_en: The repo is a single README (409 lines of spec).
+  - id: qtdsa.c24-readme-only#t2
+    text_en: The repo has no hardware, firmware, data, patent, DOI or OSF.
+  - id: qtdsa.c24-readme-only#t3
+    text_en: The repo does not tie to any ASRP Kazpatent filing.
+- statement: qtdsa.s-qtd-1
+  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  theses:
+  - id: qtdsa.s-qtd-1#t1
+    text_en: The repo tracks one README.md.
+  - id: qtdsa.s-qtd-1#t2
+    text_en: The repo has no code, data, hardware or firmware.
+  - id: qtdsa.s-qtd-1#t3
+    text_en: The repo has no QTDSA patent application.
+  - id: qtdsa.s-qtd-1#t4
+    text_en: The document itself says hardware is not built, firmware not written, data not collected.
+- statement: qtdsa.s-qtd-2
+  revision: b39b3a1947df00ba568b0bba901545bc32e08487938bf77a64c1178ecd51eb77
+  theses:
+  - id: qtdsa.s-qtd-2#t1
+    text_en: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks last.'
+  - id: qtdsa.s-qtd-2#t2
+    text_en: The minimum channels, resolution, delay model and phases of the claim are design targets without hardware or measurements.
+  - id: qtdsa.s-qtd-2#t3
+    text_en: The T_corrected delay formula is not validated.
+  - id: qtdsa.s-qtd-2#t4
+    text_en: No phase has started.
+- statement: qtdsa.s-qtd-3
+  revision: bc6e3ba01a55d7981d2d3d363151eda9202914830cce87502cf5004409992a80
+  theses:
+  - id: qtdsa.s-qtd-3#t1
+    text_en: The name contains the term 'Quantum-Grade'.
+  - id: qtdsa.s-qtd-3#t2
+    text_en: The term 'Quantum-Grade' is not defined in the text.
+- statement: qtdsa.s-qtd-4
+  revision: 7301c6980efb3a6b41ac3eae4e270607f8c31763ab7ae8cf9b6cf6d6339dac9d
+  theses:
+  - id: qtdsa.s-qtd-4#t1
+    text_en: 'Not done, per the README''s own status lines: QTDSA status is ''concept and design stage''.'
+  - id: qtdsa.s-qtd-4#t2
+    text_en: 'Not done, per the README''s own status lines: the planned structure (hardware/firmware/software/docs) is not created.'
+  - id: qtdsa.s-qtd-4#t3
+    text_en: 'Not done, per the README''s own status lines: team composition is not published.'
+- statement: qtdsa.oq-qtd-1
+  revision: 29639445e124616183aa6cf613a726e0c412ce8f40c8f6ebcc829331226938cb
+  theses:
+  - id: qtdsa.oq-qtd-1#t1
+    text_en: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?).'
+  - id: qtdsa.oq-qtd-1#t2
+    text_en: 'Resolution: ''<=10-50 ps'' vs ''<=50 ps''.'
+  - id: qtdsa.oq-qtd-1#t3
+    text_en: Phase 4 uses atomic clocks vs GPSDO/rubidium/OCXO references.
+- statement: qtdsa.oq-qtd-2
+  revision: 76b3ece1a0f690aae7fba9cdc52ecf7192fd142481d49f323b8b47131ed1e7d3
+  theses:
+  - id: qtdsa.oq-qtd-2#t1
+    text_en: 'Security level for the public repo: four levels defined, none assigned.'
+  - id: qtdsa.oq-qtd-2#t2
+    text_en: Who fills in the team composition ('TBD') and when is open.
+  - id: qtdsa.oq-qtd-2#t3
+    text_en: Investment contact is 'pending', with no URL.
+- statement: qtdsa.oq-qtd-3
+  revision: 0c3efb713aac4cf34a83538a2bc6f198094835f538bfbf145d7d96a936a23fed
+  theses:
+  - id: qtdsa.oq-qtd-3#t1
+    text_en: In the repo, the planned files (metadata.yaml, three docs/) are not created.
+  - id: qtdsa.oq-qtd-3#t2
+    text_en: No creation date is given in the repo.
+  - id: qtdsa.oq-qtd-3#t3
+    text_en: The repo's 'Last Updated' is July 2026.
+  - id: qtdsa.oq-qtd-3#t4
+    text_en: The repo has no OPEN/FIGURES pages (only EVIDENCE).
+- statement: qtdsa.definition
+  revision: 748e7d4723c38b4165a24de9229e04218683e8e121185953f954fc0ba1361e90
+  theses:
+  - id: qtdsa.definition#t1
+    text_en: 'QTDSA is the Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator array.'
+  - id: qtdsa.definition#t2
+    text_en: QTDSA is NOT a 'biochronal sensor line'.
+  - id: qtdsa.definition#t3
+    text_en: QTDSA is not part of the hyperbolic family (C24).
+- statement: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
+  revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
+  theses:
+  - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t1
+    text_en: GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA is public.
+  - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t2
+    text_en: The repository role is QTDSA (концепт-ТЗ) with last push 2026-07-18.
+  - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t3
+    text_en: The repository belongs to this entity.
+  - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa#t4
+    text_en: The repository is connected to memory at sources/research-hub/studies/qtdsa.
+- statement: qtdsa.design-components
+  revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
+  theses:
+  - id: qtdsa.design-components#t1
+    text_en: 'The specification lists as design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, and MCU clocks as an auxiliary experimental channel).'
+  - id: qtdsa.design-components#t2
+    text_en: The specification lists as design values a measurement core with FPGA and time-to-digital converter.
+  - id: qtdsa.design-components#t3
+    text_en: 'The specification lists as design values references: GPSDO, rubidium standard, OCXO fallback.'
+  - id: qtdsa.design-components#t4
+    text_en: 'The specification lists as design values output metrics: delta-f/f, phase deviation over time and Allan deviation.'
+  - id: qtdsa.design-components#t5
+    text_en: None of the design components is built or measured.
+- statement: qtdsa.self-stated-limits
+  revision: b78e607442f33337588fd4d7b2ca923b68f96c5e50de1a46e68011e1f97ff88a
+  theses:
+  - id: qtdsa.self-stated-limits#t1
+    text_en: The specification states 'Quartz is not absolute time. MCU is not a precision time source. Wireless link is not precise measurement'.
+  - id: qtdsa.self-stated-limits#t2
+    text_en: The specification's principle is 'This system is not a clock - it is a detector of instability'.
+- statement: qtdsa.showcase-files-2026-11
+  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  theses:
+  - id: qtdsa.showcase-files-2026-11#t1
+    text_en: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount at head 791127a; the writer counted 25).
+  - id: qtdsa.showcase-files-2026-11#t2
+    text_en: The tracked files include README in two languages, guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four diagrams, tools, tests, and the archived README.
+  - id: qtdsa.showcase-files-2026-11#t3
+    text_en: The public QTDSA repository still has no hardware, firmware, software or data.
+  - id: qtdsa.showcase-files-2026-11#t4
+    text_en: The live head is 791127a (2026-11-20).
+  - id: qtdsa.showcase-files-2026-11#t5
+    text_en: The head 791127a change only rewords 'holds only README.md today' to refer to the pre-showcase tag.
+- statement: qtdsa.delay-model-three-terms-four-sources
+  revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
+  theses:
+  - id: qtdsa.delay-model-three-terms-four-sources#t1
+    text_en: 'The archived specification''s delay model subtracts three terms: T_corrected = T_measured - T_cable - T_hw - T_comm.'
+  - id: qtdsa.delay-model-three-terms-four-sources#t2
+    text_en: The archived specification's list of delay sources has four entries (cables, connectors, FPGA latency, communication).
+  - id: qtdsa.delay-model-three-terms-four-sources#t3
+    text_en: In the archived specification's delay model, connectors have no term of their own.
+- statement: qtdsa.seven-inconsistencies-self-listed
+  revision: 3082913c328c2b892ec095cc4dfbefb8d141dea1433ac020f99365c9bd6a9308
+  theses:
+  - id: qtdsa.seven-inconsistencies-self-listed#t1
+    text_en: The study guide lists seven inconsistencies inside its own repository.
+  - id: qtdsa.seven-inconsistencies-self-listed#t2
+    text_en: 'The study guide''s seven inconsistencies are: minimum channel count 8 vs 4-8; resolution "10-50 ps" vs "50 ps"; an atomic-clock phase vs the listed references; no security level assigned; planned files absent; team roster TBD; investment contact pending.'
+  - id: qtdsa.seven-inconsistencies-self-listed#t3
+    text_en: The study guide says the inconsistencies are recorded and not fixed in the source.
+- statement: qtdsa.k-thesis
+  revision: 58cb23239af17969ca884229ed089a5a88a90e029dc17853f8c15017431927f5
+  theses:
+  - id: qtdsa.k-thesis#t1
+    text_en: QTDSA is a concept and specification only, with no hardware, firmware or data.
+  - id: qtdsa.k-thesis#t2
+    text_en: QTDSA is an instrument that infers time deviation from phase and frequency instability across a heterogeneous oscillator array with delay compensation.
+  - id: qtdsa.k-thesis#t3
+    text_en: QTDSA is a detector of instability, not a clock.
+  - id: qtdsa.k-thesis#t4
+    text_en: All numbers in QTDSA are design targets, not results.
+- statement: qtdsa.k-evidence
+  revision: 339f389886e54663628c2f1786e0377197a04c70c814505bd1132ea9d7eb0c2c
+  theses:
+  - id: qtdsa.k-evidence#t1
+    text_en: Knowledge corner qtdsa has 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0).
+  - id: qtdsa.k-evidence#t2
+    text_en: Knowledge corner qtdsa has 5 critical premises, 5 of them resting only on E0–E1.
+  - id: qtdsa.k-evidence#t3
+    text_en: Knowledge corner qtdsa has core 20 (15 on the source's own text).
+  - id: qtdsa.k-evidence#t4
+    text_en: In knowledge corner qtdsa, 10 failed the strict check.
+- statement: qtdsa.k-principle
+  revision: 4b023c1b349e244a98b46e197c96f78b83d1c27e03ac015eeffc7aa1bb19d5d5
+  theses:
+  - id: qtdsa.k-principle#t1
+    text_en: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators.
+  - id: qtdsa.k-principle#t2
+    text_en: The instrument is an instability detector and not a clock.
+- statement: qtdsa.k-heterogeneous-array
+  revision: e405ccbc3709eeeea76ca2354c1453391efca359b0c09be63e285844e1e8df45
+  theses:
+  - id: qtdsa.k-heterogeneous-array#t1
+    text_en: 'The array is heterogeneous: quartz, TCXO, OCXO and experimental MCU-based oscillators.'
+  - id: qtdsa.k-heterogeneous-array#t2
+    text_en: The array has at least 8 channels, with a 16-64 channel target.
+  - id: qtdsa.k-heterogeneous-array#t3
+    text_en: The array gives independent instability data from which time deviation can be inferred.
+- statement: qtdsa.k-delay-compensation
+  revision: 0206913696a4caaa0b0b127d1e7b1f28e8cd2abfbf3ba12711bd46e29ed0e112
+  theses:
+  - id: qtdsa.k-delay-compensation#t1
+    text_en: Cable, hardware and communication delays can be subtracted from the measured time.
+  - id: qtdsa.k-delay-compensation#t2
+    text_en: The residual after subtraction reflects oscillator instability.
+- statement: qtdsa.k-measurement-core
+  revision: 11874647594c9a0f41d8ff41a8ba7228cffaae35af133f899a9d081bb38a8e04
+  theses:
+  - id: qtdsa.k-measurement-core#t1
+    text_en: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution of 10-50 ps.
+  - id: qtdsa.k-measurement-core#t2
+    text_en: The FPGA-based core can report standard stability metrics.
+- statement: qtdsa.k-concept-stage
+  revision: 171e0d94ed46995e157251876486e4c57cfd2bcab3545bb35a62d8ab2efce124
+  theses:
+  - id: qtdsa.k-concept-stage#t1
+    text_en: QTDSA is at concept stage.
+  - id: qtdsa.k-concept-stage#t2
+    text_en: No hardware, firmware or measurement data exist for QTDSA.
+  - id: qtdsa.k-concept-stage#t3
+    text_en: Every number in the specification is a design target and not a result.
+- statement: qtdsa.k-sources
+  revision: b3164bfd48827686530ba56a6ba2112a26b036fcfc56a54340083f783f5dc0eb
+  theses:
+  - id: qtdsa.k-sources#t1
+    text_en: Core of qtdsa rests on 3 sources, 3 of them ASRP's own.
+  - id: qtdsa.k-sources#t2
+    text_en: 'Appraised 3 sources: read full-text 3; source level E0 3; citation fidelity matches 3.'
+  - id: qtdsa.k-sources#t3
+    text_en: 'Follow-up: none.'
+- statement: qtdsa.k-context
+  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  theses:
+  - id: qtdsa.k-context#t1
+    text_en: No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware.
+  - id: qtdsa.k-context#t2
+    text_en: 'Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set.'
+  - id: qtdsa.k-context#t3
+    text_en: 'Independent work supports the building blocks: FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs.'
+  - id: qtdsa.k-context#t4
+    text_en: 'Independent work against the thesis is limited to the known weak points of those blocks: no rigorous confidence intervals for the three-cornered hat at long integration times, and divergence of the conventional Kalman filter covariance in mixed-clock ensembles.'
+  - id: qtdsa.k-context#t5
+    text_en: The independent work against the thesis does not refute the concept.
+  - id: qtdsa.k-context#t6
+    text_en: The literature was found by a keyword search of arXiv, because OpenAlex refused requests as its free daily budget was used up.
+  - id: qtdsa.k-context#t7
+    text_en: The literature is a sample of preprints, not a systematic review.
+- statement: qtdsa.reanalysis-readout
+  revision: bb39f52470d86ccad7fc16c15485bc42ca1f995f272b1a0bcd49ae6f9ec4aaf2
+  theses:
+  - id: qtdsa.reanalysis-readout#t1
+    text_en: The QTDSA snapshot provides design targets but no measurement series.
+  - id: qtdsa.reanalysis-readout#t2
+    text_en: The proposed resolution cannot be checked against readings.

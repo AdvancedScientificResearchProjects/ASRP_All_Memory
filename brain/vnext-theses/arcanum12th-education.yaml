@@ -1,0 +1,205 @@
+format: asrp.memory/vnext-theses-1
+entity: arcanum12th-education
+statements:
+- statement: arcanum12th-education.lessons-zero-8-of-14
+  revision: 56f5128edfce7f5464ee772faa43c91e84dbf2525cb8128f453a78bffc91fd1a
+  theses:
+  - id: arcanum12th-education.lessons-zero-8-of-14#t1
+    text_en: 8 of the 14 catalogue courses show lessonsCount 0.
+  - id: arcanum12th-education.lessons-zero-8-of-14#t2
+    text_en: 6 of the 14 catalogue courses show 1 to 33 lessons.
+  - id: arcanum12th-education.lessons-zero-8-of-14#t3
+    text_en: Each of those 6 courses shows 5 to 127 students.
+- statement: arcanum12th-education.landing-cross-promotes-media
+  revision: dc4ddc00c9bd673a6ac0d1d16a77bc0fe1047a6701970a2c8b1e5a4d0a61be3d
+  theses:
+  - id: arcanum12th-education.landing-cross-promotes-media#t1
+    text_en: The school landing page links to ASRP.media.
+  - id: arcanum12th-education.landing-cross-promotes-media#t2
+    text_en: The landing link is described as 'experts worldwide'.
+  - id: arcanum12th-education.landing-cross-promotes-media#t3
+    text_en: The landing link is described as 'read in 13 languages'.
+- statement: arcanum12th-education.hub-article-counts-disagree
+  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  theses:
+  - id: arcanum12th-education.hub-article-counts-disagree#t1
+    text_en: The school archive metadata dated 2026-12-19 lists 68 articles.
+  - id: arcanum12th-education.hub-article-counts-disagree#t2
+    text_en: The summary in documents/README.md says 67 articles.
+  - id: arcanum12th-education.hub-article-counts-disagree#t3
+    text_en: The table in documents/README.md links to 68 distinct article folders.
+  - id: arcanum12th-education.hub-article-counts-disagree#t4
+    text_en: The 68 article folders match the 68 folders with metadata.
+  - id: arcanum12th-education.hub-article-counts-disagree#t5
+    text_en: By filename, 47 articles contain both English and Russian files.
+  - id: arcanum12th-education.hub-article-counts-disagree#t6
+    text_en: By filename, 20 articles contain only Russian files.
+  - id: arcanum12th-education.hub-article-counts-disagree#t7
+    text_en: By filename, 1 article contains only English files.
+  - id: arcanum12th-education.hub-article-counts-disagree#t8
+    text_en: The catalogue counts 46 bilingual articles.
+  - id: arcanum12th-education.hub-article-counts-disagree#t9
+    text_en: The catalogue counts 21 Russian-only articles.
+  - id: arcanum12th-education.hub-article-counts-disagree#t10
+    text_en: The catalogue counts 1 English-only article.
+  - id: arcanum12th-education.hub-article-counts-disagree#t11
+    text_en: One folder with both files is classified as Russian only in its metadata.
+- statement: arcanum12th-education.hub-layers
+  revision: b2e1ea580730d6453b8ee6699ce35169c2616e3c3e07b824652006b3e36e3ab0
+  theses:
+  - id: arcanum12th-education.hub-layers#t1
+    text_en: By content the 68 hub articles fall into five layers.
+  - id: arcanum12th-education.hub-layers#t2
+    text_en: One of the five layers is about 14 course lessons and fragments of the 2020-2021 school.
+  - id: arcanum12th-education.hub-layers#t3
+    text_en: Among the about 14 course lessons and fragments of the 2020-2021 school, dreaming accounts for 6 and artifacts for 4, including the 2025 crystals article; tarot accounts for 1, and totem and others make up the rest.
+  - id: arcanum12th-education.hub-layers#t4
+    text_en: One of the five layers is about 20 worldview, caste, service and memoir essays of 2020-2023.
+  - id: arcanum12th-education.hub-layers#t5
+    text_en: One of the five layers is the 11-part "way home" series (June 2021).
+  - id: arcanum12th-education.hub-layers#t6
+    text_en: One of the five layers is 2 parts of the 2026 crystal hypothesis.
+  - id: arcanum12th-education.hub-layers#t7
+    text_en: One of the five layers is about 21 technical and research articles of 2025-2026.
+  - id: arcanum12th-education.hub-layers#t8
+    text_en: The split between lessons and essays is a reading judgement.
+  - id: arcanum12th-education.hub-layers#t9
+    text_en: The hub's own topic index groups 65 of the 68 articles into 7 topics.
+- statement: arcanum12th-education.site-course-cards-dream-tarot-artifacts
+  revision: 85b2e309a371f70d3db0f6ef5ed78efb214b6dc82c2d6cd0e9591169b83a331f
+  theses:
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t1
+    text_en: At the 2026-07-09 crawl the site showed 33 lessons for the lucid-dreams course.
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t2
+    text_en: At the 2026-07-09 crawl the site showed 25 lessons for the tarot course.
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t3
+    text_en: At the 2026-07-09 crawl the site showed 1 lesson for the artifacts course.
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t4
+    text_en: The lucid-dreams card describes "oneirology and oneirohermeneutics", paradoxical sleep and neurotraining including virtual reality.
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t5
+    text_en: The tarot card describes "semiotics, meta-analysis, and hermeneutics in exploring consciousness through archetypes".
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t6
+    text_en: The artifacts card says "amulets, talismans, and magical machines".
+  - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts#t7
+    text_en: Student counters shown beside these cards are site-reported and unverified.
+- statement: arcanum12th-education.about-page-self-description
+  revision: 18008506cbefb00ae68f9fa232466aab89b4d7ddf1663083bde829e8769f0cde
+  theses:
+  - id: arcanum12th-education.about-page-self-description#t1
+    text_en: The About page describes Arcanum12th as integrating "cutting-edge scientific research with practices that were previously considered mystical, presenting them in the light of modern scientific data".
+  - id: arcanum12th-education.about-page-self-description#t2
+    text_en: The landing page calls Arcanum12th "combining cutting-edge scientific achievements and ancient mystical practices".
+- statement: arcanum12th-education.catalogue-lessons-62-of-14
+  revision: 4e548eb0e3f04a7cc7559af9f839f8e60806ff6cf2fc926eaea0a4297d814003
+  theses:
+  - id: arcanum12th-education.catalogue-lessons-62-of-14#t1
+    text_en: The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total.
+  - id: arcanum12th-education.catalogue-lessons-62-of-14#t2
+    text_en: The lucid-dreams card showed 33 lessons and the tarot card showed 25.
+  - id: arcanum12th-education.catalogue-lessons-62-of-14#t3
+    text_en: The artifacts, breathing-practices, extrasensory and microelectronics cards showed 1 lesson each.
+  - id: arcanum12th-education.catalogue-lessons-62-of-14#t4
+    text_en: The other 8 cards showed 0 lessons.
+  - id: arcanum12th-education.catalogue-lessons-62-of-14#t5
+    text_en: The UAP course has no card.
+- statement: arcanum12th-education.courses-catalog-repo-public
+  revision: 1c91d1dc34c17e55c4136ec1c9c4525478fccf10aff0f7c98842d4e1df3f9157
+  theses:
+  - id: arcanum12th-education.courses-catalog-repo-public#t1
+    text_en: The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is the public catalog of the Arcanum12th school courses (https://arcanum12th.education).
+  - id: arcanum12th-education.courses-catalog-repo-public#t2
+    text_en: The course list is at https://arcanum12th.education/en/courses.
+  - id: arcanum12th-education.courses-catalog-repo-public#t3
+    text_en: The repository's passport records visibility public.
+  - id: arcanum12th-education.courses-catalog-repo-public#t4
+    text_en: The repository's passport records version 1.1.2 dated 2026-12-21.
+  - id: arcanum12th-education.courses-catalog-repo-public#t5
+    text_en: The repository describes the courses; lessons and materials are not part of it.
+- statement: arcanum12th-education.courses-catalog-licence
+  revision: a00508a58a5c70ce55db01433a2dfffc1175e7c1b628fe34ef371a91a1d5b338
+  theses:
+  - id: arcanum12th-education.courses-catalog-licence#t1
+    text_en: ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0.
+  - id: arcanum12th-education.courses-catalog-licence#t2
+    text_en: ASRP_Courses_Catalog licenses its code in tools/ and tests/ under MIT.
+  - id: arcanum12th-education.courses-catalog-licence#t3
+    text_en: The copyright holder is Advanced Scientific Research Projects LLC (Florida, USA).
+  - id: arcanum12th-education.courses-catalog-licence#t4
+    text_en: The courses themselves are a commercial product of the Arcanum12th school.
+  - id: arcanum12th-education.courses-catalog-licence#t5
+    text_en: The repository does not license the courses.
+- statement: arcanum12th-education.courses-catalog-15-courses-2026-12-21
+  revision: 3366b1820a2a7c90e55ba91687364b13613bfb11fca4f92e06c4c0ba3d86060b
+  theses:
+  - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t1
+    text_en: ASRP_Courses_Catalog describes 15 courses.
+  - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t2
+    text_en: ASRP_Courses_Catalog describes 14 of the 15 courses as on sale on the Arcanum12th school website.
+  - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t3
+    text_en: ASRP_Courses_Catalog describes 1 course as in development and not on sale (UAP Reverse Engineering).
+  - id: arcanum12th-education.courses-catalog-15-courses-2026-12-21#t4
+    text_en: The catalogue's course statuses were re-checked on the school website on 2026-12-21.
+- statement: arcanum12th-education.courses-catalog-groups
+  revision: 6d9a75c291d576c9f552eac1bb83fccb45229ba4765b06824b9782562ffbea32
+  theses:
+  - id: arcanum12th-education.courses-catalog-groups#t1
+    text_en: The catalog groups the 15 courses into six groups.
+  - id: arcanum12th-education.courses-catalog-groups#t2
+    text_en: 'The catalog puts 6 courses in the engineering stack group: microelectronics, embedded systems, RTOS, communication protocols, robotics, security/SSH/debugging.'
+  - id: arcanum12th-education.courses-catalog-groups#t3
+    text_en: The catalog's suggested order of the engineering stack is microelectronics, embedded systems, RTOS, protocols, then robotics or security.
+  - id: arcanum12th-education.courses-catalog-groups#t4
+    text_en: The catalog puts 1 course (AI agents) in the artificial intelligence group.
+  - id: arcanum12th-education.courses-catalog-groups#t5
+    text_en: The catalog puts 1 course (Finsler geometry) in the mathematics and physics group.
+  - id: arcanum12th-education.courses-catalog-groups#t6
+    text_en: The catalog puts 2 courses (breathing practices, bodybuilding) in the body and health practice group.
+  - id: arcanum12th-education.courses-catalog-groups#t7
+    text_en: The catalog puts 4 courses (lucid dreams, tarot, extrasensory, artifacts) in the consciousness and practice group.
+  - id: arcanum12th-education.courses-catalog-groups#t8
+    text_en: The catalog puts 1 course (UAP reverse engineering) in the UAP studies group.
+- statement: arcanum12th-education.courses-catalog-frames
+  revision: 3a38fa60f2fd73bdac9a1ef105084e9f35a5053e1fdf61aac933f8240d0ffb08
+  theses:
+  - id: arcanum12th-education.courses-catalog-frames#t1
+    text_en: Every catalog card carries a frame under its title.
+  - id: arcanum12th-education.courses-catalog-frames#t2
+    text_en: The esoteric frame covers practice, tradition and the school's author's approach, not a scientifically confirmed method.
+  - id: arcanum12th-education.courses-catalog-frames#t3
+    text_en: The esoteric frame presents no ability, prediction or health effect as confirmed.
+  - id: arcanum12th-education.courses-catalog-frames#t4
+    text_en: The health frame marks educational content, not medical advice, that does not replace a doctor; it says to check contraindications.
+  - id: arcanum12th-education.courses-catalog-frames#t5
+    text_en: The research frame marks an engineering and research course whose claims are hypotheses to be tested, not established facts.
+  - id: arcanum12th-education.courses-catalog-frames#t6
+    text_en: The technical frame presents content as the school describes it; the catalog does not certify skills or outcomes.
+- statement: arcanum12th-education.courses-catalog-editorial-rules
+  revision: 84eaac4681c16e5d73d3e738c55aab34645b078e5086d995afea67c80efdb261
+  theses:
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t1
+    text_en: The catalog publishes no prices, currency, student counts, reviews, ratings or internal platform ids.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t2
+    text_en: In the catalog, course titles are quoted as the school publishes them.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t3
+    text_en: In the catalog, what a course title promises is not confirmed.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t4
+    text_en: In the catalog, ASRP research is linked as explains or related, never as support.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t5
+    text_en: In the catalog, a research link does not confirm a course's claims.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t6
+    text_en: In the catalog, lessons, exercises, homework and lecture text are never quoted or linked.
+  - id: arcanum12th-education.courses-catalog-editorial-rules#t7
+    text_en: The catalog's generated pages are tested to contain neither the spelling "Arcanum 12th" nor the honorific "Lord".
+- statement: arcanum12th-education.courses-catalog-open-gaps
+  revision: b9e9a9e623f88fcdccc0034b4e293e53fb8da41f7b0237019bf081dab9699f5e
+  theses:
+  - id: arcanum12th-education.courses-catalog-open-gaps#t1
+    text_en: ASRP_Courses_Catalog records four open gaps against the ASRP repository standard.
+  - id: arcanum12th-education.courses-catalog-open-gaps#t2
+    text_en: ASRP_Courses_Catalog records that no CI workflow runs its checks; they are run by hand.
+  - id: arcanum12th-education.courses-catalog-open-gaps#t3
+    text_en: ASRP_Courses_Catalog records that it has no docs/agents/READING.md.
+  - id: arcanum12th-education.courses-catalog-open-gaps#t4
+    text_en: ASRP_Courses_Catalog records that it has no docs/agents/MAINTAINING.md.
+  - id: arcanum12th-education.courses-catalog-open-gaps#t5
+    text_en: ASRP_Courses_Catalog records that its knowledge locators cannot be checked from a public clone.

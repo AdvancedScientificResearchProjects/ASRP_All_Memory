@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: rebis
+statements:
+- statement: rebis.partner-collaborations-page
+  revision: 4870f3e79fbc15c6258368b55d35a65902213001f8bec434a5e78a74b4e08bef
+  theses:
+  - id: rebis.partner-collaborations-page#t1
+    text_en: Rebis (rebis.site; neurointerface / consciousness research) is listed as a partner on the collaborations page.
+  - id: rebis.partner-collaborations-page#t2
+    text_en: The collaborations page lists Rebis's focus as non-invasive intelligent neurointerfaces.
+  - id: rebis.partner-collaborations-page#t3
+    text_en: The collaborations page lists the projects ASRP.art and GMS with Rebis.
+  - id: rebis.partner-collaborations-page#t4
+    text_en: There are no repo docs for Rebis.

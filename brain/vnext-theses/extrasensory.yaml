@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: extrasensory
+statements:
+- statement: extrasensory.public-catalog-entry-2026-12-21
+  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  theses:
+  - id: extrasensory.public-catalog-entry-2026-12-21#t1
+    text_en: 'ASRP_Courses_Catalog lists the course "Neuroengineering: extrasensory perception course (full title on the school site)" as on sale on the Arcanum12th school website as of 2026-12-21.'
+  - id: extrasensory.public-catalog-entry-2026-12-21#t2
+    text_en: The catalog lists the course group as consciousness and practice and the frame as esoteric and health.
+  - id: extrasensory.public-catalog-entry-2026-12-21#t3
+    text_en: Per the school page the course is a multi-module programme of 9 modules.
+  - id: extrasensory.public-catalog-entry-2026-12-21#t4
+    text_en: Per the school page the course has 40 lessons.

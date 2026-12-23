@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: temporal-desynchronization
+statements:
+- statement: temporal-desynchronization.c8-pilot
+  revision: 720c89701eb2a981d03b17d1406b6e5ba4743cf6ada4556d8280b77fdb82a2ad
+  theses:
+  - id: temporal-desynchronization.c8-pilot#t1
+    text_en: A thought-leadership article claims pilot tests are 'striking'.
+  - id: temporal-desynchronization.c8-pilot#t2
+    text_en: The article claims tissue synchronisation gives effects unattainable by chemistry.
+  - id: temporal-desynchronization.c8-pilot#t3
+    text_en: There are no trials or third-party data.
+  - id: temporal-desynchronization.c8-pilot#t4
+    text_en: The article itself hedges 'requires verification in controlled trials'.
