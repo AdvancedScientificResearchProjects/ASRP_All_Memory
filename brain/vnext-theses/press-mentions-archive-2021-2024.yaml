@@ -1,0 +1,50 @@
+format: asrp.memory/vnext-theses-1
+entity: press-mentions-archive-2021-2024
+statements:
+- statement: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana
+  revision: 3dbc167d0d8f0b15f1f5f9efc7b65843ef5484256fa893815688506fe4152360
+  theses:
+  - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana#t1
+    text_en: digital-report.ru lists "'Havana Syndrome' or the Dark Side of Technology" with the date 2021-10-02.
+  - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana#t2
+    text_en: digital-report.ru lists Denis Banchenko as the bylined author of "'Havana Syndrome' or the Dark Side of Technology".
+  - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana#t3
+    text_en: The record for the digital-report.ru article "'Havana Syndrome' or the Dark Side of Technology" contains metadata only.
+  - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana#t4
+    text_en: The digital-report.ru article "'Havana Syndrome' or the Dark Side of Technology" was live on 2026-07-10.
+  - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana#t5
+    text_en: The digital-report.ru author page for Denis Banchenko lists only "'Havana Syndrome' or the Dark Side of Technology" and the 2022-01-25 essay.
+- statement: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest
+  revision: db99a1d6f60e52f10cde4fa1ba17cd268e210b3c082e692dfd72d90400fffe50
+  theses:
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t1
+    text_en: No outside original was found for the digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t2
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18, is a third-party-voiced summary of the OSF preprint osf.io/preprints/osf/mgpxn.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t3
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18, reports a group of at least seven.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t4
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18, reports that topics discussed during the day appeared in dreams.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t5
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18 reports that "the number of dreams involving group members increased by 2.5 times".
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t6
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18 reports that the number of lucid dreams did not increase.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t7
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18 says previous research on synchronizing brain biorhythms to enter a shared dream did not undergo peer review in scientific journals.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t8
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18 says the summarized OSF preprint did not undergo peer review in scientific journals.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t9
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18 says the summarized OSF preprint was not formatted according to scientific community rules.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t10
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18, says that the preprint's author named a method after himself.
+  - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest#t11
+    text_en: The digest "Will synchronizing brain biorhythms allow for entering a shared dream?", with archive date 2024-01-18, says that the method the preprint's author named after himself "currently has no confirmation."
+- statement: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found
+  revision: 9c2c228dd7859545408ca36be086d1841ffad998c6169737ea2a3ec0ed550561
+  theses:
+  - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found#t1
+    text_en: According to press archive metadata, no outlet was found for "Insomnia is not a sentence. What to do if you can't fall asleep?", dated 2023-02-28.
+  - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found#t2
+    text_en: According to press archive metadata, only a self-hosted copy is available for "Insomnia is not a sentence. What to do if you can't fall asleep?", dated 2023-02-28.
+  - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found#t3
+    text_en: According to press archive metadata, the only lead for "Insomnia is not a sentence. What to do if you can't fall asleep?", dated 2023-02-28, is a secondary bibliography.

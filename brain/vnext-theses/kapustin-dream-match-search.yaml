@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: kapustin-dream-match-search
+statements:
+- statement: kapustin-dream-match-search.stage4-in-2024-paper
+  revision: eb7f4dbcf19836611ec878c73602931ae2c544464211a961ad3cea1e758397a4
+  theses:
+  - id: kapustin-dream-match-search.stage4-in-2024-paper#t1
+    text_en: The study's summary of the 2024 forecasting paper identifies the Kapustin Markers Algorithm as stage 4 of the method.
+  - id: kapustin-dream-match-search.stage4-in-2024-paper#t2
+    text_en: The study's summary of the 2024 forecasting paper says the Kapustin Markers Algorithm matches dream entities (locations, objects, people, companies, tickers) against real events.
+  - id: kapustin-dream-match-search.stage4-in-2024-paper#t3
+    text_en: The study's summary of the 2024 forecasting paper says the Kapustin Markers Algorithm computes a similarity index.
+  - id: kapustin-dream-match-search.stage4-in-2024-paper#t4
+    text_en: The study's summary of the 2024 forecasting paper says the Kapustin Markers Algorithm issues a notification on a match.

@@ -1,0 +1,18 @@
+format: asrp.memory/vnext-theses-1
+entity: ecp-protocol
+statements:
+- statement: ecp-protocol.definition
+  revision: f1bd0d20865de60d36b56d322a864f63109f23790b303c135d8a97a3c2e2f01c
+  theses:
+  - id: ecp-protocol.definition#t1
+    text_en: The UAP repo contains a perception-session protocol labeled ECP-2026-04-04.
+  - id: ecp-protocol.definition#t2
+    text_en: The perception-session protocol labeled ECP-2026-04-04 reports results for 10 parameters.
+  - id: ecp-protocol.definition#t3
+    text_en: The perception-session protocol labeled ECP-2026-04-04 reports 7 exact results.
+  - id: ecp-protocol.definition#t4
+    text_en: The perception-session protocol labeled ECP-2026-04-04 reports 2 partial results.
+  - id: ecp-protocol.definition#t5
+    text_en: The perception-session protocol labeled ECP-2026-04-04 reports 1 miss.
+  - id: ecp-protocol.definition#t6
+    text_en: The perception-session protocol labeled ECP-2026-04-04 has no random baseline.

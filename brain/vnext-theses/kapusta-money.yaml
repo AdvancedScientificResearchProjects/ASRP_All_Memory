@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: kapusta-money
+statements:
+- statement: kapusta-money.definition
+  revision: 4da16a76b25abb3fb7d82acaeed6cd8b359e6a034b53c9d1883f075c1472f258
+  theses:
+  - id: kapusta-money.definition#t1
+    text_en: Kapusta is an internal activity counter in ASRP services.
+  - id: kapusta-money.definition#t2
+    text_en: The ASRP services code represents Kapusta as an integer balance.
+  - id: kapusta-money.definition#t3
+    text_en: The ASRP services code increments the Kapusta balance by +1 per published dream.
+  - id: kapusta-money.definition#t4
+    text_en: Kapusta's 'rating substrate on QRL' is marked [design].
+  - id: kapusta-money.definition#t5
+    text_en: Kapusta's 'rating substrate on QRL' is not implemented.

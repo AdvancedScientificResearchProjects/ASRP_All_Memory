@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: global-forecasting-system
+statements:
+- statement: global-forecasting-system.k-only-test-null
+  revision: 16fb0779397f02890d38cbca041f92855e15d6a5f59b83b9f9d80fa29c772d78
+  theses:
+  - id: global-forecasting-system.k-only-test-null#t1
+    text_en: The forecasting paper presents two regressions.
+  - id: global-forecasting-system.k-only-test-null#t2
+    text_en: The forecasting paper presents a ten-row table.
+  - id: global-forecasting-system.k-only-test-null#t3
+    text_en: The forecasting paper does not specify the sample size of its first regression.
+  - id: global-forecasting-system.k-only-test-null#t4
+    text_en: The reported predictor p-values for the forecasting paper's first regression do not reach the 5% significance threshold.

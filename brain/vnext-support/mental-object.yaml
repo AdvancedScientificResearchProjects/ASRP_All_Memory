@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: mental-object
 rows:
 - statement: mental-object.definition
@@ -21,10 +21,67 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L25
+  thesis: mental-object.first-appearance#t1
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t2
+  note: 'pointer off: line 29'
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t3
+  note: 'pointer off: line 19'
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t4
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t5
+  note: 'pointer off: line 19'
+- statement: mental-object.first-appearance
+  slot: source
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-507794debe1c75242ade5d486d288248af1b291bc72749d6ac792d785c381be1
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t6
 - statement: mental-object.first-appearance
   slot: also
   position: 0
@@ -33,10 +90,66 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L29
+  thesis: mental-object.first-appearance#t1
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t2
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t3
+  note: 'pointer off: line 19'
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t4
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t5
+  note: 'pointer off: line 19'
+- statement: mental-object.first-appearance
+  slot: also
+  position: 0
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-61e9191f183b32a4f343c24630f9d69d8bc4f88379d82e68dd69ec29aa6eb80c
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t6
 - statement: mental-object.first-appearance
   slot: also
   position: 1
@@ -45,10 +158,64 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6-luna_gpt-6.2-sol
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L11
+  thesis: mental-object.first-appearance#t1
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t2
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t3
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t4
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t5
+- statement: mental-object.first-appearance
+  slot: also
+  position: 1
+  revision: 559ad1cb05effcf6b57e1a76554ec2c631a84108b6ba71ff30f2a3ff1e3b02c5
+  source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: mental-object.first-appearance#t6
 - statement: mental-object.first-in-papers
   slot: source
   position: 0

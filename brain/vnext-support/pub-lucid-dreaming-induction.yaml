@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: pub-lucid-dreaming-induction
 rows:
 - statement: pub-lucid-dreaming-induction.doi
@@ -30,13 +30,45 @@ rows:
   position: 0
   revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
   source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t1
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: source
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t2
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: source
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t3
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: source
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t4
 - statement: pub-lucid-dreaming-induction.date-2023-vs-2022
   slot: also
   position: 0
@@ -47,8 +79,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L591
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t1
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t2
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t3
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 0
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t4
 - statement: pub-lucid-dreaming-induction.date-2023-vs-2022
   slot: also
   position: 1
@@ -59,8 +123,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L12
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t1
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 1
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t2
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 1
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t3
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 1
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t4
 - statement: pub-lucid-dreaming-induction.date-2023-vs-2022
   slot: also
   position: 2
@@ -71,8 +167,40 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t1
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 2
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t2
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 2
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t3
+- statement: pub-lucid-dreaming-induction.date-2023-vs-2022
+  slot: also
+  position: 2
+  revision: 68995e4eabeb2b458dcebd61b4b156422a9bf8714e8c9252c0dc9053f7dcef44
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.date-2023-vs-2022#t4
 - statement: pub-lucid-dreaming-induction.date-2023-vs-2022
   slot: also
   position: 3
@@ -95,8 +223,62 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.published-2023#t1
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: source
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t2
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: source
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t3
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: source
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t4
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: source
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t5
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: source
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t6
 - statement: pub-lucid-dreaming-induction.published-2023
   slot: also
   position: 0
@@ -107,8 +289,62 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L591
+  thesis: pub-lucid-dreaming-induction.published-2023#t1
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t2
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t3
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t4
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t5
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 0
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-69a352fc2c3129bf06a10cc39cd9f5320c884b63f504bd1b2463214a494cb02a
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t6
 - statement: pub-lucid-dreaming-induction.published-2023
   slot: also
   position: 1
@@ -119,8 +355,84 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L12
+  thesis: pub-lucid-dreaming-induction.published-2023#t1
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 1
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t2
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 1
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t3
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 1
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t4
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 1
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t5
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 1
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-598df601e18a4fcbeaa6cdca3730b342ea805de390d8ead181a01c07b6f29696
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t6
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 2
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t1
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 2
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t2
 - statement: pub-lucid-dreaming-induction.published-2023
   slot: also
   position: 2
@@ -131,8 +443,95 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.published-2023#t3
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 2
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t4
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 2
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t5
+- statement: pub-lucid-dreaming-induction.published-2023
+  slot: also
+  position: 2
+  revision: 42967d8117294739d312b7d09683a73d95001cd9f048132994d9dca4c92511a9
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.published-2023#t6
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: source
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t1
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: source
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t2
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: source
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t3
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: source
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t4
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: source
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-5406b5c6b079d6ba4065b4d2afaa28c6581fe6a54ce6c00eb7ac1fe1b2b7ea73
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t5
 - statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
   slot: source
   position: 0
@@ -143,8 +542,7 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t6
 - statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
   slot: also
   position: 0
@@ -155,8 +553,68 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: 'pointer off: line 591'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t1
+  note: 'pointer off: line 587-591'
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: also
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t2
+  note: 'pointer off: line 587-591'
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: also
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t3
+  note: 'pointer off: line 587-591'
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: also
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t4
+  note: 'pointer off: line 587-589'
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: also
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t5
+  note: 'pointer off: line 587-589'
+- statement: pub-lucid-dreaming-induction.submit-accept-publish-2023
+  slot: also
+  position: 0
+  revision: 07e3209b28c63c7c88b492e913300dadeccd3819e5c0f7ebc5544f3c7a63df6c
+  source_id: s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.submit-accept-publish-2023#t6
+  note: 'pointer off: line 587-589'
 - statement: pub-lucid-dreaming-induction.sample-and-dropout
   slot: source
   position: 0
@@ -450,10 +908,108 @@ rows:
   position: 1
   revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
   source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t1
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
   support: partial
   availability: available
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t2
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t3
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t4
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t5
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t6
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t7
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t8
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t9
+- statement: pub-lucid-dreaming-induction.volume-and-year-records-differ
+  slot: also
+  position: 1
+  revision: d0f17bdf7c8edf37c029bd3d4fdb68b42353a0559bf0a9d34960968776bbb7f0
+  source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: pub-lucid-dreaming-induction.volume-and-year-records-differ#t10

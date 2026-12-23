@@ -1,4 +1,4 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: ref-wager-atlas-2015-placebo
 rows:
 - statement: ref-wager-atlas-2015-placebo.record
@@ -11,8 +11,51 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: ref-wager-atlas-2015-placebo.record#t1
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: source
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.record#t2
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: source
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.record#t3
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: source
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.record#t4
+- statement: ref-wager-atlas-2015-placebo.record
+  slot: source
+  position: 0
+  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: partial
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.record#t5
 - statement: ref-wager-atlas-2015-placebo.record
   slot: also
   position: 0
@@ -35,5 +78,28 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: URL response.
+  thesis: ref-wager-atlas-2015-placebo.reading#t1
+- statement: ref-wager-atlas-2015-placebo.reading
+  slot: source
+  position: 0
+  revision: 2bf82bde23e3131288d358a9e288f6a9654702564c31ed3582db11a5d76d36a7
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.reading#t2
+  note: editorial rule
+- statement: ref-wager-atlas-2015-placebo.reading
+  slot: source
+  position: 0
+  revision: 2bf82bde23e3131288d358a9e288f6a9654702564c31ed3582db11a5d76d36a7
+  source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
+  support: not_applicable
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: ref-wager-atlas-2015-placebo.reading#t3
+  note: editorial rule

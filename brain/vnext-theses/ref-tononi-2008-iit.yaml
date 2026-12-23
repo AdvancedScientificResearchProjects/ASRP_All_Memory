@@ -1,0 +1,31 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-tononi-2008-iit
+statements:
+- statement: ref-tononi-2008-iit.doi
+  revision: d7acdd2f85b135e314b737f7c9ec437864a87a41df83b3b324de1e6961557b79
+  theses:
+  - id: ref-tononi-2008-iit.doi#t1
+    text_en: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008 has DOI 10.2307/25470707.'
+  - id: ref-tononi-2008-iit.doi#t2
+    text_en: 'Crossref verification on 2026-07-14 confirmed that the title, author and year of Tononi''s "Consciousness as Integrated Information: a Provisional Manifesto" match DOI 10.2307/25470707.'
+  - id: ref-tononi-2008-iit.doi#t3
+    text_en: 'The claim describes Tononi''s "Consciousness as Integrated Information: a Provisional Manifesto" as an external classic.'
+  - id: ref-tononi-2008-iit.doi#t4
+    text_en: 'Tononi''s "Consciousness as Integrated Information: a Provisional Manifesto" is cited in the axionetic-art reference DB.'
+  - id: ref-tononi-2008-iit.doi#t5
+    text_en: 'Tononi''s "Consciousness as Integrated Information: a Provisional Manifesto" is NOT an ASRP work.'
+- statement: ref-tononi-2008-iit.record-2026-11-20
+  revision: f9851502c890515203e10e4e8091ece6a3b2d0e6768cdb883a9db3d7d7754c2c
+  theses:
+  - id: ref-tononi-2008-iit.record-2026-11-20#t1
+    text_en: The Crossref recheck on 2026-11-20 lists the integrated information theory manifesto in The Biological Bulletin 215(3):216-242.
+  - id: ref-tononi-2008-iit.record-2026-11-20#t2
+    text_en: The Crossref recheck on 2026-11-20 gives Dec 2008 as the publication date of the integrated information theory manifesto.
+  - id: ref-tononi-2008-iit.record-2026-11-20#t3
+    text_en: The Crossref recheck on 2026-11-20 lists 1 065 citing works for the integrated information theory manifesto.
+  - id: ref-tononi-2008-iit.record-2026-11-20#t4
+    text_en: The integrated information theory article is a theoretical "provisional manifesto", not an experiment.
+  - id: ref-tononi-2008-iit.record-2026-11-20#t5
+    text_en: Integrated information theory has been publicly disputed among consciousness researchers since the manifesto was published.
+  - id: ref-tononi-2008-iit.record-2026-11-20#t6
+    text_en: This check did not examine the primary record of the public dispute over integrated information theory.

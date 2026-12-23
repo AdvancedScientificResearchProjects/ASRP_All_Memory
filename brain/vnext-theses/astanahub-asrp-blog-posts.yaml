@@ -1,0 +1,16 @@
+format: asrp.memory/vnext-theses-1
+entity: astanahub-asrp-blog-posts
+statements:
+- statement: astanahub-asrp-blog-posts.what
+  revision: e0bb868890bd6d633dc271509695c439f640d19064c41109b6d833a13ddb93d1
+  theses:
+  - id: astanahub-asrp-blog-posts.what#t1
+    text_en: The 2026-11-21 web search lists two Astana Hub blog posts attributed to ASRP in the search results.
+  - id: astanahub-asrp-blog-posts.what#t2
+    text_en: The Astana Hub listing for "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" points to a ResearchGate report credited to "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)".
+  - id: astanahub-asrp-blog-posts.what#t3
+    text_en: 'The Astana Hub listing for "От пет-проекта до научного исследования: путь к настоящей инновации" has a title identical to the 2023-09-05 tproger guest article.'
+  - id: astanahub-asrp-blog-posts.what#t4
+    text_en: Both listed Astana Hub pages returned HTTP 403 to automated fetch.
+  - id: astanahub-asrp-blog-posts.what#t5
+    text_en: Dates, authors and full text for both listed Astana Hub posts were NOT FOUND.

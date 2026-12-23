@@ -1,0 +1,159 @@
+format: asrp.memory/vnext-theses-1
+entity: pub-dream-synchronisation
+statements:
+- statement: pub-dream-synchronisation.doi
+  revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
+  theses:
+  - id: pub-dream-synchronisation.doi#t1
+    text_en: The dream synchronisation journal article 10.33140/IIMJ.02.01.06 and the OSF preprint 10.31219/osf.io/mgpxn are listed under the same topic.
+  - id: pub-dream-synchronisation.doi#t2
+    text_en: Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX via is-preprint-of.
+  - id: pub-dream-synchronisation.doi#t3
+    text_en: The Crossref is-preprint-of relation from the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX does not identify the dream synchronisation journal article 10.33140/IIMJ.02.01.06 as the published version.
+  - id: pub-dream-synchronisation.doi#t4
+    text_en: The dream synchronisation listing gives ResearchGate 378492219.
+- statement: pub-dream-synchronisation.published-2024
+  revision: 5b97cdaaeaaf707f13004e97d63ed593198a99c3fcab8213cf66c4fff0cdcdb9
+  theses:
+  - id: pub-dream-synchronisation.published-2024#t1
+    text_en: 'Publication #6 (dream-synchronisation), OSF mgpxn, is dated 2024.'
+  - id: pub-dream-synchronisation.published-2024#t2
+    text_en: 'Publication #6 (dream-synchronisation), OSF mgpxn, reports the 2023 experiment.'
+- statement: pub-dream-synchronisation.submit-accept-publish-2024
+  revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
+  theses:
+  - id: pub-dream-synchronisation.submit-accept-publish-2024#t1
+    text_en: The article in International Internal Medicine Journal (Opast) vol. 2 issue 1, pp. 1-18, was submitted on 2023-12-20.
+  - id: pub-dream-synchronisation.submit-accept-publish-2024#t2
+    text_en: The article in International Internal Medicine Journal (Opast) vol. 2 issue 1, pp. 1-18, was accepted on 2024-01-09.
+  - id: pub-dream-synchronisation.submit-accept-publish-2024#t3
+    text_en: The dream-synchronisation article in International Internal Medicine Journal (Opast) vol. 2 issue 1, pp. 1-18, was published on 2024-01-29.
+  - id: pub-dream-synchronisation.submit-accept-publish-2024#t4
+    text_en: The article appears in International Internal Medicine Journal (Opast) vol. 2 issue 1, pp. 1-18.
+- statement: pub-dream-synchronisation.tag-meme-table
+  revision: 34ca59d62b6f6c17cce1b40b9bd293cbe8a5065867ce6c2505a466d4d6c95265
+  theses:
+  - id: pub-dream-synchronisation.tag-meme-table#t1
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring energy flows went from 9(3) before the shared viewing to 15(4) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t2
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a door went from 5(3) before the shared viewing to 10(4) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t3
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring trees went from 4(3) before the shared viewing to 8(3) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t4
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a hall went from 5(3) before the shared viewing to 11(4) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t5
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a basement went from 0 before the shared viewing to 3(2) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t6
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a labyrinth went from 2(2) before the shared viewing to 5(2) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t7
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a train went from 1(1) before the shared viewing to 7(4) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t8
+    text_en: Table 1 of the paper reports that dreams (dreamers) featuring a book went from 2(1) before the shared viewing to 6(4) after.
+  - id: pub-dream-synchronisation.tag-meme-table#t9
+    text_en: Table 1 of the paper shows that counts for elements unrelated to the series mostly stayed flat or fell after the shared viewing.
+  - id: pub-dream-synchronisation.tag-meme-table#t10
+    text_en: Table 1 of the paper reports that the car dream count went from 8 before the shared viewing to 4 after.
+  - id: pub-dream-synchronisation.tag-meme-table#t11
+    text_en: Table 1 of the paper reports that the kitchen dream count went from 6 before the shared viewing to 3 after.
+  - id: pub-dream-synchronisation.tag-meme-table#t12
+    text_en: Table 1 of the paper reports that the bed dream count went from 12 before the shared viewing to 6 after.
+- statement: pub-dream-synchronisation.train-example
+  revision: 9d97c845f675704bd56033d1d8bb0f47dbefdadf92a7cde8eaeac051cc3ea24d
+  theses:
+  - id: pub-dream-synchronisation.train-example#t1
+    text_en: The dream synchronisation paper notes that trains did not appear in the series.
+  - id: pub-dream-synchronisation.train-example#t2
+    text_en: The dream synchronisation paper notes that trains were absent from the participants' lives during the viewing.
+  - id: pub-dream-synchronisation.train-example#t3
+    text_en: The dream synchronisation paper reports that the number of train dreams rose from 1 to 7.
+  - id: pub-dream-synchronisation.train-example#t4
+    text_en: The dream synchronisation paper reports that the number of dreamers reporting train dreams rose from 1 to 4.
+  - id: pub-dream-synchronisation.train-example#t5
+    text_en: The dream synchronisation paper notes that shortly before the viewing began, one group member had described a vivid train experience.
+  - id: pub-dream-synchronisation.train-example#t6
+    text_en: The dream synchronisation paper concludes that the train 'also became a form of tag-meme'.
+- statement: pub-dream-synchronisation.own-alternative-explanation
+  revision: 80366da945b8ca03df3a7a415f0b2b37f0bd5875614eb8e5b47f352c2002ab3d
+  theses:
+  - id: pub-dream-synchronisation.own-alternative-explanation#t1
+    text_en: The dream synchronisation paper's Results section says that 'the potential impact of dream recall training and an increase in discipline towards dream journaling over time should not be ruled out'.
+  - id: pub-dream-synchronisation.own-alternative-explanation#t2
+    text_en: The dream synchronisation paper's abstract says 'The systematic keeping of dream journals may influence the content of dreams'.
+  - id: pub-dream-synchronisation.own-alternative-explanation#t3
+    text_en: The dream synchronisation study had no comparison group that journaled without the shared viewing.
+- statement: pub-dream-synchronisation.lucid-dreams-did-not-rise
+  revision: 0eca48af57db813ac07eff48ffe26fc5982ebf8295dac238819b382676c9b7d9
+  theses:
+  - id: pub-dream-synchronisation.lucid-dreams-did-not-rise#t1
+    text_en: The dream-synchronisation paper reports 62 lucid dreams before and 48 after.
+  - id: pub-dream-synchronisation.lucid-dreams-did-not-rise#t2
+    text_en: The dream-synchronisation paper reports that the share of lucid dreams went from 0.378 to 0.238.
+  - id: pub-dream-synchronisation.lucid-dreams-did-not-rise#t3
+    text_en: The dream-synchronisation paper prints the sentence 'Synchronization does not increase the number of lucid dreams' three times.
+  - id: pub-dream-synchronisation.lucid-dreams-did-not-rise#t4
+    text_en: The dream-synchronisation paper's abstract says the frequency of lucid dreams 'remained stable'.
+  - id: pub-dream-synchronisation.lucid-dreams-did-not-rise#t5
+    text_en: The dream-synchronisation paper reports that lucid dreams among dreams featuring the group fell from 20 of 21 to 10 of 55.
+- statement: pub-dream-synchronisation.model-limits-stated
+  revision: 40444ced25f8f1f7ef1df822ce97160ac38e8fb6216b6efc39a8544887b68e03
+  theses:
+  - id: pub-dream-synchronisation.model-limits-stated#t1
+    text_en: The paper concludes that the matching model 'demonstrated high efficacy in detecting and tallying physical objects within dreams'.
+  - id: pub-dream-synchronisation.model-limits-stated#t2
+    text_en: The paper concludes that 'tasks involving the qualitative and quantitative assessment of emotions and actions are better handled by humans'.
+  - id: pub-dream-synchronisation.model-limits-stated#t3
+    text_en: The paper reports that all matching-model output was manually verified.
+  - id: pub-dream-synchronisation.model-limits-stated#t4
+    text_en: The dream-synchronisation paper gives no accuracy figure for the matching model.
+  - id: pub-dream-synchronisation.model-limits-stated#t5
+    text_en: The dream-synchronisation paper gives no test set for the matching model.
+  - id: pub-dream-synchronisation.model-limits-stated#t6
+    text_en: The dream-synchronisation paper gives no code for the matching model.
+- statement: pub-dream-synchronisation.mechanism-is-hypothesis-only
+  revision: 039db8d0a875e86805c8b6efac43d7e1da7f99d5c9ec6109ee7d9771bb581110
+  theses:
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t1
+    text_en: The paper recorded no EEG or other physiology.
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t2
+    text_en: The paper discusses electromagnetic fields between brains and DNA luminescence as literature and hypothesis in its mechanism sections.
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t3
+    text_en: The paper discusses the seven-member 'dreaming cell' of the Cubbit theory as literature and hypothesis in its mechanism sections.
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t4
+    text_en: The paper discusses Schumann resonance, dark matter and qubits as literature and hypothesis in its mechanism sections.
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t5
+    text_en: The paper says of the seven-member 'dreaming cell' of the Cubbit theory that 'this hypothesis requires further research'.
+  - id: pub-dream-synchronisation.mechanism-is-hypothesis-only#t6
+    text_en: The paper says of the proposed signal that 'the mechanism of signal encoding remains presently uncertain'.
+- statement: pub-dream-synchronisation.voss-abstract-first-person
+  revision: 6fc88e6af887d337f2800e0ca22dd004f0085d8e8cbec6ef67b50539363dcf56
+  theses:
+  - id: pub-dream-synchronisation.voss-abstract-first-person#t1
+    text_en: Page 5 of the dream synchronisation paper reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text.
+  - id: pub-dream-synchronisation.voss-abstract-first-person#t2
+    text_en: Page 5 of the dream synchronisation paper cites the first-person text from Voss et al. 2014 as [23] (Kox et al. 2014).
+  - id: pub-dream-synchronisation.voss-abstract-first-person#t3
+    text_en: Voss et al. 2014 is reference 22 in the dream synchronisation paper.
+  - id: pub-dream-synchronisation.voss-abstract-first-person#t4
+    text_en: ASRP ran no stimulation experiment in the dream synchronisation study.
+- statement: pub-dream-synchronisation.emotion-reporting-fell
+  revision: 3d85cf8fbea100147c14888459081fec0ebf4a671768490a84008d9210015849
+  theses:
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t1
+    text_en: After the shared viewing began in the dream synchronisation study, the count of joy words in dream reports fell from 10 to 1.
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t2
+    text_en: After the shared viewing began in the dream synchronisation study, the count of fear words in dream reports fell from 10 to 4.
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t3
+    text_en: After the shared viewing began in the dream synchronisation study, the count of surprise words in dream reports fell from 10 to 6.
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t4
+    text_en: After the shared viewing began in the dream synchronisation study, the count of anger and irritation words in dream reports rose from 0 to 5.
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t5
+    text_en: The dream synchronisation paper interprets the changes in emotion words as participants 'paying less attention to describing emotions'.
+  - id: pub-dream-synchronisation.emotion-reporting-fell#t6
+    text_en: The dream synchronisation paper notes that negative dreams rose for two participants, 'which might be related to personal experiences'.
+- statement: pub-dream-synchronisation.venue-status-2026-11-20
+  revision: 96f790c4a41cfcb74a9531476fd4944c06acb99dfa964c52dbe01ab91c3c0347
+  theses:
+  - id: pub-dream-synchronisation.venue-status-2026-11-20#t1
+    text_en: 'Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC (''International Internal Medicine Journal'', ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). The fee charged was not found on the publisher''s site. A dream study in an internal-medicine journal is out of the journal''s stated field.'
+  - id: pub-dream-synchronisation.venue-status-2026-11-20#t2
+    text_en: The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18.

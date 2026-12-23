@@ -1,0 +1,50 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-kaptchuk-2010-open-label-placebo
+statements:
+- statement: ref-kaptchuk-2010-open-label-placebo.record
+  revision: 1eb74c5381c3c0181450617f3a2200bb12d9d1d0c6e14b8f572c2565e6912cf0
+  theses:
+  - id: ref-kaptchuk-2010-open-label-placebo.record#t1
+    text_en: Crossref and PubMed (PMID 21203519) list the article in PLoS ONE 5(12):e15591.
+  - id: ref-kaptchuk-2010-open-label-placebo.record#t2
+    text_en: Crossref and PubMed (PMID 21203519) give 22 Dec 2010 as the article's publication date.
+  - id: ref-kaptchuk-2010-open-label-placebo.record#t3
+    text_en: The trial reported in PLoS ONE 5(12):e15591 is registered as NCT01010191.
+  - id: ref-kaptchuk-2010-open-label-placebo.record#t4
+    text_en: Crossref showed 720 citing works for the article in PLoS ONE 5(12):e15591 on 2026-11-20.
+- statement: ref-kaptchuk-2010-open-label-placebo.finding
+  revision: 9d07f4e87a9441b17d02bbaef725754320707d3c3951ebbec192029785826c48
+  theses:
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t1
+    text_en: The abstract reports a randomised trial in patients with irritable bowel syndrome.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t2
+    text_en: The abstract reports that the irritable bowel syndrome trial had two groups.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t3
+    text_en: The abstract reports that the irritable bowel syndrome trial lasted three weeks.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t4
+    text_en: The abstract reports that the irritable bowel syndrome trial took place at one centre.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t5
+    text_en: The abstract reports that the irritable bowel syndrome trial included 80 patients.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t6
+    text_en: The abstract reports that pills openly labelled as placebo gave higher global improvement scores than no treatment at day 21.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t7
+    text_en: The abstract reports a global improvement score of 5.0 ± 1.5 at day 21 for the group given pills openly labelled as placebo.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t8
+    text_en: The abstract reports a global improvement score of 3.9 ± 1.3 at day 21 for the no-treatment group.
+  - id: ref-kaptchuk-2010-open-label-placebo.finding#t9
+    text_en: The abstract reports p = .002 for the comparison of global improvement scores at day 21 between openly labelled placebo and no treatment.
+- statement: ref-kaptchuk-2010-open-label-placebo.reading
+  revision: 2799b101f3cf0250a6dd4d5d52a8ad526a20a9573b18d1e5d03a0a5e2382b59c
+  theses:
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t1
+    text_en: The irritable bowel syndrome trial was run at one centre.
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t2
+    text_en: The irritable bowel syndrome trial included 80 patients.
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t3
+    text_en: The irritable bowel syndrome trial lasted three weeks.
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t4
+    text_en: The irritable bowel syndrome trial assessed self-reported symptoms.
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t5
+    text_en: The irritable bowel syndrome trial shows that expectation can change symptoms.
+  - id: ref-kaptchuk-2010-open-label-placebo.reading#t6
+    text_en: The irritable bowel syndrome trial is no basis for a health promise about any object.

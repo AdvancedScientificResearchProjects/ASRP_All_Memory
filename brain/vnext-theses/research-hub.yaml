@@ -1,0 +1,128 @@
+format: asrp.memory/vnext-theses-1
+entity: research-hub
+statements:
+- statement: research-hub.k-thesis
+  revision: 7fdd2d32fcebe85a7034d98b6e93400e83a546ad4d0965ae4cc80633f953fe18
+  theses:
+  - id: research-hub.k-thesis#t1
+    text_en: The hub's reports are ASRP's own publications.
+  - id: research-hub.k-thesis#t2
+    text_en: The hub's reports state the Banchenko programme's claims.
+  - id: research-hub.k-thesis#t3
+    text_en: The hub's reports on the Banchenko programme are mostly self-published.
+  - id: research-hub.k-thesis#t4
+    text_en: The hub's reports on the Banchenko programme are mostly self-cited.
+  - id: research-hub.k-thesis#t5
+    text_en: The literature cited by the hub's reports is mostly adjacent rather than a direct test of the Banchenko programme's claims.
+  - id: research-hub.k-thesis#t6
+    text_en: The data shown in the hub's reports do not lift any Banchenko programme claim above E1.
+- statement: research-hub.k-evidence
+  revision: 930939f75fe969319d8269a44d4df4eb56f5df2bee5b896c842e015c0f6d56f2
+  theses:
+  - id: research-hub.k-evidence#t1
+    text_en: The Knowledge corner research-hub has 344 findings.
+  - id: research-hub.k-evidence#t2
+    text_en: The Knowledge corner research-hub has E0 179 findings.
+  - id: research-hub.k-evidence#t3
+    text_en: The Knowledge corner research-hub has E1 165 findings.
+  - id: research-hub.k-evidence#t4
+    text_en: The Knowledge corner research-hub has E2 0 findings.
+  - id: research-hub.k-evidence#t5
+    text_en: The Knowledge corner research-hub has E3 0 findings.
+  - id: research-hub.k-evidence#t6
+    text_en: The Knowledge corner research-hub has E4 0 findings.
+  - id: research-hub.k-evidence#t7
+    text_en: The Knowledge corner research-hub has 4 critical premises.
+  - id: research-hub.k-evidence#t8
+    text_en: Of the critical premises in the Knowledge corner research-hub, 4 rest only on E0–E1.
+  - id: research-hub.k-evidence#t9
+    text_en: The Knowledge corner research-hub has a core of 57.
+  - id: research-hub.k-evidence#t10
+    text_en: In the Knowledge corner research-hub's core, 57 are on the source's own text.
+  - id: research-hub.k-evidence#t11
+    text_en: The strict check recorded 4 failures for the Knowledge corner research-hub.
+- statement: research-hub.k-pr-self-published
+  revision: 4212f17d5d92f900548db970b5ab0e7a8c43f7d9bc7cf6f858ad681cca280407
+  theses:
+  - id: research-hub.k-pr-self-published#t1
+    text_en: The reports are ASRP's own publications.
+  - id: research-hub.k-pr-self-published#t2
+    text_en: The study states that ASRP produced the reports.
+  - id: research-hub.k-pr-self-published#t3
+    text_en: The study states that ASRP's reports share authors with the programme.
+  - id: research-hub.k-pr-self-published#t4
+    text_en: The study states that ASRP's programme reports cite prior ASRP work as their basis.
+  - id: research-hub.k-pr-self-published#t5
+    text_en: Based on the study's account of the reports' production, authorship, and sources, none of ASRP's programme reports counts as independent validation.
+- statement: research-hub.k-pr-literature-adjacent
+  revision: 4adae479fc812c1871b0ead43c1ce6bb302c1891a87de0e41ce4e43f24113ae4
+  theses:
+  - id: research-hub.k-pr-literature-adjacent#t1
+    text_en: The literature cited by the programme reports is mostly adjacent, covering hyperscanning, dream neuroscience, consciousness theories, psi reviews, and vendor specifications.
+  - id: research-hub.k-pr-literature-adjacent#t2
+    text_en: The literature cited by the programme reports does not directly test the programme's claims.
+  - id: research-hub.k-pr-literature-adjacent#t3
+    text_en: One paper says that no earlier study examined the co-presence question that the paper asks.
+- statement: research-hub.k-pr-no-data-above-e1
+  revision: b5e509733a8f3a622273ac6d7b37a3ebafd83ae34ecc772ebdfe98b47ec3df0e
+  theses:
+  - id: research-hub.k-pr-no-data-above-e1#t1
+    text_en: No report shows data that lift a programme claim above E1.
+  - id: research-hub.k-pr-no-data-above-e1#t2
+    text_en: The programme's reported dream-synchronisation, lucid-induction and forecasting results rest on small, uncontrolled or null data.
+  - id: research-hub.k-pr-no-data-above-e1#t3
+    text_en: The programme reports themselves name the missing EEG, field measurement, questionnaire or verification.
+- statement: research-hub.kc-blind-llm-panels-near-chance-on-field-images
+  revision: 76bb9d2b6fd0ad980468b2c79b4cdff918017d936dcc829ba42f61574ed7c1e9
+  theses:
+  - id: research-hub.kc-blind-llm-panels-near-chance-on-field-images#t1
+    text_en: Blinded LLM panels asked to distinguish hyperbolic-field-treated images from control images perform at or near chance.
+  - id: research-hub.kc-blind-llm-panels-near-chance-on-field-images#t2
+    text_en: The few above-chance results from blinded LLM panels distinguishing hyperbolic-field-treated images from control images are single runs or single frames.
+- statement: research-hub.kc-unblinded-llm-image-analysis-label-primed
+  revision: 5e2af5a7fd5cbca72be0d0f46ab5b403284003a0cecb52b4d650f6c5c4ad130f
+  theses:
+  - id: research-hub.kc-unblinded-llm-image-analysis-label-primed#t1
+    text_en: LLM image analysis with labels or the hypothesis visible is biased by that information in an unpredictable direction.
+  - id: research-hub.kc-unblinded-llm-image-analysis-label-primed#t2
+    text_en: Only blinded LLM image-analysis runs carry any weight because visible labels or hypotheses bias the analysis in an unpredictable direction.
+- statement: research-hub.kc-preregistration-did-not-fix-analysis-before-data
+  revision: 0c7fb95cb66e0f3fe732e04b08e36b7b669b63c3c259ce40ed5d6fb6ac725ee6
+  theses:
+  - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data#t1
+    text_en: Where ASRP studies cite preregistration, the registration does not show that outcomes were fixed before the data.
+  - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data#t2
+    text_en: Where ASRP studies cite preregistration, the registration does not show that analysis was fixed before the data.
+  - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data#t3
+    text_en: The reported problems with ASRP study preregistration include registration dates that follow the data.
+  - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data#t4
+    text_en: The reported problems with ASRP study preregistration include registered outcomes that were not measured or differ from those analysed.
+  - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data#t5
+    text_en: In some cases where ASRP studies cite preregistration, no registration exists.
+- statement: research-hub.kc-smartphone-photo-capture-not-standardised
+  revision: 4d6eec77b3b626b11c3b0ebc2b210cbffbf03e176e9ef79f3e4aa13541622c2b
+  theses:
+  - id: research-hub.kc-smartphone-photo-capture-not-standardised#t1
+    text_en: Smartphone or eyepiece photographs used as outcome data are not standardised for white balance, exposure, angle, scale, or timing.
+  - id: research-hub.kc-smartphone-photo-capture-not-standardised#t2
+    text_en: Differences in smartphone or eyepiece photographs used as outcome data can come from capture rather than treatment.
+- statement: research-hub.kc-percipient-sessions-lack-blinding-and-baseline
+  revision: 68f8d09b4d56f4db7d9c40d4eb143335481bbc9cabbe6bb324635a670e29642e
+  theses:
+  - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline#t1
+    text_en: Percipient (ECP) sessions in ASRP studies are single sessions.
+  - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline#t2
+    text_en: Percipient (ECP) sessions in ASRP studies are partly unblinded.
+  - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline#t3
+    text_en: Percipient (ECP) sessions in ASRP studies use post-hoc scoring.
+  - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline#t4
+    text_en: Percipient (ECP) sessions in ASRP studies have no chance baseline.
+  - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline#t5
+    text_en: The single, partly unblinded percipient (ECP) sessions in ASRP studies rely on post-hoc scoring and have no chance baseline, so they can only generate hypotheses.
+- statement: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+  revision: bab6679c7ff97bdeeacedb00749ef97d677cebeaa8a7574263e57a2df3198971
+  theses:
+  - id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive#t1
+    text_en: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units.
+  - id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive#t2
+    text_en: Nominal p-values quoted from the ASRP pilots cannot be read as inferential tests.

@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: spr-sensing-platform
+statements:
+- statement: spr-sensing-platform.definition
+  revision: 603e28d576c64bab3aebba531b8dfd972030b8989c81c98c2c8a6543986d8ae7
+  theses:
+  - id: spr-sensing-platform.definition#t1
+    text_en: The website / ecosystem-map uses the wording SPR - Sensing Platform of Reactions for the ASRP.art method.
+  - id: spr-sensing-platform.definition#t2
+    text_en: The axionetic-art study repo does not use the abbreviation SPR (0 hits).
+  - id: spr-sensing-platform.definition#t3
+    text_en: The application title is expanded as 'Axionetic Sensing Reactions Platform in Art' (C17).

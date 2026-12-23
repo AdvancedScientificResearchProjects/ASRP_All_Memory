@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: press-2022-02-22-future-belongs-to-dreams
+statements:
+- statement: press-2022-02-22-future-belongs-to-dreams.what
+  revision: 549f2928516bf857b81f3c74e89d24c577be42f4ebf6e3f12fc77e0809061155
+  theses:
+  - id: press-2022-02-22-future-belongs-to-dreams.what#t1
+    text_en: 'The AiF Samara article "The Future Belongs to Dreams: Why the World''s Intelligence Services Study Lucid Dreaming", dated 2022-02-22, was co-bylined by Denis Banchenko.'
+  - id: press-2022-02-22-future-belongs-to-dreams.what#t2
+    text_en: The archive holds only metadata for the AiF Samara article dated 2022-02-22, with no full text.
+  - id: press-2022-02-22-future-belongs-to-dreams.what#t3
+    text_en: The archive marks the AiF Samara article dated 2022-02-22 live on 2026-07-10.
+  - id: press-2022-02-22-future-belongs-to-dreams.what#t4
+    text_en: The archive note says the AiF Samara article dated 2022-02-22 references the RAS institute and NeuroIDSS.

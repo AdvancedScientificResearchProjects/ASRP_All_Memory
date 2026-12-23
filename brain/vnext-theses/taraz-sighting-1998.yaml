@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-theses-1
+entity: taraz-sighting-1998
+statements:
+- statement: taraz-sighting-1998.object-behaviour
+  revision: d29c8ef5c06ce33ae9569ae454ca121e1c163571aa41ccf2d14741a8bda7f816
+  theses:
+  - id: taraz-sighting-1998.object-behaviour#t1
+    text_en: The author describes the object as bubble-shaped.
+  - id: taraz-sighting-1998.object-behaviour#t2
+    text_en: The author describes the object as being at about two kilometres altitude.
+  - id: taraz-sighting-1998.object-behaviour#t3
+    text_en: The author describes the object as crossing the sky in 10-20 seconds.
+  - id: taraz-sighting-1998.object-behaviour#t4
+    text_en: The author describes the object as having paused.
+  - id: taraz-sighting-1998.object-behaviour#t5
+    text_en: The author describes the object as having rotated 360 degrees.
+  - id: taraz-sighting-1998.object-behaviour#t6
+    text_en: The author matches the object to type 'L2' of the shape classifier.
+- statement: taraz-sighting-1998.soviet-discs-claim
+  revision: a7060697c481327b7ac1f4331bcd7f4d83168e1856006f5ccaeb5606f0b196f7
+  theses:
+  - id: taraz-sighting-1998.soviet-discs-claim#t1
+    text_en: Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that the USSR built disc-shaped aircraft.
+  - id: taraz-sighting-1998.soviet-discs-claim#t2
+    text_en: Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that factories for Soviet disc-shaped aircraft were concentrated in the Kazakh SSR.
+  - id: taraz-sighting-1998.soviet-discs-claim#t3
+    text_en: Citing a 2005 Komsomolskaya Pravda article and a translator's recollections, part eight asserts that a captured German engineer helped the USSR build disc-shaped aircraft.

@@ -1,0 +1,12 @@
+format: asrp.memory/vnext-theses-1
+entity: daat-crystal
+statements:
+- statement: daat-crystal.definition
+  revision: ea2e5a72a3b062a0232fb687272b720d294726685c2c6a1ecb563d30202be40e
+  theses:
+  - id: daat-crystal.definition#t1
+    text_en: DAAT Crystal is the product name of a 'crystal' based on FBHFS.
+  - id: daat-crystal.definition#t2
+    text_en: The website lists crystal + Inspira-X + neurointerface as the DAAT Crystal stack [stated].
+  - id: daat-crystal.definition#t3
+    text_en: The expansion of DAAT is not found in the corpus.

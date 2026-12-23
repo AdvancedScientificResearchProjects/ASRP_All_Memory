@@ -1,0 +1,10 @@
+format: asrp.memory/vnext-theses-1
+entity: neurointerface
+statements:
+- statement: neurointerface.definition
+  revision: 138ba9e0e1bc24f90b45f32d072b7a1f3e9713b4a215e8205b3cfaa739ca61d2
+  theses:
+  - id: neurointerface.definition#t1
+    text_en: Neurointerface means transfer of states of consciousness between biological subjects.
+  - id: neurointerface.definition#t2
+    text_en: 'RULE: Use ''Neurointerface'', deliberately NOT ''BCI''.'

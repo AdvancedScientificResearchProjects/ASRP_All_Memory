@@ -1,0 +1,34 @@
+format: asrp.memory/vnext-theses-1
+entity: genetic-bracelet-episode
+statements:
+- statement: genetic-bracelet-episode.device-description
+  revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
+  theses:
+  - id: genetic-bracelet-episode.device-description#t1
+    text_en: The author describes the object as a silicon-based data store.
+  - id: genetic-bracelet-episode.device-description#t2
+    text_en: The author says the silicon-based data store held genome-sequence data.
+  - id: genetic-bracelet-episode.device-description#t3
+    text_en: The author says the genome-sequence data were stored in encrypted form.
+  - id: genetic-bracelet-episode.device-description#t4
+    text_en: The author says the stored genome-sequence data were apparently from other advanced civilizations.
+  - id: genetic-bracelet-episode.device-description#t5
+    text_en: The author describes the silicon-based data store as worn on the left wrist.
+  - id: genetic-bracelet-episode.device-description#t6
+    text_en: The author describes the purpose of wearing the silicon-based data store as passing 'epigenetic information'.
+- statement: genetic-bracelet-episode.zeta-reticuli-sequence
+  revision: c0783b4185aa27677cfca1461ce6709e05787d2bf706b90545b18630960b08f0
+  theses:
+  - id: genetic-bracelet-episode.zeta-reticuli-sequence#t1
+    text_en: The speaker in the genetic-bracelet episode says one recorded sequence belonged to a representative of the Zeta Reticuli civilization.
+  - id: genetic-bracelet-episode.zeta-reticuli-sequence#t2
+    text_en: The speaker in the genetic-bracelet episode identifies the Zeta Reticuli civilization as the one Lazar speaks of.
+  - id: genetic-bracelet-episode.zeta-reticuli-sequence#t3
+    text_en: The speaker in the genetic-bracelet episode says he knew nothing about Lazar at the time described in the account of the recorded sequence.
+- statement: genetic-bracelet-episode.worn-one-year
+  revision: b5f6fe6d67c587158d88d7e340abcacb4b754c6237eb1fec9cb0488d8d395ad7
+  theses:
+  - id: genetic-bracelet-episode.worn-one-year#t1
+    text_en: The person who wore the camouflaged bracelet says he wore it continuously for about a year.
+  - id: genetic-bracelet-episode.worn-one-year#t2
+    text_en: The person who wore the camouflaged bracelet says his own focus was human psychic abilities rather than the sequence.

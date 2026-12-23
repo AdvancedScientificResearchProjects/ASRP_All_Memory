@@ -1,6 +1,17 @@
-format: asrp.memory/vnext-support-1
+format: asrp.memory/vnext-support-2
 entity: jambyl-childhood-encounter
 rows:
+- statement: jambyl-childhood-encounter.setting
+  slot: source
+  position: 0
+  revision: 9cf1dd0fd8e7e3eaade539b1b4572e3ed942122a464549e4f3ce6cd685ef10ec
+  source_id: s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.setting#t1
 - statement: jambyl-childhood-encounter.setting
   slot: source
   position: 0
@@ -9,10 +20,9 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L9
+  thesis: jambyl-childhood-encounter.setting#t2
 - statement: jambyl-childhood-encounter.life-divider
   slot: source
   position: 0
@@ -23,8 +33,18 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L21
+  thesis: jambyl-childhood-encounter.life-divider#t1
+- statement: jambyl-childhood-encounter.life-divider
+  slot: source
+  position: 0
+  revision: a7d97f521af78d099e1a41367036e1e87090cfeea4152580ae2fc2295446f7ab
+  source_id: s-3a00e2f8561df74b265fbba492257f4b0afccb08c8bf7f2294c7e2edc7089a2d
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.life-divider#t2
 - statement: jambyl-childhood-encounter.object-description
   slot: source
   position: 0
@@ -35,20 +55,157 @@ rows:
   inferred: null
   judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L39
+  thesis: jambyl-childhood-encounter.object-description#t1
+- statement: jambyl-childhood-encounter.object-description
+  slot: source
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t2
+  note: 'pointer off: line 45'
+- statement: jambyl-childhood-encounter.object-description
+  slot: source
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t3
+  note: 'pointer off: line 45'
+- statement: jambyl-childhood-encounter.object-description
+  slot: source
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t4
+- statement: jambyl-childhood-encounter.object-description
+  slot: source
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t5
+  note: 'pointer off: line 27'
 - statement: jambyl-childhood-encounter.object-description
   slot: also
   position: 0
   revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
   source_id: s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3
-  support: partial
+  support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L27
+  thesis: jambyl-childhood-encounter.object-description#t1
+  note: 'pointer off: line 39'
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t2
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3
+  support: not_supported
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t3
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t4
+  note: 'pointer off: line 39'
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 0
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t5
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 1
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t1
+  note: 'pointer off: line 39'
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 1
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t2
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 1
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t3
+- statement: jambyl-childhood-encounter.object-description
+  slot: also
+  position: 1
+  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.object-description#t4
+  note: 'pointer off: line 39'
 - statement: jambyl-childhood-encounter.object-description
   slot: also
   position: 1
@@ -57,10 +214,10 @@ rows:
   support: partial
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L45
+  thesis: jambyl-childhood-encounter.object-description#t5
+  note: 'pointer off: line 31'
 - statement: jambyl-childhood-encounter.classification-p1
   slot: source
   position: 0
@@ -81,10 +238,31 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L45
+  thesis: jambyl-childhood-encounter.aftermath#t1
+- statement: jambyl-childhood-encounter.aftermath
+  slot: source
+  position: 0
+  revision: b08bcdcdb2aff1558507b5fe0bd0ce380a4f1fbdeaf36c9d45d26e377852ce77
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.aftermath#t2
+- statement: jambyl-childhood-encounter.aftermath
+  slot: source
+  position: 0
+  revision: b08bcdcdb2aff1558507b5fe0bd0ce380a4f1fbdeaf36c9d45d26e377852ce77
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.aftermath#t3
 - statement: jambyl-childhood-encounter.lazar-caption
   slot: source
   position: 0
@@ -105,7 +283,17 @@ rows:
   support: supports
   availability: available
   inferred: null
-  judged_by: astra:gpt-6.2-sol_gpt-6.2-sol-full-lines
+  judged_by: astra:gpt-6.2-sol
   judged_at: '2026-12-22'
-  thesis: null
-  note: L45
+  thesis: jambyl-childhood-encounter.rational-explanation-search#t1
+- statement: jambyl-childhood-encounter.rational-explanation-search
+  slot: source
+  position: 0
+  revision: b791f579b89d0bee68913a4e79052a37a1073b4767edff4c5538a9cb8b2b3908
+  source_id: s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725
+  support: supports
+  availability: available
+  inferred: null
+  judged_by: astra:gpt-6.2-sol
+  judged_at: '2026-12-22'
+  thesis: jambyl-childhood-encounter.rational-explanation-search#t2

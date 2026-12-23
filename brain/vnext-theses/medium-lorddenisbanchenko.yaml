@@ -1,0 +1,14 @@
+format: asrp.memory/vnext-theses-1
+entity: medium-lorddenisbanchenko
+statements:
+- statement: medium-lorddenisbanchenko.profile
+  revision: 2293c479f06ac1498a45eaa35fbeb883f79e06672c06472ee1897af12266c0bf
+  theses:
+  - id: medium-lorddenisbanchenko.profile#t1
+    text_en: Medium @lorddenisbanchenko is dormant since 05.2023.
+  - id: medium-lorddenisbanchenko.profile#t2
+    text_en: Medium @lorddenisbanchenko has 27 followers.
+  - id: medium-lorddenisbanchenko.profile#t3
+    text_en: Medium @lorddenisbanchenko mirrors interviews.
+  - id: medium-lorddenisbanchenko.profile#t4
+    text_en: The canonical source for the interviews mirrored by Medium @lorddenisbanchenko is asrp.media.

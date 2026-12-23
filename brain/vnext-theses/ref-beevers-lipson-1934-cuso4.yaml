@@ -1,0 +1,27 @@
+format: asrp.memory/vnext-theses-1
+entity: ref-beevers-lipson-1934-cuso4
+statements:
+- statement: ref-beevers-lipson-1934-cuso4.record
+  revision: 73f3d2fd69771ace53a2c1c73c0a3bc3e902c556d7efc7be7a04c14993480347
+  theses:
+  - id: ref-beevers-lipson-1934-cuso4.record#t1
+    text_en: Crossref lists the paper in Proceedings of the Royal Society of London A 146(858):570-582.
+  - id: ref-beevers-lipson-1934-cuso4.record#t2
+    text_en: Crossref dates the paper in Proceedings of the Royal Society of London A 146(858):570-582 to 1 Oct 1934.
+  - id: ref-beevers-lipson-1934-cuso4.record#t3
+    text_en: Crossref lists 86 citing works on 2026-11-20 for the paper reporting the first X-ray structure of copper sulfate pentahydrate.
+  - id: ref-beevers-lipson-1934-cuso4.record#t4
+    text_en: The paper published in Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934, reports the first X-ray structure of copper sulfate pentahydrate.
+- statement: ref-beevers-lipson-1934-cuso4.reading
+  revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
+  theses:
+  - id: ref-beevers-lipson-1934-cuso4.reading#t1
+    text_en: The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuSO4·5H2O).
+  - id: ref-beevers-lipson-1934-cuso4.reading#t2
+    text_en: The paper reports that the crystal structure of copper sulphate pentahydrate (CuSO4·5H2O) is triclinic.
+  - id: ref-beevers-lipson-1934-cuso4.reading#t3
+    text_en: The paper reports that the crystal structure of copper sulphate pentahydrate (CuSO4·5H2O) is centrosymmetric (class -1).
+  - id: ref-beevers-lipson-1934-cuso4.reading#t4
+    text_en: By the reported crystal symmetry, copper sulphate pentahydrate (CuSO4·5H2O) has no bulk linear piezoelectric effect.
+  - id: ref-beevers-lipson-1934-cuso4.reading#t5
+    text_en: By the reported crystal symmetry, copper sulphate pentahydrate (CuSO4·5H2O) has no pyroelectric effect.
