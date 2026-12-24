@@ -546,6 +546,31 @@ append-only). Связь может покрывать не все тезисы.
 в `brain/vnext-support/` в ветке отката (`cp КАТАЛОГ/*.yaml brain/vnext-support/`), возвращают `rules/vnext-switch.yaml: canonical: v2`
 и проверяют `check.py --schema`.
 
+### Судья (vnext_judge) и материализация вердиктов
+
+Подготовка к переключению (шаг 6). Всё за флагом `rules/vnext-switch.yaml`: при `canonical: v2` поведение
+`vnext_corpus` и копия побайтово прежние, журнал не читается.
+
+`vnext_corpus.materialize(forward_doc, replay_state)` возвращает копию графа, где у связей `support`, `availability`,
+`inferred` взяты из состояния replay журнала (§ «Журнал рёбер»); связь без применимого события остаётся
+`unknown`/`null`. `checksum` пересчитан по заполненному графу (правило `forward`), `revision` не меняется (H считается
+по факту v2, вердикты в неё не входят). Вердикты по тезисам (`thesis` не `null`) в копию не попадают: у копии пока нет
+представления тезисов (они лежат в `brain/vnext-theses`), такие события остаются только в журнале.
+
+При `canonical: vnext` ожидаемая копия — `materialize(forward(brain/facts), replay(журнал))`. `vnext_corpus.py` (запись)
+строит её из журнала и не стирает вердикты; `--check` сравнивает с ней закоммиченную копию (расхождение — «stale copy»,
+в том числе когда в журнале есть вердикт, а в копии его нет) и вместо обычной проверки `reverse` (она неприменима к копии
+с вердиктами: `checksum` покрывает вердикты) требует `downgrade(копия)` ≡ `brain/facts`. Проверка `emit(копия)` ≡ `brain/facts`
+остаётся главной и не меняется. Журнал с ошибками формата блокирует запись и даёт ошибку проверки.
+
+`python3 tools/vnext_judge.py --entity E --statement ID --slot source|also --position N [--thesis ID#tN] --support S
+--availability A --inferred true|false|null --by agent:label [--note TEXT] [--dry-run]` дописывает одно событие `reviewed`
+в `brain/vnext-edge-events.jsonl`. Из текущей копии берёт `source_id`, `occurrence`, `occurrences`, `claim_sha`, `revision`
+(и `thesis_sha` = H(`text_en`) для тезиса из `brain/vnext-theses`); `date` = `recorded` = сегодня; `source`/`link` —
+строка оценённой связи в `brain/vnext/<entity>.yaml` на `HEAD` (чистое дерево обязательно). `id` = `vj.<утверждение>.<слот><позиция>.<дата>`
+с суффиксом при повторе. Событие проверяется вместе с журналом (`vnext_events.validate`) до записи; потом копия
+пересоздаётся и печатается пара для `CHECKPOINTS`. Пока `canonical: v2`, судья отказывает: вердикты пишут в `brain/vnext-support/`.
+
 ## 11. История доказательств
 
 Каноническая история — `brain/evidence-events.jsonl`. Одна строка на событие.
