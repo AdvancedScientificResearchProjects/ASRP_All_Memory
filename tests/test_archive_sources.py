@@ -65,13 +65,19 @@ class Addresses(Base):
         (self.root / "private/brain/facts/p.yaml").write_text("facts: [{id: p.x, source: 'https://closed.example/x'}]\n")
         self.assertEqual(sorted(A.addresses(self.root)), ["https://doi.org/10.1/(x)", PAGE, "https://example.org/b"])
 
+    def test_plain(self):
+        self.assertEqual(A.plain("https://example.org:81/q;jsessionid=1?p=1&utm_source=x&PHPSESSID=2"), "https://example.org:81/q?p=1")
+        self.assertIsNone(A.plain("https://example.org/u/jane%40example.com"))
+
     def test_bad_address(self):
         for u in ("https://u:p" + "@example.org/", "https://example.org/?token=1", "https://example.org/?a=1&session_id=2", "https://example.org/jane%40example.com",
                   "https://example.org/p;jsessionid=AA", "https://example.org/?X-Amz-Signature=1", "https://example.org/?PHPSESSID=1",
-                  "https://example.org/?access_key=1"):
+                  "https://example.org/?access_key=1", "https://example.org/?accessKey=1", "https://osf.io/abcde/?view_only=1",
+                  "http://[x", "http://{a,b}/x"):
             self.assertTrue(A.bad_address(u), u)
             self.facts(u)
-            self.assertTrue(A.check(self.root)[0], u)
+            if "{" not in u and "[" not in u:
+                self.assertTrue(A.check(self.root)[0], u)
         self.assertIsNone(A.bad_address("https://example.org/?p=40532"))
 
 
@@ -85,6 +91,15 @@ class States(Base):
         for code, to, state in ((301, "https://example.org/new", "moved"), (302, "https://example.org/new", "live"), (308, "http://www.example.org/a/", "live")):
             r2 = self.go(PAGE, r, {PAGE: {"http": code, "next": to + "?PHPSESSID=1"}, to + "?PHPSESSID=1": {"body": html(LONG)}})
             self.assertEqual((r2["state"], r2["checks"][-1]["final_url"]), (state, to))
+
+    def test_query_address_and_odd_hosts(self):
+        u = "https://example.org/?p=1"
+        r = self.go(u, None, {u: {"http": 301, "next": "http://example.org/?p=1"}, "http://example.org/?p=1": {"body": html(LONG)}})
+        self.assertEqual((r["state"], r["checks"][0]["final_url"]), ("live", "http://example.org/?p=1"))
+        for to in ("https://www.researchgate.net./x", "http://{www.researchgate.net,a}/x"):
+            net = FakeNet({PAGE: {"http": 302, "next": to}, to: {"body": html(LONG)}})
+            self.assertIn(A.visit(PAGE, self.sites, net, "x")[0], ("skipped", "failed"))
+            self.assertNotIn(to, net.asked)
 
     def test_rules_of_every_site_on_the_way(self):
         rg, habr = "https://www.researchgate.net/publication/1", "https://habr.com/ru/articles/1/"
@@ -165,6 +180,7 @@ class States(Base):
     def test_only_names_of_people(self):
         m = {**CROSSREF["message"], "author": [{"given": "A", "family": "B"}, {"name": "CEO, Some Company, Berlin"}]}
         self.assertEqual(A._crossref({"message": m})["authors"], ["A B"])
+        self.assertEqual(A._crossref({"message": {**m, "author": [*m["author"], {"name": "BACON Collaboration"}]}})["authors"], ["A B", "BACON Collaboration"])
         self.assertEqual(A._crossref({"message": {**m, "author": [{"name": "Some Consortium"}]}})["authors"], ["Some Consortium"])
         self.assertEqual(A._osf({"data": {"type": "users", "id": "m9h6g", "attributes": {"full_name": "A B", "date_registered": "2020-01-01"}}}),
                          {"type": "users", "id": "m9h6g"})
@@ -191,11 +207,10 @@ class File(Base):
             p.write_text(yaml.safe_dump([{**yaml.safe_load(p.read_text())[0], **extra}]))
         return A.check(self.root)
 
-    def test_missing_record_warns(self):
+    def test_missing_record_is_an_error(self):
         self.facts(PAGE)
-        err, warn = A.check(self.root)
-        self.assertEqual(err, [])
-        self.assertIn("1 cited addresses without a record", warn[0])
+        err, _ = A.check(self.root)
+        self.assertIn("1 cited addresses without a record", err[0])
 
     def test_written_file_is_valid_and_public(self):
         self.facts(PAGE)
@@ -210,7 +225,7 @@ class File(Base):
         for bad in ({"state": "dead"}, {"class": "doi"}, {"copy": "kept"}, {"quote": {**q, "text": "One. Two. Three."}}, {"quote": {**q, "author": ""}},
                     {"quote": {**q, "text": "word " * 51}}, {"state": "gone_with_capture"}, {"checked": "2020-01-01"}, {"wayback": [2025]},
                     {"record": {"abstract": "x"}, "via": "crossref"}, {"checks": []}, {"checks": [{"taken": "x"}]},
-                    {"checks": [1]}, {"checks": 5}, {"quote": {**q, "text": 5}}, {"quote": "x"}, {"state": "gone"}, {"wayback": "x"}, {"pending": "x"}):
+                    {"checks": [1]}, {"checks": 5}, {"quote": {**q, "text": 5}}, {"quote": "x"}, {"state": "gone"}, {"wayback": "x"}, {"pending": "x"}, {"via": ["crossref"]}):
             with self.subTest(bad):
                 self.assertTrue(self.saved(**bad)[0])
 
