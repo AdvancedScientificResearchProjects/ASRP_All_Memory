@@ -70,10 +70,10 @@ WORDS = {
                   "or a supporting target is weak · **translation** only the Russian text changed · **broken** the link does "
                   "not resolve · **closed** the ground is not public · **not checked** the link has no pin yet. A *weak* target is refuted, retracted, corrected, "
                   "superseded or not replicated; an *unsettled* one is open, disputed or rests on something weak. **Grounded** means the chain ends in a "
-                  "primary document; the label says whose.",
+                  "primary document or in closed material; the label says whose document it is.",
         "whose": {3: "ASRP's own data or document", 2: "article by ASRP authors in an outside journal", 1: "external document or registry record",
                   0: "no public primary document"},
-        "grounded": "grounded in", "sum": "Grounded statements: {n}. Each is counted once, by its weakest root: {parts}.",
+        "grounded": "grounded in", "sum": "Grounded statements: {n}, including those with links only inside this repository. Each is counted once, by the root closest to ASRP: {parts}.",
         "state": {"ok": "ok", "recheck": "recheck", "translation": "translation", "broken": "broken", "closed": "closed",
                   "not checked": "not checked"},
         "closed": MASK, "broken": "target not shown", "lost": "text not shown",
@@ -98,10 +98,10 @@ WORDS = {
                   "текст или опора слаба · **сверить перевод** — изменился только русский текст · **не разрешается** — "
                   "связь никуда не ведёт · **закрыто** — основание не публично · **не проверено** — у связи ещё нет привязки. *Слабая* цель опровергнута, отозвана, "
                   "исправлена, заменена или не воспроизвелась; цель *под вопросом* открыта, оспорена или опирается на слабое. **Обосновано** — цепочка "
-                  "доходит до первичного документа; подпись говорит, чей он.",
+                  "доходит до первичного документа или до закрытых материалов; подпись говорит, чей это документ.",
         "whose": {3: "собственные данные или документ ASRP", 2: "статья авторов ASRP во внешнем журнале", 1: "внешний документ или запись реестра",
                   0: "публичного первичного документа нет"},
-        "grounded": "обосновано", "sum": "Обоснованных утверждений: {n}. Каждое посчитано один раз, по самому слабому корню: {parts}.",
+        "grounded": "обосновано", "sum": "Обоснованных утверждений: {n}, включая те, чьи связи только внутри репозитория. Каждое посчитано один раз, по корню, ближайшему к ASRP: {parts}.",
         "state": {"ok": "в порядке", "recheck": "перепроверить", "translation": "сверить перевод", "broken": "не разрешается",
                   "closed": "закрыто", "not checked": "не проверено"},
         "closed": "закрытые материалы ASRP", "broken": "цель не показывается", "lost": "текст не показывается",
@@ -295,12 +295,15 @@ class Book:
         return ((self.accepted or {"nodes": {}})["nodes"].get(key) or {}).get("marks") or []
 
     def whose(self, key):
-        """Whose primary documents a grounded statement reaches, the weakest first: 3 ASRP's own data or document, 2 an article by
-        ASRP authors in an outside journal, 1 an external document or registry record; [0] when no public root is reached, [] when not grounded."""
+        """Whose primary documents a grounded statement reaches, the closest to ASRP first: 3 ASRP's own data or document, 2 an
+        article by ASRP authors in an outside journal, 1 an external document or registry record; [0] when no public root is
+        reached, [] when not grounded. It tells where the chain ends, not whether it holds: that is the state of each link."""
         if self.g.nodes[key].basis != "grounded":
             return []
         found = set().union(*(self.g.roots(key, e.dst) for e in self.g.out(key) if e.rel in G.SUPPORT and not e.idea))
-        return sorted({3 if not r.startswith(("doi:", "url:")) else 2 if r in self.cfg.works else 1 for r in found}, reverse=True) or [0]
+        ours = {r["root"] for r in self.cfg.roots}                       # every declared root is a work or data of ASRP
+        return sorted({1 if r not in ours and r.startswith(("doi:", "url:", "src:")) else 2 if r.startswith("doi:") else 3 for r in found},
+                      reverse=True) or [0]
 
     def quiet(self, e):
         """A link between two records of one repository that needs nothing from the reader."""
@@ -387,20 +390,20 @@ def render(book, corner):
             cited.setdefault(e.dst, []).append(e)
     if not rests and not cited and not own:
         return None
-    weakest = Counter(w[0] for w in (book.whose(k) for k in book.g.nodes if k.startswith(corner + ":")) if w)
+    closest = Counter(w[0] for w in (book.whose(k) for k in book.g.nodes if k.startswith(corner + ":")) if w)
     for book.limit in LIMITS:
-        out = _bodies(book, rests, cited, own, weakest)
+        out = _bodies(book, rests, cited, own, closest)
         if max(len(t.encode()) for t in out.values()) <= SIZE:
             return out
     raise Stop("a page would be too large; nothing is written")
 
 
-def _bodies(book, rests, cited, own, weakest):
+def _bodies(book, rests, cited, own, closest):
     out = {}
     for lang, w in WORDS.items():
         count = w["own"].format(n=own) + "\n"
-        parts = "; ".join(f"{w['whose'][i]} — {weakest[i]}" for i in (3, 2, 1, 0) if weakest[i])
-        total = w["sum"].format(n=sum(weakest.values()), parts=parts) + "\n\n" if parts else ""
+        parts = "; ".join(f"{w['whose'][i]} — {closest[i]}" for i in (3, 2, 1, 0) if closest[i])
+        total = w["sum"].format(n=sum(closest.values()), parts=parts) + "\n\n" if parts else ""
         out[lang] = (f"{w['switch']}\n\n# {w['title']}\n\n{w['intro']}\n\n{w['legend']}\n\n"
                      f"## {w['rests']}\n\n{total}{_section(book, rests, lang, 0) if rests or not own else ''}"
                      + ("\n" * bool(rests) + count if own else "") + "\n"
