@@ -5,7 +5,7 @@
 
 [Карта памяти ASRP](../../README.ru.md) › **Представления**
 
-# Каталог нейронов (248)
+# Каталог нейронов (249)
 
 [История свидетельств](evolution.md) · [Противоречия и открытые вопросы](conflicts.md)
 
@@ -236,7 +236,7 @@
 | `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 1 | unknown |
 | `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 0 | unknown |
 
-## work (106)
+## work (107)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
@@ -310,6 +310,7 @@
 | `arcanum12th-documents` | [Документы школы Arcanum12th (тексты школы; уголок знаний)](../../pages/projects/arcanum12th-documents.md) | 36 | active |
 | `breathing-practices` | Дыхательные практики | 2 | active |
 | `ai-agents` | ИИ-агенты — от теории к живым системам | 2 | active |
+| `engineering-portfolio` | Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`) | 4 | active |
 | `asrp-media-blockjam-interviews-2025` | Интервью ASRP.media «Innovating at BlockJam 2025» с двумя организаторами THETA EuroCon (2025-09-10 и 2025-10-07) | 2 | active |
 | `asrp-media-interview-2023-karkotis` | Интервью ASRP.media с антропологом Алексисом Каркотисом «Антропология сновидений» (нгобе, Панама; 2023-03-27) | 6 | active |
 | `asrp-media-banchenko-uap-interview-2025` | Интервью ASRP.media с Денисом Банченко «От тёмной стороны силы к свету знаний нового времени» (2025-08-10) | 11 | active |

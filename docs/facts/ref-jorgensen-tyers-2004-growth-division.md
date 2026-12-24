@@ -15,7 +15,7 @@ The density-analysis report of the yeast study cites these two papers (Di Talia 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203
 - **Say (EN):** That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question.
 - **Говорить (RU):** То, что дрожжи могут делиться быстрее на более мелкие клетки, — обычная клеточная биология (Jorgensen & Tyers, 2004); вызывает ли это устройство — открытый вопрос.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-22
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-22
 
 <a id="f-ref-jorgensen-tyers-2004-growth-division.record"></a>
 <a id="ref-jorgensen-tyers-2004-growth-division.record"></a>
@@ -28,4 +28,4 @@ Crossref: Current Biology 14(23):R1014-R1027, Dec 2004, a review; 522 citing wor
 - **Source:** https://doi.org/10.1016/j.cub.2004.11.027
 - **Say (EN):** External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.
 - **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

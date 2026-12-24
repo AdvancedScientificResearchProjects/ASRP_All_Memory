@@ -16,7 +16,7 @@ The research hub's Hyperbolic Field family page lists the fish-caviar study only
 - **Say (EN):** The fish-egg study is mentioned only as a planned registration whose status is not recorded.
 - **Говорить (RU):** Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
 - **Replaces:** `hyperbolic-fish-caviar.hub-readme-declared@2026-11-19`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-fish-caviar.osf-prereg-jgt3h"></a>
 <a id="hyperbolic-fish-caviar.osf-prereg-jgt3h"></a>
@@ -30,4 +30,4 @@ Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is a
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the fish-caviar study is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован.
 - **Replaces:** `hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-07-14`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

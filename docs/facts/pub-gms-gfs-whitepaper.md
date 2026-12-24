@@ -18,7 +18,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified.
 - **Говорить (RU):** DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-gms-gfs-whitepaper.marketing-date-oct-2024"></a>
 <a id="pub-gms-gfs-whitepaper.marketing-date-oct-2024"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published in Ja
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового хаба не подтверждается ни Research Hub, ни записью DOI.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
 <a id="pub-gms-gfs-whitepaper.p9khu-not-article-doi"></a>
@@ -48,7 +48,7 @@ Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OS
 - **Say (EN):** Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
 - **Replaces:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-gms-gfs-whitepaper.published-2025-01"></a>
 <a id="pub-gms-gfs-whitepaper.published-2025-01"></a>
@@ -65,7 +65,7 @@ The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, D
 - **Say (EN):** The GMS/GFS paper titled “Technological Transformations…” appeared in Journal of Investment, Banking and Finance in January 2025 (DOI 10.33140/JIBF.03.01.03).
 - **Говорить (RU):** Статья GMS/GFS «Technological Transformations…» опубликована в журнале Journal of Investment, Banking and Finance в январе 2025 г. (DOI 10.33140/JIBF.03.01.03).
 - **Replaces:** `pub-gms-gfs-whitepaper.published-2025-01@2025-01`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-21
 
 <a id="f-pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>
 <a id="pub-gms-gfs-whitepaper.submit-accept-2024-12"></a>
@@ -81,4 +81,4 @@ Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-0
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
 - **Говорить (RU):** Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20

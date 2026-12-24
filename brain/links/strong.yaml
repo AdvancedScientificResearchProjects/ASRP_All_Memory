@@ -1012,6 +1012,13 @@
   status: proven
   note: the 18-project list shown on the company site
   origin: agent:2026-11-20
+- from: engineering-portfolio
+  type: describes
+  to: asrp
+  source: sources/engineering-portfolio/README.md:7
+  status: stated
+  note: anonymized cases of delivered software; separate from the 18-project list (portfolio)
+  origin: agent:2026-12-24
 - from: channel-19-21-taxonomy
   type: grew_out_of
   to: era-2020-school

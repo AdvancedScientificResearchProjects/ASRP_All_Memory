@@ -15,4 +15,4 @@ Chernobrov RU patent application 2003110067 was discontinued (2005) and not gran
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/README.md#L224
 - **Say (EN):** Chernobrov's RU application 2003110067 was discontinued and never granted.
 - **Говорить (RU):** Заявка Черноброва RU 2003110067 прекращена и не выдана.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

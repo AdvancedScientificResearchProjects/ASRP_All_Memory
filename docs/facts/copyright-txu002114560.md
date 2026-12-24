@@ -18,4 +18,4 @@ US Copyright Office public record TXu002114560 registers 'Global Foresight Syste
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30414706
 - **Say (EN):** 'Global Foresight System' is registered with the US Copyright Office (TXu002114560, 2018-08-27); a copyright, not a patent.
 - **Говорить (RU):** «Global Foresight System» зарегистрирована в US Copyright Office (TXu002114560, 2018-08-27); это авторское право, не патент.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

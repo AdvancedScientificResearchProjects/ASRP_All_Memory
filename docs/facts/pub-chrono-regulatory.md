@@ -15,7 +15,7 @@ Authors are affiliated with the KZ 2025/1095.1 applicants and the emitter is pro
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The authors are affiliated with the patent applicants; independent replication is not possible.
 - **Говорить (RU):** Авторы аффилированы с заявителями; независимое воспроизведение невозможно.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-no-ethics"></a>
 <a id="pub-chrono-regulatory.caveat-no-ethics"></a>
@@ -31,7 +31,7 @@ Article 003 says in its section 10 that no ethics-committee approval and no docu
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Article 003 itself says no ethics-committee approval and no documented donor consent are on record for its plasma experiment.
 - **Говорить (RU):** В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-22
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-22
 
 <a id="f-pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
 <a id="pub-chrono-regulatory.caveat-p-0.027-multiplicity"></a>
@@ -44,7 +44,7 @@ The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multipl
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The plasma result is exploratory and not corrected for multiple comparisons.
 - **Говорить (RU):** Результат по плазме — предварительный, без поправки на множественные сравнения.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-plants-rct-empty"></a>
 <a id="pub-chrono-regulatory.caveat-plants-rct-empty"></a>
@@ -57,7 +57,7 @@ The planned plant RCT was not run — all 13 cells are empty.
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The article's abstract reports plant measurements (a preliminary self-reported biomass measurement and a microscopy comparison it calls a preliminary, non-confirmatory signal); it gives no result of a randomized plant comparison.
 - **Говорить (RU):** В аннотации статьи есть измерения на растениях (предварительный самоотчётный замер биомассы и сравнение по микроскопии, которое статья называет предварительным, не подтверждающим сигналом); результата рандомизированного сравнения на растениях в ней нет.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.caveat-yeast-ch17"></a>
 <a id="pub-chrono-regulatory.caveat-yeast-ch17"></a>
@@ -70,7 +70,7 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The yeast effect appears in two of three cycles; the first cycle reverses it.
 - **Говорить (RU):** Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
 <a id="pub-chrono-regulatory.doi-first-hyperbolic-pub"></a>
@@ -86,7 +86,7 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Self-published report (DOI 10.66082/asrp-2026-003); no peer review.
 - **Говорить (RU):** Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирования нет.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-chrono-regulatory.nine-limitations"></a>
 <a id="pub-chrono-regulatory.nine-limitations"></a>
@@ -99,7 +99,7 @@ Section 8 lists nine limitations: small samples; pseudoreplication; no independe
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The article lists nine limitations of its own work, the main one being that outsiders cannot yet reproduce it because the device is not disclosed.
 - **Говорить (RU):** Статья перечисляет девять ограничений собственной работы; главное — посторонние пока не могут её воспроизвести, потому что устройство не раскрыто.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.percipient-at-chance"></a>
 <a id="pub-chrono-regulatory.percipient-at-chance"></a>
@@ -112,7 +112,7 @@ Not for outside use (status: documented): A person asked to sense which samples 
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: documented): A person asked to sense which samples were treated scored at chance (6 of 10); the article reports this.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Человек, которого просили определить обработанные образцы по ощущению, угадал на уровне случайности (6 из 10); статья это сообщает.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
 <a id="pub-chrono-regulatory.plants-biomass-and-microscopy"></a>
@@ -125,7 +125,7 @@ Not for outside use (status: documented): Not for outside use as a result: the p
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: documented): Not for outside use as a result: the plant part is described by its authors as preliminary and non-confirmatory.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для внешнего использования как результат: растительная часть названа авторами предварительной и неподтверждающей.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.plasma-method-as-stated"></a>
 <a id="pub-chrono-regulatory.plasma-method-as-stated"></a>
@@ -138,7 +138,7 @@ Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube was which.
 - **Говорить (RU):** В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка какая.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.priming-finding"></a>
 <a id="pub-chrono-regulatory.priming-finding"></a>
@@ -151,7 +151,7 @@ The article reports label priming as a finding of its own: one model 'never sele
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring counts.
 - **Говорить (RU):** Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.published-2026-07-19"></a>
 <a id="pub-chrono-regulatory.published-2026-07-19"></a>
@@ -167,7 +167,7 @@ Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-0
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published journal.
 - **Говорить (RU):** Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
 
 <a id="f-pub-chrono-regulatory.rejects-water-memory-morphic"></a>
 <a id="pub-chrono-regulatory.rejects-water-memory-morphic"></a>
@@ -180,7 +180,7 @@ Section 7 explicitly sets aside popular notions: that intention, words or music 
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are not part of its case.
 - **Говорить (RU):** Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы не входят.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.scale-gap-radical-pair"></a>
 <a id="pub-chrono-regulatory.scale-gap-radical-pair"></a>
@@ -193,7 +193,7 @@ The article places itself against mainstream physics: the only accepted mechanis
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution.
 - **Говорить (RU):** Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.self-verdict-not-proof"></a>
 <a id="pub-chrono-regulatory.self-verdict-not-proof"></a>
@@ -206,7 +206,7 @@ The article's own verdict, in the abstract and again in the conclusion: 'This is
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The authors themselves call the result 'a signal, not proof'.
 - **Говорить (RU):** Сами авторы называют результат «сигналом, а не доказательством».
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-chrono-regulatory.yeast-numbers-and-negative"></a>
 <a id="pub-chrono-regulatory.yeast-numbers-and-negative"></a>
@@ -219,4 +219,4 @@ Yeast arm as stated: 972 microscopy fields over three cycles, counted by three m
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went the other way, and one prediction failed.
 - **Говорить (RU):** В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий прогон дал обратный результат, и одно предсказание не подтвердилось.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

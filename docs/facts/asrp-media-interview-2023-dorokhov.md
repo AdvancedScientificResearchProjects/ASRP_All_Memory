@@ -18,7 +18,7 @@ Dorokhov says that about seven years before the interview his institute's academ
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L7
 - **Say (EN):** Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте РАН после первоначального отказа — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.dialogue-objective-tool"></a>
 <a id="asrp-media-interview-2023-dorokhov.dialogue-objective-tool"></a>
@@ -34,7 +34,7 @@ Dorokhov: "research involving dialogue during dreams actually provides the oppor
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L35
 - **Say (EN):** Dorokhov, in an ASRP.media interview: dialogue with a dreamer is a way to study dreams objectively rather than from reports after waking. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов в интервью ASRP.media: диалог со спящим позволяет изучать сон объективно, а не по рассказам после пробуждения. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.dialogue-study-dropped"></a>
 <a id="asrp-media-interview-2023-dorokhov.dialogue-study-dropped"></a>
@@ -50,7 +50,7 @@ Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one hig
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L21
 - **Say (EN):** Dorokhov says his laboratory's dialogue-with-a-sleeper results (one experienced dreamer) appeared in a Russian journal and were dropped from the international joint paper (his account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов говорит, что результаты его лаборатории по диалогу со спящим (один опытный сновидец) вышли в российском журнале и не вошли в совместную международную статью (его рассказ). Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.keys-2021-comment"></a>
 <a id="asrp-media-interview-2023-dorokhov.keys-2021-comment"></a>
@@ -66,7 +66,7 @@ In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he e
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L45
 - **Say (EN):** Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.sleep-talk-anecdote"></a>
 <a id="asrp-media-interview-2023-dorokhov.sleep-talk-anecdote"></a>
@@ -82,7 +82,7 @@ Dorokhov recounts that as a junior researcher on a building job he heard two co-
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L3-L7
 - **Say (EN):** Dorokhov told ASRP.media a personal anecdote of two sleeping co-workers talking to each other about their shared work; it is an anecdote, and the dreams themselves were not verified. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Дорохов рассказал ASRP.media личный случай: двое спящих коллег разговаривали друг с другом о совместной работе; это рассказ, сами сны не проверялись. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.what"></a>
 <a id="asrp-media-interview-2023-dorokhov.what"></a>
@@ -95,4 +95,4 @@ Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publicat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L37-L39
 - **Say (EN):** In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous Activity and Neurophysiology, RAS).
 - **Говорить (RU):** В апреле 2023 года ASRP.media опубликовало интервью с сомнологом В. Б. Дороховым (ИВНД и НФ РАН).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -16,7 +16,7 @@ Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is a
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован.
 - **Replaces:** `hyperbolic-plants.osf-prereg-jgt3h@2026-07-14`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-plants.pilot-data-lives-in-agricultural"></a>
 <a id="hyperbolic-plants.pilot-data-lives-in-agricultural"></a>
@@ -32,4 +32,4 @@ All plant material found in the memory on 2026-11-20 (tray photos, the radish fr
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L17
 - **Say (EN):** The only plant data so far belong to the agricultural study's pilot.
 - **Говорить (RU):** Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

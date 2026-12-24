@@ -15,7 +15,7 @@ Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapus
 - **Source:** https://pub.orcid.org/v3.0/0009-0004-6680-7349
 - **Say (EN):** ORCID iD: 0009-0004-6680-7349.
 - **Говорить (RU):** ORCID: 0009-0004-6680-7349.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-mykhailo-kapustin.press-titles"></a>
 <a id="mykhailo-kapustin.press-titles"></a>
@@ -31,7 +31,7 @@ Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and '
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-mykhailo-kapustin.role-cto"></a>
 <a id="mykhailo-kapustin.role-cto"></a>
@@ -47,4 +47,4 @@ Kapustin is co-founder and CTO of ASRP per the team table and the Florida regist
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TEAM.md#L26
 - **Say (EN):** Mykhailo Kapustin is co-founder and CTO of ASRP.
 - **Говорить (RU):** Михаил Капустин - сооснователь и CTO ASRP.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

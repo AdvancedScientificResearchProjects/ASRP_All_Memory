@@ -18,7 +18,7 @@ She says stress management is part of the extended induction programme because "
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L292-L294
 - **Say (EN):** In the extended induction programme a stress-relief stage comes first, on the reasoning that tension makes awareness in sleep harder (author's rationale).
 - **Говорить (RU):** В расширенной программе индукции первой идёт стадия снятия стресса: напряжение мешает осознанности во сне (обоснование автора).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-grivtsova-stress-interview-2024.method-described"></a>
 <a id="asrp-media-grivtsova-stress-interview-2024.method-described"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): The stress method is individually selected
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L272-L280
 - **Say (EN):** Not for outside use (status: stated): The stress method is individually selected binaural-beat audio after an EEG, in 30-minute sessions; its effectiveness is the author's claim from her own practice, with no controlled study cited.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метод — индивидуально подобранное аудио с бинауральными ритмами после ЭЭГ, сеансы по 30 минут; эффективность — утверждение автора по собственной практике, контролируемых исследований не приведено.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors"></a>
 <a id="asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors"></a>
@@ -51,7 +51,7 @@ Not for outside use (status: stated): The sleep-phase passage of this interview 
 - **Say (EN):** Not for outside use (status: stated): The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band, Berger's date, a "20 Hz" brain); the corrections are not sourced here, so do not reuse the passage without correction.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отрывке о фазах сна из этого интервью есть утверждения, расходящиеся с общепринятой наукой о сне (диапазон веретён, дата Бергера, мозг «на 20 Гц»); поправки здесь не подкреплены источником, поэтому отрывок без исправления не использовать.
 - **Replaces:** `asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2026-11-21`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next 2027-06-19
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-19
 
 <a id="f-asrp-media-grivtsova-stress-interview-2024.what"></a>
 <a id="asrp-media-grivtsova-stress-interview-2024.what"></a>
@@ -64,4 +64,4 @@ Long interview with publication_date 2024-12-26 with the head of a Tomsk centre 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L308-L312
 - **Say (EN):** In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside the lucid-dream induction programme.
 - **Говорить (RU):** В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах, который применяется вместе с программой индукции осознанных снов.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

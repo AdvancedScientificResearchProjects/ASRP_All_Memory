@@ -18,7 +18,7 @@ BCI report is dated 2025-10 (see maps/publication-lineage.md).
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The BCI neural review is dated October 2025.
 - **Говорить (RU):** Обзор по BCI датирован октябрём 2025 г.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.no-doi"></a>
 <a id="pub-bci-neural-review.no-doi"></a>
@@ -34,7 +34,7 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 - **Source:** https://www.researchgate.net/publication/396126506
 - **Say (EN):** A technical report without a DOI.
 - **Говорить (RU):** Технический отчёт без DOI.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.no-own-experiment"></a>
 <a id="pub-bci-neural-review.no-own-experiment"></a>
@@ -47,7 +47,7 @@ Not for outside use (status: documented): The BCI review is a technology overvie
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Say (EN):** Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.what-it-is"></a>
 <a id="pub-bci-neural-review.what-it-is"></a>
@@ -60,4 +60,4 @@ The document is a 184-page Russian-language slide report titled 'Technological r
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Say (EN):** A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
 - **Говорить (RU):** Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

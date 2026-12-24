@@ -5,7 +5,7 @@
 
 [ASRP memory map](../README.md) › **Views**
 
-# Catalog of neurons (248)
+# Catalog of neurons (249)
 
 [Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)
 
@@ -236,7 +236,7 @@
 | `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../pages/projects/global-forecasting-system.md) | 1 | unknown |
 | `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 0 | unknown |
 
-## work (106)
+## work (107)
 
 | id | name | facts | status |
 |---|---|---|---|
@@ -251,6 +251,7 @@
 | `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 18 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
 | `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 49 | active |
+| `engineering-portfolio` | ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`) | 4 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
 | `asrp-media-dubna-interview-2025` | ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09) | 6 | active |
 | `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 7 | active |
