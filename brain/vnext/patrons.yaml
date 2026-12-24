@@ -53,21 +53,21 @@ statements:
     source:
       source_id: s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -118,8 +118,8 @@ statements:
     source:
       source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -163,15 +163,15 @@ statements:
     source:
       source_id: s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-87cc04783acecb4f7b5c12785e2420b9a338b000734bd9bb894deab6b1523aa9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -183,4 +183,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
-checksum: 2e460120adcff58a6b400d14f9c00b06e975952b6d72e2e788a6eed8753b3eb1
+checksum: 4774e1972de73007d3f5756b7f3075d518e57e8f3484ae755ee244567722ed6c

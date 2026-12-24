@@ -140,7 +140,7 @@ statements:
     - source_id: s-1ba943292706857a0145139ce0c38b0a3f801a62abb9b42e16fb62fd92e8b0cd
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -248,7 +248,7 @@ statements:
     - source_id: s-c019ae2e67a714bf529c421e33b6bc9903f86885645738992bf5fce9bed243c0
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -473,7 +473,7 @@ statements:
     - source_id: s-2742d07374597f84a3764196aeb3eea5656e0fef09d24ba3c03b386dc20a5f42
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -702,4 +702,4 @@ statements:
   disputes: []
   extensions:
     basis: ASRP document
-checksum: 906f7377d8f5d495bac996f44722059ea361f2dced7f357310612b4404742687
+checksum: 7f4429f2cc02de06ca3e991094233c08337d931f3095d27a5f65dc6f514db9c0

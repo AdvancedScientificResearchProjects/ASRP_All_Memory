@@ -55,15 +55,15 @@ statements:
     source:
       source_id: s-1eebd62a5a2a79b9a3277793817725c80d738917c454f2de4a79082cbf7366fd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -211,8 +211,8 @@ statements:
     source:
       source_id: s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -258,8 +258,8 @@ statements:
     source:
       source_id: s-2793e5dcc24f6ce05f1db0371529f2b00789f93c4787ba50b455616ba5a8e7c6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -371,4 +371,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 756fa4c938a6d7ab046480d1e08527d6e05af95f3b6052dd4c95de2292212174
+checksum: 840b9602bf49a19cf79c3731428b5ef250420b8bc869119061b25f754a14e8ce

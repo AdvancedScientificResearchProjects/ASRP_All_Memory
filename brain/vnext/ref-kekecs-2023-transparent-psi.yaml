@@ -48,7 +48,7 @@ statements:
       source_id: s-bcc9f3736a91192225ec502569609b34a364fbbbde192cb1f10b155310554de3
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -75,4 +75,4 @@ statements:
       (round 4): https://doi.org/10.1098/rsos.191375 -> https://doi.org/10.1098/rsos.191375 [also https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/].
       Results, primary analysis: 49.89 % successful guesses in 37 836 trials against 50 % chance (checked in the PMC full
       text 2026-12-21).'
-checksum: 8c93bbaf8effd388b5668c461aef75a5fba62c91e3ab3831c1f643e08cab4bdc
+checksum: 6bf7239b2d3068998a3960650d43dcdd5cd32db302c5fafed002027f75542e50

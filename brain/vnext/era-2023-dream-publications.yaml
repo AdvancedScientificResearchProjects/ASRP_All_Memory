@@ -93,7 +93,7 @@ statements:
       source_id: s-90b37a168a49b939eaa3956b56ebd4c42f25be5124d5e35c071314311c87c573
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -108,4 +108,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: 51d664740cc57c7455bbc3b92aac90c884e3b7126706bcff9da6d0d4ae2dfbce
+checksum: 18ad3d08ec16784f2c3eb92f08b0d5ce5040cc008e2be63cef8450656d56943e

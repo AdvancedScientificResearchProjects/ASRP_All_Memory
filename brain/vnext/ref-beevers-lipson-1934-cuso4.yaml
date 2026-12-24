@@ -47,14 +47,14 @@ statements:
       source_id: s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -101,14 +101,14 @@ statements:
       source_id: s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-bf2cfa8954d1eefc1d0d99913fceb3e2f97ade3e6b73dc91dd2eb1b13812a69b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -123,4 +123,4 @@ statements:
       (round 4 not_supported recheck): named the substance CuSO4·5H2O; removed the ''first structure'' priority claim and
       the general statement about piezo effects of such crystals; claim now limited to symmetry (class -1: no bulk linear
       piezoelectric or pyroelectric effect). Handbook of Mineralogy: chalcanthite triclinic, centrosymmetric.'
-checksum: d73f9d1c6c48809f13f1af809567c658df73a550d09d6021044c5de0cc73f0b3
+checksum: 678483443669dbf7bcdc6a436e863110b60898147e08f3fa0653b8dc8c40e1ea
