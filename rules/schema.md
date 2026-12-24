@@ -675,7 +675,7 @@ reviewed по checked. Это не даты публикации. Новые с�
 | reproduced_by_memory, reproduction_failed | E2r и E2f характеризуют пересчёт. Расхождение сохраняется независимо от рецензирования |
 | peer_reviewed, independent_replication, replication_failed | Рецензия отмечается отдельно. Только независимый повтор без нерешённого отрицательного результата даёт E4 |
 | reviewed, disputed, refuted | Связь с источником получает support (supports, partial, not_supported), availability (available, unavailable, pointer_off), inferred отдельно. Неполная или смешанная опора не даёт preferred. Спор и опровержение явные |
-| corrected, retracted, withdrawn, superseded | Первые два адресуют событие target, его опора исключается. Отзыв тезиса и замена редакции не стирают прошлое |
+| corrected, retracted, withdrawn, superseded | Первые два адресуют событие target, его опора исключается. Отменённая коррекция сама больше ничего не исключает: её target снова действует. Отзыв тезиса и замена редакции не стирают прошлое |
 | rated, predicted, resolved | Сила доказательства и гипотезы (ADR-0019). У каждого типа свой предмет, см. ниже. Не меняют support, E-уровень, допуск и ранг |
 
 Каждая ось допускает unknown и not_applicable. Для рода `kinds` — список из

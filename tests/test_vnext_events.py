@@ -3,6 +3,7 @@ import copy
 import datetime
 import hashlib
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -195,6 +196,57 @@ class Journal(unittest.TestCase):
                 self.assertTrue(any("history changed" in m for m in ve.check(d, TODAY)))
             finally:
                 ve.CHECKPOINTS = old
+
+
+    def test_deleted_journal_fails_the_milestones(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertTrue(any("history changed" in m for m in ve.check(d, TODAY)))
+
+    def test_repeated_key(self):
+        line = json.dumps(ev(support="not_supported"))
+        self.assertEqual(ve.parse((line + "\n").encode())[1], [])
+        self.assertTrue(ve.parse((line[:-1] + ', "support": "supports"}\n').encode())[1])
+
+
+class PinnedLines(unittest.TestCase):
+    """A new verdict pins a line that exists and names the judged source."""
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.root = Path(d.name)
+        (self.root / "brain/vnext").mkdir(parents=True)
+        self.git("init", "-q", "-b", "main")
+        (self.root / "brain/vnext/e.yaml").write_text(f"source:\n  source_id: {SA}\n")
+        (self.root / ve.JOURNAL).write_text("")
+        self.git("add", "-A")
+        self.git("-c", "user.name=t", "-c", "user.email=info@asrp.tech", "commit", "-qm", "x")
+        self.head = self.git("rev-parse", "HEAD")
+        self.git("update-ref", "refs/remotes/origin/main", "HEAD")
+
+    def git(self, *a):
+        return subprocess.run(["git", "-C", str(self.root), *a], check=True, capture_output=True, text=True).stdout.strip()
+
+    def base(self, sha, line, env=None):
+        link = f"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/{sha}/brain/vnext/e.yaml#L{line}"
+        (self.root / ve.JOURNAL).write_text(json.dumps(ev(source=f"brain/vnext/e.yaml:{line}", link=link)) + "\n")
+        return ve.check_base(self.root, env=env or {})
+
+    def test_line(self):
+        self.assertEqual(self.base(self.head, 2)[0], [])
+        for line in (1, 9):
+            self.assertTrue(any("pinned line" in m for m in self.base(self.head, line)[0]), line)
+
+    def test_unknown_commit(self):
+        errs_, note = self.base("0" * 40, 2)
+        self.assertEqual(errs_, [])
+        self.assertIn("1 new events not checked", note)
+        event = self.root / "event.json"
+        event.write_text(json.dumps({"before": self.head}))
+        self.git("remote", "add", "origin", self.root.as_uri())
+        env = {"GITHUB_ACTIONS": "true", "GITHUB_EVENT_PATH": str(event)}
+        self.assertEqual(self.base(self.head, 2, env)[0], [])
+        self.assertTrue(any("origin does not give" in m for m in self.base("0" * 40, 2, env)[0]))
 
 
 class RealJournal(unittest.TestCase):

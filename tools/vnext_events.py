@@ -7,7 +7,7 @@
     python3 tools/vnext_events.py --orphans   # list events that no longer match an edge; exit 0
 
 validate(rows) -> errors; verify_prefix(raw) -> errors (milestone CHECKPOINTS); check_base(root) -> (errors, note);
-replay(rows, index, aliases) -> (state, orphans). A missing or empty journal is valid.
+replay(rows, index, aliases) -> (state, orphans). A missing or empty journal is valid only while there is no milestone.
 Reads only the public tree (brain/vnext/, rules/id-aliases.yaml). private/ is never opened.
 Also called from tools/check.py --schema (validation only; the journal does not affect levels or ranks)
 check_base (append-only against the merge base, needs git history) is called from check.py only.
@@ -149,6 +149,12 @@ def validate_row(r, today=None):
     return errs
 
 
+def _unique(pairs):
+    if len({k for k, _ in pairs}) != len(pairs):
+        raise ValueError("repeated key")        # its first value would be hidden from every check
+    return dict(pairs)
+
+
 def parse(raw):
     """bytes -> (rows, errors). Every line is one JSON object, the file ends with a newline."""
     if not raw:
@@ -166,9 +172,9 @@ def parse(raw):
             errs.append(f"line {n}: blank line")
             continue
         try:
-            rows.append((n, json.loads(line)))
+            rows.append((n, json.loads(line, object_pairs_hook=_unique)))
         except ValueError:
-            errs.append(f"line {n}: not valid JSON")
+            errs.append(f"line {n}: not valid JSON or a repeated key")
     return rows, errs
 
 
@@ -216,6 +222,32 @@ def _prefix_errors(root, old, label):
     return [f"{JOURNAL}: the journal at {label} is not a prefix of this journal (history edited, only appends are allowed)"]
 
 
+def _pinned_lines(root, old, ci):
+    """New rows (after the bytes `old`): the pinned line must exist and name the judged source. -> (errors, note)."""
+    p = Path(root) / JOURNAL
+    raw = p.read_bytes() if p.is_file() else b""
+    files, errs, unread = {}, [], 0
+    for n, r in parse(raw[len(old):])[0]:
+        m = re.fullmatch(r".*/blob/([0-9a-f]{40})/([^#]+)#L([1-9][0-9]*)", str(r.get("link")) if isinstance(r, dict) else "")
+        if not m:
+            continue                            # validate_row reports the form
+        sha, path, line = m[1], m[2], int(m[3])
+        if (sha, path) not in files:
+            if ci and _git(root, "cat-file", "-e", sha + "^{commit}") is None:
+                _git(root, "fetch", "--quiet", "--depth=1", "origin", sha)
+            known = _git(root, "cat-file", "-e", sha + "^{commit}") is not None
+            text = _git(root, "show", f"{sha}:{path}") if known else None
+            files[sha, path] = (known, (text or b"").decode("utf-8", "replace").splitlines())
+        known, lines = files[sha, path]
+        if not known:
+            unread += 1
+        elif line > len(lines) or str(r.get("source_id")) not in lines[line - 1]:
+            errs.append(f"{JOURNAL}: new line {n}: the pinned line does not name the judged source_id")
+    if unread and ci:
+        errs.append(f"{JOURNAL}: {unread} new events pin a commit that origin does not give; if the commit is right, rerun the job")
+    return errs, f"vnext-edge-events: the pinned lines of {unread} new events not checked (commit not in this clone)" if unread and not ci else None
+
+
 def _ci_base(root, env):
     """In GitHub Actions: one cheap fetch of the base. -> (journal bytes at the base, label, None), (None, note, None) for a
     deliberate skip, or (None, error, True) when the guard cannot run (a failed fetch or an unusable `before`: rerun the job).
@@ -255,14 +287,18 @@ def check_base(root, ref="origin/main", env=None):
         old, label, fatal = _ci_base(root, env)
         if old is None:
             return ([label], None) if fatal else ([], label)
-        errs = _prefix_errors(root, old, label)
+        errs = _prefix_errors(root, old, label) or _pinned_lines(root, old, True)[0]
         return errs, (None if errs else f"vnext-edge-events: append-only verified against {label} (CI fetch)")
     base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
     if not base:
         return [], f"vnext-edge-events: append-only check against {ref} skipped (no merge base: shallow clone or no {ref}; run git fetch origin)"
-    errs = _prefix_errors(root, _git(root, "show", f"{base}:{JOURNAL}") or b"", f"merge base {base[:8]} with {ref}")
+    old = _git(root, "show", f"{base}:{JOURNAL}") or b""
+    errs = _prefix_errors(root, old, f"merge base {base[:8]} with {ref}")
     hint = f"vnext-edge-events: append-only checked against merge base {base[:8]} with local {ref}; run `git fetch origin` first so the ref is current"
-    return [e + "; run git fetch origin if the ref is stale" for e in errs], hint
+    if errs:
+        return [e + "; run git fetch origin if the ref is stale" for e in errs], hint
+    errs, note = _pinned_lines(root, old, False)
+    return errs, f"{hint}. {note}" if note else hint
 
 
 def committed_journal(root):
@@ -381,11 +417,9 @@ def load_theses(root):
 
 
 def check(root=ROOT, today=None):
-    """-> errors. A missing or empty journal is valid."""
+    """-> errors. A missing or empty journal is valid only while CHECKPOINTS is empty."""
     p = Path(root) / JOURNAL
-    if not p.is_file():
-        return []
-    raw = p.read_bytes()
+    raw = p.read_bytes() if p.is_file() else b""   # a deleted journal fails the milestones like an emptied one
     rows, errs = parse(raw)
     errs = errs + validate(rows, today) + verify_prefix(raw)
     return [f"{JOURNAL}: {m}" for m in errs]
