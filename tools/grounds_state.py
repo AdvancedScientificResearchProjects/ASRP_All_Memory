@@ -61,11 +61,11 @@ HUMAN = {
         r"|blood|plasma|coagul|cancer|tumou?r|depress|anxiety|insomnia|epilep|pregnan|dosage|\bdos(?:e|es|ing)\b|\bdrugs?\b|pharma|contraindic|adverse|side effect"
         r"|breath|body-building|virus|viral|infect|bacteri|vaccin|\bpain|doctor|physician|nurse|hospital|surg(?:ery|ical|eon)|heart|cardi|stress|mortality|\bdeaths?\b|suicid"
         r"|ptsd|trauma|injur|wound|diabet|insulin|glucose|cholesterol|hormon|covid|pandemic|epidemi|immun|allerg|inflamm|toxic|fever|psychiatr|mental|dementia|alzheimer|parkinson"
-        r"|autis|stroke|kidney|\bliver\b|\blungs?\b|nutrition|\bdiets?\b"
+        r"|autis|stroke|\beeg\b|electroencephalogra|kidney|\bliver\b|\blungs?\b|nutrition|\bdiets?\b"
         r"|здоров|медиц|клини[кч]|болезн|заболев|расстройств|пациент|терапи|лечен|лечеб|лечит|вылеч|излеч|исцел|диагно|симптом|синдром|патолог|кров|плазм|коагул|онколог|опухол"
         r"|\bрак(?:а|ом|у|е)?\b|депресс|тревожн|бессонниц|эпилеп|беремен|дозиров|\bдоз[аыуе]?\b|препарат|лекарств|фарма|противопоказ|побочн|дыхан|дыхат|бодибилдинг|вирус|инфекц|инфицир"
         r"|заражен|бактери|вакцин|\bбол(?:ь|и|ью|ей|ям|ями|ях|ит|ят)\b|болев|\bбольн(?:ой|ого|ому|ым|ые|ых|ая|иц)|врач|доктор|госпитал|хирург|сердц|сердеч|кардио|стресс|смертн|\bсмерт[ьи]"
-        r"|суицид|птср|травм|ранени|диабет|инсулин|глюкоз|холестерин|гормон|ковид|пандеми|эпидеми|иммун|аллерг|воспал|токсич|психиатр|психическ|деменц|аутизм|инсульт|питани|диет", re.I),
+        r"|суицид|птср|травм|ранени|диабет|инсулин|глюкоз|холестерин|гормон|ковид|пандеми|эпидеми|иммун|аллерг|воспал|токсич|психиатр|психическ|деменц|аутизм|инсульт|\bээг\b|электроэнцефал|питани|диет", re.I),
     "patents": re.compile(
         r"patent|\bpct\b|\bwipo\b|application:|invention|inventor|licen[cs]|royalt|intellectual property|trademark|copyright|utility model|\bfiled\b|\bfilings?\b"
         r"|патент|изобрет|лиценз|роялти|заявк|заявок|интеллектуальн\w* собственн|товарн\w* знак|полезн\w* модел|авторск\w* прав|правообладател", re.I),

@@ -711,7 +711,7 @@ class Sync(Case):
         self.assertEqual(self.db(d)[0]["state"], "OPEN")
 
     def test_words(self):
-        for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
+        for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("EEG changes after contact.", ["health"]), ("Изменения ЭЭГ участников.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
                            ("A commercial version exists.", ["money"]), ("Есть коммерческая версия.", ["money"]), ("Коммерциализация идёт.", ["money"]),
                            ("Commerce comes later.", ["money"]),
                                           ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]),
