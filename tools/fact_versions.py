@@ -82,6 +82,8 @@ class Repo:
                 doc = yaml.load(text, Loader) or {}
             except yaml.YAMLError as exc:
                 raise Problem(f"object {sha}: YAML does not parse") from exc
+            if not isinstance(doc, dict) or not all(isinstance(f, dict) and "id" in f for f in doc.get("facts") or []):
+                raise Problem(f"object {sha}: not a file of facts")
             lines = {}
             for n, line in enumerate(text.splitlines(), 1):
                 m = re.match(r"\s*- id: (['\"]?)([^\s'\"]+)\1\s*$", line)
@@ -116,10 +118,10 @@ class Repo:
         return rows[shas.index(self.first):]
 
     def releases(self):
-        """Branches and tags of releases that hold a history since the first public release."""
+        """Published branches and tags of releases with a history since the first public release. A local branch does not
+        count: nobody could read it, and the result must be the same in every clone."""
         out = []
-        for ref in self.git("for-each-ref", "--format=%(refname)", "refs/heads/release", "refs/remotes/origin/release",
-                            "refs/tags/memory-*").split():
+        for ref in self.git("for-each-ref", "--format=%(refname)", "refs/remotes/origin/release", "refs/tags/memory-*").split():
             try:
                 self.chain(ref)
             except Problem:
@@ -128,7 +130,8 @@ class Repo:
         return out
 
     def versions(self, ref):
-        """fact id -> [row], oldest first, along the first parents of `ref`. A row is a change of FIELDS or of presence."""
+        """fact id -> [row], oldest first, along the first parents of `ref`. A row is a change of FIELDS or of presence.
+        `closed`: from this version on the fact was at some time closed to outside use or not public."""
         out, old, before = {}, {}, None
         for sha, when in self.chain(ref):
             tree = self.tree(sha)
@@ -137,6 +140,10 @@ class Repo:
             before, new = tree, self.snapshot(sha)
             for i in old.keys() | new.keys():
                 a, b = old.get(i), new.get(i)
+                shut = b is None or b[0].get("external") not in ("ok", "caveat")
+                if shut:
+                    for earlier in out.get(i, []):
+                        earlier["closed"] = True
                 if b is None:
                     row = {"state": "absent", "changed": []}
                 else:
@@ -144,7 +151,7 @@ class Repo:
                     if a and not changed:
                         continue
                     row = {"revision": b[1], "path": b[2], "line": b[3], "state": "present", "changed": changed, "fact": b[0]}
-                out.setdefault(i, []).append({"id": i, "recorded": when, "commit": sha, **row})
+                out.setdefault(i, []).append({"id": i, "recorded": when, "commit": sha, "closed": shut, **row})
             old = new
         return out
 
@@ -161,6 +168,8 @@ def history(repo, ref):
     for other in repo.releases():
         for i, rows in repo.versions(other).items():
             for n, row in enumerate(main.get(i, [])):
+                if row["state"] == "absent":
+                    continue  # `ref` still held the fact, whatever a release did
                 floor = main[i][n - 1]["recorded"] if n else ""
                 for cand in rows:
                     if key(cand) == key(row) and floor < cand["recorded"] < row["recorded"]:

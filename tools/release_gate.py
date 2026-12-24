@@ -5,10 +5,12 @@
 
   python3 tools/release_gate.py                                  # results of the releases in changelog.yaml
   python3 tools/release_gate.py --into release/V --base COMMIT   # the same as a PR into that branch, before pushing
+  python3 tools/release_gate.py --head COMMIT --version V        # before publishing: COMMIT is the tested candidate plus result
 
 A result is brain/eval/<version>.yaml: version, candidate (commit), question_set (sha256), models, counts, verdict
 (passed | failed), roles, and for an urgent correction `exception: {approved_by: owner, reason, scope: corrections}`.
-In a pull request the base is the first parent of the merge commit CI checks out.
+In a pull request the base is the first parent of the merge commit CI checks out. CI does not see a direct push to a
+release branch or a merge of an older PR after the result: --head closes that gap, tools/release.py has to call it.
 """
 import argparse
 import os
@@ -20,12 +22,15 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fact_versions as fv  # noqa: E402
 import release_diff  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 EVAL = "brain/eval"
 REQUIRED = {"version", "candidate", "question_set", "models", "counts", "verdict", "roles"}
 MODELS = {"readers", "grader", "second_grader"}
+# The sentence "the reader test did not pass" is generated from the result, so with an exception these files change with it.
+NOTICE = ("docs/data/feed.json", "views/corrections.md", "views/ru/corrections.md")
 RELEASE = re.compile(r"release/([0-9]{4}\.[0-9]{2}\.[1-9][0-9]*)")
 
 
@@ -51,7 +56,7 @@ def result_errors(version, doc, scope):
         out.append("candidate must be a full commit")
     if not re.fullmatch("[0-9a-f]{64}", str(doc["question_set"])):
         out.append("question_set must be a sha256")
-    if not (isinstance(doc["models"], dict) and {"readers", "grader"} <= set(doc["models"]) <= MODELS
+    if not (isinstance(doc["models"], dict) and {"readers", "grader"} <= set(doc["models"]) and set(doc["models"]) <= MODELS
             and all(map(text, doc["models"].values()))):
         out.append("models: readers, grader and, if used, second_grader")
     if not (isinstance(doc["roles"], dict) and doc["roles"] and all(map(text, doc["roles"].values()))):
@@ -74,7 +79,7 @@ def result_errors(version, doc, scope):
 
 
 def results(root):
-    return {p.stem: yaml.safe_load(p.read_text(encoding="utf-8")) for p in sorted((Path(root) / EVAL).glob("*.yaml"))}
+    return {p.stem: release_diff.read(p) for p in sorted((Path(root) / EVAL).glob("*.yaml"))}
 
 
 def check_results(root, into=None):
@@ -83,7 +88,7 @@ def check_results(root, into=None):
     out = [f"{EVAL}/{v}.yaml: no such release in changelog.yaml" for v in docs if v not in versions]
     for v in versions:
         if v in docs:
-            scope = (lists.get(v) or {}).get("scope", "full")
+            scope = lists[v].get("scope", "full") if isinstance(lists.get(v), dict) else "full"
             out += [f"{EVAL}/{v}.yaml: {m}" for m in result_errors(v, docs[v], scope)]
         elif v not in (release_diff.FIRST_RELEASE, into):
             out.append(f"changelog.yaml: release {v} has no reader test result {EVAL}/{v}.yaml")
@@ -94,17 +99,72 @@ def check_pull(root, into, base, changed):
     """Rules of a PR into release/<into>. `changed`: [(status, path)] against `base`."""
     path = f"{EVAL}/{into}.yaml"
     status = dict((p, s) for s, p in changed).get(path)
-    doc = results(root).get(into)
-    if doc is None:
+    if not (Path(root) / path).exists():
         return []  # the candidate, or a removed result: a new test is needed anyway
+    doc = results(root).get(into)
+    if not isinstance(doc, dict):
+        return [f"{path} does not parse"]
     if status is None:
         return [f"{path} already exists: an edit after the test needs a new test (remove the result in this PR)"]
     out = []
-    if len(changed) != 1:
-        out.append(f"a PR that adds {path} changes nothing else, found {len(changed)} files")
-    if (doc or {}).get("candidate") != base:
+    if status != "A":
+        out.append(f"{path}: a result is never edited; remove it in one PR and add the result of a new test in another")
+    out += extra_files(doc, path, changed, f"a PR that adds {path}")
+    if doc.get("candidate") != base:
         out.append(f"{path}: candidate must be the base commit of the PR, {base}")
     return out
+
+
+def extra_files(doc, path, changed, what):
+    allowed = {path, *(NOTICE if doc.get("exception") else ())}
+    extra = sorted(p for _, p in changed if p not in allowed)
+    return [f"{what} changes nothing else, found {len(extra)}: {', '.join(extra[:5])}"] if extra else []
+
+
+def notice_errors(root):
+    """Generated files of an exception say exactly what the tool writes."""
+    want = release_diff.data_files(root)["docs/data/feed.json"]
+    path = Path(root) / "docs/data/feed.json"
+    return [] if path.exists() and path.read_text(encoding="utf-8") == want else ["docs/data/feed.json is out of date: run tools/build_public.py"]
+
+
+def check_head(root, version, head):
+    """The commit to publish is the tested candidate plus the result, and nothing else."""
+    path = f"{EVAL}/{version}.yaml"
+    try:
+        doc = yaml.safe_load(git(root, "show", f"{head}:{path}") or "")
+    except yaml.YAMLError:
+        doc = None
+    if not isinstance(doc, dict):
+        return [f"{path} is missing at {head}"]
+    changed = diff(root, str(doc.get("candidate")), head)
+    if changed is None:
+        return [f"{path}: candidate {doc.get('candidate')} is not a commit of this repository"]
+    return ([] if ("A", path) in changed else [f"{path} is part of the candidate"]) + extra_files(doc, path, changed, "the commit after the test")
+
+
+def check_origin(root, version):
+    """On the way into main: the candidate exists and holds this list of changes."""
+    path, doc = f"{release_diff.CHANGES}/{version}.yaml", results(root).get(version)
+    sha = str(doc.get("candidate")) if isinstance(doc, dict) else ""
+    if not re.fullmatch("[0-9a-f]{40}", sha):
+        return []  # reported by result_errors
+    tested = blob(root, sha, path)
+    if tested is None:
+        return [f"{EVAL}/{version}.yaml: candidate {sha} is not available or has no {path}; push release/{version} first"]
+    mine = Path(root) / path
+    return [] if mine.exists() and mine.read_text(encoding="utf-8") == tested else [f"{path} differs from the tested candidate {sha}"]
+
+
+def fetch(root, sha):
+    """Make one commit readable in a shallow CI checkout."""
+    if git(root, "cat-file", "-e", sha + "^{tree}") is None:
+        git(root, "fetch", "--quiet", "--no-tags", "--depth=1", "origin", sha)
+
+
+def blob(root, sha, path):
+    fetch(root, sha)
+    return git(root, "show", f"{sha}:{path}")
 
 
 def git(root, *args):
@@ -112,8 +172,8 @@ def git(root, *args):
     return r.stdout if r.returncode == 0 else None
 
 
-def diff(root, base):
-    raw = git(root, "diff", "--name-status", "--no-renames", "-z", base, "HEAD")
+def diff(root, base, head="HEAD"):
+    raw = git(root, "diff", "--name-status", "--no-renames", "-z", base, head, "--")
     if raw is None:
         return None
     parts = raw.split("\0")[:-1]
@@ -127,29 +187,57 @@ def check(root=ROOT, env=None):
     if target.startswith("release/") and not m:
         return [f"branch {target}: expected release/YYYY.MM.N"]
     out = check_results(root, m and m.group(1))
-    if m:
+    if m or (target and results(root)):  # an ordinary PR has nothing to compare while no result exists
         head = (git(root, "cat-file", "-p", "HEAD") or "").split("\n\n")[0]
         parents = re.findall(r"^parent ([0-9a-f]{40})$", head, re.M)
         if len(parents) != 2:
             return out + ["the checkout is not the merge commit of the PR, so its base is unknown; rerun the job"]
         base = parents[0]
-        if git(root, "cat-file", "-e", base + "^{tree}") is None:
-            git(root, "fetch", "--quiet", "--no-tags", "--depth=1", "origin", base)
+        fetch(root, base)
         changed = diff(root, base)
-        out += [f"could not read the base commit {base}; rerun the job"] if changed is None else check_pull(root, m.group(1), base, changed)
+        if changed is None:
+            return out + [f"could not read the base commit {base}; rerun the job"]
+        if m:
+            out += check_pull(root, m.group(1), base, changed) + check_list(root, m.group(1))
+        else:
+            for _, path in changed:
+                if path.startswith(EVAL + "/") and (Path(root) / path).exists():
+                    out += check_origin(root, Path(path).stem)
     return out
+
+
+def check_list(root, version):
+    """On a release branch the list of changes is complete, and a release of corrections holds nothing else."""
+    doc = release_diff.load(root).get(version)
+    if not isinstance(doc, dict) or not re.fullmatch("[0-9a-f]{40}", str(doc.get("from"))):
+        return [] if version not in release_diff.released(root) else [f"{release_diff.CHANGES}/{version}.yaml: missing or without `from`"]
+    fetch(root, doc["from"])
+    try:
+        with fv.Repo(root) as repo:
+            errs = release_diff.verify(repo, root, version)
+    except fv.Problem as exc:
+        errs = [str(exc)]
+    if release_diff.exception(root, version):
+        errs += notice_errors(root)
+    return [f"{release_diff.CHANGES}/{version}.yaml: {e}" for e in errs]
 
 
 def main(argv):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--into")
     p.add_argument("--base")
+    p.add_argument("--head")
+    p.add_argument("--version")
     a = p.parse_args(argv)
-    if a.into or a.base:
+    if a.head or a.version:
+        if not (a.head and a.version):
+            p.error("--head COMMIT and --version V")
+        errs = check_head(ROOT, a.version, a.head)
+    elif a.into or a.base:
         m, base = RELEASE.fullmatch(a.into or ""), (git(ROOT, "rev-parse", "--verify", f"{a.base}^{{commit}}") or "").strip()
         if not (m and base):
             p.error("--into release/YYYY.MM.N and --base COMMIT")
-        errs = check_results(ROOT, m.group(1)) + check_pull(ROOT, m.group(1), base, diff(ROOT, base))
+        errs = check_results(ROOT, m.group(1)) + check_pull(ROOT, m.group(1), base, diff(ROOT, base)) + check_list(ROOT, m.group(1))
     else:
         errs = check(ROOT)
     for e in errs:

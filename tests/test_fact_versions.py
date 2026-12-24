@@ -80,7 +80,23 @@ class Versions(Clone):
         released = self.commit(2, fact("Two."))
         self.git("switch", "-q", "main")
         self.git("merge", "-q", "--no-ff", "-m", "merge", "release/1", day=5)
+        self.assertEqual(self.rows()[-1]["recorded"][:10], "2026-01-06")  # a local branch was never published
+        self.git("update-ref", "refs/remotes/origin/release/1", released)
         self.assertEqual((self.rows()[-1]["recorded"][:10], self.rows()[-1]["commit"]), ("2026-01-03", released))
+
+    def test_a_release_without_the_fact_does_not_backdate_its_removal(self):
+        self.git("switch", "-qc", "release/1")
+        self.git("update-ref", "refs/remotes/origin/release/1", self.commit(2))
+        self.git("switch", "-q", "main")
+        self.commit(4)
+        self.commit(5, fact())
+        self.assertEqual([r["recorded"][:10] for r in self.rows() if r["state"] == "absent"], ["2026-01-05"])
+
+    def test_a_file_that_is_no_mapping_is_a_problem(self):
+        (self.root / "brain/facts/e.yaml").write_text("- a\n")
+        self.git("commit", "-qam", "x")
+        with self.assertRaises(fv.Problem):
+            self.rows()
 
     def test_missing_history_is_an_error(self):
         with self.assertRaises(fv.Problem):
@@ -108,6 +124,28 @@ class Known(Clone):
         got = known(self.repo, "main", [], "e.one", "2026-01-03")
         self.assertNotIn("One.", str(got))
         self.assertTrue(got["now"]["say_en"].startswith("Not for outside use"))
+
+    def test_closing_without_a_new_wording_counts(self):
+        self.commit(3, fact(external="no"))
+        got = known(self.repo, "main", [], "e.one", "2026-01-03")
+        self.assertTrue(got["then"]["say_en"].startswith("Not for outside use"))
+
+    def test_wording_closed_or_withdrawn_in_between_is_not_repeated(self):
+        for step in ([fact(external="no")], []):
+            with self.subTest(step=step):
+                self.setUp()
+                self.commit(3, *step)
+                self.commit(4, fact("Two."))
+                got = known(self.repo, "main", [], "e.one", "2026-01-03")
+                self.assertNotIn("One.", str(got))
+                self.assertIn("not repeated", got["then"]["wording"])
+
+    def test_wrong_wording_about_someone_else_is_not_repeated(self):
+        self.commit(3, fact("Two."))
+        path = self.root / "brain/changes/2026.12.1.yaml"
+        path.parent.mkdir(parents=True)
+        path.write_text(yaml.safe_dump({"entries": [{"id": "e.one", "others": {"word": "not_verified"}}]}))
+        self.assertNotIn("One.", str(known(self.repo, "main", [], "e.one", "2026-01-03")))
 
     def test_refuted_fact_carries_its_verdict(self):
         self.commit(3, fact("Two.", status="refuted"))
