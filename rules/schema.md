@@ -400,6 +400,10 @@ rows:
 - Запись реестра вместо текста (например метаданные публикации для тезиса о содержании), если
   сам реестр не содержит атомов тезиса: `support: not_applicable`, `availability: available`,
   `note: "registry record, not the text"`. Если проверяется сам реестр, вердикт обычный.
+- Тезис-правило редакции (`text_en` начинается с `RULE:`, например «цитировать X для Y»):
+  `support: not_applicable`, `availability: available`, `note: "editorial rule"`. Без
+  предупреждения только для такого тезиса; у прочих строк `editorial rule` не заменяет
+  `registry record, not the text`.
 - Все замаскированные связи имеют один `source_id`-заглушку (см. «Перенос корпуса»), поэтому
   `source_id` не идентифицирует связь: ключ — тройка `statement`, `slot`, `position`.
 - Вердикты не попадают в `evidence.*.support` копии до переключения. При переключении

@@ -32,6 +32,7 @@ AVAIL = {"available", "unavailable", "pointer_off", "unknown"}
 JUDGED_BY = re.compile(r"^[a-z0-9][a-z0-9._-]*:[a-z0-9][a-z0-9._+-]*$")
 MASKED = "closed ASRP materials"
 REGISTRY_NOTE = "registry record, not the text"
+EDITORIAL_NOTE = "editorial rule"
 NOTE_MAX = 500
 NEAR_NOTE = re.compile(r"pointer off: line \d+(-\d+)?")
 FILE_LOC = re.compile(r"^[^\s:]\S*:\d+(-\d+)?$")
@@ -181,8 +182,11 @@ def check_file(root, path, today=None):
         if isinstance(sup, str) and isinstance(av, str) and sup in SUPPORT and av in AVAIL:
             if av != "available" and sup not in ("unknown", "not_applicable"):
                 E(f"{tag}: availability {av} allows only support unknown or not_applicable, got {sup}")
-            if sup == "not_applicable" and av == "available" and not (isinstance(note, str) and REGISTRY_NOTE in note):
-                W(f"{tag}: not_applicable with available needs note {REGISTRY_NOTE!r}")
+            rule_ok = (isinstance(note, str) and note.startswith(EDITORIAL_NOTE) and isinstance(th, str)
+                       and th in theses.get(r["statement"], {}).get("rules", ()))
+            if sup == "not_applicable" and av == "available" and not rule_ok and not (isinstance(note, str) and REGISTRY_NOTE in note):
+                W(f"{tag}: not_applicable with available needs note {REGISTRY_NOTE!r}"
+                  f" (or {EDITORIAL_NOTE!r} on a thesis whose text starts with {vnext_theses.RULE_PREFIX!r})")
         loc = sources.get(edges.get(key)) if ok_key and key in edges else None
         if loc == MASKED and av not in ("pointer_off", "unknown"):
             W(f"{tag}: masked source ({MASKED}) should have availability pointer_off or unknown")
