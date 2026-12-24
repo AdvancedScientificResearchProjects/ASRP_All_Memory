@@ -9,7 +9,6 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-8cb453a1654de18ec45c4fdece2b8c7ba757d0cd321267b04692b56bb8570818: https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba
   s-9adf0e2b01fcfe5f02bdfe5408360647b357ba6edf9adbb42cddc0a3565558c5: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6
   s-b25ec2e1666d0e6eb2ed7c4a001948c40e5924e48f72b255538e36445c08956e: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:10
   s-53c01338b917787d2cdf3333c998bc04c2ee121de3b1a8baad33c6e4d660b0af: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:50
@@ -18,7 +17,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: tarot.catalogue-card-2026-07-09
-  revision: 237f388800ca802f441515ff9f3228709a098b4f766fc22ae057d55a2fb95bc7
+  revision: 5be2cf5b727d6651be84f5940fbececcc5d69d1d44f964f682b11122ba1a8abe
   order:
   - id
   - claim
@@ -58,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8cb453a1654de18ec45c4fdece2b8c7ba757d0cd321267b04692b56bb8570818
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -147,4 +146,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: ac29efa01452f8e9cbf6fd0e6abddc6bae53b74b6babf6f44331dc9dc999a739
+checksum: dcf12cb5722c3fa8f4bdeec0d58cd4e6d3b424709e550c5174aa522b7f2b0f9a

@@ -10,9 +10,9 @@ metadata:
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
-  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
   s-f6044b80a4deb1946b2dc4d32070ca9470acad5e61c4c35da62d517e1fbe2dcc: https://asrp.tech/en/patents
+  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
   s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d: https://asrp.tech/en/about
 statements:
 - id: asrp-tech.public-partner-count
@@ -64,13 +64,12 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
-  revision: dbf2292969b732f03b3e06b98da14eeaabdb3590f0aaab819f342a5cd37b108b
+  revision: 3c9f299bee1f3db275f5a0e812ce4afce7fc7cb51cbd34dcf64ca9923e810686
   order:
   - id
   - claim
   - status
   - source
-  - also
   - as_of
   - checked
   - external
@@ -98,13 +97,6 @@ statements:
       relation: cited
       support: unknown
       availability: pointer_off
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
-      relation: cited
-      support: unknown
-      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -427,4 +419,4 @@ statements:
       publisher: asrp.tech
       archive: unknown
     basis: web page (fetched 2026-11-21)
-checksum: 502b3df183509d9a25beb940d79cf70064bb32e8278659205724933a3d6bbfef
+checksum: e61c27f7f8324f4714283eb6c99b61bab03f77e5c5b2c5da0d627fbeac013b74

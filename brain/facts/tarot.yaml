@@ -8,7 +8,7 @@ facts:
   status: proven
   source: closed ASRP materials
   also:
-  - https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba
+  - closed ASRP materials
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'
