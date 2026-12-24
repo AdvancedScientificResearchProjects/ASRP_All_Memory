@@ -27,9 +27,18 @@ def row(**extra):
 EVIDENCE = {"families": {"field": {"series": ["plasma"], "entities": ["e"]}}}
 
 
-def rated(grade, n=1, **extra):
-    return {"id": f"r{n}", "claim": "strength.plasma.growth", "event": "rated", "strength": grade,
-            "revision": st.digest(row()["outcome"])} | extra
+def step(domain, change):
+    return {"domain": domain, "change": change, "reason": "Why.", "source": "x.md:1"}
+
+
+def event(n, claim, kind, revision="a", **extra):
+    return {"id": f"{kind}{n}", "claim": claim, "event": kind, "date": "2026-01-01", "recorded": "2026-01-01", "by": "a", "source": "x.md:1",
+            "link": "https://x.org", "revision": revision, "external": "ok"} | extra
+
+
+def rated(grade, n=1, steps=(), **extra):
+    return event(n, "strength.plasma.growth", "rated", st.digest(row()["outcome"]), strength=grade,
+                 raters=[{"by": by, "strength": grade, "steps": list(steps)} for by in ("a", "b")]) | extra
 
 
 class Features(unittest.TestCase):
@@ -59,31 +68,63 @@ class Features(unittest.TestCase):
 
 
 class Ceilings(unittest.TestCase):
+    REPEAT = event(1, "e.one", "independent_replication")
+
     def errors(self, rows, r=None):
+        st.evolution.validate(rows)
         return str(st.errors(EVIDENCE | {"features": {"plasma/growth": r or row()}}, rows, {"e.one"}))
 
     def test_without_an_independent_repeat_at_most_moderate(self):
         self.assertEqual(self.errors([rated("moderate")]), "[]")
-        self.assertIn("ceiling is moderate", self.errors([rated("high")]))
-        repeat = {"id": "x", "claim": "e.one", "event": "independent_replication"}
-        self.assertEqual(self.errors([repeat, rated("high")]), "[]")
-        self.assertIn("ceiling", self.errors([repeat | {"claim": "e.two"}, rated("high")]))
-        self.assertIn("ceiling", self.errors([repeat, {"id": "y", "claim": "e.one", "event": "corrected", "target": "x"}, rated("high")]))
+        self.assertIn("ceiling moderate give moderate", self.errors([rated("high")]))
+        self.assertEqual(self.errors([self.REPEAT, rated("high")]), "[]")
+        self.assertIn("ceiling moderate", self.errors([self.REPEAT | {"claim": "e.two"}, rated("high")]))
+
+    def test_a_repeat_that_does_not_stand(self):
+        on = lambda kind, **x: event(2, "e.one", kind, **x)
+        for rows in ([self.REPEAT, on("corrected", target=self.REPEAT["id"])], [self.REPEAT, on("retracted", target=self.REPEAT["id"])],
+                     [self.REPEAT, on("replication_failed")], [self.REPEAT, on("refuted")], [self.REPEAT, on("superseded", target=self.REPEAT["id"])],
+                     [self.REPEAT | {"support": "not_supported", "availability": "available"}]):
+            self.assertIn("ceiling moderate", self.errors([*rows, rated("high")]), rows)
 
     def test_own_system_without_control_or_with_broken_blinding(self):
-        own = dict(interests=at("authors_test_own_system"))
+        own = dict(interests=at("authors_test_own_system"), design=at("nonrandomised-experiment"))
         self.assertEqual(self.errors([rated("low")], row(**own)), "[]")
         for bad in (dict(control=at(False)), dict(control=at("not_reported")), dict(blinding=at("broken"))):
-            self.assertIn("ceiling is very_low", self.errors([rated("low")], row(**own, **bad)))
+            self.assertIn("ceiling very_low", self.errors([rated("low")], row(**own, **bad)))
             self.assertEqual(self.errors([rated("very_low")], row(**own, **bad)), "[]")
 
-    def test_no_grade_is_not_above_a_ceiling(self):
+    def test_steps_lead_to_the_grade(self):
+        self.assertEqual(self.errors([rated("low", steps=[step("imprecision", -2)])]), "[]")
+        self.assertIn("give low", self.errors([rated("very_low", steps=[step("imprecision", -2)])]))
+        cohort = row(design=at("cohort"))
+        self.assertIn("give low", self.errors([rated("moderate")], cohort))
+        self.assertEqual(self.errors([rated("moderate", steps=[step("large_effect", 1)])], cohort), "[]")
+        for bad in ([step("imprecision", 1)], [step("large_effect", 1), step("imprecision", -1)], [step("imprecision", -1)] * 2,
+                    [step("mood", -1)], [step("imprecision", -3)], [step("imprecision", -1) | {"reason": " "}]):
+            with self.assertRaises(ValueError):
+                self.errors([rated("low", steps=bad)])
+
+    def test_no_grade(self):
         for grade in ("not_rated", "not_applicable"):
             self.assertEqual(self.errors([rated(grade)]), "[]")
+            self.assertIn("takes no steps", self.errors([rated(grade, steps=[step("imprecision", -1)])]))
 
     def test_cancelled_rating_does_not_count(self):
-        self.assertEqual(self.errors([rated("high"), {"id": "c", "claim": "strength.plasma.growth", "event": "corrected", "target": "r1",
-                                                      "revision": rated("high")["revision"]}]), "[]")
+        self.assertEqual(self.errors([rated("high"), event(2, "strength.plasma.growth", "corrected", rated("high")["revision"], target="rated1")]), "[]")
+
+    def test_a_new_definition_needs_a_new_rating(self):
+        r = row(outcome=two("Mass"))
+        new = event(2, "strength.plasma.growth", "revised", st.digest(r["outcome"]), target="rated1")
+        self.assertIn("new rating", self.errors([rated("moderate"), new], r))
+        self.assertEqual(self.errors([rated("moderate"), new, rated("moderate", 3, revision=st.digest(r["outcome"]))], r), "[]")
+
+    def test_a_broken_journal_is_an_error(self):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "brain").mkdir()
+            (Path(d) / "brain/evidence.yaml").write_text("families: {}\n")
+            (Path(d) / "brain/evidence-events.jsonl").write_text("{}\n")
+            self.assertEqual(len(st.check(d)), 1)
 
     def test_links(self):
         self.assertIn("definition", self.errors([rated("low", revision="0" * 64)]))

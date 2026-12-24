@@ -1507,7 +1507,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
-                         ("views/hypotheses.md", "Hypothesis registry", "predictions with rules for every outcome, written in advance; the share that came true"),
+                         ("views/hypotheses.md", "Hypothesis registry", "predictions with a rule for every outcome; which were fixed before the data; the share that came true"),
                          ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))

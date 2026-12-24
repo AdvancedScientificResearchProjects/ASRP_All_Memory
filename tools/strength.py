@@ -106,14 +106,25 @@ def ceiling(row, repeated):
     return "high" if repeated else "moderate"
 
 
-def above(grade, limit):
-    return grade in evolution.GRADES and evolution.GRADES.index(grade) > evolution.GRADES.index(limit)
+def expected(row, steps, repeated):
+    """Grade that follows from the start, the steps and the ceiling."""
+    get = lambda name: word(row[name]["value"])
+    start = "high" if get("design") == "rct" and get("randomised") == "yes" and get("control") == "yes" else "low"
+    level = evolution.GRADES.index(start) + sum(s["change"] for s in steps)
+    top = evolution.GRADES.index(ceiling(row, repeated))
+    return evolution.GRADES[max(0, min(level, top))]
 
 
-def repeated_claims(rows):
-    """Claims with an independent repeat that still stands. Replication is read from the journal, never entered by hand."""
-    gone = {e["target"] for e in rows if e["event"] == "corrected" and e.get("target")}
-    return {e["claim"] for e in rows if e["event"] == "independent_replication" and e["id"] not in gone}
+def repeated(claims, rows):
+    """An independent repeat of one of the claims still stands: level E4 of the journal, on a source that supports it."""
+    for claim in claims:
+        events = [e for e in rows if e["claim"] == claim]
+        if events:
+            state = evolution.replay(events, max(e["recorded"] for e in events))
+            doubt = any(e["event"] == "independent_replication" and e.get("support", "supports") != "supports" for e in events)
+            if state["evidence"] == "E4" and state["life"] not in ("superseded", "expired") and not doubt:
+                return True
+    return False
 
 
 def errors(evidence, rows, facts):
@@ -126,7 +137,7 @@ def errors(evidence, rows, facts):
     out += [f"{k}: {c} is not a public fact" for k, row in features.items() for c in row["claims"] if c not in facts]
     owners = [c for row in features.values() for c in row["claims"]]
     out += [f"{c}: rated under two outcomes" for c in sorted({c for c in owners if owners.count(c) > 1})]
-    by_claim, repeats, last = {"strength." + k.replace("/", "."): k for k in features}, repeated_claims(rows), {}
+    by_claim, last = {"strength." + k.replace("/", "."): k for k in features}, {}
     for e in rows:
         if e["claim"].startswith("strength."):
             last.setdefault(e["claim"], []).append(e)
@@ -135,19 +146,31 @@ def errors(evidence, rows, facts):
         if not key:
             out.append(f"journal: {claim} has no features")
             continue
-        if events[-1]["revision"] != digest(features[key]["outcome"]):
-            out.append(f"{key}: the definition of the outcome differs from the rated one; `revised` and a new rating are needed")
+        now = digest(features[key]["outcome"])
         gone = {e["target"] for e in events if e["event"] == "corrected"}
         rated = [e for e in events if e["event"] == "rated" and e["id"] not in gone]
-        limit = ceiling(features[key], bool(repeats & set(features[key]["claims"])))
-        if rated and above(rated[-1]["strength"], limit):
-            out.append(f"{key}: rated {rated[-1]['strength']}, the ceiling is {limit}")
+        if events[-1]["revision"] != now or rated and rated[-1]["revision"] != now:
+            out.append(f"{key}: the definition of the outcome differs from the rated one; `revised` and a new rating are needed")
+        elif rated:
+            again = repeated(features[key]["claims"], rows)
+            for x in rated[-1]["raters"]:
+                steps = x.get("steps", [])
+                if x["strength"] not in evolution.GRADES:
+                    if steps:
+                        out.append(f"{key}: {x['by']}: {x['strength']} takes no steps")
+                elif x["strength"] != (want := expected(features[key], steps, again)):
+                    out.append(f"{key}: {x['by']} gives {x['strength']}, but the start, the steps and the ceiling "
+                               f"{ceiling(features[key], again)} give {want}")
     return out
 
 
 def check(root=ROOT):
-    evidence = yaml.safe_load((Path(root) / "brain/evidence.yaml").read_text(encoding="utf-8"))
-    return errors(evidence, evolution.journal(Path(root) / "brain/evidence-events.jsonl"), release_diff.tree_facts(root))
+    try:
+        evidence = yaml.safe_load((Path(root) / "brain/evidence.yaml").read_text(encoding="utf-8"))
+        rows = evolution.journal(Path(root) / "brain/evidence-events.jsonl")
+    except (yaml.YAMLError, ValueError, OSError) as exc:
+        return [str(exc)]
+    return errors(evidence, rows, release_diff.tree_facts(root))
 
 
 def main(argv):

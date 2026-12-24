@@ -137,6 +137,13 @@ class Rules(unittest.TestCase):
             o = {"word": "disputed", "source": "https://x.org/fraud", "date": "2026", "sides": "A and B."} | bad
             self.assertEqual("others: word not allowed" in str(self.errors(row | {"others": o})), True)
 
+    def test_a_cleaned_wording_does_not_come_back(self):
+        now = {"e.one": fact(say="Newer.")}
+        first = [rd.redacted(pair(fact(), fact(say="New."))[0][0], fact(say="New."))]
+        for earlier, clean in ((first, ()), ([], {"e.one"})):
+            e = rd.merge(pair(fact(), now["e.one"])[0], earlier, now, clean)[0]
+            self.assertEqual((e["redacted"], e["new_en"], "old_en" in e), (True, "Newer.", False))
+
     def test_a_retired_entry_keeps_nothing_of_the_editor(self):
         rows = rd.compare({"a.1": fact("a.1")}, {"b.1": fact("b.1")}, {"a.1": "b.1"})[0]
         last = [rows[0] | {"others": {"word": "not_verified"}}]

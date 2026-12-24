@@ -65,7 +65,7 @@
 - [Research agenda](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/research-agenda.md): proposed thresholds, aggregate checks, registration drafts
 - [Evidence map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evidence-map.md): which facts rest on which evidence
 - [Evidence history](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/evolution.md): documentary events (documented, reviewed, corrections) for selected statements and per research project
-- [Hypothesis registry](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/hypotheses.md): predictions with rules for every outcome, written in advance; the share that came true
+- [Hypothesis registry](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/hypotheses.md): predictions with a rule for every outcome; which were fixed before the data; the share that came true
 - [Corrections](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/corrections.md): refuted claims and corrected values per release; feed: docs/data/feed.json
 - [Open questions](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/views/open-questions.md): open facts; refuted claims are in views/claims.md
 
