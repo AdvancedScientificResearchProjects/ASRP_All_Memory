@@ -38,7 +38,7 @@ Checks (rule ids are quoted in every message):
                       `<path>:<line>` inside this or the linked document
   K19 links-research  links_research targets (and claims same_as) are global ids of another corner, resolved with
                       --corners; strength: direct names a local finding; a private study is linked as
-                      `<study>:(closed ASRP materials)` with strength unknown or none and no note (ADR-0008 A14)
+                      `<study>:(private finding)` with strength unknown or none and no note (ADR-0008 A14)
   K20 own-text        basis own-text rests on `self` (or a personal-experience source) with independent_sources 0;
                       `self` only with own-text / own-data, or beside a recorded source in a study-text finding;
                       proven needs mechanical + semantic pass by a verifier who is not the writer
@@ -51,6 +51,8 @@ Checks (rule ids are quoted in every message):
   K25 partly          check.result partly (ADR-0008 amendment A13): the schema requires check.difference (strength ·
                       scope · number · population · missing-caveat · wrong-work); difference only with partly; a
                       partly check is never proven
+  K26–K33 grounds     marks, pins and origin (ADR-0018): `python3 tools/grounds.py check <corner-repo>`; here only the form
+                      of knowledge/grounds.yaml (K1)
   --- K3 also resolves `speaker` (a source id); K15 is a warning in a content hub (ADR-0008 amendment A7) ---
 YAML: only `true`/`false` are booleans (YAML 1.2 style); `yes`/`no` stay strings.
 """
@@ -68,13 +70,13 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = {n: json.loads((ROOT / "rules" / "knowledge" / f"{n}.schema.json").read_text(encoding="utf-8"))
-           for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest")}
+           for n in ("sources", "findings", "argument", "run", "claims", "documents", "manifest", "grounds")}
 SIGNERS = {"kapustin", "banchenko"}
 KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
 GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")
-PRIVATE_LINK = re.compile(r"^([a-z0-9][a-z0-9.-]*):\((?:closed ASRP materials|private finding)\)$")   # ADR-0008 A14: link to a closed study or claim; `private finding` = form before 2026-12-24
+PRIVATE_LINK = re.compile(r"^([a-z0-9][a-z0-9.-]*):\((?:closed ASRP materials|private finding)\)$")   # ADR-0008 A14, deprecated since 1.4: `closed` with a key
 E0_TYPES = {"teaching", "opinion", "hypothesis"}            # ADR-0008 D4: no empirical claim → E0
 NON_EMPIRICAL_KINDS = {"tradition", "personal-experience", "oral-teaching", "unspecified"}
 SUPPORT_RELATIONS = {"supports", "replicates", "same"}
@@ -107,8 +109,11 @@ def load(path: Path):
     return _dates_to_str(yaml.load(path.read_text(encoding="utf-8"), Loader=Yaml12Loader))
 
 
+CLAIM_MARK = re.compile(r"<!--\s*/?claim:[^>]*-->")   # ADR-0018 marks are invisible: a quote is compared without them
+
+
 def norm(s: str) -> str:
-    return re.sub(r"\s+", " ", s).strip().lower()
+    return re.sub(r"\s+", " ", CLAIM_MARK.sub("", s)).strip().lower()
 
 
 def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
@@ -408,6 +413,9 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
             owners = set()
             for m in c.get("members") or []:
                 g = str(m.get("finding", "")); co, _, local = g.partition(":")
+                if g == "closed":   # ADR-0018 D5: a closed member counts as another corner and is never resolved here
+                    owners.add("closed " + str(m.get("key")))
+                    continue
                 if co == corner:
                     ok = local in findings
                     owners.add(f"{co}/{doc_of(findings[local])}" if content_hub and ok else co)
@@ -474,15 +482,20 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
         for lr in d.get("links_research") or []:
             tgt = str(lr.get("target", ""))
             fid = lr.get("finding")
+            if tgt == "closed":   # ADR-0018 D5: only the fact of the link; K1 checks its form
+                if fid and fid in findings and lr.get("relation") in SUPPORT_RELATIONS and rests_on_asrp(findings[fid]):
+                    err("K22", f"{where}: {fid} retells ASRP research — a closed link is explains, not {lr.get('relation')}")
+                continue
             pm = PRIVATE_LINK.match(tgt)
             if pm:   # A14: only the fact of the link; strength unknown or absent, no note (K1 enforces both)
+                warn("K31", f"{where}: deprecated form of a closed link; write `target: closed` with a key")
                 if pm.group(1) == corner:
                     err("K19", f"{where}: private-study link {tgt!r} must name another corner")
                 if fid and fid in findings and lr.get("relation") in SUPPORT_RELATIONS and rests_on_asrp(findings[fid]):
                     err("K22", f"{where}: {fid} retells ASRP research — link to {tgt} is explains, not {lr.get('relation')}")
                 continue
             if lr.get("strength") == "unknown":
-                err("K19", f"{where}: strength unknown is only for a private-study target (<study>:(closed ASRP materials)), not {tgt}")
+                err("K19", f"{where}: strength unknown is only for a private-study target (<study>:(private finding)), not {tgt}")
             if not GID.match(tgt) or tgt.split(":", 1)[0] == corner:
                 err("K19", f"{where}: links_research target {tgt!r} must be a global id of another corner")
                 continue
@@ -522,6 +535,8 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
             err("K23", f"source {sid}: unresolved source carries {sorted(ids_)} — an identifier means it is resolved; never guess one")
         if s_.get("asrp_ref") and ":" in s_["asrp_ref"] and foreign(s_["asrp_ref"]) is False:
             err("K23", f"source {sid}: asrp_ref {s_['asrp_ref']} not found")
+    if (kdir / "grounds.yaml").exists():   # ADR-0018: form only; K26–K33 are tools/grounds.py check
+        validate(load(kdir / "grounds.yaml") or {}, "grounds", "grounds.yaml")
     mp = kdir / "manifest.yaml"   # ADR-0008 amendment A8: summary of the corner, never a second truth
     if mp.exists():
         man = load(mp) or {}

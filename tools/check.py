@@ -351,6 +351,8 @@ def conflicts(fids, fext=None, fvis=None):
             pub = not s.get("withheld")
             if s.get("withheld") and set(s) != {"label", "withheld"}:
                 err.append(f"conflicts:{lab}: a withheld side keeps only label and withheld")
+            if s.get("statement") is not None and not re.fullmatch(r"[a-z0-9][a-z0-9-]*:[a-z0-9][\w.@#-]*", str(s["statement"])):
+                err.append(f"conflicts:{lab}: statement is one address of the grounds graph, <corner>:<id> (ADR-0018 D13)")
             fl = s.get("facts") or []
             if not isinstance(fl, list):
                 err.append(f"conflicts:{lab}: facts must be a list")
@@ -400,6 +402,19 @@ def visibility_gate(root=None, deny=None, key=None):
     e, w = cv.check(root, deny, key)
     notice = cv.v7_notice(root)
     return [f"visibility: {x}" for x in e], [f"visibility: {x}" for x in w] + ([notice] if notice else [])
+
+
+def evidence_events_check(warn):
+    """§ 11 journal brain/evidence-events.jsonl: format, accepted prefixes; a dropped valid time is a warning (ADR-0019 D1)."""
+    import evolution
+    path = ROOT / "brain/evidence-events.jsonl"
+    try:
+        rows = evolution.journal(path)
+        evolution.verify_prefix(path)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        return [f"evidence-events: {exc}"]
+    warn.extend(f"evidence-events: {m}" for m in evolution.lost_periods(rows))
+    return []
 
 
 def vnext_theses_check(warn):
@@ -635,6 +650,7 @@ def schema():
             err.append(f"constraint input: {exc}")
     import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
+    err.extend(evidence_events_check(warn))
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
@@ -645,6 +661,12 @@ def schema():
     verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
     err.extend(verr)
     warn.extend(vwarn)
+    import grounds  # ADR-0018: input repositories, declared roots, closed keys; the tool's own tests run below
+    gerr, gwarn = grounds.memory_part(ROOT)
+    err.extend(gerr)
+    warn.extend(gwarn)
+    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_grounds.py"], cwd=ROOT).returncode:
+        err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
