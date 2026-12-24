@@ -773,7 +773,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-saccharomyces.reanalysis-count | 2026-12-21 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.reanalysis-mix | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-1 | 2026-11-19 | 2026-11-19 | — | unverifiable |
-| hyperbolic-saccharomyces.s-sac-2 | 2026-11-19 | 2026-12-24 | — | unverifiable |
+| hyperbolic-saccharomyces.s-sac-2 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-3 | 2026-11-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-4 | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-saccharomyces.s-sac-5 | 2026-11-19 | 2026-12-24 | 2027-06-22 | current |
