@@ -48,14 +48,16 @@ statements:
   - id: uap-reverse-engineering.s-uap-4#t4
     text_en: The old README says 'Supported' despite broken blinding.
 - statement: uap-reverse-engineering.s-uap-5
-  revision: 39fdf914bfad7304bd871625a64881a575f4bfb4160c8473c7cf29d10dbdb791
+  revision: 6aa2f7c4efb03207d830eb21f9fc931a41cfe059c230241b4c6d0af973e3f44e
   theses:
   - id: uap-reverse-engineering.s-uap-5#t1
     text_en: Outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json.
   - id: uap-reverse-engineering.s-uap-5#t2
     text_en: The graph nodes for outreach and funding targets have no source field.
-  - id: uap-reverse-engineering.s-uap-5#t3
-    text_en: There are no letters, replies or dates for outreach.
+  - id: uap-reverse-engineering.s-uap-5#t4
+    text_en: 'No letters or replies about outreach are in the repository.'
+  - id: uap-reverse-engineering.s-uap-5#t5
+    text_en: 'Three of the four outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.'
 - statement: uap-reverse-engineering.s-uap-6
   revision: b853e4866cc2a7dd3da7545f63b769e284da5d649686c357b83455c1213f675f
   theses:
@@ -378,7 +380,7 @@ statements:
   - id: uap-reverse-engineering.k-sources#t3
     text_en: 'Follow-up: replicated 1, unknown 1.'
 - statement: uap-reverse-engineering.k-context
-  revision: 43d85647332075adb6db3f3e7eac2862a8f3f03431339fe7dde0f28789e5f4df
+  revision: 217fdf0fa89f8f979f3e1dabe19a38e69297ba9191b0ce4117674e0c2ce7120d
   theses:
   - id: uap-reverse-engineering.k-context#t1
     text_en: Independent literature on the study's narrow, self-limiting thesis is thin.

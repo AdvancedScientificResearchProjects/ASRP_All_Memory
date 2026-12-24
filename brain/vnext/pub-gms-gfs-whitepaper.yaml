@@ -15,6 +15,8 @@ sources:
   s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb: https://api.osf.io/v2/guids/p9khu/
   s-c0f066d694312f661d013fb22977133d091cd58c725aed402c2062a6b29ff8ae: https://api.datacite.org/dois/10.17605/osf.io/p9khu
   s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b: https://api.crossref.org/works/10.33140/JIBF.03.01.03
+  s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:90
+  s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68: sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:45-47
   s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793: sources/ecosystem-map/README.md:475
   s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0: sources/research-hub/metadata.yaml:521
@@ -96,7 +98,7 @@ statements:
       resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is
       private (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
+  revision: f3557fa7840b480133b6753f68bfa87b7cf6b79ecd254fb9eb42bf37fb7eea76
   order:
   - id
   - claim
@@ -109,8 +111,9 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   assertion:
-    claim: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect. OSF identifies P9KHU as a registration.
+    claim: The DOI of the GMS/GFS journal article is 10.17605/OSF.IO/P9KHU.
     status: refuted
     external: caveat
     say_en: 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is
@@ -118,10 +121,10 @@ statements:
     say_ru: 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в
       журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
   qualifiers:
-    as_of: '2026-12-21'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
-    supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
+    supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -144,10 +147,24 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    note: The claim now keeps the false wording itself, as status refuted requires; it stands in the ecosystem map, and the
+      Research Hub note says the DOI was attached by mistake.
 - id: pub-gms-gfs-whitepaper.published-2025-01
   revision: a7d8ce3695d60acb7718b3c508479a353053440e479cf3c2e48d14fdca264151
   order:
@@ -325,4 +342,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: b26f60ac4ae7f258075b7d2f59907ed2678140ebd2dcf313ef2d5c6ef67cb4ff
+checksum: b7b25438ed3df0ff7f76b67092b06262772b816722289166a480bde0cc4bc843

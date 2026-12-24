@@ -5,17 +5,19 @@ facts:
   claim: 'Claim: live field trials, Day-4+ measurements, double-blind; the agricultural study is the commercial basis of HFAS.'
   status: refuted
   source: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:91-92
+  - sources/ecosystem-map/docs/TRACK_RECORD.md:32
+  - sources/ecosystem-map/docs/ROADMAP.md:29-30
   as_of: 2026-11-19
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   verified_by: provenance-auditor
   external: 'no'
   say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
   say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
   ledger: C21
   supersedes: null
-  note: 'pointer fixed 2026-12-21 (round 4): sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
-    -> sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76. Lines 60-76 at
-    739c269: protocol v8.3, no quantitative results, preliminary photo set; no double-blind run shown.'
+  note: 'Sources 2026-12-24: the claim itself stands in ASRP''s ecosystem map (field trials, Day-4+, double-blind: `also`); the study''s README, lines 60-76 at 739c269, contradicts it: protocol v8.3, no quantitative results, preliminary photo set, no double-blind run shown. For the HFAS part no public document was found; it comes from an earlier ledger of this memory (C21).'
 - id: hyperbolic-agricultural.c21-no-results
   claim: 'Repo: ''no quantitative results exist yet''; status ''Protocol Complete, Equipment Setup Pending''; the terms ''field
     trial'', ''Day 4'', ''double-blind'' do not occur; HFAS is not mentioned and the study ''asserts no separate IP claim''.'
@@ -123,18 +125,22 @@ facts:
   ledger: S-AGR-5
   supersedes: null
 - id: hyperbolic-agricultural.s-agr-6
-  claim: 'Claim: percipient impressions on plant trays (n=3) and ''censored'' sessions. Subjective, post-hoc codes, not blind,
-    ''zero evidential value''.'
+  claim: 'Claim: one percipient session on plant trays (n=3), blind to the percipient. The impressions are subjective, the outcome codes were added post hoc by the researcher, and the summary allows them for generating hypotheses, not for proving an effect. Its words ''NOT blind'' and ''zero value'' are about other sessions, on the fractal, not on plants.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"}
-  source: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md
+  source: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:17
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:4-5
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:27
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:47-49
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: caveat
-  say_en: Percipient impressions on plant trays have no evidential value by the repo's own assessment.
-  say_ru: Субъективно, пост-хок коды; не слепые, «zero evidential value»
+  say_en: 'Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective, coded afterwards, and by the study''s own summary good for hypotheses, not for proof.'
+  say_ru: 'Впечатления перципиента по трём лоткам с растениями получены в одном сеансе, слепом для перципиента; они субъективны, коды добавлены позже, и по сводке самого исследования годятся для гипотез, а не для доказательства.'
   ledger: S-AGR-6
-  supersedes: null
+  supersedes: hyperbolic-agricultural.s-agr-6@2026-11-19
+  note: 'Corrected 2026-12-24: the previous version applied ''not blind, zero evidential value'' to the plant session; the source says it of the fractal sessions.'
 - id: hyperbolic-agricultural.s-agr-7
   claim: 'Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.'
   status: open
@@ -166,9 +172,12 @@ facts:
     exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence
     of the main experiment; hot-linked diagrams from the old repo name.'
   status: open
-  source: sources/research-hub/studies/hyperbolic-agricultural/README.md
+  source: sources/research-hub/studies/hyperbolic-agricultural/README.md:285
+  also:
+  - sources/research-hub/studies/hyperbolic-agricultural/README.md:240
+  - sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:23-25
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: 'no'
   say_en: Unresolved inside the study repo; do not cite the affected number or status without this caveat.
   say_ru: 'Шапка статуса отстаёт от работ: README июля 2026 «Protocol Complete, Equipment Setup Pending», при том что exp29,
@@ -553,7 +562,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:4
+  source: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:88
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'

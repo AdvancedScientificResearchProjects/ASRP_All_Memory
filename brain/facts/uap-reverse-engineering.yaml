@@ -84,20 +84,22 @@ facts:
   - sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-5
-  claim: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph
-    nodes in graph/uap_kumu.json with no source field; no letters, replies or dates.'
+  claim: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json with no source field; no letters or replies are in the repository. Three of the four outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"}
   source: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
-  say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет
+  say_ru: 'Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.'
   ledger: S-UAP-5
-  supersedes: null
+  supersedes: uap-reverse-engineering.s-uap-5@2026-11-19
   also:
   - sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109
+  - sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:373
+  - sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:385
+  - sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:397
   verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-6
   claim: 'Claim: the graph anchors FBHFS patent to ''UAP-adjacent oncology'' and a research-course-licence-patrons loop. The
@@ -646,7 +648,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
-  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
+  source: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:81
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'

@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: hyperbolic-agricultural
 statements:
 - statement: hyperbolic-agricultural.c21-claim
-  revision: 5af588938f491a2fc07309aafb14bb217ace248a8c2cf5e13e2dc2e53be3cd28
+  revision: 08fad8f1cb63394d5254ee29477eca69b374fa034d0633d0e039bc2bb05fd172
   theses:
   - id: hyperbolic-agricultural.c21-claim#t1
     text_en: The claim asserts live field trials, Day-4+ measurements and a double-blind design.
@@ -96,14 +96,16 @@ statements:
   - id: hyperbolic-agricultural.s-agr-5#t4
     text_en: The claim does not state which crystal is used.
 - statement: hyperbolic-agricultural.s-agr-6
-  revision: 4a1e9fba075f863afa697b3f83e5e4d8b01fe6cd4bca14c2baf80674ec53a79b
+  revision: 65d34d22cc39d566748638ebd4f09c15ade242f43c0f6f74998349923ea438d1
   theses:
-  - id: hyperbolic-agricultural.s-agr-6#t1
-    text_en: The claim concerns percipient impressions on plant trays (n=3) and 'censored' sessions.
-  - id: hyperbolic-agricultural.s-agr-6#t2
-    text_en: The impressions are subjective, with post-hoc codes, and not blind.
-  - id: hyperbolic-agricultural.s-agr-6#t3
-    text_en: The impressions have 'zero evidential value'.
+  - id: hyperbolic-agricultural.s-agr-6#t4
+    text_en: 'One percipient session on plant trays (n=3) was blind to the percipient.'
+  - id: hyperbolic-agricultural.s-agr-6#t5
+    text_en: 'The impressions are subjective, and the outcome codes were added post hoc by the researcher.'
+  - id: hyperbolic-agricultural.s-agr-6#t6
+    text_en: 'The summary allows the impressions for generating hypotheses, not for proving an effect.'
+  - id: hyperbolic-agricultural.s-agr-6#t7
+    text_en: 'The words ''NOT blind'' and ''zero value'' in the summary are about other sessions, on the fractal, not on plants.'
 - statement: hyperbolic-agricultural.s-agr-7
   revision: f0a95f743f15edcad118df8bc7ad9a9b9654a8cd9a759ee5d4e85d291eb7a01f
   theses:
@@ -127,7 +129,7 @@ statements:
   - id: hyperbolic-agricultural.oq-agr-1#t4
     text_en: Further folder security-level placements are unresolved.
 - statement: hyperbolic-agricultural.oq-agr-2
-  revision: 0ca250fdbbcf768eb02f388db9463e2ae4208ec3be3fe9b01adb24bb52a0f81e
+  revision: 384830aa7bca79b7a45e34c816f6eb015ecb49d664597fffb4afde2528a03ee9
   theses:
   - id: hyperbolic-agricultural.oq-agr-2#t1
     text_en: The July 2026 README says 'Protocol Complete, Equipment Setup Pending'.
@@ -385,7 +387,7 @@ statements:
   - id: hyperbolic-agricultural.k-sources#t6
     text_en: The core of hyperbolic-agricultural has no follow-up.
 - statement: hyperbolic-agricultural.k-context
-  revision: 10d7e00ae495ba21804295d1a53c7675ab3d171026317db12bbeaa5edaed203b
+  revision: 0292ca8af3215f217a6d8751bbe186808395c45e52e2ac9e217d9e072a28eff1
   theses:
   - id: hyperbolic-agricultural.k-context#t1
     text_en: Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found.

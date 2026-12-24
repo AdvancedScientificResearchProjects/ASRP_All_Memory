@@ -64,9 +64,9 @@ facts:
   claim: 'Komsomolskaya Pravda (kp.ru), 2021-10-14, crime report from Ryazan region: Denis Banchenko quoted as "mystic, psychokinetic"
     in a brief expert sidebar unrelated to the crime; metadata only, live 2026-07-10.'
   status: proven
-  source: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:11
+  source: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:3-12
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: 'Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".'
@@ -78,9 +78,11 @@ facts:
     psychokinetician, and author of self-development courses", on postpartum depression in fathers; the other voices are an
     obstetrician and psychologists.'
   status: proven
-  source: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:19
+  source: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:23
+  also:
+  - sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml:3-7
   as_of: '2021-10-27'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: 'Not for citing: a one-paragraph comment in a medical-topic article outside his field.'
@@ -113,9 +115,9 @@ facts:
   claim: 'RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko
     quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.'
   status: proven
-  source: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:11
+  source: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:3-11
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Quoted as a technology expert by RZD-Partner on biometric payment (March 2022).
@@ -144,9 +146,9 @@ facts:
   claim: 'AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quoted as an AI researcher testing ChatGPT,
     on AI in religion; metadata only, live 2026-07-10.'
   status: proven
-  source: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:11
+  source: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:3-11
   as_of: '2026-07-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Quoted by AiF Samara as an AI researcher (February 2023).
@@ -249,24 +251,26 @@ facts:
   note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13 New version 2026-12-21 (round
     4 narrowing): "only as market items" removed: the digest presents the items as said to help lucidity.'
 - id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
-  claim: 'tproger.ru, 2023-09-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
+  claim: 'tproger.ru, 2023-10-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
     "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions
     with more vivid and longer dreams. This occupational result needs checking against the paper before reuse.'
   status: stated
   provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:15
+  source: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
   also:
   - sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:11
-  as_of: '2023-09-02'
-  checked: '2026-11-21'
+  - https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov
+  as_of: '2023-10-02'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
   say_en: A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the
     paper.
   say_ru: Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье
     не проверено.
-  supersedes: null
+  supersedes: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-09-02
   origin: agent:2026-11-20
+  note: 'Date corrected 2026-12-24: the page itself gives datePublished 2023-10-02; the press archive had 2023-09-02. The id keeps the old date.'
 - id: press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies
   claim: tproger.ru, 2023-09-03, "4 Future Technologies That Will Change the World", by ASRP's CTO (AI, quantum computing,
     quantum communications, neurointerfaces); it quotes a neurologist calling "an article from a British journal describing
