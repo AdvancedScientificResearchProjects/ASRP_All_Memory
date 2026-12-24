@@ -124,27 +124,28 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: media-documents.k-bridges
-  claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-    12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art
-    3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified:
-    pending 20, pass 10, none 1.'
+  claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies
+    13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering
+    3, research-hub 1); document records verified: pending 20, pass 10, none 1.'
   source: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:1
-  say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
-    12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art
-    3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified:
-    pending 20, pass 10, none 1.'
-  say_ru: 'Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 45,
-    qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; сила thematic 43, direct 20; уголки-цели research-hub 54,
-    axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); проверка
-    записей документов: pending 20, pass 10, none 1.'
-  note: Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
-    these record-level links stay in the corner.
+  say_en: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies
+    13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering
+    3, research-hub 1); document records verified: pending 20, pass 10, none 1.'
+  say_ru: 'Записи документов media-documents содержат связей с исследованиями 63 из 24 документов (отношение same_topic 44,
+    qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; сила unknown 59, thematic 4; уголки-цели closed 59, uap-reverse-engineering
+    3, research-hub 1); проверка записей документов: pending 20, pass 10, none 1.'
+  note: 'Counted over knowledge/documents/*.yaml (links_research). Memory takes strong links only from passing hub claims;
+    these record-level links stay in the corner. New version 2026-12-24: recounted at the new hub pin; the hub now marks part
+    of the records as closed.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: media-documents.k-bridges@2026-12-09
   origin: agent:2026-12-09
 - id: media-documents.k-checks
   claim: 'media-documents checks the repository''s own statements against outside sources in 76 findings: partly 50, consistent
@@ -320,7 +321,7 @@ facts:
     два месяца практик в исследовании Банченко; ни один не даёт числа участников, доли успеха или меры. Хаб исследований фиксирует
     отчёт за ним: 18 добровольцев, 11 выбыли, успех по самоотчёту, — так что статьи пересказывают утверждение программы, а
     не показанный результат.'
-  note: Hub claim media-documents:c-banchenko-algorithm-presented-as-working-method (11 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-banchenko-algorithm-presented-as-working-method (9 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -342,7 +343,7 @@ facts:
   say_ru: 'Где статьи сильнее исследования: они говорят, что алгоритм работает без склонности и подготовки, что он «ведущий
     метод» и полезен для здоровья, тогда как отчёт, записанный хабом исследований, потерял 11 из 18 добровольцев и судил об
     успехе по самоотчёту, а опрошенные учёные, связанные с ASRP, говорят, что в лаборатории осознанные сны пока не вызвали.'
-  note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (7 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-algorithm-articles-stronger-than-study (5 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -391,7 +392,7 @@ facts:
     Банченко, «модель Капустина»), находящие общие символы и совпадения снов пользователей; точности, данных пользователей
     или оценки нет, одна функция признана ещё не существующей, а хаб исследований фиксирует, что код, данные и отложенная
     проверка модели сопоставления не опубликованы.
-  note: Hub claim media-documents:c-arcanum12th-presented-as-research-product (8 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-arcanum12th-presented-as-research-product (6 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -411,7 +412,7 @@ facts:
   say_ru: 'Исследование синхронизации снов ASRP появляется в двух интервью только как цель или метод (общие мемы, совместные
     фильмы и игры); результат не пересказывает ни одно. Каталог исследований фиксирует пилот: 8 человек, сны с участием группы
     выросли с 21 до 55, осознанные снизились с 62 до 48, контрольной группы нет.'
-  note: Hub claim media-documents:c-dream-sync-retold-as-aim-not-result (6 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-dream-sync-retold-as-aim-not-result (3 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -431,7 +432,7 @@ facts:
   say_ru: Интервью описывают синхронизацию как синхронизацию ритмов мозга в группах людей (и тем же словом называют реакции
     мозга в игре bIIrёzka), а пилот синхронизации снов, записанный хабом исследований, не измерял никаких мозговых, электромагнитных
     или физиологических сигналов; «синхронизация» там означала одно и то же занятие в одно время.
-  note: Hub claim media-documents:c-sync-brain-rhythms-stronger-than-pilot (4 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-sync-brain-rhythms-stronger-than-pilot (3 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -454,7 +455,7 @@ facts:
     (пересказ), «по уравнениям возможно, но нужны эксперименты» у Павлова, сны сотрудников, заранее выдающие намерения, и
     GFS, описанная как предсказывающая социальные и экономические события. Ни один документ не даёт доли попаданий или примера;
     хаб исследований фиксирует, что совокупной точности прогнозов по снам для GFS нет.'
-  note: Hub claim media-documents:c-predictive-dreams-recur-without-accuracy (9 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-predictive-dreams-recur-without-accuracy (7 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -474,7 +475,7 @@ facts:
   say_ru: Интервью 2024-10 связывает проекты ASRP в цепочку (наблюдения за снами сотрудников породили GFS, GFS стала частью
     GMS, GMS продаёт состояния), а интервью об ASRP.art называет общий препринт GMS/GFS; эти связи утверждаются только со
     стороны ASRP — то же хаб исследований фиксирует для потоков данных экосистемы.
-  note: Hub claim media-documents:c-gfs-gms-dataflow-asserted (4 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-gfs-gms-dataflow-asserted (3 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
@@ -499,7 +500,7 @@ facts:
     без данных, тогда как хаб исследований фиксирует, что он опирается на одно одноцентровое неконтролируемое исследование
     25 разных пациентов, статья которого сама просит больших исследований. Интервью с автором метода также говорит, что стойкий
     эффект требует комплексной терапии, — корпус записывает это как внутреннее противоречие.
-  note: Hub claim media-documents:c-grivtsova-method-retold-without-limits (8 member findings; verified by agent:sonnet:run-media-documents-0702).
+  note: Hub claim media-documents:c-grivtsova-method-retold-without-limits (6 member findings; verified by agent:sonnet:run-media-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}

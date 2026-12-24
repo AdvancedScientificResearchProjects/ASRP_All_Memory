@@ -2589,17 +2589,6 @@
   found_by: script:import_corners
   found_at: '2026-12-09'
 # --- content-corner links: media-documents (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
-- from: media-documents
-  to: research-hub
-  kind: semantic
-  weight: 0.3
-  confidence: low
-  why: A passing hub claim of the corpus lists a research claim as the same statement (c-gfs-gms-dataflow-asserted); whether
-    the study backs the corpus or the corpus retells the study is not settled by the registry.
-  evidence:
-  - sources/knowledge/media-documents/knowledge/claims.yaml:965
-  found_by: script:import_corners
-  found_at: '2026-12-09'
 # --- end of generated block ---
 # --- content-corner links: press (tools/import_corners.py --content, ADR-0008): generated below, do not edit ---
 - from: asrp-press

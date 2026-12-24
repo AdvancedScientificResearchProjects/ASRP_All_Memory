@@ -42,5 +42,5 @@ facts:
   say_ru: "По словам владельца, оформлены договоры или предоплаты на 10 кристаллов DAAT по прайсовой цене 3500 долларов, 3 из 10 — ниже полной цены или на условиях предоплаты. Отгрузка ожидается, независимого подтверждения нет."
   supersedes: direct-sales-daat.stated-10-units-prepaid@2026-12-21
   origin: agent:2026-12-21
-  note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:44; values unchanged. README.md:639 now says the DAAT total
+  note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:46; values unchanged. README.md:639 now says the DAAT total
     is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.

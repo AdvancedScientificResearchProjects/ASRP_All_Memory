@@ -365,7 +365,7 @@ facts:
   say_ru: Восемь документов представляют Землю как сознательный суперорганизм (Гея, Система, Гений Земли), элементами которого
     являются люди; его статус дрейфует от «доказанной гипотезы» к «не гипотезе, а аксиоме» и к субъекту, который управляет
     отдельными жизнями и оценивает платежи.
-  note: Hub claim arcanum12th-documents:c-gaia-conscious-planet (10 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+  note: Hub claim arcanum12th-documents:c-gaia-conscious-planet (9 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
@@ -481,7 +481,7 @@ facts:
   say_ru: 'Четыре документа утверждают, что мозги людей связаны в единую планетарную систему: мозги всех спящих в фазе REM
     объединяются в «биологический мейнфрейм» (два текста, почти одинаковая формулировка), а резонанс Шумана синхронизирует
     мозги всех живых существ (два текста); ни один не ссылается на исследование спящих или синхронизированных людей.'
-  note: Hub claim arcanum12th-documents:c-planet-wide-brain-sync (5 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+  note: Hub claim arcanum12th-documents:c-planet-wide-brain-sync (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
@@ -594,7 +594,7 @@ facts:
     gland is tied to Ajna and 'true vision' in the 2020 teaching.
   say_ru: Карта «чакра — сплетение — железа» дана в статье о кристаллах как гипотеза собственным голосом, а эпифиз связан
     с Аджной и «истинным видением» в учении 2020 года.
-  note: Hub claim arcanum12th-documents:c-chakra-gland-map (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+  note: Hub claim arcanum12th-documents:c-chakra-gland-map (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}

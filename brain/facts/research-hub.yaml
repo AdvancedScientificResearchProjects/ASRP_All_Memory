@@ -229,7 +229,7 @@ facts:
   supersedes: null
   origin: corner:research-hub
   also:
-  - sources/research-hub/knowledge/findings.yaml:955-14566
+  - sources/research-hub/knowledge/findings.yaml:953-14566
 - id: research-hub.k-context
   claim: 'Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream
     induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered

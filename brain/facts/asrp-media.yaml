@@ -680,17 +680,25 @@ facts:
     web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated):
     outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger articles found on the
     web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in Russian-language
-    outlets; ASRP.media is EN/RU. No outside item after 2025-09-17 was found.'
+    outlets; ASRP.media is EN/RU. The web search of 2026-11-21 found no outside item after 2025-09-17; the archive later added
+    some. Later count: the press archive (61 entries, 2026-12-19) dates 7 items to 2021, 7 to 2022, 15 to 2023, 12 to 2024,
+    15 to 2025 and 4 to 2026.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/README.md:5
   also:
   - sources/press/README.md:20
-  as_of: '2026-11-21'
+  - sources/press/metadata.yaml:53-59
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat
-  say_en: "In the 21 November 2026 sample, outside items peaked in 2023 (12), with one in 2025 and none found for 2026. A later archive index gives different counts."
-  say_ru: "В подборке на 21.11.2026 больше всего внешних материалов датировано 2023 годом (12), один датирован 2025 годом, за 2026 год не найдено. Позднейший индекс архива даёт другие числа."
+  say_en: The press archive dates 15 items to 2023, 12 to 2024, 15 to 2025 and 4 to 2026 (61 entries, as of 19 December 2026).
+    Of the 15 items of 2025, 13 are ASRP's own publications.
+  say_ru: В архиве прессы 15 материалов за 2023 год, 12 за 2024, 15 за 2025 и 4 за 2026 (61 запись, на 19 декабря 2026 года).
+    Из 15 материалов 2025 года 13 — собственные публикации ASRP.
   supersedes: asrp-media.activity-by-year-2026-11-21@2026-11-21
   origin: agent:2026-11-21
   basis: agent count over ASRP archives and web search
@@ -701,14 +709,18 @@ facts:
     Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym
     ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
   status: stated
-  provenance: {"author": "unknown", "publisher": "habr.com", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: habr.com
+    archive: unknown
   source: https://habr.com/ru/articles/947040/
   as_of: '2026-11-21'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered
-    by".
-  say_ru: Независимых публикаций об ASRP с 2024 года не найдено; говорить «сотрудники ASRP писали для», а не «о нас писали».
+  say_en: A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP;
+    say "quoted by" or "mentioned in", not "covered by".
+  say_ru: Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают
+    ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
   supersedes: null
   origin: agent:2026-11-21
   basis: web search (agent, 2026-11-21)
@@ -760,13 +772,17 @@ facts:
     crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements. Covered and
     researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/README.md:5
   as_of: '2026-11-21'
   checked: '2026-12-24'
   external: caveat
-  say_en: "As of 21 November 2026 the review found no outside coverage of the hyperbolic-field, DAAT, Inspira-X or UAP research in the material examined."
-  say_ru: "На 21.11.2026 в просмотренных материалах не нашли внешнего освещения исследований гиперболического поля, DAAT, Inspira-X и UAP."
+  say_en: A search on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research.
+  say_ru: Поиск 21 ноября 2026 года не нашёл внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X
+    и UAP.
   supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
   origin: agent:2026-11-21
   basis: agent count over ASRP archives and web search
