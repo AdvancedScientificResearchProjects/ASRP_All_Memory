@@ -379,14 +379,14 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -838,7 +838,7 @@ statements:
       source_id: s-be63d3109d037856096aa34e2e2146e8041aec6ba38caa142eefc845ec65ca4e
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -929,7 +929,7 @@ statements:
       source_id: s-8b18a5931636c7b9f2fcb640be4cc31632dbd8fc980f45558c20a7e750c84ebf
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -1196,7 +1196,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1480,7 +1480,7 @@ statements:
       source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -2264,4 +2264,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: 3ebce7a0dc1e4a123931e592a3cd23d693770379761bbc6783bf752e8a712acb
+checksum: 4ef4a9b37c46a72613aaf7cbb4da93133340af116e44b7c53fa629f6be9ad130

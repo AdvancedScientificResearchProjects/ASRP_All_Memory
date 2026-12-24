@@ -47,14 +47,14 @@ statements:
       source_id: s-180d2a56a15b12a64ca218297c6535a356e0463c3baa3d239bb8a3c12119ec6d
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     - source_id: s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a
@@ -67,4 +67,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 2c2d0b4499cc97f122466ee4f0ff1f2070b27a7148bb23d41d6b3083694ef039
+checksum: 3cac38d0f2b0ff3aff0e800129766f8920f22a8a8fee888c7405dafaea4376ae

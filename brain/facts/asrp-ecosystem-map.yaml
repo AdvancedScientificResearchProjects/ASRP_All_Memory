@@ -422,19 +422,16 @@ facts:
   claim: The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes,
     IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media
     funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the
-    research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code
-    reports find no GMS or exchange code.
+    research hub records GMS and the exchange as design only.
   source: sources/ecosystem-map/knowledge/claims.yaml:443
   say_en: The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes,
     IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media
     funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the
-    research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code
-    reports find no GMS or exchange code.
+    research hub records GMS and the exchange as design only.
   say_ru: Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы,
     защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка
     медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object;
-    исследовательский хаб фиксирует GMS и биржу как проект на бумаге, а рейтинг Kapusta — как только описанный, и проверенные
-    отчёты по коду не находят кода GMS или биржи.
+    исследовательский хаб фиксирует GMS и биржу как проект на бумаге.
   note: Hub claim ecosystem-map:c-gms-exchange-listed-active-design-only (10 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
@@ -448,16 +445,16 @@ facts:
   claim: The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and
     science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article
     'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not
-    independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
+    independent validation.
   source: sources/ecosystem-map/knowledge/claims.yaml:531
   say_en: The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and
     science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article
     'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not
-    independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
+    independent validation.
   say_ru: Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель
     и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»;
     исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой
-    проверкой, а проверенный отчёт по коду находит процесс внутренней проверки сотрудниками без внешних рецензентов.
+    проверкой.
   note: Hub claim ecosystem-map:c-science-journal-framing-beyond-record (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated
@@ -494,15 +491,14 @@ facts:
 - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
   claim: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
     biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for
-    dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
+    dream-to-event forecasting by GFS.
   source: sources/ecosystem-map/knowledge/claims.yaml:692
   say_en: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and
     biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for
-    dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
+    dream-to-event forecasting by GFS.
   say_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы
     описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский
-    хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие», а проверенный отчёт по коду не находит измерения
-    точности на пути обработки снов.
+    хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие».
   note: Hub claim ecosystem-map:c-gfs-forecast-match-without-accuracy (4 member findings; verified by agent:sonnet:run-ecosystem-map-0702).
     A statement about what the corpus says, not about whether it is true.
   status: stated

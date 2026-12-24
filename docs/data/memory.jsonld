@@ -26,7 +26,7 @@
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map",
    "name": "ASRP memory map",
    "alternateName": "Карта памяти ASRP",
-   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and hypotheses. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.",
+   "description": "Public memory map of Advanced Scientific Research Projects (ASRP): neurons, facts with source and status, curated links and suggested links. Status 'documented' (stored as proven) means a document says so, not that the claim is true; patents are applications; asrp.science is ASRP's own imprint and the journal states it is peer-reviewed; no review records are documented.",
    "keywords": [
     "knowledge graph",
     "provenance",
@@ -15548,7 +15548,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-substances"
    },
    "identifier": "art-of-dreaming-first-gates-2020.assembly-point-substances",
-   "text": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.",
+   "text": "Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-art-of-dreaming-first-gates-2020"
    },
@@ -16952,7 +16952,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy"
    },
    "identifier": "asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy",
-   "text": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.",
+   "text": "Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
@@ -16978,7 +16978,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only"
    },
    "identifier": "asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only",
-   "text": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code reports find no GMS or exchange code.",
+   "text": "Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
@@ -17238,7 +17238,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.kc-science-journal-framing-beyond-record"
    },
    "identifier": "asrp-ecosystem-map.kc-science-journal-framing-beyond-record",
-   "text": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.",
+   "text": "Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
    },
@@ -23660,7 +23660,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary"
    },
    "identifier": "crystals-chakras-article-2025.lai-2012-checked-against-primary",
-   "text": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
+   "text": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding: of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-crystals-chakras-article-2025"
    },
@@ -31642,13 +31642,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2022-12-21-mospravda-insomnia.md#press-2022-12-21-mospravda-insomnia.daylight-advice"
    },
    "identifier": "press-2022-12-21-mospravda-insomnia.daylight-advice",
-   "text": "Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; \"the earlier a person falls asleep - the better\"; see a therapist first for chronic sleep problems.",
+   "text": "Banchenko's advice in the interview: night-sleep quality depends on daytime natural light, so spend as much time outside in daylight as possible in autumn and winter; \"the earlier a person falls asleep - the better\"; see a general practitioner first (Russian \"терапевт\", a doctor; the English copy says \"therapist\") for chronic sleep problems.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-2022-12-21-mospravda-insomnia"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L17",
    "dateCreated": "2022-12-21",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-2022-12-21-mospravda-insomnia.daylight-advice",
    "sameAs": [],
    "isPartOf": {
@@ -36452,7 +36452,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.induction-leading-method-2024"
    },
    "identifier": "public-claims.induction-leading-method-2024",
-   "text": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.",
+   "text": "Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment. The paper on the method rests on self-reports, its control group is the participants who dropped out, and it reports no trial against another method.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },

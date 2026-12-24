@@ -1,7 +1,7 @@
 # ASRP memory map
 
 > Public memory map of Advanced Scientific Research Projects LLC (ASRP): 249 neurons, 1164 facts
-> with source (path:line) and status, 431 curated links and 228 hypotheses. documented means a
+> with source (path:line) and status, 431 curated links and 228 suggested links. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
 ## Read first
@@ -47,7 +47,7 @@
 - Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and hypotheses (~2.6 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~2.6 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.2 MB, raw file)
 
 ## Topic pages
@@ -115,7 +115,7 @@
   | E4 | independent replication or documented external peer review |
 
   Standard: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4
-- Weak links are hypotheses, never evidence.
+- Suggested links are weak links: hints where to look, never evidence.
 - Patent entries are applications, not granted patents; the applicants are individuals; the stage is printed with the date after which it is not confirmed.
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 - No claim here is clinically validated; nothing is medical advice.
@@ -816,7 +816,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | press-2022-01-25-fund-lucid-dream-research.what | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18 | 2022-01-18 | 2026-12-21 | — | unverifiable |
 | press-2022-02-22-future-belongs-to-dreams.what | 2026-07-10 | 2026-11-21 | — | unverifiable |
-| press-2022-12-21-mospravda-insomnia.daylight-advice | 2022-12-21 | 2026-12-21 | — | unverifiable |
+| press-2022-12-21-mospravda-insomnia.daylight-advice | 2022-12-21 | 2026-12-24 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin | 2022-12-21 | 2026-11-21 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.sber-figures | 2022-12-21 | 2026-11-21 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.spcn-2022 | 2022-12-21 | 2026-12-21 | — | unverifiable |

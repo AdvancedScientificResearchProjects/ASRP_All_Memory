@@ -650,7 +650,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
-  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  revision: 0cff896f296c661faafa873c733d5c553616947f73b540bd6e4e5c022c9f736c
   order:
   - id
   - claim
@@ -665,6 +665,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   assertion:
     claim: 'The lecture names psychoactive substances as a way of shifting the assembly point: endogenous DMT said to be produced
@@ -673,14 +674,16 @@ statements:
       unreferenced claims.'
     status: stated
     external: 'no'
-    say_en: The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
-    say_ru: В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях.
+    say_en: The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced
+      claims, not medical advice. Do not use these passages in campaigns.
+    say_ru: В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на
+      источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях.
   qualifiers:
     as_of: '2020-11-07'
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-substances@2020-11-07
   measurement: {}
   evidence:
     source:
@@ -712,6 +715,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings state that these are the lecture''s
+      unreferenced claims and not medical advice.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
   revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
   order:
@@ -1520,4 +1525,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 6c38aa9be68f1a4c5f29c183f3e32c1e5e148bb476e882b0b129ac8fba496d8e
+checksum: dfd986fc491cf10b7acb70d3b68386cb7af939126924e827372e1315f20fead5

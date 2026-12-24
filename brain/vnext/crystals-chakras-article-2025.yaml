@@ -521,7 +521,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported
-  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  revision: e8f9dfaa43d10519fb2ea867fc9613ca4faee1a24b2bab1e28fca8b5ed9909d8
   order:
   - id
   - claim
@@ -536,6 +536,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   assertion:
     claim: 'The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for
@@ -543,16 +544,18 @@ statements:
       This is the article''s account of an outside study; the article does not mention a control object or blinding.'
     status: stated
     external: caveat
-    say_en: The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow
-      and alpha activity; no control condition is described.
-    say_ru: Статья ссылается на одно небольшое стороннее ЭЭГ-исследование (20 человек, 2012), где касание кристалла сопровождалось
-      ростом медленных и альфа-волн; контрольное условие не описано.
+    say_en: The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow
+      and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, against
+      a recording without touch and with no control object, sham or blinding.
+    say_ru: По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось
+      ростом медленных и альфа-волн у 18 из 20; в самой работе энергия больше у 11, меньше у 7, без изменений у 2; сравнивали
+      с записью без касания, без контрольного предмета, имитации и ослепления.
   qualifiers:
     as_of: '2025-09-29'
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: crystals-chakras-article-2025.lai-2012-eeg-as-reported@2025-09-29
   measurement: {}
   evidence:
     source:
@@ -584,6 +587,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24: say_en and say_ru carry the numbers of the primary paper from crystals-chakras-article-2025.lai-2012-checked-against-primary.'
 - id: crystals-chakras-article-2025.vukovic-2023-as-reported
   revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
   order:
@@ -882,7 +886,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.lai-2012-checked-against-primary
-  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
+  revision: 7f510ca575d18fb0055b894cbc6c0c4190a4d5ceeb3f926135eba854f6cd6baf
   order:
   - id
   - claim
@@ -896,6 +900,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   assertion:
     claim: The article says that in Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha
@@ -905,18 +910,18 @@ statements:
       paper with no control object, sham or blinding.
     status: refuted
     external: caveat
-    say_en: 'The one EEG study the article leans on is a small 2012 conference paper without a control: of 20 men, brain-wave
-      power rose in 11, fell in 7 and did not change in 2 after touching a crystal. It shows that a careful controlled test
-      is still missing.'
-    say_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контроля:
-      из 20 мужчин мощность волн после касания кристалла выросла у 11, упала у 7 и не изменилась у 2. Оно показывает, что
-      аккуратной контролируемой проверки до сих пор нет.'
+    say_en: 'The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding:
+      of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that
+      a careful controlled test is still missing.'
+    say_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контрольного
+      предмета, имитации и ослепления: из 20 мужчин энергия волн после касания кристалла стала больше у 11, меньше у 7 и не
+      изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет.'
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -944,6 +949,8 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24: say_en and say_ru no longer say "without a control"; the paper compares with a recording
+      without touch (p. 144). The claim already had the exact wording.'
 - id: crystals-chakras-article-2025.pmc8981232-identified
   revision: 01052b71d341c5d1d8d6e868a392a4d88a70407249e58c263ca24cb51c10a1ac
   order:
@@ -1043,4 +1050,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: fadc1f04d2139c64be4ce509b0d99b081ca4c7b1973effc12fcebebf1dde3e76
+checksum: 229e7fe7a13caafe95b2a82e36f5c525667fdaa2ae113e9383a41728e1376b81

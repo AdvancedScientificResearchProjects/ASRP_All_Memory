@@ -44,8 +44,8 @@ statements:
     source:
       source_id: s-de4662255b75ea8ebb91d28275671508b0c0b491982863dad485e4e5a8dacb11
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -100,7 +100,7 @@ statements:
     - source_id: s-0ac288914c972b2b8c95cad4061ac272de997c5f3a321538f635d84f04459056
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -167,4 +167,4 @@ statements:
     note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-21
       (round 4 not_supported recheck): sample described as mainly students; group sizes and nights per Table 1 and Participants
       (MILD groups 11, 15 and 14, one night each; control 11, two non-consecutive nights).'
-checksum: c1cedaee20d47d863088e7a5bf43bdf22bc3d4cd4d9d1cc1b9a3c389310bd4d6
+checksum: 34322dcd0ceff08540939258827071e98e1bd6753751903d0c8ee2cc19816be5

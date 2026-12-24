@@ -41,7 +41,7 @@ statements:
       source_id: s-b6f175e46e435374b60a0e0ccbf2df69ee36ea9522c5983c56ca3cef355dc19c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -52,4 +52,4 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
-checksum: 0d66afba35acdc54019b2d90134adce33205748b1443656f7f46f1ec5a81cc75
+checksum: f24324b400b6bcff94898101e44d0f3e946c63fcb8d74861b75a316706d300eb

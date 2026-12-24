@@ -47,14 +47,14 @@ statements:
       source_id: s-014724bb0c22da1d23112cd4f9d4d02e36be38df071f61e91bc7567ee5d8c3f8
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -95,14 +95,14 @@ statements:
       source_id: s-014724bb0c22da1d23112cd4f9d4d02e36be38df071f61e91bc7567ee5d8c3f8
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c54319bdce2adada08df5e12fc52d3cb7d75abe2eb5bd8a623daa5d5e73bd1a2
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -145,7 +145,7 @@ statements:
       source_id: s-014724bb0c22da1d23112cd4f9d4d02e36be38df071f61e91bc7567ee5d8c3f8
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -157,4 +157,4 @@ statements:
       publisher: Springer Science and Business Media LLC
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: c83218cdbd5fcdb9df6f211273f38b8fec5c6c400c1b7ee7ed154da0e17a65f1
+checksum: 07b00493f93a2678bcd97cd61ce03a09b1de4bf1994c6f67c895eb4cbad9bc23
