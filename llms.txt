@@ -844,9 +844,9 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | press-mentions-archive-2021-2024.2021-10-14-kp-ritual | 2026-07-10 | 2026-12-24 | — | unverifiable |
 | press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum | 2021-10-27 | 2026-12-24 | — | unverifiable |
 | press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld | 2022-01-24 | 2026-11-21 | — | unverifiable |
-| press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay | 2026-07-10 | 2026-12-24 | — | unverifiable |
+| press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2022-09-23-btc-nft | 2022-09-23 | 2026-11-21 | — | unverifiable |
-| press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god | 2026-07-10 | 2026-12-24 | — | unverifiable |
+| press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day | 2023-04-27 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2023-05-17-mospravda-iq | 2023-05-17 | 2026-11-21 | — | unverifiable |

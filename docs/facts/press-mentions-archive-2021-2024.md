@@ -79,8 +79,8 @@ Item "How to Learn Lucid Dreaming", dated 2022-01-24, self-hosted only (no outsi
 
 RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L3-L11
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L11
 - **Say (EN):** Quoted as a technology expert by RZD-Partner on biometric payment (March 2022).
 - **Говорить (RU):** Процитирован как технологический эксперт «РЖД-Партнёр» о биометрической оплате (март 2022).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -108,8 +108,8 @@ Not for outside use (status: stated): Not for citing: crypto commentary, includi
 
 AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quoted as an AI researcher testing ChatGPT, on AI in religion; metadata only, live 2026-07-10.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L3-L11
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L11
 - **Say (EN):** Quoted by AiF Samara as an AI researcher (February 2023).
 - **Говорить (RU):** Процитирован «АиФ-Самара» как исследователь ИИ (февраль 2023).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

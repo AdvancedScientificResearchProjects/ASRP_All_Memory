@@ -24,10 +24,10 @@ sources:
   s-348024f2232840cd5719abf5379cf31a52eae3ccb1cbcb3b6566e4a6fc615074: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml:3-7
   s-c563723402f667dc758c6790d00ae08eec4e6cc17606a82f49ee757c8dcab2f9: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:15-44
   s-dd0ebf923e26a0141f13b2ebb1aa321eb857478a92169d57088e8aebc760a9b0: sources/press/press-mentions/how-to-learn-lucid-dreaming/meta.yaml:11
-  s-59315bd1289d038e7a84793428c8c435df530534125722a28be9b40b601e13d8: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:3-11
+  s-97694805ac73cb4142705fa36a0649e4e1aa57de7ea8fbbb727f3a9468567f22: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:11
   s-a150333e80c8c5e43d9e539b8fa55fd1d737fce5bc6de6d8dde1bafd6480dc9f: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md:3-43
   s-44d2b2e3ef9e22941f36c7de7eb9d96664e879da946345bb16f76befb0fb3105: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml:11
-  s-bb38f6a460d041b3f4b557039e346f5b6fce6868e01a3c738700926d849573c7: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:3-11
+  s-10b97b4957726cf15d77c126f681f29e476aa90f53c097728ddf0988cfbf56f6: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:11
   s-7c42edb0eae23cb8180c39b2e942fdd1b38451d1ecb92f322b7d841bc0ab4b17: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:3-7
   s-1c4fc6e68f7630657351ca1a83b51b6908ac7f84fe3f02ce589c7135bc1332f1: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/meta.yaml:11
   s-1d31590bfa65686d00aab10e5a12f0ffb8d1898813c3543049000f666fa51e0a: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:21-27
@@ -403,7 +403,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay
-  revision: 81e3b4465e6980c652ac22d3e537c78f1d2a5428f54493aec26867d5ca0b6792
+  revision: 9e6367a137740765ae8053eccae6516a98f423fd4e263feefe48607825e3d6a2
   order:
   - id
   - claim
@@ -426,17 +426,17 @@ statements:
     say_ru: Процитирован как технологический эксперт «РЖД-Партнёр» о биометрической оплате (март 2022).
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-12-24'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-59315bd1289d038e7a84793428c8c435df530534125722a28be9b40b601e13d8
+      source_id: s-97694805ac73cb4142705fa36a0649e4e1aa57de7ea8fbbb727f3a9468567f22
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -502,7 +502,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god
-  revision: bbde809480f874fbb914a8358f4683495e5868af9d79ec8797eb3ca600e148d8
+  revision: c059ae057f42db6372a8a624b00bbd9a33799954e9e440c36bd05866d60e761c
   order:
   - id
   - claim
@@ -525,17 +525,17 @@ statements:
     say_ru: Процитирован «АиФ-Самара» как исследователь ИИ (февраль 2023).
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-12-24'
+    checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-bb38f6a460d041b3f4b557039e346f5b6fce6868e01a3c738700926d849573c7
+      source_id: s-10b97b4957726cf15d77c126f681f29e476aa90f53c097728ddf0988cfbf56f6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1321,4 +1321,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: fa063a5c8a612e66e456eb15692d41d25d3a5a9776b20e2947c86759fa617034
+checksum: fcac73d004700ace61dfc457c2b4d218138e65ccd178cbf458cabdb82a50ab8d
