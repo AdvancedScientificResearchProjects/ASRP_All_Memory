@@ -891,6 +891,24 @@ def add_memory(g, tree, only=None, closed=False):
     g.read["private" if closed else "memory"] = tree.commit
 
 
+def heir(k, nodes, step):
+    """The living record at the end of a chain of replacements; None when the chain ends nowhere or in itself."""
+    seen = set()
+    while k and k not in nodes:
+        if k in seen:
+            return None
+        seen.add(k)
+        k = step(k)
+    return k or None
+
+
+def fact_aliases(cfg, rows):
+    """{retired fact: the fact that replaced it, or None} of rules/id-aliases.yaml (rules/schema.md)."""
+    rows = [r for r in rows if isinstance(r, dict) and r.get("kind") == "fact" and r.get("id")] if isinstance(rows, list) else []
+    by = {f"memory:{r['id']}": str(r.get("superseded_by") or "") for r in rows}
+    return {k: address(cfg, "memory", v) if v else None for k, v in by.items()}
+
+
 def add_registry(g, entries):
     """ADR-0016 entries: a side may name a graph address in `statement` (ADR-0018 D13)."""
     for e in entries or []:
@@ -971,6 +989,7 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
     try:
         mem = Tree(cfg.memory, "HEAD", worktree=True)
         add_memory(g, mem)
+        g.retired.update(fact_aliases(cfg, load_yaml(mem.read("rules/id-aliases.yaml"))))
         add_registry(g, load_yaml(mem.read("brain/conflicts.yaml")).get("entries"))
     except (NotChecked, OSError, yaml.YAMLError):
         g.unread["memory"] = "cannot be read"
@@ -1059,8 +1078,9 @@ def check(cfg, inputs, hub, worktree=False):
                 skipped.append(f"K29 {where(e)}: the target could not be read")
             continue
         if e.dst not in g.nodes:
-            new = g.retired.get(e.dst)
-            finds.append(f"{where(e)}: recheck, {e.dst} was retired" + (f" and replaced by {shown(new)}" if new else ""))
+            new = heir(e.dst, g.nodes, lambda k: g.retired.get(k) and address(cfg, k.split(":", 1)[0], g.retired[k]))
+            name = new if new and new.startswith("memory:") else shown(local(new) if new else g.retired.get(e.dst))
+            finds.append(f"{where(e)}: recheck, {e.dst} was retired" + (f" and replaced by {name}" if g.retired.get(e.dst) else ""))
             continue
         if e.pin:
             if not isinstance(e.pin, dict) or not COMMIT.fullmatch(str(e.pin.get("commit"))) or not isinstance(e.pin.get("sha"), dict):

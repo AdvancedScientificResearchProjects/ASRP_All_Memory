@@ -695,6 +695,33 @@ class Impact(Case):
         self.w.grounds("Study", "study", retired=[{k: v for k, v in gone.items() if k != "replaced_by"}])
         self.has(self.w.check("Hub")[0], "K30", "s-n")
 
+    def test_replaced_fact_is_a_recheck(self):
+        m = self.w.files["ASRP_All_Memory"]
+        fact = m["brain/facts/a.yaml"]["facts"][0]
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("memory:a.data"))])
+        self.clean("Hub")
+        fact["id"] = "a.new"
+        m["brain/facts/a.yaml"]["facts"][-1]["derived_from"] = ["a.new"]
+        row = lambda i, by: {"kind": "fact", "id": i, **({"superseded_by": by} if by else {})}
+        for rows in ([row("a.data", "a.new")], [row("a.data", "a.mid"), row("a.mid", "a.new")]):
+            m["rules/id-aliases.yaml"] = [{"id": "a.data", "folded_into": "b", "kind": "channel"}, *rows]
+            self.w.commit("ASRP_All_Memory")
+            e, warn, finds, *_ = self.w.check("Hub")
+            self.assertEqual(e, [], "a renamed fact does not block")
+            self.has(finds, "recheck", "memory:a.data was retired and replaced by memory:a.new")
+            self.has(warn, "K30", "retired")
+        m["rules/id-aliases.yaml"] = [row("a.data", None)]
+        self.w.commit("ASRP_All_Memory")
+        e, _, finds, *_ = self.w.check("Hub")
+        self.assertEqual([x for x in finds if x.endswith("memory:a.data was retired")], finds)
+        self.assertEqual(len(finds), 1)
+        self.assertFalse([x for x in e if x.startswith("K29")])
+        self.has(e, "K30", "s-n")
+        m["rules/id-aliases.yaml"] = [row("a.data", "z.hidden")]
+        self.w.commit("ASRP_All_Memory")
+        e, warn, finds, *_ = self.w.check("Hub")
+        self.assertNotIn("z.hidden", str((e, warn, finds)), "a fact that is not public is not named")
+
     def test_malformed_grounds_of_another_corner(self):
         self.w.grounds("Study", "study", marks={"a": 1})
         for basis in ("missing", "grounded"):

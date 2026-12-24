@@ -700,6 +700,7 @@ class Sync(Case):
     def test_words(self):
         for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
                            ("A commercial version exists.", ["money"]), ("Есть коммерческая версия.", ["money"]), ("Коммерциализация идёт.", ["money"]),
+                           ("Commerce comes later.", ["money"]),
                                           ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]),
                            ("Стало больше и болота.", []), ("The order is secure and accurate.", [])):
             self.assertEqual(S._human("a:x", G.Node("a:x", text)), want, text)
