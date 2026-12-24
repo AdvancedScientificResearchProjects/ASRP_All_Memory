@@ -408,6 +408,68 @@ statements:
     note: 'Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public
       record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with
       repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+- id: banchenko-dream-research.current-status
+  revision: 9cf4e15b810a5064913107b7e21173bf48a344e464882753a235c70ccfa670d2
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+      (2023) and dream synchronisation (2024) are published.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+      (2023) and dream synchronisation (2024) are published.
+    say_ru: Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние
+      статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-db3e81ec510c190aa772d7489c0d0234107cc26b84d54691786676dff55af466
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-fcb80c85dc87590589ca277f5e3801714d5d0e57a007f101e95fbe133883f440
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ee7e473122c74cecd0c55a247367a60193ab7e5d6f31ea95af9f26f4e74db4a0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-31efc3ba078e424994d404779cfb0a6f12585b947397a038f1392fc555e269f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
 - id: banchenko-dream-research.k-content-change
   revision: eb88ba823e9885702e760ee2d62aa69959eafaaf6b3869d7b932e9294f7e6de3
   order:
@@ -594,66 +656,4 @@ statements:
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
-- id: banchenko-dream-research.current-status
-  revision: 9cf4e15b810a5064913107b7e21173bf48a344e464882753a235c70ccfa670d2
-  order:
-  - id
-  - claim
-  - status
-  - source
-  - also
-  - as_of
-  - checked
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
-      (2023) and dream synchronisation (2024) are published.
-    status: proven
-    external: caveat
-    say_en: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
-      (2023) and dream synchronisation (2024) are published.
-    say_ru: Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние
-      статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
-  qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
-  provenance:
-    origin: agent:2026-12-24
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-db3e81ec510c190aa772d7489c0d0234107cc26b84d54691786676dff55af466
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-fcb80c85dc87590589ca277f5e3801714d5d0e57a007f101e95fbe133883f440
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-ee7e473122c74cecd0c55a247367a60193ab7e5d6f31ea95af9f26f4e74db4a0
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-31efc3ba078e424994d404779cfb0a6f12585b947397a038f1392fc555e269f5
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions: {}
-checksum: aef669afdb487dda4a280420e6360586e9fb35ac9de4e3dcb3185376f91e3422
+checksum: 5c83dc9c386a50ffc6f2979920e7b492f9d94769e48063fd7834277926618a86

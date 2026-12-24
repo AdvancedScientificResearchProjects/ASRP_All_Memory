@@ -1,6 +1,19 @@
 entity: global-forecasting-system
 visibility: public
 facts:
+- id: global-forecasting-system.current-status
+  claim: The Research Hub lists the GFS study as planned; its repository is not published.
+  status: proven
+  source: sources/research-hub/docs/studies/global-forecasting-system.md:34
+  also:
+  - sources/research-hub/docs/studies/global-forecasting-system.md:26
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists the GFS study as planned; its repository is not published.
+  say_ru: Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
+  supersedes: null
+  origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: global-forecasting-system.k-only-test-null
   claim: The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified.
@@ -26,16 +39,3 @@ facts:
     pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
   supersedes: global-forecasting-system.k-only-test-null@2026-12-07
   origin: corner:global-forecasting-system:p-only-test-null
-- id: global-forecasting-system.current-status
-  claim: The Research Hub lists the GFS study as planned; its repository is not published.
-  status: proven
-  source: sources/research-hub/docs/studies/global-forecasting-system.md:34
-  also:
-  - sources/research-hub/docs/studies/global-forecasting-system.md:26
-  as_of: '2026-12-24'
-  checked: '2026-12-24'
-  external: caveat
-  say_en: The Research Hub lists the GFS study as planned; its repository is not published.
-  say_ru: Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
-  supersedes: null
-  origin: agent:2026-12-24

@@ -8,11 +8,58 @@ metadata:
   entity: global-forecasting-system
   visibility: public
 sources:
-  s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43: https://doi.org/10.33425/2690-8077.1119
-  s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a: sources/research-hub/metadata.yaml:553
   s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c: sources/research-hub/docs/studies/global-forecasting-system.md:34
   s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66: sources/research-hub/docs/studies/global-forecasting-system.md:26
+  s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43: https://doi.org/10.33425/2690-8077.1119
+  s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a: sources/research-hub/metadata.yaml:553
 statements:
+- id: global-forecasting-system.current-status
+  revision: 549b49745482313843bb73e674ab2a170a4de37f67d9fc8546c9245838a8e4a9
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists the GFS study as planned; its repository is not published.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists the GFS study as planned; its repository is not published.
+    say_ru: Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
 - id: global-forecasting-system.k-only-test-null
   revision: 1c4283e0f5dc96456b9614bc988130b062e4fb7a3fc2c236f7f2ab12cf3dfcf9
   order:
@@ -73,51 +120,4 @@ statements:
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-- id: global-forecasting-system.current-status
-  revision: 549b49745482313843bb73e674ab2a170a4de37f67d9fc8546c9245838a8e4a9
-  order:
-  - id
-  - claim
-  - status
-  - source
-  - also
-  - as_of
-  - checked
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: The Research Hub lists the GFS study as planned; its repository is not published.
-    status: proven
-    external: caveat
-    say_en: The Research Hub lists the GFS study as planned; its repository is not published.
-    say_ru: Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
-  qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
-  provenance:
-    origin: agent:2026-12-24
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions: {}
-checksum: 50934d13c51ecb93000f37b546c2b9a1e78edba0d09728d9e55871c4a9346beb
+checksum: 20f181b533cfeff4869518bdf113429bb4ae6a1d3dd8ca373304e65c02267b8a

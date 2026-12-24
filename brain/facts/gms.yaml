@@ -13,6 +13,23 @@ facts:
   say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   supersedes: null
+- id: gms.current-status
+  claim: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
+    Development.
+  status: proven
+  source: sources/research-hub/docs/studies/gms.md:34
+  also:
+  - sources/research-hub/docs/studies/gms.md:26
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
+    Development.
+  say_ru: Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит
+    метку Development.
+  supersedes: null
+  origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: gms.k-3-whitepaper-mechanism
   claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale
@@ -45,20 +62,3 @@ facts:
     with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
   supersedes: gms.k-3-whitepaper-mechanism@2026-12-07
   origin: corner:gms:p-3-whitepaper-mechanism
-- id: gms.current-status
-  claim: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
-    Development.
-  status: proven
-  source: sources/research-hub/docs/studies/gms.md:34
-  also:
-  - sources/research-hub/docs/studies/gms.md:26
-  - https://asrp.tech/en/researches
-  as_of: '2026-12-24'
-  checked: '2026-12-24'
-  external: caveat
-  say_en: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
-    Development.
-  say_ru: Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит
-    метку Development.
-  supersedes: null
-  origin: agent:2026-12-24
