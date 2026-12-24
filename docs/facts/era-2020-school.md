@@ -41,8 +41,8 @@ The article describing the 2020 school and artifact auction (Covid-19 and creati
 
 - **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
-- **Say (EN):** The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020; dates of that layer are approximate.
-- **Говорить (RU):** Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста на хабе — 18 сентября 2020 года; даты этого слоя приблизительны.
+- **Say (EN):** The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020.
+- **Говорить (RU):** Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста на хабе — 18 сентября 2020 года.
 - **Replaces:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 

@@ -17,7 +17,7 @@ sources:
   s-8225ca29448855bafc1566f952cc44f2965d9f39df35e005f70334ef9aab7057: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
   s-14066b6bc8354cd59b5f292e6e84092de45d73fbe94e5dbc4f8c4115a691e6ce: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
   s-9549debce0acd2dd49a8d5d5c16d04fb08aadb42eae75a26c99d18fce90d3549: ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:144
-  s-f892c1ecc321b67f2e732914bd32debfc2f267b052ed8c1e8af37eaffb09d926: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:26
+  s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:14
   s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
 statements:
 - id: bob-lazar.series-account
@@ -235,7 +235,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: bob-lazar.stable-115-claim
-  revision: 4f9f7bdcd5342bc2b5bbbd00d8151984b5f9035ce444026fbc64bce2b5db2d22
+  revision: e2fecfa78355e9841b54d1062418119627f7a3cff0afbe13c31c27cdc304ac15
   order:
   - id
   - claim
@@ -275,7 +275,7 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-f892c1ecc321b67f2e732914bd32debfc2f267b052ed8c1e8af37eaffb09d926
+    - source_id: s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c
       relation: cited
       support: unknown
       availability: unknown
@@ -292,4 +292,4 @@ statements:
   disputes: []
   extensions:
     basis: testimony, contradicted by measurement (NUBASE2020 full text)
-checksum: 37a725fac40375d5a5ee30b5e7edd44c5e27490c166cbd0a3735bc6acf98a2f2
+checksum: cb4540063dbd53555ad556961f433a8ecf2068426bb52f2c44470d329bd8ab48

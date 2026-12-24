@@ -181,7 +181,7 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 
 ### `art-of-dreaming-first-gates-2020.course-shape`
 
-The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles in all (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
+The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
 
 - **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135

@@ -31,7 +31,6 @@ sources:
   s-8fc030bab67aeee58f5fb17da04c18a7defa917fa6693601f9a528565a2cdb50: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
-  s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   s-e75e7208199613822cf7815f898a9b020464b77bd6f9467404cdeda078a28e68: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/README.md#L7-L35
   s-a80dd223ff13a266fd99077b7af09de5a1520ad77320e93554402983e2cce45f: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   s-063f8f605c8f906ece555e959f16e5eb48674f7aac2ba75863144623f86972d2: sources/press/archive/README_pre-showcase_52b5a7a.md:80-88
@@ -339,7 +338,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.ot-temnoj-2025-08-10
-  revision: b503204ea506fb3b685c9fb5442f4e5b0377c12f0608eee72f2c021bda5105bb
+  revision: 8579eb32710471acc03f071a5392427f74f6665a62c47a09190a84497be04f87
   order:
   - id
   - claim
@@ -356,14 +355,15 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label
-      'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports.
+    claim: Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date
+      2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview
+      of 2025-03-12, which mentions UFO reports.
     status: stated
     external: caveat
-    say_en: The Banchenko interview about UAP on ASRP.media is dated 10 August 2025. The topic label "UAP and Cosmology" appears
-      earlier, on the Pavlov interview of 12 March 2025.
-    say_ru: Интервью Банченко об UAP на ASRP.media датировано 10 августа 2025 года. Рубрика «UAP and Cosmology» появилась
-      раньше — у интервью с Павловым от 12 марта 2025 года.
+    say_en: The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label
+      "UAP and Cosmology" is on the Pavlov interview of 12 March 2025.
+    say_ru: Интервью Банченко, где речь идёт и об UAP, датировано 10 августа 2025 года и стоит в рубрике «Lucid Dreaming».
+      Рубрика «UAP and Cosmology» — у интервью с Павловым от 12 марта 2025 года.
   qualifiers:
     as_of: '2025-08-10'
     checked: '2026-12-24'
@@ -803,7 +803,7 @@ statements:
   disputes: []
   extensions: {}
 - id: asrp-media.journal-cites-media
-  revision: 8794babb6ec375656460a8586089e99eb18341cab8689cc2419d406d1ea4d5e6
+  revision: dece06d344cb391da1f8419ee80dc96770d73c9ea0f8f44d6966d8f3b75d5bd8
   order:
   - id
   - claim
@@ -841,12 +841,6 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
@@ -2458,4 +2452,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: 1a3049f7bb838996e8d133c41eb8d83b1b635d2995743accc5197eb4d4b6cffb
+checksum: b3aec34b3cd8c4e9651a33cfe0c5718489341d6cdc5acd6df98cd51bc99828a1

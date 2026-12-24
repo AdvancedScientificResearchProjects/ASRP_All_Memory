@@ -491,15 +491,15 @@ Not for outside use (status: open): Of 31 English media texts checked on 21 Dece
 
 ### `asrp-media.ot-temnoj-2025-08-10`
 
-Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label 'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports.
+Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date 2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview of 2025-03-12, which mentions UFO reports.
 
 - **Status:** stated · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11
-- **Say (EN):** The Banchenko interview about UAP on ASRP.media is dated 10 August 2025. The topic label "UAP and Cosmology" appears earlier, on the Pavlov interview of 12 March 2025.
-- **Говорить (RU):** Интервью Банченко об UAP на ASRP.media датировано 10 августа 2025 года. Рубрика «UAP and Cosmology» появилась раньше — у интервью с Павловым от 12 марта 2025 года.
+- **Say (EN):** The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on the Pavlov interview of 12 March 2025.
+- **Говорить (RU):** Интервью Банченко, где речь идёт и об UAP, датировано 10 августа 2025 года и стоит в рубрике «Lucid Dreaming». Рубрика «UAP and Cosmology» — у интервью с Павловым от 12 марта 2025 года.
 - **Replaces:** `asrp-media.ot-temnoj-2025-08-10@2025-08-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
