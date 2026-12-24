@@ -850,9 +850,9 @@ facts:
   checked: '2026-12-24'
   external: caveat
   say_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
-    +82.81%; the 377 fields that also have a blind AI score give +84.04%. This is not a rate measurement.'
+    +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.'
   say_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
-    %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась.'
+    %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.'
   origin: agent:2026-12-21
   supersedes: hyperbolic-saccharomyces.reanalysis-count@2026-12-21
   reproduction:

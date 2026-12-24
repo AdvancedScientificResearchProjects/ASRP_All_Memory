@@ -21,7 +21,7 @@ visibility: public
 # Grivtsova stress diagnostics and management (article)
 
 ## What it is
-A 2024 journal article on a stress diagnosis and management method, with DOI 10.58372/2835-6276.1206 [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi). It was published on 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). An ASRP.media interview of 2024-12-26 with the head of the Tomsk centre describes "neurotraining with alpha rhythm", individually selected binaural-beat tracks after EEG [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what).
+A 2024 journal article on a stress diagnosis and management method, with DOI 10.58372/2835-6276.1206 [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi). It was published on 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). An ASRP.media interview of 2024-12-26 with the head of a Tomsk centre describes "neurotraining with alpha rhythm", individually selected binaural-beat tracks after EEG [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what).
 
 ## Study card
 | Field | Value |

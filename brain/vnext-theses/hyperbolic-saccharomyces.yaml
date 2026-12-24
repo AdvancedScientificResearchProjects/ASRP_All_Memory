@@ -499,7 +499,7 @@ statements:
   - id: hyperbolic-saccharomyces.reanalysis-mix#t3
     text_en: The direction depends on composition.
 - statement: hyperbolic-saccharomyces.reanalysis-count
-  revision: 0f6745925fb3ba953d4f32d76db9e29a19e1bac13f47887edbc24cc77b67adb7
+  revision: 8cb2be6020bc19f37a2ae9ce43b2b903203bfe56c0472b496069516a252ebdf3
   theses:
   - id: hyperbolic-saccharomyces.reanalysis-count#t1
     text_en: "The reported +83% image count contrast reproduces."

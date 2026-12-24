@@ -2799,8 +2799,8 @@ entries:
   new_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса;
     у пятерых таких снов было от двух до шести.
   source: https://doi.org/10.55186/2413046X_2023_8_8_414
-  reason_en: Two of the seven dreams came shortly after the course.
-  reason_ru: Два из семи снов пришлись на время вскоре после курса.
+  reason_en: Two of the seven participants had their lucid dream shortly after the course ended.
+  reason_ru: У двоих из семи участников осознанный сон был вскоре после окончания курса.
 - id: pub-banchenko-market.what-it-is
   class: value_fixed
   by: editor
@@ -2899,8 +2899,8 @@ entries:
   new_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
     четверым из восьми, всего семь снов против одного раньше.
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
-  reason_en: The paper says the member had the experience, not that the group was told about it.
-  reason_ru: Статья говорит, что у участника было такое переживание, а не что он рассказал о нём группе.
+  reason_en: The paper speaks of a vivid experience related to a train, not of a train journey.
+  reason_ru: Статья говорит о ярком переживании, связанном с поездом, а не о поездке на поезде.
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
   class: value_fixed
   by: editor
