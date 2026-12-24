@@ -115,9 +115,9 @@ facts:
   claim: 'RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko
     quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.'
   status: proven
-  source: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:3-11
+  source: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:11
   as_of: '2026-07-10'
-  checked: '2026-12-24'
+  checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Quoted as a technology expert by RZD-Partner on biometric payment (March 2022).
@@ -146,9 +146,9 @@ facts:
   claim: 'AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quoted as an AI researcher testing ChatGPT,
     on AI in religion; metadata only, live 2026-07-10.'
   status: proven
-  source: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:3-11
+  source: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:11
   as_of: '2026-07-10'
-  checked: '2026-12-24'
+  checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Quoted by AiF Samara as an AI researcher (February 2023).
