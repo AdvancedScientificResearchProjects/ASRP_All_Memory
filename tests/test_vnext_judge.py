@@ -176,6 +176,31 @@ class VNext(Base):
         self.assertEqual(vc.write(self.root), [])
         self.assertEqual((self.root / "brain/vnext/catalog.yaml").read_bytes(), before)
 
+    def test_later_thesis_verdict_keeps_the_whole_edge_verdict_in_the_copy(self):
+        (self.root / "brain/vnext-theses").mkdir()
+        (self.root / "brain/vnext-theses/catalog.yaml").write_text(yaml.safe_dump({
+            "format": "asrp.memory/vnext-theses-1", "entity": "catalog",
+            "statements": [{"statement": SID, "revision": "x", "theses": [
+                {"id": f"{SID}#t1", "text_en": "one"}, {"id": f"{SID}#t2", "text_en": "two"}]}]}), encoding="utf-8")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "theses")
+        self.append(position=1, support="partial")
+        self.append(position=1, thesis=f"{SID}#t1", support="supports")
+        self.assertEqual(vc.write(self.root), [])
+        self.assertEqual(self.edge("also", 1)["support"], "partial")
+        self.assertEqual(vc.check(self.root)[0], [])
+
+    def test_invalid_journal_reports_only_that_error(self):
+        self.append(position=1, support="partial")
+        vc.write(self.root)
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        (self.root / ve.JOURNAL).write_text("not json\n", encoding="utf-8")
+        errs, metrics = vc.check(self.root)
+        self.assertEqual(len([e for e in errs if "stale" in e]), 0)
+        self.assertTrue(any(e.startswith(ve.JOURNAL) for e in errs))
+        self.assertEqual(metrics["stale"], 0)
+
     def test_unknown_thesis_refused(self):
         with self.assertRaises(vj.Refused):
             vj.judge(self.root, args(thesis=f"{SID}#t1"))
@@ -189,12 +214,47 @@ class Refusals(VNext):
         self.assertEqual(self.journal(), self.before)
         return str(r.exception)
 
-    def test_dirty_tree(self):
+    def test_unrelated_dirty_file_is_fine_but_journal_and_copy_edits_are_not(self):
         (self.root / "stray.txt").write_text("x", encoding="utf-8")
-        self.assertIn("not clean", self.refused())
+        self.append(position=1)  # not refused
+        vc.write(self.root)
+        self.append(position=0, support="partial")  # a batch: journal and copy already changed by this session
+        rows, errs = ve.parse(self.journal())
+        self.assertEqual((len(rows), errs), (2, []))
+        vc.write(self.root)
+        self.assertEqual(vc.check(self.root)[0], [])
+        copy = self.root / "brain/vnext/catalog.yaml"
+        good = copy.read_bytes()
+        copy.write_bytes(good.replace(b"catalog.entries", b"catalog.other", 1))
+        self.assertIn("beyond verdict fields", self.refused())
+        copy.write_bytes(good)
+        git(self.root, "add", "brain", "rules")
+        git(self.root, "commit", "-q", "-m", "batch")
+        jp = self.root / ve.JOURNAL
+        jp.write_bytes(self.journal().replace(b"fable:judge", b"fable:other", 1))
+        self.assertIn("more than appended", self.refused())
+
+    def test_uncommitted_rank_edit_is_refused(self):
+        copy = self.root / "brain/vnext/catalog.yaml"
+        graph = m.load(copy.read_bytes())
+        graph["statements"][0]["rank"] = "preferred"
+        graph["checksum"] = m.digest({k: v for k, v in graph.items() if k != "checksum"})
+        copy.write_bytes(vc.header("brain/facts/catalog.yaml") + m.dump(graph))
+        self.assertIn("beyond verdict fields", self.refused())
+
+    def test_batch_link_pins_head_lines(self):
+        e1 = self.append(position=1)
+        vc.write(self.root)
+        e2 = self.append(position=2)
+        self.assertNotEqual(e1["source"], e2["source"])
+        head = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        self.assertIn(f"/blob/{head}/", e2["link"])
+        committed = subprocess.run(["git", "-C", str(self.root), "show", "HEAD:brain/vnext/catalog.yaml"],
+                                   capture_output=True, text=True).stdout.split("\n")
+        self.assertIn("source_id", committed[int(e2["source"].rsplit(":", 1)[1]) - 1])
 
     def test_unknown_targets(self):
-        self.assertIn("does not exist", self.refused(entity="nope"))
+        self.assertIn("not committed", self.refused(entity="nope"))
         self.assertIn("not in", self.refused(statement="catalog.zzz"))
         self.assertIn("no also edge", self.refused(position=9))
         self.assertIn("slot", self.refused(slot="bogus"))
@@ -232,6 +292,117 @@ class Refusals(VNext):
         self.assertEqual(r.returncode, 2)
         self.assertIn("sidecars", r.stdout)
         self.assertEqual(self.journal(), b"")
+
+
+class BaseCheck(Base):
+    """vnext_events.check_base: the journal at the merge base must be a byte prefix of the working journal."""
+    canonical = "vnext"
+
+    def setUp(self):
+        super().setUp()
+        git(self.root, "branch", "-M", "main")
+        git(self.root, "update-ref", "refs/remotes/origin/main", "HEAD")
+        (self.root / ve.JOURNAL).write_text(json.dumps({"a": 1}) + "\n", encoding="utf-8")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "base journal")
+        git(self.root, "update-ref", "refs/remotes/origin/main", "HEAD")
+        git(self.root, "checkout", "-q", "-b", "pr")
+
+    def test_append_passes_without_checkpoint(self):
+        jp = self.root / ve.JOURNAL
+        jp.write_bytes(jp.read_bytes() + b'{"b": 2}\n')
+        git(self.root, "commit", "-qam", "append")
+        errs, note = ve.check_base(self.root, env={})
+        self.assertEqual(errs, [])
+        self.assertIn("git fetch origin", note)
+
+    def test_edit_and_truncate_fail(self):
+        jp = self.root / ve.JOURNAL
+        jp.write_text('{"a": 2}\n', encoding="utf-8")
+        self.assertTrue(ve.check_base(self.root, env={})[0])
+        jp.write_bytes(b"")
+        self.assertTrue(ve.check_base(self.root, env={})[0])
+
+    def test_main_moving_on_does_not_matter(self):
+        git(self.root, "checkout", "-q", "main")
+        jp = self.root / ve.JOURNAL
+        jp.write_bytes(jp.read_bytes() + b'{"c": 3}\n')
+        git(self.root, "commit", "-qam", "other pr")
+        git(self.root, "update-ref", "refs/remotes/origin/main", "HEAD")
+        git(self.root, "checkout", "-q", "pr")
+        self.assertEqual(ve.check_base(self.root, env={})[0], [])
+
+    def test_stale_ref_hint_and_sha_in_the_error(self):
+        jp = self.root / ve.JOURNAL
+        jp.write_text('{"a": 2}\n', encoding="utf-8")
+        errs, note = ve.check_base(self.root, env={})
+        self.assertIn("merge base", errs[0])
+        self.assertIn("git fetch origin", errs[0])
+        self.assertRegex(note, r"merge base [0-9a-f]{8}")
+
+    def fake_remote(self, journal):
+        """A bare repo whose `main` holds `journal`; the work repo gets it as origin."""
+        remote = Path(self.tmp.name + "-remote")
+        self.addCleanup(lambda: __import__("shutil").rmtree(remote, ignore_errors=True))
+        subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True, capture_output=True)
+        w = Path(self.tmp.name + "-w")
+        self.addCleanup(lambda: __import__("shutil").rmtree(w, ignore_errors=True))
+        subprocess.run(["git", "init", "-q", str(w)], check=True, capture_output=True)
+        (w / ve.JOURNAL).parent.mkdir(parents=True)
+        (w / ve.JOURNAL).write_bytes(journal)
+        git(w, "add", "-A")
+        git(w, "commit", "-q", "-m", "m")
+        git(w, "push", "-q", str(remote), "HEAD:refs/heads/main")
+        sha = subprocess.run(["git", "-C", str(w), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        subprocess.run(["git", "-C", str(self.root), "remote", "remove", "origin"], capture_output=True)
+        git(self.root, "remote", "add", "origin", str(remote))
+        git(self.root, "update-ref", "-d", "refs/remotes/origin/main")  # CI-like: no local ref, shallow
+        return sha
+
+    def test_ci_pull_request_fetches_the_base_tip(self):
+        jp = self.root / ve.JOURNAL
+        self.fake_remote(b'{"a": 1}\n{"L3": 3}\n')  # main has a line this PR branch has never seen
+        env = {"GITHUB_ACTIONS": "true", "GITHUB_BASE_REF": "main"}
+        jp.write_bytes(b'{"a": 1}\n{"L3": 3}\n{"b": 2}\n')  # merge ref: main's lines plus an append
+        errs, note = ve.check_base(self.root, env=env)
+        self.assertEqual(errs, [])
+        self.assertIn("verified against origin/main", note)
+        jp.write_bytes(b'{"a": 1}\n{"L3": 4}\n')  # an edit of a line the local refs knew nothing about
+        errs, _ = ve.check_base(self.root, env=env)
+        self.assertTrue(errs and "origin/main" in errs[0])
+
+    def test_ci_push_uses_the_before_sha(self):
+        sha = self.fake_remote(b'{"a": 1}\n')
+        ev = Path(self.tmp.name) / "event.json"
+        ev.write_text(json.dumps({"before": sha}), encoding="utf-8")
+        env = {"GITHUB_ACTIONS": "true", "GITHUB_EVENT_PATH": str(ev)}
+        jp = self.root / ve.JOURNAL
+        jp.write_bytes(b'{"a": 1}\n{"b": 2}\n')
+        self.assertEqual(ve.check_base(self.root, env=env)[0], [])
+        jp.write_bytes(b'{"a": 9}\n')
+        self.assertTrue(ve.check_base(self.root, env=env)[0])
+        ev.write_text(json.dumps({"before": "0" * 40}), encoding="utf-8")
+        errs, note = ve.check_base(self.root, env=env)
+        self.assertEqual(errs, [])
+        self.assertIn("skipped", note)
+
+    def test_ci_fetch_failure_is_a_warning(self):
+        subprocess.run(["git", "-C", str(self.root), "remote", "remove", "origin"], capture_output=True)
+        git(self.root, "remote", "add", "origin", str(Path(self.tmp.name) / "nowhere"))
+        errs, note = ve.check_base(self.root, env={"GITHUB_ACTIONS": "true", "GITHUB_BASE_REF": "main"})
+        self.assertEqual(errs, [])
+        self.assertIn("could not fetch", note)
+
+    def test_ci_without_a_usable_event_skips(self):
+        errs, note = ve.check_base(self.root, env={"GITHUB_ACTIONS": "true"})
+        self.assertEqual(errs, [])
+        self.assertIn("skipped", note)
+
+    def test_no_history_skips_with_a_note(self):
+        git(self.root, "update-ref", "-d", "refs/remotes/origin/main")
+        errs, note = ve.check_base(self.root, env={})
+        self.assertEqual(errs, [])
+        self.assertIn("skipped", note)
 
 
 class Real(unittest.TestCase):

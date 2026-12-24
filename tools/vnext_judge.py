@@ -8,15 +8,17 @@
 
 Computes occurrence, occurrences, claim_sha, thesis_sha, source_id and revision from the current copy brain/vnext/<entity>.yaml,
 sets recorded = date = today and link = blob/<HEAD>/brain/vnext/<entity>.yaml#L<line of the judged edge>.
-Validates the new event together with the existing journal (vnext_events) before writing. Refuses a dirty working tree
-(the link pins HEAD, the line must be the committed one) and refuses while rules/vnext-switch.yaml says canonical: v2
-(until the switch verdicts go to brain/vnext-support/ sidecars). After appending it regenerates the copy
-(vnext_corpus.write) and prints the CHECKPOINTS pair to add to tools/vnext_events.py.
+Validates the new event together with the existing journal (vnext_events) before writing. The link pins HEAD, so the judged
+copy file and the journal must be as committed except for this session's own work: the journal may only have grown by appended
+events, and the copy may differ from HEAD only in verdict fields and checksum (the edge lines do not move). Several verdicts can
+therefore be appended before one commit. Other uncommitted files do not matter. Refuses while rules/vnext-switch.yaml says
+canonical: v2 (until the switch verdicts go to brain/vnext-support/ sidecars). After appending it regenerates the copy
+(vnext_corpus.write). No CHECKPOINTS edit is needed: CI checks the journal against the merge base (vnext_events.check_base).
 Reads only the public tree; private/ is never opened.
 """
 import argparse
+import copy
 import datetime
-import hashlib
 import json
 import subprocess
 import sys
@@ -64,7 +66,46 @@ def edge_line(text, statement, slot, position):
     return None
 
 
-def new_event(root, a, head, today, taken):
+def _without_edge_verdicts(doc):
+    """The copy graph with only the edge verdict fields (support, availability, inferred) and checksum reset. rank stays."""
+    doc = copy.deepcopy(doc)
+    doc["checksum"] = None
+    for st in doc.get("statements") or []:
+        ev = st.get("evidence") or {}
+        edges = ([ev["source"]] if isinstance(ev.get("source"), dict) else []) + [e for e in ev.get("also") or [] if isinstance(e, dict)]
+        for e in edges:
+            e.update(support="unknown", availability="unknown", inferred=None)
+    return doc
+
+
+def check_tree(root, entity):
+    """Refuse unless the journal and the judged copy file are as at HEAD apart from this session's appended verdicts.
+    -> the copy text at HEAD (the link line is taken from it)."""
+    jp = root / ve.JOURNAL
+    new = jp.read_bytes() if jp.is_file() else b""
+    if not new.startswith(ve.committed_journal(root)):
+        raise Refused(f"{ve.JOURNAL} differs from HEAD by more than appended events; commit or restore it first")
+    rel = f"{ve.COPY}/{entity}.yaml"
+    try:
+        head_text = _git(root, "show", f"HEAD:{rel}")
+    except Refused:
+        raise Refused(f"{rel} is not committed at HEAD") from None
+    p = root / rel
+    if not p.is_file():
+        raise Refused(f"{rel} does not exist")
+    text = p.read_text(encoding="utf-8")
+    if text != head_text:
+        try:
+            a_, b_ = yaml.safe_load(head_text), yaml.safe_load(text)
+            same = _without_edge_verdicts(a_) == _without_edge_verdicts(b_)
+        except Exception:  # noqa: BLE001 - any unreadable copy is a refusal
+            same = False
+        if not same:
+            raise Refused(f"{rel} has uncommitted changes beyond verdict fields; commit or restore it first (the link pins HEAD)")
+    return head_text
+
+
+def new_event(root, a, head, today, taken, head_text=None):
     """-> event dict. Raises Refused with the reason."""
     if a.slot not in ("source", "also"):
         raise Refused("slot must be source or also")
@@ -83,7 +124,7 @@ def new_event(root, a, head, today, taken):
     sid = hit[0][1]
     occ = sum(1 for p_, s in edges if p_ <= a.position and s == sid)
     total = sum(1 for _, s in edges if s == sid)
-    line = edge_line(text, a.statement, a.slot, a.position)
+    line = edge_line(head_text if head_text is not None else text, a.statement, a.slot, a.position)
     if line is None:
         raise Refused("cannot locate the edge line in the copy")
     thesis_sha = None
@@ -119,8 +160,9 @@ def judge(root, a, today=None):
     today = today or datetime.date.today()
     if vc.switch(root)[0] != "vnext":
         raise Refused("rules/vnext-switch.yaml says canonical: v2; use brain/vnext-support/ sidecars (tools/vnext_support.py) until the switch")
-    if _git(root, "status", "--porcelain").strip():
-        raise Refused("working tree is not clean; commit or stash first (the link pins HEAD)")
+    if a.slot not in ("source", "also"):
+        raise Refused("slot must be source or also")
+    head_text = check_tree(root, a.entity)
     head = _git(root, "rev-parse", "HEAD").strip()
     jp = root / ve.JOURNAL
     raw = jp.read_bytes() if jp.is_file() else b""
@@ -128,7 +170,7 @@ def judge(root, a, today=None):
     errs += ve.validate(rows, today)
     if errs:
         raise Refused(f"{ve.JOURNAL} is invalid: {errs[0]}")
-    e = new_event(root, a, head, today.isoformat(), {r["id"] for _, r in rows})
+    e = new_event(root, a, head, today.isoformat(), {r["id"] for _, r in rows}, head_text)
     errs = ve.validate(rows + [(len(rows) + 1, e)], today)
     if errs:
         raise Refused(f"event is invalid: {errs[-1]}")
@@ -169,7 +211,7 @@ def main(argv=None):
     errs = vc.write(root)
     for x in errs:
         print("ERROR", x)
-    print(f"appended {e['id']}; add to CHECKPOINTS in tools/vnext_events.py: ({len(data)}, \"{hashlib.sha256(data).hexdigest()}\")")
+    print(f"appended {e['id']}")
     return 1 if errs else 0
 
 

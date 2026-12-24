@@ -6,15 +6,18 @@
     python3 tools/vnext_events.py             # validate the journal, print counts
     python3 tools/vnext_events.py --orphans   # list events that no longer match an edge; exit 0
 
-validate(rows) -> errors; verify_prefix(raw) -> errors (append-only via CHECKPOINTS);
+validate(rows) -> errors; verify_prefix(raw) -> errors (milestone CHECKPOINTS); check_base(root) -> (errors, note);
 replay(rows, index, aliases) -> (state, orphans). A missing or empty journal is valid.
 Reads only the public tree (brain/vnext/, rules/id-aliases.yaml). private/ is never opened.
-Also called from tools/check.py --schema (validation only; the journal does not affect levels or ranks).
+Also called from tools/check.py --schema (validation only; the journal does not affect levels or ranks)
+check_base (append-only against the merge base, needs git history) is called from check.py only.
 """
 import datetime
 import hashlib
 import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -41,7 +44,8 @@ SOURCE = re.compile(r"^(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s:#]+
 LINK = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/[0-9a-f]{40}/"
                   r"(?P<path>brain/(?:vnext-support|vnext)/(?!.*\.\.)[^\s#]+)#L(?P<line>[1-9][0-9]*)$")
 
-# Append a checkpoint (byte length, SHA-256) for each accepted batch, as in tools/evolution.py. Older prefixes must still match.
+# Milestones only (for example the P8 import): (byte length, SHA-256) of an accepted prefix. Routine verdicts append without
+# touching this list; their append-only property is checked against the merge base (check_base). Older prefixes must still match.
 CHECKPOINTS = []
 
 
@@ -185,18 +189,76 @@ def validate(rows, today=None):
 
 
 def verify_prefix(raw, checkpoints=None):
-    """Append-only: every accepted prefix keeps its hash, the file ends at the last checkpoint."""
+    """Milestones: every listed prefix keeps its hash. Bytes after the last checkpoint are allowed (see check_base)."""
     cps = CHECKPOINTS if checkpoints is None else checkpoints
-    errs = []
     for length, expected in cps:
-        if hashlib.sha256(raw[:length]).hexdigest() != expected:
-            errs.append("accepted edge event history changed")
-            break
+        if hashlib.sha256(raw[:length]).hexdigest() != expected or len(raw) < length:
+            return ["accepted edge event history changed"]
+    return []
+
+
+def _git(root, *args):
+    try:
+        r = subprocess.run(["git", "-C", str(root), *args], capture_output=True)
+    except OSError:
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def _prefix_errors(root, old, label):
+    p = Path(root) / JOURNAL
+    new = p.read_bytes() if p.is_file() else b""
+    if new.startswith(old):
+        return []
+    return [f"{JOURNAL}: the journal at {label} is not a prefix of this journal (history edited, only appends are allowed)"]
+
+
+def _ci_base(root, env):
+    """In GitHub Actions: one cheap fetch of the base tip. -> (journal bytes at the base, label) or (None, warning).
+    Pull request: the checkout is the merge ref, so the working journal already holds main's lines; compare with the base tip.
+    Push: the `before` SHA of the event (all zeros: a new branch, nothing to compare)."""
+    ref = env.get("GITHUB_BASE_REF")
+    if ref:
+        what = f"origin/{ref}"
     else:
-        last = cps[-1][0] if cps else 0
-        if len(raw) != last:
-            errs.append("append a checkpoint for the new batch" if len(raw) > last else "accepted edge event history changed")
-    return errs
+        try:
+            before = json.loads(Path(env["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8")).get("before")
+        except (KeyError, OSError, ValueError, AttributeError):
+            before = None
+        if not isinstance(before, str) or not re.fullmatch(r"[0-9a-f]{40}", before):
+            return None, "vnext-edge-events: append-only check skipped (CI event has no base ref and no usable `before` SHA)"
+        if set(before) == {"0"}:
+            return None, "vnext-edge-events: append-only check skipped (new branch, `before` is all zeros)"
+        ref = what = before
+    if _git(root, "fetch", "--quiet", "--depth=1", "origin", ref) is None:
+        return None, f"vnext-edge-events: append-only check skipped (could not fetch {what} in CI)"
+    sha = (_git(root, "rev-parse", "FETCH_HEAD") or b"").decode().strip()
+    return _git(root, "show", f"FETCH_HEAD:{JOURNAL}") or b"", f"{what} {sha[:8]}"
+
+
+def check_base(root, ref="origin/main", env=None):
+    """Append-only without checkpoints: the journal at the base must be a byte prefix of the working journal.
+    -> (errors, note). note is a message when the check was skipped or only as fresh as the local `ref`.
+    In CI (GITHUB_ACTIONS) the base tip is fetched (depth 1, no workflow change); elsewhere the merge base with the local `ref`
+    is used, with no network: run `git fetch origin` first, or a stale ref lets an edit of a newer line pass."""
+    env = os.environ if env is None else env
+    if env.get("GITHUB_ACTIONS"):
+        old, label = _ci_base(root, env)
+        if old is None:
+            return [], label
+        errs = _prefix_errors(root, old, label)
+        return errs, (None if errs else f"vnext-edge-events: append-only verified against {label} (CI fetch)")
+    base = (_git(root, "merge-base", "HEAD", ref) or b"").decode().strip()
+    if not base:
+        return [], f"vnext-edge-events: append-only check against {ref} skipped (no merge base: shallow clone or no {ref}; run git fetch origin)"
+    errs = _prefix_errors(root, _git(root, "show", f"{base}:{JOURNAL}") or b"", f"merge base {base[:8]} with {ref}")
+    hint = f"vnext-edge-events: append-only checked against merge base {base[:8]} with local {ref}; run `git fetch origin` first so the ref is current"
+    return [e + "; run git fetch origin if the ref is stale" for e in errs], hint
+
+
+def committed_journal(root):
+    """Journal bytes at HEAD (empty when absent)."""
+    return _git(root, "show", f"HEAD:{JOURNAL}") or b""
 
 
 def edge_index(docs, theses=None):

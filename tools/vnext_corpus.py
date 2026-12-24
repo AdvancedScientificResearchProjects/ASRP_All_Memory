@@ -133,7 +133,9 @@ def journal_state(root, graphs):
     if errs:
         return {}, [f"{ve.JOURNAL}: {e}" for e in errs[:20]]
     index = ve.edge_index(graphs, ve.load_theses(root))
-    state, _ = ve.replay([r for _, r in rows], index, ve.load_aliases(root))
+    # Only whole-edge events: a later per-thesis event on the same edge must not reset the edge's whole-edge verdict in the copy
+    # (replay would drop it because the latest event decides the mode). The copy has no thesis representation yet.
+    state, _ = ve.replay([r for _, r in rows if r["thesis"] is None], index, ve.load_aliases(root))
     return state, []
 
 
@@ -226,6 +228,7 @@ def check(root=ROOT):
     canon, serrs = switch(root)
     errs += serrs
     vnext = canon == "vnext"
+    jbad = vnext and any(e.startswith(f"{ve.JOURNAL}:") for e in errs)  # one cause, one error: no stale copy per document
     emit_bad = 0
     copies = {p.relative_to(root).as_posix(): p for p in (root / COPY).iterdir() if p.is_file() or p.is_symlink()} \
         if (root / COPY).is_dir() else {}
@@ -238,7 +241,7 @@ def check(root=ROOT):
             continue
         committed = copies[c].read_bytes()
         problems = []
-        if committed != d["wire"]:
+        if committed != d["wire"] and not jbad:
             stale += 1
             problems.append("stale copy" + (" (not materialize(forward(brain/facts), replay(journal)))" if vnext else ""))
         try:
