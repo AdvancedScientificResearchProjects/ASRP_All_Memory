@@ -1706,8 +1706,8 @@ def render(review_as_of=None) -> dict[Path, str]:
     mj = memory_json(D)
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
-    out.update(grounds_state.public_files(ROOT))  # ADR-0018 D8: docs/data/grounds.json follows from the committed snapshot
     out.update({ROOT / p: t for p, t in release_diff.data_files(ROOT).items()})
+    out.update(grounds_state.public_files(ROOT))  # ADR-0018 D8: docs/data/grounds.json follows from the committed snapshot
     out.update(fact_pages(D))
     out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
