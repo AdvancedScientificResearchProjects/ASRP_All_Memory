@@ -610,7 +610,7 @@ def check(root=ROOT):
             warn.append(f"{u}: did not open twice, or its registry has no entry; look and run --confirm-gone")
     missing = sorted(set(cited) - set(urls))
     if missing:
-        warn.append(f"{len(missing)} cited addresses without a record (run tools/archive_sources.py --new), first: {missing[0]}")
+        err.append(f"{FILE}: {len(missing)} cited addresses without a record: run python3 tools/archive_sources.py --new (network). First: {missing[0]}")
     return err, warn
 
 
