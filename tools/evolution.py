@@ -293,6 +293,62 @@ def replay(events, at, disclosure="unknown", about=None):
                 revision=version, edges=edges, events=sorted(types))
 
 
+def period(rows, at, about, disclosure):
+    """Valid time of one claim as known on `at`: what holds on `about`, its bounds, and since when that is on record."""
+    state = replay(rows, at, disclosure, about)
+    current = [e for e in rows if e["recorded"] <= at and e["revision"] == state.get("revision")]
+    removed = {e["target"] for e in current if e["event"] in {"corrected", "retracted"}}
+    active = sorted((e for e in current if e["id"] not in removed), key=lambda e: e["date"])
+    out = {"life": state["life"]}
+    for field in ("valid_from", "until", "historical"):
+        source = next((e for e in reversed(active) if field in e), None)
+        if source:
+            out[field] = source[field]
+            out["period_on_record_since"] = max(out.get("period_on_record_since", ""), source["recorded"])
+    return out
+
+
+def known(repo, ref, events, fact_id, at, about=None):
+    """ADR-0019 D1: what memory said about a fact on day `at` (UTC) and what it says now.
+    Wording from git, valid time from the journal. The answer to a missing record is "no public record", never "false"."""
+    import check_quotations
+    import fact_versions
+    import release_diff
+    day(at)
+    about = at if about is None else about
+    day(about)
+    nothing = "no public record on that day"
+    out = {"fact": fact_id, "at": at, "about": about, "then": nothing, "now": "no public record"}
+    current = repo.snapshot(ref).get(fact_id)
+    if current is None:
+        return out
+    rows = fact_versions.history(repo, ref)[fact_id]
+    events = [e for e in events if e["claim"] == fact_id]
+    past = [r for r in rows if r["recorded"][:10] <= at]
+
+    def shown(row, fact, cutoff, wording=True):
+        part = {"recorded": row["recorded"], "commit": row["commit"], "status": fact["status"], "as_of": fact.get("as_of")}
+        if wording:
+            for lang, ru in (("say_en", False), ("say_ru", True)):
+                part[lang] = check_quotations.verdict(fact, ru) + (check_quotations.say_text(fact, ru) or "")
+        else:
+            part["wording"] = "not repeated: closed to outside use or not public since then, or wrong about someone else's work"
+        return part | period(events, cutoff, about, fact["external"])
+
+    latest = max([at, *(e["recorded"] for e in events)])
+    out["now"] = shown(rows[-1], current[0], latest)
+    if past and past[-1]["state"] == "present":
+        row = past[-1]
+        # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
+        # closed to outside use or left the public tree at any time since (ADR-0019 D5).
+        same = row is rows[-1]
+        # Nor is an old wording that a list of changes marks as wrong about someone else's work.
+        others = any(isinstance(e, dict) and e.get("id") == fact_id and "others" in e
+                     for doc in release_diff.load(repo.root).values() if isinstance(doc, dict) for e in doc.get("entries") or [])
+        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or others))
+    return out
+
+
 def record_dates(fact, cutoff, tr):
     """Keep the precision of the current fact, even if it only names a month or year."""
     value = str(fact.get("as_of") or "")
@@ -379,6 +435,7 @@ CHECKPOINTS = [
     (38319, "cf9d0b1289fa0edba52fac5338335957ef00cc81b3ebee673bc53519f43d18d0"),
     (38803, "c7614d4964b5aaf37148be937f3be8d49bab3cef271172eefd6cf969120a74e2"),
     (39287, "847009bd5a3934c4bcd845b2cd9cd9d20b4d190700ce6e2ce11effde502e7083"),
+    (39761, "302cb4a3dd61df98c54e2159d110f10ca89c636c0a3ea8bdf9642f23d1dcd5a0"),
 ]
 
 
@@ -395,10 +452,22 @@ if __name__ == "__main__":
     parser.add_argument("--base", type=Path, help="previous accepted JSONL")
     parser.add_argument("--at", help="as known on YYYY-MM-DD")
     parser.add_argument("--about", help="true on YYYY-MM-DD (valid time); --at by default")
+    parser.add_argument("--fact", metavar="ID", help="what memory said about this fact on --at and what it says now; needs git history")
+    parser.add_argument("--ref", help="with --fact: branch to read, origin/main by default")
     args = parser.parse_args()
     path = Path(__file__).resolve().parents[1] / "brain/evidence-events.jsonl"
     rows = journal(path, args.base.read_bytes() if args.base else b"")
     verify_prefix(path)
+    if args.fact:
+        import fact_versions
+        try:
+            with fact_versions.Repo() as repo:
+                answer = known(repo, args.ref or fact_versions.default_ref(repo), rows, args.fact,
+                               args.at or date.today().isoformat(), args.about)
+        except (fact_versions.Problem, ValueError) as exc:
+            parser.exit(2, f"evolution: {exc}\n")
+        print(json.dumps(answer, ensure_ascii=False, indent=1))
+        raise SystemExit(0)
     cutoff = args.at or max(e["recorded"] for e in rows)
     for key in sorted({e["claim"] for e in rows}):
         group = [e for e in rows if e["claim"] == key]

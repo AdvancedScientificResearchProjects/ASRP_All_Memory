@@ -25,6 +25,7 @@ unset)"), conflicts_index prints "conflicts_index skipped: no base history (shal
 (tests/test_project_events.py) skip with a printed reason when the checkout is shallow. Locally none of this runs by default
 (developer speed); `--with-tests` adds (1). Any other flag after `--schema` is an error (exit 2). Recursion guard: the tests
 run with ASRP_CHECK_IN_PYTEST=1; with that value the extras are off, so tests that call check.py do not start the suite again.
+The suite also gets ASRP_FULL_SUITE=1: schema() called by a test then skips the test modules that the suite runs itself.
 Timings are printed per step.
 
 Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
@@ -62,6 +63,7 @@ EXCLUDED = _excluded_re()
 
 
 ROOT = Path(__file__).resolve().parent.parent
+IN_SUITE = "ASRP_FULL_SUITE"  # set to 1 only by ci_extras for the run of all tests
 KINDS = set("""company legal-entity direction idea concept method project product study work patent-application
 ip-record person organization grant-application event era channel flow finding""".split())
 STATUS = {"proven", "stated", "open", "refuted"}
@@ -417,6 +419,15 @@ def evidence_events_check(warn):
     return []
 
 
+def release_check(warn):
+    """ADR-0019 D5, D7: lists of changes brain/changes/ and reader test results brain/eval/."""
+    import release_diff
+    import release_gate
+    errs, warns = release_diff.check(ROOT)
+    warn.extend(f"release: {m}" for m in warns)
+    return [f"release: {m}" for m in errs or release_gate.check(ROOT)]
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -441,6 +452,13 @@ def vnext_support_check(warn):
     e, w = vnext_support.check(ROOT)
     warn.extend(f"vnext-support: {m}" for m in w)
     return [f"vnext-support: {m}" for m in e]
+
+
+def nested_tests(pattern):
+    """Test modules that belong to a schema check. The full suite runs them itself, so its own calls of schema() do not repeat them."""
+    if os.environ.get(IN_SUITE) == "1":
+        return 0
+    return subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", pattern], cwd=ROOT).returncode
 
 
 def schema():
@@ -639,8 +657,7 @@ def schema():
     cerr, ncon = conflicts(fids, fext, fvis)
     err.extend(cerr)
     if not err:
-        if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
-                           "-p", "test_fact_metadata.py"], cwd=ROOT).returncode:
+        if nested_tests("test_fact_metadata.py"):
             err.append("ADR-0010 fact metadata checks failed")
         # ADR-0014 whole-corpus round trip: vnext_corpus.check below (tests/test_migrate_vnext_corpus.py shares its file set)
         import check_constraints
@@ -651,6 +668,7 @@ def schema():
     import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(evidence_events_check(warn))
+    err.extend(release_check(warn))
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
@@ -669,18 +687,16 @@ def schema():
     gerr, gwarn = grounds_state.verify(ROOT)
     err.extend(gerr)
     warn.extend(gwarn)
-    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", "test_grounds*.py"], cwd=ROOT).returncode:
+    if nested_tests("test_grounds*.py"):
         err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")
-    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
-                       "-p", "test_history_routes.py"], cwd=ROOT).returncode:
+    if nested_tests("test_history_routes.py"):
         err.append("study and hypothesis history checks failed")
-    if subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests",
-                       "-p", "test_evolution.py"], cwd=ROOT).returncode:
+    if nested_tests("test_evolution.py"):
         err.append("evidence replay checks failed")
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
@@ -751,7 +767,7 @@ def ci_extras(argv, env=None):
         t = time.time()
         try:
             rc = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=ROOT,
-                                env={**env, "ASRP_CHECK_IN_PYTEST": "1"}, timeout=1200).returncode
+                                env={**env, "ASRP_CHECK_IN_PYTEST": "1", IN_SUITE: "1"}, timeout=1200).returncode
         except subprocess.TimeoutExpired:
             rc = None
             errs.append("unit tests timed out after 1200 s (python3 -m unittest discover -s tests)")
