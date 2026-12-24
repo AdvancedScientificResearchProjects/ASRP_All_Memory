@@ -279,7 +279,7 @@ class Book:
     def replacement(self, e):
         """Key of the record that stands for a retired target, or None."""
         by = self.g.retired.get
-        return S.heir(e.dst, self.g.nodes, lambda k: G.address(self.cfg, k.split(":", 1)[0], by(k)) if by(k) else None)
+        return G.heir(e.dst, self.g.nodes, lambda k: G.address(self.cfg, k.split(":", 1)[0], by(k)) if by(k) else None)
 
     def marks(self, key):
         """Public marks of an announcement whose ground weakened (D13)."""
