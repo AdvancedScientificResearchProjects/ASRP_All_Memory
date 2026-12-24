@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: deea5dd2effa056ea0ba4f110faa4d97f8ffd83e
+to: 3bedbbb649317312b7a2c55da738c7bd852bdeb6
 scope: full
 counted:
   source_changed: 253
@@ -2431,10 +2431,6 @@ entries:
   - stated
   - stated
   key: 857168eb17c0f360712ac479f3134d3790cc2c1b937cf2e688e20e2800c22d53
-  old_en: The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow
-    and alpha activity; no control condition is described.
-  old_ru: Статья ссылается на одно небольшое стороннее ЭЭГ-исследование (20 человек, 2012), где касание кристалла сопровождалось
-    ростом медленных и альфа-волн; контрольное условие не описано.
   new_en: The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and
     alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, against a
     recording without touch and with no control object, sham or blinding.
@@ -2446,6 +2442,7 @@ entries:
     This is no evidence of an effect of crystals.
   reason_ru: В работе есть сравнение с записью без касания; нет контрольного предмета, имитации и ослепления. Это не доказывает
     действия кристаллов.
+  withheld: true
 - id: crystals-chakras-article-2025.outside-sources
   class: weakened
   by: editor
@@ -5281,7 +5278,7 @@ entries:
   reason_ru: В аннотации есть предварительные измерения на растениях; нет именно результата рандомизированного сравнения на
     растениях.
 - id: pub-chrono-regulatory.caveat-yeast-ch17
-  class: clarified
+  class: weakened
   by: editor
   external: caveat
   status:
@@ -5294,6 +5291,8 @@ entries:
     order.
   new_ru: Для дрожжей показатель CH17 +83% — разница в счёте клеток на снимках в двух из трёх циклов. В первом порядок обратный.
   source: https://doi.org/10.66082/asrp-2026-003
+  reason_en: The +83% is now described as a difference in image cell counts, not as an effect.
+  reason_ru: Теперь +83% описаны как разница в счёте клеток на снимках, а не как эффект.
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
   class: weakened
   by: editor
@@ -6476,9 +6475,9 @@ entries:
     об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения
     сообщил 1 из 11, сигналом никто не подтвердил.
   source: https://doi.org/10.3389/fpsyg.2020.01383
+  withheld: true
   reason_en: Practice lasted 30 or 60 minutes, not always an hour; one of the three MILD groups had lower rates, 36% and 14%.
   reason_ru: 'Практика длилась 30 или 60 минут, а не всегда час; в одной из трёх групп MILD доли были ниже: 36% и 14%.'
-  withheld: true
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading
   class: value_fixed
   by: editor
@@ -6492,9 +6491,9 @@ entries:
   new_ru: 'Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в
     контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой.'
   source: https://doi.org/10.3389/fpsyg.2020.01383
+  withheld: true
   reason_en: The paper shows one night for each MILD group and two nights for the control group of 11.
   reason_ru: По статье в каждой группе MILD была одна ночь, а в контрольной из 11 человек две.
-  withheld: true
 - id: ref-french-2001-crystal-power.finding
   class: weakened
   by: editor
@@ -6620,9 +6619,9 @@ entries:
   new_ru: Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др.,
     1981.
   source: https://doi.org/10.1017/S0140525X00574020
+  withheld: true
   reason_en: The publisher lists the 2000 item as a Brief Report; the experiment is cited to the 1981 paper.
   reason_ru: Издатель относит публикацию 2000 года к кратким сообщениям; для эксперимента ссылка дана на статью 1981 года.
-  withheld: true
 - id: ref-pavlov-2020-vacuum-diode.finding
   class: weakened
   by: editor
@@ -6670,14 +6669,14 @@ entries:
   status:
   - proven
   - proven
-  key: dd3af6578e70b8551e7aa0fff545a2f3bebe4270c6cdc111810e2f17b9720432
+  key: 9a73a6de20bbddadabe8bd5b3e31b988ef3adb587a4370165b0b623710f88e8d
   old_en: A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast
     to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers.
   old_ru: Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем
     нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
   new_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The
     paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski
-    disputed them in a 2002 reply.
+    disputed these estimates in a 2002 reply.
   new_ru: 'По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод
     статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили
     эти оценки в ответе 2002 года.'
