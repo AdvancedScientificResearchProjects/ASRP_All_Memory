@@ -562,7 +562,7 @@ Not for outside use (status: stated): The teaching that a species Totem withdraw
 The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/CHANGELOG.md#L20
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L20
 - **Say (EN):** The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.
 - **Говорить (RU):** Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих лиц лицензия не распространяется.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

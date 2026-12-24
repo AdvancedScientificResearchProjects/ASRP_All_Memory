@@ -51,8 +51,27 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Body Food System</b> (2)</summary>
+<details><summary><b>ASRP.exchange / ASRP Market</b> (1)</summary>
 
+- The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented. (caveat) <sub>[asrp-exchange.current-status](../../docs/facts/asrp-exchange.md#asrp-exchange.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRP.fashion</b> (1)</summary>
+
+- A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented. (caveat) <sub>[asrp-fashion.current-status](../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRPshop</b> (1)</summary>
+
+- The ecosystem map lists the shop as planned, technical launch pending. (caveat) <sub>[asrp-shop.current-status](../../docs/facts/asrp-shop.md#asrp-shop.current-status)</sub>
+
+</details>
+
+<details><summary><b>Body Food System</b> (3)</summary>
+
+- A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in a later phase; no product, service or data set is documented. (caveat) <sub>[body-food-system.current-status](../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
 - Body Food System dates from 2018 and was publicly described in 2021. (caveat) <sub>[body-food-system.first-appearance](../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
 - Body Food System is an ASRP nutrition concept from 2018, separate from GFS. (caveat) <sub>[body-food-system.origin-answers-open-question](../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
 
@@ -64,8 +83,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Kapusta.money</b> (1)</summary>
+<details><summary><b>Kapusta.money</b> (2)</summary>
 
+- The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter. (caveat) <sub>[kapusta-money.current-status](../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
 - Kapusta is an internal activity counter; it is not a cryptocurrency or ledger. (caveat) <sub>[kapusta-money.definition](../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
 
 </details>
@@ -74,6 +94,12 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 - ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
 - The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
+
+</details>
+
+<details><summary><b>YouTube @ASRPfashion</b> (1)</summary>
+
+- The channel exists and shows no content: nothing is published there. The channel inventory calls it active. (caveat) <sub>[youtube-asrpfashion.current-status](../../docs/facts/youtube-asrpfashion.md#youtube-asrpfashion.current-status)</sub>
 
 </details>
 
@@ -116,8 +142,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (8)</summary>
+<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (9)</summary>
 
+- The project page of the site is online and opened at the check; each project in the list has its own state. (caveat) <sub>[portfolio.current-status](../../docs/facts/portfolio.md#portfolio.current-status)</sub>
 - On the site DAAT Crystal appears only as a study. (caveat) <sub>[portfolio.daat-product-not-a-row](../../docs/facts/portfolio.md#portfolio.daat-product-not-a-row)</sub>
 - ASRP.dance is a concept with no published study. (caveat) <sub>[portfolio.dance-no-study](../../docs/facts/portfolio.md#portfolio.dance-no-study)</sub>
 - ASRP.fashion is a product idea; no prototype is documented. (caveat) <sub>[portfolio.fashion-listing-only](../../docs/facts/portfolio.md#portfolio.fashion-listing-only)</sub>
@@ -129,14 +156,15 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>ASRP research hub (studies + reports)</b> (7)</summary>
+<details><summary><b>ASRP research hub (studies + reports)</b> (8)</summary>
 
+- The repository is public and was updated on the day of the check. (caveat) <sub>[research-hub.current-status](../../docs/facts/research-hub.md#research-hub.current-status)</sub>
 - The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private. (caveat) <sub>[research-hub.public-since-2026-12-19](../../docs/facts/research-hub.md#research-hub.public-since-2026-12-19)</sub>
 - The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint. (caveat) <sub>[research-hub.registry-10-dois](../../docs/facts/research-hub.md#research-hub.registry-10-dois)</sub>
 - The ASRP Research Hub lists 14 studies. (caveat) <sub>[research-hub.registry-14-studies](../../docs/facts/research-hub.md#research-hub.registry-14-studies)</sub>
 - 5 of the 14 studies have public repositories (as of 2026-12-19). (caveat) <sub>[research-hub.registry-5-public-studies](../../docs/facts/research-hub.md#research-hub.registry-5-public-studies)</sub>
 - The studies fall into 8 study families. (caveat) <sub>[research-hub.registry-8-families](../../docs/facts/research-hub.md#research-hub.registry-8-families)</sub>
-- The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven. (caveat) <sub>[research-hub.registry-status-split-2026-12-19](../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
+- The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven. (caveat) <sub>[research-hub.registry-status-split-2026-12-19](../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
 - The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing. (caveat) <sub>[research-hub.two-large-studies-by-pointer](../../docs/facts/research-hub.md#research-hub.two-large-studies-by-pointer)</sub>
 
 </details>
@@ -301,6 +329,12 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>Genetic bracelet episode (author's account)</b> (1)</summary>
 
 - He cites two films as helping him connect his stories. (caveat) <sub>[genetic-bracelet-episode.films-and-hollywood](../../docs/facts/genetic-bracelet-episode.md#genetic-bracelet-episode.films-and-hollywood)</sub>
+
+</details>
+
+<details><summary><b>GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ</b> (1)</summary>
+
+- The Research Hub lists the GFS study as planned; its repository is not published. (caveat) <sub>[global-forecasting-system.current-status](../../docs/facts/global-forecasting-system.md#global-forecasting-system.current-status)</sub>
 
 </details>
 
@@ -592,10 +626,17 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## consciousness
 
-<details><summary><b>ASRP.art</b> (2)</summary>
+<details><summary><b>ASRP.art</b> (3)</summary>
 
+- A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study. (caveat) <sub>[asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
 - ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>[asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 - ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The check of 17 November 2026 opened the project page without re-checking its content; the study repository is not public. (caveat) <sub>[asrp-art.prototype-and-podcast-stated-2026-11-17](../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17)</sub>
+
+</details>
+
+<details><summary><b>ASRP.drift (PlayOne)</b> (1)</summary>
+
+- The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development. (caveat) <sub>[asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
 
 </details>
 
@@ -605,9 +646,10 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Global Mental System (GMS)</b> (2)</summary>
+<details><summary><b>Global Mental System (GMS)</b> (3)</summary>
 
 - The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked. (caveat) <sub>[gms.concept-flow-only-entry-runs](../../docs/facts/gms.md#gms.concept-flow-only-entry-runs)</sub>
+- The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development. (caveat) <sub>[gms.current-status](../../docs/facts/gms.md#gms.current-status)</sub>
 - GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people. (caveat) <sub>[gms.definition](../../docs/facts/gms.md#gms.definition)</sub>
 
 </details>
@@ -623,6 +665,18 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>SPR — Sensing Platform of Reactions</b> (1)</summary>
 
 - SPR is the website's name for the ASRP.art method. (caveat) <sub>[spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)</sub>
+
+</details>
+
+<details><summary><b>TikTok @asrp.art</b> (1)</summary>
+
+- The account shows 3 videos; the newest is from 2025-12-21 (date derived from the video ID), more than a year before the check. (caveat) <sub>[tiktok-asrp-art.current-status](../../docs/facts/tiktok-asrp-art.md#tiktok-asrp-art.current-status)</sub>
+
+</details>
+
+<details><summary><b>YouTube @ASRPart</b> (1)</summary>
+
+- The channel exists and shows no content: nothing is published there. The channel inventory calls it active. (caveat) <sub>[youtube-asrpart.current-status](../../docs/facts/youtube-asrpart.md#youtube-asrpart.current-status)</sub>
 
 </details>
 
@@ -783,7 +837,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Arcanum12th.education</b> (16)</summary>
+<details><summary><b>Arcanum12th.education</b> (17)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - The platform catalogue has 14 courses. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -796,6 +850,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
 - In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation. (caveat) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
+- The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -804,8 +859,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Arcanum12th BOT</b> (2)</summary>
+<details><summary><b>Arcanum12th BOT</b> (3)</summary>
 
+- The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested. (caveat) <sub>[arcanum12th-bot.current-status](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
 - ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
@@ -815,7 +871,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 - In 2020 the founder defined an artifact as a made device meant to have a registrable effect on a person - the word "registrable" is what the 2026 study takes literally. (caveat) <sub>[artifacts.artifact-definition-2020](../../docs/facts/artifacts.md#artifacts.artifact-definition-2020)</sub>
 - The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice. (caveat) <sub>[artifacts.assembly-point-fixed-by-artifacts](../../docs/facts/artifacts.md#artifacts.assembly-point-fixed-by-artifacts)</sub>
-- The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
+- The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
 - A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
 - The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
@@ -897,7 +953,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns</b> (6)</summary>
 
-- The earliest school-era article in the archive is dated October 2020. (caveat) <sub>[era-2020-school.covid-article-published-2020-10-09](../../docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09)</sub>
+- The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020. (caveat) <sub>[era-2020-school.covid-article-published-2020-10-09](../../docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09)</sub>
 - A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far. (caveat) <sub>[era-2020-school.extrasensory-course-february-2020](../../docs/facts/era-2020-school.md#era-2020-school.extrasensory-course-february-2020)</sub>
 - Banchenko ran his first dreaming course in summer 2020. (caveat) <sub>[era-2020-school.first-gates-course-2020](../../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)</sub>
 - The 2020 course fragments first appeared on Medium and Facebook and were later moved to the school site. (caveat) <sub>[era-2020-school.first-published-on-medium-facebook](../../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)</sub>
@@ -950,13 +1006,19 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles)</b> (7)</summary>
 
-- ASRP tested LLM agents inside its own school platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
+- ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.adk-agent-course](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course)</sub>
 - ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.docling-asrp-science](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.docling-asrp-science)</sub>
 - The school has beginner lessons on digital electronics in Russian. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.electronics-lessons](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.electronics-lessons)</sub>
 - ASRP's engineering articles name dream analysis among its research fields. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams)</sub>
 - ASRP's CTO publishes practical engineering articles on the school site. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.kapustin-authored](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.kapustin-authored)</sub>
 - A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review)</sub>
 - Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony. (caveat) <sub>[school-hub-tech-and-research-articles-2025-2026.what-it-is](../../docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.what-it-is)</sub>
+
+</details>
+
+<details><summary><b>TikTok @arcanum12th</b> (1)</summary>
+
+- The account exists; it showed no videos at the check. (caveat) <sub>[tiktok-arcanum12th.current-status](../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
 
 </details>
 
@@ -969,6 +1031,12 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>Woolf University</b> (1)</summary>
 
 - Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+<details><summary><b>YouTube @Arcanum12th</b> (1)</summary>
+
+- The channel exists and shows no content: nothing is published there. The channel inventory calls it active. (caveat) <sub>[youtube-arcanum12th.current-status](../../docs/facts/youtube-arcanum12th.md#youtube-arcanum12th.current-status)</sub>
 
 </details>
 
@@ -1014,7 +1082,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## media
 
-<details><summary><b>ASRP.media</b> (37)</summary>
+<details><summary><b>ASRP.media</b> (38)</summary>
 
 - Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - ASRP's outside media activity peaked in 2023 and has been almost silent since 2025. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
@@ -1028,6 +1096,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The media archive also covers the 2025 BlockJam event. (caveat) <sub>[asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
 - Media articles lead readers to the dream-diary bot. <sub>[asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
 - Outside coverage stopped before ASRP's 2026 studies; none of the hyperbolic-field, DAAT, Inspira-X or UAP research has been covered by others. (caveat) <sub>[asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
+- The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check. (caveat) <sub>[asrp-media.current-status](../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
 - Latest dated media item in the mirror is 2025-12. (caveat) <sub>[asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
 - ASRP.media began on 10 March 2023; its early articles are cited in later papers. (caveat) <sub>[asrp-media.first-articles-2023-03-10](../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
 - Describe the ladder as ASRP's own plan for how channels should work together. (caveat) <sub>[asrp-media.frequency-ladder](../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
@@ -1042,7 +1111,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - Say 'ASRP.science is ASRP's own journal'; no peer review is documented. (caveat) <sub>[asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
 - The asrp.media site itself does not carry the 100+ articles / 13 languages counter. (caveat) <sub>[asrp-media.landing-shell-no-100-articles-claim](../../docs/facts/asrp-media.md#asrp-media.landing-shell-no-100-articles-claim)</sub>
 - We found no independent press coverage of ASRP since 2024; say "ASRP's people have written for" rather than "covered by". (caveat) <sub>[asrp-media.no-independent-coverage-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)</sub>
-- UAP appears in media in 2025-08 as an interview. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
+- The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label "UAP and Cosmology" is on the Pavlov interview of 12 March 2025. (caveat) <sub>[asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10)</sub>
 - ASRP's outside media is mostly regional and tech-community Russian-language outlets; the most frequent are AiF Samara and tproger.ru. (caveat) <sub>[asrp-media.outlets-tally-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.outlets-tally-2026-11-21)</sub>
 - ASRP.media has interviewed a dozen outside researchers since 2023; they spoke about their own fields, and none of the interviews is an endorsement of ASRP's methods. (caveat) <sub>[asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register)</sub>
 - The archive reports that on 2026-07-10, 24 of the original 29 press mentions from 2021–2024 were accessible and 5 could not be found. (caveat) <sub>[asrp-media.press-archive-24-live-5-not-found](../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
@@ -1056,10 +1125,11 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>asrp.tech</b> (6)</summary>
+<details><summary><b>asrp.tech</b> (7)</summary>
 
 - The about page has a podcast player about ASRP; its source and date are not shown. (caveat) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
 - The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested. (caveat) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
+- The site is online; its project page opened at the check. (caveat) <sub>[asrp-tech.current-status](../../docs/facts/asrp-tech.md#asrp-tech.current-status)</sub>
 - The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP lists nine public partners on its collaborations page. <sub>[asrp-tech.public-partner-count](../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens. (caveat) <sub>[asrp-tech.site-about-scope](../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
@@ -1085,14 +1155,52 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Pinterest boards (planned)</b> (1)</summary>
+<details><summary><b>Medium (planned per-project)</b> (1)</summary>
 
+- Planned: the channel inventory names per-project Medium publications as in scope and not yet represented. (caveat) <sub>[medium-planned.current-status](../../docs/facts/medium-planned.md#medium-planned.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium @lorddenisbanchenko</b> (1)</summary>
+
+- The newest post in the account feed at the check was dated 2023-05-28. (caveat) <sub>[medium-lorddenisbanchenko.current-status](../../docs/facts/medium-lorddenisbanchenko.md#medium-lorddenisbanchenko.current-status)</sub>
+
+</details>
+
+<details><summary><b>Pinterest boards (planned)</b> (2)</summary>
+
+- Planned: the channel inventory names Pinterest as in scope and not yet represented; a statement elsewhere on the same page that three boards are running is marked not verified. (caveat) <sub>[pinterest-boards-planned.current-status](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.current-status)</sub>
 - These channels are planned and not yet launched. <sub>[pinterest-boards-planned.planned](../../docs/facts/pinterest-boards-planned.md#pinterest-boards-planned.planned)</sub>
 
 </details>
 
-<details><summary><b>TikTok @asrp.tech</b> (2)</summary>
+<details><summary><b>Telegram @asrpmedia</b> (1)</summary>
 
+- The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier. (caveat) <sub>[telegram-asrpmedia.current-status](../../docs/facts/telegram-asrpmedia.md#telegram-asrpmedia.current-status)</sub>
+
+</details>
+
+<details><summary><b>Telegram @ASRPtech</b> (1)</summary>
+
+- The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier. (caveat) <sub>[telegram-asrptech.current-status](../../docs/facts/telegram-asrptech.md#telegram-asrptech.current-status)</sub>
+
+</details>
+
+<details><summary><b>Telegram @electronics MD</b> (1)</summary>
+
+- The channel posts: the last entry at the check was dated 2026-09-24. The channel's own title is Enigma. (caveat) <sub>[telegram-electronics-md.current-status](../../docs/facts/telegram-electronics-md.md#telegram-electronics-md.current-status)</sub>
+
+</details>
+
+<details><summary><b>TikTok @asrp.media</b> (1)</summary>
+
+- The account shows 10 videos; the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check. (caveat) <sub>[tiktok-asrp-media.current-status](../../docs/facts/tiktok-asrp-media.md#tiktok-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>TikTok @asrp.tech</b> (3)</summary>
+
+- The account shows 22 videos; the newest is from 2026-04-20 (date derived from the video ID). (caveat) <sub>[tiktok-asrp-tech.current-status](../../docs/facts/tiktok-asrp-tech.md#tiktok-asrp-tech.current-status)</sub>
 - ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2). (caveat) <sub>[tiktok-asrp-tech.main-reach](../../docs/facts/tiktok-asrp-tech.md#tiktok-asrp-tech.main-reach)</sub>
 - The same brand uses different handles on different platforms. <sub>[tiktok-asrp-tech.same-brand-as-asrptech](../../docs/facts/tiktok-asrp-tech.md#tiktok-asrp-tech.same-brand-as-asrptech)</sub>
 
@@ -1104,14 +1212,27 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
+<details><summary><b>VK (planned)</b> (1)</summary>
+
+- Planned: the channel inventory names VK as in scope and not yet represented. (caveat) <sub>[vk-planned.current-status](../../docs/facts/vk-planned.md#vk-planned.current-status)</sub>
+
+</details>
+
 <details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
 
 - ASRP posts announcements on X. <sub>[x-asrptech.announcements](../../docs/facts/x-asrptech.md#x-asrptech.announcements)</sub>
 
 </details>
 
-<details><summary><b>YouTube @ASRPtech</b> (1)</summary>
+<details><summary><b>YouTube @ASRPmedia</b> (1)</summary>
 
+- The channel is open; its newest video at the check was dated 2025-03-11, more than a year earlier. (caveat) <sub>[youtube-asrpmedia.current-status](../../docs/facts/youtube-asrpmedia.md#youtube-asrpmedia.current-status)</sub>
+
+</details>
+
+<details><summary><b>YouTube @ASRPtech</b> (2)</summary>
+
+- The channel publishes: its newest video at the check was dated 2026-06-07. (caveat) <sub>[youtube-asrptech.current-status](../../docs/facts/youtube-asrptech.md#youtube-asrptech.current-status)</sub>
 - ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2). (caveat) <sub>[youtube-asrptech.main-reach](../../docs/facts/youtube-asrptech.md#youtube-asrptech.main-reach)</sub>
 
 </details>
@@ -1178,8 +1299,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>GFS — Global Forecasting System</b> (5)</summary>
+<details><summary><b>GFS — Global Forecasting System</b> (6)</summary>
 
+- The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active. (caveat) <sub>[gfs.current-status](../../docs/facts/gfs.md#gfs.current-status)</sub>
 - GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available in the product. (caveat) <sub>[gfs.definition](../../docs/facts/gfs.md#gfs.definition)</sub>
 - The idea of forecasting from dreams was voiced in an ASRP media interview in October 2024, about a year before the GFS patent application (filed November 2025); this is a statement of the idea, not a validated result. (caveat) <sub>[gfs.idea-first-text-2024-10-06](../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06)</sub>
 - The 2024 paper analysed 158 dreams; 16 of them were classed as relating to the near future. (caveat) <sub>[gfs.paper-2024-dream-count-breakdown](../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown)</sub>
@@ -1201,22 +1323,31 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study</b> (2)</summary>
 
+- Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made. (caveat) <sub>[hyperbolic-fish-caviar.current-status](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.current-status)</sub>
 - The fish-egg study is mentioned only as a planned registration whose status is not recorded. (caveat) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Plants Study</b> (2)</summary>
 
+- Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made. (caveat) <sub>[hyperbolic-plants.current-status](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.current-status)</sub>
 - The only plant data so far belong to the agricultural study's pilot. (caveat) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study</b> (23)</summary>
+<details><summary><b>Hyperbolic Field Platform Study / Исследование платформы гиперболических полей</b> (1)</summary>
+
+- The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed. (caveat) <sub>[hyperbolic-platform.current-status](../../docs/facts/hyperbolic-platform.md#hyperbolic-platform.current-status)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Agricultural Study</b> (24)</summary>
 
 - The agricultural study has no quantitative results and makes no separate IP claim. <sub>[hyperbolic-agricultural.c21-no-results](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Agricultural pilot reports are not proof of a treatment effect. <sub>[hyperbolic-agricultural.c21-pilot](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
+- The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet. (caveat) <sub>[hyperbolic-agricultural.current-status](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status)</sub>
 - Experiment 29 crosses treated or ordinary seeds with treated or ordinary water; its result was never recorded. (caveat) <sub>[hyperbolic-agricultural.exp29-design](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.exp29-design)</sub>
 - A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis. (caveat) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - The agricultural study repository is public on GitHub. (caveat) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
@@ -1241,7 +1372,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (22)</summary>
+<details><summary><b>Hyperbolic Field BloodPlasma Study</b> (23)</summary>
 
 - The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
 - The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. (caveat) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
@@ -1250,6 +1381,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
 - Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12)</sub>
 - The 2026-03-14 report and article 003 print p = 0.027 for 11 of 19. The one-sided binomial test they name gives 0.024. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
+- The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected and scored, clotting parameters are not measured. (caveat) <sub>[hyperbolic-blood-plasma.current-status](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.current-status)</sub>
 - The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
 - Donor-level files of the plasma study are under review; use aggregates only. (caveat) <sub>[hyperbolic-blood-plasma.donor-files-under-review](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.donor-files-under-review)</sub>
 - The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
@@ -1268,19 +1400,20 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (33)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (34)</summary>
 
 - The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
 - The reported +83% is a two-cycle image count contrast sensitive to label matching. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - The yeast preregistration file was committed after the data, so it is not a prospective preregistration. <sub>[hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - In cycle 2 the channel-17 fields held 226 cells on average against 95 for control; in cycle 3, 191 against 128. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
+- The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and viability are not shown, and the effect is not yet reproducible. (caveat) <sub>[hyperbolic-saccharomyces.current-status](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.current-status)</sub>
 - In cycle 1 channel 21 was the densest (0.246 against 0.141 for control), the reverse of cycles 2 and 3. (caveat) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures. (caveat) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - The pilot had 48 dishes: four per condition in each of three cycles. (caveat) <sub>[hyperbolic-saccharomyces.dishes-48](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
 - The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
-- Yeast imaging took place 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
+- 198 of 990 yeast images are dated, 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - A blind AI scoring gave the same order as the cell counter, but both looked at the same photos. (caveat) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
@@ -1288,7 +1421,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The yeast preregistration text was committed after data collection; do not call it a pre-data preregistration. (caveat) <sub>[hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10)</sub>
 - The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does not show that the study was preregistered before all data were collected. (caveat) <sub>[hyperbolic-saccharomyces.osf-registration-2026-04-04](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-registration-2026-04-04)</sub>
 - A yeast OSF registration exists but is not public. (caveat) <sub>[hyperbolic-saccharomyces.osf-vxkum](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.osf-vxkum)</sub>
-- The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result. (caveat) <sub>[hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e)</sub>
+- The yeast protocol takes the meanings of settings 19 and 21 from prior plasma observations and cites the plasma registration; the registration text does not contain them. (caveat) <sub>[hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e)</sub>
 - The protocol describes the emitter as six nodes drawing 60 W on average; the per-minute sensor logs it mentions are not in the repository. (caveat) <sub>[hyperbolic-saccharomyces.protocol-emitter-observable](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-emitter-observable)</sub>
 - Dishes were exposed for 80 minutes in a dark basement at 10 C; the protocol does not say where the control dishes stood. (caveat) <sub>[hyperbolic-saccharomyces.protocol-exposure-conditions](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-exposure-conditions)</sub>
 - The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are not written down. (caveat) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
@@ -1306,8 +1439,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Inspira-X</b> (1)</summary>
+<details><summary><b>Inspira-X</b> (2)</summary>
 
+- The Research Hub lists the study as planned, while the ecosystem map lists the product under active development; one article is self-published under ASRP's own imprint and is not independently reviewed. (caveat) <sub>[inspira-x.current-status](../../docs/facts/inspira-x.md#inspira-x.current-status)</sub>
 - Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed. (caveat) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
@@ -1327,9 +1461,10 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (9)</summary>
+<details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (10)</summary>
 
 - QTDSA exists only as a specification; it is not tied to any ASRP patent filing. <sub>[qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only)</sub>
+- Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements. (caveat) <sub>[qtdsa.current-status](../../docs/facts/qtdsa.md#qtdsa.current-status)</sub>
 - QTDSA is a specification for a time-deviation sensor array, not a biological sensor. (caveat) <sub>[qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition)</sub>
 - QTDSA is a written design for comparing many oscillators against a reference; nothing has been built. (caveat) <sub>[qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components)</sub>
 - The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. (caveat) <sub>[qtdsa.reanalysis-readout](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout)</sub>
@@ -1362,11 +1497,12 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study</b> (19)</summary>
+<details><summary><b>UAP Reverse Engineering Study</b> (20)</summary>
 
 - An April 2026 AI control test found the image classifier cannot tell the artefact from a non-biological look-alike. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - In the control test the fragment's picture scored 0.89, inside the range of real sea-urchin fossils (0.44-0.99). (caveat) <sub>[uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
 - The UAP Reverse Engineering course is in development and not on sale (as of 21 Dec 2026); the catalog treats UAP technology claims as hypotheses, not established facts. (caveat) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
+- The study repository labels itself active, and the Research Hub lists its status as descriptive results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils. (caveat) <sub>[uap-reverse-engineering.current-status](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.current-status)</sub>
 - The repository holds one ECP group session, one image-classifier control test and one percipient sketch; no laboratory measurement of the object is in it (the hardware folder is empty). (caveat) <sub>[uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - The UAP study asks for patron support and plans a course; neither income nor a live course is documented. (caveat) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - The UAP archive holds 222 per-document files, 10 thematic summaries and 8 own diagrams, counted on disk. (caveat) <sub>[uap-reverse-engineering.pursue-disk-counts](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>
@@ -1444,7 +1580,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Flow: school to research participants and data</b> (1)</summary>
 
-- The only documented school-to-study flow is one small April 2026 yeast cohort. (caveat) <sub>[school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
+- Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort. (caveat) <sub>[school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
 
 </details>
 
@@ -1482,10 +1618,11 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 ## science
 
-<details><summary><b>ASRP.science</b> (10)</summary>
+<details><summary><b>ASRP.science</b> (11)</summary>
 
 - The yeast data were collected by a school-affiliated group; no external lab. (caveat) <sub>[asrp-science.003-uses-school-cohort](../../docs/facts/asrp-science.md#asrp-science.003-uses-school-cohort)</sub>
 - ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed. (caveat) <sub>[asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19. (caveat) <sub>[asrp-science.current-status](../../docs/facts/asrp-science.md#asrp-science.current-status)</sub>
 - ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. (caveat) <sub>[asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - The article header carries the date 13 Sept 2025; the journal record was created in April 2026. (caveat) <sub>[asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
 - Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
@@ -1518,8 +1655,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
-<details><summary><b>Banchenko Dream Research Study</b> (7)</summary>
+<details><summary><b>Banchenko Dream Research Study</b> (8)</summary>
 
+- The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published. (caveat) <sub>[banchenko-dream-research.current-status](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.current-status)</sub>
 - A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - The 2023 induction paper states that all participants consented to data processing and publication of results. (caveat) <sub>[banchenko-dream-research.induction-paper-consent-line](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - Dream-synchronisation Track 2 (366 dreams) recorded more dreams but fewer lucid ones after synchronisation began; the paper says it does not raise lucidity, and its authors note the small sample. <sub>[banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>
@@ -1565,6 +1703,12 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>ResearchGate Lab</b> (1)</summary>
 
 - ASRP has a ResearchGate lab profile. (caveat) <sub>[researchgate-lab.profiles](../../docs/facts/researchgate-lab.md#researchgate-lab.profiles)</sub>
+
+</details>
+
+<details><summary><b>TikTok @asrp.science</b> (1)</summary>
+
+- The account shows 4 videos; the newest is from 2025-07-16 (date derived from the video ID), more than a year before the check. (caveat) <sub>[tiktok-asrp-science.current-status](../../docs/facts/tiktok-asrp-science.md#tiktok-asrp-science.current-status)</sub>
 
 </details>
 

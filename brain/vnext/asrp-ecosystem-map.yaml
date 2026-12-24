@@ -15,24 +15,25 @@ sources:
   s-4661146db71cb17161d3516f843cc673e0e8e7f296337591b14473124c0f953d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:213
   s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211
   s-bbf0477051e0a74ab4cc24e45ee1d73ebd7849231add4674f3a9137e7ab97e96: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:221
-  s-f1fd9d32de6d9ed6f3d1ecd362bb01bb3c57f5a2d4d117b6c9fd6b7515bedd34: sources/ecosystem-map/docs/VALUATION.md:224
-  s-1b198bb451cd5bd762185c2e3588adbc5e7dadbf6d4d47e37e43408c6a63c689: sources/ecosystem-map/docs/VALUATION.md:227
-  s-a531d72669165720de3f3b5fa289d993331ef6fe20cddda77fb7230e1fbf248f: sources/ecosystem-map/docs/VALUATION.md:228
+  s-3b9c62c7dd556114b345b0e7a74c001b7d1e19850d5a34d02db9836a503afeda: sources/ecosystem-map/docs/VALUATION.md:226
   s-10caa6fbb07a192b0676faa10505ee3145c8d250cf4e16e5b6a4e3d530b7fb77: sources/ecosystem-map/docs/VALUATION.md:229
-  s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9: sources/ecosystem-map/docs/VALUATION.md:238
-  s-893dbe63ebd7c4df5d8e7ed5e5a8cb8417ea5489121b5b450d309eb4e5216e2d: sources/ecosystem-map/docs/VALUATION.md:537
-  s-7ac5a6f38c2b7d9154dab7538145cacd0b43ea9e1e3b95885719f45c2cd4015d: sources/ecosystem-map/docs/VALUATION.md:235
-  s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e: sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
-  s-14119db342dbea6d842437650c31a17bc5f5f623745ce003456e3cbe16ecdc2c: sources/ecosystem-map/docs/VALUATION.md:234
-  s-17dbf7f48bf0c8f29e27a784e298e4d87d86ae33a004320ea2a666b893ce45aa: sources/ecosystem-map/docs/VALUATION.md:236
+  s-9170757642259efab2cf25ee998a2795cef3464b72eed10267634e3bc8a9d23e: sources/ecosystem-map/docs/VALUATION.md:230
+  s-4586ca8704931e9334d3f4b84686cf70d371cacbd07250a05e5c940050f18373: sources/ecosystem-map/docs/VALUATION.md:231
+  s-a9ea6ab34e4a379e3c66aee8b569d2eb80695d9aaeb3ed380c7570442e1f6c4c: sources/ecosystem-map/docs/VALUATION.md:240
+  s-6e0ecc5c8d7426e2d7267ff286330dc9d249ce22eafccf1ac36ba4dd9b04618c: sources/ecosystem-map/docs/VALUATION.md:539
   s-83425cf13989c9115195f08e3fa8f50d740f577df0ae79088b6a088abc3ae766: sources/ecosystem-map/docs/VALUATION.md:237
+  s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e: sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
+  s-17dbf7f48bf0c8f29e27a784e298e4d87d86ae33a004320ea2a666b893ce45aa: sources/ecosystem-map/docs/VALUATION.md:236
+  s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9: sources/ecosystem-map/docs/VALUATION.md:238
+  s-fbf50558de8462ff97ad4a0c839233db6c6e8b67d4fb31253a4c7db62ac00b8b: sources/ecosystem-map/docs/VALUATION.md:239
   s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
   s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040: sources/ecosystem-map/docs/TRACK_RECORD.md
   s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea: sources/ecosystem-map/docs/OUTREACH.md
   s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md
-  s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
-  s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:94
+  s-51f988e9be927529ae604b8c4f9fead0f51778564eb503759ae368135d6923cc: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17
+  s-62f7cd5fb9761660da72f1ef6a78e5f28c6de67c3398f4a7bc59a5176748e590: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L94
   s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed: https://find-and-update.company-information.service.gov.uk/company/11022831
+  s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
   s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129: sources/ecosystem-map/docs/FUNDING.md:21
   s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484: sources/ecosystem-map/docs/FUNDING.md:95
   s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9: sources/ecosystem-map/docs/FUNDING.md:96
@@ -60,27 +61,27 @@ sources:
   s-fc9745f69e2d04711e0635ede4bdf2b58064a4859315447d82f24692e1766207: sources/ecosystem-map/knowledge/claims.yaml:9
   s-1530aefe21e03032700713c25e027ec5bb9f98c0db8f0c6adf0b6f64f1f11440: sources/ecosystem-map/knowledge/claims.yaml:155
   s-e7d19ea760a218904df8f075d9ad746a993f6849dadf131a911732f720f04826: sources/ecosystem-map/knowledge/claims.yaml:221
-  s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521: sources/ecosystem-map/knowledge/claims.yaml:443
-  s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed: sources/ecosystem-map/knowledge/claims.yaml:531
-  s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a: sources/ecosystem-map/knowledge/claims.yaml:607
-  s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf: sources/ecosystem-map/knowledge/claims.yaml:692
-  s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724: sources/ecosystem-map/knowledge/claims.yaml:767
-  s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751: sources/ecosystem-map/knowledge/claims.yaml:839
-  s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f: sources/ecosystem-map/knowledge/claims.yaml:1133
-  s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27: sources/ecosystem-map/knowledge/claims.yaml:1273
-  s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871: sources/ecosystem-map/knowledge/claims.yaml:1344
-  s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013: sources/ecosystem-map/knowledge/claims.yaml:1493
-  s-5c098dd38532b93e31d12ac0263b50b720aefbfcb58513eec0dfb11361f8ab0e: sources/ecosystem-map/knowledge/claims.yaml:1564
-  s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74: sources/ecosystem-map/knowledge/claims.yaml:1638
-  s-7f19567762b6bceb89c3bdffc6ac4b0f0f79ec0c38953b5504ff5a500782a23f: sources/ecosystem-map/knowledge/claims.yaml:1713
-  s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c: sources/ecosystem-map/knowledge/claims.yaml:1852
-  s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476: sources/ecosystem-map/knowledge/claims.yaml:1918
-  s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533: sources/ecosystem-map/knowledge/claims.yaml:1978
+  s-1f2389ab934eb898d43e2f0a63acfe4d67c3420f62717961f1a8d9d9849806ad: sources/ecosystem-map/knowledge/claims.yaml:425
+  s-8baaffacfcdfda3c840b9991f76013d384367bea9fa85960e26c23ef7db0ca6f: sources/ecosystem-map/knowledge/claims.yaml:491
+  s-88462e4ac7440964447d20c330f34903495aaa45c762d4ec86fe552a093f64c2: sources/ecosystem-map/knowledge/claims.yaml:559
+  s-e6ddceb81f31ad39fb8cc7b8cc358b9b22baac43f4ca9a856cac725359638da9: sources/ecosystem-map/knowledge/claims.yaml:637
+  s-da352d93610db7198a01c810e58dc30e9f9c07c504e03d8fe5aec0de817549ba: sources/ecosystem-map/knowledge/claims.yaml:699
+  s-3b874fe76d118ef155174f302f371376f54b446111c572acaed7f8662b8cb9fc: sources/ecosystem-map/knowledge/claims.yaml:772
+  s-4630fece4c34173b4256fe6d7e8ee35e245e0fc5c0348a1464594f3d2198c64a: sources/ecosystem-map/knowledge/claims.yaml:1066
+  s-51e149fcd7ebd1c02bb225cf31b845bd49a718b003f03e912b3c1ea15db4393f: sources/ecosystem-map/knowledge/claims.yaml:1198
+  s-23ad105ad59c40d0285b3bc31955b27f06b5155a08308e32a30ff215f27b7b73: sources/ecosystem-map/knowledge/claims.yaml:1262
+  s-2bff3bbb6db2962d9e3b06d38e4cf77068648ea6685e4361303260397f6bbfa0: sources/ecosystem-map/knowledge/claims.yaml:1411
+  s-3d1707128b6c673c5e63f6b15bd5037d5cc3c53489b18a26da5cbe073fb5850f: sources/ecosystem-map/knowledge/claims.yaml:1476
+  s-8f3b8c5ee785e9e010e2818002a996f0bb0d2fdc2e783bffe66736753f9f26ca: sources/ecosystem-map/knowledge/claims.yaml:1550
+  s-46d073c1aa4352ed7048db69bf67885de4c55c6d5139dd5e3d163b405160722e: sources/ecosystem-map/knowledge/claims.yaml:1619
+  s-df560851cf0fd4f7cbc7aae883a77b6e41feeab13a4e6fd1b5fd6b14c66f3837: sources/ecosystem-map/knowledge/claims.yaml:1758
+  s-d202f1d541df632496881be5361f7db593b1d95449b9ee4443a5c998016869b1: sources/ecosystem-map/knowledge/claims.yaml:1824
+  s-c072f1320d92ba69d355ff18ca57d8c4de7993194a8010ff6af8d5417f9e1f9c: sources/ecosystem-map/knowledge/claims.yaml:1884
   s-9b9d879068ede27c36565422d757efb7f05dd1359908f614c4bbcf2528a57f62: sources/ecosystem-map/README.md:93
   s-c6a17c2480956ab4ca4559c3a6d051ecc2411c6eab9d98814d882289da2a5767: sources/ecosystem-map/README.md:269
   s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754: sources/ecosystem-map/README.md:337
   s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4: sources/ecosystem-map/README.md:338
-  s-0dd9e871e700a7e3924d0a95e0ac33a1b1a8d1dd3b2f16deb3294afdbe94ca48: sources/ecosystem-map/docs/VALUATION.md:45
+  s-0cb18161a6c98564f94a843254774ac57d7b34a5109ced04842f0346f01f781c: sources/ecosystem-map/docs/VALUATION.md:47
   s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9: sources/ecosystem-map/README.md:644
   s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041: sources/ecosystem-map/docs/VALUATION.md:32
   s-2cc2d3ae4cbd0400a82a0db8e742d67634b72c39daa3d0d6318719a77c6129f3: sources/ecosystem-map/docs/VALUATION.md:30
@@ -270,7 +271,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.site-crawl-composition-2026-12-01
-  revision: 8d0bde3b8695c912836fa44bc640fc03e14e2fab58516400914caebbdb9ae451
+  revision: f66d1c9fa86425bd9324ca77300ade652304cbd9489dca998feac23381f8acb5
   order:
   - id
   - claim
@@ -303,26 +304,26 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-f1fd9d32de6d9ed6f3d1ecd362bb01bb3c57f5a2d4d117b6c9fd6b7515bedd34
+      source_id: s-3b9c62c7dd556114b345b0e7a74c001b7d1e19850d5a34d02db9836a503afeda
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-1b198bb451cd5bd762185c2e3588adbc5e7dadbf6d4d47e37e43408c6a63c689
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-a531d72669165720de3f3b5fa289d993331ef6fe20cddda77fb7230e1fbf248f
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-10caa6fbb07a192b0676faa10505ee3145c8d250cf4e16e5b6a4e3d530b7fb77
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9170757642259efab2cf25ee998a2795cef3464b72eed10267634e3bc8a9d23e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4586ca8704931e9334d3f4b84686cf70d371cacbd07250a05e5c940050f18373
       relation: cited
       support: unknown
       availability: unknown
@@ -337,7 +338,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.site-crawl-url-totals-disagree
-  revision: 9715e4e2b25c2b9336281c637f7aef0b3fa69d104783748a0477bf03fc3b70d4
+  revision: 935c18357a76ed4958d21e0b0910d7e9593b3bd12b2225fb41115e8ff2c27131
   order:
   - id
   - claim
@@ -372,20 +373,20 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9
+      source_id: s-a9ea6ab34e4a379e3c66aee8b569d2eb80695d9aaeb3ed380c7570442e1f6c4c
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-893dbe63ebd7c4df5d8e7ed5e5a8cb8417ea5489121b5b450d309eb4e5216e2d
+    - source_id: s-6e0ecc5c8d7426e2d7267ff286330dc9d249ce22eafccf1ac36ba4dd9b04618c
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-7ac5a6f38c2b7d9154dab7538145cacd0b43ea9e1e3b95885719f45c2cd4015d
+    - source_id: s-83425cf13989c9115195f08e3fa8f50d740f577df0ae79088b6a088abc3ae766
       relation: cited
       support: unknown
       availability: unknown
@@ -397,19 +398,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-14119db342dbea6d842437650c31a17bc5f5f623745ce003456e3cbe16ecdc2c
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-17dbf7f48bf0c8f29e27a784e298e4d87d86ae33a004320ea2a666b893ce45aa
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-83425cf13989c9115195f08e3fa8f50d740f577df0ae79088b6a088abc3ae766
+    - source_id: s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fbf50558de8462ff97ad4a0c839233db6c6e8b67d4fb31253a4c7db62ac00b8b
       relation: cited
       support: unknown
       availability: unknown
@@ -496,7 +497,7 @@ statements:
       MEDIA_AND_CHANNELS 7, OUTREACH 14, PARTNERSHIPS_AND_TERMS 7, PATHS_TO_MONEY_PRODUCTS 12, PATHS_TO_MONEY_RESEARCH 13,
       ROADMAP 4, RESEARCH_AND_IP 6, TEAM 4, TARGET_MARKETS 9, TRACK_RECORD 15 = 121 lines)
 - id: asrp-ecosystem-map.uk-reinstatement-claim
-  revision: ae98e8a38831e178c6b00f6d499dff49c1b234ecfa9e32330676c44dddcfa0f9
+  revision: 649ac56cad7429bb9c7c147286a0258d12bcefb08d0293675bba502de04fd1f9
   order:
   - id
   - claim
@@ -511,30 +512,31 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: The map says a UK entity is under corporate-status reinstatement (NOT VERIFIED on the page); Companies House shows
-      the entity dissolved on 2019-03-26.
+    claim: The map, at its commit d22a2c86, says a UK entity is under corporate-status reinstatement (NOT VERIFIED on the
+      page); Companies House shows the entity dissolved on 2019-03-26.
     status: refuted
     external: 'no'
     say_en: The UK entity is dissolved; no reinstatement is documented.
     say_ru: Британское юрлицо ликвидировано; восстановление не документировано.
   qualifiers:
-    as_of: '2026-11-20'
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     origin: fill:G5
-    supersedes: null
+    supersedes: asrp-ecosystem-map.uk-reinstatement-claim@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6
+      source_id: s-51f988e9be927529ae604b8c4f9fead0f51778564eb503759ae368135d6923cc
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c
+    - source_id: s-62f7cd5fb9761660da72f1ef6a78e5f28c6de67c3398f4a7bc59a5176748e590
       relation: cited
       support: unknown
       availability: unknown
@@ -546,11 +548,19 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: provenance-auditor
+    note: 'New version 2026-12-24: the map has since corrected itself (the last source: dissolved in 2019, no reinstatement
+      documented), so the old wording is cited at the commit where it stands.'
 - id: asrp-ecosystem-map.patron-figure
   revision: 21eaf4756dd2642ff9d90fc7f69396eb8afbd53116cec2b86e026423ddbb6fca
   order:
@@ -1010,7 +1020,7 @@ statements:
       at a50652d; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
       agent-verified (ADR-0006 D8).'
 - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
-  revision: eccf03b09486211b93c7eaac41ff67696a48249860b1a020cf297ab544e05a22
+  revision: c8cf2ead11b64eed1215d39e9e06247010674ce82e3096bcd8bde01d6d9e5376
   order:
   - id
   - claim
@@ -1029,17 +1039,17 @@ statements:
   assertion:
     claim: 'The ecosystem roadmap ticks the Hyperbolic Field Blood Plasma study as published; the roadmap''s own evidence
       list grades that tick STATED and notes that whitepaper/README.md lists no plasma-study journal article or preprint.
-      The same list grades ''Agricultural field trials Day-4+: ongoing'' NOT VERIFIED, with no evidence on the page.'
+      The same list grades ''Agricultural study: trial designed, no results'' NOT VERIFIED, with no evidence on the page.'
     status: stated
     external: 'no'
     say_en: The roadmap's 'published' tick for the plasma study is not backed by a listed article or preprint.
     say_ru: Отметка «опубликовано» у исследования плазмы в дорожной карте не подкреплена указанной статьёй или препринтом.
   qualifiers:
-    as_of: '2026-12-12'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-12
-    supersedes: null
+    supersedes: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -1070,9 +1080,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    note: Lines read at ecosystem corner a50652d (branch feat/knowledge-corner; at the pinned submodule commit 63d1f1c the
+    note: 'Lines read at ecosystem corner a50652d (branch feat/knowledge-corner; at the pinned submodule commit 63d1f1c the
       same tick is ROADMAP.md:21 and the evidence row :63). Deep study 2026-12-12, owner group, verified. No plasma manuscript
-      or submission record exists (see hyperbolic-blood-plasma facts).
+      or submission record exists (see hyperbolic-blood-plasma facts). New version 2026-12-24: the map replaced ''Agricultural
+      field trials Day-4+: ongoing'' with ''Agricultural study: trial designed, no results''; the claim follows the page.'
 - id: asrp-ecosystem-map.k-corpus-2026-12-13
   revision: 2e5c665709edd73075f3876db63dcae0e522042ac91f84fd7d16f06c3149d15f
   order:
@@ -1657,7 +1668,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
-  revision: 053bdd904b45b405b529b9bf96ce0ba9fdbf1becae26d2f597ccd2ffef51cc1a
+  revision: 413068b3839d824a5dbf2298911fbca54f18860200cab953887d7fbe1f2b7b81
   order:
   - id
   - claim
@@ -1696,7 +1707,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-d762c7c96be81e55e77c085b5719da266223ce63a9bd789710bd96835991e521
+      source_id: s-1f2389ab934eb898d43e2f0a63acfe4d67c3420f62717961f1a8d9d9849806ad
       relation: cited
       support: unknown
       availability: unknown
@@ -1713,7 +1724,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
-  revision: 428f41f94c8089118f712e8cd56ea6221381208a8146d73b76a4edb7662bd948
+  revision: c47ab378224387dc54c84d02b7f81cfd86849c573a009ccbeb11244cd090a344
   order:
   - id
   - claim
@@ -1752,7 +1763,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-28e0df9337824071545b8b7861f1a0a9503b16d280a0347c9a6180ceadb906ed
+      source_id: s-8baaffacfcdfda3c840b9991f76013d384367bea9fa85960e26c23ef7db0ca6f
       relation: cited
       support: unknown
       availability: unknown
@@ -1769,7 +1780,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
-  revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
+  revision: 027e2cf193c486c1fd341a77d3c00c15c50d0a1dce3b39c7a4054166e9e9f755
   order:
   - id
   - claim
@@ -1809,7 +1820,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7c251156318c23665b705775ebcf4b89b7ebf53f97c25e3de8682d36ebaa098a
+      source_id: s-88462e4ac7440964447d20c330f34903495aaa45c762d4ec86fe552a093f64c2
       relation: cited
       support: unknown
       availability: unknown
@@ -1826,7 +1837,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
-  revision: 60de0e584144f910c0f5fed5bd7f58714a8508a15aec5bd603f09fbc6bde1fc2
+  revision: 3d74e85cb0ef35b6c174b03bfe34154bf61478d2988f46c799af684d73ef7052
   order:
   - id
   - claim
@@ -1862,7 +1873,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-f86b3fbcb3d6e161730a430a97e4f57db6c13dd34ad97423d543b4c14c5e1fcf
+      source_id: s-e6ddceb81f31ad39fb8cc7b8cc358b9b22baac43f4ca9a856cac725359638da9
       relation: cited
       support: unknown
       availability: unknown
@@ -1879,7 +1890,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-uap-line-beyond-checks
-  revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
+  revision: 0099861889013e2bbd97d9605d98e35624f60b023356fee81ac7f984638083fe
   order:
   - id
   - claim
@@ -1918,7 +1929,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-5fa49a87ba5aa4457c36ba3aa3a78a165c69320eed935300770a761b785e2724
+      source_id: s-da352d93610db7198a01c810e58dc30e9f9c07c504e03d8fe5aec0de817549ba
       relation: cited
       support: unknown
       availability: unknown
@@ -1935,7 +1946,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-darpa-tesla-stated-and-graded
-  revision: fad6d4d4805102f82e0df34bce22889114f3619b743561a13b5f06b2082fed14
+  revision: 47904ed4f92860ec2671db148f5af4fa8a6203153d76ff70399c92974cfaacd7
   order:
   - id
   - claim
@@ -1971,7 +1982,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-d0ee05c80f86e5dcd5a8b1faca2ae60a72e8a19c4e47a73aec6d90f1cfb02751
+      source_id: s-3b874fe76d118ef155174f302f371376f54b446111c572acaed7f8662b8cb9fc
       relation: cited
       support: unknown
       availability: unknown
@@ -1988,7 +1999,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-en-ru-versions-differ
-  revision: 8963b57af46b80c4ee07c4058c52890ceaa8696c308f8ccd8f7cae76016101d7
+  revision: 8e7f005493044f93bb146066d6019df59a39e326ab8a8c6c569e11ba6aa4c6f8
   order:
   - id
   - claim
@@ -2024,7 +2035,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8e5cca1793e0b3f8797c4584e5adb00ca64614671e2d1439dbd44d64cc2ea37f
+      source_id: s-4630fece4c34173b4256fe6d7e8ee35e245e0fc5c0348a1464594f3d2198c64a
       relation: cited
       support: unknown
       availability: unknown
@@ -2041,7 +2052,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-grounded-in-own-publications
-  revision: 30c39ad781553b0085ae83d9638c0a2d20acdad52fd62cd41179693cacf2e419
+  revision: be2921fd94929277c4f106d0c39a4e4e5343681b9e70569c6cfd22c3e0c810a8
   order:
   - id
   - claim
@@ -2078,7 +2089,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-45aafa46005170bac0cb514582182c66f9b16f314ec52e6fbcaa2bd676403a27
+      source_id: s-51e149fcd7ebd1c02bb225cf31b845bd49a718b003f03e912b3c1ea15db4393f
       relation: cited
       support: unknown
       availability: unknown
@@ -2095,7 +2106,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-publication-list-stated-not-opened
-  revision: 7747b8b06d16a932509e39672f1d366d6dd54c6eaeab5f1f94e303f36fc868cd
+  revision: 2bc9c1f4dd2001037a1d2ab8176504843c1a9c2f4d4d253f966f863aa2335162
   order:
   - id
   - claim
@@ -2134,7 +2145,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a182fdf8a278126cff7f8b758e13ac1048f6658ef3cc94a85ea61c19a927e871
+      source_id: s-23ad105ad59c40d0285b3bc31955b27f06b5155a08308e32a30ff215f27b7b73
       relation: cited
       support: unknown
       availability: unknown
@@ -2151,7 +2162,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf
-  revision: 060903cbc5829919cf8d71dcb8ae192cad195a6daefa730d5596f8d5bff8bab6
+  revision: f9ba47e1e55cfdbc9f582e2b99755de11a636a9833a01429e5c194c452dd86de
   order:
   - id
   - claim
@@ -2190,7 +2201,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-5bc47b16ac75b9f0cb1c2e2ae0b0a0b4ccd63ec6561e2df1d60788c83a24b013
+      source_id: s-2bff3bbb6db2962d9e3b06d38e4cf77068648ea6685e4361303260397f6bbfa0
       relation: cited
       support: unknown
       availability: unknown
@@ -2207,7 +2218,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-market-work-contradicts-own-figures
-  revision: d90852204fae7b48a5d7c2f90d79a441da71616385ba1da4b7c744d2ab007b4e
+  revision: a9adf88e35ad49034ec85f41cfb5bfddb7f946ebef65d84dc2e0a60e58017e57
   order:
   - id
   - claim
@@ -2247,10 +2258,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-5c098dd38532b93e31d12ac0263b50b720aefbfcb58513eec0dfb11361f8ab0e
+      source_id: s-3d1707128b6c673c5e63f6b15bd5037d5cc3c53489b18a26da5cbe073fb5850f
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2265,7 +2276,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
 - id: asrp-ecosystem-map.kc-presented-as-sourced-does-not-hold
-  revision: 17ccfc70f580ba022c5d5a15b10ae40c3b19bb89bb4a1963b8fa2d467a3611ac
+  revision: 9416477fa9c7db49c8517f5a5237fe93827642c2f4fac5c041df5c0e66d17fc9
   order:
   - id
   - claim
@@ -2301,7 +2312,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7e379f291ab30698f27f8d4e5f9e16ac692116fe190cbc4b68911dcbafa46e74
+      source_id: s-8f3b8c5ee785e9e010e2818002a996f0bb0d2fdc2e783bffe66736753f9f26ca
       relation: cited
       support: unknown
       availability: unknown
@@ -2318,7 +2329,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-40m-claim-graded-two-ways
-  revision: 56a41818cc6fe2c4d6251cb7b5436686e85c3ee8e3b4f1ff81843b1d8dc1f9fe
+  revision: 27a24c298553b24a44a277d24d4eb911944f0da404b38ba9e9ae89db0a65cdb4
   order:
   - id
   - claim
@@ -2355,10 +2366,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7f19567762b6bceb89c3bdffc6ac4b0f0f79ec0c38953b5504ff5a500782a23f
+      source_id: s-46d073c1aa4352ed7048db69bf67885de4c55c6d5139dd5e3d163b405160722e
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2373,7 +2384,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
 - id: asrp-ecosystem-map.kc-market-pages-grade-outside-figures
-  revision: 5c2c8a1e70a0c07bcd36bf6e03edc9da695369871c18279fc154c7025b1908ac
+  revision: 7da89fb068b696efca06f967997f1692f4c5253d2119fc5a88367f8e7cfc56d2
   order:
   - id
   - claim
@@ -2412,7 +2423,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8bf92066e4c98c46779f162af06378448c69edc9717c7e104b3ee49454344d8c
+      source_id: s-df560851cf0fd4f7cbc7aae883a77b6e41feeab13a4e6fd1b5fd6b14c66f3837
       relation: cited
       support: unknown
       availability: unknown
@@ -2429,7 +2440,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-reach-figures-small-against-ladder
-  revision: 0a5d4f70cb2d7dca0252fd6656b8963f72cfe313f3203b1ecaa0aa800849c93d
+  revision: 031d36bd585f9f190b369dd3b4a06489bd58375afb168f0ac9ef2884893582a4
   order:
   - id
   - claim
@@ -2465,7 +2476,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-55cd89943da8d316da6b6b2662450383b977477da22d169690a22477d602b476
+      source_id: s-d202f1d541df632496881be5361f7db593b1d95449b9ee4443a5c998016869b1
       relation: cited
       support: unknown
       availability: unknown
@@ -2482,7 +2493,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.kc-pages-limit-their-own-claims
-  revision: 2571fede9366903217e9e1a8e7a1839ccf5f30f60ee8b49a53e924ebc4e2eb39
+  revision: af434e40b851386d52e7af3cc703549d944d4be50791790baa6b668e3a8882e5
   order:
   - id
   - claim
@@ -2521,7 +2532,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7067ec201d2458ab09a38f4219b0f03a64ac604ba60f8cec065bc0befca5f533
+      source_id: s-c072f1320d92ba69d355ff18ca57d8c4de7993194a8010ff6af8d5417f9e1f9c
       relation: cited
       support: unknown
       availability: unknown
@@ -2757,7 +2768,7 @@ statements:
     note: Id kept (ADR-0012 stable ids); value changed 7 -> 5 because the source no longer gives 7. The overlap gap with research-hub.registry-14-studies
       noted in the old version is closed at 9d18e62.
 - id: asrp-ecosystem-map.stated-chocolate-60-bars
-  revision: a0d21985f2e52d77f48d25d5dfa137d0e82e21925f1d95776c52ff66d497ae3d
+  revision: 8fee4a3e27508dfa209d78005cb4ed782f3477849a92d3e7d2f4988956c77ca6
   order:
   - id
   - claim
@@ -2794,10 +2805,10 @@ statements:
     unit: count
   evidence:
     source:
-      source_id: s-0dd9e871e700a7e3924d0a95e0ac33a1b1a8d1dd3b2f16deb3294afdbe94ca48
+      source_id: s-0cb18161a6c98564f94a843254774ac57d7b34a5109ced04842f0346f01f781c
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -2818,7 +2829,7 @@ statements:
     amount_public: true
     note: Row moved from the README to docs/VALUATION.md; values unchanged; owner statement dated 2026-12-01.
 - id: asrp-ecosystem-map.stated-product-revenue-38240
-  revision: 7b9fc51a63b8ec608a4eabf0c0964d33c42493aa80a2550217ec351291d53857
+  revision: 0534d4d5bcdc9308c0f020dc3e9773176ee9d73c4bcf86f0c66aac8d939827a4
   order:
   - id
   - claim
@@ -2837,8 +2848,8 @@ statements:
   - origin
   - note
   assertion:
-    claim: The ecosystem valuation page gives a stated product revenue of 38,240 USD (owner, 2026-12-01) = 10 DAAT crystals
-      x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
+    claim: The ecosystem valuation page gives stated product orders and sales of 38,240 USD (owner, 2026-12-01) = 10 DAAT
+      crystals x 3,500 USD (contracts/prepayments, shipping pending) + 60 chocolate bars x 50 EUR; owner-stated, not verified.
     status: stated
     external: caveat
     say_en: The owner states about $38k of product orders and sales - $35k of DAAT crystal contracts or prepayments not yet
@@ -2848,11 +2859,11 @@ statements:
       DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной
       выручки здесь не подтверждён.'
   qualifiers:
-    as_of: '2026-12-21'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-01
+    supersedes: asrp-ecosystem-map.stated-product-revenue-38240@2026-12-21
   measurement:
     value: 38240
     unit: USD
@@ -2860,8 +2871,8 @@ statements:
     source:
       source_id: s-6853513b4b70a841ad9c0ce3b42c68f4c0c59d194735a8d6a14c5cc771b65041
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2873,8 +2884,9 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-    note: Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at most
-      35,000 USD (3 of 10 below full price), so 38,240 USD is an upper figure.
+    note: 'Claim names the valuation page instead of the README; values unchanged. README.md:644 says the DAAT part is at
+      most 35,000 USD (3 of 10 below full price), so 38,240 USD is an upper figure. New version 2026-12-24: the page now calls
+      the figure ''product orders and sales'', not ''product revenue''; the figure is unchanged.'
 - id: asrp-ecosystem-map.model-repo-portfolio-1-81m
   revision: 183c3f6f0d78e13634e51bef020d2362682225057baf1f3fee657240cd6d96ac
   order:
@@ -3130,4 +3142,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 58ca7ccabe6feb014308813653c817092d4815516025d3f228706474e706a93a
+checksum: 21c20ff964c388712fcea14d89159031a895a5e05b96fe44e2d9b631e4dbaed2

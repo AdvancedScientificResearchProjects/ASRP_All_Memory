@@ -15,7 +15,7 @@ A nutrition concept: the ecosystem map lists it under active development and its
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ROADMAP.md#L49
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ROADMAP.md#L49
 - **Say (EN):** A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in a later phase; no product, service or data set is documented.
 - **Говорить (RU):** Концепция питания: карта экосистемы относит её к активной разработке, а дорожная карта ставит первую версию в более позднюю фазу; ни продукт, ни сервис, ни набор данных не задокументированы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -15,7 +15,7 @@ The rating and settlement system is described on the site, but no token is issue
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L326
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L326
 - **Say (EN):** The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is recorded as existing is an internal activity counter.
 - **Говорить (RU):** Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только внутренний счётчик активности.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

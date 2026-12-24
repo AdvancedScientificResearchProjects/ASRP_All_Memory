@@ -15,7 +15,7 @@ By the portfolio description, the platform builds an agent configuration from a 
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L49
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L83
 - **Say (EN):** By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
 - **Говорить (RU):** По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -31,7 +31,7 @@ ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in p
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/metadata.yaml#L28
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L28
 - **Say (EN):** ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked on 20 August 2026.
 - **Говорить (RU):** Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус последний раз проверяли 20 августа 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -79,7 +79,7 @@ The portfolio gives November 2025 to July 2026 as the period of the cloud-teleph
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L7
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L22
 - **Say (EN):** The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status, on 11 July 2026, is pilot.
 - **Говорить (RU):** Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный статус, на 11 июля 2026 года, — пилот.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -95,7 +95,7 @@ In the telephony case the first call queue, with a conference bridge and a key p
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L145
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L179
 - **Say (EN):** In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the call goes to the first person who answers. The first design is not the delivered one.
 - **Говорить (RU):** В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили; позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -127,7 +127,7 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L202
+- **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L236
 - **Say (EN):** The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case reports no quality figures from production traffic.
 - **Говорить (RU):** В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества на промышленном трафике кейс не приводит.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

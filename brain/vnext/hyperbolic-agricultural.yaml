@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-a0a19242a7d60f0a49e7d079991ef440a314c99badac649a6f95eb10e841f4f1: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60-76
-  s-9fb24950f897f5bbe112abdf2284fd251526ee7891dd5e6d0e5816b6c928dd39: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:91-92
+  s-c58fa4345b18d906c43733c9fb8009ec0766eec34f0b51b38bec088dc7313fab: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md#L91-L92
+  s-ade85c14c421692710c313e40ecfa85c5edebcd24c0b962860532d32e7149029: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TRACK_RECORD.md#L32
+  s-269f5c62c9950832e6a20691ec7e938f09b9ab75ca843570893fd082b5d0c586: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ROADMAP.md#L29-L30
   s-10fdec0c47ce01d61062f664c927a9b11b4d1e0ed8a915f9aaba0f14fda63fca: sources/ecosystem-map/docs/TRACK_RECORD.md:32
-  s-fae4831c2d6a77d4785cf2b1b3d8586d70f2d838f10757774fb69cb1e7037e54: sources/ecosystem-map/docs/ROADMAP.md:29-30
   s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
   s-e5819e87597cec8253d30ef801a3c694272e9d5cf8346d0149f1beeb382b8b6e: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362
   s-83396b176aa740c6b9054cad9d8c23cc92088dd44a16b2edcd1ea0a64745f099: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241
@@ -71,7 +72,7 @@ sources:
   s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393: sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
 statements:
 - id: hyperbolic-agricultural.c21-claim
-  revision: 08fad8f1cb63394d5254ee29477eca69b374fa034d0633d0e039bc2bb05fd172
+  revision: 521c7c0d1a6cb03d8e8c7e4074735cee307de6f7dc30d64ea61b59cb435cf9f8
   order:
   - id
   - claim
@@ -95,10 +96,10 @@ statements:
     say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
     say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.c21-claim@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -109,7 +110,19 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-9fb24950f897f5bbe112abdf2284fd251526ee7891dd5e6d0e5816b6c928dd39
+    - source_id: s-c58fa4345b18d906c43733c9fb8009ec0766eec34f0b51b38bec088dc7313fab
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ade85c14c421692710c313e40ecfa85c5edebcd24c0b962860532d32e7149029
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-269f5c62c9950832e6a20691ec7e938f09b9ab75ca843570893fd082b5d0c586
       relation: cited
       support: unknown
       availability: unknown
@@ -121,22 +134,17 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-fae4831c2d6a77d4785cf2b1b3d8586d70f2d838f10757774fb69cb1e7037e54
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: provenance-auditor
     ledger: C21
-    note: 'Sources 2026-12-24: the claim itself stands in ASRP''s ecosystem map (field trials, Day-4+, double-blind: `also`);
+    note: 'Sources 2026-12-24: the claim itself stood in ASRP''s ecosystem map (field trials, Day-4+, double-blind: `also`);
       the study''s README, lines 60-76 at 739c269, contradicts it: protocol v8.3, no quantitative results, preliminary photo
       set, no double-blind run shown. For the HFAS part no public document was found; it comes from an earlier ledger of this
-      memory (C21).'
+      memory (C21). Later on 2026-12-24 the map corrected these lines ("no quantitative results yet"); the old wording is
+      cited at the commit where it stands.'
 - id: hyperbolic-agricultural.c21-no-results
   revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
   order:
@@ -2127,4 +2135,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: da7086ddf082b2f926ca1832e48fc10ffb7686df64a4bf2e18a18623a6dabad1
+checksum: 1d416afc409a1baecc974e6ad7b9630314262c4b6ddf75cf0ad44bd8c97a2603

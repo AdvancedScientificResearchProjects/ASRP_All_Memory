@@ -28,7 +28,7 @@ X (Twitter) @ASRPtech is active; announcements.
 Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
 
 - **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L184
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L184
 - **State of the source** https://x.com/ASRPtech: not checked automatically
 - **Say (EN):** Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
 - **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат.

@@ -17,7 +17,7 @@ sources:
   s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba: sources/knowledge/arcanum12th-documents/documents/README.md:19-22
   s-c5ace9efd1dc29314d485d672de26e826e83c1a8c55ff379c157a3d8e898627b: sources/knowledge/arcanum12th-documents/documents/README.md:46-113
   s-a884025cd9ca8433cdbd830405c510f036bed849e008f26c46c42f6c07da360b: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:52-56
-  s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:151-153
+  s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2: sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:152-154
   s-70f774380904177bc55934a94bd3fcce19c569bfcb463b2e530f4331edfa1677: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:72-73
   s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7: sources/knowledge/arcanum12th-documents/topics/README.md:7
   s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514: sources/knowledge/arcanum12th-documents/topics/README.md:11
@@ -77,6 +77,7 @@ sources:
   s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49: ext/ASRP_Courses_Catalog/metadata.yaml:28
   s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868: ext/ASRP_Courses_Catalog/metadata.yaml:26
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
+  s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482: https://arcanum12th.education/en/courses
 statements:
 - id: arcanum12th-education.cto-says-llm-agents-in-platform
   revision: 0a423cfc4958b7f7c7c66d7c12f7aae6a3bc7e4c7d92a42b0bc04efe899e71de
@@ -265,7 +266,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.hub-article-counts-disagree
-  revision: 2a8006e7df748e3f55a86bd8d38a3d3dd8339ca5eccd501087187f42adef09a8
+  revision: b299d53162aff7dc53b1863971e2094f5192e21007fb62b440ebd590a5e710b8
   order:
   - id
   - claim
@@ -330,7 +331,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-bad76406de5d2ff9f459dafccff962c00595dbc8a7bc90ad451b9ca8c6f6ed37
+    - source_id: s-92b8ae1433c4e2cc0672361bf2e45f70fbbdd50a0c7ed91095db162eaf811ab2
       relation: cited
       support: unknown
       availability: unknown
@@ -1247,4 +1248,49 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 39ab38e11be185760b7a9e51d06ab0dd0897b029b4e7b5a7b611c6346996517f
+- id: arcanum12th-education.current-status
+  revision: 05f49a9b1f88153398312d1b1032c1619364f53e4d95817cc7f135e7a00a45e6
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+    status: stated
+    external: caveat
+    say_en: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no
+      lessons.
+    say_ru: Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: arcanum12th.education
+      archive: unknown
+checksum: 49970874ef7b33894fb4c0fceab992f6ec8cef98f0a69ad51dc15593c7f48c40

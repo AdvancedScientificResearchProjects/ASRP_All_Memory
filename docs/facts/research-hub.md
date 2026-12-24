@@ -127,7 +127,7 @@ Not for outside use (status: stated): The Research Hub describes the reports as 
 
 Not for outside use (status: stated): Core of research-hub rests on 10 sources, 6 of them ASRP's own; appraised 10 (read: abstract 2, full-text 7, metadata 1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3, unknown 2.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -290,7 +290,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L15
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L15
 - **Say (EN):** The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private.
 - **Говорить (RU):** Репозиторий Research Hub публичен с 19 декабря 2026 года; репозитории исследований с пометкой private это не открывает.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -356,12 +356,13 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 
 ### `research-hub.registry-status-split-2026-12-19`
 
-The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
+The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/README.md#L52
-- **Say (EN):** The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 2 public ones "Planned, no results" (agricultural, UAP), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
-- **Говорить (RU):** Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 2 публичных — «Planned, no results» (сельское хозяйство, UAP), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан.
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/README.md#L52-L56
+- **Say (EN):** The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal, ASRP.art). The registry file behind it still gives those last two the status Available, although their repositories are private. Available does not mean that an effect is proven.
+- **Говорить (RU):** Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 1 — «Descriptive results» (UAP), 1 — «Planned, no results» (сельское хозяйство), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан.
+- **Replaces:** `research-hub.registry-status-split-2026-12-19@2026-12-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-research-hub.two-large-studies-by-pointer"></a>
@@ -372,7 +373,7 @@ The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plas
 The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L236
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L236
 - **Say (EN):** The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing.
 - **Говорить (RU):** Research Hub подключает два больших исследования только указателем: плазма крови (около 948 МБ) и дрожжи (около 2,4 ГБ). Пустая папка в клоне хаба не означает, что данных нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

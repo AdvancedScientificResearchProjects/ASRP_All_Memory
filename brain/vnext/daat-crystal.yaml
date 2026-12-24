@@ -9,7 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-7da888e3c6db5c2c6daaf164891a7c779ab27a528567e05e9cde0ea551f17086: sources/ecosystem-map/docs/VALUATION.md:44
+  s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
   s-523857b7b732697d2896b0bb68c32235a27f84afd48193091bbaa18b3a50dee3: sources/ecosystem-map/README.md:307
 statements:
 - id: daat-crystal.definition
@@ -56,7 +56,7 @@ statements:
       publisher: unknown
       archive: unknown
 - id: daat-crystal.current-status
-  revision: 05fa73cd038cc00f5fcdc8d65bff2b686b7ef9f46b6dc06d3db85179d7b08fd3
+  revision: c1c390bcca00437885f7eee5ba9b05b53d1490421079cc27b4951462f641845d
   order:
   - id
   - claim
@@ -88,7 +88,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7da888e3c6db5c2c6daaf164891a7c779ab27a528567e05e9cde0ea551f17086
+      source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
       support: unknown
       availability: unknown
@@ -105,4 +105,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e387b276126812dd9e074c931bf7b605ffbe72226d180146d780d0fa13d32863
+checksum: 6953776f5f84e48cc0abd0dd5c469d8625d8ec25d71899b6cf7e1fa484149c9b

@@ -28,7 +28,7 @@ Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perpl
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L221
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L221
 - **Say (EN):** Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November 2026 marks this as not verified, with no saved answers.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта экосистемы утверждает, что ChatGPT, Perplexity, Gemini и Claude цитируют исследования ASRP; её собственная проверка от 17 ноября 2026 года помечает это как непроверенное: сохранённых ответов нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -695,7 +695,7 @@ The ecosystem map's own check of 17 November 2026 marks these statements, among 
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L186
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L186
 - **Say (EN):** The ecosystem map's own check of 17 November 2026 marks these statements, among others, as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.
 - **Говорить (RU):** Собственная проверка карты экосистемы от 17 ноября 2026 года помечает как непроверенные, среди прочих, такие утверждения: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -760,7 +760,7 @@ A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech,
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L224
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L226
 - **Say (EN):** A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
 - **Говорить (RU):** Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21 интервью на asrp.media, 20 учебных разделов, 8 открытых статей и 4 открытые страницы курсов на arcanum12th.education.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -776,7 +776,7 @@ Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L238
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L240
 - **Say (EN):** Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and 1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one figure until it is recounted.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): У обхода четырёх сайтов ASRP от 1 декабря 2026 года нет единого итога: строки таблицы дают 134 страницы и 1537 адресов, итоговая строка — 1448, а сводка — 122 страницы и 1360 адресов. До пересчёта одну цифру не приводить.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -808,7 +808,7 @@ On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 T
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L213
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L213
 - **Say (EN):** On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are active.
 - **Говорить (RU):** 17 ноября 2026 года открылись все 16 ссылок карты экосистемы на социальные каналы (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); страница ResearchGate отклонила автоматический запрос. Это показывает, что страницы есть, а не что в них публикуют.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

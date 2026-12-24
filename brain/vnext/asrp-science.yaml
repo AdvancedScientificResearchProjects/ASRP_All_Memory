@@ -170,7 +170,7 @@ statements:
     ledger: S-JRN-3
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
-  revision: 8492e6b682276ca10023735c62b7e94d8a86e569264d344ca845a68e5246d2ad
+  revision: 5b7f689fdfc2ce0d9858e149e5344e503a771d4b4c43864e59a66ec9ae32a808
   order:
   - id
   - claim
@@ -185,37 +185,42 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - note
   assertion:
     claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
-      says not proof; the only significant blind detector p=0.027 does not survive Bonferroni; external replication excluded;
-      the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the
-      plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
+      says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni;
+      external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor
+      consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is
+      not public (HTTP 401).'
     status: stated
     external: caveat
-    say_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is
-      only an application.
-    say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni;
-      внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия
-      доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)'
+    say_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
+      does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
+      approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
+      The yeast registration on OSF is not public (HTTP 401).'
+    say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
+      не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
+      комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; регистрация
+      дрожжевого опыта на OSF не публична (HTTP 401)'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-22'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-science.s-jrn-4@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513
@@ -239,6 +244,8 @@ statements:
       publisher: ASRP.science
       archive: unknown
     ledger: S-JRN-4
+    note: 'New version 2026-12-24: 0.027 is marked as the published number; the recalculation is fact hyperbolic-blood-plasma.reanalysis-tail.
+      say_en now carries the content of say_ru.'
 - id: asrp-science.s-jrn-5
   revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
   order:
@@ -879,4 +886,4 @@ statements:
       author: unknown
       publisher: asrp.science
       archive: unknown
-checksum: f9d018477e53e6d68aea09bdb83737831f2c3a1daf6c7d48f459b01aed7d66c2
+checksum: b7345cb2e5f6e3fbfae40cb951e94fac7b2431886f32f8e7456242fdcda66b6c

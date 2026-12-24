@@ -163,10 +163,26 @@ In an article of 1 September 2025 ASRP's CTO says that LLM agents already help A
 - **Author:** ASRP's CTO
 - **Publisher:** habr.com
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51
 - **Say (EN):** In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.
 - **Говорить (RU):** В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-education.current-status"></a>
+<a id="arcanum12th-education.current-status"></a>
+
+### `arcanum12th-education.current-status`
+
+The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** arcanum12th.education
+- **Archive:** unknown
+- **Source:** https://arcanum12th.education/en/courses
+- **Say (EN):** The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+- **Говорить (RU):** Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-arcanum12th-education.hub-article-counts-disagree"></a>
 <a id="arcanum12th-education.hub-article-counts-disagree"></a>

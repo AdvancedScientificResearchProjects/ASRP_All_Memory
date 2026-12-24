@@ -87,7 +87,7 @@ statements:
       publisher: linkedin.com
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: theta-hackathon-berlin.c12-win
-  revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
+  revision: 28a34a06de2937b7a7e60b848ef79abfbd148f10b3baa9b33b0bab85f8dab5a8
   order:
   - id
   - claim
@@ -102,25 +102,27 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
-      shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
-      was 7-11 September); the GFS study never claimed a win.'
-    status: refuted
+    claim: 'Not confirmed. Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof).
+      The Devpost page shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated
+      2025-10-19 (EuroCon was 7-11 September); the GFS study never claimed a win.'
+    status: open
     external: 'no'
-    say_en: GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
-    say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+    say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
+      a win nor its absence.
+    say_ru: В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни
+      победу, ни её отсутствие.
   qualifiers:
     as_of: 2026-08-11
-    checked: 2026-08-11
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: theta-hackathon-berlin.c12-win@2026-08-11
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -128,7 +130,8 @@ statements:
   disputes: []
   extensions:
     ledger: C12
-    note: no primary source found
+    note: 'Status changed from refuted to open 2026-12-24: a Devpost page without an award does not show that there was none.
+      The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.'
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   revision: f1c3f5d40445e269e56f2b68cdcd59311735afc905344ab8bb793611e7d1876a
   order:
@@ -185,4 +188,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: 86821663b156f553640867bbed59354f99db5cdd83f885644b10633d927702a5
+checksum: 8f129a87bd975ddb0b5d11377dcae9259ec3bcfffbcd426bc74dbc611d2224d4

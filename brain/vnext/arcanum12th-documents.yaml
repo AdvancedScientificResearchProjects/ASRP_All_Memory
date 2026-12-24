@@ -23,23 +23,23 @@ sources:
   s-02a5141e843014afe94ef7864929ef5ea3ab37280b195e1c566a73347eb4b411: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
   s-7a0a21300985965a47b579dd8b8e14db454cc1f58c24e77a528a87e143fc258c: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:75
   s-8cd195fd84701a8c5a43c198d686b8a130bee215b72c732cc16cfd754c916b72: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:136
-  s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:208
-  s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:269
-  s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:326
-  s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:381
-  s-c520ccdb1e4fe0acd80a78d23d76e748da0c0492c88d491d5e2be50de4fa28d5: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:428
-  s-8e4e797971143cba8351846ac3a5851d42213984b0545354bb1de9b0ec722759: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:801
-  s-3c268ba9582916c3b4a99d91dcc72fd95c131a2e24f6d312c25cc7159debcfef: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1019
-  s-8d780cc58cfd751d0d51181c960172bf9676f01241474d1acdfccd71bbd55a9b: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1060
-  s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1400
-  s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1525
-  s-852c9f1b9f05667afdeaffc06d665800b1bd29a68de5dc6694cbc433437377e7: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1694
-  s-ea830a61e31341888da2d20a8a32d60a821b636eaaf3c0eca13f9b64ff73a69b: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1982
-  s-df2de0fe75c45e4a2e80392b8cc948e782e30e659747826b94667c17bfd30804: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2100
-  s-1e5bb1cd3b6f2d72731f7c22cce4a6cf5ae0ac7481debce78f4313a0c91f939b: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2355
-  s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2501
-  s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2553
-  s-65083870c572193a251999eee64705b64acf5c34102e3cd77cacf0b54b5f2805: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2607
+  s-cf43cce9c562bafbd6f7023716fbb5d806d51f6f0cedba9ed5f612b6d2abcd3f: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:206
+  s-a8eb1860e0fff5b46dd04473e34766167dcd1d8b7883d8328e87c19941fb2cae: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:267
+  s-5df531c4eeed091f85c76bbc4f1989616904e2628a418b2463e7697e23977006: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:324
+  s-591e5ebe3349932712c3150168e18fca1e365a35040b62f26664b458819f2610: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:379
+  s-9ceeb29001e21b347fc6af79c3f581be94d8e31dcca800bb74d990c8dcc0dc1a: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:426
+  s-a311b1dac254111d18b85363f795137bb63c1992a59df69bfe4f89a732a91d17: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:799
+  s-6e3a698faa8a5e8eddc94c940ab6fad53414d661eed8f8ba94278e449696da2c: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1015
+  s-5f91c8751789868d2f3957210a0b0308dbe9dc89d0e9e7006faecd8666053721: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1056
+  s-aa7492adb550ec09f87f8b6dd25fce02ab69cbd8a24cb1fec91fabec2f8c7b41: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1392
+  s-65da76111ef735cfe3c85b038fd09829a9302acd08d5acab8699aac03c169d83: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1517
+  s-2d5b2eb39656a4fd32e7c6f6bee0ee1ec2676f85e853954c6a6528dbb86e76b6: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1686
+  s-0cfde874cfb5255cfd86979c98b076a51d9306cbfd58c232b10651fc4bbb54c6: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1977
+  s-8f759511ad4c929d095b5e3f52e45b406892cbb1cf0c7433315582fae80cf23c: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2091
+  s-896455f79527d8406c97402d575361f765bf88843e5af1cec3a30cced6438330: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2346
+  s-ebdf961fa36cc9c2956b9a26c7766843c2b849938f44e214303fe4cce470b772: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2492
+  s-e51e5871686414514a24e03c67eb65e21e32dac1c1a2387b8abf3e49b905b54f: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2544
+  s-868662d3be044dff7010ff125ff16302483f1354d0e0573b8396c9ed9cbe0b69: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2598
 statements:
 - id: arcanum12th-documents.public-release-1-0-0-and-licence
   revision: b8f6e8cbd76e5480d0f76bb4afee506f70afdf1168e9a430cc09418d5b9ce1fd
@@ -1087,7 +1087,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-gaia-peer-review-deferred
-  revision: f7b967a4a0d6715dc44b028f7ff06e43c5cdfb651d92e29f9eaaad9fdacc8a53
+  revision: 2ecb4504b4e21e641c5561532709db9fa1f8b71aec215832ebe7cf6341470d7c
   order:
   - id
   - claim
@@ -1123,7 +1123,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-298e2969973142cebf4b64659f6b64d5004c425f930145c243184d4481c9d18c
+      source_id: s-cf43cce9c562bafbd6f7023716fbb5d806d51f6f0cedba9ed5f612b6d2abcd3f
       relation: cited
       support: unknown
       availability: unknown
@@ -1140,7 +1140,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-assembly-point-central
-  revision: 7430513ab62066c2eda7267e2e0b3e39643df6d64a32ab88e2b9d137f1938d86
+  revision: 695cbadb5a255d2d1ba4833ee25c02e93c5f1bd617429471b2480dfe41562548
   order:
   - id
   - claim
@@ -1175,7 +1175,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a9229ba9777d4e2fbc5279e350412554bdef32c3f89bd266dadbba73fdcf70ce
+      source_id: s-a8eb1860e0fff5b46dd04473e34766167dcd1d8b7883d8328e87c19941fb2cae
       relation: cited
       support: unknown
       availability: unknown
@@ -1192,7 +1192,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
-  revision: cf4e8a8a99cf7d98013ff95782be5b2f3bbbb4d76f0f42209caa9211b87c768b
+  revision: 9d164a30a0aa13fb188a89d846a692736d2a191daa545148b977a13e93fa8330
   order:
   - id
   - claim
@@ -1228,7 +1228,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-9eb8e19cf44eb50698ea0ebe0b1753a0dc2550ef82556d9e5f5707d29d0140ea
+      source_id: s-5df531c4eeed091f85c76bbc4f1989616904e2628a418b2463e7697e23977006
       relation: cited
       support: unknown
       availability: unknown
@@ -1245,7 +1245,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
-  revision: cef20f925a998d9c067b40ce3f1e9d1342fa0b0cda3be4a03273ba2c775e0d0a
+  revision: 5a70e8069d9b36979e1745955458372f681479b5c02d06d8e443fcaba4d8430a
   order:
   - id
   - claim
@@ -1281,7 +1281,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-fb21c0262fcea91f176c68b9b2ebbc9ca5b3ca5759a9fb187479df8b26ffc4a2
+      source_id: s-591e5ebe3349932712c3150168e18fca1e365a35040b62f26664b458819f2610
       relation: cited
       support: unknown
       availability: unknown
@@ -1298,7 +1298,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-seven-bodies
-  revision: 6657be3ec710257387b9aa1de8d62c7a8dfe6a9874cebcd0f36be376ea51307f
+  revision: 7f35c51e020a9de4dd6e742a00037bb3a8f432ab72dad9679984f7699ef86232
   order:
   - id
   - claim
@@ -1331,7 +1331,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-c520ccdb1e4fe0acd80a78d23d76e748da0c0492c88d491d5e2be50de4fa28d5
+      source_id: s-9ceeb29001e21b347fc6af79c3f581be94d8e31dcca800bb74d990c8dcc0dc1a
       relation: cited
       support: unknown
       availability: unknown
@@ -1348,7 +1348,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-planet-wide-brain-sync
-  revision: 8466591945ccece1d7bda97651a6df82c4656399331f28632ed82634a5b6f8c1
+  revision: e09f2f7c488f0e54de9505147dce9268ab44c2dbd9a5bbd28856bb237c78040f
   order:
   - id
   - claim
@@ -1384,7 +1384,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8e4e797971143cba8351846ac3a5851d42213984b0545354bb1de9b0ec722759
+      source_id: s-a311b1dac254111d18b85363f795137bb63c1992a59df69bfe4f89a732a91d17
       relation: cited
       support: unknown
       availability: unknown
@@ -1401,7 +1401,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-magic-lead-2000-vs-8000-years
-  revision: 8f4573201cbcbe94a93ad83dd5fba7d826cee09edd3247b7e7012a98e60e523e
+  revision: dc82f249b5be17056b8403655bbc6e341a6fbce1f61c7286bc3b38d14720fd18
   order:
   - id
   - claim
@@ -1434,10 +1434,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-3c268ba9582916c3b4a99d91dcc72fd95c131a2e24f6d312c25cc7159debcfef
+      source_id: s-6e3a698faa8a5e8eddc94c940ab6fad53414d661eed8f8ba94278e449696da2c
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1451,7 +1451,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-critics-explained-by-suppression
-  revision: fe3c1e94327662d6c7c2f68d07127367d7e859122d5de43a5569dadce95685c9
+  revision: dfe331188286ae1734391841da645ad04f588389889bb56a98ac758691af6204
   order:
   - id
   - claim
@@ -1487,10 +1487,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8d780cc58cfd751d0d51181c960172bf9676f01241474d1acdfccd71bbd55a9b
+      source_id: s-5f91c8751789868d2f3957210a0b0308dbe9dc89d0e9e7006faecd8666053721
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1504,7 +1504,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
-  revision: 35f87e011171b0a40cb6c7d7e55ced76741fa48a741cf90f388900f2e6359211
+  revision: 6e2db535bda06891ebf09d599dab4b5e7c4a2677c62204925e319af68da26899
   order:
   - id
   - claim
@@ -1540,7 +1540,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-f66b2d3d94ad0d733b6c450f272e1998384172ad9650479977547388d7a3c4cf
+      source_id: s-aa7492adb550ec09f87f8b6dd25fce02ab69cbd8a24cb1fec91fabec2f8c7b41
       relation: cited
       support: unknown
       availability: unknown
@@ -1557,7 +1557,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-castaneda-most-named-outside-author
-  revision: abfb6eca4f9aecf8517bf94efdc061bf2553b21d72cb0e005b3a9d580d9992ca
+  revision: 13fa0e4edf3e3b4dc8b905221c9f63c73f825a16a13c34af7b5ddc20614d6254
   order:
   - id
   - claim
@@ -1593,7 +1593,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-02672457051333aa823bdf420953857ebce7d47ca21e68bb1f23c0dd532a3808
+      source_id: s-65da76111ef735cfe3c85b038fd09829a9302acd08d5acab8699aac03c169d83
       relation: cited
       support: unknown
       availability: unknown
@@ -1610,7 +1610,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-lazar-reference-point
-  revision: d295f33d733932aec67bb82379965a83d1b26cf5ac77c3d2b64fcbde126edaf3
+  revision: 6fc973ff62110645ea2bdb63244483d6827bc2a3edbc857416786ede1540d022
   order:
   - id
   - claim
@@ -1646,10 +1646,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-852c9f1b9f05667afdeaffc06d665800b1bd29a68de5dc6694cbc433437377e7
+      source_id: s-2d5b2eb39656a4fd32e7c6f6bee0ee1ec2676f85e853954c6a6528dbb86e76b6
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1663,7 +1663,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-chakra-gland-map
-  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  revision: 97d11f7b13f779b95875411f8d0076d28fe320586eed49a20694ced2a98d76c3
   order:
   - id
   - claim
@@ -1696,7 +1696,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-ea830a61e31341888da2d20a8a32d60a821b636eaaf3c0eca13f9b64ff73a69b
+      source_id: s-0cfde874cfb5255cfd86979c98b076a51d9306cbfd58c232b10651fc4bbb54c6
       relation: cited
       support: unknown
       availability: unknown
@@ -1713,7 +1713,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-asrp-self-description-varies
-  revision: add38bebd011bc0419b988b3ced080d5782d4c1e18b087ca6d16b3bf61f1d02d
+  revision: a0cf96808bbb9393b42bf1c17945c98c37052ab34a653b190b29922d84c0e8ec
   order:
   - id
   - claim
@@ -1749,10 +1749,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-df2de0fe75c45e4a2e80392b8cc948e782e30e659747826b94667c17bfd30804
+      source_id: s-8f759511ad4c929d095b5e3f52e45b406892cbb1cf0c7433315582fae80cf23c
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1766,7 +1766,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-decomposition-without-metric
-  revision: 6f6e7ad9d1b97b3c1ae5ae5f42d2911b8c1e292ee63fe2eb20d7e333c2a711e0
+  revision: a691ab42186b7e2eb1339eae64fa991c05fd5cb1e49817211fa3cc7721cf0505
   order:
   - id
   - claim
@@ -1799,7 +1799,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-1e5bb1cd3b6f2d72731f7c22cce4a6cf5ae0ac7481debce78f4313a0c91f939b
+      source_id: s-896455f79527d8406c97402d575361f765bf88843e5af1cec3a30cced6438330
       relation: cited
       support: unknown
       availability: unknown
@@ -1816,7 +1816,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-lm-studio-guide-twice
-  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  revision: 05c9ad464cbf4ca15955d24710873d375b0157d3c0da3f01c5fd9a4c0cd6d2f4
   order:
   - id
   - claim
@@ -1852,7 +1852,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-5fc144cdda008a662ad522830092c7b68213a244ab1179ef769f5748d7cb58ed
+      source_id: s-ebdf961fa36cc9c2956b9a26c7766843c2b849938f44e214303fe4cce470b772
       relation: cited
       support: unknown
       availability: unknown
@@ -1869,7 +1869,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-electronics-lessons-unsourced
-  revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
+  revision: 15e7171d6825d91f54fdcc30c9219413c3fc186b67ddc8cd452e4151d4955612
   order:
   - id
   - claim
@@ -1905,7 +1905,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37
+      source_id: s-e51e5871686414514a24e03c67eb65e21e32dac1c1a2387b8abf3e49b905b54f
       relation: cited
       support: unknown
       availability: unknown
@@ -1922,7 +1922,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-totem-earthquake-consistent
-  revision: 1f292018a48c824a9150eb8cb2110c9524dba5cea9572a6acc6888ccb43b4ad2
+  revision: 8b4cd1465977c38dd291a4be677053cee4ccc8445a5047400694c19dc9a5d54e
   order:
   - id
   - claim
@@ -1955,10 +1955,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-65083870c572193a251999eee64705b64acf5c34102e3cd77cacf0b54b5f2805
+      source_id: s-868662d3be044dff7010ff125ff16302483f1354d0e0573b8396c9ed9cbe0b69
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1971,4 +1971,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 24de80df0c23cc64b0f3462c052b156e68e68ea0f50d9928b67330391bc1fb88
+checksum: eb277e2a5e0b477d0b9db36d59852a7dd1a532cdcc338f1f5acb068629ac78a4

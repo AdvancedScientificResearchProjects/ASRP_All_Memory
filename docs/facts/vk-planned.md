@@ -15,7 +15,7 @@ Planned: the channel inventory names VK as in scope and not yet represented.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L187
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L187
 - **Say (EN):** Planned: the channel inventory names VK as in scope and not yet represented.
 - **Говорить (RU):** В планах: перечень каналов называет VK среди намеченных и ещё не представленных площадок.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

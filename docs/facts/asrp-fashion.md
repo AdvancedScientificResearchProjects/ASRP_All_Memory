@@ -15,7 +15,7 @@ A product idea: the ecosystem map lists it under active development; no prototyp
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L306
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L306
 - **Say (EN):** A product idea: the ecosystem map lists it under active development; no prototype or experiment is documented.
 - **Говорить (RU):** Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

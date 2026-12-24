@@ -11,12 +11,12 @@ sources:
   s-15df446b22702f527b0c86352ece84c869cc2ad0667c9c25cbbda86872a508c8: sources/ecosystem-map/README.md:315
   s-79510c3c7acdda05424f5df3f0ca085e18a46a0996c143a57b13237bc861bc12: sources/ecosystem-map/README.md:308
   s-f2fddc280b8f6943efb84131f6d9f7e9ff38bd4b1e1dbba0e595077b3a055b64: https://asrp.tech/en/projects/asrp.exchange
-  s-8767376bb7b98341944d4a16421a4dfda5dd5d325dc3d9d6c40544fb4b76925c: sources/ecosystem-map/docs/VALUATION.md:361
+  s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f: sources/ecosystem-map/docs/VALUATION.md:363
   s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93: sources/ecosystem-map/README.md:312
   s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
 statements:
 - id: asrp-exchange.current-status
-  revision: 53c071f1cc35022ee44dd50f58b38dcbf78c3c4a51cf3f4f4df29d9e136dc4d8
+  revision: e660e4478312861d6e4c13a3c715f05d13f834d3f85a60178a9276fec9241676
   order:
   - id
   - claim
@@ -68,7 +68,7 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-8767376bb7b98341944d4a16421a4dfda5dd5d325dc3d9d6c40544fb4b76925c
+    - source_id: s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f
       relation: cited
       support: unknown
       availability: unknown
@@ -94,4 +94,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: a611f08ad0a612dfd2e441f51b6bce5e0c2541947c5cd1a803edf3f603199e63
+checksum: 5041a6af161c8161605cd3b64c1a7ecaf50f37b96216f55439ce8ee510dd61a1

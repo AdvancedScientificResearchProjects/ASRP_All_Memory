@@ -870,7 +870,7 @@ statements:
     note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection;
       the claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3).'
 - id: hyperbolic-saccharomyces.imaging-2026-04-19
-  revision: e127d7d3854e34f6cfc2384e809660febffb2bf1cf7db51514fb18051336949c
+  revision: aa98b13bb85b8723acad194ac0e8d753660b55ea2d0b712bcece5fcf31679067
   order:
   - id
   - claim
@@ -887,13 +887,13 @@ statements:
     claim: Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
     status: proven
     external: ok
-    say_en: Yeast imaging took place 19-22 April 2026.
-    say_ru: Съёмка дрожжей проведена 19-22 апреля 2026 г.
+    say_en: 198 of 990 yeast images are dated, 19-22 April 2026.
+    say_ru: У 198 из 990 снимков дрожжей дата 19–22.04.2026.
   qualifiers:
     as_of: '2026-04-19'
-    checked: 2026-11-20
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-saccharomyces.imaging-2026-04-19@2026-04-19
   measurement: {}
   evidence:
     source:
@@ -1761,7 +1761,7 @@ statements:
       (visibility on that date is not established; gh shows PUBLIC on 2026-12-21); pointer to the compare view and the pull
       request.'
 - id: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e
-  revision: c3031831551c53228017d6e8be81efc246759750414b4cbe3ff8a96eb1ebf7dd
+  revision: 6f47b5b1a1ea51149983b491d2dc74ca14201381b86f5ed4b869d9e9c2250419
   order:
   - id
   - claim
@@ -1785,11 +1785,13 @@ statements:
       plasma repository's own reports were not checked in that reading.
     status: proven
     external: caveat
-    say_en: The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
-    say_ru: Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
+    say_en: The yeast protocol takes the meanings of settings 19 and 21 from prior plasma observations and cites the plasma
+      registration; the registration text does not contain them.
+    say_ru: Протокол по дрожжам берёт значения настроек 19 и 21 из прежних наблюдений на плазме и ссылается на регистрацию
+      плазмы; в тексте регистрации этих значений нет.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
     supersedes: hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21
@@ -2527,4 +2529,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 8f02665f1d7f1743f7936fa0ff63b993b1a5c15f4a24b2368095e21adc233c75
+checksum: bd46cac58a378314ea483febce79b23f43c68f51fda9218db5438177f4186a40

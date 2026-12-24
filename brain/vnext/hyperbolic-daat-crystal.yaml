@@ -15,7 +15,7 @@ sources:
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: hyperbolic-daat-crystal.osf-m9h6g
-  revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
+  revision: 305cf979c6ff9eb4dfe113e8ac726a6e525043fe1bb2541261d5d131e56c641e
   order:
   - id
   - claim
@@ -29,7 +29,8 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+    claim: 'Claim: ''osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026)''. The OSF API returns a user account for
+      m9h6g, not a protocol or a registration.'
     status: refuted
     external: caveat
     say_en: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration,
@@ -38,7 +39,7 @@ statements:
       версию или дату протокола.
   qualifiers:
     as_of: 2026-03
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-12-20
   measurement: {}
@@ -162,4 +163,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: b414cdf0012954242fbea6f2280f691bd2b662d78849808e3f064fc2d2fecafe
+checksum: 6a69fa71f9e15755b12d49376235e2ccbb2d45683af929325eaa50f1c34059db

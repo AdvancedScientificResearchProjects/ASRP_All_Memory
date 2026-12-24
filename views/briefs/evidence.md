@@ -34,15 +34,15 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|
 | business-ip | 20 | 1 | 0 | 0 | 0 | 0 |
-| commerce | 3 | 4 | 0 | 0 | 0 | 0 |
-| consciousness | 7 | 2 | 0 | 0 | 0 | 0 |
+| commerce | 9 | 4 | 0 | 0 | 0 | 0 |
+| consciousness | 10 | 4 | 0 | 0 | 1 | 0 |
 | consciousness-dreams | 44 | 16 | 0 | 0 | 0 | 0 |
-| education | 15 | 66 | 0 | 0 | 0 | 0 |
-| hyperbolic-field | 6 | 8 | 0 | 0 | 0 | 2 |
-| media | 41 | 11 | 0 | 0 | 0 | 0 |
-| rnd | 66 | 87 | 5 | 0 | 5 | 3 |
+| education | 19 | 66 | 0 | 0 | 2 | 0 |
+| hyperbolic-field | 6 | 8 | 0 | 0 | 1 | 2 |
+| media | 54 | 11 | 0 | 0 | 5 | 0 |
+| rnd | 66 | 97 | 5 | 0 | 5 | 3 |
 | school-media-journal | 27 | 12 | 0 | 0 | 2 | 2 |
-| science | 13 | 20 | 3 | 0 | 0 | 1 |
+| science | 15 | 21 | 3 | 0 | 1 | 1 |
 
 ## business-ip
 
@@ -92,9 +92,9 @@ No fact documents independent replication.
 4 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (3)
+### claimed (stated) (9)
 
-3 facts; see the neuron pages and the role briefs for the lines.
+9 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### open (0)
@@ -119,17 +119,23 @@ No fact documents independent replication.
 ### measured (0)
 
 
-### documented (2)
+### documented (4)
 
-2 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (7)
-
-7 facts; see the neuron pages and the role briefs for the lines.
+4 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (0)
+### claimed (stated) (10)
+
+10 facts; see the neuron pages and the role briefs for the lines.
+
+
+### open (1)
+
+<details><summary><b>DAAT Crystal</b> (1)</summary>
+
+- No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. (caveat) <sub>[daat-crystal.current-status](../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
+
+</details>
 
 
 ### Refuted claims - correction shown (0)
@@ -188,12 +194,24 @@ No fact documents independent replication.
 66 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (15)
+### claimed (stated) (19)
 
-15 facts; see the neuron pages and the role briefs for the lines.
+19 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (0)
+### open (2)
+
+<details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
+
+- Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
 
 
 ### Refuted claims - correction shown (0)
@@ -225,7 +243,13 @@ No fact documents independent replication.
 6 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (0)
+### open (1)
+
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. (caveat) <sub>[hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+
+</details>
 
 
 ### Refuted claims - correction shown (2)
@@ -264,12 +288,42 @@ No fact documents independent replication.
 11 facts; see the neuron pages and the role briefs for the lines.
 
 
-### claimed (stated) (41)
+### claimed (stated) (54)
 
-41 facts; see the neuron pages and the role briefs for the lines.
+54 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (0)
+### open (5)
+
+<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+
+</details>
+
+<details><summary><b>Instagram @asrp.media</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
+
+- Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+
+- Activity not established: the public memory records no address for this blog. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+
+</details>
+
+<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
+
+- Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
+
+</details>
 
 
 ### Refuted claims - correction shown (0)
@@ -301,9 +355,9 @@ No fact documents independent replication.
 </details>
 
 
-### documented (87)
+### documented (97)
 
-87 facts; see the neuron pages and the role briefs for the lines.
+97 facts; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (66)
@@ -461,17 +515,23 @@ No fact documents independent replication.
 </details>
 
 
-### documented (20)
+### documented (21)
 
-20 facts; see the neuron pages and the role briefs for the lines.
-
-
-### claimed (stated) (13)
-
-13 facts; see the neuron pages and the role briefs for the lines.
+21 facts; see the neuron pages and the role briefs for the lines.
 
 
-### open (0)
+### claimed (stated) (15)
+
+15 facts; see the neuron pages and the role briefs for the lines.
+
+
+### open (1)
+
+<details><summary><b>ResearchGate Lab</b> (1)</summary>
+
+- Activity not established: the lab page refuses automated requests (403), so its content was not checked. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+
+</details>
 
 
 ### Refuted claims - correction shown (1)
@@ -732,7 +792,7 @@ Studies by others that the memory records; not rated on the ladder.
 </details>
 
 
-Neurons without a direction: 140 facts, not rated.
+Neurons without a direction: 143 facts, not rated.
 
 <a id="arithmetic-checks"></a>
 

@@ -15,7 +15,7 @@ In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itsel
 - **Author:** Denis Banchenko
 - **Publisher:** ASRP.media
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/you-have-match/content.ru.md#L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/you-have-match/content.ru.md#L9
 - **Say (EN):** In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices and works with those who do. This describes the position at that date.
 - **Говорить (RU):** В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства, а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

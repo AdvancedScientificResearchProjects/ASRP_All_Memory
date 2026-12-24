@@ -12,7 +12,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 "My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
 - **Say (EN):** ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform.
 - **Говорить (RU):** ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09`
@@ -26,7 +26,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 The Docling article says the tool was explored while "automating academic submission workflows" for "a new-generation academic journal named ASRP.science".
 
 - **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
 - **Say (EN):** ASRP built tooling to turn submitted papers into structured data for its journal ASRP.science.
 - **Говорить (RU):** ASRP делала инструменты для превращения поданных статей в структурированные данные для журнала ASRP.science.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -42,7 +42,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L11
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L11
 - **Say (EN):** Not for outside use (status: stated): Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -55,7 +55,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
 The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references, each attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no author.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md#L1
 - **Say (EN):** The school has beginner lessons on digital electronics in Russian.
 - **Говорить (RU):** У школы есть уроки для начинающих по цифровой электронике на русском языке.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -68,7 +68,7 @@ The five Russian electronics lessons (four dated 2025-08-10) are short beginner 
 The Jambonz article describes the author's research interests as artificial intelligence, neurointerfaces and cognitive technologies, "including dream analysis and modeling human perception".
 
 - **Status:** documented · **source support:** supports · **as of** 2025-10-21 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9
 - **Say (EN):** ASRP's engineering articles name dream analysis among its research fields.
 - **Говорить (RU):** Инженерные статьи ASRP называют анализ снов среди направлений исследований.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -81,7 +81,7 @@ The Jambonz article describes the author's research interests as artificial inte
 Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first person by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three telephony articles were added to the hub directly rather than migrated from the school CMS.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md#L2
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md#L2
 - **Say (EN):** ASRP's CTO publishes practical engineering articles on the school site.
 - **Говорить (RU):** Технический директор ASRP публикует на сайте школы практические инженерные статьи.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -97,7 +97,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L372
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L372
 - **Say (EN):** Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Приводимые NVIDIA цифры для Gemma 2 27B на RTX 4090: 8,2 токена/с (90% на GPU) и 39 токенов/с (полностью на GPU).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -113,7 +113,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
 - **Say (EN):** A review on the school site argues that future brain interfaces should be grown from a person's own cells rather than implanted as metal.
 - **Говорить (RU):** Обзор на сайте школы доказывает, что будущие интерфейсы мозга стоит выращивать из собственных клеток человека, а не вживлять металл.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -129,7 +129,7 @@ Not for outside use (status: stated): The "time as medicine" article is a statem
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L12
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L12
 - **Say (EN):** Not for outside use (status: stated): The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни в одной кампании.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -142,7 +142,7 @@ Not for outside use (status: stated): The "time as medicine" article is a statem
 A collection neuron for 21 hub items of 2025-2026 outside the esoteric layer: five beginner electronics lessons in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling, LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles (Jambonz voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml#L8
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml#L8
 - **Say (EN):** Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.
 - **Говорить (RU):** С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -31,10 +31,26 @@ The contact address asrp.tech/contacts, given in the ecosystem map, does not ope
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PARTNERSHIPS_AND_TERMS.md#L63
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L63
 - **Say (EN):** The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
 - **Говорить (RU):** Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря 2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
+<a id="f-asrp-tech.current-status"></a>
+<a id="asrp-tech.current-status"></a>
+
+### `asrp-tech.current-status`
+
+The site is online; its project page opened at the check.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** asrp.tech
+- **Archive:** unknown
+- **Source:** https://asrp.tech/en/projects
+- **Say (EN):** The site is online; its project page opened at the check.
+- **Говорить (RU):** Сайт работает; страница проектов при проверке открылась.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 <a id="asrp-tech.events-page-gfs-hackathon-demonstration"></a>

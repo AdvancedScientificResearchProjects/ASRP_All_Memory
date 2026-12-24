@@ -15,7 +15,7 @@ The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the 
 - **Author:** ASRP
 - **Publisher:** astanahub.com
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml#L13
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml#L13
 - **Say (EN):** The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the September 2025 hackathon where ASRP showed its Global Forecasting System (GFS). The other, on AI and lucid dreams, shows 16 June 2023 on its own page, the date of the earlier tproger.ru article.
 - **Говорить (RU):** В блоге Astana Hub под 29 октября 2025 года стоят две записи ASRP. Одна пересказывает сентябрьский хакатон 2025 года, где ASRP показала Global Forecasting System (GFS). Другая, об ИИ и осознанных снах, на своей странице показывает 16 июня 2023 года — дату более ранней статьи на tproger.ru.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

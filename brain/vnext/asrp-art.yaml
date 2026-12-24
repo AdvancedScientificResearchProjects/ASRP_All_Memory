@@ -11,6 +11,8 @@ sources:
   s-6909540820b7e03053891edd6bf0d2a9f80ad027701743e36a004baebb9a1c1b: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:183
   s-7af23f46ef54ebd47fc4165e21cec6e75722cc7b5813f5b0ed514907bb506752: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:179
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-2851386114fb5aaf47943481880de7975a5d48709681759041faed5cbdeba70c: https://asrp.art/en
+  s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e: sources/research-hub/docs/studies/axionetic-art.md:34
 statements:
 - id: asrp-art.prototype-and-podcast-stated-2026-11-17
   revision: 6b4d84e2a472b6b4fd8ce21db70b9543a70beccdd36b98b909873c132f2b7713
@@ -110,4 +112,59 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 86c67d9e407135454f0f981a1fdef90dc18ef56e2eea465d5c51b01dab20239c
+- id: asrp-art.current-status
+  revision: f6c2f81626c606ba21012db4520a431da4565c94ecd040aa4651162d3488463f
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: A public site is online with a catalogue of three works and no creation records; some of its author and expert
+      profiles are test entries. The Research Hub claims no results for the study.
+    status: stated
+    external: caveat
+    say_en: A public site is online with a catalogue of three works and no creation records; some of its author and expert
+      profiles are test entries. The Research Hub claims no results for the study.
+    say_ru: 'Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые.
+      Research Hub результатов исследования не заявляет.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-2851386114fb5aaf47943481880de7975a5d48709681759041faed5cbdeba70c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: asrp.art
+      archive: unknown
+checksum: 3bb50761119235ce53cd88a85d1f091f83b673b2c1f89449fe057bc22db6ea11

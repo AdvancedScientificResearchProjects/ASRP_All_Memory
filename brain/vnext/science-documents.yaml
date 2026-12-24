@@ -9,16 +9,16 @@ metadata:
   visibility: public
 sources:
   s-5b8b5486746302622844042ef5f82dbb353fb253ab9ea65bfe5f2fe5a84d2c95: sources/science-documents/metadata.yaml:44
-  s-66b49ae8f6329934ff8ea05097a52d3bf940d08aadb22e54f1789e0c75cafd7f: sources/science-documents/metadata.yaml:82
   s-0bea61fd68cc12d9996a5d1bcecdcd46df833c3b9a96edb0d18a4854fe73018f: sources/science-documents/metadata.yaml:83
-  s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce: sources/science-documents/metadata.yaml:144
+  s-5c0b89902d6f76983ed1d6a160e37d8e37e9b8a3ebbadfb662df6c6a8ac35585: sources/science-documents/metadata.yaml:84
+  s-7d458eb971e10fe2b5f5b6a7abc21fdcfd8dc771ca38df08703a0fcd164c2525: sources/science-documents/metadata.yaml:146
   s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb: sources/science-documents/metadata.yaml:43
-  s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd: sources/science-documents/metadata.yaml:115
   s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618: sources/science-documents/metadata.yaml:116
+  s-871fd955492b6108270df4e1b9b47395ffd7f13bf5af47ea24c5b2630bad3312: sources/science-documents/metadata.yaml:117
   s-9a7fabc7cc29618473bd1d38dc2acd25da81ac128074d20f366eb72a6f4873c5: sources/science-documents/NOTICE:8
   s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9: sources/science-documents/NOTICE:9
   s-98f7e609ea8d36b63a077dc824997dd1631374ceb5175764f1625368cebeeddd: sources/science-documents/metadata.yaml:7
-  s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf: sources/science-documents/metadata.yaml:98
+  s-4e85348b282416e69b9f89e8c52ae6bcb3d4e29210e2c3f3e975e05a83baa1d1: sources/science-documents/metadata.yaml:99
   s-fa7ea8c135d04c550914d4efa985847378553b64bdf02dac8e62b92420acd487: sources/science-documents/knowledge/manifest.yaml:4
   s-c8c13e89325a1bac21acd305f685de03107f45285edda339d3dff541551bd988: sources/science-documents/knowledge/README.md:1
   s-b2049af6493c7b3da5913d7ce4a01c9d4d4f498586317ae738b19504e0bd9c02: sources/science-documents/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml:1
@@ -26,13 +26,13 @@ sources:
   s-96e7f09c7f105d0da65957f5beef30b6045e0bbfb244c7138de66cd86a2df093: sources/science-documents/knowledge/claims.yaml:36
   s-64e5370a142057ac88b44d979334d87b948fd154b9a2ff688f3b3de8d51b93a1: sources/science-documents/knowledge/claims.yaml:81
   s-aecd1c9659c90676703be6407889c8a26f8ef5f8e363ae6165b557e810d0b3ab: sources/science-documents/knowledge/claims.yaml:146
-  s-7feb145786312a2ec0796505e1a1bc4db302a7e78344d08f2c1d7db6a2e05216: sources/science-documents/knowledge/claims.yaml:204
-  s-a52e2751f0453d23c7c5ceb011958d2c1f28ac42a30724410d52db764cdda16c: sources/science-documents/knowledge/claims.yaml:256
-  s-76e8d8a74e9fc6f40bb644cf087e39c173a85ce1c660c683f3be5555d2dee10d: sources/science-documents/knowledge/claims.yaml:310
-  s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7: sources/science-documents/knowledge/claims.yaml:369
+  s-265ccd8f5d663cc89a47742ff8d9bec521ea4b805b509ecd7d037e7d84d935fa: sources/science-documents/knowledge/claims.yaml:205
+  s-e5585e70b242b51ea8258b8634b4c1ac3a7a3c58ed4943960287a6337f962db2: sources/science-documents/knowledge/claims.yaml:259
+  s-d67c731ee6e3f957e83ffc619e84bbe56114f925ed1132f1c1c91fafcc5160a8: sources/science-documents/knowledge/claims.yaml:313
+  s-b9cca4ad922f07ad8507bf253e65c8c7f752dd4f622776b294c3db2022484564: sources/science-documents/knowledge/claims.yaml:372
 statements:
 - id: science-documents.files-held-per-article-2026-12-22
-  revision: ab489cad3d1a364f5f55c6b085fef73b8c7316bd56f03252807f0c2c8e169bd7
+  revision: a7dc4cd127f0bd842ce3464d835873ba8e6e588ab14db6adbd90ad68f21a4bfc
   order:
   - id
   - claim
@@ -74,19 +74,19 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-66b49ae8f6329934ff8ea05097a52d3bf940d08aadb22e54f1789e0c75cafd7f
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-0bea61fd68cc12d9996a5d1bcecdcd46df833c3b9a96edb0d18a4854fe73018f
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-37dc94609bd99be1c8e8041e0d1187ad4d2183d7193d655aba565e1d347435ce
+    - source_id: s-5c0b89902d6f76983ed1d6a160e37d8e37e9b8a3ebbadfb662df6c6a8ac35585
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7d458eb971e10fe2b5f5b6a7abc21fdcfd8dc771ca38df08703a0fcd164c2525
       relation: cited
       support: unknown
       availability: unknown
@@ -98,13 +98,13 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd
+    - source_id: s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618
+    - source_id: s-871fd955492b6108270df4e1b9b47395ffd7f13bf5af47ea24c5b2630bad3312
       relation: cited
       support: unknown
       availability: unknown
@@ -127,7 +127,7 @@ statements:
   disputes: []
   extensions: {}
 - id: science-documents.articles-licence-cc-by-and-figure-exception
-  revision: 667bd59bf98c1fe6ba538b6d0cd06d0da9e430bd4c7deea63c0d8e02095086aa
+  revision: 9024dce1ae200645909908e4fa45ca1d552fd9a56832371b8e8d8b3005e46460
   order:
   - id
   - claim
@@ -166,7 +166,7 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf
+    - source_id: s-4e85348b282416e69b9f89e8c52ae6bcb3d4e29210e2c3f3e975e05a83baa1d1
       relation: cited
       support: unknown
       availability: unknown
@@ -561,7 +561,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-plasma-ch19-result-and-its-limits
-  revision: 0a65df40fbb01159911df2ad2a0366c13171cc808a7503fd1ca4683296e29e0e
+  revision: 27d8d2b9d21ea25ff559a200b3cda7672842056d5d8697264b1e6c2cea36607e
   order:
   - id
   - claim
@@ -602,7 +602,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7feb145786312a2ec0796505e1a1bc4db302a7e78344d08f2c1d7db6a2e05216
+      source_id: s-265ccd8f5d663cc89a47742ff8d9bec521ea4b805b509ecd7d037e7d84d935fa
       relation: cited
       support: unknown
       availability: unknown
@@ -620,7 +620,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-reincarnation-leans-on-asrp-field-programme
-  revision: 72ac87fcbd6328141273dcfb1b7f8115f21c8a71213e7d088dd98bf1cbd72bb9
+  revision: d7928f855c9aa42cee91d4e01b27edb714b28df306ee9b3f898771019cc24798
   order:
   - id
   - claim
@@ -664,7 +664,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a52e2751f0453d23c7c5ceb011958d2c1f28ac42a30724410d52db764cdda16c
+      source_id: s-e5585e70b242b51ea8258b8634b4c1ac3a7a3c58ed4943960287a6337f962db2
       relation: cited
       support: unknown
       availability: unknown
@@ -682,7 +682,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-reference-lists-wider-than-their-use
-  revision: 5d57ac3abc1175151e3ac3658bb55e6f920f69690799894b5daba4e31672e97d
+  revision: 5c35c237c575c31c9fa9728f1df2a3c1051c9bce18708ecb815a7edd8727aa90
   order:
   - id
   - claim
@@ -722,7 +722,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-76e8d8a74e9fc6f40bb644cf087e39c173a85ce1c660c683f3be5555d2dee10d
+      source_id: s-d67c731ee6e3f957e83ffc619e84bbe56114f925ed1132f1c1c91fafcc5160a8
       relation: cited
       support: unknown
       availability: unknown
@@ -740,7 +740,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.kc-documented-and-speculative-layers-kept-apart
-  revision: e20ea2dc609bbba058778cde0f50da6f7f9bc90774cfadedda2b5e9f0e01e082
+  revision: c5dce53d833986aff6cb02159523c121e1bee612e44f8bc47ce5575890325b05
   order:
   - id
   - claim
@@ -785,7 +785,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7
+      source_id: s-b9cca4ad922f07ad8507bf253e65c8c7f752dd4f622776b294c3db2022484564
       relation: cited
       support: unknown
       availability: unknown
@@ -802,4 +802,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: 0cce2dc64b38b12aa3ba7164b6b18145df5f2746669170d676511313fbd9f579
+checksum: a87bc37eed39b35c90242c4ffabdcd4ee2672ada7e9b2726eedcc1422b86e818

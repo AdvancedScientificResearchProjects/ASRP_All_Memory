@@ -15,7 +15,7 @@ The project's own list has the exchange under active development and its /stock 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L315
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L315
 - **Say (EN):** The project's own list has the exchange under active development and its /stock database as planned, technical launch pending; no working exchange is documented.
 - **Говорить (RU):** В собственном списке проекта биржа стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; действующая биржа не задокументирована.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-fish-caviar.md)
 Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/families/hyperbolic-field.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
 - **Say (EN):** Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 - **Говорить (RU):** Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась ли она.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

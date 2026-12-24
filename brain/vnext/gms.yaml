@@ -12,6 +12,9 @@ sources:
   s-e94062c201a3c01874588a60c75a5c5256d2d365b645e843a97929b106249927: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:172
   s-fe1dc6c3acdff734def40403c733a3431d7d29834e0594d483883ab6c80dc27f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:200
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-8a1569f4f95f7f4ab5871b2486bee8d7f32e2f9af0b78de990411449f86c7289: sources/research-hub/docs/studies/gms.md:34
+  s-d6bf53163d79f9509538fa0f395b3b8aec5492707897eb9b29c81f6927b3ad11: sources/research-hub/docs/studies/gms.md:26
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
   s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4: https://doi.org/10.33140/JIBF.03.01.03
   s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184: sources/research-hub/metadata.yaml:518
 statements:
@@ -125,6 +128,62 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+- id: gms.current-status
+  revision: 95c995de96aa83df93a12e47c883908533eafb0c8a503ddd9a30ca501fc5d1c5
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
+      Development.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels
+      it Development.
+    say_ru: Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит
+      метку Development.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-8a1569f4f95f7f4ab5871b2486bee8d7f32e2f9af0b78de990411449f86c7289
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-d6bf53163d79f9509538fa0f395b3b8aec5492707897eb9b29c81f6927b3ad11
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
 - id: gms.k-3-whitepaper-mechanism
   revision: 2d7061f573e707a8b2e1f4ea88332d35eb7f18d2fb1514a35ce438e5be2ac0f7
   order:
@@ -192,4 +251,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: 01a017d78d57beb0a288e4f7a0659bba63abae0e3fdf4cbbeace2bf15f307da6
+checksum: 6536549404f8868e6a041fb5831c13390a17369615feb497c8aaa31458750b86

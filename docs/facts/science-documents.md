@@ -12,7 +12,7 @@ Around these facts: [story page](../../pages/projects/science-documents.md) · [
 The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure 1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/metadata.yaml#L7
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/metadata.yaml#L7
 - **Say (EN):** The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure 1 of article 002 (PDF page 16) is under CC BY-SA 4.0.
 - **Говорить (RU):** Три статьи ASRP.science с 22 декабря 2026 года — под CC BY 4.0, исключения перечислены в NOTICE; рисунок 1 статьи 002 (с. 16 PDF) — под CC BY-SA 4.0.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -25,7 +25,7 @@ The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with
 What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/metadata.yaml#L44
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/metadata.yaml#L44
 - **Say (EN):** What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages, a Russian PDF and a text extract of it; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.
 - **Говорить (RU):** Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002 (реинкарнация) — аннотации на двух языках, русский PDF и извлечённый из него текст; статья 003 (гиперболическое поле) — полный текст на двух языках, без PDF и рисунка 2.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

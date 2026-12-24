@@ -15,7 +15,7 @@ The ecosystem map lists the shop as planned, technical launch pending.
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L314
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L314
 - **Say (EN):** The ecosystem map lists the shop as planned, technical launch pending.
 - **Говорить (RU):** Карта экосистемы числит магазин запланированным, технический запуск впереди.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

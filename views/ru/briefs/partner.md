@@ -11,8 +11,27 @@
 
 ## commerce
 
-<details><summary><b>Body Food System — персональное питание по генетике</b> (2)</summary>
+<details><summary><b>ASRP.exchange / ASRP Market — биржа состояний сознания</b> (1)</summary>
 
+- В собственном списке проекта биржа стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; действующая биржа не задокументирована. (с оговоркой) <sub>[asrp-exchange.current-status](../../../docs/facts/asrp-exchange.md#asrp-exchange.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRP.fashion — живые биосовместимые ткани</b> (1)</summary>
+
+- Продуктовая идея: карта экосистемы относит её к активной разработке; ни прототип, ни эксперимент не задокументированы. (с оговоркой) <sub>[asrp-fashion.current-status](../../../docs/facts/asrp-fashion.md#asrp-fashion.current-status)</sub>
+
+</details>
+
+<details><summary><b>ASRPshop — B2C-витрина</b> (1)</summary>
+
+- Карта экосистемы числит магазин запланированным, технический запуск впереди. (с оговоркой) <sub>[asrp-shop.current-status](../../../docs/facts/asrp-shop.md#asrp-shop.current-status)</sub>
+
+</details>
+
+<details><summary><b>Body Food System — персональное питание по генетике</b> (3)</summary>
+
+- Концепция питания: карта экосистемы относит её к активной разработке, а дорожная карта ставит первую версию в более позднюю фазу; ни продукт, ни сервис, ни набор данных не задокументированы. (с оговоркой) <sub>[body-food-system.current-status](../../../docs/facts/body-food-system.md#body-food-system.current-status)</sub>
 - Body Food System датируется 2018 годом, публично описана в 2021. (с оговоркой) <sub>[body-food-system.first-appearance](../../../docs/facts/body-food-system.md#body-food-system.first-appearance)</sub>
 - Body Food System - концепция питания ASRP 2018 года, отдельная от GFS. (с оговоркой) <sub>[body-food-system.origin-answers-open-question](../../../docs/facts/body-food-system.md#body-food-system.origin-answers-open-question)</sub>
 
@@ -24,8 +43,9 @@
 
 </details>
 
-<details><summary><b>Kapusta.money — субстрат рейтинговой системы</b> (1)</summary>
+<details><summary><b>Kapusta.money — субстрат рейтинговой системы</b> (2)</summary>
 
+- Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только внутренний счётчик активности. (с оговоркой) <sub>[kapusta-money.current-status](../../../docs/facts/kapusta-money.md#kapusta-money.current-status)</sub>
 - Kapusta — внутренний счётчик активности; не криптовалюта и не реестр. (с оговоркой) <sub>[kapusta-money.definition](../../../docs/facts/kapusta-money.md#kapusta-money.definition)</sub>
 
 </details>
@@ -54,6 +74,12 @@
 
 </details>
 
+<details><summary><b>GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ</b> (1)</summary>
+
+- Research Hub числит исследование GFS запланированным; его репозиторий не опубликован. (с оговоркой) <sub>[global-forecasting-system.current-status](../../../docs/facts/global-forecasting-system.md#global-forecasting-system.current-status)</sub>
+
+</details>
+
 <details><summary><b>NeuroSputnik</b> (1)</summary>
 
 - NeuroSputnik указан как партнёр на сайте ASRP. (с оговоркой) <sub>[neurosputnik.partner-collaborations-page](../../../docs/facts/neurosputnik.md#neurosputnik.partner-collaborations-page)</sub>
@@ -66,8 +92,9 @@
 
 </details>
 
-<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (8)</summary>
+<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (9)</summary>
 
+- Страница проектов на сайте работает и при проверке открылась; у каждого проекта в списке своё состояние. (с оговоркой) <sub>[portfolio.current-status](../../../docs/facts/portfolio.md#portfolio.current-status)</sub>
 - На сайте DAAT Crystal представлен только исследованием. (с оговоркой) <sub>[portfolio.daat-product-not-a-row](../../../docs/facts/portfolio.md#portfolio.daat-product-not-a-row)</sub>
 - ASRP.dance — концепция без опубликованного исследования. (с оговоркой) <sub>[portfolio.dance-no-study](../../../docs/facts/portfolio.md#portfolio.dance-no-study)</sub>
 - ASRP.fashion — продуктовая идея; прототип не задокументирован. (с оговоркой) <sub>[portfolio.fashion-listing-only](../../../docs/facts/portfolio.md#portfolio.fashion-listing-only)</sub>
@@ -79,14 +106,15 @@
 
 </details>
 
-<details><summary><b>Хаб исследований ASRP (исследования + отчёты)</b> (7)</summary>
+<details><summary><b>Хаб исследований ASRP (исследования + отчёты)</b> (8)</summary>
 
+- Репозиторий публичный, обновлён в день проверки. (с оговоркой) <sub>[research-hub.current-status](../../../docs/facts/research-hub.md#research-hub.current-status)</sub>
 - Репозиторий Research Hub публичен с 19 декабря 2026 года; репозитории исследований с пометкой private это не открывает. (с оговоркой) <sub>[research-hub.public-since-2026-12-19](../../../docs/facts/research-hub.md#research-hub.public-since-2026-12-19)</sub>
 - В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт. (с оговоркой) <sub>[research-hub.registry-10-dois](../../../docs/facts/research-hub.md#research-hub.registry-10-dois)</sub>
 - В научном хабе ASRP перечислено 14 исследований. (с оговоркой) <sub>[research-hub.registry-14-studies](../../../docs/facts/research-hub.md#research-hub.registry-14-studies)</sub>
 - У 5 из 14 исследований публичные репозитории (на 2026-12-19). (с оговоркой) <sub>[research-hub.registry-5-public-studies](../../../docs/facts/research-hub.md#research-hub.registry-5-public-studies)</sub>
 - Исследования сгруппированы в 8 семейств. (с оговоркой) <sub>[research-hub.registry-8-families](../../../docs/facts/research-hub.md#research-hub.registry-8-families)</sub>
-- Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 2 публичных — «Planned, no results» (сельское хозяйство, UAP), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан. (с оговоркой) <sub>[research-hub.registry-status-split-2026-12-19](../../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
+- Страница каталога Research Hub перечисляет 14 исследований: 3 — Available (плазма крови, дрожжи, QTDSA), 1 — «Descriptive results» (UAP), 1 — «Planned, no results» (сельское хозяйство), 7 неопубликованных — Planned и 2 — Not yet published (кристалл DAAT, ASRP.art). В файле реестра у двух последних всё ещё стоит статус Available, хотя их репозитории закрыты. Available не означает, что эффект доказан. (с оговоркой) <sub>[research-hub.registry-status-split-2026-12-19](../../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
 - Research Hub подключает два больших исследования только указателем: плазма крови (около 948 МБ) и дрожжи (около 2,4 ГБ). Пустая папка в клоне хаба не означает, что данных нет. (с оговоркой) <sub>[research-hub.two-large-studies-by-pointer](../../../docs/facts/research-hub.md#research-hub.two-large-studies-by-pointer)</sub>
 
 </details>
@@ -94,10 +122,17 @@
 
 ## consciousness
 
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (2)</summary>
+<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (3)</summary>
 
+- Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые. Research Hub результатов исследования не заявляет. (с оговоркой) <sub>[asrp-art.current-status](../../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
 - Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. (с оговоркой) <sub>[asrp-art.printed-mention-2024](../../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 - ASRP заявляет, что у ASRP.art есть прототип платформы и двуязычный подкаст. При проверке 17 ноября 2026 года страница проекта открылась, но содержание не сверяли; репозиторий исследования не публичный. (с оговоркой) <sub>[asrp-art.prototype-and-podcast-stated-2026-11-17](../../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17)</sub>
+
+</details>
+
+<details><summary><b>ASRP.drift (PlayOne) — нейроинтеграция</b> (1)</summary>
+
+- Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development. (с оговоркой) <sub>[asrp-drift.current-status](../../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
 
 </details>
 
@@ -107,9 +142,10 @@
 
 </details>
 
-<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (2)</summary>
+<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (3)</summary>
 
 - Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли. (с оговоркой) <sub>[gms.concept-flow-only-entry-runs](../../../docs/facts/gms.md#gms.concept-flow-only-entry-runs)</sub>
+- Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development. (с оговоркой) <sub>[gms.current-status](../../../docs/facts/gms.md#gms.current-status)</sub>
 - GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми. (с оговоркой) <sub>[gms.definition](../../../docs/facts/gms.md#gms.definition)</sub>
 
 </details>
@@ -117,7 +153,7 @@
 
 ## education
 
-<details><summary><b>Arcanum12th.education — образовательная платформа</b> (16)</summary>
+<details><summary><b>Arcanum12th.education — образовательная платформа</b> (17)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>[arcanum12th-education.about-page-self-description](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - В каталоге платформы 14 курсов. <sub>[arcanum12th-education.catalogue-14-courses](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -130,6 +166,7 @@
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
 - В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет. (с оговоркой) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
+- Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет. (с оговоркой) <sub>[arcanum12th-education.current-status](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -138,8 +175,9 @@
 
 </details>
 
-<details><summary><b>Arcanum12th BOT — дневник снов</b> (2)</summary>
+<details><summary><b>Arcanum12th BOT — дневник снов</b> (3)</summary>
 
+- Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось. (с оговоркой) <sub>[arcanum12th-bot.current-status](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
 - Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). (с оговоркой) <sub>[arcanum12th-bot.origin-2023-media](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
@@ -163,7 +201,7 @@
 
 ## media
 
-<details><summary><b>ASRP.media — официальное СМИ</b> (37)</summary>
+<details><summary><b>ASRP.media — официальное СМИ</b> (38)</summary>
 
 - Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий. (с оговоркой) <sub>[asrp-media.about-us-seven-topics-stated](../../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025. (с оговоркой) <sub>[asrp-media.activity-by-year-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
@@ -177,6 +215,7 @@
 - Архив медиа включает BlockJam 2025. (с оговоркой) <sub>[asrp-media.blockjam-2025-09-10](../../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
 - Статьи медиа ведут читателя к боту-дневнику снов. <sub>[asrp-media.bot-cta-in-articles](../../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
 - Внешние публикации закончились до исследований 2026 года; ни гиперболическое поле, ни DAAT, ни Inspira-X, ни UAP никто не освещал. (с оговоркой) <sub>[asrp-media.coverage-gaps-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
+- Сайт открыт, на нём 31 статья, но самая новая датирована 2025-12-09, больше чем за год до проверки. (с оговоркой) <sub>[asrp-media.current-status](../../../docs/facts/asrp-media.md#asrp-media.current-status)</sub>
 - Последний датированный материал в зеркале — 2025-12. (с оговоркой) <sub>[asrp-media.dubna-2025-12-09](../../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09)</sub>
 - ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах. (с оговоркой) <sub>[asrp-media.first-articles-2023-03-10](../../../docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10)</sub>
 - Описывать лестницу как собственный план ASRP о совместной работе каналов. (с оговоркой) <sub>[asrp-media.frequency-ladder](../../../docs/facts/asrp-media.md#asrp-media.frequency-ladder)</sub>
@@ -205,10 +244,11 @@
 
 </details>
 
-<details><summary><b>asrp.tech — портфолио проектов и патентов</b> (6)</summary>
+<details><summary><b>asrp.tech — портфолио проектов и патентов</b> (7)</summary>
 
 - На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны. (с оговоркой) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
 - Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря 2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли. (с оговоркой) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
+- Сайт работает; страница проектов при проверке открылась. (с оговоркой) <sub>[asrp-tech.current-status](../../../docs/facts/asrp-tech.md#asrp-tech.current-status)</sub>
 - На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP указывает девять публичных партнёров на странице сотрудничества. <sub>[asrp-tech.public-partner-count](../../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. (с оговоркой) <sub>[asrp-tech.site-about-scope](../../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
@@ -219,8 +259,9 @@
 
 ## rnd
 
-<details><summary><b>GFS — Глобальная система прогнозирования</b> (5)</summary>
+<details><summary><b>GFS — Глобальная система прогнозирования</b> (6)</summary>
 
+- Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active. (с оговоркой) <sub>[gfs.current-status](../../../docs/facts/gfs.md#gfs.current-status)</sub>
 - GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны. (с оговоркой) <sub>[gfs.definition](../../../docs/facts/gfs.md#gfs.definition)</sub>
 - Идея прогноза по сновидениям прозвучала в интервью медиа ASRP в октябре 2024 года, примерно за год до патентной заявки GFS (подана в ноябре 2025 года); это высказывание идеи, а не проверенный результат. (с оговоркой) <sub>[gfs.idea-first-text-2024-10-06](../../../docs/facts/gfs.md#gfs.idea-first-text-2024-10-06)</sub>
 - В статье 2024 года проанализировано 158 снов; 16 из них отнесены к ближайшему будущему. (с оговоркой) <sub>[gfs.paper-2024-dream-count-breakdown](../../../docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown)</sub>
@@ -229,22 +270,31 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (2)</summary>
 
+- Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась ли она. (с оговоркой) <sub>[hyperbolic-fish-caviar.current-status](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.current-status)</sub>
 - Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан. (с оговоркой) <sub>[hyperbolic-fish-caviar.hub-readme-declared](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.hub-readme-declared)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (2)</summary>
 
+- Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась ли она. (с оговоркой) <sub>[hyperbolic-plants.current-status](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.current-status)</sub>
 - Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования. (с оговоркой) <sub>[hyperbolic-plants.pilot-data-lives-in-agricultural](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.pilot-data-lives-in-agricultural)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (23)</summary>
+<details><summary><b>Hyperbolic Field Platform Study / Исследование платформы гиперболических полей</b> (1)</summary>
+
+- Research Hub числит его запланированной теоретической рамкой над исследованиями поля, результаты не заявлены. (с оговоркой) <sub>[hyperbolic-platform.current-status](../../../docs/facts/hyperbolic-platform.md#hyperbolic-platform.current-status)</sub>
+
+</details>
+
+<details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (24)</summary>
 
 - В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет. <sub>[hyperbolic-agricultural.c21-no-results](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results)</sub>
 - Пилотные отчёты по агро не доказывают эффекта обработки. <sub>[hyperbolic-agricultural.c21-pilot](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-pilot)</sub>
+- Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков, они предварительные; у одного опыта по всхожести результата пока нет. (с оговоркой) <sub>[hyperbolic-agricultural.current-status](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status)</sub>
 - Эксперимент 29 сочетает облучённые или обычные семена с облучённой или обычной водой; результат не записан. (с оговоркой) <sub>[hyperbolic-agricultural.exp29-design](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.exp29-design)</sub>
 - Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа. (с оговоркой) <sub>[hyperbolic-agricultural.incoming-batch-2026-07-08](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.incoming-batch-2026-07-08)</sub>
 - Репозиторий сельскохозяйственного исследования открыт на GitHub. (с оговоркой) <sub>[hyperbolic-agricultural.live-repo-2026-11-20](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.live-repo-2026-11-20)</sub>
@@ -269,7 +319,7 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (22)</summary>
+<details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (23)</summary>
 
 - Набор данных исследования плазмы: 7 участников, 101 фотография, 33 образца, 24 января - 7 февраля 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
 - Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено. (с оговоркой) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
@@ -278,6 +328,7 @@
 - p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
 - Слепое LLM-сравнение (март 2026 г.): 11 из 19 триплетов выбрали канал 19; ни одна CV/ML-модель не достигла p<0,05. Разведочный результат. (с оговоркой) <sub>[hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12)</sub>
 - В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный тест даёт 0,024. (с оговоркой) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
+- Исследование называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки собраны и оценены, параметры свёртываемости не измерены. (с оговоркой) <sub>[hyperbolic-blood-plasma.current-status](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.current-status)</sub>
 - Исследование плазмы: данные собраны 24 января - 7 февраля 2026 (7 участников, 101 фото); регистрация OSF датирована днём позже первой сессии. (с оговоркой) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
 - Файлы по отдельным донорам исследования плазмы на проверке; использовать только агрегаты. (с оговоркой) <sub>[hyperbolic-blood-plasma.donor-files-under-review](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.donor-files-under-review)</sub>
 - От пилота с плазмой остались 101 фотография, 11 сканов протоколов и четыре аналитических отчёта. (с оговоркой) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
@@ -296,13 +347,14 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (33)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (34)</summary>
 
 - В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - Один из трёх циклов по дрожжам противоречит результату. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
 - Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - Файл пререгистрации по дрожжам закоммичен после данных, это не проспективная пререгистрация. <sub>[hyperbolic-saccharomyces.c20-prereg](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - Во втором цикле в полях канала 17 было в среднем 226 клеток против 95 в контроле; в третьем — 191 против 128. (с оговоркой) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
+- Исследование помечено как «предварительные результаты»: плотность клеток проанализирована (отчёт 2026-06-09), брожение и жизнеспособность не показаны, эффект пока не воспроизводим. (с оговоркой) <sub>[hyperbolic-saccharomyces.current-status](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.current-status)</sub>
 - В первом цикле самым плотным был канал 21 (0,246 против 0,141 в контроле) — обратно циклам 2 и 3. (с оговоркой) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - Анализ плотности изображений дрожжей (июнь 2026 г.) показывает различия по каналам; разведочные, пересчитанные агентом цифры. (с оговоркой) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - В пилоте было 48 чашек: по четыре на условие в каждом из трёх циклов. (с оговоркой) <sub>[hyperbolic-saccharomyces.dishes-48](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
@@ -334,15 +386,17 @@
 
 </details>
 
-<details><summary><b>Inspira-X — двухканальный пневмограф + ЭКГ</b> (1)</summary>
+<details><summary><b>Inspira-X — двухканальный пневмограф + ЭКГ</b> (2)</summary>
 
+- Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна статья издана в собственном импринте ASRP, независимого рецензирования не было. (с оговоркой) <sub>[inspira-x.current-status](../../../docs/facts/inspira-x.md#inspira-x.current-status)</sub>
 - У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены. (с оговоркой) <sub>[inspira-x.kz-2025-0914-1-filing-open](../../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open)</sub>
 
 </details>
 
-<details><summary><b>QTDSA — массив датчиков отклонения времени</b> (9)</summary>
+<details><summary><b>QTDSA — массив датчиков отклонения времени</b> (10)</summary>
 
 - QTDSA существует только как спецификация и не связан с патентными заявками ASRP. <sub>[qtdsa.c24-readme-only](../../../docs/facts/qtdsa.md#qtdsa.c24-readme-only)</sub>
+- Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет. (с оговоркой) <sub>[qtdsa.current-status](../../../docs/facts/qtdsa.md#qtdsa.current-status)</sub>
 - QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор. (с оговоркой) <sub>[qtdsa.definition](../../../docs/facts/qtdsa.md#qtdsa.definition)</sub>
 - QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено. (с оговоркой) <sub>[qtdsa.design-components](../../../docs/facts/qtdsa.md#qtdsa.design-components)</sub>
 - В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно. (с оговоркой) <sub>[qtdsa.reanalysis-readout](../../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout)</sub>
@@ -360,11 +414,12 @@
 
 </details>
 
-<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (19)</summary>
+<details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (20)</summary>
 
 - Контрольный тест ИИ (апрель 2026 г.): классификатор не отличает артефакт от небиологического двойника. <sub>[uap-reverse-engineering.ai-control-2026-04-09](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.ai-control-2026-04-09)</sub>
 - В контрольном тесте изображение фрагмента получило 0,89 — внутри диапазона настоящих окаменелостей морских ежей (0,44–0,99). (с оговоркой) <sub>[uap-reverse-engineering.control-test-numbers](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers)</sub>
 - Курс «Реверс-инжиниринг UAP» в разработке и не продаётся (на 21.12.2026); каталог считает утверждения о технологиях UAP гипотезами, а не установленными фактами. (с оговоркой) <sub>[uap-reverse-engineering.course-in-development-2026-12-21](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.course-in-development-2026-12-21)</sub>
+- Репозиторий исследования помечен как активный, Research Hub указывает статус «описательные результаты». Единственная сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей. (с оговоркой) <sub>[uap-reverse-engineering.current-status](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.current-status)</sub>
 - В репозитории одна групповая сессия ECP, один контрольный тест классификатора изображений и один рисунок перципиента; лабораторных измерений объекта в нём нет (папка hardware пуста). (с оговоркой) <sub>[uap-reverse-engineering.own-experiment-inventory](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory)</sub>
 - Исследование UAP просит поддержки меценатов и планирует курс; ни дохода, ни запущенного курса не задокументировано. (с оговоркой) <sub>[uap-reverse-engineering.patrons-and-course-loop](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop)</sub>
 - В архиве UAP 222 файла по отдельным документам, 10 тематических сводок и 8 собственных схем — пересчитано по диску. (с оговоркой) <sub>[uap-reverse-engineering.pursue-disk-counts](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.pursue-disk-counts)</sub>
@@ -399,10 +454,11 @@
 
 ## science
 
-<details><summary><b>ASRP.science — журнал (self-published; peer review не задокументирован)</b> (10)</summary>
+<details><summary><b>ASRP.science — журнал (self-published; peer review не задокументирован)</b> (11)</summary>
 
 - Данные по дрожжам собрала группа при школе; внешней лаборатории нет. (с оговоркой) <sub>[asrp-science.003-uses-school-cohort](../../../docs/facts/asrp-science.md#asrp-science.003-uses-school-cohort)</sub>
 - ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования. (с оговоркой) <sub>[asrp-science.crossref-records-typed-dataset](../../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset)</sub>
+- Сайт собственного журнала ASRP работает, на нём три статьи; самая новая датирована 2026-07-19. (с оговоркой) <sub>[asrp-science.current-status](../../../docs/facts/asrp-science.md#asrp-science.current-status)</sub>
 - Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале». (с оговоркой) <sub>[asrp-science.external-venues-summary-2026-11-20](../../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г. (с оговоркой) <sub>[asrp-science.header-date-2025-09-13](../../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
 - В статье 001 заявлен значимый эффект. В статье не описаны группа сравнения и статистический метод, не представлены заявление об этике и сырые данные. При пересчёте не совпали 5 из 12 процентных показателей. (с оговоркой) <sub>[asrp-science.s-jrn-3](../../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
@@ -414,8 +470,9 @@
 
 </details>
 
-<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (7)</summary>
+<details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (8)</summary>
 
+- Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации снов (2024). (с оговоркой) <sub>[banchenko-dream-research.current-status](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.current-status)</sub>
 - В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов. <sub>[banchenko-dream-research.dream-sync-experiment-2023](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023)</sub>
 - В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов. (с оговоркой) <sub>[banchenko-dream-research.induction-paper-consent-line](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.induction-paper-consent-line)</sub>
 - В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку. <sub>[banchenko-dream-research.s-drm-1](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1)</sub>

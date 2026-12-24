@@ -12,7 +12,7 @@ Around these facts: [definition](../../pages/definitions.md#gfs--gfs) · [chrono
 The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/global-forecasting-system.md#L34
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/global-forecasting-system.md#L34
 - **Say (EN):** The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
 - **Говорить (RU):** Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

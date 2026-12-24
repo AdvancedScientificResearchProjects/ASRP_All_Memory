@@ -49,12 +49,12 @@ ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in developmen
 
 ### `uap-reverse-engineering.current-status`
 
-The study repository labels itself active, while the Research Hub lists the study as planned, no results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
+The study repository labels itself active, and the Research Hub lists its status as descriptive results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/README.md#L13
-- **Say (EN):** The study repository labels itself active, while the Research Hub lists the study as planned, no results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
-- **Говорить (RU):** Репозиторий исследования помечен как активный, а Research Hub числит исследование запланированным, без результатов. Единственная сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей.
+- **Say (EN):** The study repository labels itself active, and the Research Hub lists its status as descriptive results. One percipient session is descriptive, and the AI control test of 2026-04-09 could not tell the object from fossils.
+- **Говорить (RU):** Репозиторий исследования помечен как активный, Research Hub указывает статус «описательные результаты». Единственная сессия с перципиентами описательная, а контрольный тест ИИ 2026-04-09 не отличил объект от окаменелостей.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 
 <a id="f-uap-reverse-engineering.frag-photo-provenance-open"></a>

@@ -486,4 +486,48 @@ statements:
       publisher: asrp.tech
       archive: unknown
     basis: web page (fetched 2026-11-21)
-checksum: 7a3ca4ab892f1c14bccf0c97cdf17fff1e4ecfa733ee66f2abde85b0a28a9e5d
+- id: asrp-tech.current-status
+  revision: 2c21da60d172184673c2db9490aca9e389e5c8a704dc0b75d32c2fa2fff027ce
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The site is online; its project page opened at the check.
+    status: stated
+    external: caveat
+    say_en: The site is online; its project page opened at the check.
+    say_ru: Сайт работает; страница проектов при проверке открылась.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: asrp.tech
+      archive: unknown
+checksum: 5d43748ba8db6631a8982fa58d2faeb5451625507437ca2effb9cd6ab2c5be50
