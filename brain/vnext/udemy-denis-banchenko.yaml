@@ -52,4 +52,46 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: aa47e343443d777d8b5a28bb1b62d2ead974f3f03bfb554f1a866a08e6537b70
+- id: udemy-denis-banchenko.current-status
+  revision: 5f03c1569cb76c717690e38d934bccd218dc562467158b5860a5974fe2ffe807
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
+      two courses.'
+    status: open
+    external: caveat
+    say_en: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
+      two courses.'
+    say_ru: 'Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19,
+      в ней было два курса.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-0070579d83d60d20b5e8a20e239ac65681b521634f2a3d2306926f76828f0fcd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 0f93e7117543996bc7b18041179556dc76d045a2ae91bad377d2286b16fe649d

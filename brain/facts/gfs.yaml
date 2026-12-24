@@ -125,3 +125,17 @@ facts:
     собственная регрессия на десяти строках значимого эффекта не показывает.'
   supersedes: null
   origin: agent:2026-11-20
+- id: gfs.current-status
+  claim: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+  status: proven
+  source: sources/research-hub/docs/studies/global-forecasting-system.md:34
+  also:
+  - sources/research-hub/docs/studies/global-forecasting-system.md:26
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+  say_ru: Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active.
+  supersedes: null
+  origin: agent:2026-12-24

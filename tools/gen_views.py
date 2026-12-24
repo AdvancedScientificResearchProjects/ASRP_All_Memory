@@ -291,6 +291,9 @@ def render(*, check_export=False):
         import hypotheses  # ADR-0019 D4
         write(out / "hypotheses.md", hypotheses.render(ROOT, T, "../../" if ru else "../"))
         write(out / "corrections.md", release_diff.corrections_page(ROOT, T, "../../" if ru else "../"))
+        import current_state
+        write(out / "current-state.md", current_state.render(
+            ents, facts, T, esc, lambda e: link(e, ru), lambda x, text: card(x, out, text), lambda x: status_words(x, ru)))
         # catalog
         kinds = defaultdict(list)
         for e in ents.values():

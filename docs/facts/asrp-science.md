@@ -49,6 +49,22 @@ Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scien
 - **Говорить (RU):** ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-asrp-science.current-status"></a>
+<a id="asrp-science.current-status"></a>
+
+### `asrp-science.current-status`
+
+The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** asrp.science
+- **Archive:** unknown
+- **Source:** https://asrp.science/en
+- **Say (EN):** The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+- **Говорить (RU):** Сайт собственного журнала ASRP работает, на нём три статьи; самая новая датирована 2026-07-19.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-asrp-science.external-venues-summary-2026-11-20"></a>
 <a id="asrp-science.external-venues-summary-2026-11-20"></a>
 

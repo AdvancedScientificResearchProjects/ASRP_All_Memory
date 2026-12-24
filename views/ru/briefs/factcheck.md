@@ -75,7 +75,7 @@
 </details>
 
 
-## открыто (13)
+## открыто (23)
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
 
@@ -83,9 +83,21 @@
 
 </details>
 
+<details><summary><b>DAAT Crystal — кристалл (название продукта)</b> (1)</summary>
+
+- Утверждение (англ.): No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. - Открыто: Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована. (с оговоркой) <sub>[daat-crystal.current-status](../../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
+
+</details>
+
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
 - Утверждение (англ.): Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Открыто: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения. (с оговоркой) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+
+</details>
+
+<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
@@ -101,9 +113,45 @@
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
+
+- Утверждение (англ.): No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. - Открыто: Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название и семейство, неопубликованный репозиторий и отсутствие заявленных результатов. (с оговоркой) <sub>[hyperbolic-daat-crystal.current-status](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+
+</details>
+
+<details><summary><b>Instagram @asrp.media</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. - Открыто: Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не записаны. (с оговоркой) <sub>[linkedin-asrp-llc.current-status](../../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the public memory records no address for this blog. - Открыто: Активность не установлена: адрес этого блога в публичной памяти не записан. (с оговоркой) <sub>[medium-cto-blog.current-status](../../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+
+</details>
+
 <details><summary><b>QTDSA — массив датчиков отклонения времени</b> (1)</summary>
 
 - Утверждение (англ.): Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован. (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
+
+</details>
+
+<details><summary><b>ResearchGate Lab</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the lab page refuses automated requests (403), so its content was not checked. - Открыто: Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено. (с оговоркой) <sub>[researchgate-lab.current-status](../../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+
+</details>
+
+<details><summary><b>TARO — справочник по картам Таро, приложение для Android</b> (1)</summary>
+
+- Утверждение (англ.): Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. - Открыто: Доступность не установлена: страница Google Play по имени пакета tech.asrp.tarot не открывается (404 при проверке), адрес в другом магазине не записан. (с оговоркой) <sub>[taro-app.current-status](../../../docs/facts/taro-app.md#taro-app.current-status)</sub>
 
 </details>
 
@@ -116,6 +164,18 @@
 <details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (1)</summary>
 
 - Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект. (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Утверждение (англ.): Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Открыто: Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
+
+<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
+
+- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[x-asrptech.current-status](../../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

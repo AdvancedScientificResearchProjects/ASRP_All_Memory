@@ -63,6 +63,8 @@ sources:
   s-adfac9e90b3b5373700950375f81bd6372a05f5ee43effe7b67a4f955cf6acde: sources/research-hub/studies/hyperbolic-blood-plasma/guide/ETHICS.md:24
   s-a6438f8f21132b6b7250b5d84478713eddc787cfde59ea936fa8f85013fe5539: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L61
   s-357a884d59e37d9d6fa578895407ca2204930646a5cc5921249f4275709fb56e: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/hyperbolic-blood-plasma.yaml#L108
+  s-70fa8e8a919d80094f9caeac83e589a5d8198ddcb32c1db1d3294b4276a79bf0: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:13
+  s-c13e6b6f977bf7bcee70cb56945af573d603ff47325ebc3dd26a65113b7d0c97: sources/research-hub/docs/studies/hyperbolic-blood-plasma.md:34
 statements:
 - id: hyperbolic-blood-plasma.osf-prereg-8q42f
   revision: 5fb5a757b553bd379d862bb7441183036ffbe1dbf75b58d9c673d86f8a22def8
@@ -2265,4 +2267,54 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: b12aa0f92103c04b6ee8bbfd39bf048c3c576cb49f4f9d6ccc9b8d1c0064dd03
+- id: hyperbolic-blood-plasma.current-status
+  revision: 38efdd7594f06d9944b8bcad18c93cea613a2f15b368bfd7ce8e6dc6e562daa4
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are
+      collected and scored, clotting parameters are not measured.
+    status: proven
+    external: caveat
+    say_en: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are
+      collected and scored, clotting parameters are not measured.
+    say_ru: Исследование называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки
+      собраны и оценены, параметры свёртываемости не измерены.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-70fa8e8a919d80094f9caeac83e589a5d8198ddcb32c1db1d3294b4276a79bf0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c13e6b6f977bf7bcee70cb56945af573d603ff47325ebc3dd26a65113b7d0c97
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 07980c05fba78e2632bf3d21aa9dd23d2f2daf14267ea4c17863bce2fa84c6b1

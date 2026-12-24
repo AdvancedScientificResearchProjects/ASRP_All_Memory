@@ -7,6 +7,62 @@ order:
 metadata:
   entity: asrp-drift
   visibility: public
-sources: {}
-statements: []
-checksum: 0ca4d91d8e3e2c5039ec1cb0a9ef0cd765b9ab5e47c148bd1a7e7b3374abc87d
+sources:
+  s-61cf782f773f9b5e208d68a1e8cf7238b14946a8e4bfedc60055ad76bdd9b1f6: sources/research-hub/docs/studies/asrp-drift.md:34
+  s-f5b510c89c19b69105d2752e07ac7bcb23d85113857bd189cc8e8d5b64726a85: sources/research-hub/docs/studies/asrp-drift.md:26
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
+statements:
+- id: asrp-drift.current-status
+  revision: ac8c6de7cf55de74f087c2857431fdb5e4f9b824878bcba2c2c8b11fa1d03c80
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
+    say_ru: Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-61cf782f773f9b5e208d68a1e8cf7238b14946a8e4bfedc60055ad76bdd9b1f6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f5b510c89c19b69105d2752e07ac7bcb23d85113857bd189cc8e8d5b64726a85
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 7d78dfe820dbffacabed861ab60ff81a314074ff38e3fe89072071e0f05d9925

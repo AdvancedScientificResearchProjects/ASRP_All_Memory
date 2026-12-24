@@ -1,3 +1,17 @@
 entity: asrp-drift
 visibility: public
-facts: []
+facts:
+- id: asrp-drift.current-status
+  claim: The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
+  status: proven
+  source: sources/research-hub/docs/studies/asrp-drift.md:34
+  also:
+  - sources/research-hub/docs/studies/asrp-drift.md:26
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
+  say_ru: Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development.
+  supersedes: null
+  origin: agent:2026-12-24

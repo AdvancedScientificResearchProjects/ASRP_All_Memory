@@ -808,3 +808,18 @@ facts:
     was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11 New version 2026-12-21
     (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
     fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both citation texts.'
+- id: asrp-media.current-status
+  claim: The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.media
+    archive: unknown
+  source: https://asrp.media/en
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check.
+  say_ru: Сайт открыт, на нём 31 статья, но самая новая датирована 2025-12-09, больше чем за год до проверки.
+  supersedes: null
+  origin: agent:2026-12-24

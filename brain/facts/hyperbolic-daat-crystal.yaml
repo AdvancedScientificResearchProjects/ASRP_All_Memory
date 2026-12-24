@@ -32,3 +32,19 @@ facts:
   say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
   supersedes: null
   origin: sleep:B1
+- id: hyperbolic-daat-crystal.current-status
+  claim: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
+    an unpublished repository and no results claimed.'
+  status: open
+  source: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
+  also:
+  - https://asrp.tech/en/researches
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
+    an unpublished repository and no results claimed.'
+  say_ru: 'Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название
+    и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.'
+  supersedes: null
+  origin: agent:2026-12-24

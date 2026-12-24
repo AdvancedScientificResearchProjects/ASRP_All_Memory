@@ -150,6 +150,8 @@ ROUTE = [
      [("Projects and studies", "Проекты и исследования", "pages/projects/README.md", "pages/projects/README.ru.md")]),
     ("What does published research outside ASRP report on the topic?", "Что по теме сообщают опубликованные исследования вне ASRP?",
      [("Research context", "Научный контекст", "pages/context/README.md", "pages/context/README.ru.md")]),
+    ("What is happening with project or channel X now?", "Что сейчас с проектом или каналом X?",
+     [("Current state", "Текущее состояние", "views/current-state.md", "views/ru/current-state.md")]),
     ("When did it happen, and what is the documentary record of a statement?", "Когда это произошло и какова документальная история утверждения?",
      [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
       ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
@@ -1549,6 +1551,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/current-state.md", "Current state", "projects, products, studies and channels: state, date, one sentence, source"),
                          ("views/hypotheses.md", "Hypothesis registry", "predictions with a rule for every outcome; which were fixed before the data; the share that came true"),
                          ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):

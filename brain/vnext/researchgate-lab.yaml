@@ -9,6 +9,8 @@ metadata:
   visibility: public
 sources:
   s-66c961ad2fd76fa711004fdff93790ed11221581e8fbae6ec8632be99e43d626: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:218
+  s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:181
+  s-758a84a16dbbcaf6dc064dc976ddf2e3996b9e3e4d6545102c34e6c442df07a9: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
 statements:
 - id: researchgate-lab.profiles
   revision: 53748cc66feacd218cd2c382feef514e6a5d37fae89598b0f46f25013206cbbd
@@ -55,4 +57,51 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
-checksum: 83df5fc99b2a5c582307324634fc03cbbf7c9cfbd5d4cf5460bb5deb45fc6885
+- id: researchgate-lab.current-status
+  revision: a197f1c7f174f0bf7f7a3a3f25ded552f9d28638ae63af05082ed9a24b384052
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Activity not established: the lab page refuses automated requests (403), so its content was not checked.'
+    status: open
+    external: caveat
+    say_en: 'Activity not established: the lab page refuses automated requests (403), so its content was not checked.'
+    say_ru: 'Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ee0a71cc7581b8cf775fbfdfa3097ddc3f5a5e2f138d0a265c03030e149b1e16
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-758a84a16dbbcaf6dc064dc976ddf2e3996b9e3e4d6545102c34e6c442df07a9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 3fd1b07a551fd6c9b10ef9ace9c3a9e02afe6c7ab3308981b88981007596c265

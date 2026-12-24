@@ -349,3 +349,18 @@ facts:
   say_ru: 'Внутреннее: проверки каталога запускаются вручную; CI нет.'
   origin: agent:2026-12-21
   supersedes: null
+- id: arcanum12th-education.current-status
+  claim: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: arcanum12th.education
+    archive: unknown
+  source: https://arcanum12th.education/en/courses
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
+  say_ru: Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
+  supersedes: null
+  origin: agent:2026-12-24

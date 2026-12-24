@@ -32,6 +32,7 @@ sources:
   s-b1ca5d97443612ed8241b7a481721d62f77be6add7b24e16846cf663650fec9a: https://api.openalex.org/sources/issn:2997-2256
   s-9e8e13a5040bb20cc362a9f9ed5b4bd026ca1a09f95364327e046a8a48a14298: https://qje.su/
   s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c: https://asrp.science/
+  s-c94fbc05bdc03aed0ac819d27c0b209b393aaf4c522b1d089977e9a011ff05ed: https://asrp.science/en
 statements:
 - id: asrp-science.self-published-journal
   revision: 184053542ced8a8ed34d807fa2c5db7eb14f6c3660819c0e53ab18dcd6a31792
@@ -834,4 +835,48 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: cd6f7681128f46d09bf4e650a6ec96c0eff16470f1890e3aad502a86b346fbb6
+- id: asrp-science.current-status
+  revision: 4b783c0af3ad31975afdd8bf34e3ee6143d48fb92609d143b06a165c9f50cf47
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+    status: stated
+    external: caveat
+    say_en: The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+    say_ru: Сайт собственного журнала ASRP работает, на нём три статьи; самая новая датирована 2026-07-19.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c94fbc05bdc03aed0ac819d27c0b209b393aaf4c522b1d089977e9a011ff05ed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: asrp.science
+      archive: unknown
+checksum: f9d018477e53e6d68aea09bdb83737831f2c3a1daf6c7d48f459b01aed7d66c2

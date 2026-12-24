@@ -126,6 +126,24 @@ facts:
   note: 'Image viewed 2026-11-20. Reuse of a journal figure needs the licence checked. Re-sourced 2026-12-19 to the public record
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
     sources/research-hub/metadata.yaml:553 -> 565'
+- id: banchenko-dream-research.current-status
+  claim: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+    (2023) and dream synchronisation (2024) are published.
+  status: proven
+  source: sources/research-hub/docs/studies/banchenko-dream-research.md:34
+  also:
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:26
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:38
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:40
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+    (2023) and dream synchronisation (2024) are published.
+  say_ru: Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи
+    об индукции осознанных снов (2023) и синхронизации снов (2024).
+  supersedes: null
+  origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: banchenko-dream-research.k-content-change
   claim: 'In the pilot, dream content changed after the waking-state synchronization: group-featuring dreams rose from 21

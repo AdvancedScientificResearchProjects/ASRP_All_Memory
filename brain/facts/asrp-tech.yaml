@@ -150,3 +150,18 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+- id: asrp-tech.current-status
+  claim: The site is online; its project page opened at the check.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.tech
+    archive: unknown
+  source: https://asrp.tech/en/projects
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The site is online; its project page opened at the check.
+  say_ru: Сайт работает; страница проектов при проверке открылась.
+  supersedes: null
+  origin: agent:2026-12-24

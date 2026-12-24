@@ -780,3 +780,19 @@ facts:
     code: tools/reproductions/aggregate/reproduce.py
     result: diagnostics.tsv:2
     metric: P.max
+- id: hyperbolic-blood-plasma.current-status
+  claim: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected
+    and scored, clotting parameters are not measured.
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_BloodPlasma_Study/README.md:13
+  also:
+  - sources/research-hub/docs/studies/hyperbolic-blood-plasma.md:34
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected
+    and scored, clotting parameters are not measured.
+  say_ru: Исследование называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки
+    собраны и оценены, параметры свёртываемости не измерены.
+  supersedes: null
+  origin: agent:2026-12-24

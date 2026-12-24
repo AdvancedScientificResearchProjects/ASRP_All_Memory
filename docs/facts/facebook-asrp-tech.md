@@ -19,3 +19,17 @@ Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post,
 - **Say (EN):** ASRP has a Facebook page used for cross-posting.
 - **Говорить (RU):** У ASRP есть страница в Facebook для кросс-постинга.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
+<a id="f-facebook-asrp-tech.current-status"></a>
+<a id="facebook-asrp-tech.current-status"></a>
+
+### `facebook-asrp-tech.current-status`
+
+Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check.
+
+- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L183
+- **State of the source** https://www.facebook.com/asrp.tech/: not checked automatically
+- **Say (EN):** Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check.
+- **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

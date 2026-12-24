@@ -12,3 +12,18 @@ facts:
   say_en: A dormant Medium mirror of interviews.
   say_ru: Неактивное зеркало интервью на Medium.
   supersedes: null
+- id: medium-lorddenisbanchenko.current-status
+  claim: The newest post in the account feed at the check was dated 2023-05-28.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: medium.com
+    archive: unknown
+  source: https://medium.com/@lorddenisbanchenko
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The newest post in the account feed at the check was dated 2023-05-28.
+  say_ru: Самая новая запись в ленте аккаунта при проверке датирована 2023-05-28.
+  supersedes: null
+  origin: agent:2026-12-24

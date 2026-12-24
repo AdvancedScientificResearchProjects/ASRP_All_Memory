@@ -9,6 +9,9 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16: sources/ecosystem-map/README.md:326
+  s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009: https://asrp.tech/en/projects/kapusta.money
+  s-8767376bb7b98341944d4a16421a4dfda5dd5d325dc3d9d6c40544fb4b76925c: sources/ecosystem-map/docs/VALUATION.md:361
 statements:
 - id: kapusta-money.definition
   revision: 4da16a76b25abb3fb7d82acaeed6cd8b359e6a034b53c9d1883f075c1472f258
@@ -53,4 +56,71 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 8f232b2e431296c030278c14f34eecf42210116a3b96720b33b72bd9d7bd3be0
+- id: kapusta-money.current-status
+  revision: a7f3b33077b98521189a78d8109da5fc93f5aa09d0b97099df7fe98fea6cf0fe
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
+      is recorded as existing is an internal activity counter.
+    status: stated
+    external: caveat
+    say_en: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
+      is recorded as existing is an internal activity counter.
+    say_ru: Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только
+      внутренний счётчик активности.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8767376bb7b98341944d4a16421a4dfda5dd5d325dc3d9d6c40544fb4b76925c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+checksum: 4c05bbf7463fe44e4537ed92c705086c929a1812ce28f0679cf353dc77177904

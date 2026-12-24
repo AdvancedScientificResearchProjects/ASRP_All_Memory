@@ -16,6 +16,10 @@ sources:
   s-4130fd255f6e14801ab0a857a388b1bf101e5e80f1065f2f1f55cc88e0cd3bd5: sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:33
   s-02b9b8ea0045e76b719ea632176e186c6c0256a55f50054b3534df3c83c4aa2b: sources/legal/patents-hub/docs/applications/kz-2025-0914-1.md:35
   s-979d81835c2b80ce25075e4f106a779990a53277f04d61dde69fad836dc7be65: sources/research-hub/metadata.yaml:667
+  s-46d8a3a684a5b9195d93e8040192b93ea969a687e5873587d098c20efba5b8f0: sources/research-hub/docs/studies/inspira-x.md:34
+  s-e2b1b4d8f448970613a5d4e90a80120ecd0d300010d4c654b4a8599850291825: sources/research-hub/docs/studies/inspira-x.md:26
+  s-ec263923315faa0d4acf1e5fe44195d3c1735f15051f216a64f555dc9aaf0fe6: sources/ecosystem-map/README.md:304
+  s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
 statements:
 - id: inspira-x.k-2
   revision: 26d8c5bccbb12ac007ad8524fdfa0c6424c7057ebe9e1dce951d7e81c8fa4132
@@ -212,4 +216,66 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'
-checksum: ea856d1355c81764740cfd77d17697891f103fe9ba17a261066c6eac702fc85c
+- id: inspira-x.current-status
+  revision: 07f7e37a3d9364e74bc9a907afda42a71e499cf1e2fc38b0de30cd214fa727d9
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
+      one article is self-published under ASRP's own imprint and is not independently reviewed.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists the study as planned, while the ecosystem map lists the product under active development;
+      one article is self-published under ASRP's own imprint and is not independently reviewed.
+    say_ru: Research Hub числит исследование запланированным, а карта экосистемы относит продукт к активной разработке; одна
+      статья издана в собственном импринте ASRP, независимого рецензирования не было.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-46d8a3a684a5b9195d93e8040192b93ea969a687e5873587d098c20efba5b8f0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-e2b1b4d8f448970613a5d4e90a80120ecd0d300010d4c654b4a8599850291825
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ec263923315faa0d4acf1e5fe44195d3c1735f15051f216a64f555dc9aaf0fe6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: ef76f90df6c2fcbfc1c8b4b0d4c8aa3fab64ee491a61b53e98336b8d554f1dd6

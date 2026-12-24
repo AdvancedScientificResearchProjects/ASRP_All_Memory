@@ -686,3 +686,20 @@ facts:
     code: tools/reproductions/agro/reproduce.py
     result: results.tsv:41
     metric: logreg.BA
+- id: hyperbolic-agricultural.current-status
+  claim: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary;
+    one germination experiment has no result yet.
+  status: proven
+  source: sources/research-hub/docs/studies/hyperbolic-agricultural.md:34
+  also:
+  - sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:8
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary;
+    one germination experiment has no result yet.
+  say_ru: Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков,
+    они предварительные; у одного опыта по всхожести результата пока нет.
+  supersedes: null
+  origin: agent:2026-12-24

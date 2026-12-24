@@ -75,7 +75,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 </details>
 
 
-## open (13)
+## open (23)
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (the company as a whole)</b> (1)</summary>
 
@@ -89,9 +89,21 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
+<details><summary><b>DAAT Crystal</b> (1)</summary>
+
+- Claim: No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. - Open: No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented. (caveat) <sub>[daat-crystal.current-status](../../docs/facts/daat-crystal.md#daat-crystal.current-status)</sub>
+
+</details>
+
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
 - Claim: Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Open: This trial tested rose quartz and anxiety, not our crystal and not our measures. (caveat) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+
+</details>
+
+<details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
+
+- Claim: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Open: Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. (caveat) <sub>[facebook-asrp-tech.current-status](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
@@ -125,6 +137,30 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
+<details><summary><b>Hyperbolic Field DAAT Crystal Study</b> (1)</summary>
+
+- Claim: No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. - Open: No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. (caveat) <sub>[hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+
+</details>
+
+<details><summary><b>Instagram @asrp.media</b> (1)</summary>
+
+- Claim: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Open: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[instagram-asrp-media.current-status](../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+
+</details>
+
+<details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
+
+- Claim: Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. - Open: Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. (caveat) <sub>[linkedin-asrp-llc.current-status](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+
+</details>
+
+<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+
+- Claim: Activity not established: the public memory records no address for this blog. - Open: Activity not established: the public memory records no address for this blog. (caveat) <sub>[medium-cto-blog.current-status](../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+
+</details>
+
 <details><summary><b>QTDSA — Quantum-Grade Time Deviation Sensor Array</b> (1)</summary>
 
 - Claim: Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Open: QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published. (caveat) <sub>[qtdsa.s-qtd-4](../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
@@ -138,6 +174,18 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 </details>
 
+<details><summary><b>ResearchGate Lab</b> (1)</summary>
+
+- Claim: Activity not established: the lab page refuses automated requests (403), so its content was not checked. - Open: Activity not established: the lab page refuses automated requests (403), so its content was not checked. (caveat) <sub>[researchgate-lab.current-status](../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+
+</details>
+
+<details><summary><b>TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)</b> (1)</summary>
+
+- Claim: Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. - Open: Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check) and no other store address is recorded. (caveat) <sub>[taro-app.current-status](../../docs/facts/taro-app.md#taro-app.current-status)</sub>
+
+</details>
+
 <details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
 
 - Claim: A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Open: Three-dimensional time is one physicist's 2025 proposal; nobody has yet tested it. (caveat) <sub>[three-dimensional-time.kletetschka-reception](../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
@@ -147,6 +195,18 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>UAP Reverse Engineering Study</b> (1)</summary>
 
 - Claim: Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Open: Repeat blinded session, lab analysis, chance baseline, OSF registration and patent application are all not done; there was one ECP session, with 3 percipients and 1 object. (caveat) <sub>[uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+
+- Claim: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Open: Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+
+</details>
+
+<details><summary><b>X (Twitter) @ASRPtech</b> (1)</summary>
+
+- Claim: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Open: Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. (caveat) <sub>[x-asrptech.current-status](../../docs/facts/x-asrptech.md#x-asrptech.current-status)</sub>
 
 </details>
 

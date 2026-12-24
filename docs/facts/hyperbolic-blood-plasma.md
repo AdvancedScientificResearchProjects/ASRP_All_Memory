@@ -111,6 +111,19 @@ The exact one-sided binomial for 11 of 19 at 1/3 is 0.024; the 0.027 quoted in r
 - **Говорить (RU):** Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-hyperbolic-blood-plasma.current-status"></a>
+<a id="hyperbolic-blood-plasma.current-status"></a>
+
+### `hyperbolic-blood-plasma.current-status`
+
+The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected and scored, clotting parameters are not measured.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/6f4f4b695fd7a26796eb9503bc2f215ab5f899f2/README.md#L13
+- **Say (EN):** The study calls itself active research, preliminary, content last updated 26 March 2026; pilot photographs are collected and scored, clotting parameters are not measured.
+- **Говорить (RU):** Исследование называет себя активным и предварительным, содержание обновлено 26 марта 2026 года; пилотные снимки собраны и оценены, параметры свёртываемости не измерены.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-hyperbolic-blood-plasma.data-collection-2026-01-24"></a>
 <a id="hyperbolic-blood-plasma.data-collection-2026-01-24"></a>
 

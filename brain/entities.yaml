@@ -19,7 +19,7 @@
   kind: project
   v1_type: project
   direction: education
-  status: unknown
+  status: active
   v1_status: verified
   visibility: public
 - id: arcanum12th-documents
@@ -49,7 +49,7 @@
   kind: project
   v1_type: project
   direction: education
-  status: unknown
+  status: active
   v1_status: verified
   folded:
   - school
@@ -116,7 +116,7 @@
   kind: project
   v1_type: project
   direction: consciousness
-  status: unknown
+  status: active
   v1_status: verified
   folded:
   - axionetic-art
@@ -137,7 +137,7 @@
   kind: project
   v1_type: project
   direction: consciousness
-  status: unknown
+  status: planned
   v1_status: verified
   v1_extra:
   - maps/studies/asrp-drift.md
@@ -164,7 +164,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: asrp-fashion
@@ -176,7 +176,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: asrp-journal-first-record-2026-04
@@ -211,7 +211,7 @@
   kind: project
   v1_type: project
   direction: media
-  status: unknown
+  status: dormant
   v1_status: verified
   home: pages/projects/asrp-media.md
   folded:
@@ -370,7 +370,7 @@
   kind: project
   v1_type: project
   direction: science
-  status: unknown
+  status: active
   v1_status: verified
   folded:
   - asrp-science-journal
@@ -389,7 +389,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: asrp-tech
@@ -400,7 +400,7 @@
   kind: project
   v1_type: project
   direction: media
-  status: unknown
+  status: active
   v1_status: verified
   visibility: public
 - id: asrp-too-pnir-kazakhstan
@@ -496,7 +496,7 @@
   kind: project
   v1_type: project
   direction: science
-  status: unknown
+  status: planned
   v1_status: draft
   v1_extra:
   - maps/studies/banchenko-dream-research.md
@@ -590,7 +590,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   folded:
   - body-food-patent
@@ -936,7 +936,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: verified
   v1_extra:
   - maps/patents/gfs.md
@@ -969,7 +969,7 @@
   name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
   name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
   kind: study
-  status: unknown
+  status: planned
   v1_status: draft
   home: pages/projects/global-forecasting-system.md
   visibility: public
@@ -984,7 +984,7 @@
   kind: project
   v1_type: project
   direction: consciousness
-  status: unknown
+  status: planned
   v1_status: verified
   v1_extra:
   - maps/studies/gms.md
@@ -1016,7 +1016,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-agricultural.md
@@ -1033,7 +1033,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: active
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-blood-plasma.md
@@ -1047,7 +1047,7 @@
   kind: project
   v1_type: project
   direction: hyperbolic-field
-  status: planned
+  status: unknown
   v1_status: verified
   v1_extra:
   - maps/studies/hyperbolic-daat-crystal.md
@@ -1093,7 +1093,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: verified
   home: pages/projects/hyperbolic-fish-caviar.md
   visibility: public
@@ -1105,7 +1105,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: verified
   home: pages/projects/hyperbolic-plants.md
   visibility: public
@@ -1113,7 +1113,7 @@
   name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
   name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
   kind: study
-  status: unknown
+  status: planned
   v1_status: draft
   aliases:
   - Hyperbolic Field Platform
@@ -1139,7 +1139,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: active
   v1_status: draft
   v1_extra:
   - maps/studies/hyperbolic-saccharomyces.md
@@ -1197,7 +1197,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: verified
   v1_extra:
   - maps/studies/inspira-x.md
@@ -1257,7 +1257,7 @@
   kind: project
   v1_type: project
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: kapustin-dream-match-search
@@ -1365,7 +1365,7 @@
   name: Medium (CTO engineering blog)
   kind: channel
   direction: media
-  status: active
+  status: unknown
   ids: {}
   since: null
   visibility: public
@@ -1382,7 +1382,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: mental-object
@@ -1500,7 +1500,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: pinterest-hourly-automation
@@ -1849,7 +1849,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: planned
   v1_status: draft
   v1_extra:
   - maps/studies/qtdsa.md
@@ -2450,7 +2450,7 @@
   - TARO
   kind: product
   direction: education
-  status: active
+  status: unknown
   since: 2018-04-05
   origin: agent:2026-11-21
   visibility: public
@@ -2466,7 +2466,7 @@
   name: Telegram @asrpmedia
   kind: channel
   direction: media
-  status: active
+  status: dormant
   ids: {}
   since: 2023-04
   visibility: public
@@ -2475,7 +2475,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: dormant
   v1_status: verified
   visibility: public
 - id: telegram-electronics-md
@@ -2483,7 +2483,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: active
   v1_status: verified
   visibility: public
 - id: temporal-desynchronization
@@ -2539,7 +2539,7 @@
   kind: channel
   v1_type: channel
   direction: education
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-art
@@ -2547,7 +2547,7 @@
   kind: channel
   v1_type: channel
   direction: consciousness
-  status: unknown
+  status: dormant
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-media
@@ -2555,7 +2555,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: dormant
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-science
@@ -2563,7 +2563,7 @@
   kind: channel
   v1_type: channel
   direction: science
-  status: unknown
+  status: dormant
   v1_status: verified
   visibility: public
 - id: tiktok-asrp-tech
@@ -2571,7 +2571,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: active
   v1_status: verified
   visibility: public
 - id: time-as-medicine-article-2026
@@ -2653,7 +2653,7 @@
   kind: project
   v1_type: project
   direction: rnd
-  status: unknown
+  status: active
   v1_status: draft
   v1_extra:
   - maps/studies/uap-reverse-engineering.md
@@ -2664,7 +2664,7 @@
   name: Udemy instructor profile denis-banchenko
   kind: channel
   direction: education
-  status: active
+  status: unknown
   ids: {}
   since: null
   visibility: public
@@ -2731,7 +2731,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: waverox
@@ -2778,7 +2778,7 @@
   kind: channel
   v1_type: channel
   direction: education
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: youtube-asrpart
@@ -2786,7 +2786,7 @@
   kind: channel
   v1_type: channel
   direction: consciousness
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: youtube-asrpfashion
@@ -2794,7 +2794,7 @@
   kind: channel
   v1_type: channel
   direction: commerce
-  status: unknown
+  status: planned
   v1_status: verified
   visibility: public
 - id: youtube-asrpmedia
@@ -2802,7 +2802,7 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: dormant
   v1_status: verified
   visibility: public
 - id: youtube-asrptech
@@ -2810,6 +2810,6 @@
   kind: channel
   v1_type: channel
   direction: media
-  status: unknown
+  status: active
   v1_status: verified
   visibility: public

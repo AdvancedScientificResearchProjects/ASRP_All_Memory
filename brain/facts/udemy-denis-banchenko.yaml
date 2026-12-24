@@ -12,3 +12,17 @@ facts:
   say_en: Banchenko has two courses on Udemy (self-reported figures).
   say_ru: У Банченко два курса на Udemy (самоотчёт).
   supersedes: null
+- id: udemy-denis-banchenko.current-status
+  claim: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
+    two courses.'
+  status: open
+  source: https://www.udemy.com/user/denis-banchenko/
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
+    two courses.'
+  say_ru: 'Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в
+    ней было два курса.'
+  supersedes: null
+  origin: agent:2026-12-24

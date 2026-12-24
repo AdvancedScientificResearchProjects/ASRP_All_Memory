@@ -1,0 +1,19 @@
+entity: telegram-asrpmedia
+visibility: public
+facts:
+- id: telegram-asrpmedia.current-status
+  claim: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.media
+    archive: unknown
+  source: https://asrp.media/en
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
+  say_ru: Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: The source gives the public address; the date was read on the public web page of the channel at the check.

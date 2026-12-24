@@ -30,3 +30,18 @@ facts:
   say_ru: Один бренд использует разные хэндлы на разных платформах.
   supersedes: null
   verified_by: provenance-auditor
+- id: tiktok-asrp-tech.current-status
+  claim: The account shows 22 videos; the newest is from 2026-04-20 (date derived from the video ID).
+  status: stated
+  provenance:
+    author: unknown
+    publisher: tiktok.com
+    archive: unknown
+  source: https://www.tiktok.com/@asrp.tech
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The account shows 22 videos; the newest is from 2026-04-20 (date derived from the video ID).
+  say_ru: В аккаунте 22 видео; самое новое — от 2026-04-20 (дата получена из ID видео).
+  supersedes: null
+  origin: agent:2026-12-24

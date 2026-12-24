@@ -239,6 +239,22 @@ Not for outside use (status: stated): Banner cross-promotion is a design on the 
 - **Replaces:** `asrp-media.cross-promo-banners-claimed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-asrp-media.current-status"></a>
+<a id="asrp-media.current-status"></a>
+
+### `asrp-media.current-status`
+
+The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** asrp.media
+- **Archive:** unknown
+- **Source:** https://asrp.media/en
+- **Say (EN):** The site is online with 31 articles, but the newest one is dated 2025-12-09, more than a year before the check.
+- **Говорить (RU):** Сайт открыт, на нём 31 статья, но самая новая датирована 2025-12-09, больше чем за год до проверки.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-asrp-media.dubna-2025-12-09"></a>
 <a id="asrp-media.dubna-2025-12-09"></a>
 

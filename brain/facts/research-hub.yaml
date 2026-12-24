@@ -501,3 +501,18 @@ facts:
   origin: agent:2026-12-21
   supersedes: null
   note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
+- id: research-hub.current-status
+  claim: The repository is public and was updated on the day of the check.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: github.com
+    archive: unknown
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The repository is public and was updated on the day of the check.
+  say_ru: Репозиторий публичный, обновлён в день проверки.
+  supersedes: null
+  origin: agent:2026-12-24
