@@ -111,6 +111,7 @@ Banchenko's ORCID iD is 0000-0002-1286-2981.
 
 - **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-07-14 · external: ok
 - **Source:** https://pub.orcid.org/v3.0/0000-0002-1286-2981
+- **State of the source** https://pub.orcid.org/v3.0/0000-0002-1286-2981: not checked automatically
 - **Say (EN):** ORCID iD: 0000-0002-1286-2981.
 - **Говорить (RU):** ORCID: 0000-0002-1286-2981.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -16,6 +16,7 @@ Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 re
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://www.udemy.com/user/denis-banchenko/
+- **State of the source** https://www.udemy.com/user/denis-banchenko/: not checked automatically
 - **Say (EN):** Banchenko has two courses on Udemy (self-reported figures).
 - **Говорить (RU):** У Банченко два курса на Udemy (самоотчёт).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

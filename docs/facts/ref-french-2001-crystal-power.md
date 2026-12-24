@@ -13,6 +13,7 @@ As described by the first author: 80 volunteers per study held a crystal for fiv
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **State of the source** https://www.skeptic.org.uk/?p=40532: moved to https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (checked 2026-12-24)
 - **Say (EN):** In a double-blind test with 80 volunteers, people reported the same sensations from a real quartz crystal and from a glass copy; what predicted the sensations was belief and suggestibility (French et al., 2001, conference paper).
 - **Говорить (RU):** В двойном слепом опыте с 80 добровольцами ощущения от настоящего кварца и от стеклянной копии не различались; их предсказывали вера и внушаемость (French и др., 2001, доклад на конференции).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -26,6 +27,7 @@ The work is a conference presentation, not a journal paper: the first author's o
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **State of the source** https://www.skeptic.org.uk/?p=40532: moved to https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (checked 2026-12-24)
 - **Say (EN):** French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper.
 - **Говорить (RU):** Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

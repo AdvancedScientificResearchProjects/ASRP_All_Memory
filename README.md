@@ -93,7 +93,7 @@ One route: question → page → fact.
 | What does published research outside ASRP report on the topic? | [Research context](pages/context/README.md) |
 | When did it happen, and what is the documentary record of a statement? | [Chronology](pages/chronology.md) · [Evidence history](views/evolution.md) |
 | What is planned, and what result would count? | [Research agenda](pages/research-agenda.md) |
-| What is open or refuted? | [Open questions](views/open-questions.md) · [Claims vs documents](views/claims.md) |
+| What is open or refuted? | [Open questions](views/open-questions.md) · [Claims vs documents](views/claims.md) · [Corrections](views/corrections.md) |
 
 Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 

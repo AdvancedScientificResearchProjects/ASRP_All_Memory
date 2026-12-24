@@ -467,6 +467,7 @@ Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
 - **Publisher:** osf.io
 - **Archive:** unknown
 - **Source:** https://osf.io/vxkum
+- **State of the source** https://osf.io/vxkum: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does not show that the study was preregistered before all data were collected.
 - **Говорить (RU):** По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает, что исследование зарегистрировали до сбора всех данных.
 - **Replaces:** `hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04`

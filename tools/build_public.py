@@ -34,7 +34,9 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import archive_sources  # noqa: E402
 import check_quotations as quotations  # noqa: E402
+import release_diff  # noqa: E402
 import gen_views  # noqa: E402
 import grounds_state  # noqa: E402
 import brain_header  # noqa: E402
@@ -62,7 +64,7 @@ SUPPORT = "**Support:** if this work is valuable to you — [asrp.tech/en/patron
 SUPPORT_RU = "**Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)"
 # the journal's peer review, in the words of rules/speech.yaml and r-halluc (2026-12-20)
 JOURNAL_EN = "the journal states it is peer-reviewed; no review records are documented"
-JOURNAL_RU = "журнал заявляет, что статьи рецензируются; записей о рецензировании нет"
+JOURNAL_RU = "журнал заявляет, что статьи рецензируются; записи о рецензировании не задокументированы"
 # facts that only inventory a private repository (its name, push date or contents) are internal (ADR-0009 D1):
 # they are never exported, drawn or counted here, whatever their visibility flag says
 PRIVATE_INVENTORY = gen_views.PRIVATE_INVENTORY
@@ -155,7 +157,8 @@ ROUTE = [
      [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
     ("What is open or refuted?", "Что открыто или опровергнуто?",
      [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
-      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md")]),
+      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md"),
+      ("Corrections", "Исправления", "views/corrections.md", "views/ru/corrections.md")]),
 ]
 ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card "
              "`docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. "
@@ -182,7 +185,7 @@ ECOSYSTEM = [  # order and wording of the hub's llms.txt, Research Hub first
     ("ASRP_Ecosystem_Marketing", "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support",
      "хаб экосистемы ASRP: что построено, на чём это держится, как стать партнёром или поддержать"),
     ("ASRP_ASRP.media_Documents", "media catalogue, interviews, articles and research pieces about ASRP",
-     "каталог медиа, интервью, статьи и материалы об исследованиях ASRP"),
+     "каталог медиа, интервью, статьи и материалы об ASRP"),
     ("ASRP_ASRP.press_Documents", "press and publication documents", "документы прессы и публикаций"),
     ("ASRP_Arcanum12th_Documents", "Arcanum 12th documents", "документы Arcanum 12th"),
 ]
@@ -1228,7 +1231,7 @@ def memory_json(D: dict) -> dict:
               "review_status": x["review_status"], "canonical_id": canonical_fact_id(x["id"]),
               "short_id": f"asrp:fact/{x['id']}", **exported_provenance(x),
               "say_en": export_say(x), "say_ru": export_say(x, ru=True),
-              "url": fact_url(x), "source_url": source_label(x.get("source")),
+              "url": fact_url(x), "source_url": source_label(x.get("source")), **exported_source_state(x),
               "value": x.get("value"), "unit": x.get("unit"), "amount_public": bool(x.get("amount_public")),
               **({"reproduction": x["reproduction"]} if x.get("reproduction") else {}),
               "supersedes": x.get("supersedes")} for x in sorted(D["facts"], key=lambda x: x["id"])]
@@ -1258,6 +1261,7 @@ FACT_FIELDS = {
     "source_support": "do the cited sources carry the claim, from the recorded checks: supports | partial | not_supported (not found in the part that was read; often an excerpt) | not_applicable | unknown (not checked, or not in full). It does not change the status",
     "source_check_complete": "false when a cited source or a part of the claim was not read; partial with false is shown as not checked in full",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
+    "source_state": "outside addresses of the fact: state at the last check (live, changed, moved, not_checked, refused, gone_with_capture, gone). It says nothing about the status",
     "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
     "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
     "review_status": "scheduling state at meta.review_as_of. Unverifiable includes records without an applicable schedule.", "canonical_id": "permanent fact IRI",
@@ -1268,6 +1272,19 @@ FACT_FIELDS = {
     "derived_from": "optional direct parents (fact IDs, series:, doc: or doi:), see views/evidence-map.md",
     "independent_sources": "distinct underlying study series for this fact, including negative results. Not a count of confirmations.",
     "url": "stable page anchor of the fact: docs/facts/<neuron>.md#<fact-id>"}
+
+
+@functools.lru_cache(maxsize=None)
+def source_records() -> dict:
+    return archive_sources.load(ROOT)
+
+
+def exported_source_state(x) -> dict:
+    """State of the outside addresses of a fact, for the ones that have a record."""
+    rows = [{"url": r["url"], "state": r["state"], "checked": r.get("checked"),
+             **({"capture": f"{archive_sources.CAPTURE}{max(r['wayback'])}/{r['url']}"} if r["state"] == "gone_with_capture" else {})}
+            for r in archive_sources.of_fact(x, source_records())]
+    return {"source_state": rows} if rows else {}
 
 
 def source_label(src) -> str:
@@ -1343,6 +1360,10 @@ def fact_pages(D: dict) -> dict:
                 labels, code, result = reproduction_links.checked(x)
                 L.append(f"- **Calculation reproduced?** {labels[0]} · [code](../../{code}) · [result](../../{result})")
             L.append(f"- **Source:** {source_label(x.get('source'))}")
+            for r in archive_sources.of_fact(x, source_records()):  # ADR-0020 D3: a lost page says nothing about the status
+                note = archive_sources.reader_note(r)
+                if note:
+                    L.append(f"- **State of the source** {r['url']}: {note}")
             if x.get("say_en"):
                 L.append(f"- **Say (EN):** {export_say(x)}")
             if x.get("say_ru"):
@@ -1497,6 +1518,8 @@ def llms(D: dict, sizes: dict) -> str:
            "", "## Before quoting a claim",
            "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
            "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- ASRP's own list of changes (`docs/data/changes/`, `views/corrections.md`) shows the restricted wording of such facts. "
+           "You may link to its entry, not quote it.",
            "- For `caveat`, keep every qualification. "
            "For `ok`, external quotation is allowed.",
            "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
@@ -1525,6 +1548,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))
     out += ["", "## Standard",
@@ -1569,6 +1593,11 @@ def llms(D: dict, sizes: dict) -> str:
     return "\n".join(out + [""])
 
 
+def latest_release(D: dict) -> dict:
+    """A citation names a release: its version and date, not the latest check date (ADR-0019 D5)."""
+    return max(D["changelog"], key=lambda r: release_diff.order_key(r["version"]))
+
+
 def citation(D: dict) -> str:
     return f"""cff-version: 1.2.0
 message: "If you use this memory map, please cite it as below."
@@ -1587,8 +1616,8 @@ url: "{GH}"
 license:
   - CC-BY-4.0
   - MIT
-version: "{version(D)}"
-date-released: {D['as_of']}
+version: "{latest_release(D)['version']}"
+date-released: {latest_release(D)['date']}
 keywords:
   - knowledge graph
   - provenance
@@ -1696,6 +1725,7 @@ def render(review_as_of=None) -> dict[Path, str]:
     mj = memory_json(D)
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
+    out.update({ROOT / p: t for p, t in release_diff.data_files(ROOT).items()})
     out.update(grounds_state.public_files(ROOT))  # ADR-0018 D8: docs/data/grounds.json follows from the committed snapshot
     out.update(fact_pages(D))
     out.update(research_agenda.render(ROOT))
@@ -1715,7 +1745,7 @@ def render(review_as_of=None) -> dict[Path, str]:
 
 HEADER_LAYOUT = ROOT / "docs/data/header-layout.json"
 OWNED = [("views/evolution", "*.md"), ("views/ru/evolution", "*.md"),
-         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
+         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/data/changes", "*"), ("docs/graph", "*"),
          ("publications", "*"), ("docs/facts", "*.md")]
 
 

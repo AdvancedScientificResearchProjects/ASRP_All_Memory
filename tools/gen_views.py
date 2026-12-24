@@ -287,6 +287,8 @@ def render(*, check_export=False):
         T = (lambda en, r: r if ru else en)
         import evolution
         evolution.render(ROOT, facts, PUBLIC, out, write, T)
+        import release_diff  # ADR-0019 D5: corrections of all releases
+        write(out / "corrections.md", release_diff.corrections_page(ROOT, T, "../../" if ru else "../"))
         # catalog
         kinds = defaultdict(list)
         for e in ents.values():

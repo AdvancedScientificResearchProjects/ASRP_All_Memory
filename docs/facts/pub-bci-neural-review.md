@@ -32,6 +32,7 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 - **Publisher:** www.researchgate.net
 - **Archive:** unknown
 - **Source:** https://www.researchgate.net/publication/396126506
+- **State of the source** https://www.researchgate.net/publication/396126506: not checked automatically
 - **Say (EN):** A technical report without a DOI.
 - **Говорить (RU):** Технический отчёт без DOI.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

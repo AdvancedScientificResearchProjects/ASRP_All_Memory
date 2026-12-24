@@ -9,7 +9,7 @@
 
 [История свидетельств](../evolution.md) · [Повестка](../../../pages/research-agenda.ru.md) · [Черновик](../../../docs/preregistration/field.ru.md)
 
-Записи по 2026-12-22 · Только история черновика
+Записи по 2026-12-24 · Только история черновика
 
 Текущий черновик · unknown · Для этой редакции ступень доказательности не указана.
 
@@ -19,6 +19,7 @@
 |---|---|---|
 | 2026-12-21 | Первая редакция черновика в памяти | [`b44b6b6`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/b44b6b63a58d2e3a89d0ed3dd0e0a6dcab7ee79b/tools/research_agenda.json#L2) |
 | 2026-12-21 | Новая редакция черновика | [`f801687`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/f801687b94a58936457b5f8a7c6d08f097487c85/tools/research_agenda.json#L2) |
+| 2026-12-24 | Новая редакция черновика | [`d8c7581`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/d8c7581f1c719763a41e43ea2dfa2e515e8da183/tools/research_agenda.json#L2) |
 
 ## История цитируемых утверждений
 

@@ -13,6 +13,7 @@ The publisher page abstract says the article describes experiments on the high-c
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.22363/2224-7580-2020-4-115-125
+- **State of the source** https://journals.rudn.ru/metaphysics/article/view/26242: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** The authors of the hyperbolic-field idea published one exploratory accelerator experiment in 2020; they call its results preliminary and the mechanism open, and Crossref lists no work citing it.
 - **Говорить (RU):** Авторы идеи гиперболического поля опубликовали в 2020 году один поисковый эксперимент на ускорителе; результаты названы предварительными, механизм открыт, в Crossref нет цитирующих её работ.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21

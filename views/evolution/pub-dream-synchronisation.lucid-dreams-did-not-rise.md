@@ -11,7 +11,7 @@
 
 Shared viewing did not produce more lucid dreams: 62 before, 48 after. The paper says so plainly.
 
-Fact as of (`as_of`) 2026-11-20 · Source checked 2026-11-21 · Journal cutoff 2026-12-22
+Fact as of (`as_of`) 2026-11-20 · Source checked 2026-11-21 · Journal cutoff 2026-12-24
 
 E1 · supports · caveat · normal
 

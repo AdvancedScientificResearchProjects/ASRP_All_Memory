@@ -29,7 +29,7 @@ number or statement (`[f:<id>]` on pages, the linked fact id in generated views)
 | What does published research outside ASRP report on the topic? | [`pages/context/`](pages/context/README.md) ([RU](pages/context/README.ru.md)) | the DOI in the row; the ASRP side has its `[f:<id>]` |
 | When did it happen, and what is the documentary record of a statement? | [`pages/chronology.md`](pages/chronology.md) · [`views/evolution.md`](views/evolution.md) | the fact in the event row |
 | What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) | the registration draft it links |
-| What is open or refuted? | [`views/open-questions.md`](views/open-questions.md) (open) · [`views/claims.md`](views/claims.md) (rows with status `refuted`) | open: the fact link in the row; refuted: the row gives source path:line — find the fact in `brain/facts/` |
+| What is open or refuted? | [`views/open-questions.md`](views/open-questions.md) (open) · [`views/claims.md`](views/claims.md) (rows with status `refuted`) · [`views/corrections.md`](views/corrections.md) (per release) | open: the fact link in the row; refuted: the row gives source path:line — find the fact in `brain/facts/` |
 
 A fact link opens `docs/facts/<neuron>.md#<id>` (generated card: status, source, date, wording allowed outside); the record
 itself is `brain/facts/<neuron>.yaml`. For one audience there is a ready brief of facts marked for outside
@@ -93,7 +93,8 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
   with `external: no`: read it to understand, do not quote it or its numbers outside. A card that starts with
   **"Original claim refuted. Correction —"** marks the original claim as refuted and then shows the correction; the disputed
   original wording stays in the fact's YAML record (`claim`). The correction with its marker may be quoted outside only if
-  that fact is `external: ok|caveat`.
+  that fact is `external: ok|caveat`. ASRP's own list of changes (`views/corrections.md`, `docs/data/changes/`) also shows
+  facts with `external: no`, in the restricted wording: you may link to such an entry, not quote it.
 - Never store or repeat personal data (students, participants, biodata, counterparties' details). See `rules/memory-policy.md`.
 
 ## After your task (this is how the brain learns)
