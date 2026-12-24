@@ -654,6 +654,10 @@ def schema():
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
+    import archive_sources  # ADR-0020 D4: records of outside sources, offline
+    serr, swarn = archive_sources.check(ROOT)
+    err.extend(f"sources: {m}" for m in serr)
+    warn.extend(f"sources: {m}" for m in swarn)
     verr, vwarn = visibility_gate()  # CI runs only `check.py --schema`: the visibility gate must run here too
     err.extend(verr)
     warn.extend(vwarn)
