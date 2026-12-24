@@ -1162,7 +1162,7 @@ statements:
     - press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
     - pub-lucid-dreaming-induction.sample-and-dropout
 - id: public-claims.induction-leading-method-2024
-  revision: b413f5cee6b2ffc1e9e6152d49576dfb0bfeefdb22e67aaae214e5ae1015c85a
+  revision: fd7cb087feb0ea41969a086506cc75be649466e1428ba7f551259708070fc397
   order:
   - id
   - claim
@@ -1186,9 +1186,11 @@ statements:
       leading method in this field" / a stable induction method with promising early results.'
     status: stated
     external: 'no'
-    say_en: The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This
-      is the interview’s assessment.
-    say_ru: В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью.
+    say_en: 'The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This
+      is the interview’s assessment: the paper on the method rests on self-reports, and its control group is the participants
+      who dropped out.'
+    say_ru: 'В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из
+      интервью: статья о методе опирается на самоотчёты, а контрольная группа в ней — выбывшие участники.'
   qualifiers:
     as_of: '2024-12-18'
     checked: '2026-11-21'
@@ -2964,4 +2966,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: f71fb7e9b3b679a2d26f7a1275bbd49c08f33cbe62b474b1493cef28ca8f8340
+checksum: c66f174354e7139ae306c6f5c571bbe7bc5975d075272c6f1f62cfe593cb8534

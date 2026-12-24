@@ -813,7 +813,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | press-2022-01-25-fund-lucid-dream-research.what | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18 | 2022-01-18 | 2026-12-21 | — | unverifiable |
 | press-2022-02-22-future-belongs-to-dreams.what | 2026-07-10 | 2026-11-21 | — | unverifiable |
-| press-2022-12-21-mospravda-insomnia.daylight-advice | 2022-12-21 | 2026-12-21 | — | unverifiable |
+| press-2022-12-21-mospravda-insomnia.daylight-advice | 2022-12-21 | 2026-12-24 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin | 2022-12-21 | 2026-11-21 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.sber-figures | 2022-12-21 | 2026-11-21 | — | unverifiable |
 | press-2022-12-21-mospravda-insomnia.spcn-2022 | 2022-12-21 | 2026-12-21 | — | unverifiable |

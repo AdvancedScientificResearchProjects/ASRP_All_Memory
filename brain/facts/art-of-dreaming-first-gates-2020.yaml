@@ -185,8 +185,8 @@ facts:
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns."
-  say_ru: "В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях."
+  say_en: "The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns."
+  say_ru: "В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях."
   supersedes: null
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy

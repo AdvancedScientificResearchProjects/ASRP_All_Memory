@@ -223,12 +223,12 @@ facts:
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position;
-    the passage says nothing of attention or of a remedy.
+    the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
   say_ru: В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более
-    высоком положении; о внимании и о лекарстве в отрывке не говорится.
+    высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
   supersedes: artifacts.assembly-point-fixed-by-artifacts@2026-11-21
   origin: agent:2026-11-20
-  note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4 narrowing):
+  note: 'New version 2026-12-24 (medical safety review of the list of changes): the limit "not medical advice" is stated. pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4 narrowing):
     say_en/say_ru keep the lecture wording "assembly point"; the reading through attention and the remedy contrast are not
     in the cited passage.'
 - id: artifacts.tarot-as-tuning-glyphs

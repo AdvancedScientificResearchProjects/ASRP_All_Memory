@@ -411,8 +411,8 @@ facts:
   as_of: '2024-12-18'
   checked: '2026-11-21'
   external: 'no'
-  say_en: "The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment."
-  say_ru: "В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью."
+  say_en: "The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment: the paper on the method rests on self-reports, and its control group is the participants who dropped out."
+  say_ru: "В интервью ASRP.media алгоритм Банченко назван ведущим методом индукции осознанных сновидений. Это оценка из интервью: статья о методе опирается на самоотчёты, а контрольная группа в ней — выбывшие участники."
   supersedes: null
   origin: agent:2026-11-21
   basis: ASRP media and press vs ASRP paper

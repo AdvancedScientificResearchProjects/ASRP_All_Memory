@@ -650,7 +650,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
-  revision: 11c7a69cdeba045abceb06dc3bc0f5d77c303dcf2afba8574dec9a90b2607814
+  revision: 5203063099a0ea10d440e3e0aff6ee6826a35b84e64e9c310c759fae30072016
   order:
   - id
   - claim
@@ -673,8 +673,10 @@ statements:
       unreferenced claims.'
     status: stated
     external: 'no'
-    say_en: The lecture links psychoactive substances to shifts of the “assembly point”. Do not use these passages in campaigns.
-    say_ru: В лекции психоактивные вещества связываются со смещением «точки сборки». Эти фрагменты нельзя использовать в кампаниях.
+    say_en: The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced
+      claims, not medical advice. Do not use these passages in campaigns.
+    say_ru: В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на
+      источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях.
   qualifiers:
     as_of: '2020-11-07'
     checked: '2026-11-21'
@@ -1520,4 +1522,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 6c38aa9be68f1a4c5f29c183f3e32c1e5e148bb476e882b0b129ac8fba496d8e
+checksum: 1ffa262626223aaceb10dcd8ddb8b0f88a26654ae19dc3218f1c61cb5955523a

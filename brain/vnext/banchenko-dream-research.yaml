@@ -17,7 +17,7 @@ sources:
   s-47d17817949d557b8a52579a4e54ee331c773ebbaaf8e8e12e3c11820aa4fe67: sources/research-hub/metadata.yaml:589
 statements:
 - id: banchenko-dream-research.s-drm-1
-  revision: 213ebef5a8315c4c87f9995e4578b0c47f17e3d98db4f91bea17b0bc56f05f27
+  revision: 576e629bde8cbc9c73e32e11ed6d6fbf3c1bf25b3e8ba78873c610e8bb82e7c1
   order:
   - id
   - claim
@@ -38,9 +38,9 @@ statements:
     status: proven
     external: ok
     say_en: Dream-synchronisation Track 2 (366 dreams) shows more dreams but fewer lucid ones; the paper says it does not
-      raise lucidity.
+      raise lucidity, and its authors note the small sample.
     say_ru: Трек 2 синхронизации снов (366 снов) даёт больше снов, но меньше осознанных; в статье сказано, что синхронизация
-      не повышает осознанность.
+      не повышает осознанность, а авторы отмечают малую выборку.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-21'
@@ -67,9 +67,11 @@ statements:
   disputes: []
   extensions:
     ledger: S-DRM-1
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (extra dates and
-      percentages stay in the claim). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): the small-sample caveat of the claim is
+      back in both wordings. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held
+      the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en
+      (extra dates and percentages stay in the claim). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553
+      -> 565'
 - id: banchenko-dream-research.s-drm-2
   revision: eff9e6e73a5a6064cb01affb41e4226fe115e09ecbda1c47378302adadf7275f
   order:
@@ -588,4 +590,4 @@ statements:
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
-checksum: 78070e4f4ec5a62cf4017e13e4ddb692a9c73aa3a75496512be6f84a61728e91
+checksum: 138789dd1388a66e9a4bf0f8ef4b5b5cbdbb2a396742e7a2a00fe9a2c95e7487
