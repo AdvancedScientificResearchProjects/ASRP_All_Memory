@@ -13,7 +13,8 @@
   "standard": {
    "enum": [
     "asrp-knowledge/1.1",
-    "asrp-knowledge/1.2"
+    "asrp-knowledge/1.2",
+    "asrp-knowledge/1.4"
    ]
   },
   "corner": {
@@ -59,7 +60,7 @@
        "properties": {
         "finding": {
          "type": "string",
-         "pattern": "^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$"
+         "pattern": "^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$|^closed$"
         },
         "relation": {
          "enum": [
@@ -83,8 +84,80 @@
           "string",
           "null"
          ]
+        },
+        "pin": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "commit",
+          "sha"
+         ],
+         "description": "1.4 (ADR-0018 D7): commit of the target's main that was read, and the hash of the target's text per language",
+         "properties": {
+          "commit": {
+           "type": "string",
+           "pattern": "^[0-9a-f]{40}$"
+          },
+          "sha": {
+           "type": "object",
+           "additionalProperties": false,
+           "minProperties": 1,
+           "properties": {
+            "en": {
+             "type": [
+              "string",
+              "null"
+             ],
+             "pattern": "^h1:[0-9a-f]{64}$"
+            },
+            "ru": {
+             "type": [
+              "string",
+              "null"
+             ],
+             "pattern": "^h1:[0-9a-f]{64}$"
+            }
+           }
+          }
+         }
+        },
+        "key": {
+         "type": "string",
+         "pattern": "^g-[0-9a-f]{12}$",
+         "description": "1.4 (ADR-0018 D5): random key of one closed link; its address is kept in the closed module"
         }
-       }
+       },
+       "allOf": [
+        {
+         "if": {
+          "properties": {
+           "finding": {
+            "const": "closed"
+           }
+          },
+          "required": [
+           "finding"
+          ]
+         },
+         "then": {
+          "required": [
+           "key"
+          ],
+          "not": {
+           "required": [
+            "pin"
+           ]
+          }
+         },
+         "else": {
+          "not": {
+           "required": [
+            "key"
+           ]
+          }
+         }
+        }
+       ]
       }
      },
      "notes_en": {
