@@ -234,19 +234,20 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:35
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  source: sources/research-hub/knowledge/claims.yaml:37
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: 'Cross-study claim (contested, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
+  say_en: 'Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
     control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural,
-    hyperbolic-blood-plasma; undermine: hyperbolic-saccharomyces.'
-  say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Слепые панели LLM, различающие изображения под гиперболическим
-    полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны или один кадр. —
-    согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; подрывают: hyperbolic-saccharomyces.'
-  note: Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
-    corners, by global id.
-  supersedes: null
+    hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Слепые панели LLM, различающие изображения
+    под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны
+    или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
+  note: 'Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
+    corners, by global id. New version 2026-12-24: the hub re-read the yeast finding as a narrower scope (density scoring,
+    a different task), not a contradiction.'
+  supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-07
   origin: hub-claim:c-blind-llm-panels-near-chance-on-field-images
 - id: research-hub.kc-unblinded-llm-image-analysis-label-primed
   claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
@@ -256,7 +257,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:70
+  source: sources/research-hub/knowledge/claims.yaml:80
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -278,7 +279,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:90
+  source: sources/research-hub/knowledge/claims.yaml:103
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -302,7 +303,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:114
+  source: sources/research-hub/knowledge/claims.yaml:132
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -324,7 +325,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:143
+  source: sources/research-hub/knowledge/claims.yaml:168
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -346,7 +347,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:164
+  source: sources/research-hub/knowledge/claims.yaml:193
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -367,19 +368,19 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/claims.yaml:190
-  as_of: '2026-12-07'
-  checked: '2026-12-07'
+  source: sources/research-hub/knowledge/claims.yaml:224
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control
-    images show a field effect. — agree: hyperbolic-agricultural, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural,
-    hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+    images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma,
+    hyperbolic-saccharomyces.'
   say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам
-    обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural, hyperbolic-saccharomyces;
-    подрывают: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
-  note: Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
-    the study corners, by global id.
-  supersedes: null
+    обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural; подрывают: hyperbolic-agricultural,
+    hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
+  note: 'Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
+    the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in support of this claim.'
+  supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-07
   origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
 # --- end of generated block ---
 - id: research-hub.registry-14-studies

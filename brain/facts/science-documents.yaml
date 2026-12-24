@@ -181,7 +181,7 @@ facts:
     clot frequencies 78 / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass
     used a fixed letter map (B always CH19), and the abstract calls the unblinded frequencies blinded. The research hub reads
     the same plasma data as not showing a field effect.'
-  source: sources/science-documents/knowledge/claims.yaml:204
+  source: sources/science-documents/knowledge/claims.yaml:205
   say_en: 'Statement about the science-documents corpus (chain; checked by its writer, not independently): The chrono report
     carries the plasma line''s headline result (blinded Gemini picked CH19 in 11 of 19 sets, p = 0.027; clot frequencies 78
     / 65 / 41 percent) and prints beside it what limits it: the p-value is uncorrected, the blinded pass used a fixed letter
@@ -210,7 +210,7 @@ facts:
     confirm the ontology; it also reports that the cited ASRP work [46] rated its own hyperbolic-field results inconclusive.
     The chrono report, which carries that programme, defines chrono-regulation as a change of process tempo, not of physical
     time, and calls its result a preliminary signal.
-  source: sources/science-documents/knowledge/claims.yaml:256
+  source: sources/science-documents/knowledge/claims.yaml:259
   say_en: 'Statement about the science-documents corpus (chain; checked by its writer, not independently): The reincarnation
     article cites the ASRP experimental programme (plant germination, plasma reaction rates) as observing a change in the
     pace of processes, an empirical correlate of its ''channel 13'' time-stop model, and says this does not confirm the ontology;
@@ -241,7 +241,7 @@ facts:
     and cites 5 in its introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing
     papers and legal instruments with Wikipedia, YouTube, a memoir and ASRP''s own education platform, and labels the non-academic
     entries itself.'
-  source: sources/science-documents/knowledge/claims.yaml:310
+  source: sources/science-documents/knowledge/claims.yaml:313
   say_en: 'Statement about the science-documents corpus (basis; checked by its writer, not independently): The articles''
     reference lists are wider than what their text uses, and differ in candour: Inspira-X lists 29 works and cites 5 in its
     introduction, none for its data; the reincarnation list (about 216 entries) mixes DOI- or PMID-bearing papers and legal
@@ -271,7 +271,7 @@ facts:
     derives its predictions only from the empirical aspects. The separation is not airtight: its abstract still speaks of
     ''scientifically verified reincarnation'', and section 8 makes ''architectural proposals'' after saying it proposes no
     reforms.'
-  source: sources/science-documents/knowledge/claims.yaml:369
+  source: sources/science-documents/knowledge/claims.yaml:372
   say_en: 'Statement about the science-documents corpus (presentation; checked by its writer, not independently): Both longer
     articles separate data, interpretation and speculation in so many words: the chrono report separates measurements, interpretation
     and mechanism hypotheses and calls the mechanisms speculative; the reincarnation article keeps documented, academic and
