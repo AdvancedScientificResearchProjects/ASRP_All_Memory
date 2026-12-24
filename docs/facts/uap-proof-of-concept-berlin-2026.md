@@ -15,7 +15,7 @@ The asrp.tech events page (crawl 2026-07-09) lists "Unidentified Aerial Phenomen
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.tech/en/events
 - **Say (EN):** ASRP team members are listed as participants of a UAP session in Berlin on 21 May 2026.
 - **Говорить (RU):** Члены команды ASRP указаны участниками сессии по UAP в Берлине 21 мая 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

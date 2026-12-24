@@ -67,7 +67,7 @@ The asrp.tech about page says ASRP "unites alternative media, research institute
 
 Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-20 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-20 · external: no
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown

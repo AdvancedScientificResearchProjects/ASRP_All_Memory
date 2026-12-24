@@ -114,7 +114,7 @@ Not for outside use (status: stated): Stated only: DARPA is proposal-portal regi
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** Not for outside use (status: stated): Stated only: DARPA is proposal-portal registration, not an award; the Tesla accreditation is stated, not documented here.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Только заявлено: DARPA — регистрация в портале заявок, не награда.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -262,7 +262,7 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 
 - **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2025-09 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.tech/en/events
 - **Say (EN):** Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -361,7 +361,7 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
 - **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/inspira-x/content.en.md#L27
 - **Say (EN):** Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -413,7 +413,7 @@ Not for outside use (status: open): NOT FOUND: no date or document; the tooltip 
 Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
 
 - **Status:** refuted · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.tech/en/projects
 - **Say (EN):** Original claim refuted. Correction — the journal is self-published with no review records. Note the asrp.science site itself (2026-11-21) does not claim peer review.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — ASRP издаёт журнал самостоятельно. Записей о рецензировании нет. На 2026-11-21 сам сайт asrp.science не заявлял о рецензировании.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -466,7 +466,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
 
 - **Status:** refuted · **source support:** not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://arcanum12th.education/en
 - **Say (EN):** Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное наблюдение одного сайта; текущие числа и языки не перепроверялись.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -479,7 +479,7 @@ Original claim refuted. Correction — The catalogue observed on 2026-11-21 show
 Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 
 - **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-11-21 · external: no
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.media/en
 - **Say (EN):** Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных клинических исследований.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

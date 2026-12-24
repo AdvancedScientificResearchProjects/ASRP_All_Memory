@@ -8,10 +8,10 @@ metadata:
   entity: woolf-university
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: woolf-university.partner-collaborations-page
-  revision: d9aa4ee12156bfd7637022f550f98cefe58e4a687ec6c06130ee5f73ed737c7b
+  revision: d444f12b055d3f2f6519dfe3eeeba52539befaf6d6b36a6c6e58556084037fa2
   order:
   - id
   - claim
@@ -40,10 +40,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,4 +55,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: provenance-auditor
-checksum: 9230a1619a469a27a82f04d76518d2d6ad56c94fc3ceb379ffe4410a49857c64
+checksum: 4a639acb581b45495fb1aed9ded675ed6b9c210b10ba15e9010ad9806c46db7d

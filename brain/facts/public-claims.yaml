@@ -260,9 +260,10 @@ facts:
   claim: 'Public claim (ASRP.science article title and abstract, record 2026-04-11, live 2026-11-21): "Clinical Validation
     of the Inspira-X System"; the abstract reports "high effectiveness of the device''s corrective impact".'
   status: refuted
-  source: closed ASRP materials
+  source: sources/science-documents/documents/inspira-x/content.en.md:27
   also:
-  - closed ASRP materials
+  - sources/science-documents/documents/inspira-x/content.en.md:9
+  - sources/science-documents/documents/inspira-x/content.en.md:49
   - https://asrp.science/
   as_of: '2026-04-11'
   checked: '2026-11-21'
@@ -528,7 +529,7 @@ facts:
 - id: public-claims.gfs-hackathon-win
   claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
   status: refuted
-  source: closed ASRP materials
+  source: https://asrp.tech/en/events
   also:
   - https://habr.com/ru/articles/947040/
   as_of: 2025-09
@@ -593,7 +594,7 @@ facts:
   claim: 'Public claim (asrp.tech projects page, crawl 2026-07-09): "ASRP.science — Peer-reviewed scientific journal and research
     platform".'
   status: refuted
-  source: closed ASRP materials
+  source: https://asrp.tech/en/projects
   also:
   - closed ASRP materials
   as_of: '2026-07-09'
@@ -613,9 +614,7 @@ facts:
   claim: 'Public claim (asrp.media landing title and hero, crawl 2026-07-09 and again live 2026-11-21): "Scientific Articles
     on the Latest Medical Brain Research" / "Medical Scientific Articles on Brain Research".'
   status: refuted
-  source: closed ASRP materials
-  also:
-  - https://asrp.media/
+  source: https://asrp.media/en
   as_of: '2026-11-21'
   checked: '2026-11-21'
   external: 'no'
@@ -634,7 +633,7 @@ facts:
 - id: public-claims.media-13-languages-100-articles
   claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
   status: refuted
-  source: closed ASRP materials
+  source: https://arcanum12th.education/en
   also:
   - https://asrp.media/
   as_of: '2026-11-21'
@@ -771,7 +770,7 @@ facts:
   claim: 'Public claim (asrp.tech collaborations page): DARPA and Tesla listed as accreditations/collaborations.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
-  source: closed ASRP materials
+  source: https://asrp.tech/en/collaborations
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: 'no'

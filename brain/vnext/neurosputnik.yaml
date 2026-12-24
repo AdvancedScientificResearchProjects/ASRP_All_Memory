@@ -8,10 +8,10 @@ metadata:
   entity: neurosputnik
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: neurosputnik.partner-collaborations-page
-  revision: dc844440a1b563cfd9e29c63631ef2a1a0935b89ae2d8338e9882280771e4c41
+  revision: 7df00918cf22a3426b401e95eea3b31dbda1e6900c2a47f08112a6c79dafe505
   order:
   - id
   - claim
@@ -40,10 +40,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,4 +55,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: provenance-auditor
-checksum: 6601ff4ea4fa1d8babc69c0445730735800fccc056620f464b6fb0fbbac4ea02
+checksum: 31a5cc3adb719e007c241de3239d9239ee0e2f25b7c5c531adfbdff175a9ee28

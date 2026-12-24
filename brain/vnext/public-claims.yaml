@@ -26,7 +26,9 @@ sources:
   s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
   s-ce3233614e9ddf78f716c927c3a3ffc2fab72a716fc877c7843998afc12d32db: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129-136
   s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-4b50eaeb6fef34f9acc092430d6d1d88dc10d909d4ddbf97e2c73f02c06ad4ba: sources/science-documents/documents/inspira-x/content.en.md:27
+  s-68a033e545f93c077a369bbb0877e82c7b25278853d8cb10dd82114d2eb88b2d: sources/science-documents/documents/inspira-x/content.en.md:9
+  s-0d17a13613ee15666569c7aa6ffbb125b7227d315067fca11c2d443e22ad5f81: sources/science-documents/documents/inspira-x/content.en.md:49
   s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c: https://asrp.science/
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
@@ -48,10 +50,15 @@ sources:
   s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
   s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:127
   s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
+  s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
+  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc: https://asrp.media/en
+  s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1: https://arcanum12th.education/en
   s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71: https://asrp.media/
   s-48920bf682ff231d2c27f3e4d42babd13423fd20abc5f5271d1f1ce81ec3c0d1: sources/press/archive/README_pre-showcase_52b5a7a.md:52
   s-c6d5213f64e9ebfedd4d64b60f807b5b346c054c2df2db480b222df9d443e02f: sources/press/archive/README_pre-showcase_52b5a7a.md:87
@@ -60,6 +67,7 @@ sources:
   s-02ed72b264e5daa7b9bd210c982aec5dec7f03588a223bac79588d9c8612aaa7: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
   s-a90448c87d652a9c44bb74cf5b67b1fcf003255b0f8a1a8f9d0ac7e5be43b204: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
+  s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
   s-8a44fe40d9df40910b260e960a93016ad03dc26aabe5c4e6742f4ce81ade6baf: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
   s-6c9575f1081d7395bdeb0861d9ebe2d2cabde2cddf45d021d9a261619669567d: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:190-331
   s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-272
@@ -764,7 +772,7 @@ statements:
     refs:
     - asrp-media-you-have-match-interview-2024.risky-health
 - id: public-claims.inspira-x-clinical-validation-2026
-  revision: b58ec2615e29cf79feeca7ae47480912c415e9bd0bcd36c652793155f4e99de8
+  revision: 201e95345cfcc25cfb58e52e224debc1ee27237cbe3f237d0812a3b033a1b706
   order:
   - id
   - claim
@@ -800,17 +808,23 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-4b50eaeb6fef34f9acc092430d6d1d88dc10d909d4ddbf97e2c73f02c06ad4ba
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-68a033e545f93c077a369bbb0877e82c7b25278853d8cb10dd82114d2eb88b2d
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0d17a13613ee15666569c7aa6ffbb125b7227d315067fca11c2d443e22ad5f81
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-21782ad4012b055d73a80c6bb0d802ece7d84fd624468013689ac07f2cae939c
@@ -1522,7 +1536,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: fa4f9bbe498f81174f70728dcd58efc0adddd37dec9462927e992dd4fea1d15b
+  revision: bccdbc732c43b6f1fe9ec2bed611602018627485937c61aa9ea757a47f0e5655
   order:
   - id
   - claim
@@ -1555,10 +1569,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -1706,7 +1720,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: public-claims.journal-peer-reviewed
-  revision: 8433f20c69f72163eaa2b0b12a3cc479fcbd50e1dd77305b0334f32d4082e48c
+  revision: e467669282c34aa74d1db5307987dd310fd5555d71b8b7f765142f1c94826746
   order:
   - id
   - claim
@@ -1742,10 +1756,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -1765,13 +1779,12 @@ statements:
     refs:
     - asrp-tech.site-journal-called-peer-reviewed
 - id: public-claims.media-medical-title
-  revision: f7adc8113c6e2c88dbb53e913b8527c784f5034f315640e066eb8e9462f734f7
+  revision: bbc53d14a2b12dd0ed37349305d0ae4bc10c329d110e406e12759a9192b341f7
   order:
   - id
   - claim
   - status
   - source
-  - also
   - as_of
   - checked
   - external
@@ -1801,14 +1814,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71
+      source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
       relation: cited
       support: unknown
       availability: unknown
@@ -1825,7 +1831,7 @@ statements:
     - asrp-media.site-landing-medical-title
     - asrp-media.site-live-2026-11-21
 - id: public-claims.media-13-languages-100-articles
-  revision: 2aca8a658481f7f0c8a29769892b5b13efbbb21fb0800b680f520854cf5e5a68
+  revision: 65936df7680f760bef50905472508ce099579ff02aa4f123a4f41f9779cbc4af
   order:
   - id
   - claim
@@ -1860,10 +1866,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -2210,7 +2216,7 @@ statements:
     refs:
     - asrp-media.asrpart-partner-logo-line
 - id: public-claims.darpa-tesla-accreditations
-  revision: f9e1665d5eb60d290a53dcafc1bf4ddfc0b4c4284f299839873a25c2b610070a
+  revision: 0acf40ca4428751d438a7afd3f2943095f85e85656743272f19d5fd3d372cb55
   order:
   - id
   - claim
@@ -2244,10 +2250,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2970,4 +2976,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 9b06788f00e90b6758a3b511dc01f0b4493562c6e6456adcd9e6cc89617f7ae3
+checksum: fe51f18f3708000330e77033dbe3e4c8d81bd6575cbbe9851d106568498dd9a2

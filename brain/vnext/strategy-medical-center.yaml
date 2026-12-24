@@ -9,10 +9,9 @@ metadata:
   visibility: public
 sources:
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: strategy-medical-center.partner-collaborations-page
-  revision: fcbc06cbf07922dc107fbb92628319d4a0d9d67f0a351024a6689f30bc8bf710
+  revision: 872cb53181a86b169003d8d90279b7c3d9cd107d3eb39dc5cad0551d998f8d83
   order:
   - id
   - claim
@@ -26,7 +25,6 @@ statements:
   - say_ru
   - supersedes
   - verified_by
-  - also
   assertion:
     claim: Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asrp.tech collaborations page; the
       listing is ASRP's own statement and is not confirmed by the centre. The centre's method is the subject of publication
@@ -49,13 +47,6 @@ statements:
       availability: unavailable
       inferred: null
       level: LEVEL_U
-    also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
-      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -65,4 +56,4 @@ statements:
       publisher: asrp.tech
       archive: unknown
     verified_by: provenance-auditor
-checksum: b048f1f245fbaf597c3234a293a409d155fcd0e0eb68bea74cf14bffe0ba49ee
+checksum: a532e552e634b27dd74ea40181a35ec213973ff116773a90a0097c113ba4aca8

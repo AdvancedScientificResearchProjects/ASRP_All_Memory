@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-ed36afd51d0bec4c24a696a8d36b89c9e41ec47cbdbf46cdd273067f7ce168d1: https://arcanum12th.education/en/courses/7fdc5f29-8bb2-4e61-8314-74bdf2df1bcf
   s-c55a87cf592dcff74296c3d1f8c9b2d21da4e573cf6cf6de5eccb745b5131de8: ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:6
   s-4297740451123117eb1308d1c01408881542e5889fef715901304378afaa9d6c: ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:10
   s-57c9521d982e1e13505f635cc3e350a99f6cc5e2d52caea8ee9375249ae626ae: ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:50
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: security-ssh-debugging.catalogue-card-2026-07-09
-  revision: 6769c9b76be7e9d61f30c2495d4526dac8b067b7a33df33445fdfe5829ce978a
+  revision: f2251d6119ac0060b401d33c0c5eef9a3ed68b2eece8dc7078ff91679114465f
   order:
   - id
   - claim
@@ -56,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-ed36afd51d0bec4c24a696a8d36b89c9e41ec47cbdbf46cdd273067f7ce168d1
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,4 +145,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 34051c67aca3434779f19efd00c460a5ce56dd7fcb708af0bd92c62ad3dceb4a
+checksum: f0b03d613248315bcdd9dddf2604d6450ed00dac0a0d2b3c143fe2a82af098aa

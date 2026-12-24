@@ -15,7 +15,7 @@ Waverox (neurointerface / cognitive analytics) is co-mentioned with another neur
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** Waverox is listed as a collaboration partner on the ASRP site.
 - **Говорить (RU):** Waverox указан как партнёр на сайте ASRP.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

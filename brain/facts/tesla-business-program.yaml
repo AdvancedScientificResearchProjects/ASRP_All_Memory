@@ -6,7 +6,7 @@ facts:
     page; it is an accreditation, not a contract.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
-  source: closed ASRP materials
+  source: https://asrp.tech/en/collaborations
   as_of: '2025-08-22'
   checked: '2026-11-20'
   external: caveat

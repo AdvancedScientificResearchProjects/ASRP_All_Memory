@@ -341,7 +341,7 @@
   evidence:
   - sources/research-hub/studies/hyperbolic-saccharomyces/README.md:365
   - sources/ecosystem-map/README.ru.md:461
-  - closed ASRP materials
+  - sources/science-documents/guide/STUDIES.md:19
   found_by: sleep:B2
   found_at: '2026-11-20'
   fired: 0
@@ -491,7 +491,7 @@
     as a medical programme, the journal report calls the same idea chrono-regulation.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:12
-  - closed ASRP materials
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:19
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -504,7 +504,7 @@
     a breathing-correction biofeedback device.
   evidence:
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
-  - closed ASRP materials
+  - sources/science-documents/documents/inspira-x/content.en.md:9
   found_by: sleep:B1
   found_at: '2026-11-20'
   fired: 0
@@ -1407,6 +1407,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.85)
   evidence:
+  - https://asrp.tech/en/collaborations
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1671,6 +1672,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.74)
   evidence:
+  - https://asrp.tech/en/collaborations
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -1726,7 +1728,6 @@
   confidence: medium
   why: mentioned together in 7 files across 4 sources (npmi 0.39)
   evidence:
-  - closed ASRP materials пробуждение искусства или как сон становится душой холста.md:1
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:5
   - closed ASRP materials
   found_by: script:weave
@@ -2101,6 +2102,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.51)
   evidence:
+  - https://asrp.tech/en/collaborations
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2121,6 +2123,7 @@
   confidence: medium
   why: mentioned together in 3 files across 3 sources (npmi 0.34)
   evidence:
+  - https://arcanum12th.education/en/courses/ec80c44e-93cc-482c-963e-48497f9c5418
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2141,6 +2144,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.47)
   evidence:
+  - https://asrp.tech/en/collaborations
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2194,6 +2198,7 @@
   confidence: low
   why: mentioned together in 4 files across 2 sources (npmi 0.40)
   evidence:
+  - https://asrp.tech/en/collaborations
   - closed ASRP materials
   found_by: script:weave
   found_at: '2026-11-20'
@@ -2376,7 +2381,7 @@
   why: The old catalogue card says the course is based on Pavlov's research with hypercomplex numbers; the repo course does
     not cite it.
   evidence:
-  - closed ASRP materials
+  - https://arcanum12th.education/ru/courses/c41fafce-46da-4e29-a2ae-d433290ef362
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: finsler-geometry
@@ -2387,7 +2392,7 @@
   why: Finsler and hypercomplex geometry are the maths behind the hyperbolic-field line; the course could be its teaching
     outlet, but no text links them.
   evidence:
-  - closed ASRP materials
+  - https://arcanum12th.education/ru/courses/c41fafce-46da-4e29-a2ae-d433290ef362
   found_by: agent:courses-mining
   found_at: '2026-11-21'
 - from: breathing-practices
@@ -2453,7 +2458,7 @@
   why: Section 7.5 of article 002 reads tarot as a symbolic system, the subject of the school's tarot course; no claim of
     predictive power.
   evidence:
-  - closed ASRP materials
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21
   found_by: agent:memory-verify
   found_at: '2026-11-21'
 - from: uap
@@ -2465,7 +2470,7 @@
     the shared element is the method, not data.
   evidence:
   - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
-  - closed ASRP materials
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
   found_by: agent:uap-dossier
   found_at: 2026-11-21
 - from: uap

@@ -65,7 +65,8 @@ facts:
   status: proven
   source: closed ASRP materials
   also:
-  - closed ASRP materials
+  - https://asrp.tech/en/projects
+  - https://asrp.tech/en/researches
   as_of: '2026-11-20'
   checked: '2026-11-20'
   external: caveat
@@ -79,7 +80,7 @@ facts:
   status: proven
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:115
   also:
-  - closed ASRP materials
+  - https://asrp.tech/en/projects
   as_of: '2026-11-20'
   checked: '2026-12-21'
   external: caveat

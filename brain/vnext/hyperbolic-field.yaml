@@ -8,7 +8,7 @@ metadata:
   entity: hyperbolic-field
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
   s-8dfe28f611244388f19a5e7febe7f486285da2de860d5dbf269b00c8e66239b9: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:235
   s-3e4dd5a01eccd55c4a031d7c92537f90e0a232a71f8d04d9ab963b445108ec55: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:363
   s-04197a6ba31e0ed9bd2d30434781cac57bc16c1987a664c2cf9680280bb43349: https://doi.org/10.3390/bios13060595
@@ -19,7 +19,7 @@ sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
 statements:
 - id: hyperbolic-field.no-independent-replication
-  revision: 6835fff97d36d94c283e1139b17702ab26eb54980401792986a4200cf4393ec4
+  revision: 198a9189af5871b186bb47cef7369b6886a9c96e61ee96d59b11f8bf12fee77a
   order:
   - id
   - claim
@@ -50,10 +50,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -244,4 +244,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: ba67ce95768e76b546ef541570f36610e1c50609cf339479aeb32d736bea4151
+checksum: a7960649bda195506e90e43f04b91cf8b0f96f785b4de12fea831c9ccfab72a3

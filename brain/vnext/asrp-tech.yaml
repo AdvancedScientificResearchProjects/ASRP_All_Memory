@@ -10,15 +10,19 @@ metadata:
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
+  s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
+  s-f6044b80a4deb1946b2dc4d32070ca9470acad5e61c4c35da62d517e1fbe2dcc: https://asrp.tech/en/patents
+  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
   s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d: https://asrp.tech/en/about
 statements:
 - id: asrp-tech.public-partner-count
-  revision: b078e0789df805a5a054fe6f16ee82b6be1dac3b7310ab3aee0517c57bfc8684
+  revision: 7401b4bc24312a949fcb77f8fe2741009e34b01e74488e5d2832fcd0c3c44c0c
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -45,6 +49,13 @@ statements:
       relation: cited
       support: unknown
       availability: pointer_off
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -93,12 +104,13 @@ statements:
   disputes: []
   extensions: {}
 - id: asrp-tech.site-journal-called-peer-reviewed
-  revision: 4dad594cd41cd486c325234d835f9c0b289c0e0fe15599f7196a38c753ffa426
+  revision: 2c366d7abe4e17df211c11f5a8296dc2fc22d977798a573cfa893778681541c3
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -129,13 +141,20 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-tech.site-gfs-two-descriptions
-  revision: 93512f40a5b7950b28a03013d0d8442ebab9da4887ccb72b778eb6ff3c749107
+  revision: edfea801154902d6027cb03a0d8fc09e0d8719806beb672c0763e332b4628e8c
   order:
   - id
   - claim
@@ -174,10 +193,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f6044b80a4deb1946b2dc4d32070ca9470acad5e61c4c35da62d517e1fbe2dcc
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -186,7 +211,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-tech.site-collaborations-listed
-  revision: 0b5ef3e18dd18e18d626a16f4f8019388fed753960b72382b1a5935a8cf2d9da
+  revision: ac912dc01da61180bf5c25552549bd6b7be3a6153d4c66d0882c104191eba4fd
   order:
   - id
   - claim
@@ -201,7 +226,6 @@ statements:
   - say_ru
   - supersedes
   - origin
-  - also
   assertion:
     claim: 'The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring),
       the Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, a further company,
@@ -226,13 +250,6 @@ statements:
       relation: cited
       support: unknown
       availability: unknown
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -299,12 +316,13 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-tech.site-events-2025-2026
-  revision: b2713e4ad5a456c666f102d55d289ebfb92779c52b69834fc34d12294a9f0414
+  revision: 05569d0d61923f7fe834c5f744d092590649f2ec9dd2ca07a28ba906a1bddd52
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -333,6 +351,13 @@ statements:
       relation: cited
       support: unknown
       availability: pointer_off
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -394,4 +419,4 @@ statements:
       publisher: asrp.tech
       archive: unknown
     basis: web page (fetched 2026-11-21)
-checksum: 55c7d468ee9505a660322bb2e81d8817744314406ebbf6ca3623a65c3dc7b5d2
+checksum: e61c27f7f8324f4714283eb6c99b61bab03f77e5c5b2c5da0d627fbeac013b74
