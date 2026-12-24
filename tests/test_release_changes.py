@@ -78,6 +78,9 @@ class Classes(unittest.TestCase):
         self.assertIn("old_en", row)  # a different case is a different wording
         row = pair(fact(status="refuted", say_en="Contradicted: no cure."), fact(status="refuted", say_en="no cure.", say_ru="Новое."))[0][0]
         self.assertNotIn("old_en", row)  # the page shows the same text for both
+        same = {"say_en": "Contradicted: no cure.", "say_ru": "Опровергнуто: не лекарство."}
+        row = pair(fact(status="refuted", **same), fact(status="open", **same))[0][0]
+        self.assertFalse({"old_en", "old_ru"} & set(row))  # what the tool writes must pass its own check
 
     def test_a_withheld_wording_does_not_come_back(self):
         first = pair(fact(), fact(say="New."))[0]

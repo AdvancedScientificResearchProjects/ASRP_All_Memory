@@ -342,8 +342,8 @@ def known(repo, ref, events, fact_id, at, about=None):
         # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
         # closed to outside use or left the public tree at any time since (ADR-0019 D5).
         same = row is rows[-1]
-        # Nor is an old wording that a list of changes marks as wrong about someone else's work or withholds.
-        kept_out = any(isinstance(e, dict) and e.get("id") == fact_id and ("others" in e or e.get("withheld"))
+        # Nor is an old wording that a list of changes marks as wrong about someone else's work, withholds or has cleaned.
+        kept_out = any(isinstance(e, dict) and e.get("id") == fact_id and ("others" in e or e.get("withheld") or e.get("redacted"))
                      for doc in release_diff.load(repo.root).values() if isinstance(doc, dict) for e in doc.get("entries") or [])
         out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or kept_out))
     return out

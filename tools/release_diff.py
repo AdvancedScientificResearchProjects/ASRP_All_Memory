@@ -107,9 +107,10 @@ def entry(fact_id, old, new):
     # An old wording that is, or was, closed to outside use is never repeated.
     if old and new["external"] != "no" and old["external"] != "no" and kind != "added":
         for lang, ru in (("en", False), ("ru", True)):
-            was, now = (" ".join((quotations.say_text(f, ru) or "").split()) for f in (old, new))
-            if was != now:  # a wording that stands is not an old one: struck through, it would read as withdrawn
-                row["old_" + lang] = " ".join(str(old.get("say_" + lang) or "").split())
+            shown = [" ".join((quotations.say_text(f, ru) or "").split()) for f in (old, new)]
+            raw = [" ".join(str(f.get("say_" + lang) or "").split()) for f in (old, new)]
+            if shown[0] != shown[1] and raw[0] != raw[1]:  # a wording that stands is not an old one: struck through, it would read as withdrawn
+                row["old_" + lang] = raw[0]
     return row | wording(new) | {"source": str(new.get("source") or "")}
 
 
