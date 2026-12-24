@@ -19,7 +19,21 @@ EVENTS = {
     "disputed": "спор", "refuted": "опровержение", "corrected": "исправление",
     "retracted": "отзыв источника", "withdrawn": "отзыв утверждения",
     "reviewed": "сверка", "superseded": "замена", "revised": "новая редакция",
+    "rated": "оценка силы", "predicted": "предсказание зафиксировано", "resolved": "исход предсказания",
 }
+# ADR-0019: each new type has its own kind of subject; facts, agenda cards and projects never carry them.
+SUBJECTS = {
+    "strength": (re.compile(r"strength\.[a-z0-9-]+\.[a-z0-9-]+"), {"rated", "revised", "corrected"}),
+    "hypothesis": (re.compile(r"hypothesis\.[a-z0-9-]+\.[1-9][0-9]*"),
+                   {"predicted", "resolved", "superseded", "corrected"}),
+}
+OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, "resolved": {"outcome"}}
+GRADES = ("very_low", "low", "moderate", "high")  # ascending
+STRENGTH = {*GRADES, "not_rated", "not_applicable"}
+OUTCOMES = {"came_true", "failed", "undetermined"}
+# Events on these subjects carry no axis of a fact: no support, access review, period or preference.
+SUBJECT_FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision", "external", "kinds"}
+SHA256 = re.compile(r"[0-9a-f]{64}")
 NA = {"unknown", "not_applicable"}
 KINDS = {"fact", "measurement", "plan", "hypothesis", "opinion", "marketing", "prediction", "definition"}
 ACCESS = {"ok", "caveat", "no", "embargo", "legal_review"} | NA
@@ -27,7 +41,7 @@ SUPPORT = {"supports", "partial", "not_supported"} | NA
 LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
 FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
           "support", "availability", "inferred", "external", "kinds", "target", "until",
-          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS
+          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values())
 
 
 def require(test, reason):
@@ -41,11 +55,53 @@ def day(value):
     return result
 
 
+def validate_subject(e, prior):
+    """ADR-0019 D2, D4: subject, own fields and order of `rated`, `predicted`, `resolved`. `prior`: earlier events of the claim."""
+    kind = e["event"]
+    own = set().union(*OWN_FIELDS.values()) & set(e)
+    require(own == OWN_FIELDS.get(kind, set()), "own fields of " + kind)
+    pattern, allowed = SUBJECTS.get(e["claim"].split(".", 1)[0], (None, None))
+    if pattern is None:
+        require(kind not in OWN_FIELDS, kind + " needs its own kind of subject")
+        return
+    require(pattern.fullmatch(e["claim"]) and kind in allowed, "event does not fit the subject")
+    needs_target = {"target"} if kind in {"revised", "corrected", "superseded"} else set()
+    require(set(e) <= SUBJECT_FIELDS | own | needs_target, "field does not belong to this subject")
+    require(SHA256.fullmatch(e["revision"]), "revision must be a sha256 of the definition")
+    require(prior or kind in {"rated", "predicted"}, "history must start with rated or predicted")
+    cancelled = {a["target"] for a in prior if a["event"] == "corrected"}
+    active = [a for a in prior if a["id"] not in cancelled]
+    # A cancelled event and its correction set no floor: the right outcome keeps its real date.
+    require(all(a["date"] <= e["date"] for a in active if a["event"] != "corrected"), "event before its predecessor")
+    if kind == "rated":
+        raters = e["raters"]
+        require(isinstance(raters, list) and len(raters) >= 2 and all(
+            isinstance(x, dict) and set(x) == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
+            and isinstance(x["strength"], str) and x["strength"] in STRENGTH for x in raters), "raters")
+        require(len({x["by"].strip().casefold() for x in raters}) == len(raters), "raters must differ")
+        given = {x["strength"] for x in raters}
+        # The lower grade stands. "not_rated" and "not_applicable" are not grades: they need agreement.
+        lowest = min(given, key=GRADES.index) if given <= set(GRADES) else given.pop() if len(given) == 1 else None
+        require(lowest is not None and e["strength"] == lowest, "strength must be the lowest grade given")
+    elif kind == "predicted":
+        require(not prior, "a changed prediction is a new hypothesis")
+        require(isinstance(e["prediction_sha"], str) and SHA256.fullmatch(e["prediction_sha"]), "prediction_sha")
+    elif kind == "resolved":
+        require(isinstance(e["outcome"], str) and e["outcome"] in OUTCOMES, "outcome")
+        require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")
+    elif kind == "superseded":
+        require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")
+    elif kind == "corrected":
+        require(any(a["id"] == e.get("target") and a["event"] in {"rated", "resolved"} for a in active),
+                "only a rating or an outcome can be corrected")
+
+
 def validate(events):
     seen = {}
     revisions = {}
     starts = {}
     previous = date.min
+    by_claim = {}
     for e in events:
         require(set(e) <= FIELDS, "unknown event field or stored axis")
         for key in ("id", "claim", "event", "by", "source", "link", "revision"):
@@ -70,6 +126,11 @@ def validate(events):
                 day(e[field])
         if "until" in e and "valid_from" in e:
             require(e["valid_from"] <= e["until"], "validity interval")
+        prior = by_claim.setdefault(e["claim"], [])
+        validate_subject(e, prior)
+        prior.append(e)
+        if "target" in e:
+            require(isinstance(e["target"], str), "target")
         if e["event"] in {"corrected", "retracted", "superseded", "revised"}:
             old = seen.get(e.get("target"))
             require(old and old["claim"] == e["claim"] and old["date"] <= e["date"], "invalid target")
@@ -101,9 +162,32 @@ def journal(path, base=b""):
     return events
 
 
-def replay(events, at, disclosure="unknown"):
-    """One assertion. As-known-on cut uses recording time, then effective date."""
+def lost_periods(events):
+    """ADR-0019 D1: claims whose current revision dropped the valid time an earlier revision had."""
+    out, by_claim = [], {}
+    for e in events:
+        by_claim.setdefault(e["claim"], []).append(e)
+    for claim, group in by_claim.items():
+        cancelled = {e["target"] for e in group if e["event"] in {"corrected", "retracted"}}
+        periods = []  # one set of period fields per revision, in order
+        for e in group:
+            if e["event"] == "revised" or not periods:
+                periods.append(set())
+            if e["id"] not in cancelled:
+                periods[-1] |= {"valid_from", "until", "historical"} & set(e)
+        # Compare with the last revision that had a period: a second rewording must not hide the loss.
+        lost = next((p for p in reversed(periods[:-1]) if p), set()) - periods[-1]
+        if lost:
+            out.append(f"{claim}: the new revision does not repeat {', '.join(sorted(lost))}; valid time is unknown again")
+    return out
+
+
+def replay(events, at, disclosure="unknown", about=None):
+    """One assertion. `at`: as known on this day (recording time). `about`: true on this day (valid time), `at` by default.
+    `about` decides `life` only; rank and freshness stay those of `at`."""
     day(at)
+    about = at if about is None else about
+    day(about)
     validate(events)
     require(len({e["claim"] for e in events}) <= 1, "mixed assertions")
     require(disclosure in ACCESS, "disclosure")
@@ -153,17 +237,17 @@ def replay(events, at, disclosure="unknown"):
         support = "disputed"
     if "refuted" in types:
         support = "refuted"
-    life = "unknown"
-    if "superseded" in types:
-        life = "superseded"
-    elif latest("until", at) < at:
-        life = "expired"
-    elif latest("valid_from", at) > at:
-        life = "future"
-    elif latest("historical", False):
-        life = "historical"
-    elif latest("valid_from", None):
-        life = "current"
+    def life_on(moment):
+        if "superseded" in types:
+            return "superseded"
+        if latest("until", moment) < moment:
+            return "expired"
+        if latest("valid_from", moment) > moment:
+            return "future"
+        if latest("historical", False):
+            return "historical"
+        return "current" if latest("valid_from", None) else "unknown"
+    life = life_on(at)
     due = latest("review_due", None)
     fresh = ("fresh" if at < due else "due" if at == due else "overdue") if due else (
         "not_applicable" if life == "historical" else "unknown" if "reviewed" in types else "never_checked")
@@ -204,7 +288,7 @@ def replay(events, at, disclosure="unknown"):
             rank = "preferred"
     if "refuted" in types or "withdrawn" in types or "retracted" in types:
         level = "unknown"
-    return dict(support=support, evidence=level, life=life, freshness=fresh, external=access,
+    return dict(support=support, evidence=level, life=life_on(about), freshness=fresh, external=access,
                 rank=rank, kind="mixed" if len(kinds) > 1 else kinds[0], kinds=kinds,
                 revision=version, edges=edges, events=sorted(types))
 
@@ -310,6 +394,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", type=Path, help="previous accepted JSONL")
     parser.add_argument("--at", help="as known on YYYY-MM-DD")
+    parser.add_argument("--about", help="true on YYYY-MM-DD (valid time); --at by default")
     args = parser.parse_args()
     path = Path(__file__).resolve().parents[1] / "brain/evidence-events.jsonl"
     rows = journal(path, args.base.read_bytes() if args.base else b"")
@@ -317,4 +402,4 @@ if __name__ == "__main__":
     cutoff = args.at or max(e["recorded"] for e in rows)
     for key in sorted({e["claim"] for e in rows}):
         group = [e for e in rows if e["claim"] == key]
-        print(json.dumps({"claim": key, **replay(group, cutoff)}, ensure_ascii=False))
+        print(json.dumps({"claim": key, **replay(group, cutoff, about=args.about)}, ensure_ascii=False))
