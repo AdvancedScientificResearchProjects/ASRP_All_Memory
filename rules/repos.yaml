@@ -2,19 +2,20 @@
 # key    corner slug, permanent: it never changes, even when the repository is renamed (add the old name to `former`)
 # kind   study | hub | journal | channel (a channel announces; it is never the ground of a date or a stage, ADR-0013 D1)
 # mounts paths under which facts of memory cite this repository
+# human: true  a person decides about every link of this corner: its subject is health, patents or money (ADR-0018 Q8)
 # closed_ids: warn until the cleanup of closed ids is finished in all corners, then error (rule K31)
 closed_ids: warn
 corners:
 - {key: courses-catalog, repo: ASRP_Courses_Catalog, kind: hub, mounts: [ext/ASRP_Courses_Catalog, sources/courses-hub]}
 - {key: research-hub, repo: ASRP_Research_Hub, kind: hub, mounts: [sources/research-hub]}
 - {key: science-documents, repo: ASRP_ASRP.science_Documents, kind: journal, mounts: [sources/science-documents]}
-- {key: patents-hub, repo: ASRP_Patents_Hub, kind: hub, mounts: [sources/legal/patents-hub]}
-- {key: hyperbolic-blood-plasma, repo: ASRP_Hyperbolic_Field_BloodPlasma_Study, kind: study, mounts: [sources/research-hub/studies/hyperbolic-blood-plasma]}
+- {key: patents-hub, repo: ASRP_Patents_Hub, kind: hub, human: true, mounts: [sources/legal/patents-hub]}
+- {key: hyperbolic-blood-plasma, repo: ASRP_Hyperbolic_Field_BloodPlasma_Study, kind: study, human: true, mounts: [sources/research-hub/studies/hyperbolic-blood-plasma]}
 - {key: hyperbolic-saccharomyces, repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study, kind: study, mounts: [sources/research-hub/studies/hyperbolic-saccharomyces]}
 - {key: hyperbolic-agricultural, repo: ASRP_Hyperbolic_Field_Agricultural_Study, kind: study, mounts: [sources/research-hub/studies/hyperbolic-agricultural]}
 - {key: qtdsa, repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA, kind: study, mounts: [sources/research-hub/studies/qtdsa]}
 - {key: uap-reverse-engineering, repo: ASRP_UAP_Reverse_Engineering_Study, kind: study, mounts: [sources/research-hub/studies/uap-reverse-engineering]}
-- {key: arcanum12th-documents, repo: ASRP_Arcanum12th_Documents, kind: hub, mounts: [sources/knowledge/arcanum12th-documents]}
-- {key: media-documents, repo: ASRP_ASRP.media_Documents, kind: channel, mounts: [sources/knowledge/media-documents]}
+- {key: arcanum12th-documents, repo: ASRP_Arcanum12th_Documents, kind: hub, human: true, mounts: [sources/knowledge/arcanum12th-documents]}
+- {key: media-documents, repo: ASRP_ASRP.media_Documents, kind: channel, human: true, mounts: [sources/knowledge/media-documents]}
 - {key: press, repo: ASRP_ASRP.press_Documents, kind: channel, mounts: [sources/press]}
 - {key: ecosystem-map, repo: ASRP_Ecosystem_Marketing, kind: channel, mounts: [sources/ecosystem-map]}
