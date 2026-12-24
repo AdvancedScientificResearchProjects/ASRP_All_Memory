@@ -7,7 +7,7 @@
 
 # Investor brief
 
-These records are marked external ok or caveat. Keep the caveats when quoting them.
+These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
 **Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.
 
@@ -32,13 +32,13 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- The owner reports 10 DAAT crystals booked on contracts or prepayment at a list price of $3,500 (3 of them below full price or on prepayment terms), not yet shipped; not independently verified. (as of 2026-12-21) (caveat) <sub>[direct-sales-daat.stated-10-units-prepaid](../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (as of 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
 - The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

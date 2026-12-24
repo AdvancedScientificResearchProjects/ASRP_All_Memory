@@ -16,7 +16,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Banchenko dream research**
 
-> Neuron `banchenko-dream-research` · kind `project` · 10 public facts (7 documented, 3 stated, 0 open, 0 refuted) in [`brain/facts/banchenko-dream-research.yaml`](../../brain/facts/banchenko-dream-research.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `banchenko-dream-research` · kind `project` · 10 public facts (7 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/banchenko-dream-research.yaml`](../../brain/facts/banchenko-dream-research.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#dream-research-study--banchenko-dream-research) · [chronology](../chronology.md) (1 dated event) · research context: [Dream synchronisation](../context/dream-synchronisation.md)
 

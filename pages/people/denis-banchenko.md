@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [People](README.md) › **Denis Banchenko**
 
-> Neuron `denis-banchenko` · kind `person` · 12 public facts (2 documented, 10 stated, 0 open, 0 refuted) in [`brain/facts/denis-banchenko.yaml`](../../brain/facts/denis-banchenko.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `denis-banchenko` · kind `person` · 12 public facts (2 documented, 10 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/denis-banchenko.yaml`](../../brain/facts/denis-banchenko.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [chronology](../chronology.md) (1 dated event)
 

@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field platform study**
 
-> Neuron `hyperbolic-platform` · kind `study` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-platform` · kind `study` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-24, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#hyperbolic-field-platform-study--hyperbolic-platform)
 

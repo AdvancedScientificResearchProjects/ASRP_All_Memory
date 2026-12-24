@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Directions](README.md) › **Hyperbolic field**
 
-> Neuron `hyperbolic-field` · kind `direction` · 4 public facts (1 documented, 1 stated, 2 open, 0 refuted) in [`brain/facts/hyperbolic-field.yaml`](../../brain/facts/hyperbolic-field.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-field` · kind `direction` · 4 public facts (1 documented, 1 stated, 2 open, 0 refuted), as of 2026-12-24, in [`brain/facts/hyperbolic-field.yaml`](../../brain/facts/hyperbolic-field.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#hyperbolic-field-research-direction--hyperbolic-field) · [research context](#research-context)
 

@@ -7,11 +7,13 @@
 
 # Evidence brief (for a sceptical scientist)
 
-These records are marked external ok or caveat. Keep the caveats when quoting them.
+These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
 Published research with a DOI on each topic, next to what ASRP states: [Research context](../../pages/context/README.md).
 
 ## [Evidence map](../evidence-map.md)
+
+Counts as of 2026-12-24.
 
 Selected public facts only. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
 
@@ -55,7 +57,7 @@ No fact documents independent replication.
 
 ### documented (1)
 
-1 facts; see the neuron pages and the role briefs for the lines.
+1 fact; see the neuron pages and the role briefs for the lines.
 
 
 ### claimed (stated) (17)
