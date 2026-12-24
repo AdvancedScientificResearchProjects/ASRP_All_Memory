@@ -12,10 +12,11 @@ Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, AD
 check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
 exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
-import hashlib, hmac, json, os, re, sys, unicodedata
+import functools, hashlib, hmac, json, os, re, subprocess, sys, unicodedata
 from pathlib import Path
 import yaml
 
+Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where it is built in
 ROOT = Path(__file__).resolve().parent.parent
 CLASSES = ("public", "internal", "closed")
 
@@ -60,12 +61,12 @@ from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
 
 
 def ld(p):
-    return yaml.safe_load(p.read_text()) if p.exists() else None
+    return yaml.load(p.read_text(), Loader) if p.exists() else None
 
 
 def front(t):
     m = re.match(r"---\n(.*?)\n---\n", t, re.S)
-    return (yaml.safe_load(m.group(1)) or {}) if m else {}
+    return (yaml.load(m.group(1), Loader) or {}) if m else {}
 
 
 def norm(s):
@@ -150,7 +151,7 @@ def copy_strings(root):
     for f in sorted(base.glob("*.yaml")):
         rel = str(f.relative_to(root))
         try:
-            d = yaml.safe_load(f.read_text())
+            d = yaml.load(f.read_text(), Loader)
         except (ValueError, yaml.YAMLError, UnicodeDecodeError):
             yield rel, None, "unparseable sidecar (cannot be scanned)", False, False
             continue
@@ -197,7 +198,7 @@ def sidecar_strings(root):
                         except ValueError:
                             yield f"{rel}:{n}", None, "unparseable sidecar line (cannot be scanned)"
                 else:
-                    d = yaml.safe_load(f.read_text()) or {}
+                    d = yaml.load(f.read_text(), Loader) or {}
                     if not isinstance(d, dict):
                         d = {"value": d}
                     recs = [("header", {k: v for k, v in d.items() if k not in ("rows", "theses")})]
@@ -238,7 +239,7 @@ def _all_strings(o):
 
 def _node_strings(text):
     """Every scalar of a YAML text as written, unescaped: also under a key that a later duplicate or an override replaces."""
-    seen, todo = set(), list(yaml.compose_all(text, Loader=yaml.SafeLoader))
+    seen, todo = set(), list(yaml.compose_all(text, Loader=Loader))
     while todo:
         n = todo.pop()
         if n is None or id(n) in seen:
@@ -258,7 +259,7 @@ def file_strings(path, name):
         text = path.read_text(encoding="utf-8")
         lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
         if path.suffix in (".yaml", ".yml"):
-            parsed = [(name, s) for x in yaml.safe_load_all(text) for s in _all_strings(x)]
+            parsed = [(name, s) for x in yaml.load_all(text, Loader) for s in _all_strings(x)]
             parsed += [(name, s) for s in _node_strings(text)]
         elif path.suffix == ".json":
             parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
@@ -286,8 +287,72 @@ def data_strings(root):
             yield from file_strings(f, name)
 
 
-def scan_strings(pairs, closed):
-    """V4 and V7 errors of (where, text) pairs."""
+SCALE = re.compile(r"(?i)[\s-]{0,2}(?:thousand|million|billion|trillion|mln|bln|bn|[kmb]|тыс\w*|млн|млрд|трлн|миллион\w*|миллиард\w*|триллион\w*)\b")
+
+
+def _amounts(text):
+    """Amounts of a text with their scale, so that the same number in millions and in billions is two amounts."""
+    out = set()
+    for m in (m for name, rx in LEAKS if name.startswith("amount") for m in rx.finditer(text)):
+        scale = SCALE.match(text, m.end()) or SCALE.match(text, m.start() + len(m.group(0).rstrip()))
+        out.add(" ".join(text[m.start():scale.end() if scale else m.end()].lower().replace("-", " ").split()).strip(" .,"))
+    return out
+
+
+def _facts_at(root, commit):
+    """Facts of an earlier commit of this branch, or None. A shallow clone (CI) asks origin for that one commit and cannot see the ancestry."""
+    git = lambda *a: subprocess.run(["git", *a], cwd=root, capture_output=True, text=True)
+    if not re.fullmatch(r"[0-9a-f]{40}", str(commit)):
+        return None
+    shallow = git("rev-parse", "--is-shallow-repository").stdout.strip() == "true"
+    if git("cat-file", "-e", commit + "^{commit}").returncode:
+        if not shallow or git("fetch", "-q", "--depth", "1", "origin", commit).returncode:
+            return None
+    if not shallow and git("merge-base", "--is-ancestor", commit, "HEAD").returncode:
+        return None
+    out = []
+    for name in git("ls-tree", "--name-only", commit, "brain/facts/").stdout.split("\n"):
+        if name.endswith(".yaml"):
+            out += (yaml.load(git("show", f"{commit}:{name}").stdout, Loader) or {}).get("facts") or []
+    return out
+
+
+class Amounts:
+    """Amounts already published with a fact that has amount_public: `ids` {fact id: amounts}. A list of changes, the pages made from it
+    and release files may repeat them. The list itself allows nothing: an amount that
+    is not in the fact now has to stand in it at the commit `from` or `to` of the list (a later release may have changed it again)."""
+
+    def __init__(self, root):
+        self.root, self.ids, self.errors = Path(root), {}, []
+        for f in sorted((self.root / "brain/facts").glob("*.yaml")):
+            self.add((ld(f) or {}).get("facts") or [])
+        now = set(self.ids)
+        for f in sorted((self.root / "brain/changes").glob("*.yaml")):
+            try:
+                doc = ld(f)
+                entries = [(e.get("id"), set().union(*map(_amounts, _all_strings(e)))) for e in doc["entries"]]
+            except Exception:  # not a list of changes: nothing is allowed, and file_strings reports what cannot be read
+                continue
+            for end in ("from", "to"):
+                if any(i in now and found - self.ids[i] for i, found in entries):
+                    old = _facts_at(self.root, doc.get(end))
+                    if old is None:
+                        self.errors.append(f"V4 {f.relative_to(self.root).as_posix()}: commit `{end}` is not in the history of this clone, its amounts cannot be checked")
+                    self.add([x for x in old or [] if x.get("id") in now])
+            for i, found in entries:
+                self.errors += [f"V4 {f.relative_to(self.root).as_posix()}: amount {mask(a)} is not published with the fact of this entry"
+                                for a in sorted(found - self.ids.get(i, set()))]
+        self.all = set().union(*self.ids.values())
+        self.all |= {SCALE.sub("", a).strip() for a in self.all if SCALE.search(a)}  # a wrapped line may end before the scale
+
+    def add(self, facts):
+        for x in facts:
+            if x.get("amount_public") is True:
+                self.ids.setdefault(x.get("id"), set()).update(_amounts(" ".join(walk_strings({k: v for k, v in x.items() if k not in ("source", "also")}))))
+
+
+def scan_strings(pairs, closed, amounts=frozenset()):  # amounts: Amounts.all
+    """V4 and V7 errors of (where, text) pairs. `amounts`: published ones, allowed in lists of changes and release files."""
     err = []
     for where, s in pairs:
         if s is None:
@@ -295,7 +360,8 @@ def scan_strings(pairs, closed):
             continue
         if CLOSED_SRC.search(s):
             err.append(f"V4 {where}: cites a closed source tree")
-        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s)]
+        may = not where.startswith("brain/") or where.startswith("brain/changes/")
+        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s, may and _amounts(s) <= amounts)]
         if closed.configured:
             err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
     return list(dict.fromkeys(err))
@@ -305,11 +371,13 @@ def check_files(paths, root=ROOT):
     """V4 and V7 on files that are not in the tree: the files attached to a release (ADR-0020 D5, D8)."""
     closed = Closed(root)
     err = [] if closed.configured else ["V7 rules/public-sources.yaml missing: closed references cannot be checked"]
+    amounts = Amounts(root)
+    err += amounts.errors
     for p in paths:
         if not Path(p).is_file():
             err.append(f"V4 {Path(p).name}: no such file")
             continue
-        err += scan_strings(file_strings(p, Path(p).name), closed)
+        err += scan_strings(file_strings(p, Path(p).name), closed, amounts.all)
     return err
 
 
@@ -318,6 +386,11 @@ def mask(s):
 
 
 def leaks_in(text, allowed_amount=False):
+    return [(name, s) for name, s in _leaks(text) if not (allowed_amount and name.startswith("amount"))]
+
+
+@functools.lru_cache(maxsize=1 << 18)  # the same lines stand in several generated files, and tests check many copies of the tree
+def _leaks(text):
     out = []
     for name, rx in LEAKS:
         for m in rx.finditer(text):
@@ -328,10 +401,8 @@ def leaks_in(text, allowed_amount=False):
                 continue
             if name == "card" and re.fullmatch(r"000\d-\d{4}-\d{4}-\d{3}[\dX]", s):  # ORCID iD (0000-000x-…), not a card
                 continue
-            if name.startswith("amount") and allowed_amount:
-                continue
             out.append((name, s))
-    return out
+    return tuple(out)
 
 
 class Tree:
@@ -434,12 +505,19 @@ def check(root, deny=None, key=None):
             extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
                             and x.name not in ("deny.hmac",))
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
+    amounts = Amounts(t.root)
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
+        name = rel(p)
+        entry = None  # views/corrections.md: the fact id of the entry a line belongs to
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
-            export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
-            texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
+            export = name.startswith(("docs/data/", "docs/graph/", "docs/facts/"))
+            if name in ("views/corrections.md", "views/ru/corrections.md"):
+                if line.startswith("#"):
+                    entry = (re.match(r"### `([^`]+)` ", line) or [None, None])[1]
+                export = _amounts(line) <= amounts.ids.get(entry, set())
+            texts.append((f"{name}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
     for where, k, sv, amount_ok, closed in scanned:
         if k is None:
@@ -480,7 +558,7 @@ def check(root, deny=None, key=None):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
     data = list(data_strings(t.root))
-    err += scan_strings(data, cl)
+    err += amounts.errors + scan_strings(data, cl, amounts.all)
     texts += [(w, sv, False) for w, sv in data if sv is not None]  # V5 below
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:

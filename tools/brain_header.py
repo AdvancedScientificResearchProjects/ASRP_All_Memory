@@ -443,14 +443,14 @@ class Header:
                "нейрон: площадь растёт с числом публичных фактов (у самых малых — один размер), форма и цвет — самый частый статус его "
                "фактов, при равенстве — первый по порядку: голубой диск — задокументировано, белое кольцо — заявлено, серое пунктирное "
                "кольцо — открыто, красный ромб — опровергнуто; малая серая точка — нет публичных фактов. Фиолетовые линии — "
-               "курируемые связи, серые пунктирные — гипотезы; несколько связей одной пары — одна линия. Внизу синапс: факт и строка "
+               "курируемые связи, серые пунктирные — предполагаемые связи; несколько связей одной пары — одна линия. Внизу синапс: факт и строка "
                "его источника" if ru else
                "A side view of a brain with the memory's connectome inside. Lobes are directions: at layout time more neurons gave a "
                "larger lobe, small lobes have a minimum; neurons without a direction tag (company, people and general) are in the "
                "cerebellum. A dot is a neuron: its area grows with its public facts (the smallest share one size), shape and colour "
                "show the most frequent status of its facts, a tie goes to the first in this order: cyan disc documented, white ring "
                "stated, grey dashed ring open, red diamond refuted; a small grey dot has no public facts. Violet lines are curated "
-               "links, grey dashed lines are hypotheses; several links of one pair are one line. Below, one synapse: a fact and the "
+               "links, grey dashed lines are suggested links; several links of one pair are one line. Below, one synapse: a fact and the "
                "line of its source")
         return (f'{t["title"]}. {t["sub"]}. {t["neurons"](n["neurons"])}, {t["facts"](n["facts"])} ({st}); {t["links"](n["strong"])}; '
                 f'{t["hyp"](n["weak"])}. {how}: {self.say.rstrip(".")} ({self.ex["id"]}) — {self.ex["source"]}. {lob}. {t["asof"](self.as_of)}.')
