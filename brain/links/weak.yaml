@@ -2520,7 +2520,7 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-all-asrp-results-preliminary-not-confirmatory.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:(closed ASRP materials).'
   evidence:
   - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
   - closed ASRP materials
@@ -2531,8 +2531,7 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-asrp-doi-misattribution-recurring,
-    research-hub:c-asrp-science-self-published-not-independent-validation, research-hub:c-no-independent-replication-all-in-house.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:(closed ASRP materials).'
   evidence:
   - sources/ecosystem-map/knowledge/claims.yaml:1
   - closed ASRP materials
@@ -2543,7 +2542,7 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-gfs-no-forecast-accuracy-shown.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:(closed ASRP materials).'
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
   - sources/ecosystem-map/knowledge/claims.yaml:1
@@ -2554,9 +2553,7 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-ai-dream-matching-unpublished,
-    research-hub:c-banchenko-algorithm-induces-lucid-dreams, research-hub:c-dream-sync-lucid-not-raised, research-hub:c-dreams-forecast-events-unproven,
-    research-hub:c-kapustin-matching-algorithm-unverifiable, research-hub:c-lucid-dreams-judged-without-eeg.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:(closed ASRP materials).'
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
   - sources/press/knowledge/claims.yaml:1
@@ -2580,7 +2577,7 @@
   kind: semantic
   weight: 0.3
   confidence: low
-  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:c-uncontrolled-pilots-cannot-attribute-effect.'
+  why: 'Passing hub claims of both corpora meet the same research claim(s): research-hub:(closed ASRP materials).'
   evidence:
   - sources/knowledge/media-documents/knowledge/claims.yaml:1
   - closed ASRP materials

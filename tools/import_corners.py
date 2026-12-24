@@ -296,10 +296,12 @@ def claims_import(hub: Path, ent_of: dict[str, str], root: Path = ROOT, public_t
             else:
                 print(f"warning: no claim of link {key[0]} {typ} {key[2]} is in the public registry; masked"
                       f"{'' if loc else ' (no usable closed locator)'}: add its locator to private/brain/closed-sources.yaml")
+        open_ids = [i for i in ids if i in pub]   # a closed claim id is descriptive: only public ids are named (ADR-0009 D9)
+        names = open_ids[:8] + ([MASK] if len(open_ids) < len(ids) else [])
         links.append({"from": key[0], "type": typ, "to": key[2], "source": source, "status": "stated",
                       "origin": "hub-claims:" + TODAY,
                       "note": (f"{'agree' if typ == 'supports' else 'disagree'} on {len(ids)} hub claim(s): "
-                               + ", ".join(ids[:8]) + (" …" if len(ids) > 8 else ""))})
+                               + ", ".join(names) + (" …" if len(open_ids) > 8 else ""))})
     return facts, links
 
 
@@ -612,6 +614,8 @@ def content_corner(slug: str, root: Path) -> dict:
                  f"{(c.get('verification') or {}).get('verified_by')}). A statement about what the corpus says, "
                  "not about whether it is true.", **base))
         for m in c["members"]:
+            if m["finding"].endswith(f"({MASK})"):   # closed member (ADR-0008 A14): never a link
+                continue
             corner, mid = m["finding"].split(":", 1)
             if corner != slug:
                 research.append((c["id"], corner, m.get("relation", "same"), m["finding"]))

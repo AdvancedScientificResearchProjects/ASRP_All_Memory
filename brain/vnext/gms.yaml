@@ -56,7 +56,7 @@ statements:
       publisher: unknown
       archive: unknown
 - id: gms.k-3-whitepaper-mechanism
-  revision: fe5097ff7600c4281923c1eb0b402ef54abefd37c657de2121ff631e45d3b352
+  revision: 2d7061f573e707a8b2e1f4ea88332d35eb7f18d2fb1514a35ce438e5be2ac0f7
   order:
   - id
   - claim
@@ -116,13 +116,10 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    note: 'Global id gms:p-3-whitepaper-mechanism; supports: gms:f-p1-whitepaper-fig4-user-decides-sell-or-store, gms:f-p1-whitepaper-fig4-gms-mints-identifier,
-      gms:f-p1-whitepaper-fig4-sale-vs-licence-token, gms:f-p1-whitepaper-fig4-order-token-rights-ownership, gms:f-p1-whitepaper-fig4-system-assigns-to-creator,
-      gms:f-p1-whitepaper-fig5-buyer-flow-sequence, gms:f-p1-whitepaper-fig5-exchange-initiates-transfer, gms:f-p1-whitepaper-fig5-exchange-own-database,
-      gms:f-p1-whitepaper-fig5-buyer-receives-account-entry Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-      the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru
-      state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing): RU term aligned
-      with EN: the source calls the document a white paper (claim and publication id), RU said "architecture document". Review
-      fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506
-      -> 518'
-checksum: 8aec41e077845ae1fcff5c90ed711f856e0cd893f3ffc3d2fc9bbacfbd540146
+    note: 'Global id gms:(closed ASRP materials); supports: gms:(closed ASRP materials) Re-sourced 2026-12-19 to the public
+      record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21
+      (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New version 2026-12-21
+      (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
+      RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
+      moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
+checksum: e77638a6a9c71d286514cc4d44756e8dce76245c7aa0f9f758e7f62f49f81120

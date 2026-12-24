@@ -220,8 +220,8 @@
       "properties": {
        "target": {
         "type": "string",
-        "pattern": "^(?:[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*|[a-z0-9][a-z0-9.-]*:\\(private finding\\))$",
-        "description": "global id of a research corner, or `<study-slug>:(private finding)` for a link to a private study (ADR-0008 A14: the fact of the link only)"
+        "pattern": "^(?:[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*|[a-z0-9][a-z0-9.-]*:\\((?:closed ASRP materials|private finding)\\))$",
+        "description": "global id of a research corner, or `<study-slug>:(closed ASRP materials)` for a link to a closed study or claim (ADR-0008 A14: the fact of the link only)"
        },
        "relation": {
         "enum": [
@@ -266,7 +266,7 @@
       "if": {
        "properties": {
         "target": {
-         "pattern": ":\\(private finding\\)$"
+         "pattern": ":\\((?:closed ASRP materials|private finding)\\)$"
         }
        }
       },
