@@ -58,6 +58,7 @@ TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
+from grounds import repeated_keys  # noqa: E402
 
 
 def ld(p):
@@ -173,6 +174,12 @@ def copy_strings(root):
                 yield f"{rel}:{n}", k, sv, amount_ok, closed
 
 
+def _unique(pairs):
+    if len({k for k, _ in pairs}) != len(pairs):
+        raise ValueError("repeated key")
+    return dict(pairs)
+
+
 def sidecar_strings(root):
     """Yield (where, key, text) for the text of the sidecar files, including key names and non-string scalars.
     A skipped value is a pure identifier/enum of the right shape. Problems are yielded as (where, None, message)."""
@@ -194,7 +201,7 @@ def sidecar_strings(root):
                         if not l.strip():
                             continue
                         try:
-                            recs.append((str(n), json.loads(l)))
+                            recs.append((str(n), json.loads(l, object_pairs_hook=_unique)))
                         except ValueError:
                             yield f"{rel}:{n}", None, "unparseable sidecar line (cannot be scanned)"
                 else:
@@ -221,6 +228,10 @@ def sidecar_strings(root):
 OWN_READER = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usage/log\.jsonl|vnext/.+|vnext-support/.+|vnext-theses/.+"
                         r"|vnext-edge-events[^/]*\.jsonl|entities\.yaml|conflicts\.yaml)")
 CLOSED_SRC = re.compile(r"(^|[\s'\"(\[=`,;:/.])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
+# V7 also reads these texts; not rules/, tools/ and tests/, which hold the patterns themselves and invented names
+PUBLIC_TEXT = ("pages/", "views/", "docs/", "graph/", "decisions/", "README", "START.md", "AGENTS.md", "CLAUDE.md", "CHANGELOG.md", "CITATION.cff",
+               "llms.txt", "log.md")
+RECORD_PAGES = ("pages/", "views/", "docs/facts/", "docs/data/", "docs/graph/", "graph/")   # made of records, no prose about folders
 LINE_SUFFIXES = (".md", ".txt", ".tsv", ".csv")
 
 
@@ -273,6 +284,38 @@ def file_strings(path, name):
         lines, parsed = [], [(name, None)]
     yield from lines
     yield from parsed
+
+
+# Read as written too, not only as parsed. Not here: the generated copy brain/vnext (compared with its source by vnext_corpus.py)
+# and the edge journal (one JSON object per line, a repeated key is an error).
+AS_WRITTEN = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usage/log\.jsonl|vnext-support/[^/]+\.yaml|vnext-theses/[^/]+\.yaml"
+                        r"|entities\.yaml|conflicts\.yaml)")
+
+
+def as_written(root, closed):
+    """V4 and V7 errors of whole record files: comments, fields outside the records, a value under a key that is written twice.
+    Amounts of a record are judged with its amount_public in check(); here only those in comments."""
+    err, base = [], Path(root) / "brain"
+    for f in sorted(base.rglob("*")) if base.is_dir() else []:
+        name = f.relative_to(root).as_posix()
+        if not f.is_file() or not AS_WRITTEN.fullmatch(name):
+            continue
+        name = "/".join(mask(x) if leaks_in(x) else x for x in name.split("/"))
+        try:
+            twice = repeated_keys(f.read_text(encoding="utf-8")) if f.suffix == ".yaml" else []
+        except Exception:                       # file_strings reports it
+            twice = []
+        err += [f"V4 {name}:{n}: a key is written twice in one record; the first value is not checked" for n in twice]
+        if name != f.relative_to(root).as_posix():
+            err.append(f"V4 {name}: the file name holds a contact or a number that may not be public")
+        for where, s in dict.fromkeys(file_strings(f, name)):
+            if s is None:
+                err.append(f"V4 {where}: cannot be scanned (unparseable)")
+                continue
+            err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s, not s.lstrip().startswith("#"))]
+            if closed.configured:
+                err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
+    return list(dict.fromkeys(err))
 
 
 def data_strings(root):
@@ -410,15 +453,22 @@ class Tree:
 
     def __init__(self, root):
         self.root = Path(root)
-        self.ents = {e["id"]: e for e in (ld(self.root / "brain/entities.yaml") or []) if e.get("id")}
+        rows = ld(self.root / "brain/entities.yaml") or []
+        self.ents = {e["id"]: e for e in rows if e.get("id")}
         self.facts = {}      # fact id -> (fact, file visibility, path)
+        self.repeated = []   # records that a later one with the same id would hide from every rule
         self.files = {}      # facts file -> file visibility
         for f in sorted((self.root / "brain/facts").glob("*.yaml")):
             d = ld(f) or {}
             fv = d.get("visibility")
             self.files[f] = fv
             for x in d.get("facts") or []:
+                if not x.get("id") or x["id"] in self.facts:
+                    self.repeated.append(str(f.relative_to(self.root)))
                 self.facts[x.get("id")] = (x, fv, f)
+
+        if len(self.ents) != len(rows):
+            self.repeated.append("brain/entities.yaml")
 
     def pages(self):
         for d in ("pages", "views"):
@@ -435,6 +485,8 @@ def check(root, deny=None, key=None):
     pv = t.root / "private"
     if pv.is_dir() and not (pv / ".git").exists() and any(pv.rglob("*")):
         err.append("V0 private/: holds files but is not the submodule checkout (private content committed to the public tree?)")
+    for f in dict.fromkeys(t.repeated):
+        err.append(f"V1 {f}: a record without an id or with an id that is used twice (only the last one would be checked)")
     for i, e in t.ents.items():
         v = e.get("visibility")
         if v != "public":
@@ -491,7 +543,7 @@ def check(root, deny=None, key=None):
     for x in sorted(t.root.rglob("*")):
         parts = x.relative_to(t.root).parts
         if x.is_file() and parts[0] not in skip and parts[0] not in ("decisions", "rules", "docs", "graph") \
-                and not parts[0].startswith(".git") and x.suffix in (".md", ".yaml", ".yml", ".json", ".txt", ".cff", ".py", ".html", ".js", ".css", ".sh") \
+                and not parts[0].startswith(".git") and x.suffix in (".md", ".yaml", ".yml", ".json", ".txt", ".cff", ".py", ".html", ".js", ".css", ".sh", ".tsv", ".csv") \
                 and not str(x).startswith(str(t.root / "tools/fixtures/visibility")) and x not in extra:
             extra.append(x)
     for x in (t.root / ".gitmodules", t.root / ".github"):
@@ -502,10 +554,10 @@ def check(root, deny=None, key=None):
     for d in ("decisions", "rules", "docs"):
         q = t.root / d
         if q.exists():
-            extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html")
+            extra += sorted(x for x in q.rglob("*") if x.is_file() and x.suffix in (".md", ".yaml", ".yml", ".json", ".jsonld", ".txt", ".svg", ".html", ".tsv", ".csv", ".py")
                             and x.name not in ("deny.hmac",))
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
-    amounts = Amounts(t.root)
+    amounts, cl = Amounts(t.root), Closed(t.root)
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
         name = rel(p)
         entry = None  # views/corrections.md: the fact id of the entry a line belongs to
@@ -517,6 +569,10 @@ def check(root, deny=None, key=None):
                 if line.startswith("#"):
                     entry = (re.match(r"### `([^`]+)` ", line) or [None, None])[1]
                 export = _amounts(line) <= amounts.ids.get(entry, set())
+            if cl.configured and name.startswith(PUBLIC_TEXT):
+                # prose may explain the folders `sources/` and `private/`; a page of records may not name them
+                err += [f"V7 {name}:{n}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in cl.refs(line)
+                        if name.startswith(RECORD_PAGES) or not r.startswith(("sources/", "private/"))]
             texts.append((f"{name}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
     for where, k, sv, amount_ok, closed in scanned:
@@ -544,11 +600,10 @@ def check(root, deny=None, key=None):
             err.append(f"V4 {where}: {kind} {mask(hit)}")
     # V7 no closed source reference in a public record (ADR-0009 D9): the record says `closed ASRP materials`, the exact
     # path or link lives in private/brain/closed-sources.yaml (tools/mask_closed_sources.py)
-    cl = Closed(t.root)
     if not cl.configured:
         warn.append("V7 skipped: rules/public-sources.yaml missing")
     else:
-        recs = [(f"{rel(f)}:{fid}", x) for fid, (x, fv, f) in t.facts.items() if fv == "public"]
+        recs = [(f"{rel(f)}:{fid}", x) for fid, (x, fv, f) in t.facts.items() if x.get("visibility", fv) == "public"]
         recs += [(f"entities:{i}", e) for i, e in t.ents.items() if e.get("visibility", "public") == "public"]
         for name in ("strong", "weak"):
             recs += [(f"brain/links/{name}:{l.get('from')}->{l.get('to')}", l) for l in ld(t.root / "brain/links" / f"{name}.yaml") or []]
@@ -558,7 +613,7 @@ def check(root, deny=None, key=None):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
     data = list(data_strings(t.root))
-    err += amounts.errors + scan_strings(data, cl, amounts.all)
+    err += amounts.errors + scan_strings(data, cl, amounts.all) + as_written(t.root, cl)
     texts += [(w, sv, False) for w, sv in data if sv is not None]  # V5 below
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:

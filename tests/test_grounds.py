@@ -391,6 +391,19 @@ class Origin(Case):
             e, _, _, _, n = self.ground(t)
             self.assertEqual((e, n.get("verified")), ([], 1), t)
 
+    def test_only_a_sound_ground_is_verified(self):
+        facts = self.w.files["ASRP_All_Memory"]["brain/facts/a.yaml"]["facts"]
+        facts.append({"id": "a.asked", "claim": "Asked.", "status": "open", "source": "sources/journal/x.md:1", "derived_from": ["series:one"]})
+        self.w.commit("ASRP_All_Memory")
+        e, _, _, _, n = self.ground("memory:a.asked")
+        self.assertEqual((self.w.graph().standing("memory:a.asked"), e, n.get("verified", 0)), ("unsettled", [], 0))
+
+    def test_key_written_twice(self):
+        self.ground("study:f-data")
+        f = self.w.t / "Hub/knowledge/grounds.yaml"
+        f.write_text(f.read_text() + "statements: []\n")
+        self.has(G.check(self.w.cfg(), self.w.inputs(), self.w.t / "Hub", worktree=True)[0], "K1", "written twice")
+
     def test_circular_or_undeclared(self):
         for t in ("memory:a.card", "study:f-guide", "study:f-readme"):
             self.has(self.ground(t)[0], "K30", "s-n")

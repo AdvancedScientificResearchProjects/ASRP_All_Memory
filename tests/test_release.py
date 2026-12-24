@@ -214,6 +214,56 @@ class Build(Repo):
         self.assertFalse(any("OWNER" in x or str(out) in x for x in calls[0]))
 
 
+class Verify(Repo):
+    """`verify` on an invented published release; only the answers of `gh` and the address of the clone are replaced."""
+
+    def setUp(self):
+        super().setUp()
+        self.assets = self.dir / "assets"
+        self.assets.mkdir()
+        (self.assets / "fact-versions.jsonl").write_text("{}\n")
+        git(self.root, "tag", R.tag_of(V))
+
+    def verify(self, head=None, **meta):
+        head = head or git(self.root, "rev-parse", R.tag_of(V) + "^{commit}")
+        doc = {"commit": head, "tag": R.tag_of(V), "version": V, "tree": git(self.root, "rev-parse", head + "^{tree}"), **meta}
+        (self.assets / "RELEASE.json").write_text(json.dumps(doc))
+        sums = R.blob_hashes(self.root, R.tracked(self.root, head)) | {n: R.file_hash(self.assets / n) for n in R.ATTACHED[1:]}
+        (self.assets / "SHA256SUMS").write_text(R.sums_text(sums))
+        real = R.run
+
+        def run(cmd, cwd=None):
+            if cmd[:3] == ["gh", "release", "view"]:
+                return json.dumps({"isDraft": False, "isImmutable": True, "publishedAt": "x", "assets": [{"name": n} for n in R.ATTACHED]})
+            if cmd[:3] == ["gh", "release", "download"]:
+                for n in R.ATTACHED:
+                    shutil.copyfile(self.assets / n, Path(cmd[-1]) / n)
+            if cmd[0] == "gh":
+                return ""
+            return real([self.root.as_uri() if a == f"{R.GH}.git" else a for a in cmd], cwd)
+
+        with mock.patch.object(R, "run", run), mock.patch("builtins.print"):
+            return R.verify(V)
+
+    def test_good_and_wrong_tree(self):
+        self.assertEqual(self.verify(), [])
+        self.assertIn("RELEASE.json names another tree", self.verify(tree="0" * 40))
+
+    def test_attached_file_does_not_hide_a_tracked_one(self):
+        self.put("fact-versions.jsonl", "another content\n")
+        self.commit()
+        git(self.root, "tag", "-f", R.tag_of(V))
+        self.assertTrue(any("fact-versions.jsonl" in b for b in self.verify()))
+
+    def test_branch_with_the_name_of_the_tag(self):
+        released = git(self.root, "rev-parse", "HEAD")
+        git(self.root, "branch", R.tag_of(V))
+        self.put("a.txt", "moved\n")
+        self.commit()
+        git(self.root, "tag", "-f", R.tag_of(V))                # the tag was moved, the branch still shows the right files
+        self.assertTrue(any("also a branch" in b for b in self.verify(released)))
+
+
 class Texts(Repo):
     def test_disappeared_ids_only_in_the_owner_summary(self):
         self.put("brain/facts/e.yaml", yaml.safe_dump({"visibility": "public", "facts": [{"id": "e.a"}]}))
