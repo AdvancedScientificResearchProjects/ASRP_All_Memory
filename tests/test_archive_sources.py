@@ -261,6 +261,9 @@ class Reader(Base):
         self.assertIn("not checked automatically (last visit", A.reader_note(self.go(PAGE, r, {PAGE: 403})))
         self.assertEqual(A.reader_note(A.new_record("https://www.researchgate.net/publication/1")), "not checked automatically")
 
+        self.assertEqual(A.reader_note(self.go(PAGE, None, {})), "not yet checked")
+        self.assertIn("of the record we saw", A.reader_note({"class": "doi", "state": "gone", "checked": "2026-12-24", "checks": r["checks"]}))
+
     def test_of_fact(self):
         recs = {PAGE: {"url": PAGE}, DOI: {"url": DOI}}
         self.assertEqual(A.of_fact({"source": PAGE + "#p2", "also": [DOI, "sources/x.md:1", PAGE]}, recs), [recs[PAGE], recs[DOI]])

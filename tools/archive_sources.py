@@ -589,6 +589,8 @@ def reader_note(r):
         return f"the page changed after our check (last visit {day})"
     if state == "moved":
         return f"moved to {r['checks'][-1]['final_url']} (checked {day})"
+    if state == "not_checked" and r.get("pending"):  # the first request failed; that says nothing yet
+        return "not yet checked"
     if state in ("not_checked", "refused"):
         return "not checked automatically" + (f" (last visit {day})" if day else "")
     if state == "gone_with_capture":
@@ -596,7 +598,7 @@ def reader_note(r):
         return f"source no longer opens (checked {day}); archived capture of {t[:4]}-{t[4:6]}-{t[6:8]}: {CAPTURE}{t}/{r['url']}"
     if state == "gone":
         known = next((c["text_sha256"] for c in reversed(r["checks"]) if c["text_sha256"]), None)
-        return f"source no longer opens (checked {day})" + (f"; SHA-256 of the text we saw: {known}" if known else "")
+        return f"source no longer opens (checked {day})" + (f"; SHA-256 of the {'text' if r['class'] == 'page' else 'record'} we saw: {known}" if known else "")
     return None
 
 
