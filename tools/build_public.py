@@ -34,6 +34,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_quotations as quotations  # noqa: E402
+import release_diff  # noqa: E402
 import gen_views  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
@@ -151,7 +152,8 @@ ROUTE = [
      [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
     ("What is open or refuted?", "Что открыто или опровергнуто?",
      [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
-      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md")]),
+      ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md"),
+      ("Corrections", "Исправления", "views/corrections.md", "views/ru/corrections.md")]),
 ]
 ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card "
              "`docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. "
@@ -1473,6 +1475,8 @@ def llms(D: dict, sizes: dict) -> str:
            "", "## Before quoting a claim",
            "- Match JSON-LD `Claim.identifier` to `facts[].id` in `docs/data/memory.json` from the same revision. Without an exact match, withhold the quote.",
            "- Check `external` first. Stop if it is `no` or unknown. This also prohibits publishing a correction for a refuted claim.",
+           "- ASRP's own list of changes (`docs/data/changes/`, `views/corrections.md`) shows the restricted wording of such facts. "
+           "You may link to its entry, not quote it.",
            "- For `caveat`, keep every qualification. "
            "For `ok`, external quotation is allowed.",
            "- Use `say_en` or `say_ru` for the requested language. If the record or wording is missing, withhold the quote. "
@@ -1501,6 +1505,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))
     out += ["", "## Standard",
@@ -1545,6 +1550,11 @@ def llms(D: dict, sizes: dict) -> str:
     return "\n".join(out + [""])
 
 
+def latest_release(D: dict) -> dict:
+    """A citation names a release: its version and date, not the latest check date (ADR-0019 D5)."""
+    return max(D["changelog"], key=lambda r: release_diff.order_key(r["version"]))
+
+
 def citation(D: dict) -> str:
     return f"""cff-version: 1.2.0
 message: "If you use this memory map, please cite it as below."
@@ -1563,8 +1573,8 @@ url: "{GH}"
 license:
   - CC-BY-4.0
   - MIT
-version: "{version(D)}"
-date-released: {D['as_of']}
+version: "{latest_release(D)['version']}"
+date-released: {latest_release(D)['date']}
 keywords:
   - knowledge graph
   - provenance
@@ -1669,6 +1679,7 @@ def render(review_as_of=None) -> dict[Path, str]:
     mj = memory_json(D)
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
+    out.update({ROOT / p: t for p, t in release_diff.data_files(ROOT).items()})
     out.update(fact_pages(D))
     out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
@@ -1686,7 +1697,7 @@ def render(review_as_of=None) -> dict[Path, str]:
 
 
 OWNED = [("views/evolution", "*.md"), ("views/ru/evolution", "*.md"),
-         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/graph", "*"),
+         ("docs/assets/visuals", "*.svg"), ("docs/assets/visuals/icons", "*.svg"), ("docs/data", "*"), ("docs/data/changes", "*"), ("docs/graph", "*"),
          ("publications", "*"), ("docs/facts", "*.md")]
 
 

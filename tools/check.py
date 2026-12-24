@@ -415,6 +415,15 @@ def evidence_events_check(warn):
     return []
 
 
+def release_check(warn):
+    """ADR-0019 D5, D7: lists of changes brain/changes/ and reader test results brain/eval/."""
+    import release_diff
+    import release_gate
+    errs, warns = release_diff.check(ROOT)
+    warn.extend(f"release: {m}" for m in warns)
+    return [f"release: {m}" for m in errs or release_gate.check(ROOT)]
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -649,6 +658,7 @@ def schema():
     import vnext_corpus  # ADR-0014 step 2: committed v-next copy is current and reverses to the v2 tree
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(evidence_events_check(warn))
+    err.extend(release_check(warn))
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
