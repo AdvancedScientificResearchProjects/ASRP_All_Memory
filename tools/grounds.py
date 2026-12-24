@@ -141,6 +141,24 @@ def load_yaml(text):
     return (yaml.load(text, _LOADER) or {}) if text else {}
 
 
+def repeated_keys(text):
+    """Lines of the mappings where a key is written twice: YAML keeps the last value and hides the first."""
+    out, seen, todo = [], set(), list(yaml.compose_all(text or "", Loader=_LOADER))
+    while todo:
+        n = todo.pop()
+        if n is None or id(n) in seen:
+            continue
+        seen.add(id(n))
+        if isinstance(n, yaml.MappingNode):
+            keys = [k.value for k, _ in n.value if isinstance(k, yaml.ScalarNode)]
+            if len(set(keys)) != len(keys):
+                out.append(n.start_mark.line + 1)
+            todo += [x for pair in n.value for x in pair]
+        elif isinstance(n, yaml.SequenceNode):
+            todo += n.value
+    return sorted(out)
+
+
 # ---------------------------------------------------------------- text and hashes
 
 def _typed(v):                                  # function H, rules/schema.md § 10
@@ -711,6 +729,8 @@ def add_corner(g, corner, tree, full=False):
         for l in x.get("links_code") or []:
             link(me, CODE.get(l["relation"]), l["target"], l.get("pin"), p)
     for p, gr in part("grounds"):
+        for n in repeated_keys(tree.read(p)) if full else ():
+            say("K1", "error", f"{p}:{n}: a key is written twice in one record; the first value would be lost")
         _grounds(g, corner, tree, p, gr, link, say)
     g.read[corner] = tree.commit
     return data
@@ -1113,7 +1133,7 @@ def check(cfg, inputs, hub, worktree=False):
         sup = [e for e in g.out(k) if e.rel in SUPPORT and not e.idea]
         roots = {e.dst: g.roots(k, e.dst) for e in sup if e.dst in g.nodes}
         good = [e for e in sup if roots.get(e.dst) and st.get(e.dst) != "weak" and g.state(e) == "ok" and id(e) not in unproven]
-        if any(e.checked.get("verdict") == "holds" for e in good):
+        if any(e.checked.get("verdict") == "holds" and st.get(e.dst) == "sound" for e in good):     # ADR-0018 D10
             numbers["verified"] += 1
         at = f"knowledge/grounds.yaml:{_line(tree.read('knowledge/grounds.yaml'), local(k))} {local(k)}"
         unknown = any(g.unreadable(e.dst) for e in sup)

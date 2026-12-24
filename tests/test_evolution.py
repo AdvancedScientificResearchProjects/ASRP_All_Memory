@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -60,6 +61,29 @@ class HistoryTest(unittest.TestCase):
         self.assertEqual(fold(row(), self.review, corrected)["support"], "partial")
         with self.assertRaises(ValueError):
             fold(row(), corrected)
+
+    def test_cancelled_correction_or_retraction_takes_out_nothing(self):
+        for kind in ("corrected", "retracted"):
+            wrong = [row(), self.review, row(3, "refuted"), row(4, kind, target="3")]
+            self.assertNotEqual(fold(*wrong)["support"], "refuted")
+            state = fold(*wrong, row(5, "corrected", target="4"))
+            self.assertEqual((state["support"], state["rank"]), ("refuted", "deprecated"), kind)
+        back = [row(), self.review, row(3, "retracted", target="2"), row(4, "corrected", target="3")]
+        self.assertEqual(fold(*back)["support"], "supports")
+        again = fold(*back, row(5, "corrected", target="2"))        # the target is active again, so it can be corrected
+        self.assertEqual(again["support"], "unknown")
+        with self.assertRaises(ValueError):
+            fold(*back, row(5, "corrected", target="3"))            # that one is not
+
+    def test_repeated_key_in_the_journal(self):
+        with TemporaryDirectory() as d:
+            p = Path(d) / "j"
+            line = json.dumps(row(support="not_supported"))
+            p.write_text(line + "\n")
+            self.assertEqual(len(journal(p)), 1)
+            p.write_text(line[:-1] + ', "support": "supports"}\n')
+            with self.assertRaises(ValueError):
+                journal(p)
 
     def test_revisions(self):
         new = row(3, "revised", target="2") | {"revision": "v2"}
