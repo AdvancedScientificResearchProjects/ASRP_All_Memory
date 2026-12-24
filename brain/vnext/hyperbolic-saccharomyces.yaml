@@ -425,7 +425,7 @@ statements:
   extensions:
     ledger: S-SAC-1
 - id: hyperbolic-saccharomyces.s-sac-2
-  revision: 547174d33f3070c7f759f91b07a3d63c48a0198257475075793289b214e0ff78
+  revision: b0b212b6c7f3da3ec19f6a1d4ab84d664b7569397c271deb6b5a281821c3618a
   order:
   - id
   - claim
@@ -443,12 +443,13 @@ statements:
       cycles in one imaging protocol are needed.'
     status: proven
     external: ok
-    say_en: 'In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least
-      five cycles under one imaging protocol are needed.'
-    say_ru: 'В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно
-      минимум пять циклов с единым протоколом съёмки.'
+    say_en: 'In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This
+      contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are
+      needed.'
+    say_ru: 'В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это
+      противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки.'
   qualifiers:
-    as_of: 2026-11-19
+    as_of: '2026-12-24'
     checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-saccharomyces.s-sac-2@2026-11-19
@@ -2630,4 +2631,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 4a132060394bba077136b00486d0abaaf1faad8bd1dd26f796980e313fd9eeb8
+checksum: a124c786d768966898fa903a2030aa8280be73f94067005584355ec475ab04cd
