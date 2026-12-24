@@ -16,6 +16,8 @@ sources:
   s-356a8d4503b73a52ad6d54986f6a86f7389220bd8b3a0fe42d00e345a0c64db1: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
   s-d2487f6b12d0f2bc749deb8d32d90d7b88b2a91b0e902c9d67ca452fbde3798e: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:59
   s-8ae19d8175ec1a3b5fa095d58703cd6ab42b658ac70957853ccbc0e79dcefab1: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/de1618cec6e19305422cb91c6f409819d1aed429/knowledge/documents
+  s-8d5f977438f132e7252cf04cfda0543d8a1a005be30e20b003a68a0c55325996: sources/knowledge/arcanum12th-documents/knowledge/hub.md:267
+  s-6c80da07b51998e58b88a2295471569f98358009faa59f0a99c64511c79dc254: sources/knowledge/arcanum12th-documents/knowledge/README.md:37
   s-02a5141e843014afe94ef7864929ef5ea3ab37280b195e1c566a73347eb4b411: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
   s-7a0a21300985965a47b579dd8b8e14db454cc1f58c24e77a528a87e143fc258c: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:75
   s-8cd195fd84701a8c5a43c198d686b8a130bee215b72c732cc16cfd754c916b72: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:136
@@ -817,7 +819,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.k-checks
-  revision: c0baef8fc48bce66ce3c2ce072df4bab1627ed4fbe6ee5a0e598a6369345cf56
+  revision: b18deebdbb5f6753a0793e7aff70053f55368f130070273f03a180977d46c991
   order:
   - id
   - claim
@@ -832,6 +834,8 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly
       143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
@@ -845,28 +849,37 @@ statements:
       143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: arcanum12th-documents.k-checks@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d
+      source_id: s-8d5f977438f132e7252cf04cfda0543d8a1a005be30e20b003a68a0c55325996
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-6c80da07b51998e58b88a2295471569f98358009faa59f0a99c64511c79dc254
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
+    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13). New version
+      2026-12-24: pointer: the first line of the README holds no count.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.k-claims
   revision: 2302366fbd829bfdf7fbf662a86894523819d236afbaf0ffb957918bbdd8768c
   order:
@@ -1597,7 +1610,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-chakra-gland-map
-  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  revision: ce8ce0d3fb3a466a1bb16332d1c91f3a0158a5b7abb626520f26e4413e1b164d
   order:
   - id
   - claim
@@ -1612,6 +1625,7 @@ statements:
   - external
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the
       pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
@@ -1623,10 +1637,10 @@ statements:
       с Аджной и «истинным видением» в учении 2020 года.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: arcanum12th-documents.kc-chakra-gland-map@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -1640,12 +1654,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim arcanum12th-documents:c-chakra-gland-map (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim arcanum12th-documents:c-chakra-gland-map (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the hub registry marks
+      this narrowed claim as needing re-verification.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.kc-asrp-self-description-varies
   revision: add38bebd011bc0419b988b3ced080d5782d4c1e18b087ca6d16b3bf61f1d02d
   order:
@@ -1750,7 +1766,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: arcanum12th-documents.kc-lm-studio-guide-twice
-  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  revision: 2163299bcd98616dd414f083bc870b8d1baafb87d4dc7e38d9f45ab08d31ce74
   order:
   - id
   - claim
@@ -1765,24 +1781,25 @@ statements:
   - external
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing
-      claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself
-      a draft.
+      claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves
+      drafts.
     status: stated
     external: 'no'
     say_en: The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing
-      claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself
-      a draft.
+      claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves
+      drafts.
     say_ru: Руководство по LM Studio существует как два документа (английский и русский) с одной миссией, одним утверждением
-      по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; русский текст
-      называет себя черновиком.
+      по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; оба текста
+      называют себя черновиками.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -1796,12 +1813,14 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-      A statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+      A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the English text is marked
+      Draft too; the hub claim still names only the Russian one.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.kc-electronics-lessons-unsourced
   revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
   order:
@@ -1905,4 +1924,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 3ffd4fe7f3475e9017dc92747f634c28000208f41761778669db3243b963fee7
+checksum: def74c30087322b2695185fb02b6b9af7a247e7fdb6d6292d3a712bcf9eb4ba0

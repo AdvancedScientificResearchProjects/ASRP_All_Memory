@@ -2,21 +2,19 @@ format: asrp.memory/vnext-theses-1
 entity: pub-banchenko-business-model
 statements:
 - statement: pub-banchenko-business-model.osf-doi
-  revision: 6cb5e002c5e8818dfc3a744c58f65b0441215463a189f228fcdb6b149718d983
+  revision: 965554e37c5058c9c50a405cc3bce5bad3e5f4df2d96eb111b6934a144741aee
   theses:
   - id: pub-banchenko-business-model.osf-doi#t1
     text_en: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn.
   - id: pub-banchenko-business-model.osf-doi#t2
-    text_en: Banchenko Business Model (NFT-funding variant) has no other DOI.
+    text_en: "No other DOI was found for Banchenko Business Model (NFT-funding variant)."
 - statement: pub-banchenko-business-model.osf-2024
-  revision: d93c521fbef2febfa7bbcff0feda3d4a822fa148d9d0a5cd0abce1521404e63a
+  revision: b2136b759be887cfcfec0f5563acbb61f5f89405a85f9d63a55e6eb056a501ff
   theses:
   - id: pub-banchenko-business-model.osf-2024#t1
-    text_en: 'Publication #10 is Banchenko Business Model.'
+    text_en: "Banchenko Business Model has OSF 3k7tn."
   - id: pub-banchenko-business-model.osf-2024#t2
-    text_en: 'Publication #10 has OSF 3k7tn.'
-  - id: pub-banchenko-business-model.osf-2024#t3
-    text_en: 'Publication #10 is listed under 2024.'
+    text_en: "Banchenko Business Model is listed under 2024."
 - statement: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
   revision: a2a9c8ffd757e11062f1ec5caa5b9e0790f6d5ef1ef3cb65e677e97124ad7efa
   theses:

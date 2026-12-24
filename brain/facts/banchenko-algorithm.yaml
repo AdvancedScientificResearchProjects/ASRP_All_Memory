@@ -2,18 +2,23 @@ entity: banchenko-algorithm
 visibility: public
 facts:
 - id: banchenko-algorithm.first-appearance
-  claim: The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24 (18 participants, 7 reached
-    lucid dreams per the 2023 market article); the ASRP.media article about it is dated 2023-09-15; the algorithm already
-    contains a diet and breathing techniques.
+  claim: The Banchenko Algorithm is first documented in the paper in Brain and Nerves, which the publisher dates 2023-03-24
+    and Crossref lists under issue year 2022 (open conflict; 18 participants, 7 reached lucid dreams, two of them shortly
+    after the course); the ASRP.media article about it is dated 2023-09-15; the algorithm already contains a diet and breathing
+    techniques.
   status: proven
   source: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p2
   also:
   - closed ASRP materials
   - sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
   as_of: '2023-03-24'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The Banchenko Algorithm was published in March 2023.
-  say_ru: Алгоритм Банченко опубликован в марте 2023 года.
-  supersedes: null
+  say_en: The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under
+    2022.
+  say_ru: Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён
+    к 2022 году.
+  supersedes: banchenko-algorithm.first-appearance@2023-03-24
   origin: sleep:B1
+  note: 'New version 2026-12-24: the open date conflict and the two later reports are now named.'
+  verified_by: agent:fullcheck-2026-12-24

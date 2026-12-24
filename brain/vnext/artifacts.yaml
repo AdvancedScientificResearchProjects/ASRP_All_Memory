@@ -75,7 +75,7 @@ sources:
   s-69e9d99bb84786c6905cbfb13cbf0bd034049e4e7d36646f62b510c761d4e8c8: ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:4
 statements:
 - id: artifacts.hub-lessons
-  revision: 73388690e179650b7d121249c7cafdc2678ec5d471496dbc3642037e16df9170
+  revision: 84ebe52f80c6d88c0d043de25a06820b04ff48f476fe582878bc2cfc987bf300
   order:
   - id
   - claim
@@ -90,21 +90,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies
       of making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
-      hub date; EN file holds 50 of the 116 RU lines) and the 2025 crystals-and-chakras article. The 2020 fragments name the
-      author as Lord Denis Banchenko.'
+      hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
+      article. The 2020 fragments name the author as Lord Denis Banchenko.'
     status: proven
     external: caveat
     say_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
     say_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
   qualifiers:
     as_of: '2025-09-29'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: artifacts.hub-lessons@2025-09-29
   measurement: {}
   evidence:
     source:
@@ -143,7 +144,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: recounted.'
 - id: artifacts.artifact-definition-2020
   revision: 1c6a4d751147871018735282ed8cdb493dc9e3ff23bfcd2d271639e19a3e92e6
   order:
@@ -1265,4 +1267,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 21874968f37208b3d125215d7d8d149bb99de5ec98dd888499312e198ea48628
+checksum: 6506bc964d7acad0b2e568848823a5e0d1ebebc9c6c361f78a66e44026b35887

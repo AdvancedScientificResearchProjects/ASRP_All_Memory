@@ -501,7 +501,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
-  revision: 7fd5d7d9063244ab464cb33b23f4405dc88ce261a7226986be353d1e7e93a3e6
+  revision: e3a3d3b61df8e90d2489180f27699d4a94ebfc70620b6a594affdbbdc16698cf
   order:
   - id
   - claim
@@ -516,52 +516,55 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The paper states twelve hypotheses (pineal calcification, endogenous DMT and melatonin, visual after-image work,
-      interhemispheric finger exercises, low-sugar diet, chlorella/spirulina and methylmercury, daylight plus red light, reality
-      checks, 10,000 steps forward, 10,000 steps backward, and the combined ''Algorithm''). None of the biological ones was
-      measured: the conclusions say the theobromine hypothesis ''was partially proven indirectly, but requires further research
-      in laboratory conditions'', hypotheses 2-7 got ''indirect confirmation'', and the discussion says ''Blood tests for
-      hormone levels and general analysis did not reflect subsequent research results''.'
+      interhemispheric finger exercises, the vascular pattern of brain blood supply (squeezing the left hand to recall dreams),
+      low-sugar diet, chlorella/spirulina and methylmercury, daylight plus red light, reality checks, 10,000 steps forward,
+      10,000 steps backward, and the combined ''Algorithm''). None of the biological ones was measured: the conclusions say
+      the theobromine hypothesis ''was partially proven indirectly, but requires further research in laboratory conditions'',
+      hypotheses 2-7 got ''indirect confirmation'', and the discussion says ''Blood tests for hormone levels and general analysis
+      did not reflect subsequent research results''.'
     status: proven
     external: 'no'
     say_en: The paper lists twelve hypotheses about why the routine might work; it measured none of the biological ones.
     say_ru: В статье двенадцать гипотез о том, почему практика может работать; ни одна биологическая не измерялась.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-50ee175d24191b49312591720c635a1b123c402738cf141961bae0d51e8a8e08
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-ecbbd38ad0703207cfc0ae869121db88b39a77cf843a95fe616fdc17e071d34e
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: hypothesis V (vascular pattern, PDF p. 3) was missing from the list.'
 - id: pub-lucid-dreaming-induction.routine-components
-  revision: 43ac32ecbd7ebdf2e8af8b9b1d86f1d7f02204d588c135950194d309d565c813
+  revision: 0436b7d3fc530abb670bf303f5f4583309f01fecbd0c769cee89289db8149d55
   order:
   - id
   - claim
@@ -576,45 +579,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The routine as the paper lists it: breathing practices (hyperventilation followed by deep breaths), hand exercises,
-      a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a handwritten dream journal with
-      markers, mandalas and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media
-      with discussion, visual exercises with negative after-images, and an hourly ten-action reality check; plus daily self-measurements
-      ''subjective minute'', ''subjective decimetre'' and heart-rate to breathing-rate ratio.'
+      a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, a dream journal with markers, mandalas
+      and text, 10,000 steps forward and 10,000 backward, red light before sleep, shared viewing of media with discussion,
+      visual exercises with negative after-images, and a ten-action reality check (hourly on the first two days, then every
+      two and every three hours); plus daily self-measurements ''subjective minute'', ''subjective decimetre'' and heart-rate
+      to breathing-rate ratio.'
     status: proven
     external: caveat
     say_en: The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening,
-      a handwritten dream journal and hourly reality checks.
+      a dream journal and reality checks several times a day.
     say_ru: 'Статья 2023 года описывает ежедневный режим: дыхание, упражнения для рук, диета, ходьба, красный свет вечером,
-      рукописный дневник снов и ежечасные проверки реальности.'
+      дневник снов и проверки реальности несколько раз в день.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-lucid-dreaming-induction.routine-components@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-2b3360f44a1a31cdcd4bedbddabb7dc32473e1b0979d4d1118a0a0703360aa0a
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "handwritten" is not in the paper; reality checks are hourly only on days 1-2 (PDF p. 6).'
 - id: pub-lucid-dreaming-induction.health-claim-single-case
   revision: 9790a7dd7514bf8d474146f64fba391affaebb792676abeefa86924225df4221
   order:
@@ -965,4 +971,4 @@ statements:
   extensions:
     note: Replaces date-2023-vs-2022 by naming both records exactly (volume as well as year). Paper lines read at research-hub
       6a51575; Crossref re-run by the writer on 2026-12-12 (volume 6, issue 2, issued 2022).
-checksum: 0de6685cfd59203886450ab851b94c293d76d1345c324b16a1ff144d8e3cdbd7
+checksum: 5ebe9ac8dd1bc21cea54f9c4df6fd597c15802c02e912ce10b239044edeb5531

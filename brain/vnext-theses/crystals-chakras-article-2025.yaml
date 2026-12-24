@@ -11,12 +11,12 @@ statements:
   - id: crystals-chakras-article-2025.what-it-is#t3
     text_en: The metadata has no author (author_id null) and the text carries no byline.
 - statement: crystals-chakras-article-2025.en-file-is-russian
-  revision: f46a302288f6652928166949ea12df916bcf217a9b8b0d5ba5004724e1a7d2ee
+  revision: 70454548cdb085574c4a0050df5e3c293ac548510a8a29ff0a16be8f56ddcb8e
   theses:
   - id: crystals-chakras-article-2025.en-file-is-russian#t1
     text_en: The file content.en.md of this article holds the Russian text.
   - id: crystals-chakras-article-2025.en-file-is-russian#t2
-    text_en: The content.en.md file has the same 139 lines as content.ru.md; only link formatting differs.
+    text_en: "The content.en.md file has 141 lines: a two-line notice that the translation is pending, then the text of content.ru.md (139 lines) with different link formatting."
   - id: crystals-chakras-article-2025.en-file-is-russian#t3
     text_en: No English translation of the article body exists in the hub.
   - id: crystals-chakras-article-2025.en-file-is-russian#t4

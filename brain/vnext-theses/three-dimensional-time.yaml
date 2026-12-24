@@ -11,10 +11,10 @@ statements:
   - id: three-dimensional-time.kletetschka-doi#t3
     text_en: Kletetschka's work is NOT an ASRP work.
 - statement: three-dimensional-time.definition
-  revision: b31c7822b6d621597ad80d2610462a4a98876fc891f81f5c9ccf02cfce411a6f
+  revision: 851fc54d50358757c11847cf313eef95ac094894387db8a2dfb4c3008f3a9fc6
   theses:
   - id: three-dimensional-time.definition#t1
-    text_en: 3DT - Three-Dimensional Time is a T+/T0/T- formalism, the temporal backbone of the platform.
+    text_en: "ASRP separately uses a T+/T0/T- notation in its own texts; the external 3DT paper is not a source for it."
   - id: three-dimensional-time.definition#t2
     text_en: '3DT is an EXTERNAL publication: Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045.'
   - id: three-dimensional-time.definition#t3

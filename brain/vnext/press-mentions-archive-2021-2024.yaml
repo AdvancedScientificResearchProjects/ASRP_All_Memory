@@ -56,7 +56,7 @@ sources:
   s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd: sources/press/press-mentions/how-does-sleep-quality-affect-health/meta.yaml:11
   s-828dd24620fb31e88d9e61ce18f2e61451e904d7fd31f1c646eb3cf59310ab82: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:3-13
   s-3c20f67d84e5ed138116138f68d9494f5369457bc48b3d949bd60b85b8c628a0: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/meta.yaml:11
-  s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2: sources/press/press-mentions/README.md:5
+  s-c6d5213f64e9ebfedd4d64b60f807b5b346c054c2df2db480b222df9d443e02f: sources/press/archive/README_pre-showcase_52b5a7a.md:87
   s-b94d75dd36b95eac919e645750718601385f356fd46097eaba41df3b1a3a5cfc: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:6
   s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
 statements:
@@ -1224,7 +1224,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.live-count-by-reading
-  revision: 46fede88abe11b53cfa61f91e4be850024997eae289d9114df21450759cbc7f8
+  revision: af36f20e5298fb3d9986a6e2ed741b2cfda687545650a7b67c9f71efbdc6abf6
   order:
   - id
   - claim
@@ -1239,6 +1239,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of them only as PROBABLE matches:
       postnews.ru and the 2022-01-18 announcement), and 5 have no outside original (insomnia explainer 2023-02-28; "How to
@@ -1251,17 +1252,17 @@ statements:
       проверить заново.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      source_id: s-c6d5213f64e9ebfedd4d64b60f807b5b346c054c2df2db480b222df9d443e02f
       relation: cited
-      support: not_supported
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1272,7 +1273,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: pointer moved: the old line is a navigation bar. The archive counts 24 of 29 live, this
+      fact 23 of the 28 opened.'
 - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found
   revision: 9c2c228dd7859545408ca36be086d1841ffad998c6169737ea2a3ec0ed550561
   order:
@@ -1321,4 +1324,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: fcac73d004700ace61dfc457c2b4d218138e65ccd178cbf458cabdb82a50ab8d
+checksum: dc5b9ccd20d7e31f5c9dada8f5f2ea396210d2d395be485f667e44f9c19b479b

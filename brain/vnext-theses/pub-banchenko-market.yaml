@@ -23,7 +23,7 @@ statements:
   - id: pub-banchenko-market.full-text-located#t9
     text_en: The axionetic-art study's reports folder holds nothing else for the article besides the README and figures.
 - statement: pub-banchenko-market.induction-result-as-restated
-  revision: c687526e5c4693cc44ecf7485bd5046dd5fdf55d2cadc90ea116cb3006b53bc0
+  revision: b08b95714ca87fdb612452b51cf8597265ad1c4df2d5daa48b84b64e022c90cd
   theses:
   - id: pub-banchenko-market.induction-result-as-restated#t1
     text_en: The article's restatement of the 2023 induction pilot reports 18 participants.
@@ -37,6 +37,8 @@ statements:
     text_en: Table 2 of the induction paper gives a count of one each for two people.
   - id: pub-banchenko-market.induction-result-as-restated#t6
     text_en: Table 2 of the induction paper matches the article's restatement of the 2023 induction pilot.
+  - id: pub-banchenko-market.induction-result-as-restated#t7
+    text_en: "The induction paper says that two of the seven had the lucid dream shortly after the course ended and reported it on video, not in the journals."
 - statement: pub-banchenko-market.weak-citations-herbs-foods
   revision: 47b263c036faf045dfcf9f20661b3e9f36d76a94f805d184a1c51bc24d005786
   theses:

@@ -19,7 +19,7 @@ sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
 statements:
 - id: hyperbolic-field.no-independent-replication
-  revision: 198a9189af5871b186bb47cef7369b6886a9c96e61ee96d59b11f8bf12fee77a
+  revision: 12567243afc701887afb7f5c6b77f98ef77ff1107ecbfe055f0c89fa4436dd3a
   order:
   - id
   - claim
@@ -33,20 +33,21 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: The only publication on the field is the self-published article with DOI 10.66082/asrp-2026-003; its authors call
-      the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter
-      is proprietary so external replication is not possible.
+    claim: The field results are published in a self-published article, DOI 10.66082/asrp-2026-003; its authors call the conclusions
+      preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary
+      so external replication is not possible.
     status: proven
     external: ok
     say_en: Results so far are preliminary, self-published, and not independently replicated.
     say_ru: Результаты предварительные, самоопубликованные и независимо не воспроизведены.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G2
-    supersedes: null
+    supersedes: hyperbolic-field.no-independent-replication@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -60,7 +61,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "the only publication" goes beyond what was checked.'
 - id: hyperbolic-field.plasma-yeast-dependency
   revision: d7ded8a5ac70175864a10803d658dc3a60879371b726d9c71e85a6bb422f0596
   order:
@@ -244,4 +246,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: a7960649bda195506e90e43f04b91cf8b0f96f785b4de12fea831c9ccfab72a3
+checksum: f5f2e9ba2f70ba96ce7f45a35829511cbe4cd3b3c6e21dd41958edba87c0e75b

@@ -15,6 +15,8 @@ sources:
   s-68b251aebb75109882e3773bab8445d613e317bec107e078bb862f446b51e55a: https://api.openalex.org/sources/issn:2413-046X
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-00de4906af6528b9c1f4be22c340b612d8af9561d59f795537fd0dc2f0c7f22f: sources/research-hub/reports/banchenko-market-nft-funding/README.md:1
+  s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7: sources/research-hub/reports/banchenko-market-nft-funding/README.md:28-30
+  s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
   s-034f443e16aab640d49d8b1dfc985843fcf97583417c971b4ec6982250b22319: https://bmjopen.bmj.com/content/3/5/e002800
 statements:
 - id: pub-banchenko-market.doi
@@ -227,7 +229,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-banchenko-market.what-it-is
-  revision: e3494d2f0605ef88c3ac5c72111f0b29c0dde2c49a726d7b2ea0b13d6513222b
+  revision: 60bd7d5375fb32085b4c09b888d663299f3f4019915426268ad459130f7896e3
   order:
   - id
   - claim
@@ -245,9 +247,10 @@ statements:
   - note
   assertion:
     claim: 'The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace;
-      company with its own fan token; game with NFT sales), proposes the ''NFT creator'' model for funding lucid-dream research,
-      and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas,
-      cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.'
+      company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of
+      authors'' own NFT tokens, and describes a ''Banchenko Market'' as the sum of adjacent markets (induction devices, breathing
+      trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no
+      money raised.'
     status: proven
     external: caveat
     say_en: A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers'
@@ -256,33 +259,40 @@ statements:
       авторских цифровых токенов; описана идея, а не результат.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.what-it-is@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9f8ac7e9dbfae1d66d6ba0e912ac9c395bd2ef98808f482bbb746ad4a1ae49e7
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
+      the published abstract names the sale of authors'' tokens, not the ''NFT creator'' model.'
 - id: pub-banchenko-market.device-comparison-table
   revision: 7c9a917034279e85ad076de588ceaa3d5c434abc51371fcc46dddc18a04084cd
   order:
@@ -343,7 +353,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
 - id: pub-banchenko-market.induction-result-as-restated
-  revision: c687526e5c4693cc44ecf7485bd5046dd5fdf55d2cadc90ea116cb3006b53bc0
+  revision: b08b95714ca87fdb612452b51cf8597265ad1c4df2d5daa48b84b64e022c90cd
   order:
   - id
   - claim
@@ -362,17 +372,20 @@ statements:
   assertion:
     claim: 'The article restates the 2023 induction pilot as: ''out of 18 participants, 7 were able to achieve a lucid dream
       state, and 5 of them did so 2 to 6 times during the study''. This matches Table 2 of the induction paper (counts 6,
-      3, 3, 3, 2 for five people and one each for two).'
+      3, 3, 3, 2 for five people and one each for two). The induction paper adds that two of the seven had the lucid dream
+      shortly after the course ended and reported it on video, not in the journals (p. 5).'
     status: proven
     external: caveat
-    say_en: In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times.
-    say_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз.
+    say_en: In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five
+      reported between two and six.
+    say_ru: В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания
+      курса; у пятерых таких снов было от двух до шести.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-banchenko-market.induction-result-as-restated@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -385,17 +398,24 @@ statements:
     also:
     - source_id: s-2eb53016d4917464a51cba60b45e16575e04829b7f106c265cb335a1f4bc89f9
       relation: cited
-      support: not_applicable
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-faf0d98deb7471283bd1bae044699fe9897cd25b96e9b2f67ba66a57fa17e2dd
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577 New version 2026-12-24:
+      two of the seven dreams came after the course (induction paper, p. 5).'
 - id: pub-banchenko-market.drug-market-section
   revision: 76577967d219382242bc8e8b5ab984b38bcf14d1b05673d365cd372e55bfeab2
   order:
@@ -731,4 +751,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: cc75fb6507a54721440e0f873921124177d874acf4155b6b32e900389bfc72cf
+checksum: b6bd19821d3f81dd09198658c81d7c3e007f595d1e9d471c660c4ce781b11ee9

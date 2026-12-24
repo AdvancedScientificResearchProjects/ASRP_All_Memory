@@ -63,7 +63,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: arcanum12th-bot.media-chain
-  revision: 26ff1ab5c869cfcfc79d541c13d813f860018fa56166fc019b03180ceaa626c4
+  revision: 99390ade8c6ae15b3aafbfbbb0947b90741d553fc09bc9c3fe5c9a970076c5e0
   order:
   - id
   - claim
@@ -78,19 +78,20 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
     claim: 'Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article,
       which ends with a step "Go to the Arcanum12th bot".'
     status: proven
     external: ok
     say_en: ASRP media articles on the dream research lead readers to the Arcanum12th bot.
-    say_ru: Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
+    say_ru: Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
   qualifiers:
     as_of: 2023
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G3
-    supersedes: null
+    supersedes: arcanum12th-bot.media-chain@2023
   measurement: {}
   evidence:
     source:
@@ -111,5 +112,6 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-checksum: e8d711ae569333969d62237a83a81fe905d9c25a09ba3238680e9e165de029fb
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: typo in say_ru.'
+checksum: f622a7c7f3855aef99681c0a7a0ad3dc6fea406769ea396e3fc43aa925b40e56

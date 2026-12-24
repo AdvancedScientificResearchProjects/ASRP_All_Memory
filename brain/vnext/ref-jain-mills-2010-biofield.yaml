@@ -63,7 +63,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-jain-mills-2010-biofield.finding
-  revision: 7fe7248cbb623facf7ffc85697258a9ed5bb0053aefe6d55177cc880f7df2c58
+  revision: 5bc21dd83a783ff8801da556055934756571c45122f8089fb191bea4c754e8cb
   order:
   - id
   - claim
@@ -76,40 +76,45 @@ statements:
   - external
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The abstract reports a systematic review of 66 clinical studies of biofield therapies (Reiki, therapeutic touch,
       healing touch): studies "overall are of medium quality"; strong evidence for reduced pain intensity in pain populations,
-      moderate evidence for pain in hospitalised and cancer populations and for anxiety in hospitalised patients, equivocal
-      evidence elsewhere; conclusion: more high-quality studies are needed.'
+      moderate evidence for pain in hospitalised and cancer populations for decreasing negative behavioural symptoms in dementia
+      and for anxiety in hospitalised patients; equivocal evidence for fatigue and quality of life in cancer patients, for
+      comprehensive pain outcomes and affect in pain patients, and for anxiety in cardiovascular patients; conclusion: more
+      high-quality studies are needed.'
     status: proven
     external: 'no'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-jain-mills-2010-biofield.finding@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-014724bb0c22da1d23112cd4f9d4d02e36be38df071f61e91bc7567ee5d8c3f8
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c54319bdce2adada08df5e12fc52d3cb7d75abe2eb5bd8a623daa5d5e73bd1a2
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: the abstract also gives moderate evidence for dementia symptoms; the equivocal outcomes
+      are now named.'
 - id: ref-jain-mills-2010-biofield.reading
   revision: f980189844e1e0bc6d488b30ed663b6defe3322b53cd5b244622282d3eead4be
   order:
@@ -157,4 +162,4 @@ statements:
       publisher: Springer Science and Business Media LLC
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 07b00493f93a2678bcd97cd61ce03a09b1de4bf1994c6f67c895eb4cbad9bc23
+checksum: 6c65be5f808d0988fbf8f0e96ffc80446e3458a5baa4599ff2e4ff8ad8f4487d

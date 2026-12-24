@@ -18,7 +18,7 @@ sources:
   s-438a3d5c689cdc637ef31e6b4cffe5e9c67033c6a6c794ace9e8d235ae09f5a2: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25-26
   s-e34664b7ac030203125a6b72c937667508aabb65ecb7a72709447ed969f89b07: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1-17
   s-0d0e960e6769315c68b89151e6c40daf3f735624ddcb52bb86bd9b7f318c1867: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
-  s-7d05c412caea0574bf6b13fa71b3f6c3e523234e51e11e8060f3135b84a00a79: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:29
+  s-b315077ef9aab37689d2ee4ff0592870b8caf7ed8e4fe575b6eb8bc1e0314152: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:33
   s-46b9950f881fa5b8aefa0af8618157f43d8b2a2a2ee4f083e97b6427bb4a5e36: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6-25
   s-d94c17f1dcc524c2794f78b623b7f50cf5e26c3edbe2a3ea30f50950848df42e: sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:1-53
   s-ae2b9334116babb5f4a56f6edcbe9b0b0c4006e6721731c3da38264b6bc30c85: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5-17
@@ -308,7 +308,7 @@ statements:
     note: 'Verifier 2026-11-21: "word for word" was wrong: the two English texts word the passage differently ("final phase"
       / "concluding phase"); the substance is the same.'
 - id: asrp-media-2023-lucid-wave.algorithm-explainer
-  revision: 779b0e13e61ae4785f79a5c07788398eadc2b2b14d2417d484b49e3276174ee8
+  revision: 13e1247ca4106cbcf42bac22d1f15def562ea1d1924c50c9c7095e0de8ad49bf
   order:
   - id
   - claim
@@ -323,6 +323,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Explainer "The Banchenko Algorithm..." (2023-09-15): lists seven components (special diet, daily routine, breathing
       practices, motor activity, hand and visual exercises, dream diary, "repeating 10 unreal actions and checking for reality")
@@ -330,16 +331,16 @@ statements:
       physical and psychological well-being" and the title says "positive impact on health".'
     status: stated
     external: 'no'
-    say_en: The induction method is described publicly as seven daily components (routine, diet, breathing, movement, hand
+    say_en: The induction method is described publicly as seven components (daily routine, diet, breathing, movement, hand
       and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
-    say_ru: Метод индукции публично описан как семь ежедневных компонентов (режим, питание, дыхание, движение, упражнения
-      для рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
+    say_ru: Метод индукции публично описан как семь компонентов (режим дня, питание, дыхание, движение, упражнения для рук
+      и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
   qualifiers:
     as_of: '2023-09-15'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.algorithm-explainer@2023-09-15
   measurement: {}
   evidence:
     source:
@@ -357,9 +358,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: only the routine is called daily.'
 - id: asrp-media-2023-lucid-wave.prestigious-journal-wording
-  revision: 0a1f4e6f69c3af23c95ae291be51eb4e9801cc13b4072f2ecfe296c18f985861
+  revision: c5ddf393afab5b83dfbce69c147634f68f6cd07c2ab8fa6b2f3d41d2a6733d3e
   order:
   - id
   - claim
@@ -375,6 +377,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British
       scientific journal 'Brain and Nerves'"; tproger texts say "an article from a British journal". The paper is in the journal
@@ -388,10 +391,10 @@ statements:
       британский журнал».
   qualifiers:
     as_of: '2023-09-11'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11
   measurement: {}
   evidence:
     source:
@@ -402,7 +405,7 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-7d05c412caea0574bf6b13fa71b3f6c3e523234e51e11e8060f3135b84a00a79
+    - source_id: s-b315077ef9aab37689d2ee4ff0592870b8caf7ed8e4fe575b6eb8bc1e0314152
       relation: cited
       support: unknown
       availability: unknown
@@ -416,7 +419,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: pointer :29 -> :33.'
 - id: asrp-media-2023-lucid-wave.dream-dictionary-bot
   revision: 0fcc871246a88c92e1ba6ee8cdd7064962602aad33969cc59a9e6e2efabbe214
   order:
@@ -779,4 +783,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
       dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: 4464167773b9a1dbef5c165efc1a3370897a1f1a6ec6119b496e5362c0d953ee
+checksum: ff141371b8bebf21abc203ab001ad7906aba015bb17e4a1d9dee78911612dce2

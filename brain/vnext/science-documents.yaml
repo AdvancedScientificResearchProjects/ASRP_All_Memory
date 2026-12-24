@@ -9,7 +9,7 @@ metadata:
   visibility: public
 sources:
   s-fa7ea8c135d04c550914d4efa985847378553b64bdf02dac8e62b92420acd487: sources/science-documents/knowledge/manifest.yaml:4
-  s-c8c13e89325a1bac21acd305f685de03107f45285edda339d3dff541551bd988: sources/science-documents/knowledge/README.md:1
+  s-7a8b236597d2820fddc82208c721b28e7dcb827d80d9904f02bc9d17e3ed8331: sources/science-documents/knowledge/README.md:33
   s-b2049af6493c7b3da5913d7ce4a01c9d4d4f498586317ae738b19504e0bd9c02: sources/science-documents/knowledge/documents/chrono-regulatory-hyperbolic-field.yaml:1
   s-330448e202758803321ae07f09b91594f29a0dd7fa42e1447bd1408f7b014551: sources/science-documents/knowledge/claims.yaml:1
   s-96e7f09c7f105d0da65957f5beef30b6045e0bbfb244c7138de66cd86a2df093: sources/science-documents/knowledge/claims.yaml:36
@@ -74,7 +74,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
 - id: science-documents.k-evidence
-  revision: 4ff618ad04257715c1e4f80c465bf2c56da0a584d326e2c8646b342611d998b7
+  revision: 57987c63e4e9855d31d9c0af1786ba7cc836477ea605f9e927efe124254712e3
   order:
   - id
   - claim
@@ -89,6 +89,7 @@ statements:
   - supersedes
   - origin
   - provenance
+  - verified_by
   assertion:
     claim: 'Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text
       17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.'
@@ -100,14 +101,14 @@ statements:
       17, own-data 9, study-text 7. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   qualifiers:
     as_of: '2026-12-22'
-    checked: '2026-12-22'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-22
-    supersedes: null
+    supersedes: science-documents.k-evidence@2026-12-22
   measurement: {}
   evidence:
     source:
-      source_id: s-c8c13e89325a1bac21acd305f685de03107f45285edda339d3dff541551bd988
+      source_id: s-7a8b236597d2820fddc82208c721b28e7dcb827d80d9904f02bc9d17e3ed8331
       relation: cited
       support: unknown
       availability: unknown
@@ -117,11 +118,13 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: pointer :1
+      -> :33.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: science-documents.k-bridges
   revision: ae148bad1f6b0eba549a6dd04652f1902303c4f1327ef3993eacb756912ca1b2
   order:
@@ -646,4 +649,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: 4639b5f35ab648524933d3621a3677cc1aaa3d479eda7da5b514e5394d8a2f61
+checksum: 6bfcea98d99c0b85890d0f7ec098c1904501e5e04a7d3e3a20a66ff7cc7f1ef3

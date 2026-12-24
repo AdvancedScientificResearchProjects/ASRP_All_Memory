@@ -27,7 +27,12 @@ sources:
   s-ae3d2ac6e0436f4bf89c4a821120068e8dc443c28f04ad058e8dd4add73d397f: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
   s-d8e0460e17735419ec26f8d78d2b1ac7820afb6ff4230d33c69d498610e53d57: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-02-26_llm-vision-analysis/report_en.md
   s-680981327522592e8ce24fd8008332fe2a23063421aba08d2c29d198d393dd22: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md
+  s-dcc1e58b90dc11a2f9ddb5040a8036cc9ff190f2a8bbd5f3069c1abd29b06728: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:24
+  s-b3798c26c8fabe67c765712f59604c73c2dce44c502bbe0e71a32ffcef1b6bc5: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50
+  s-ef1399a5649539f5673eff505387ba430e07a9faae098e4979ad174c3bf1b3da: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:41-43
+  s-6c91e431ff1fe31aa64491c6eacc43c0870f14306d4da81c00f628e3f121dd57: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:44-49
   s-06fe2e42003721551315efde86e0f2f1f3af5dd67f05af0bbc507fcc0dd140a3: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
+  s-f7256ce542bd38b9651c6812d3bd2b5a0a73390837742aa764ad7631ecae5718: sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:52-61
   s-b20a415d2fc2f911e87ac5ef02e81cb95adabb32d53a386612721ef82ac583c7: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/experiment_protocol_en.md
   s-be63d3109d037856096aa34e2e2146e8041aec6ba38caa142eefc845ec65ca4e: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/data
   s-8b18a5931636c7b9f2fcb640be4cc31632dbd8fc980f45558c20a7e750c84ebf: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
@@ -40,6 +45,9 @@ sources:
   s-d108bdb5c47f2a3de1e1ebda4d277be8dbd53ea2ebd8756406ef72964d352444: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-cf773d025cd330bc16058f791102675319c99fa3780a126fb29ba221f4dea581: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml:9
+  s-8f1fcb21da63b5039aadb5ad60aa818a1be0e4b9db1487b18f71586927a2a43a: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:37-45
+  s-ebb3cc4de56b9118a2559344638212006c47b9ecd55b6936ffe51957aaf871da: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:138
+  s-dd1d67c606e2976062cec7e26bb093e1ccd0ac071f5a28410c914782354cf5c6: sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:29
   s-0f39770362ddd665ccffef75d0cebf6dbadee7155463ec0f074dee334884e906: sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:30
   s-a798f8f6dee9fe620e72fad70233cee09d3396ca29114f8bd0c2ac3bf01ac428: sources/research-hub/studies/hyperbolic-blood-plasma/README.md:41
   s-0e47f849149357c20b052e02070e136116fcda6999ead21cd78410c89a4d9953: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/compare/e6a8e69ac9235ee45f99ef2b3fce3984c244a147...6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
@@ -618,7 +626,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     ledger: S-BLP-5
 - id: hyperbolic-blood-plasma.s-blp-6
-  revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
+  revision: f398089df62bc9a626fe61047136c4ed8e6c412436a18249fc77f80dc0018ec2
   order:
   - id
   - claim
@@ -632,6 +640,9 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - note
+  - verified_by
   assertion:
     claim: 'Claim: peer-reviewed article April-May 2026; preregistration ''before data collection''; biochemistry (fibrinogen
       r=0.72, D-dimer). No manuscript or submission record; registration dated 25.01.2026 with an earlier donor log; biochemistry
@@ -643,13 +654,32 @@ statements:
     say_ru: Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.s-blp-6@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-680981327522592e8ce24fd8008332fe2a23063421aba08d2c29d198d393dd22
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-dcc1e58b90dc11a2f9ddb5040a8036cc9ff190f2a8bbd5f3069c1abd29b06728
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b3798c26c8fabe67c765712f59604c73c2dce44c502bbe0e71a32ffcef1b6bc5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ef1399a5649539f5673eff505387ba430e07a9faae098e4979ad174c3bf1b3da
       relation: cited
       support: unknown
       availability: unknown
@@ -664,8 +694,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     ledger: S-BLP-6
+    note: 'New version 2026-12-24: pointers added for the publication date, the donor log and the biochemistry.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-7
-  revision: 7a4b82178f4a384412d12926ed809a966ca37871f3ad1e1cfa4be8bcbc9c115c
+  revision: e733e74ccd128e2cd8cb23a296d10b1d61c3fc434cbb97d69a6e4c2fae7d41c8
   order:
   - id
   - claim
@@ -680,6 +712,8 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
     claim: 'Claim: ''reproducible signal across different models'', ''time-lapse 1 frame/5 min'', patent ''protects technology''.
       Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %); the dataset is 101 still photos; KZ 2025/1095.1
@@ -690,13 +724,20 @@ statements:
     say_ru: Воспроизводимого сигнала между моделями не показано; набор данных - статичные фотографии; KZ 2025/1095.1 - заявка.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-7@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-cf873e32c1c67fa701ec3622e4fd507a4543c6c57162d96a2241112548ed4d80
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-6c91e431ff1fe31aa64491c6eacc43c0870f14306d4da81c00f628e3f121dd57
       relation: cited
       support: unknown
       availability: unknown
@@ -712,9 +753,11 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     ledger: S-BLP-7
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (blind-run percentages and dataset
-      size stay in the claim). Review fixes (PR #89): RU says static photos, as EN.'
+      size stay in the claim). Review fixes (PR #89): RU says static photos, as EN. New version 2026-12-24: pointers added
+      for the time-lapse, model and patent statements.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-8
-  revision: a36ae0e4c3e83256268821a1235d9aa764a299f202d33ad8a5248745c5d3d494
+  revision: 54d5d1f04821300f4bdf939ddfa686c7b5fc3621cec1d222270cc3166c640844
   order:
   - id
   - claim
@@ -728,18 +771,20 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
     claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding
       labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only.'
     status: open
     external: caveat
-    say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed
-      and there are no data yet.
-    say_ru: 'Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C
-      зафиксирован, данных пока нет.'
+    say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
+      and the A/B/C order is fixed.
+    say_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
+      порядок A/B/C зафиксирован.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-blood-plasma.s-blp-8@2026-11-19
   measurement: {}
@@ -751,13 +796,21 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-f7256ce542bd38b9651c6812d3bd2b5a0a73390837742aa764ad7631ecae5718
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-BLP-8
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru was a fragment of the claim; both languages now state the same
-      content.'
+      content. New version 2026-12-24: "no data yet" read as if the study had none; it has 101 photographs.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.oq-blp-1
   revision: d656d7d2fdf849aa0f251c1842100b569ed4febc9424feba00b94cb038257489
   order:
@@ -1254,7 +1307,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-blood-plasma.c19-data-unlocated
-  revision: 67ef0fe19f4f9c1005b4865844fb7a6430bea0e22ee1ee7754ad3de24f006c10
+  revision: 2842fe587071fa31e2e7ea6fd974ea4e4584f5b305994b935634d933acb2f6ae
   order:
   - id
   - claim
@@ -1268,23 +1321,37 @@ statements:
   - say_ru
   - note
   - supersedes
+  - also
+  - verified_by
   assertion:
-    claim: '19 triplets from 5 donors and a single operator: not located in data/README (a CV/ML report refers to ''19 sets''
-      only).'
+    claim: 'The 19 triplets come from 5 donors: P02 5 sets, P03 4, P04 1, P05 3, P07 6. The number of operators is not recorded
+      in the repository.'
     status: stated
     external: caveat
-    say_en: The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed
-      here.
-    say_ru: Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено.
+    say_en: The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
+    say_ru: Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-blood-plasma.c19-data-unlocated@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-e39dd983c03a50b202e0e07341c13d3f730c34b16d45ae5d200411e81ba13ac8
+      source_id: s-8f1fcb21da63b5039aadb5ad60aa818a1be0e4b9db1487b18f71586927a2a43a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-ebb3cc4de56b9118a2559344638212006c47b9ecd55b6936ffe51957aaf871da
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dd1d67c606e2976062cec7e26bb093e1ccd0ac071f5a28410c914782354cf5c6
       relation: cited
       support: unknown
       availability: unknown
@@ -1298,7 +1365,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-    note: 'absence in corpus: ''5 donors'' / ''one operator'' not found in data/README'
+    note: 'New version 2026-12-24: the donor count is located (table of sets per patient, README.md:138); the earlier version
+      said it was not. A single operator is still not found.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
   revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
   order:
@@ -2265,4 +2334,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: b12aa0f92103c04b6ee8bbfd39bf048c3c576cb49f4f9d6ccc9b8d1c0064dd03
+checksum: bbe024b73aa6beeaf35c56d66e263b91358e04c14c2b7fc92cf8157c2d72c124

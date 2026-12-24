@@ -2,18 +2,25 @@ entity: vidrush
 visibility: public
 facts:
 - id: vidrush.derivative-fanout
-  claim: 'Auto fan-out via Vidrush/DOHOO classes (1 asset to about 11 units on about 10 platforms) produces derivatives, not
-    primary content; archive primary sources only: YouTube long-form, LinkedIn posts, the CTO Medium blog; for YouTube keep
-    metadata (title/date/URL/description), not the video bytes.'
+  claim: 'The public ecosystem map gives a target design: one raw asset is fanned out by Vidrush- and DOHOO-class tools into
+    about 11 units on about 10 platforms, while long-form video and LinkedIn long-form posts are made separately by people.
+    The map does not show the fan-out running.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:51
   also:
   - closed ASRP materials
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58-63
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: Social posts are mostly automated derivatives of a few primary sources.
-  say_ru: Соцпосты — в основном автоматические производные от нескольких первичных источников.
-  supersedes: null
-  verified_by: provenance-auditor
+  say_en: ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a target,
+    not a running system.
+  say_ru: По плану ASRP большинство соцпостов должно автоматически производиться из нескольких первичных материалов; открытая
+    карта показывает цель, а не работающую систему.
+  supersedes: vidrush.derivative-fanout@2026-11-19
+  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: the source gives a target volume; the archiving rule is not in it.'

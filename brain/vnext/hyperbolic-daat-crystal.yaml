@@ -10,7 +10,7 @@ metadata:
 sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
 statements:
 - id: hyperbolic-daat-crystal.osf-m9h6g
   revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
@@ -56,7 +56,7 @@ statements:
       to /v2/users/m9h6g/ (type users), so the identifier is a user account, not a DAAT Crystal protocol, registration, version
       or date. See hyperbolic-field.osf-jgt3h-live-2026-11-20.'
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
-  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  revision: 074501569cc1ba3c0394c2e5e3d7e122552f4f66ada70edd33dcfc92831f0c45
   order:
   - id
   - claim
@@ -70,6 +70,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
     claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
       the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name
@@ -80,10 +82,10 @@ statements:
     say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
   qualifiers:
     as_of: '2025-09-29'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29
   measurement: {}
   evidence:
     source:
@@ -100,7 +102,7 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
-    - source_id: s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908
+    - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
       relation: cited
       support: unknown
       availability: unknown
@@ -109,5 +111,7 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: e0be4eac9f29fc6603a8e5285d74abf475029f29cff9162d839c421877e4b8cc
+  extensions:
+    note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8.'
+    verified_by: agent:fullcheck-2026-12-24
+checksum: 1ae2c83fb7bc7fb6fc17583d621ed98ad099feb519eaf1877c48c781868a5186

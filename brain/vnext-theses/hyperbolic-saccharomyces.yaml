@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: hyperbolic-saccharomyces
 statements:
 - statement: hyperbolic-saccharomyces.osf-vxkum
-  revision: 3cc092b8566e287c0c078e68358b4c86044a6faecaa5acad4cdb4b776207ff1b
+  revision: fdeb0ab597310fdc5028a3ffce1329e3f4987d1fab354cc2bdd220c10c03950a
   theses:
   - id: hyperbolic-saccharomyces.osf-vxkum#t1
     text_en: osf.io/vxkum is the yeast registration (2026-04-04/04-07).
@@ -11,7 +11,7 @@ statements:
   - id: hyperbolic-saccharomyces.osf-vxkum#t3
     text_en: The DOI of osf.io/vxkum is 'TBD'.
 - statement: hyperbolic-saccharomyces.group2-correction
-  revision: bd0f83d7f6647dabc5a4e71fd4cd9f1a1024a9604c86c14d6ad4d2aa6dcfd4d7
+  revision: 24856d8fc7220060f36371f00faf73ef776eda56ce7b450cc6317afeecc78813
   theses:
   - id: hyperbolic-saccharomyces.group2-correction#t1
     text_en: 'Regen-protection: ''stat. group-2 superiority'' was replaced by ''CH17 +83% cell count superiority (cycles 2-3, preliminary)''.'
@@ -22,7 +22,7 @@ statements:
   - id: hyperbolic-saccharomyces.group2-correction#t4
     text_en: The correction is fixed in seed but not in kumu/build_blueprint.py.
 - statement: hyperbolic-saccharomyces.c20-n2
-  revision: 00e97c5e70eb2244b8d581b2ba705d392d049a7ea0a4ee70f378f2df3cd5c194
+  revision: e5b675c36a7f30f7ecfafcaea9aea54ab3921796ea01bbd356bac38f5bcc7bc4
   theses:
   - id: hyperbolic-saccharomyces.c20-n2#t1
     text_en: +83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3.
@@ -166,12 +166,14 @@ statements:
   - id: hyperbolic-saccharomyces.oq-sac-5#t3
     text_en: 'Access outside the repo is needed: the hardware lead''s statement on channels, the staining recipe, the randomization log and the ''blue whales'' citation.'
 - statement: hyperbolic-saccharomyces.osf-registration-2026-04-04
-  revision: 59e293a45f6be14a8996192bb783cb997e0b092c14787c8d6c7ec2a090f0e3f8
+  revision: 65c6d53ea3cb9706ac5e5f982c87b6daf5bdbdfeefd95c8191cbcdf8282b02c9
   theses:
   - id: hyperbolic-saccharomyces.osf-registration-2026-04-04#t1
-    text_en: Yeast OSF registration osf.io/vxkum was filed 2026-04-04.
+    text_en: "The study's own protocol says the yeast OSF registration osf.io/vxkum was filed 2026-04-04."
   - id: hyperbolic-saccharomyces.osf-registration-2026-04-04#t2
-    text_en: Yeast OSF registration osf.io/vxkum was accepted 2026-04-07.
+    text_en: "The study's own protocol says the yeast OSF registration osf.io/vxkum was accepted 2026-04-07."
+  - id: hyperbolic-saccharomyces.osf-registration-2026-04-04#t3
+    text_en: "The OSF record osf.io/vxkum is not public."
 - statement: hyperbolic-saccharomyces.imaging-2026-04-19
   revision: e127d7d3854e34f6cfc2384e809660febffb2bf1cf7db51514fb18051336949c
   theses:
@@ -351,7 +353,7 @@ statements:
   - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed#t4
     text_en: By medium, the agent's recomputed cycle 1 mean texture occupancy in nutrient medium is CH0 0.198, CH17 0.184, CH21 0.305.
 - statement: hyperbolic-saccharomyces.asset-inventory-2026-11-20
-  revision: bd8cb4cddcd54308724dea7c76d5988eca95f4e81ea2ca349cc40c83e2816dd9
+  revision: f437d7d7a44660cac03cd860007e1233ec73e7226e51bc81ed8eed4092ac9c16
   theses:
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t1
     text_en: Visual files in the repository snapshot of 2026-11-19 include 972 eyepiece photos as JPG (data/photos/jpg).
@@ -364,7 +366,7 @@ statements:
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t5
     text_en: The repository snapshot of 2026-11-19 holds 5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM).
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t6
-    text_en: In the repository snapshot of 2026-11-19, no chart shows cycle 1.
+    text_en: "In the repository snapshot of 2026-11-19, none of the 5 report charts shows cycle 1; the guide diagram density-results does."
   - id: hyperbolic-saccharomyces.asset-inventory-2026-11-20#t7
     text_en: In the repository snapshot of 2026-11-19, no photo shows the emitter, a dish in place, or a person.
 - statement: hyperbolic-saccharomyces.live-repo-2026-11-20
@@ -433,14 +435,14 @@ statements:
   - id: hyperbolic-saccharomyces.k-evidence#t4
     text_en: Knowledge corner hyperbolic-saccharomyces has 6 findings that failed the strict check.
 - statement: hyperbolic-saccharomyces.k-density-order
-  revision: c21ca8bc550c54722c521fd0009a8cb5acb393709e03cfc8246d70bf7dbc7a97
+  revision: 4c46abc106c47406ade65d12df4f72895ebdcc2f1263ce67257e6856de597802
   theses:
   - id: hyperbolic-saccharomyces.k-density-order#t1
     text_en: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control (+83%).
   - id: hyperbolic-saccharomyces.k-density-order#t2
     text_en: In the two cycles that have cell counts (cycles 2 and 3), CH21 shows fewer yeast cells per 100x field than control (-21%).
   - id: hyperbolic-saccharomyces.k-density-order#t3
-    text_en: The order of CH17 above control and CH21 below control is the same in every analysis method.
+    text_en: "CH17 ranks first and CH21 last in every analysis method."
 - statement: hyperbolic-saccharomyces.k-order-reflects-channel
   revision: 4a9bb1d768a3b0ae965660baedc6cf39067f2278a103a127040e940bb7b6d2b2
   theses:
@@ -473,7 +475,7 @@ statements:
   - id: hyperbolic-saccharomyces.k-sources#t5
     text_en: 'Follow-up of the sources of the core of hyperbolic-saccharomyces: not-tested 2, replicated 2.'
 - statement: hyperbolic-saccharomyces.k-context
-  revision: 14142de367a1c0e5fa2b4e4e7e9ef299562378630c64ebd2914572e9f9b21162
+  revision: ccee9d2cdacbc4d3049b6a2c497bb23b4f830d0fba34c22b354ff3c7355eb0d8
   theses:
   - id: hyperbolic-saccharomyces.k-context#t1
     text_en: No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests the thesis directly.
@@ -497,14 +499,14 @@ statements:
   - id: hyperbolic-saccharomyces.reanalysis-mix#t3
     text_en: The direction depends on composition.
 - statement: hyperbolic-saccharomyces.reanalysis-count
-  revision: 69da7094e21468ca85b289ee65482e417c925166b15e1ae5e92202bd21455208
+  revision: 0f6745925fb3ba953d4f32d76db9e29a19e1bac13f47887edbc24cc77b67adb7
   theses:
   - id: hyperbolic-saccharomyces.reanalysis-count#t1
-    text_en: The reported +83% image count contrast depends on matching.
+    text_en: "The reported +83% image count contrast reproduces."
   - id: hyperbolic-saccharomyces.reanalysis-count#t2
-    text_en: Exact keys give +84.04%.
+    text_en: "With the channel labels of the lab-journal mapping, all 398 counted fields give +82.81%."
   - id: hyperbolic-saccharomyces.reanalysis-count#t3
-    text_en: Two alternative label assignments give +82.81%.
+    text_en: "The 377 fields that have a label in the blind-scoring file, as the reproduction package uses, give +84.04%."
   - id: hyperbolic-saccharomyces.reanalysis-count#t4
     text_en: The +83% image count contrast is not a rate measurement.
 - statement: hyperbolic-saccharomyces.reanalysis-correlation

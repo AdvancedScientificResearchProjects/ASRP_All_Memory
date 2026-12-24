@@ -19,6 +19,8 @@ sources:
   s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
   s-03d0edea66eaa6e076409e99e15ac37bd3a0cc90bcdefbf3a8d387af14d4b3d5: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:207
   s-b68cf2269896fab2dfcdc2d927be669f13376363ea609ed38b79bcb0d42d514f: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:243
+  s-08a8a059dafdf0914a62a0fc0f6217f1d50a2f0bd176dbfca6a14162b5f4ace5: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
+  s-ec3cd5b9f2d5837e8c5d1a2bf0fe5d34bd688d9b8b7f1a43a79511f20680cd18: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
   s-e1b65c0ab9318f94a15fe046712006080583f6804c8b61f364ad9c13b37ec4fe: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
   s-955d9ace048a3a0644b8a190aa7435de4f57b6d2790faad9ba3d88e39b5309f7: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:8
   s-4618d4067da643016aaf86efadb02ab319c29960d398e46629f25b89a84ddc33: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:8
@@ -325,7 +327,7 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:136 -> content.en.md:135 New version 2026-12-21 (round
       4 narrowing): "later added" replaced by the author''s own wording (initially not planned); say attributed to the author.'
 - id: era-2020-school.system-channels-are-arcana
-  revision: 5cb455c52f56c939a0b2ad7324f282967f9a7eaedb74b7a69bad416c3a505cc7
+  revision: 5097245948e2d31bfbfc99293e19f0c16ce686614521e0e7cb52914a8bc34c8a
   order:
   - id
   - claim
@@ -339,20 +341,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
-    claim: 2020-era school articles describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum of
-      the tarot (the 15th and 17th named explicitly); the publish date of these documents is a bulk import time, so only 'after
-      2020-08' (the First Gates course is cited as past) is safe.
+    claim: School articles of 2020-2021 describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum
+      of the tarot (the 15th and 17th named explicitly); the hub dates them 2020-10-21 (Market) and 2021-03-15 (Cocoon).
     status: proven
     external: 'no'
     say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
     say_ru: 'Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.'
   qualifiers:
     as_of: '2020-10-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B2
-    supersedes: null
+    supersedes: era-2020-school.system-channels-are-arcana@2020-10-09
   measurement: {}
   evidence:
     source:
@@ -381,10 +384,24 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-08a8a059dafdf0914a62a0fc0f6217f1d50a2f0bd176dbfca6a14162b5f4ace5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ec3cd5b9f2d5837e8c5d1a2bf0fe5d34bd688d9b8b7f1a43a79511f20680cd18
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    note: 'New version 2026-12-24: the two texts carry different hub dates, so they are not one bulk import.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: era-2020-school.first-published-on-medium-facebook
   revision: b416fb4b89455f3d6642a10dbfa5afcb3231cc2f732ab4d94b38ba05403b94de
   order:
@@ -516,4 +533,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 8abc9a781d2f772b1b206e83eb0bc897fd8063bd55e7b7f06ccfc89949e96d39
+checksum: 218532b6274cc6769a16f4779ee241ca0180cfbe47f47a0d4712ad21e610a1fa

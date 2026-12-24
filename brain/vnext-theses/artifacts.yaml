@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: artifacts
 statements:
 - statement: artifacts.hub-lessons
-  revision: 73388690e179650b7d121249c7cafdc2678ec5d471496dbc3642037e16df9170
+  revision: 84ebe52f80c6d88c0d043de25a06820b04ff48f476fe582878bc2cfc987bf300
   theses:
   - id: artifacts.hub-lessons#t1
     text_en: Four lessons on the school hub carry the Artifacts course id c5273db3-...
@@ -13,7 +13,7 @@ statements:
   - id: artifacts.hub-lessons#t4
     text_en: '"The society of magi" has hub date 2024-03-03.'
   - id: artifacts.hub-lessons#t5
-    text_en: The EN file of "The society of magi" holds 50 of the 116 RU lines.
+    text_en: "The EN file of \"The society of magi\" has 49 lines against 116 in RU and says its translation is incomplete."
   - id: artifacts.hub-lessons#t6
     text_en: The 2025 crystals-and-chakras article is one of the four lessons.
   - id: artifacts.hub-lessons#t7

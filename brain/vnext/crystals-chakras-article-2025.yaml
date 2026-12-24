@@ -102,7 +102,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.en-file-is-russian
-  revision: f46a302288f6652928166949ea12df916bcf217a9b8b0d5ba5004724e1a7d2ee
+  revision: 70454548cdb085574c4a0050df5e3c293ac548510a8a29ff0a16be8f56ddcb8e
   order:
   - id
   - claim
@@ -117,19 +117,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The file content.en.md of this article holds the Russian text (same 139 lines as content.ru.md, only link formatting
-      differs); no English translation of the article body exists in the hub, only the English title and description in metadata.
+    claim: 'The file content.en.md of this article holds the Russian text (141 lines: a two-line notice that the translation
+      is pending, then the text of content.ru.md, 139 lines, with different link formatting); no English translation of the
+      article body exists in the hub, only the English title and description in metadata.'
     status: proven
     external: 'no'
     say_en: The 2025 crystals article exists only in Russian; an English version would have to be translated.
     say_ru: Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: crystals-chakras-article-2025.en-file-is-russian@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -150,7 +152,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: recounted; the notice was missing.'
 - id: crystals-chakras-article-2025.thesis
   revision: 36060972b6c0de5922d8ba8292bf7a255ea6e258d4b7828e77bde4f842114481
   order:
@@ -1050,4 +1053,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 229e7fe7a13caafe95b2a82e36f5c525667fdaa2ae113e9383a41728e1376b81
+checksum: a2fc740826b97562f206036fedfd58697180945f85363bb6e5296c612f183d46

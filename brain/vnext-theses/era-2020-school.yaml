@@ -64,18 +64,18 @@ statements:
   - id: era-2020-school.channels-17-15-daat-artifact#t5
     text_en: The author writes that he included the fifteenth channel because of his illness.
 - statement: era-2020-school.system-channels-are-arcana
-  revision: 5cb455c52f56c939a0b2ad7324f282967f9a7eaedb74b7a69bad416c3a505cc7
+  revision: 5097245948e2d31bfbfc99293e19f0c16ce686614521e0e7cb52914a8bc34c8a
   theses:
   - id: era-2020-school.system-channels-are-arcana#t1
-    text_en: 2020-era school articles describe 22 numbered 'system channels' of the Earth.
+    text_en: "School articles of 2020-2021 describe 22 numbered 'system channels' of the Earth."
   - id: era-2020-school.system-channels-are-arcana#t2
     text_en: Each system channel is shown by one Major Arcanum of the tarot.
   - id: era-2020-school.system-channels-are-arcana#t3
     text_en: The 15th and 17th channels are named explicitly.
   - id: era-2020-school.system-channels-are-arcana#t4
-    text_en: The publish date of these documents is a bulk import time.
+    text_en: "The hub dates the Market article 2020-10-21."
   - id: era-2020-school.system-channels-are-arcana#t5
-    text_en: Only 'after 2020-08' is safe as a date, since the First Gates course is cited as past.
+    text_en: "The hub dates the Cocoon article 2021-03-15."
 - statement: era-2020-school.first-published-on-medium-facebook
   revision: b416fb4b89455f3d6642a10dbfa5afcb3231cc2f732ab4d94b38ba05403b94de
   theses:

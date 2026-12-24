@@ -100,7 +100,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
 - id: mykhailo-kapustin.press-titles
-  revision: a8841ca7fabbe04eff506a2214ee15ecaa648792c162ab64aed2f114f2d009d1
+  revision: 36bee8b13ceef602c27e92d53d28eae50d86854e356e9c9ed38629cda27d8664
   order:
   - id
   - claim
@@ -113,25 +113,27 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
+  - verified_by
   assertion:
-    claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between
-      index.json and metadata.
+    claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); for some PRIME items the recorded date
+      differs from the date on the live page (status_note).
     status: stated
     external: 'no'
     say_en: Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
     say_ru: Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: mykhailo-kapustin.press-titles@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -142,4 +144,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 04ec1aa8d4bd35039d4cbb2245c7f127d43f383ce4b150c8aed1eb85a0332cc5
+    note: 'New version 2026-12-24: index.json and meta.yaml agree; the difference is with the live page.'
+    verified_by: agent:fullcheck-2026-12-24
+checksum: 939a324929cbbf93452a7a7effc5427bea0626c632ac01677eea3dcde0721624

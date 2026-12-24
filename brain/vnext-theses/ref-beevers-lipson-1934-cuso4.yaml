@@ -2,16 +2,16 @@ format: asrp.memory/vnext-theses-1
 entity: ref-beevers-lipson-1934-cuso4
 statements:
 - statement: ref-beevers-lipson-1934-cuso4.record
-  revision: 73f3d2fd69771ace53a2c1c73c0a3bc3e902c556d7efc7be7a04c14993480347
+  revision: 51044a0a60e2467e2c0d468a84dd7256f93213b2893d8fa27c262281b18be673
   theses:
   - id: ref-beevers-lipson-1934-cuso4.record#t1
     text_en: Crossref lists the paper in Proceedings of the Royal Society of London A 146(858):570-582.
   - id: ref-beevers-lipson-1934-cuso4.record#t2
     text_en: Crossref dates the paper in Proceedings of the Royal Society of London A 146(858):570-582 to 1 Oct 1934.
   - id: ref-beevers-lipson-1934-cuso4.record#t3
-    text_en: Crossref lists 86 citing works on 2026-11-20 for the paper reporting the first X-ray structure of copper sulfate pentahydrate.
+    text_en: "Crossref lists 86 citing works on 2026-11-20 for the paper on the X-ray structure of copper sulfate pentahydrate."
   - id: ref-beevers-lipson-1934-cuso4.record#t4
-    text_en: The paper published in Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934, reports the first X-ray structure of copper sulfate pentahydrate.
+    text_en: "The paper published in Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934, reports an X-ray structure of copper sulfate pentahydrate."
 - statement: ref-beevers-lipson-1934-cuso4.reading
   revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
   theses:

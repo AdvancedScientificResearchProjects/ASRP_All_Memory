@@ -98,7 +98,7 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-5#t6
     text_en: The -37 %/-42 % figures have no test.
 - statement: hyperbolic-blood-plasma.s-blp-6
-  revision: e863dad94dceeabd0bf736ca9995aae7a34dea212fab0e7293d82e925b886f37
+  revision: f398089df62bc9a626fe61047136c4ed8e6c412436a18249fc77f80dc0018ec2
   theses:
   - id: hyperbolic-blood-plasma.s-blp-6#t1
     text_en: The claim is of a peer-reviewed article in April-May 2026.
@@ -113,7 +113,7 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-6#t6
     text_en: The biochemistry folders are 'planned' with no data.
 - statement: hyperbolic-blood-plasma.s-blp-7
-  revision: 7a4b82178f4a384412d12926ed809a966ca37871f3ad1e1cfa4be8bcbc9c115c
+  revision: e733e74ccd128e2cd8cb23a296d10b1d61c3fc434cbb97d69a6e4c2fae7d41c8
   theses:
   - id: hyperbolic-blood-plasma.s-blp-7#t1
     text_en: It is claimed that there is a 'reproducible signal across different models'.
@@ -128,7 +128,7 @@ statements:
   - id: hyperbolic-blood-plasma.s-blp-7#t6
     text_en: KZ 2025/1095.1 is an application, not a patent.
 - statement: hyperbolic-blood-plasma.s-blp-8
-  revision: a36ae0e4c3e83256268821a1235d9aa764a299f202d33ad8a5248745c5d3d494
+  revision: 54d5d1f04821300f4bdf939ddfa686c7b5fc3621cec1d222270cc3166c640844
   theses:
   - id: hyperbolic-blood-plasma.s-blp-8#t1
     text_en: 'Not done: clotting-time measurement (the predeclared primary outcome).'
@@ -237,14 +237,14 @@ statements:
   - id: hyperbolic-blood-plasma.first-concept-text#t3
     text_en: The "Time as Medicine" workspace record was created two days after plasma data collection began (2026-01-24).
 - statement: hyperbolic-blood-plasma.c19-data-unlocated
-  revision: 67ef0fe19f4f9c1005b4865844fb7a6430bea0e22ee1ee7754ad3de24f006c10
+  revision: 2842fe587071fa31e2e7ea6fd974ea4e4584f5b305994b935634d933acb2f6ae
   theses:
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t1
-    text_en: The data are 19 triplets from 5 donors and a single operator.
+    text_en: "The 19 triplets come from 5 donors."
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t2
-    text_en: The 19 triplets are not located in data/README.
+    text_en: "The sets per donor are P02 5, P03 4, P04 1, P05 3 and P07 6."
   - id: hyperbolic-blood-plasma.c19-data-unlocated#t3
-    text_en: A CV/ML report refers to '19 sets' only.
+    text_en: "The number of operators is not recorded in the repository."
 - statement: hyperbolic-blood-plasma.comparative-llm-p-exact
   revision: 1ed6f41587708b16a467079a425f86e27d83bef0db646b1ab5325c7a24617589
   theses:

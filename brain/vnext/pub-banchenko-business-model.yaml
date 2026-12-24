@@ -13,7 +13,7 @@ sources:
   s-c6f7acd370fd1a8441df5871e6082c3964769aaa7659a598026ff8e2d26da32c: https://api.crossref.org/works/10.31219/osf.io/3k7tn
 statements:
 - id: pub-banchenko-business-model.osf-doi
-  revision: 6cb5e002c5e8818dfc3a744c58f65b0441215463a189f228fcdb6b149718d983
+  revision: 965554e37c5058c9c50a405cc3bce5bad3e5f4df2d96eb111b6934a144741aee
   order:
   - id
   - claim
@@ -26,24 +26,26 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
+  - verified_by
   assertion:
-    claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn and no other DOI.
+    claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn; no other DOI was found.
     status: stated
     external: caveat
     say_en: An OSF preprint (10.31219/osf.io/3k7tn).
     say_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-banchenko-business-model.osf-doi@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-117eed0af6d55ec28fe810c8e9be8d0ef41c78a0f9618a4241571d70eca634f5
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -54,8 +56,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    note: 'New version 2026-12-24: absence stated as a search result.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: pub-banchenko-business-model.osf-2024
-  revision: d93c521fbef2febfa7bbcff0feda3d4a822fa148d9d0a5cd0abce1521404e63a
+  revision: b2136b759be887cfcfec0f5563acbb61f5f89405a85f9d63a55e6eb056a501ff
   order:
   - id
   - claim
@@ -68,24 +72,26 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
+  - verified_by
   assertion:
-    claim: 'Publication #10 (Banchenko Business Model), OSF 3k7tn, listed under 2024.'
+    claim: Banchenko Business Model, OSF 3k7tn, listed under 2024.
     status: stated
     external: caveat
     say_en: The Banchenko Business Model text is an OSF preprint, not a journal article.
     say_ru: Banchenko Business Model — препринт на OSF, не журнальная статья.
   qualifiers:
     as_of: '2024'
-    checked: '2026-12-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-banchenko-business-model.osf-2024@2024
   measurement: {}
   evidence:
     source:
       source_id: s-8b76e6d77d9f177b2dff4e02a66b29b0410eb5d56558c47ff64afc9a69af2c97
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -96,6 +102,8 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
+    note: 'New version 2026-12-24: "#10" was a row number of an earlier README.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
   revision: a2a9c8ffd757e11062f1ec5caa5b9e0790f6d5ef1ef3cb65e677e97124ad7efa
   order:
@@ -147,4 +155,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 027657d30ce88614bf5a83d2be5d57614146a96c32e512194208a472ae644296
+checksum: 6b9cba7e734c0d420bfd8cf25fc5b160b4fd17ebc0f5b21bddb21648a943d43e

@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: uap-literature-base
 statements:
 - statement: uap-literature-base.verdict-totals
-  revision: 193e62cb0357fe8096ba886532acb92187df96d1adef33b79ee1ce17612e04c2
+  revision: ee736cb9d75c6f2de759763298e518e12abf326baef4154917e4b0f6f13c984d
   theses:
   - id: uap-literature-base.verdict-totals#t1
     text_en: Each outside source that an ASRP text cites was compared with that text.
@@ -11,7 +11,7 @@ statements:
   - id: uap-literature-base.verdict-totals#t3
     text_en: The record file sources.json carries the verdict "not checked (no full text)" on 5 records.
   - id: uap-literature-base.verdict-totals#t4
-    text_en: The 5 records carry that verdict because some notes cover more than one record.
+    text_en: "Two of the 5 records with that verdict have no reading note."
 - statement: uap-literature-base.moscovium-half-lives
   revision: 7ad7c615d10d70564431fce4d33b84783dd46b9ce00b8ae0f392f8e67b638857
   theses:

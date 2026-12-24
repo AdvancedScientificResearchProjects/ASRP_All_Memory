@@ -14,7 +14,8 @@ sources:
   s-5d98b95c3809292db613e74925a29d86b5cd55f02c2adfc3a1274a1da020cbf3: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
   s-a96931cc2d32a8c680c45c627c723e450b143e546731bd3017a08c308161a547: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
   s-04c87a6b0770330f30dd98018322580f4b4da981f4342944bd522458895b9951: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
-  s-ff5ebd52ee50cb4f6862394d2dda178e8a12c36c0dd420050be1ae43dd74d7a3: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:45
+  s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49
+  s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:3
 statements:
 - id: asrp-media-interview-2023-dorokhov.what
   revision: 9ed9e77e53cd61b15c2cc1b67409bee114ead51256edfd499d92cef696255543
@@ -280,7 +281,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-dorokhov.keys-2021-comment
-  revision: 3f5b09790da6a9e6b809ea3fb8ba9b2ce876fed4e567b3384d553512636fc69a
+  revision: ad482ef2d35cd78f62cd3ab2119cee88644d078ba75534b4d1eb9bfbab96a496
   order:
   - id
   - claim
@@ -295,6 +296,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he experienced lucid dreams in his
       youth; "70% of young people have lucid dreams, but they disappear with age"; travel to other places in such dreams "is
@@ -304,20 +307,27 @@ statements:
     external: caveat
     say_en: 'Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims
       of travel in such dreams are not scientifically proven. Reuse of the interviewee''s words on a campaign page needs the
-      interviewee''s permission; cite as an ASRP.media interview, never as an endorsement.'
+      interviewee''s permission; cite as a comment to AiF Samara (17 November 2021), never as an endorsement.'
     say_ru: 'Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах
-      научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка
-      проекта.'
+      научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это комментарий газете «АиФ-Самара»
+      (17.11.2021), а не поддержка проекта.'
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-dorokhov.keys-2021-comment@2021-11-17
   measurement: {}
   evidence:
     source:
-      source_id: s-ff5ebd52ee50cb4f6862394d2dda178e8a12c36c0dd420050be1ae43dd74d7a3
+      source_id: s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241
       relation: cited
       support: unknown
       availability: unknown
@@ -331,5 +341,6 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 7211eb237ab64be6b47b35adeb1230a4dc6b141c30bd5ff48fbbb39d51f60b9d
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: the words were given to AiF Samara, not to ASRP.media; pointer :45 -> :49.'
+checksum: 2900566feb23884fce604d4ddf848ff39298af3c4d0ac8984d2de4a2c309c8c7

@@ -13,7 +13,7 @@ sources:
   s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
 statements:
 - id: banchenko-algorithm.first-appearance
-  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  revision: 40fefb9303d4b219a032cb63e204850673f44b3dd69623dcd44733b102765792
   order:
   - id
   - claim
@@ -27,34 +27,39 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
-    claim: The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24 (18 participants, 7
-      reached lucid dreams per the 2023 market article); the ASRP.media article about it is dated 2023-09-15; the algorithm
-      already contains a diet and breathing techniques.
+    claim: The Banchenko Algorithm is first documented in the paper in Brain and Nerves, which the publisher dates 2023-03-24
+      and Crossref lists under issue year 2022 (open conflict; 18 participants, 7 reached lucid dreams, two of them shortly
+      after the course); the ASRP.media article about it is dated 2023-09-15; the algorithm already contains a diet and breathing
+      techniques.
     status: proven
     external: caveat
-    say_en: The Banchenko Algorithm was published in March 2023.
-    say_ru: Алгоритм Банченко опубликован в марте 2023 года.
+    say_en: The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under
+      2022.
+    say_ru: Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён
+      к 2022 году.
   qualifiers:
     as_of: '2023-03-24'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: banchenko-algorithm.first-appearance@2023-03-24
   measurement: {}
   evidence:
     source:
       source_id: s-180d2a56a15b12a64ca218297c6535a356e0463c3baa3d239bb8a3c12119ec6d
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a
@@ -66,5 +71,7 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 3cac38d0f2b0ff3aff0e800129766f8920f22a8a8fee888c7405dafaea4376ae
+  extensions:
+    note: 'New version 2026-12-24: the open date conflict and the two later reports are now named.'
+    verified_by: agent:fullcheck-2026-12-24
+checksum: abc615cad6dfeef1e12e7c2c9f35e5844581e0077df452dd2f27cb23b56234a4

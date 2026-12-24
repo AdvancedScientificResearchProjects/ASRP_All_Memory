@@ -1512,7 +1512,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.giza-what
-  revision: e04b392904b03ea269c73429a151143adfdedfb5fcbe9c7771317b635a96288a
+  revision: dc977f31048a9b30dabcfec5064638eae1b6304f884d8989e7de786a38d6384b
   order:
   - id
   - claim
@@ -1530,10 +1530,10 @@ statements:
   - origin
   assertion:
     claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
-      topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences,
-      director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute
-      in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and
-      dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
+      topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov,
+      introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry
+      and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry
+      with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
     status: stated
     external: caveat
     say_en: In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on
@@ -1542,17 +1542,17 @@ statements:
       работающего над финслеровыми моделями пространства-времени.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-what@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-87d08c20b1e701f8bceffd577876ce3cedac4b0d53e2ed0acb97103322f21238
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1563,8 +1563,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines.'
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines. New version 2026-12-24: the introductory question is
+      counted separately.'
 - id: asrp-media.giza-theory-unfinished
   revision: bcf9f6dcec3b410df375177daa938c55fb97505df4bca6b21653e07510e902b1
   order:
@@ -2433,4 +2434,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd
+checksum: 03c71f0a4e2e4b29312d8129d1e500295fb5eafd3b5126d15acb8a4e99b52d45

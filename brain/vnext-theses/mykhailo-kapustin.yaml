@@ -2,9 +2,9 @@ format: asrp.memory/vnext-theses-1
 entity: mykhailo-kapustin
 statements:
 - statement: mykhailo-kapustin.press-titles
-  revision: a8841ca7fabbe04eff506a2214ee15ecaa648792c162ab64aed2f114f2d009d1
+  revision: 36bee8b13ceef602c27e92d53d28eae50d86854e356e9c9ed38629cda27d8664
   theses:
   - id: mykhailo-kapustin.press-titles#t1
     text_en: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024);
   - id: mykhailo-kapustin.press-titles#t2
-    text_en: some PRIME item dates differ between index.json and metadata.
+    text_en: "For some PRIME items the recorded date differs from the date on the live page."

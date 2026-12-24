@@ -134,19 +134,22 @@ facts:
   claim: 'Public claim (ASRP.media explainer title, 2023-09-15, live on asrp.media 2026-11-21): "The Banchenko Algorithm:
     A method for stimulating lucid dreaming that has a positive impact on health". Not supported by clinical evidence.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:1
   also:
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   - https://asrp.media/en/researches
   as_of: '2023-09-15'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP''s
     own paper infers health benefit from one participant''s two blood tests, with dropouts as the ''control group''. Retitle.'
   say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Только заявлено:
     собственная статья ASRP выводит пользу для здоровья из двух анализов одного участника.'
-  supersedes: null
+  supersedes: public-claims.algorithm-health-title-2023@2023-09-15
   origin: agent:2026-11-21
   basis: ASRP document
   support: stated only
@@ -155,6 +158,8 @@ facts:
   - asrp-media-2023-lucid-wave.algorithm-explainer
   - pub-lucid-dreaming-induction.health-claim-single-case
   - pub-lucid-dreaming-induction.control-group-is-dropouts
+  note: 'New version 2026-12-24: pointer moved to the title line of the record.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.stress-dream-restructuring-2024
   claim: 'Public claim (AiF Samara interview, 2024-06-10, ASRP founder): joint work with a Tomsk neuropsychologist showed
     "a complete restructuring of dream content when working with stress".'
@@ -903,19 +908,21 @@ facts:
   claim: 'Public claim (digital-report.ru essay, 2022-01-25): scientific articles describe subjects who after a lucid dream
     "recounted with remarkable accuracy" a room they had never entered.'
   status: open
-  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:29
+  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:33
   as_of: '2022-01-25'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'NOT FOUND: no reference given.'
   say_ru: 'НЕ НАЙДЕНО: ссылки нет.'
-  supersedes: null
+  supersedes: public-claims.obe-room-accuracy-2022@2022-01-25
   origin: agent:2026-11-21
   basis: press
   support: NOT FOUND
   area: science
   refs:
   - press-2022-01-25-fund-lucid-dream-research.obe-claim
+  note: 'New version 2026-12-24: pointer :29 -> :33.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.asrpart-canvas-valuations-2024
   claim: 'Public claim (ASRP.media ASRPART interview, 2024-12-18): each dream painting carries an "initial estimated value";
     price to be set by "the impact strength of the work on the consciousness"; author-viewer loop "resembles the effect of
@@ -1002,20 +1009,25 @@ facts:
 - id: public-claims.dream-matching-stack-2023
   claim: 'Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsearch, Pinecone and an OpenAI model.'
   status: stated
-  provenance: {"author": "Капустин Михаил", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:21-23
+  provenance:
+    author: Капустин Михаил
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:25-27
   as_of: '2023-06-16'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
   say_en: 'Stated only: architecture described by its author; code not re-read for this register.'
   say_ru: Только заявлено автором; код не перечитывался.
-  supersedes: null
+  supersedes: public-claims.dream-matching-stack-2023@2023-06-16
   origin: agent:2026-11-21
   basis: press
   support: stated only
   area: product
   refs:
   - press-2023-06-16-tproger-ai-lucid-dreams.architecture
+  note: 'New version 2026-12-24: pointer :21-23 -> :25-27.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.gfs-presented-hackathon-2025
   claim: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
   status: stated

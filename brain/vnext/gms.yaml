@@ -9,11 +9,12 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-bb2b57d3f98336cca172968f533808d4bc02cb6902d0d7859331babca7f12b30: sources/ecosystem-map/docs/ECOSYSTEM.md:109-110
   s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4: https://doi.org/10.33140/JIBF.03.01.03
   s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184: sources/research-hub/metadata.yaml:518
 statements:
 - id: gms.definition
-  revision: bf56d514f3bebf7a7e1c8449e6411394137e5ca29346a05724ff3695a7db8d5d
+  revision: d799ce4cd129a5e9aff2e1bb5dac98c0972acc10f37d71d5b9039af32e1d6dfa
   order:
   - id
   - claim
@@ -26,25 +27,35 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - note
+  - verified_by
   assertion:
-    claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
-      economy (inputs: dreams plus biosensors from arcanum12th).'
+    claim: 'GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map).
+      Dream and biosensor input is listed there for GFS, not for GMS.'
     status: stated
     external: caveat
     say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
     say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: gms.definition@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bb2b57d3f98336cca172968f533808d4bc02cb6902d0d7859331babca7f12b30
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,6 +66,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    note: 'New version 2026-12-24: the dream and biosensor input belongs to GFS on the public map.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: gms.k-3-whitepaper-mechanism
   revision: 2d7061f573e707a8b2e1f4ea88332d35eb7f18d2fb1514a35ce438e5be2ac0f7
   order:
@@ -122,4 +135,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: 363a6eeef1207c104431e70ab6441ae20459255c5e98882d27af6fac5deeb147
+checksum: 34c0f50c773546a09368dbc70e0d35457376c561657fd2fa875de32c9aeb3dab

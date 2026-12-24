@@ -2,10 +2,10 @@ format: asrp.memory/vnext-theses-1
 entity: sixth-channel-tarot-spread-article-2020
 statements:
 - statement: sixth-channel-tarot-spread-article-2020.what-it-is
-  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  revision: a61880d79c59930ac0797d707e9f530398443ec7e3a2f937057cbc011ee5f9a1
   theses:
   - id: sixth-channel-tarot-spread-article-2020.what-it-is#t1
-    text_en: The sixth-channel tarot spread article is a lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN and RU, 293 lines.
+    text_en: "The sixth-channel tarot spread article is a lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, in EN (290 lines) and RU (295 lines)."
   - id: sixth-channel-tarot-spread-article-2020.what-it-is#t2
     text_en: The lesson is signed "Lord Banchenko Denis".
   - id: sixth-channel-tarot-spread-article-2020.what-it-is#t3

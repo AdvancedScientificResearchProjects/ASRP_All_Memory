@@ -13,7 +13,7 @@ sources:
   s-bf2cfa8954d1eefc1d0d99913fceb3e2f97ade3e6b73dc91dd2eb1b13812a69b: https://www.handbookofmineralogy.org/pdfs/chalcanthite.pdf
 statements:
 - id: ref-beevers-lipson-1934-cuso4.record
-  revision: 73f3d2fd69771ace53a2c1c73c0a3bc3e902c556d7efc7be7a04c14993480347
+  revision: 51044a0a60e2467e2c0d468a84dd7256f93213b2893d8fa27c262281b18be673
   order:
   - id
   - claim
@@ -28,40 +28,42 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref: Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1934; 86 citing works in Crossref
-      on 2026-11-20. The first X-ray structure of copper sulfate pentahydrate.'
+      on 2026-11-20. An X-ray structure of copper sulfate pentahydrate.'
     status: proven
     external: caveat
     say_en: 'External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.'
     say_ru: 'Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-beevers-lipson-1934-cuso4.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-9b5eeba100aed97924c2de05b90df89344141c0de39c03be926119542060128e
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "first" removed: neither the Crossref record nor the abstract states priority.'
 - id: ref-beevers-lipson-1934-cuso4.reading
   revision: 2e3d0c86b478e23ce5aacd962ee839b7f953703fc8c34c8a79ebe040f47ff1ad
   order:
@@ -123,4 +125,4 @@ statements:
       (round 4 not_supported recheck): named the substance CuSO4·5H2O; removed the ''first structure'' priority claim and
       the general statement about piezo effects of such crystals; claim now limited to symmetry (class -1: no bulk linear
       piezoelectric or pyroelectric effect). Handbook of Mineralogy: chalcanthite triclinic, centrosymmetric.'
-checksum: 678483443669dbf7bcdc6a436e863110b60898147e08f3fa0653b8dc8c40e1ea
+checksum: cf2447df9d6376c5b8447013823623ea7add633ad3683808814e4f3d7b73729f

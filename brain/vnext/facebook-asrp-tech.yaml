@@ -11,7 +11,7 @@ sources:
   s-0dc39367231f14741ab3f8dab7c8aa43f21b8a30454ec440242c441f21fa8633: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183
 statements:
 - id: facebook-asrp-tech.crosspost
-  revision: 56f95b812f3538f44d5dd8417042281fd1a35a3d622ada879084cee5d2e2177f
+  revision: 488b89d43176bf8270711c13a5e3ca1f61795343e6ffbd8cade140e4064e83b6
   order:
   - id
   - claim
@@ -27,16 +27,17 @@ statements:
   - say_ru
   - supersedes
   assertion:
-    claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is active; cross-post, no unique content.
+    claim: Facebook facebook.com/asrp.tech ('ASRP. AI technologies') is listed as active, with the purpose 'Cross-industry
+      AI solutions page'.
     status: stated
     external: ok
-    say_en: ASRP has a Facebook page used for cross-posting.
-    say_ru: У ASRP есть страница в Facebook для кросс-постинга.
+    say_en: ASRP has a Facebook page, described as a cross-industry AI solutions page.
+    say_ru: У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: facebook-asrp-tech.crosspost@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -54,6 +55,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
-    note: Line fixed 137->138. Source shows page listed Active; "cross-post, no unique content" is not stated there.; self-description
-checksum: 573bb131509022908923bf593adf25518f5b86736f23c151ac933735338a04d5
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. Self-description.'
+checksum: 5809d77dee1f5ce0b97fa007e5c4e1eee1a9655d408b5c9aafc0b9cf519924a8

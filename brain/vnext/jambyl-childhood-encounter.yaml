@@ -13,6 +13,7 @@ sources:
   s-c14a49be2d79cdc00c4e54df6742c57e809b32d38b3e27613bdff6102b8d532e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
   s-ed91f1c7f5de138099b129e3ce8bd07cfe5ff2aebca0c760e6aba867e74e7cd3: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:27
   s-432ed03128ee8d9282144885ad423dc401e9497bd3dd3425ea283dea5d093725: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
+  s-daa054308fb06be4664618107c417b3c89a661b0f1c77ccf0dc2a7891971eb8e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.ru.md:47
   s-2d3f09f94d021b96e0c5d3402642f0161d7c3da6054c6717e14dc3f22864b179: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:3
 statements:
 - id: jambyl-childhood-encounter.setting
@@ -104,7 +105,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: jambyl-childhood-encounter.object-description
-  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  revision: 6dba1e0f9f18e3dab72c856163e1c077a826316ee9eb0581d7f6ff6f3a160963
   order:
   - id
   - claim
@@ -119,19 +120,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
-    claim: He describes a silent silvery object from a few stepped discs, about four metres across and one metre high, that
-      passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
+    claim: He describes a silent silvery object from a few stepped discs, about three to four metres across and one metre
+      high, that passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
     status: stated
     external: 'no'
     say_en: He describes a silent silver disc-stack object seen at arm's length.
     say_ru: Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: jambyl-childhood-encounter.object-description@2021-06-18
   measurement: {}
   evidence:
     source:
@@ -154,6 +157,12 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    - source_id: s-daa054308fb06be4664618107c417b3c89a661b0f1c77ccf0dc2a7891971eb8e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
@@ -162,6 +171,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    note: 'New version 2026-12-24: the Russian original says three to four metres.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: jambyl-childhood-encounter.classification-p1
   revision: 6c50cd860edae53efef01eb62bf6070bec25885ddd977e01bc40415356c2df9d
   order:
@@ -297,7 +308,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: jambyl-childhood-encounter.rational-explanation-search
-  revision: b791f579b89d0bee68913a4e79052a37a1073b4767edff4c5538a9cb8b2b3908
+  revision: 69c9c52bff635d34f199c6c72f4527edeb618ff4e9098a634a537fa872e8563b
   order:
   - id
   - claim
@@ -312,19 +323,20 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: The author says that while writing he tried to find the most rational earthly origin of the object, promising the
       result in the next part.
     status: stated
     external: caveat
-    say_en: He says he looked for an earthly explanation first.
-    say_ru: Он говорит, что сначала искал земное объяснение.
+    say_en: He says that while writing he also looked for the most rational earthly explanation.
+    say_ru: Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: jambyl-childhood-encounter.rational-explanation-search@2021-06-18
   measurement: {}
   evidence:
     source:
@@ -343,5 +355,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: 'rechecked 2026-12-21 (round 4): the last sentences of line 45 at 8c9d2df say the author tried to find the most
-      rational earthly origin and promises the result in the next part; wording unchanged.'
-checksum: 0cf510529fba7c09f2911c3671d5aeb9db0387e66a204823b9efdc3ea60b518a
+      rational earthly origin and promises the result in the next part; wording unchanged. New version 2026-12-24: "first"
+      is not in the text.'
+    verified_by: agent:fullcheck-2026-12-24
+checksum: e091446c5f60d25694d372ef9860d73b34cf354a53bff5ba59b773a377319b65
