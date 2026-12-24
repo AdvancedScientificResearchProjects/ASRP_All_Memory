@@ -482,8 +482,8 @@ They are closed here; numbering follows the ADR.
 ## 15. Version 1.4 — grounds: what a statement rests on (2026-12-24, ADR-0018)
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
-Not implemented yet: the snapshot, `refresh`, `sync`, the generated blocks, recheck after a fall of `evidence_level`,
-`replicates` as a ground. `grounds-check` and the schemas are. `NOT CHECKED` (exit code 2) is not a passing result.
+Not implemented yet: the generated blocks and `replicates` as a ground. `grounds-check`, the schemas and the accepted state
+(`tools/grounds_state.py`: snapshot, `refresh`, `sync`, recheck after a fall of `evidence_level`) are. `NOT CHECKED` (exit code 2) is not a passing result.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
 nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 

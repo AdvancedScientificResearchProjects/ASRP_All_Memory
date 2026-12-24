@@ -334,15 +334,15 @@ Not for outside use (status: stated): Three pages record that their English and 
 
 ### `asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy`
 
-Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
+Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS.
 
 - **Status:** stated · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L692
-- **Say (EN):** Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие», а проверенный отчёт по коду не находит измерения точности на пути обработки снов.
+- **Say (EN):** Not for outside use (status: stated): The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy for dream-to-event forecasting by GFS.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие».
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only"></a>
@@ -350,15 +350,15 @@ Not for outside use (status: stated): The track record says a GFS early flag mat
 
 ### `asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only`
 
-Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code reports find no GMS or exchange code.
+Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only.
 
 - **Status:** stated · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L443
-- **Say (EN):** Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code reports find no GMS or exchange code.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object; исследовательский хаб фиксирует GMS и биржу как проект на бумаге, а рейтинг Kapusta — как только описанный, и проверенные отчёты по коду не находят кода GMS или биржи.
+- **Say (EN):** Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes, IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the research hub records GMS and the exchange as design only.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы, защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object; исследовательский хаб фиксирует GMS и биржу как проект на бумаге.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-gmsgfs-paper-dates-shared-doi-osf"></a>
@@ -510,15 +510,15 @@ Not for outside use (status: stated): The media page's ladder speaks of about 1M
 
 ### `asrp-ecosystem-map.kc-science-journal-framing-beyond-record`
 
-Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
+Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation.
 
 - **Status:** stated · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/knowledge/claims.yaml#L531
-- **Say (EN):** Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»; исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой проверкой, а проверенный отчёт по коду находит процесс внутренней проверки сотрудниками без внешних рецензентов.
+- **Say (EN):** Not for outside use (status: stated): The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article 'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not independent validation.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»; исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой проверкой.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-ecosystem-map.kc-study-stages-stronger-than-studies"></a>

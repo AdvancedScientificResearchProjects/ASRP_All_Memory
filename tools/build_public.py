@@ -36,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_quotations as quotations  # noqa: E402
 import release_diff  # noqa: E402
 import gen_views  # noqa: E402
+import grounds_state  # noqa: E402
 import brain_header  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
@@ -1686,6 +1687,7 @@ def render(review_as_of=None) -> dict[Path, str]:
     out[ROOT / "docs/data/memory.json"] = json.dumps(mj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
     out[ROOT / "docs/data/memory.jsonld"] = json.dumps(memory_jsonld(D), ensure_ascii=False, indent=1) + "\n"
     out.update({ROOT / p: t for p, t in release_diff.data_files(ROOT).items()})
+    out.update(grounds_state.public_files(ROOT))  # ADR-0018 D8: docs/data/grounds.json follows from the committed snapshot
     out.update(fact_pages(D))
     out.update(research_agenda.render(ROOT))
     out[ROOT / "docs/graph/memory-map.html"] = viewer(D, mj)
