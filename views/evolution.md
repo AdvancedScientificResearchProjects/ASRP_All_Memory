@@ -17,7 +17,10 @@ Dates mark the scope of the record and its check. A source check does not establ
 - [`hyperbolic-saccharomyces.c20-flip`](evolution/hyperbolic-saccharomyces.c20-flip.md) · E1 · supports
 - [`hyperbolic-saccharomyces.c20-n2`](evolution/hyperbolic-saccharomyces.c20-n2.md) · E1 · supports
 - [`hyperbolic-saccharomyces.c20-prereg`](evolution/hyperbolic-saccharomyces.c20-prereg.md) · E1 · supports
+- [`kazpatent.pct-deemed-withdrawn-2026-05-12`](evolution/kazpatent.pct-deemed-withdrawn-2026-05-12.md) · unknown · supports
 - [`pub-dream-synchronisation.lucid-dreams-did-not-rise`](evolution/pub-dream-synchronisation.lucid-dreams-did-not-rise.md) · E1 · supports
+- [`public-claims.inspira-x-clinical-validation-2026`](evolution/public-claims.inspira-x-clinical-validation-2026.md) · E0 · unknown
+- [`public-claims.inspira-x-rr-25-percent-2026`](evolution/public-claims.inspira-x-rr-25-percent-2026.md) · E0 · unknown
 - [`qtdsa.c24-readme-only`](evolution/qtdsa.c24-readme-only.md) · E1 · partial
 - [`uap-reverse-engineering.s-uap-1`](evolution/uap-reverse-engineering.s-uap-1.md) · E1 · partial
 
