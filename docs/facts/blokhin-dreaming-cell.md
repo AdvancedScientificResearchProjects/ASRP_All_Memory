@@ -18,4 +18,4 @@ Blokhin Dream Network Concept: the 'Blokhin cell' / network model of dreams (wit
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The Blokhin dream-network concept is a model of networked dreams by Ilya S. Blokhin; not to be confused with Tatyana Blokhina.
 - **Говорить (RU):** Концепция сети снов Блохина — модель Ильи С. Блохина; не путать с Татьяной Блохиной.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

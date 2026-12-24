@@ -18,7 +18,7 @@ GMS - Global Mental System: synchronisation of cognitive processes; analytical m
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
 - **Говорить (RU):** GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.k-3-whitepaper-mechanism"></a>
 <a id="gms.k-3-whitepaper-mechanism"></a>
@@ -35,4 +35,4 @@ Not for outside use (status: stated): The GMS/GFS white paper proposes assigning
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.
 - **Replaces:** `gms.k-3-whitepaper-mechanism@2026-12-07`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

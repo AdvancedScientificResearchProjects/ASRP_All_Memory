@@ -66,3 +66,7 @@
 	path = sources/science-documents
 	url = ../ASRP_ASRP.science_Documents.git
 	update = none
+[submodule "sources/engineering-portfolio"]
+	path = sources/engineering-portfolio
+	url = ../asrp-portfolio-public.git
+	update = none

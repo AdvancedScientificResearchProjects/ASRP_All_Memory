@@ -27,11 +27,11 @@ generated: tools/build_public.py
 
 ## Факты по меткам направлений
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1160 фактов по направлениям: 421 задокументировано, 636 заявлено, 74 открыто, 29 опровергнуто; 2026-12-22"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1164 фактов по направлениям: 421 задокументировано, 640 заявлено, 74 открыто, 29 опровергнуто; 2026-12-24"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-1160 публичных фактов по статусам, направлениям и меткам. задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. заявлено = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 421 задокументировано · 636 заявлено · 74 открыто · 29 опровергнуто; Нейроны-направления (факты нейронов с меткой направления): Направление «сознание и сновидения»: 16 задокументировано · 70 заявлено · 0 открыто · 0 опровергнуто; Гиперболическое поле: 11 задокументировано · 8 заявлено · 0 открыто · 2 опровергнуто; Направление: школа, медиа, журнал: 13 задокументировано · 137 заявлено · 34 открыто · 8 опровергнуто; Направление UAP: 7 задокументировано · 0 заявлено · 2 открыто · 3 опровергнуто; Другие метки направлений (без своего нейрона-направления): метка: business-ip: 2 задокументировано · 49 заявлено · 0 открыто · 1 опровергнуто; метка: commerce: 4 задокументировано · 5 заявлено · 0 открыто · 0 опровергнуто; метка: consciousness: 2 задокументировано · 6 заявлено · 0 открыто · 0 опровергнуто; метка: education: 93 задокументировано · 31 заявлено · 0 открыто · 1 опровергнуто; метка: media: 15 задокументировано · 47 заявлено · 1 открыто · 0 опровергнуто; метка: rnd: 102 задокументировано · 127 заявлено · 25 открыто · 9 опровергнуто; метка: science: 23 задокументировано · 28 заявлено · 3 открыто · 1 опровергнуто; без метки направления: 133 задокументировано · 128 заявлено · 9 открыто · 4 опровергнуто.
+1164 публичных факта по статусам, направлениям и меткам. задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. заявлено = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 421 задокументировано · 640 заявлено · 74 открыто · 29 опровергнуто; Нейроны-направления (факты нейронов с меткой направления): Направление «сознание и сновидения»: 16 задокументировано · 70 заявлено · 0 открыто · 0 опровергнуто; Гиперболическое поле: 11 задокументировано · 8 заявлено · 0 открыто · 2 опровергнуто; Направление: школа, медиа, журнал: 13 задокументировано · 137 заявлено · 34 открыто · 8 опровергнуто; Направление UAP: 7 задокументировано · 0 заявлено · 2 открыто · 3 опровергнуто; Другие метки направлений (без своего нейрона-направления): метка: business-ip: 2 задокументировано · 49 заявлено · 0 открыто · 1 опровергнуто; метка: commerce: 4 задокументировано · 5 заявлено · 0 открыто · 0 опровергнуто; метка: consciousness: 2 задокументировано · 6 заявлено · 0 открыто · 0 опровергнуто; метка: education: 93 задокументировано · 31 заявлено · 0 открыто · 1 опровергнуто; метка: media: 15 задокументировано · 47 заявлено · 1 открыто · 0 опровергнуто; метка: rnd: 102 задокументировано · 127 заявлено · 25 открыто · 9 опровергнуто; метка: science: 23 задокументировано · 28 заявлено · 3 открыто · 1 опровергнуто; без метки направления: 133 задокументировано · 132 заявлено · 9 открыто · 4 опровергнуто.
 
 </details>
 
@@ -50,7 +50,7 @@ generated: tools/build_public.py
 | метка: media | 25 | ■ 15 · □ 47 · ┄ 1 · ✕ 0 |
 | метка: rnd | 33 | ■ 102 · □ 127 · ┄ 25 · ✕ 9 |
 | метка: science | 15 | ■ 23 · □ 28 · ┄ 3 · ✕ 1 |
-| без метки направления | 81 | ■ 133 · □ 128 · ┄ 9 · ✕ 4 |
+| без метки направления | 82 | ■ 133 · □ 132 · ┄ 9 · ✕ 4 |
 
 ## Потоки между направлениями
 
@@ -67,6 +67,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-22**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-24**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

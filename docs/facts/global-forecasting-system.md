@@ -19,4 +19,4 @@ Not for outside use (status: stated): The paper reports two regressions and a te
 - **Say (EN):** Not for outside use (status: stated): The paper reports two regressions and a ten-row table. It does not give the sample size for the first regression. None of its reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье приведены две регрессии и таблица из десяти строк. Размер выборки первой регрессии не указан. Для её предикторов ни одно приведённое p-значение не достигает порога значимости 5%. Прогностическая способность не установлена.
 - **Replaces:** `global-forecasting-system.k-only-test-null@2026-12-07`
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

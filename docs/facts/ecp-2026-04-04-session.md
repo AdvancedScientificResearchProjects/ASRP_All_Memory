@@ -18,7 +18,7 @@ Not for outside use (status: stated): The label is used inconsistently.
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: stated): The label is used inconsistently.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: метка используется непоследовательно.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-ecp-2026-04-04-session.session-2026-04-04"></a>
 <a id="ecp-2026-04-04-session.session-2026-04-04"></a>
@@ -31,4 +31,4 @@ Not for outside use (status: open): The ECP-2026-04-04 label is used inconsisten
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

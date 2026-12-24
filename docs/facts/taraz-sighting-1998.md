@@ -18,7 +18,7 @@ The next day he and the friend, with an acquaintance, calculated the object's pa
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L23
 - **Say (EN):** The next day they calculated the object's parameters.
 - **Говорить (RU):** На следующий день они рассчитали параметры объекта.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.date-place"></a>
 <a id="taraz-sighting-1998.date-place"></a>
@@ -34,7 +34,7 @@ The author reports that on April 21-22, 1998 he and a friend saw an unusual obje
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L5
 - **Say (EN):** He reports a sighting over Taraz in April 1998 with a friend.
 - **Говорить (RU):** Он сообщает о наблюдении над Таразом в апреле 1998 года вместе с другом.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.object-behaviour"></a>
 <a id="taraz-sighting-1998.object-behaviour"></a>
@@ -50,7 +50,7 @@ Not for outside use (status: stated): He describes a fast bubble-shaped object t
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L11
 - **Say (EN):** Not for outside use (status: stated): He describes a fast bubble-shaped object that paused and rotated.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает быстрый пузыреобразный объект, который останавливался и вращался.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.secondhand-army-account"></a>
 <a id="taraz-sighting-1998.secondhand-army-account"></a>
@@ -66,7 +66,7 @@ Not for outside use (status: stated): The author relays a second-hand account th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
 - **Say (EN):** Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.soviet-discs-claim"></a>
 <a id="taraz-sighting-1998.soviet-discs-claim"></a>
@@ -82,4 +82,4 @@ Not for outside use (status: stated): The article repeats press claims about Sov
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L43
 - **Say (EN):** Not for outside use (status: stated): The article repeats press claims about Soviet disc aircraft.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья повторяет газетные утверждения о советских дисколётах.
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —

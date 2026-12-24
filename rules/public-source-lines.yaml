@@ -702,6 +702,16 @@ files:
     uap-scientific-publications/analysis/government-reports-uap.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,63,65,67,70,72,74,76,78,80,82,84,92,94,96,103,110,112
       n: 113
+  asrp-portfolio-public@d66b9f3ba9e86fb22a973c8340e92d71efc046cf:
+    README.md:
+      blank: 2,4,6,8,10,17,19,24,26,33,35,37,39,49,51,53
+      n: 54
+    projects/ai-agent-platform/README.md:
+      blank: 2,4,6,8,13,15,21,25,27,32,38,40,58,60,66
+      n: 67
+    projects/cloud-telephony-platform/README.md:
+      blank: 2,4,6,8,10,23,25,27,29,31,33,35,37,39,41,43,45,47,49,53,68,70,72,76,78,80,82,84,86,90,92,94,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,177,179,181,183,185,187,189,191,193,204,206,208,210,212,214,216,219,222,225,228,231,234,237,240,243
+      n: 244
 modules:
   sources/research-hub/studies/hyperbolic-agricultural:
     repo: ASRP_Hyperbolic_Field_Agricultural_Study

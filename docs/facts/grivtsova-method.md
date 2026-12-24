@@ -18,4 +18,4 @@ Grivtsova stress diagnostics: stress diagnosis and management method (publicatio
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** A stress diagnosis and management method by I. Grivtsova (publication #4).
 - **Говорить (RU):** Методика диагностики и управления стрессом И. Гривцовой (публикация #4).
-- **Review schedule** (snapshot 2026-12-22; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
