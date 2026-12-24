@@ -14,7 +14,8 @@
  "properties": {
   "standard": {
    "enum": [
-    "asrp-knowledge/1.2"
+    "asrp-knowledge/1.2",
+    "asrp-knowledge/1.4"
    ]
   },
   "corner": {

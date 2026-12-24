@@ -207,6 +207,8 @@ The format of everything: [`rules/schema.md`](rules/schema.md) (neurons, facts, 
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Registry of contradictions and open questions in memory | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Properties by entity type: applications, courses, studies | `proposed` |
 | [ADR-0018](decisions/ADR-0018-grounds-graph.md) | ASRP grounds graph: claims across repositories, pinned to versions | `accepted` 2026-12-24 |
+| [ADR-0019](decisions/ADR-0019-trust-and-time.md) | Trust and time (knowledge standard 1.5) | `accepted` 2026-12-24 |
+| [ADR-0020](decisions/ADR-0020-source-archive-releases.md) | Source archive and verifiable releases | `accepted` 2026-12-24 |
 
 ADRs are written in Russian; `proposed` waits for the owner.
 
