@@ -345,6 +345,23 @@ class Accepted(Runs, X.Case):
         self.assertIn("**recheck**: retired, replaced by: The new words. — [`study:f-new`]", en)
         self.assertIn("выведено из обращения, замена:", ru)
 
+    def test_a_replaced_fact_names_its_replacement(self):
+        m = self.w.files[X.MEM]
+        self.w.hub(self.w.field(self.w.rel("memory:a.data")))
+        self.w.refresh()
+        m["brain/facts/a.yaml"]["facts"][0].update(id="a.new", claim="The new words.")
+        m["brain/facts/a.yaml"]["facts"][-1]["derived_from"] = ["a.new"]
+        for rows in ([("a.data", "a.new")], [("a.data", "a.mid"), ("a.mid", "a.new")]):
+            m["rules/id-aliases.yaml"] = [{"kind": "fact", "id": i, "superseded_by": by} for i, by in rows]
+            self.w.commit(X.MEM)
+            self.assertIn("**recheck**: retired, replaced by: The new words. — [`memory:a.new`]", self.written("Hub")[0])
+            self.w.refresh()
+            self.assertEqual((self.w.edge("hub:s-n")["state"], self.w.state()["retired"]), ("recheck", {"memory:a.data": "memory:a.new"}))
+            self.assertIn("**recheck**: retired, replaced by: The new words.", self.written("Hub")[0], "the same with the new state")
+        m["rules/id-aliases.yaml"] = [{"kind": "fact", "id": "a.data"}]
+        self.w.commit(X.MEM)
+        self.assertIn("**broken**: retired, without a replacement", self.written("Hub")[0])
+
     def test_a_replacement_that_was_replaced_names_the_last_one(self):
         fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
         fs.append({**fs.pop(0), "id": "f-new", "claim_en": "The new words."})

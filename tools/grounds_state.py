@@ -71,7 +71,7 @@ HUMAN = {
         r"|патент|изобрет|лиценз|роялти|заявк|заявок|интеллектуальн\w* собственн|товарн\w* знак|полезн\w* модел|авторск\w* прав|правообладател", re.I),
     "money": re.compile(
         r"[$€₸£¥₽]|\b(?:usd|eur|kzt|rub|rubles?|dollars?|euros?|tenge|pric(?:e|es|ed|ing)|costs?|fees?|paid|pay|pays|paying|payments?|salar(?:y|ies)|wages?|invest\w*|fund\w*|grants?"
-        r"|budget\w*|revenue\w*|income|earn\w*|donat\w*|discount\w*|financ\w*|tariff\w*|money|cash|profit\w*|sales|loans?|debts?|expens\w*|sponsor\w*|subsid\w*|commercial\w*|tax(?:es)?|banks?)\b"
+        r"|budget\w*|revenue\w*|income|earn\w*|donat\w*|discount\w*|financ\w*|tariff\w*|money|cash|profit\w*|sales|loans?|debts?|expens\w*|sponsor\w*|subsid\w*|commerc\w*|tax(?:es)?|banks?)\b"
         r"|\bцен(?:а|ы|е|у|ой|ам|ами|ах)?\b|стоимост|\bстоит \d|оплат|плат[её]ж|плата\b|платн|рубл|\bруб\b|тенге|доллар|\bевро\b|инвест|финанс|\bгрант|бюджет|выручк|донат|скидк|деньг|денеж"
         r"|зарплат|прибыл|кредит|\bзайм|\bдолг(?:а|и|ов|ом)?\b|налог|субсид|спонсор|доход|расход|валют|\bбанк|коммер[чц]", re.I),
 }
@@ -268,12 +268,8 @@ def fragment(cfg, g, corner, tree):
         if old is None or "pin" in x and "pin" not in old:      # one link written in two records is one link
             edges[link_id(x)] = x
     data = G.load_yaml(tree.read("rules/id-aliases.yaml" if corner == "memory" else "knowledge/grounds.yaml"))
-    if corner == "memory":
-        gone = {str(r.get("id")): r.get("superseded_by") for r in data if isinstance(r, dict) and r.get("kind") == "fact"} if isinstance(data, list) else {}
-    else:
-        gone = {str(r["id"]): r.get("replaced_by") for r in data.get("retired") or []}
-    retired = {pre + i: G.address(cfg, corner, by) if by and (":" in str(by) or corner != "memory") else pre + str(by) if by else None
-               for i, by in gone.items()}
+    retired = G.fact_aliases(cfg, data) if corner == "memory" else \
+        {pre + str(r["id"]): G.address(cfg, corner, r["replaced_by"]) if r.get("replaced_by") else None for r in data.get("retired") or []}
     return {"nodes": nodes, "edges": edges, "retired": retired, "files": [p for p in records if lines.count(p)]}
 
 
@@ -382,24 +378,13 @@ def _classes(cfg, raw, e):
     return out
 
 
-def heir(k, nodes, step):
-    """The living record at the end of a chain of replacements; None when the chain ends nowhere or in itself."""
-    seen = set()
-    while k and k not in nodes:
-        if k in seen:
-            return None
-        seen.add(k)
-        k = step(k)
-    return k or None
-
-
 def raw_state(cfg, frags, inputs, pins=None):
     """The public form of the state, without anything computed. Only what is linked or is a statement is kept."""
     nodes, retired, edges, keep = {}, {}, [], set()
     for f in frags.values():
         nodes.update(f["nodes"])
         retired.update(f["retired"])
-    retired = {k: heir(k, nodes, retired.get) for k in retired}      # a replacement may be replaced as well
+    retired = {k: G.heir(k, nodes, retired.get) for k in retired}      # a replacement may be replaced as well
     for c, f in frags.items():
         for e in f["edges"].values():
             e, t = dict(e), e.get("target")
