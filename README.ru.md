@@ -207,6 +207,8 @@
 | [ADR-0016](decisions/ADR-0016-conflicts-registry.md) | Реестр противоречий и открытых вопросов памяти | `proposed` 2026-12-21 |
 | [ADR-0017](decisions/ADR-0017-properties-by-type.md) | Свойства по типам сущностей: заявки, курсы, исследования | `proposed` |
 | [ADR-0018](decisions/ADR-0018-grounds-graph.md) | Граф оснований ASRP: утверждения между репозиториями с привязкой к версии | `accepted` 2026-12-24 |
+| [ADR-0019](decisions/ADR-0019-trust-and-time.md) | Доверие и время (стандарт знаний 1.5) | `accepted` 2026-12-24 |
+| [ADR-0020](decisions/ADR-0020-source-archive-releases.md) | Архив источников и проверяемые выпуски | `accepted` 2026-12-24 |
 
 ADR написаны по-русски; `proposed` ждёт решения владельца.
 
