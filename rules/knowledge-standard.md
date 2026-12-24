@@ -4,12 +4,12 @@ title_ru: "Стандарт знаний ASRP — источники, вывод
 type: moc
 lang: en
 status: draft
-version: 1.4.0
+version: 1.5.0
 updated: 2026-12-24
-related: ["[[ADR-0018-grounds-graph]]", "[[ADR-0008-knowledge-standard-1-2]]", "[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
+related: ["[[ADR-0019-trust-and-time]]", "[[ADR-0018-grounds-graph]]", "[[ADR-0008-knowledge-standard-1-2]]", "[[ADR-0007-knowledge-standard-1-1]]", "[[ADR-0006-knowledge-corners]]", "[[ADR-0005-memory-v2-brain]]", "[[ADR-0003-research-method]]"]
 ---
 
-# ASRP knowledge standard v1.4.0
+# ASRP knowledge standard v1.5.0
 
 Decided by [ADR-0006](../decisions/ADR-0006-knowledge-corners.md). This file is the single place that
 states the format. Machine form: JSON Schemas in [`rules/knowledge/`](knowledge/). Checker:
@@ -647,3 +647,56 @@ and records the result (ADR-0018 D9). Without a passing result (no errors) on th
 
 **What blocks.** Errors: a wrong form, K26–K29, K32, K33, and `basis: grounded` when no ground reaches a root (K30). A link to
 a weak or a closed ground is a **finding**, marked for recheck: it is recorded, does not count and does not block.
+
+## 16. Version 1.5 — features of a series and predictions (2026-12-24, ADR-0019)
+
+Two optional things. Nothing is renamed or removed: a corner that passes 1.4 passes 1.5. Files that use neither may keep
+their version; `grounds.yaml` stays at 1.4.
+
+### 16.1 `knowledge/features.yaml`
+Features of the study's **own** series. The key is `<series>/<outcome>`. A study describes its series; it does not rate
+itself. Memory rates the strength of evidence (`strength`, ADR-0019 D2) in its own journal.
+
+```yaml
+standard: asrp-knowledge/1.5
+corner: demo-corner
+features:
+  main/growth:
+    outcome: {en: Growth after 7 days against control, ru: Рост за 7 дней против контроля}
+    claims: [f-alpha]            # findings of this corner that state the effect
+    design: {value: nonrandomised-experiment, source: "guide/METHODS.md:12"}
+    control: {value: "yes", source: "guide/METHODS.md:14"}
+    randomised: {value: not_reported, source: "guide/METHODS.md:14"}
+    blinding: {value: none, source: "guide/METHODS.md:20"}
+    sample: {value: 19, unit: donors, planned: "no", source: "data/table1.csv:1"}
+    registration: {value: none, source: "guide/METHODS.md:5"}
+    primary_outcome: {value: not_registered, source: "guide/METHODS.md:5"}
+    interests: {value: authors_test_own_system, source: "README.md:30"}
+```
+
+| Feature | Values |
+|---|---|
+| `design` | the list of § 8 plus `nonrandomised-experiment` |
+| `control`, `randomised` | yes · no |
+| `blinding` | none · participants · assessors · both · broken |
+| `sample` | a whole number, its `unit` (donors, not photographs) and `planned`: yes · no |
+| `registration` | before_data · after_start · after_data, each with `url` and `data_collection_start` · none |
+| `primary_outcome` | as_registered · changed · not_measured · not_registered |
+| `interests` | independent · authors_test_own_system · funded_by_interested |
+
+`not_reported` is allowed everywhere: it is a finding about the report, not a gap to be guessed. Its `source` names where
+the value would stand. `replication` is never entered: memory reads it from its journal.
+
+### 16.2 `prediction` on a premise
+In `argument.yaml` (`standard: asrp-knowledge/1.5`) a premise may carry `prediction`:
+- `posed`: before_data · after_data. `before_data` needs `registration: {url, date, data_collection_start}` with an outside
+  service, dated before the start of data collection. GitHub does not count: the author can set a commit date.
+- `criterion`: `came_true`, `failed` and `undetermined`, each `{en, ru}`. Together they cover every result.
+- `resolves_when`: `{en, ru}`, the condition that allows a decision. Never a date.
+
+A prediction that came true does not make a finding `proven`: it can have another cause.
+
+| Rule | Checks |
+|---|---|
+| K34 | `features`: closed lists, a source for each value, a unit for `sample`; `claims` are findings of the corner |
+| K35 | `prediction`: all three outcome rules are present; `posed: before_data` has an outside registration |

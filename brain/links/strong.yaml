@@ -11,7 +11,7 @@
 - from: asrp-science
   type: produces
   to: pub-inspira-x-validation
-  source: closed ASRP materials
+  source: sources/science-documents/documents/inspira-x/metadata.yaml:8
   status: proven
 - from: asrp-science
   type: produces
@@ -21,7 +21,7 @@
 - from: asrp-science
   type: produces
   to: pub-chrono-regulatory
-  source: closed ASRP materials
+  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:8
   status: proven
 - from: pub-banchenko-business-model
   type: published_in
@@ -222,7 +222,7 @@
   type: flows_to
   to: school-media-journal
   via: article 003 (DOI 10.66082/asrp-2026-003)
-  source: closed ASRP materials
+  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:8
   status: proven
   note: lands in the journal via article 003 (asrp-science)
 - from: arcanum12th-bot
@@ -312,7 +312,7 @@
 - from: asrp-science
   type: describes
   to: hyperbolic-saccharomyces
-  source: closed ASRP materials
+  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
   status: stated
   note: article 003 reports the yeast cohort
 - from: hyperbolic-saccharomyces
@@ -545,7 +545,7 @@
 - from: pub-chrono-regulatory
   type: describes
   to: hyperbolic-field-theory
-  source: closed ASRP materials
+  source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:157
   status: stated
   note: Ref [3] of the article is the FBHFS application; the article is about the hyperbolic-field idea
 - from: hyperbolic-daat-crystal
@@ -1388,25 +1388,25 @@
 - from: pub-reincarnation
   type: cites
   to: pub-lucid-dreaming-induction
-  source: closed ASRP materials
+  source: sources/science-documents/guide/STUDIES.md:19
   status: proven
   origin: verify:2026-11-21
 - from: pub-reincarnation
   type: cites
   to: pub-dream-synchronisation
-  source: closed ASRP materials
+  source: sources/science-documents/guide/STUDIES.md:19
   status: proven
   origin: verify:2026-11-21
 - from: pub-reincarnation
   type: cites
   to: pub-forecasting-banchenko-technology
-  source: closed ASRP materials
+  source: sources/science-documents/guide/STUDIES.md:19
   status: proven
   origin: verify:2026-11-21
 - from: pub-chrono-regulatory
   type: contradicts
   to: pub-reincarnation
-  source: closed ASRP materials
+  source: sources/science-documents/guide/OPEN.md:35
   status: proven
   note: 002 cites empirical correlates in germination and plasma; 003 says the plant photographs carry no evidential weight
   origin: verify:2026-11-21
@@ -1642,7 +1642,7 @@
 - from: uap-proof-of-concept-berlin-2026
   type: part_of
   to: uap
-  source: closed ASRP materials
+  source: https://asrp.tech/en/events
   status: stated
   note: listed on asrp.tech events page
   origin: agent:2026-11-21
@@ -1674,7 +1674,7 @@
 - from: public-claims
   type: built_on
   to: asrp-media
-  source: closed ASRP materials
+  source: https://asrp.media/en
   status: stated
   origin: agent:2026-11-21
 - from: press-2024-12-05-tproger-hr-neurointerfaces

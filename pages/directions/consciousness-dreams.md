@@ -185,7 +185,7 @@ What published research with a DOI reports on these topics ([all topics](../cont
 - (hypothesis) [[extrasensory]] to [[gfs]]: the school's "see the future in a dream" model and the GFS premise are the same idea; no document links them.
 
 ## Honest status
-- Proven: one small self-report experiment [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2).
+- Documented: one small self-report experiment [f:banchenko-dream-research.s-drm-2](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2).
 - Stated: the whole chain from dream data to rated forecast [f:asrp-ecosystem-map.designed-data-flow](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.designed-data-flow).
 - Open: whether the first-appearance order (media idea, then filing) reflects one design; weak link only (hypothesis).
 

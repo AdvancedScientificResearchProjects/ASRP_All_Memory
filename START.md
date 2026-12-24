@@ -28,7 +28,7 @@ number or statement (`[f:<id>]` on pages, the linked fact id in generated views)
 | How was one study done: design, sample, registration, raw data, repeats? | [`pages/projects/`](pages/projects/README.md) (section "Study card" on study pages) | the fact in the card row |
 | What does published research outside ASRP report on the topic? | [`pages/context/`](pages/context/README.md) ([RU](pages/context/README.ru.md)) | the DOI in the row; the ASRP side has its `[f:<id>]` |
 | When did it happen, and what is the documentary record of a statement? | [`pages/chronology.md`](pages/chronology.md) · [`views/evolution.md`](views/evolution.md) | the fact in the event row |
-| What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) | the registration draft it links |
+| What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) · [`views/hypotheses.md`](views/hypotheses.md) | the registration draft it links |
 | What is open or refuted? | [`views/open-questions.md`](views/open-questions.md) (open) · [`views/claims.md`](views/claims.md) (rows with status `refuted`) · [`views/corrections.md`](views/corrections.md) (per release) | open: the fact link in the row; refuted: the row gives source path:line — find the fact in `brain/facts/` |
 
 A fact link opens `docs/facts/<neuron>.md#<id>` (generated card: status, source, date, wording allowed outside); the record
@@ -80,7 +80,8 @@ README, `llms.txt`, index pages, `docs/` and the nav regions of pages are genera
 | `rules/schema.md` | the format of everything above |
 
 ## Truth rules (non-negotiable)
-- Fact `status`: **proven** (shown outside as *documented*: a document says so, not that it is true) · **stated** (someone says so) · **open** · **refuted**.
+- Fact `status`: **documented** (stored as `proven`: a document says so, not that it is true) · **stated** (someone says so) · **open** · **refuted**.
+  Never write "proven" / "доказано" about a documented fact. *Source support* on a card says whether the cited sources carry the claim; "not checked" is part of the answer.
   Say "stated"/"not documented" when that is the status. Weak links are never evidence.
 - Patents: **application ≠ granted**; applicants are **individuals**, not an ASRP entity; never "company patent".
   ASRP.science is ASRP's **own imprint**: the journal states it is peer-reviewed; no review records are documented. No clinical validation exists.

@@ -428,6 +428,18 @@ def release_check(warn):
     return [f"release: {m}" for m in errs or release_gate.check(ROOT)]
 
 
+def hypotheses_check():
+    """ADR-0019 D4: registry brain/hypotheses.yaml against the agenda cards and the journal."""
+    import hypotheses
+    return hypotheses.check(ROOT)
+
+
+def strength_check():
+    """ADR-0019 D2: features of the series in brain/evidence.yaml and the ceilings of their ratings."""
+    import strength
+    return [f"strength: {e}" for e in strength.check(ROOT)]
+
+
 def vnext_theses_check(warn):
     """ADR-0014: thesis splits brain/vnext-theses/ (tools/vnext_theses.py); warnings go to `warn`."""
     import vnext_theses
@@ -444,6 +456,12 @@ def vnext_events_check(warn=None):
     if note and warn is not None:
         warn.append(note)
     return [f"vnext-events: {m}" for m in errs + more]
+
+
+def status_words_check():
+    """ADR-0010 P4: the stored word `proven` is not shown to readers as a status (tools/fact_support.py)."""
+    import fact_support
+    return [f"status words: {m}" for m in fact_support.check(ROOT)]
 
 
 def vnext_support_check(warn):
@@ -669,9 +687,12 @@ def schema():
     err.extend(f"vnext: {msg}" for msg in vnext_corpus.check(ROOT)[0])
     err.extend(evidence_events_check(warn))
     err.extend(release_check(warn))
+    err.extend(hypotheses_check())
+    err.extend(strength_check())
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
+    err.extend(status_words_check())
     import archive_sources  # ADR-0020 D4: records of outside sources, offline
     serr, swarn = archive_sources.check(ROOT)
     err.extend(f"sources: {m}" for m in serr)

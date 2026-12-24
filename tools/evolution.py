@@ -28,7 +28,10 @@ SUBJECTS = {
                    {"predicted", "resolved", "superseded", "corrected"}),
 }
 OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, "resolved": {"outcome"}}
+OPTIONAL_FIELDS = {"resolved": {"approved_by"}}  # required for health topics, see tools/hypotheses.py
 GRADES = ("very_low", "low", "moderate", "high")  # ascending
+DOWN = ("risk_of_bias", "inconsistency", "indirectness", "imprecision", "publication_bias")
+UP = ("large_effect", "dose_response", "opposing_confounding")
 STRENGTH = {*GRADES, "not_rated", "not_applicable"}
 OUTCOMES = {"came_true", "failed", "undetermined"}
 # Events on these subjects carry no axis of a fact: no support, access review, period or preference.
@@ -41,7 +44,7 @@ SUPPORT = {"supports", "partial", "not_supported"} | NA
 LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
 FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
           "support", "availability", "inferred", "external", "kinds", "target", "until",
-          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values())
+          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values(), *OPTIONAL_FIELDS.values())
 
 
 def require(test, reason):
@@ -55,6 +58,15 @@ def day(value):
     return result
 
 
+def steps_ok(steps):
+    """Reasons of a grade, after GRADE: down one or two for a doubt, up only if nothing was lowered (ADR-0019 D2)."""
+    return isinstance(steps, list) and all(
+        isinstance(s, dict) and set(s) == {"domain", "change", "reason", "source"} and type(s["change"]) is int
+        and (s["domain"] in DOWN and s["change"] in (-1, -2) or s["domain"] in UP and s["change"] in (1, 2))
+        and all(isinstance(s[k], str) and s[k].strip() for k in ("reason", "source")) for s in steps
+    ) and len({s["domain"] for s in steps}) == len(steps) and len({s["change"] > 0 for s in steps}) <= 1
+
+
 def validate_subject(e, prior):
     """ADR-0019 D2, D4: subject, own fields and order of `rated`, `predicted`, `resolved`. `prior`: earlier events of the claim."""
     kind = e["event"]
@@ -62,11 +74,11 @@ def validate_subject(e, prior):
     require(own == OWN_FIELDS.get(kind, set()), "own fields of " + kind)
     pattern, allowed = SUBJECTS.get(e["claim"].split(".", 1)[0], (None, None))
     if pattern is None:
-        require(kind not in OWN_FIELDS, kind + " needs its own kind of subject")
+        require(kind not in OWN_FIELDS and "approved_by" not in e, kind + " needs its own kind of subject")
         return
     require(pattern.fullmatch(e["claim"]) and kind in allowed, "event does not fit the subject")
     needs_target = {"target"} if kind in {"revised", "corrected", "superseded"} else set()
-    require(set(e) <= SUBJECT_FIELDS | own | needs_target, "field does not belong to this subject")
+    require(set(e) <= SUBJECT_FIELDS | own | needs_target | OPTIONAL_FIELDS.get(kind, set()), "field does not belong to this subject")
     require(SHA256.fullmatch(e["revision"]), "revision must be a sha256 of the definition")
     require(prior or kind in {"rated", "predicted"}, "history must start with rated or predicted")
     cancelled = {a["target"] for a in prior if a["event"] == "corrected"}
@@ -76,9 +88,10 @@ def validate_subject(e, prior):
     if kind == "rated":
         raters = e["raters"]
         require(isinstance(raters, list) and len(raters) >= 2 and all(
-            isinstance(x, dict) and set(x) == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
+            isinstance(x, dict) and set(x) - {"steps"} == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
             and isinstance(x["strength"], str) and x["strength"] in STRENGTH for x in raters), "raters")
         require(len({x["by"].strip().casefold() for x in raters}) == len(raters), "raters must differ")
+        require(all(steps_ok(x.get("steps", [])) for x in raters), "steps: domain, change, reason, source")
         given = {x["strength"] for x in raters}
         # The lower grade stands. "not_rated" and "not_applicable" are not grades: they need agreement.
         lowest = min(given, key=GRADES.index) if given <= set(GRADES) else given.pop() if len(given) == 1 else None
@@ -88,6 +101,7 @@ def validate_subject(e, prior):
         require(isinstance(e["prediction_sha"], str) and SHA256.fullmatch(e["prediction_sha"]), "prediction_sha")
     elif kind == "resolved":
         require(isinstance(e["outcome"], str) and e["outcome"] in OUTCOMES, "outcome")
+        require("approved_by" not in e or e["approved_by"] == "owner", "approved_by")
         require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")
     elif kind == "superseded":
         require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")
@@ -332,7 +346,7 @@ def known(repo, ref, events, fact_id, at, about=None):
             for lang, ru in (("say_en", False), ("say_ru", True)):
                 part[lang] = check_quotations.verdict(fact, ru) + (check_quotations.say_text(fact, ru) or "")
         else:
-            part["wording"] = "not repeated: closed to outside use or not public since then, or wrong about someone else's work"
+            part["wording"] = "not repeated: closed to outside use or not public since then, wrong about someone else's work, or withheld by the editor of a list of changes"
         return part | period(events, cutoff, about, fact["external"])
 
     latest = max([at, *(e["recorded"] for e in events)])
@@ -342,10 +356,10 @@ def known(repo, ref, events, fact_id, at, about=None):
         # The wording that still stands is shown as it may be shown today. An older one is not repeated if the fact was
         # closed to outside use or left the public tree at any time since (ADR-0019 D5).
         same = row is rows[-1]
-        # Nor is an old wording that a list of changes marks as wrong about someone else's work.
-        others = any(isinstance(e, dict) and e.get("id") == fact_id and "others" in e
+        # Nor is an old wording that a list of changes marks as wrong about someone else's work, withholds or has cleaned.
+        kept_out = any(isinstance(e, dict) and e.get("id") == fact_id and ("others" in e or e.get("withheld") or e.get("redacted"))
                      for doc in release_diff.load(repo.root).values() if isinstance(doc, dict) for e in doc.get("entries") or [])
-        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or others))
+        out["then"] = shown(row, current[0] if same else row["fact"], at, same or not (row["closed"] or kept_out))
     return out
 
 
@@ -380,6 +394,7 @@ def history_levels(rows):
 def render(root, facts, public, out, write, tr):
     """Expose only permitted card IDs. No free-form source text is interpolated."""
     path = root / "brain/evidence-events.jsonl"
+    import check_quotations
     rows = journal(path)
     verify_prefix(path)
     items = {f["id"]: f for f in facts if (f["_e"], f["id"]) in public}
@@ -403,7 +418,7 @@ def render(root, facts, public, out, write, tr):
         visible_claims.add(key)
         index.append(f"- [`{key}`](evolution/{key}.md) · {state['evidence']} · {state['support']}")
         lines = [f"# {title} · {key}", "", f"[{title}](../evolution.md)", "",
-                 tr(f["say_en"], f["say_ru"]), "",
+                 tr(check_quotations.verdict(f) + f["say_en"], check_quotations.verdict(f, True) + f["say_ru"]), "",
                  record_dates(f, as_at, tr), "",
                  f"{state['evidence']} · "
                  f"{state['support']} · {state['external']} · {state['rank']}", "",
@@ -436,6 +451,8 @@ CHECKPOINTS = [
     (38803, "c7614d4964b5aaf37148be937f3be8d49bab3cef271172eefd6cf969120a74e2"),
     (39287, "847009bd5a3934c4bcd845b2cd9cd9d20b4d190700ce6e2ce11effde502e7083"),
     (39761, "302cb4a3dd61df98c54e2159d110f10ca89c636c0a3ea8bdf9642f23d1dcd5a0"),
+    (53817, "76cc9f718680756928eadff03d93a7356c17bee15a339ce8e2daba596b85e144"),
+    (56439, "02cf7836fca2b8ddae9da7b9a5a45fff075fbe3671d2eb6b405981c319611714"),
 ]
 
 

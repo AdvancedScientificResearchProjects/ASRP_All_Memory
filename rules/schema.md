@@ -71,7 +71,7 @@ Optional provenance fields ([ADR-0015](../decisions/ADR-0015-evidence-provenance
 A document alone adds zero series. Absence means unassessed. External replication requires separate review.
 `tools/gen_views.py` checks the graph against `brain/evidence.yaml` and generates the bilingual map and brief.
 
-Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
+Rules: `proven` is stored as a synonym of *documented* and is never shown to a reader as a status (`tools/fact_support.py`; export: `status_label`, `source_support`); it requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. In machine exports, `memory.json` `claim` and JSON-LD `text` carry the verdict and the correction for refuted facts, and a restriction for `external: no`. The original wording remains in YAML.
 Students' data, biodata, counterparty
 personal data — never (rules/memory-policy.md).
@@ -752,6 +752,11 @@ SHA публичного снимка и номер строки, отражён
 
 - `class: null` — класс ставит редактор (`by: editor`). Пока он пуст, версию нельзя внести в `changelog.yaml`.
 - `external: no` сейчас или в прошлом выпуске: старой формулировки нет. `external: no` сейчас: нет и причины, новая — с пометкой.
+- Если на одном языке показываемый текст не изменился, старой формулировки на нём нет: зачёркнутое предупреждение читается как снятое.
+- `withheld: true` ставит редактор, обычно по решению роли медицинской безопасности: старая формулировка скрыта, класс и причина
+  остаются; `views/corrections.md` в своих записях говорит, что она не повторяется, `evolution.py --fact` её не показывает.
+  Пометка сохраняется и при новой формулировке, пока редактор её не уберёт; `--redact` заменяет её на `redacted`. Ставить до
+  проверки чтением: добавленная позже меняет список, и нужна новая проверка или `--redact ID`.
 - Чужая работа: блок `others` со словом retracted, not_confirmed, disputed (`sides`) или not_verified, источником и датой;
   старая формулировка не повторяется, в выдаче класс `about_others` без статуса, вместо «опровергнуто» — слово из `others`.
   При `external: no` в `others` только слово.
@@ -781,3 +786,44 @@ SHA публичного снимка и номер строки, отражён
 До отправки: `--into release/V --base КОММИТ`. Прямую отправку в ветку CI не видит, поэтому перед публикацией обязательно
 `--head КОММИТ --version V`: публикуемый коммит (он должен быть извлечён, без правок)
 — это кандидат плюс верный результат.
+
+## 13. Реестр гипотез (ADR-0019 D4)
+
+`brain/hypotheses.yaml`: ключ `<карточка>.<n>`, у каждой карточки повестки не меньше одной записи. Текст предсказания остаётся
+в `tools/research_agenda.json`, исход — событие `resolved` (§ 11), а не поле.
+
+| Поле | Содержание |
+|---|---|
+| `about` | world — утверждение о природе или системе; record — проверка документа или таблицы |
+| `posed` | after_data или before_data. Для before_data нужен блок `registration`: `url` внешнего сервиса (не GitHub), `date` раньше `data_collection_start` |
+| `criterion` | came_true, failed, undetermined, каждый `{en, ru}`; вместе покрывают любой результат |
+| `resolves_when` | условие `{en, ru}`, никогда не дата |
+| `prediction_sha` | H([предсказание EN, предсказание RU]) карточки |
+| `studies`, `publications` | id фактов, серии, адреса графа; DOI |
+| `health` | true — исход одобряет владелец |
+
+- Событие `predicted` закрепляет запись: `revision` = H([prediction_sha, about, posed, criterion, resolves_when, registration, health]). Обе суммы печатает
+  `python3 tools/hypotheses.py --sha КАРТОЧКА.N`. Правка после этого — ошибка: нужна новая запись с номером n+1, а прежняя
+  получает `superseded`.
+- Исход ставит роль, которая не писала гипотезу и не проводила исследование. Он не меняет статус фактов и силу доказательства.
+  `by` события resolved не совпадает с `by` события predicted; при `health` нужно `approved_by: owner`.
+- Доля сбывшихся считается только для `about: world` вместе с `posed: before_data`, всегда со всеми числами, в том числе заменённых; процент — с десяти
+  исходов, undetermined остаётся в знаменателе. Страница — `views/hypotheses.md` (EN, RU).
+
+## 14. Сила доказательства (ADR-0019 D2)
+
+`features:` в `brain/evidence.yaml`, ключ `<серия>/<исход>`: форма и списки — стандарт знаний § 16.1, `claims` — id публичных
+фактов об эффекте. Список `series:` не меняется. Оценка — событие `rated` (§ 11), не поле.
+
+- Шкала: high, moderate, low, very_low, not_rated, not_applicable. Название: «оценка силы ASRP, по образцу GRADE».
+- Старт high для рандомизированного исследования с контролем, иначе low. В `rated` у каждого из `raters` есть `steps`: список
+  `{domain, change, reason, source}`. Вниз на 1–2 шага: risk_of_bias, inconsistency, indirectness, imprecision,
+  publication_bias. Вверх: large_effect, dose_response, opposing_confounding, и только если ничего не понижено.
+  Старт плюс шаги с учётом потолка должны дать `strength`. Для not_rated и not_applicable `steps` пуст.
+- Потолки проверяет `python3 tools/strength.py`: без независимого повтора (E4 по журналу на одном из `claims`: отозванный,
+  неудачный или не подтверждённый источником повтор не считается) — не выше moderate; авторы проверяют свою систему без контроля (в том числе not_reported) или со сломанным
+  ослеплением — very_low.
+- Оценка не меняет `status`, `external`, E-уровень и ранг. Факт входит только в один исход.
+- Новое определение исхода: в одной партии `revised` и новая `rated`, иначе ошибка.
+- `revision` для `rated` = H(`outcome`), печатает `python3 tools/strength.py --sha СЕРИЯ/ИСХОД`. Темы здоровья — ещё и роль
+  медицинской безопасности.

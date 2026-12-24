@@ -27,7 +27,7 @@ Selected public facts only. Series count distinct datasets, including indirect o
 
 ## All directions
 
-Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only proven facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
+Ladder: claimed (someone says so) -> documented (a primary document shows it) -> measured (the fact describes a measurement or a dataset with numbers; detected from wording, may be wrong) -> replicated (independently repeated). Only documented facts reach measured or replicated, and a verified external repeat takes precedence over wording. Text-based matches exclude negated wording. Rungs are derived by rule; refuted and open claims are listed apart. Rung wording is a sorting aid, not a verdict. Outside literature (not ASRP work) and neurons without a direction are not rated.
 
 | direction | claimed (stated) | documented | measured | replicated | open | refuted |
 |---|---|---|---|---|---|---|

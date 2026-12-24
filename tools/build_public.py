@@ -42,6 +42,7 @@ import grounds_state  # noqa: E402
 import brain_header  # noqa: E402
 import public_figures as PF  # noqa: E402
 import research_agenda  # noqa: E402
+import fact_support  # noqa: E402
 import project_events  # noqa: E402
 import source_links  # noqa: E402
 from fact_metadata import PROVENANCE_KEYS, SCHEMA_VERSION, fact_errors, provenance_coverage, fact_aliases  # noqa: E402
@@ -153,7 +154,8 @@ ROUTE = [
      [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
       ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
     ("What is planned, and what result would count?", "Что запланировано и какой результат будет засчитан?",
-     [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
+     [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md"),
+      ("Hypothesis registry", "Реестр гипотез", "views/hypotheses.md", "views/ru/hypotheses.md")]),
     ("What is open or refuted?", "Что открыто или опровергнуто?",
      [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
       ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md"),
@@ -499,7 +501,7 @@ def esc(s) -> str:
 
 
 def SW(lang: str, s: str) -> str:
-    """Display word of a status (ADR-0010 option c, pending the owner): the stored value `proven` shows as documented."""
+    """Display word of a status (ADR-0010 P4, owner 2026-12-21): the stored value `proven` is a synonym and shows as documented."""
     return PF.T[lang]["st"][s]
 
 
@@ -629,10 +631,10 @@ def readme(D: dict, lang: str) -> str:
         f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом."))
     out += ["", T(
         "> **How to read it.** *documented* means a primary document says so (path:line), not that the claim is true "
-        "(the data stores it as `proven`; the rename waits for the owner, ADR-0010). *stated* = someone says so.\n"
+        "(the data keeps `proven` as a compatibility synonym, ADR-0010). *stated* = someone says so.\n"
         f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_EN}.",
         "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка), а не что "
-        "утверждение верно (в данных хранится как `proven`; переименование ждёт владельца, ADR-0010). *заявлено* — так кто-то говорит.\n"
+        "утверждение верно (в данных остаётся совместимый синоним `proven`, ADR-0010). *заявлено* — так кто-то говорит.\n"
         f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_RU}."), ""]
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out.append("<!-- asrp.memory:passport -->")
@@ -1215,12 +1217,15 @@ def memory_json(D: dict) -> dict:
                         "direction": e.get("direction"), "status": e.get("status"), "home": e.get("home"),
                         "doi": e["_doi"], "facts": {s: D["cnt"][i][s] for s in STATUSES}, "degree": D["degree"][i],
                         "x": xy[0] if xy else None, "y": xy[1] if xy else None})
-    links = [{"from": l["from"], "to": l["to"], "type": l["type"], "status": l.get("status"), "source": open_text(l.get("source")),
+    links = [{"from": l["from"], "to": l["to"], "type": l["type"], "status": l.get("status"),
+              **({"status_label": SW("en", l["status"])} if l.get("status") in STATUSES else {}), "source": open_text(l.get("source")),
               "note": open_text(l.get("note")),
               **({"evidence": [open_text(x) for x in l["evidence"]]} if l.get("evidence") else {})} for l in D["strong"]]
     hyps = [{"from": l["from"], "to": l["to"], "kind": l.get("kind"), "weight": l.get("weight"),
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
     facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
+              "status_label": SW("en", x.get("status")), "source_support": support_of(x)[0],
+              "source_check_complete": support_of(x)[1],
               "source": open_text(x.get("source")),
               "as_of": str(x.get("as_of")), "checked": x["last_verified_at"], "external": x.get("external"),
               "last_verified_at": x["last_verified_at"], "next_review_at": x["next_review_at"],
@@ -1252,7 +1257,10 @@ def memory_json(D: dict) -> dict:
 FACT_FIELDS = {
     "id": "stable fact id <neuron>.<slug>. Cite a Git commit with the id for exact wording.",
     "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
-    "status": "proven = a document shows it (path:line); stated = someone says so; open = unclear; refuted = documents contradict",
+    "status": "stored value, kept for compatibility; show status_label. proven = documented: a document says so (path:line), not that the claim is true; stated = someone says so; open = unclear; refuted = documents contradict",
+    "status_label": "the word to show for status: documented | stated | open | refuted",
+    "source_support": "do the cited sources carry the claim, from the recorded checks: supports | partial | not_supported (not found in the part that was read; often an excerpt) | not_applicable | unknown (not checked, or not in full). It does not change the status",
+    "source_check_complete": "false when a cited source or a part of the claim was not read; partial with false is shown as not checked in full",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
     "source_state": "outside addresses of the fact: state at the last check (live, changed, moved, not_checked, refused, gone_with_capture, gone). It says nothing about the status",
     "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
@@ -1288,6 +1296,16 @@ def source_label(src) -> str:
     return public_cite(s)
 
 
+@functools.lru_cache(maxsize=None)
+def supports(root) -> dict:
+    return fact_support.load(root)
+
+
+def support_of(x) -> tuple:
+    """Recorded support of the cited sources; a fact without a verdict was not checked."""
+    return supports(ROOT).get(x["id"], fact_support.NOT_CHECKED)
+
+
 def canonical_fact_id(id_: str) -> str:
     return f"{GH}#f-{id_}"
 
@@ -1313,7 +1331,8 @@ def fact_pages(D: dict) -> dict:
         e = D["E"][i]
         L = [f"# {e['name']} — facts", "",
              f"Generated by `tools/build_public.py` from `brain/facts/{i}.yaml`; do not edit. Each fact keeps its anchor "
-             f"`#<fact-id>` across versions. Status `proven` means a document shows it, not that the claim is true. "
+             f"`#<fact-id>` across versions. Status *documented* means a document says so, not that the claim is true (the data keeps `proven` as a synonym). "
+             "**Source support** says whether the cited sources were read against the claim and carry it. "
              "Cite **as of** for the claim and date your answer by it. **Checked** is the date of the last check against the source. **Review schedule** tracks scheduling only. "
              "An `unverifiable` schedule can mean no review policy applies.", ""]
         frm = f"docs/facts/{i}.md"
@@ -1332,7 +1351,7 @@ def fact_pages(D: dict) -> dict:
                 if alias != x["id"]:
                     L.append(f'<a id="{alias}"></a>')
             L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
-                  f"- **Status:** {x.get('status')} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
+                  f"- **Status:** {SW('en', x.get('status'))} · **source support:** {fact_support.words(support_of(x))} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
                 L.append(f"- **{field.title()}:** {value}")
             if x.get("value") is not None:
@@ -1431,7 +1450,8 @@ def memory_jsonld(D: dict) -> dict:
                   "alternateName": f"asrp:fact/{x['id']}",
                   "sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"].get(x["id"], [])],
                   "isPartOf": {"@id": f"{GH}#memory-map"},
-                  "keywords": [f"status: {SW('en', x.get('status'))}", f"external use: {x.get('external')}"]})
+                  "keywords": [f"status: {SW('en', x.get('status'))}", f"source support: {fact_support.words(support_of(x))}",
+                               f"external use: {x.get('external')}"]})
     return {"@context": "https://schema.org", "@graph": g}
 
 
@@ -1529,6 +1549,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/hypotheses.md", "Hypothesis registry", "predictions with a rule for every outcome; which were fixed before the data; the share that came true"),
                          ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))

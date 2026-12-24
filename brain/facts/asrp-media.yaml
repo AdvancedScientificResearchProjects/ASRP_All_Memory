@@ -540,6 +540,8 @@ facts:
     they are interviews and explainers on dreams, UAP, physics and art.'
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.media/en
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -556,6 +558,8 @@ facts:
     scientists and research groups".
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.media/en/about
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -571,6 +575,8 @@ facts:
     in return for an internal currency that "can be spent on subscriptions and other projects".'
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.media/en
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21

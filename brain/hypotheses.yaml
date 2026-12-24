@@ -1,0 +1,658 @@
+# Hypothesis registry (ADR-0019 D4, rules/schema.md § 13): <agenda card>.<n>. The text of a prediction is in tools/research_agenda.json,
+# the outcome is a journal event `resolved`. An entry is frozen by its event `predicted`: a change is a new number.
+# All cards were written after the cited summaries had been seen, so every entry is after_data and none counts in the share.
+field.1:
+  about: record
+  posed: after_data
+  prediction_sha: 6281f11f6a29f73578fcc800301ecf143f5531039f9b00983f71a20e485af1e2
+  criterion:
+    came_true:
+      en: 'At least 2 of the three domains (yeast density, plasma choice, plant classification) have a qualifying external
+        table: independent source and dataset, the same primary contrast against control, and an adjusted interval wholly
+        above the null.'
+      ru: 'Хотя бы в 2 из трёх областей (плотность дрожжей, выбор по плазме, классификация растений) есть подходящая внешняя
+        таблица: независимые источник и массив, тот же первичный контраст с контролем и скорректированный интервал целиком
+        выше нулевого эффекта.'
+    failed:
+      en: Fewer than 2 domains qualify, even if every domain whose eligibility cannot be settled is counted as qualifying.
+      ru: Подходят менее 2 областей, даже если засчитать каждую область, пригодность которой установить нельзя.
+    undetermined:
+      en: Fewer than 2 domains clearly qualify, but counting the domains whose eligibility cannot be settled would give at
+        least 2.
+      ru: Явно подходят менее 2 областей, но с учётом областей, пригодность которых установить нельзя, их набралось бы не
+        менее 2.
+  resolves_when:
+    en: The set of public sources to be searched is fixed and every external table in it has been checked against the eligibility
+      conditions.
+    ru: Зафиксирован набор открытых источников для поиска, и каждая внешняя таблица в нём проверена по условиям отбора.
+  studies:
+  - hyperbolic-field.no-independent-replication
+  - pub-chrono-regulatory.self-verdict-not-proof
+  - pub-chrono-regulatory.scale-gap-radical-pair
+density.1:
+  about: record
+  posed: after_data
+  prediction_sha: 750d8a4d224609c30eccf823e732fe42f68b06e2b51e4d94fd7e2d220aa1a0b8
+  criterion:
+    came_true:
+      en: The pooled contrast 100 × (reported group mean / control mean − 1), computed from the printed values, lies in [82.5%,
+        83.5%).
+      ru: Объединённый контраст 100 × (опубликованное среднее группы / среднее контроля − 1), вычисленный по напечатанным
+        значениям, лежит в [82,5 %; 83,5 %).
+    failed:
+      en: That contrast lies below 82.5% or is 83.5% or higher.
+      ru: Этот контраст меньше 82,5 % или не меньше 83,5 %.
+    undetermined:
+      en: The means or cycle weights needed for the pooled contrast are missing, or their rounding does not allow the value
+        to be placed inside or outside the interval.
+      ru: Нет средних или весов циклов, нужных для объединённого контраста, либо из-за округления нельзя определить, попадает
+        ли значение в интервал.
+  resolves_when:
+    en: A public table gives the group and control means of the pooled contrast and the way the cycles are weighted.
+    ru: Открыта таблица со средними группы и контроля для объединённого контраста и со способом взвешивания циклов.
+  studies:
+  - pub-chrono-regulatory.yeast-numbers-and-negative
+  - hyperbolic-saccharomyces.counts-per-cycle
+  - hyperbolic-saccharomyces.c20-flip
+  - hyperbolic-saccharomyces.c20-prereg
+composition.1:
+  about: record
+  posed: after_data
+  prediction_sha: c0a8b4633fd1efc9c71fd8cff79f7f8cfe5695e70fccc36723bab52ccdbac591
+  criterion:
+    came_true:
+      en: The pooled and the common-weight median contrasts, each 100 × (group median / reference median − 1), are both non-zero
+        and have the same sign.
+      ru: Объединённый и взвешенный по общим долям контрасты медиан, каждый 100 × (медиана группы / медиана сравнения − 1),
+        оба не равны нулю и имеют один знак.
+    failed:
+      en: The two contrasts are both non-zero and have opposite signs.
+      ru: Оба контраста не равны нулю и имеют противоположные знаки.
+    undetermined:
+      en: Either contrast is unavailable or equal to zero, or rounding leaves its sign unclear.
+      ru: Один из контрастов недоступен или равен нулю, либо из-за округления его знак неясен.
+  resolves_when:
+    en: Public tables give both the pooled medians and the inputs for the common-weight medians.
+    ru: Открыты таблицы и с объединёнными медианами, и с исходными числами для медиан при общих весах.
+  studies:
+  - hyperbolic-saccharomyces.llm-median-crosscheck
+morphology.1:
+  about: record
+  posed: after_data
+  prediction_sha: 04c74acbd60557aad3100c74882097b759515cc88d2e5431f9430e6fcb201d6a
+  criterion:
+    came_true:
+      en: The area change vs control of the group singled out for a shape change, minus the smaller of the other two changes,
+        is below 0 pp.
+      ru: Изменение площади относительно контроля у группы, выделенной по изменению формы, минус меньшее из двух других изменений
+        ниже 0 п. п.
+    failed:
+      en: That difference is 0 pp or higher.
+      ru: Эта разность не меньше 0 п. п.
+    undetermined:
+      en: One of the three area changes is missing, or rounding does not allow the difference to be compared with 0 pp.
+      ru: Нет одного из трёх изменений площади, либо из-за округления нельзя сравнить разность с 0 п. п.
+  resolves_when:
+    en: A public final table gives the area change vs control for all three groups.
+    ru: Открыта итоговая таблица с изменением площади относительно контроля для всех трёх групп.
+  studies:
+  - hyperbolic-saccharomyces.morphometry-area
+  - pub-chrono-regulatory.yeast-numbers-and-negative
+plasma.1:
+  about: record
+  posed: after_data
+  prediction_sha: 1912e09298f3170e3b946be7b3dbaeedb41f44fb38b8c0ea7438b778b5b02068
+  criterion:
+    came_true:
+      en: The public record confirms the count of 11 out of 19 and the reference of 1/3, and the exact upper tail of Bin(19,
+        1/3) from 11 through 19 lies in [0.0265, 0.0275).
+      ru: Открытые записи подтверждают счёт 11 из 19 и уровень сравнения 1/3, и точный верхний хвост Bin(19, 1/3) от 11 до
+        19 лежит в [0,0265; 0,0275).
+    failed:
+      en: The public record confirms the count and the reference, and that tail lies below 0.0265 or is 0.0275 or higher.
+        This contradicts the exact-tail reconstruction only.
+      ru: Открытые записи подтверждают счёт и уровень сравнения, и этот хвост меньше 0,0265 или не меньше 0,0275. Это опровергает
+        только восстановление расчёта точным хвостом.
+    undetermined:
+      en: The public record does not allow the count of 11 out of 19 or the reference of 1/3 to be confirmed.
+      ru: По открытым записям нельзя подтвердить счёт 11 из 19 или уровень сравнения 1/3.
+  resolves_when:
+    en: The aggregate count and the reference level are public in a fixed version of the report.
+    ru: Сводный счёт и уровень сравнения открыты в зафиксированной версии отчёта.
+  studies:
+  - hyperbolic-blood-plasma.c19-pvalue
+  - hyperbolic-blood-plasma.comparative-llm-p-exact
+  - hyperbolic-blood-plasma.c19-multiplicity
+  - hyperbolic-blood-plasma.s-blp-3
+  health: true
+detector.1:
+  about: world
+  posed: after_data
+  prediction_sha: d57b244db0ab960a92b3c60bcdda7a92d3f18fe907605e185851496f6bbdd4f1
+  criterion:
+    came_true:
+      en: With a stated denominator that covers all reference-negative cases, FP / (FP + TN), or a published upper bound on
+        it, is 5% or less.
+      ru: При указанном знаменателе, который охватывает все действительно отрицательные случаи, FP / (FP + TN) или опубликованная
+        верхняя граница этой доли не больше 5 %.
+    failed:
+      en: With such a denominator, FP / (FP + TN), or a published lower bound on it, is above 5%.
+      ru: При таком же знаменателе FP / (FP + TN) или опубликованная нижняя граница этой доли больше 5 %.
+    undetermined:
+      en: 'Any other case: no such table or bound, an unclear or incomplete denominator, only a fraction among flagged results,
+        or values that do not place the rate on one side of 5%.'
+      ru: 'Любой другой случай: нет такой таблицы или границы, знаменатель неясен или неполон, дана только доля среди отмеченных
+        результатов, либо по значениям нельзя определить, по какую сторону от 5 % лежит доля.'
+  resolves_when:
+    en: A final confusion table for the reported negative controls, or a bound on the false-positive rate with a stated denominator,
+      is public.
+    ru: Открыта итоговая таблица ошибок по указанным отрицательным контролям или граница доли ложных срабатываний с указанным
+      знаменателем.
+  studies:
+  - hyperbolic-blood-plasma.c19-detector
+  health: true
+priming.1:
+  about: world
+  posed: after_data
+  prediction_sha: 7210254c44ed903b2368e845589c8345a9d2868c5f5d80ce6b0d41561406fd79
+  criterion:
+    came_true:
+      en: For the same reported category and model, with matched denominators and identical batches, the masked and disclosed
+        choice rates differ by no more than 5 pp.
+      ru: Для той же категории и модели при сопоставимых знаменателях и одинаковых партиях доли выбора при скрытых и открытых
+        метках различаются не более чем на 5 п. п.
+    failed:
+      en: Under the same matching conditions the two rates differ by more than 5 pp.
+      ru: При тех же условиях сопоставления две доли различаются более чем на 5 п. п.
+    undetermined:
+      en: The two rates or their denominators are missing, the batches are not shown to be identical, or rounding does not
+        allow the difference to be compared with 5 pp.
+      ru: Нет одной из долей или знаменателей, не показано, что партии одинаковы, либо из-за округления нельзя сравнить разницу
+        с 5 п. п.
+  resolves_when:
+    en: Public summary rows give masked and disclosed results for the same model and category with denominators and batch
+      identity.
+    ru: Открыты сводные строки со скрытыми и открытыми метками для той же модели и категории, со знаменателями и сведениями
+      о партиях.
+  studies:
+  - pub-chrono-regulatory.priming-finding
+  - hyperbolic-blood-plasma.c19-pvalue
+  health: true
+radish.1:
+  about: record
+  posed: after_data
+  prediction_sha: 8a126559cd4041179cb4d46fa5111f686a22be9505bb44a7409846c5af66c8c7
+  criterion:
+    came_true:
+      en: Both final summaries, panel and pixel, report a positive contrast against the control side.
+      ru: Обе итоговые сводки, по оценкам и по пикселям, сообщают положительный контраст относительно контрольной стороны.
+    failed:
+      en: At least one of the two final summaries, panel or pixel, is public and does not report a positive contrast against
+        the control side.
+      ru: Хотя бы одна из двух итоговых сводок, панели или пикселей, открыта и не сообщает положительного контраста относительно
+        контрольной стороны.
+    undetermined:
+      en: No public summary contradicts the prediction, but one of the two is not public or the direction of its contrast
+        cannot be established.
+      ru: Ни одна открытая сводка не противоречит предсказанию, но одна из двух не открыта или направление её контраста установить
+        нельзя.
+  resolves_when:
+    en: A signed pixel summary with its precision is public alongside the panel summary.
+    ru: Открыта пиксельная сводка со знаком и точностью вместе со сводкой оценок.
+  studies:
+  - hyperbolic-agricultural.s-agr-2
+frames.1:
+  about: world
+  posed: after_data
+  prediction_sha: 4d3c08fe3af0f3e6b211abfce15434f270e0eebe9d7df6556d26bc9eaf6f2e4c
+  criterion:
+    came_true:
+      en: On a documented disjoint test set with independent groups and reconciled labels, the mean of the class recalls is
+        0.90 or higher.
+      ru: В документированно непересекающейся проверочной выборке с независимыми группами и согласованными метками среднее
+        полнот по классам не меньше 0,90.
+    failed:
+      en: On such a test set the mean of the class recalls is below 0.90.
+      ru: В такой выборке среднее полнот по классам меньше 0,90.
+    undetermined:
+      en: No such test set with group-separated counts, reconciled labels and both recalls is public, or rounding does not
+        allow the value to be compared with 0.90.
+      ru: Не открыта такая выборка с числами по разделённым группам, согласованными метками и обеими полнотами, либо из-за
+        округления нельзя сравнить значение с 0,90.
+  resolves_when:
+    en: Final group-separated counts, reconciled labels and both class recalls are public.
+    ru: Открыты итоговые числа по разделённым группам, согласованные метки и полнота по обоим классам.
+  studies:
+  - hyperbolic-agricultural.s-agr-3
+  - hyperbolic-agricultural.microscopy-07-03-details
+plants.1:
+  about: record
+  posed: after_data
+  prediction_sha: cb6bf49c01f814d3bf50b54bb0806d5d7b0df6144910e95af3665618715d0417
+  criterion:
+    came_true:
+      en: In the published final table each of the 13 planned cells contains a numeric outcome with a denominator.
+      ru: В опубликованной итоговой таблице каждая из 13 запланированных ячеек содержит числовой результат со знаменателем.
+    failed:
+      en: A final table is published and at least one of the 13 planned cells lacks a numeric outcome with a denominator.
+      ru: Итоговая таблица опубликована, и хотя бы в одной из 13 запланированных ячеек нет числового результата со знаменателем.
+    undetermined:
+      en: No final table is public, or its cells cannot be matched to the 13 planned ones.
+      ru: Итоговая таблица не открыта, либо её ячейки нельзя сопоставить с 13 запланированными.
+  resolves_when:
+    en: A final table of the planned comparison is public.
+    ru: Открыта итоговая таблица запланированного сравнения.
+  studies:
+  - pub-chrono-regulatory.caveat-plants-rct-empty
+fish.1:
+  about: record
+  posed: after_data
+  prediction_sha: dbf848d253ad3d0cb98b5b3d9e09ff6489657d23453e5de9a18d9ef35a43710e
+  criterion:
+    came_true:
+      en: At least 1 cited published table has a designated endpoint and both group totals, including the control.
+      ru: Хотя бы 1 цитируемая опубликованная таблица содержит заданный показатель и итоги обеих групп, включая контроль.
+    failed:
+      en: The check of the fixed record finds no table that qualifies or whose eligibility is open.
+      ru: При проверке зафиксированной записи нет ни одной таблицы, которая подходит или пригодность которой остаётся неясной.
+    undetermined:
+      en: No table clearly qualifies, but the eligibility of at least one cited table cannot be settled.
+      ru: Ни одна таблица явно не подходит, но пригодность хотя бы одной цитируемой таблицы установить нельзя.
+  resolves_when:
+    en: The version of the record to be checked is fixed and all tables it cites are openly readable or listed as unavailable.
+    ru: Зафиксирована проверяемая версия записи, и все цитируемые в ней таблицы открыты для чтения или отмечены как недоступные.
+  studies:
+  - hyperbolic-fish-caviar.hub-readme-declared
+daat.1:
+  about: world
+  posed: after_data
+  prediction_sha: c8934dc0fccfe726baaa8e4abe458dd821c55229013dceda58c19b5ca97d7a56
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: more than 55% correct in masked, position-balanced two-option recognition
+        against a matched imitation.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: более 55 % верных ответов при замаскированном распознавании
+        из двух вариантов с уравненными позициями против подобранной имитации.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with correct and total counts.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть числа верных и всех ответов.
+  studies:
+  - hyperbolic-daat-crystal.first-appearance-crystal-chakras
+  - crystals-chakras-article-2025.no-conclusion-no-product
+  - crystals-chakras-article-2025.hyperbolic-fields-marked-hypothetical
+motifs.1:
+  about: record
+  posed: after_data
+  prediction_sha: 3125a6504cb696eddd1e35a3157766d37681da9583652e9780bdec1c4f0caff9
+  criterion:
+    came_true:
+      en: With matching reporting windows and fixed coding, (doors after / doors before) / (cars after / cars before) is 2
+        or higher.
+      ru: При совпадающих окнах отчётности и неизменном кодировании (двери после / двери до) / (машины после / машины до)
+        не меньше 2.
+    failed:
+      en: Under the same conditions this ratio is below 2.
+      ru: При тех же условиях это отношение меньше 2.
+    undetermined:
+      en: A count is missing, the ratio is undefined because of a zero, or matching windows and fixed coding are not documented.
+      ru: Нет одного из чисел, отношение не определено из-за нуля, либо не подтверждены совпадающие окна и неизменное кодирование.
+  resolves_when:
+    en: Public counts for both tags before and after come with their reporting windows and coding rules.
+    ru: Открыты числа по обеим меткам до и после вместе с окнами отчётности и правилами кодирования.
+  studies:
+  - pub-dream-synchronisation.tag-meme-table
+  - pub-dream-synchronisation.own-alternative-explanation
+  - pub-dream-synchronisation.model-limits-stated
+synchrony.1:
+  about: world
+  posed: after_data
+  prediction_sha: e39638db34de9f06e7503c7be25081c0e30b6a4fb7793b21e1a68f7d4cc8b594
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: the excess of same-night door-tag overlap over a one-night shift is higher
+        with shared viewing than with diary alone by at least 5 pp.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: превышение совпадения меток дверей в ту же ночь над сдвигом
+        на одну ночь при общем просмотре больше, чем при одном дневнике, не менее чем на 5 п. п.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with all four denominators, equal windows and blind coding.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть все четыре знаменателя, равные окна и слепое кодирование.
+  studies:
+  - pub-dream-synchronisation.tag-meme-table
+  - pub-dream-synchronisation.own-alternative-explanation
+lucidity.1:
+  about: record
+  posed: after_data
+  prediction_sha: aca79b7943c7554e5b8f7f72639b4be48bbf55868d9f68f09f29229291f6bca7
+  criterion:
+    came_true:
+      en: The two periods are reported in comparable terms, and the published share of lucid reports after, minus the share
+        before, is above 0 pp.
+      ru: Два периода описаны в сопоставимых показателях, и опубликованная доля отчётов об осознанных снах после минус доля
+        до больше 0 п. п.
+    failed:
+      en: The two periods are reported in comparable terms, and that difference is 0 pp or lower.
+      ru: Два периода описаны в сопоставимых показателях, и эта разность не больше 0 п. п.
+    undetermined:
+      en: Either share is missing, the two periods are not reported in comparable terms, or rounding leaves the sign of the
+        difference unclear.
+      ru: Нет одной из долей, два периода описаны несопоставимо, либо из-за округления знак разности неясен.
+  resolves_when:
+    en: Public comparable totals of lucid and all reports are available for both periods.
+    ru: Открыты сопоставимые итоги по осознанным и всем отчётам за оба периода.
+  studies:
+  - pub-dream-synchronisation.lucid-dreams-did-not-rise
+  health: true
+induction.1:
+  about: world
+  posed: after_data
+  prediction_sha: c2c832d9d42cfa5bc15928ee106c4c4038c09647a7e628807e26c86c700b7c1a
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: over the same 68-day window the share of starters reporting any lucid
+        dream exceeds the diary-only share by at least 5 pp.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: за одно и то же окно в 68 дней доля начавших, сообщивших хотя
+        бы об одном осознанном сне, превышает долю при одном дневнике не менее чем на 5 п. п.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with complete outcomes of all starters in both cohorts and
+      masked classification.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть полные исходы всех начавших в обеих когортах и замаскированная
+      классификация.
+  studies:
+  - pub-lucid-dreaming-induction.sample-and-dropout
+  - pub-lucid-dreaming-induction.control-group-is-dropouts
+  - pub-lucid-dreaming-induction.no-eeg-self-report
+  - pub-lucid-dreaming-induction.lucid-dream-counts-table2
+  health: true
+percentages.1:
+  about: record
+  posed: after_data
+  prediction_sha: 8439c83a7536acd6f94d208719ff450627fb8438c3b67e9488d030dae77a7b0f
+  criterion:
+    came_true:
+      en: All 12 published percentages agree with 100 × (after / before − 1) from their own rows, allowing half a last printed
+        unit on each input and output. The published direction gives the sign; for a reduction printed without a sign the
+        absolute values are compared.
+      ru: Все 12 опубликованных процентов согласуются с 100 × (после / до − 1) по своим строкам с допуском в половину последней
+        печатной единицы на каждом входе и выходе. Знак берётся из указанного в статье направления; для снижения, напечатанного
+        без знака, сравниваются модули.
+    failed:
+      en: For at least one row the allowed interval of the published percentage and that of the recomputed one do not overlap.
+        The published direction gives the sign; for a reduction printed without a sign the absolute values are compared.
+      ru: Хотя бы в одной строке допустимый интервал опубликованного процента не пересекается с интервалом пересчитанного.
+        Знак берётся из указанного в статье направления; для снижения, напечатанного без знака, сравниваются модули.
+    undetermined:
+      en: No row has disjoint intervals, but at least one row cannot be evaluated because a value is missing or the baseline
+        is zero.
+      ru: Ни в одной строке интервалы не расходятся, но хотя бы одну строку нельзя оценить из-за отсутствующего значения или
+        нулевого исходного уровня.
+  resolves_when:
+    en: All 12 rows with their before and after values are public in a fixed version.
+    ru: Все 12 строк со значениями до и после открыты в зафиксированной версии.
+  studies:
+  - pub-inspira-x-validation.c18-percent
+  - pub-inspira-x-validation.c18-design
+  health: true
+inspira.1:
+  about: world
+  posed: after_data
+  prediction_sha: 7087c912f94e696d5b1748a3b0112cd31a39cfcf88781991dcc760e703c97074
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: over 4 weeks the percentage decrease in mean respiratory rate, 100 × (1
+        − after / before), exceeds that of the concurrent control by at least 5 pp.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: за 4 недели процентное снижение средней частоты дыхания, 100
+        × (1 − после / до), больше, чем в одновременном контроле, не менее чем на 5 п. п.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with complete totals of both groups with positive baselines.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть полные итоги обеих групп с положительными исходными
+      значениями.
+  studies:
+  - pub-inspira-x-validation.c18-design
+  - pub-inspira-x-validation.no-device-signal-in-article
+  - pub-inspira-x-validation.c18-percent
+  health: true
+gfs.1:
+  about: world
+  posed: after_data
+  prediction_sha: e55642af13298b5ea4a94ef99440874d6e9b82594bd5ea37b27555763c428358
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: for dated pre-outcome forecasts on a held-out period, loss at the training-period
+        event rate minus model loss (mean squared probability error) is at least 0.02.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: для датированных прогнозов, сделанных до исхода, на отложенном
+        периоде ошибка по частоте события в обучающем периоде минус ошибка модели (средний квадрат ошибки вероятности) не
+        меньше 0,02.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with both losses and full coverage including misses.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть обе ошибки и полный охват, включая промахи.
+  studies:
+  - gfs.paper-2024-self-critique
+  - gfs.paper-2024-dream-count-breakdown
+gms.1:
+  about: world
+  posed: after_data
+  prediction_sha: 69c5339e2243769d76e141e32be5c7ab6426f3f4a450e655343c2a2ea4b590a6
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, at least 231 are clear wins. A win: on an unseen corpus, unweighted Cohen κ of two masked classifications
+        exceeds the mean κ under frequency-preserving label permutation by at least 0.10.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков не менее 231 явных успехов. Успех: на новом корпусе невзвешенная κ Коэна двух замаскированных классификаций
+        превышает среднюю κ при перестановке меток с сохранением частот не менее чем на 0,10.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 182.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 182.'
+    undetermined:
+      en: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 183–230 успехов, менее 318 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 318 eligible independent blocks are public, each with class margins and both κ values.
+    ru: Открыто не менее 318 подходящих независимых блоков, в каждом есть суммы по классам и оба значения κ.
+  studies:
+  - mental-object.first-in-papers
+  - research-hub.registry-8-families
+art.1:
+  about: world
+  posed: after_data
+  prediction_sha: 67441e83296f3b3ed4ecbd3b181d52f3246f258c9590436fc0c836ef76bed728
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, at least 231 are clear wins. A win: mean recall for two preassigned motif classes on unseen works with hidden
+        titles is at least 0.60.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков не менее 231 явных успехов. Успех: средняя полнота по двум заранее назначенным классам мотивов
+        на новых работах со скрытыми названиями не меньше 0,60.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 182.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 182.'
+    undetermined:
+      en: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 183–230 успехов, менее 318 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 318 eligible independent blocks are public, each with both class counts and near-duplicates excluded across
+      splits.
+    ru: Открыто не менее 318 подходящих независимых блоков, в каждом есть числа по обоим классам и исключение почти дубликатов
+      между разбиениями.
+  studies:
+  - mental-object.first-appearance
+  - research-hub.registry-8-families
+neuro.1:
+  about: world
+  posed: after_data
+  prediction_sha: 1d3fa8a876c78342e878e868fc8e2a94cc7219c0768d5525c1065f47e559738c
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, at least 231 are clear wins. A win: balanced accuracy on the same held-out group exceeds the prespecified
+        baseline for the same task by at least 5 pp, with no leakage or tuning on the test set.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков не менее 231 явных успехов. Успех: сбалансированная точность на той же отложенной группе превышает
+        заранее заданную базу для той же задачи не менее чем на 5 п. п. без утечки и настройки на проверочной выборке.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 182.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 182.'
+    undetermined:
+      en: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 183–230 успехов, менее 318 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 318 eligible independent blocks are public, each with class counts, masked outcome scoring and documented
+      group separation.
+    ru: Открыто не менее 318 подходящих независимых блоков, в каждом есть числа по классам, замаскированная оценка исходов
+      и описанное разделение групп.
+  studies:
+  - research-hub.registry-8-families
+  - pub-bci-neural-review.what-it-is
+  health: true
+ecp.1:
+  about: world
+  posed: after_data
+  prediction_sha: dffb1ddad7f831bd5a1cb6ce7429ac41550249e78508c3f86d047d3bdc6db72b
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, at least 226 are clear wins. A win: on a fixed attribute list with masked evaluation, the target exact-match
+        rate exceeds the mean decoy rate by at least 10 pp, partial matches counting as misses.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков не менее 226 явных успехов. Успех: на фиксированном списке признаков при замаскированной оценке
+        доля точных совпадений для цели превышает среднюю для ложных целей не менее чем на 10 п. п., частичные совпадения
+        считаются промахами.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 174.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 333 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 174.'
+    undetermined:
+      en: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 175–225 успехов, менее 333 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 333 eligible independent blocks are public, each with target and decoy scores and documented independence.
+    ru: Открыто не менее 333 подходящих независимых блоков, в каждом есть оценки цели и ложных целей и подтверждённая независимость.
+  studies:
+  - uap-reverse-engineering.s-uap-1
+artifact.1:
+  about: record
+  posed: after_data
+  prediction_sha: 9256338907014370a75734647220f13bc49f8eb51daacc419089eee4d756d626
+  criterion:
+    came_true:
+      en: The published score minus the highest of the 5 reference scores is above 0.
+      ru: Опубликованная оценка минус наибольшая из 5 эталонных оценок выше 0.
+    failed:
+      en: That gap is 0 or lower.
+      ru: Эта разность не выше 0.
+    undetermined:
+      en: The score or one of the 5 reference scores is missing, the scores are not matched, or rounding leaves the sign of
+        the gap unclear.
+      ru: Нет самой оценки или одной из 5 эталонных, оценки несопоставимы, либо из-за округления знак разности неясен.
+  resolves_when:
+    en: A matched table with the score and all 5 reference scores is public.
+    ru: Открыта согласованная таблица с оценкой и всеми 5 эталонными оценками.
+  studies:
+  - uap-reverse-engineering.control-test-numbers
+  - uap-reverse-engineering.ai-control-2026-04-09
+  - uap-reverse-engineering.s-uap-2
+  - uap-reverse-engineering.s-uap-3
+qtdsa.1:
+  about: world
+  posed: after_data
+  prediction_sha: 594a4417c43c30527efeb91e292f067b75cd6cedd9b05181a049050a5ac72fe3
+  criterion:
+    came_true:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, at least 231 are clear wins. A win: the mean recall of stable and unstable windows against independent masked
+        reference labels is at least 0.75, with a fixed decision rule and no overlap with training.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков не менее 231 явных успехов. Успех: средняя полнота по устойчивым и неустойчивым окнам относительно
+        независимых замаскированных эталонных меток не меньше 0,75 при фиксированном правиле решения и без пересечения с обучением.'
+    failed:
+      en: 'With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent
+        blocks, clear wins plus blocks left open by rounding number no more than 182.'
+      ru: 'При документированной независимости, одном правиле оценки и без отбора по результатам: среди первых 318 подходящих
+        независимых блоков явных успехов вместе с блоками, неясными из-за округления, не более 182.'
+    undetermined:
+      en: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or
+        selection on results.
+      ru: Любой другой случай, в том числе 183–230 успехов, менее 318 подходящих блоков, неясная независимость, разные способы
+        оценки или отбор по результатам.
+  resolves_when:
+    en: At least 318 eligible independent blocks are public, each with both denominators.
+    ru: Открыто не менее 318 подходящих независимых блоков, в каждом есть оба знаменателя.
+  studies:
+  - qtdsa.self-stated-limits
+  - qtdsa.showcase-files-2026-11

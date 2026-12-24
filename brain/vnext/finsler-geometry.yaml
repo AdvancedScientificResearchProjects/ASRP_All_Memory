@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-5ced8bfc1d2c66841d5bc6fbd959aff4ca1df149d99dfa261d0bd7b0e50d198c: https://arcanum12th.education/en/courses/c41fafce-46da-4e29-a2ae-d433290ef362
   s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d: ext/ASRP_Courses_Catalog/data/courses/finsler-geometry.yaml:6
   s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81: ext/ASRP_Courses_Catalog/data/courses/finsler-geometry.yaml:10
   s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff: ext/ASRP_Courses_Catalog/data/courses/finsler-geometry.yaml:46
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: finsler-geometry.catalogue-card-2026-07-09
-  revision: cf87af844377ab2048a9baa7a21bae0900f2bc27de4a3883fcf1617212bb51df
+  revision: 9a1a93bfb077c7e355ea5a248b3ee228eca0e68b1c55aa4e4d3d2d5f556a95a4
   order:
   - id
   - claim
@@ -56,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-5ced8bfc1d2c66841d5bc6fbd959aff4ca1df149d99dfa261d0bd7b0e50d198c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,4 +145,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 4d8f23786bb481b6a055a348f90130fc71f5fdee4f7acc2895a2bca3a24a9fd5
+checksum: 643e426e95d0f69a8fb6c22f5016bb80db58a80087902977116f0e4a64f22d1b

@@ -454,7 +454,8 @@ facts:
   basis: ASRP document (website)
   source: closed ASRP materials
   also:
-  - closed ASRP materials
+  - https://asrp.tech/en/researches
+  - https://asrp.tech/en/projects
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat

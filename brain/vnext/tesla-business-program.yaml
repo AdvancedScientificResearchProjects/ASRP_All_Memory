@@ -8,10 +8,11 @@ metadata:
   entity: tesla-business-program
   visibility: public
 sources:
+  s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: tesla-business-program.accreditation
-  revision: 8c7b82dd152ceff654187dc1f0b1560f4ff3fa0632b2093e3b30b879cb24e234
+  revision: 34d5bb1c5259481a6e80d4186074ac7ea1dede66c2df053af0075c69c63bcdbf
   order:
   - id
   - claim
@@ -42,10 +43,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -99,4 +100,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 158ae8fb057044d79eb7b83513d01b70f0640279a4e85c911ea9150a51b7d851
+checksum: 7666e9951417d2d22084e39562c51647f12b7923baecb9344ba9c81e76537de8
