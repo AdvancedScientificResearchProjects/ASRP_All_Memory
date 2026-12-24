@@ -61,17 +61,17 @@ HUMAN = {
         r"|blood|plasma|coagul|cancer|tumou?r|depress|anxiety|insomnia|epilep|pregnan|dosage|\bdos(?:e|es|ing)\b|\bdrugs?\b|pharma|contraindic|adverse|side effect"
         r"|breath|body-building|virus|viral|infect|bacteri|vaccin|\bpain|doctor|physician|nurse|hospital|surg(?:ery|ical|eon)|heart|cardi|stress|mortality|\bdeaths?\b|suicid"
         r"|ptsd|trauma|injur|wound|diabet|insulin|glucose|cholesterol|hormon|covid|pandemic|epidemi|immun|allerg|inflamm|toxic|fever|psychiatr|mental|dementia|alzheimer|parkinson"
-        r"|autis|stroke|kidney|\bliver\b|\blungs?\b|nutrition|\bdiets?\b"
+        r"|autis|stroke|\beeg\b|electroencephalogra|kidney|\bliver\b|\blungs?\b|nutrition|\bdiets?\b"
         r"|здоров|медиц|клини[кч]|болезн|заболев|расстройств|пациент|терапи|лечен|лечеб|лечит|вылеч|излеч|исцел|диагно|симптом|синдром|патолог|кров|плазм|коагул|онколог|опухол"
         r"|\bрак(?:а|ом|у|е)?\b|депресс|тревожн|бессонниц|эпилеп|беремен|дозиров|\bдоз[аыуе]?\b|препарат|лекарств|фарма|противопоказ|побочн|дыхан|дыхат|бодибилдинг|вирус|инфекц|инфицир"
         r"|заражен|бактери|вакцин|\bбол(?:ь|и|ью|ей|ям|ями|ях|ит|ят)\b|болев|\bбольн(?:ой|ого|ому|ым|ые|ых|ая|иц)|врач|доктор|госпитал|хирург|сердц|сердеч|кардио|стресс|смертн|\bсмерт[ьи]"
-        r"|суицид|птср|травм|ранени|диабет|инсулин|глюкоз|холестерин|гормон|ковид|пандеми|эпидеми|иммун|аллерг|воспал|токсич|психиатр|психическ|деменц|аутизм|инсульт|питани|диет", re.I),
+        r"|суицид|птср|травм|ранени|диабет|инсулин|глюкоз|холестерин|гормон|ковид|пандеми|эпидеми|иммун|аллерг|воспал|токсич|психиатр|психическ|деменц|аутизм|инсульт|\bээг\b|электроэнцефал|питани|диет", re.I),
     "patents": re.compile(
         r"patent|\bpct\b|\bwipo\b|application:|invention|inventor|licen[cs]|royalt|intellectual property|trademark|copyright|utility model|\bfiled\b|\bfilings?\b"
         r"|патент|изобрет|лиценз|роялти|заявк|заявок|интеллектуальн\w* собственн|товарн\w* знак|полезн\w* модел|авторск\w* прав|правообладател", re.I),
     "money": re.compile(
         r"[$€₸£¥₽]|\b(?:usd|eur|kzt|rub|rubles?|dollars?|euros?|tenge|pric(?:e|es|ed|ing)|costs?|fees?|paid|pay|pays|paying|payments?|salar(?:y|ies)|wages?|invest\w*|fund\w*|grants?"
-        r"|budget\w*|revenue\w*|income|earn\w*|donat\w*|discount\w*|financ\w*|tariff\w*|money|cash|profit\w*|sales|loans?|debts?|expens\w*|sponsor\w*|subsid\w*|commercial\w*|tax(?:es)?|banks?)\b"
+        r"|budget\w*|revenue\w*|income|earn\w*|donat\w*|discount\w*|financ\w*|tariff\w*|money|cash|profit\w*|sales|loans?|debts?|expens\w*|sponsor\w*|subsid\w*|commerc\w*|tax(?:es)?|banks?)\b"
         r"|\bцен(?:а|ы|е|у|ой|ам|ами|ах)?\b|стоимост|\bстоит \d|оплат|плат[её]ж|плата\b|платн|рубл|\bруб\b|тенге|доллар|\bевро\b|инвест|финанс|\bгрант|бюджет|выручк|донат|скидк|деньг|денеж"
         r"|зарплат|прибыл|кредит|\bзайм|\bдолг(?:а|и|ов|ом)?\b|налог|субсид|спонсор|доход|расход|валют|\bбанк|коммер[чц]", re.I),
 }
@@ -268,12 +268,8 @@ def fragment(cfg, g, corner, tree):
         if old is None or "pin" in x and "pin" not in old:      # one link written in two records is one link
             edges[link_id(x)] = x
     data = G.load_yaml(tree.read("rules/id-aliases.yaml" if corner == "memory" else "knowledge/grounds.yaml"))
-    if corner == "memory":
-        gone = {str(r.get("id")): r.get("superseded_by") for r in data if isinstance(r, dict) and r.get("kind") == "fact"} if isinstance(data, list) else {}
-    else:
-        gone = {str(r["id"]): r.get("replaced_by") for r in data.get("retired") or []}
-    retired = {pre + i: G.address(cfg, corner, by) if by and (":" in str(by) or corner != "memory") else pre + str(by) if by else None
-               for i, by in gone.items()}
+    retired = G.fact_aliases(cfg, data) if corner == "memory" else \
+        {pre + str(r["id"]): G.address(cfg, corner, r["replaced_by"]) if r.get("replaced_by") else None for r in data.get("retired") or []}
     return {"nodes": nodes, "edges": edges, "retired": retired, "files": [p for p in records if lines.count(p)]}
 
 
@@ -382,24 +378,13 @@ def _classes(cfg, raw, e):
     return out
 
 
-def heir(k, nodes, step):
-    """The living record at the end of a chain of replacements; None when the chain ends nowhere or in itself."""
-    seen = set()
-    while k and k not in nodes:
-        if k in seen:
-            return None
-        seen.add(k)
-        k = step(k)
-    return k or None
-
-
 def raw_state(cfg, frags, inputs, pins=None):
     """The public form of the state, without anything computed. Only what is linked or is a statement is kept."""
     nodes, retired, edges, keep = {}, {}, [], set()
     for f in frags.values():
         nodes.update(f["nodes"])
         retired.update(f["retired"])
-    retired = {k: heir(k, nodes, retired.get) for k in retired}      # a replacement may be replaced as well
+    retired = {k: G.heir(k, nodes, retired.get) for k in retired}      # a replacement may be replaced as well
     for c, f in frags.items():
         for e in f["edges"].values():
             e, t = dict(e), e.get("target")
@@ -967,6 +952,7 @@ def gate(cfg, state, texts):
     none of its addresses. (Paths need no look: they were found in the tree of a public repository.)"""
     refs = sum(len(cfg.lists.refs(x)) for n in state["nodes"].values() for x in n.get("outside") or [])
     public_ids = {k.split(":", 1)[1] for k in state["nodes"]}
+    public_ids |= {Path(p).stem for p in state["inputs"].get("memory", {}).get("files") or [] if p.startswith("brain/facts/")}  # neurons with public facts
     f = cfg.memory / "private/brain/closed-grounds.yaml"
     if f.exists():
         for v in (G.load_yaml(f.read_text(encoding="utf-8")).get("keys") or {}).values():
