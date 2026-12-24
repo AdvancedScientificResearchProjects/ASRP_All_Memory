@@ -3,12 +3,16 @@
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """ADR-0014 step 5: consumer stand. Every consumer of brain/facts on the v2 tree and on the tree whose brain/facts is emit(copy).
 
-  python3 tools/vnext_harness.py [--only NAME[,NAME]] [--skip NAME[,NAME]] [--keep] [--json]
+  python3 tools/vnext_harness.py [--only NAME[,NAME]] [--skip NAME[,NAME]] [--source REL=PATH ...] [--hub SLUG=PATH ...] [--keep] [--json]
 
 Local only, not in CI (two build_public runs, two unittest runs, 2 x 52 recall queries). Read-only for the repository: it works in two
-temporary copies of the tracked files (no private/, no submodule contents), each with its own throw-away git repo (page_drift needs git).
+temporary `git clone --shared` copies (full history, so conflicts_index finds its commits) with the tracked working-tree files laid over
+them (no private/); sources/ is empty unless `--source REL=PATH` copies a read-only checkout (REL under sources/, e.g.
+science-documents=/path/to/clone at its pinned SHA; never init submodules in the memory clone). `--hub SLUG=PATH` adds import_corners --content,
+which writes brain/facts: it needs the generated-block markers that emit does not keep (YAML comments are lost).
 The second copy gets `vnext_corpus.py --emit --out` over brain/facts. Each consumer runs in both copies; compared byte for byte:
 stdout+stderr (copy root masked), exit code, and every file the consumer created or changed (brain/facts is out of the comparison).
+A row says "identical" only as a comparison; it adds "not exercised" when the consumer failed or did no work on the v2 side (exit code shown).
 Exit 0 when every consumer is identical, 1 on any diff. Consumers that read raw YAML bytes show up as diffs: that is the point.
 """
 import argparse
@@ -47,15 +51,13 @@ def mask(text: str, *roots) -> str:
 
 
 def snapshot(tree: Path) -> dict:
-    """path -> sha256 of every file under tree, minus .git, __pycache__ and brain/facts (the intended difference)."""
+    """path -> sha256 of every file under tree, minus .git and __pycache__. brain/facts is included: each side is diffed against its own start."""
     out = {}
     for dp, dn, fn in os.walk(tree):
         dn[:] = sorted(d for d in dn if d not in SKIP_DIRS)
         for f in sorted(fn):
             p = Path(dp) / f
             rel = p.relative_to(tree).as_posix()
-            if rel.startswith("brain/facts/"):
-                continue
             out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
     return out
 
@@ -73,33 +75,61 @@ def unittest_summary(text: str) -> str:
     return "\n".join(re.sub(r" in [\d.]+s", "", ln) for ln in keep)
 
 
+EMPTY = {"coverage": re.compile(r"files=0\b")}  # consumers whose output shows they looked at nothing
+
+
+def exercised(name: str, r: dict) -> str:
+    """'' when the consumer really ran on the v2 side, else the reason it did not."""
+    if r["rc"] != 0:
+        return f"v2 exit {r['rc']}"
+    if name in EMPTY and EMPTY[name].search(r["out"]):
+        return "no input found (files=0)"
+    return ""
+
+
+def env_errors(r: dict) -> list:
+    """FAIL/ERROR lines of a unittest summary (other consumers print none, or the same on both sides)."""
+    return sorted(x for x in r["out"].splitlines() if x.startswith(("FAIL:", "ERROR:")))
+
+
 def compare(base: dict, emit: dict) -> list:
-    """base/emit: consumer -> {"rc", "out", "files"}. Returns rows (consumer, 'identical' | first difference)."""
+    """base/emit: consumer -> {"rc", "out", "files"}. Returns rows (consumer, 'identical' | first difference), with a not-exercised note."""
     rows = []
-    for name in base:
-        a, b = base[name], emit.get(name)
-        if b is None:
-            rows.append((name, "not run on the emitted tree"))
-        elif a["rc"] != b["rc"]:
-            rows.append((name, f"exit code {a['rc']} vs {b['rc']}"))
-        elif a["out"] != b["out"]:
-            la, lb = a["out"].splitlines(), b["out"].splitlines()
-            fa, fb = {x for x in la if x.startswith(("FAIL:", "ERROR:"))}, {x for x in lb if x.startswith(("FAIL:", "ERROR:"))}
-            if fa != fb:  # unittest: name the tests that fail on one side only
-                rows.append((name, f"failing tests differ; only v2: {sorted(fa - fb)}; only emit: {sorted(fb - fa)}"))
-                continue
-            i = next((i for i in range(max(len(la), len(lb))) if (la[i:i + 1] != lb[i:i + 1])), 0)
-            rows.append((name, f"stdout differs at line {i + 1}: {(la[i:i + 1] or ['<eof>'])[0][:80]!r} vs {(lb[i:i + 1] or ['<eof>'])[0][:80]!r}"))
-        elif a["files"] != b["files"]:
-            bad = sorted(k for k in set(a["files"]) | set(b["files"]) if a["files"].get(k, "-") != b["files"].get(k, "-"))
-            rows.append((name, f"{len(bad)} file(s) differ, first: {bad[0]}"))
-        else:
-            rows.append((name, "identical"))
+    for name, v, note in _compare(base, emit):
+        rows.append((name, v + (f" (NOT EXERCISED: {note})" if note and v == "identical" else (f" [v2 side: {note}]" if note else ""))))
     return rows
 
 
-def make_tree(dst: Path):
-    """Copy of the tracked regular files of ROOT (working-tree content; no private/, no submodule contents) + a throw-away git repo."""
+def _compare(base: dict, emit: dict) -> list:
+    rows = []
+    for name in base:
+        a, b = base[name], emit.get(name)
+        note = exercised(name, a)
+        if name == "unittest" and a["rc"] != 0 and env_errors(a) == env_errors(b or {"out": ""}):
+            note += f"; failing on both sides: {env_errors(a)}"
+        if b is None:
+            rows.append((name, "not run on the emitted tree", note))
+        elif set(env_errors(a)) != set(env_errors(b)):  # unittest: name the tests that fail on one side only
+            fa, fb = set(env_errors(a)), set(env_errors(b))
+            rows.append((name, f"exit code {a['rc']} vs {b['rc']}; failing tests differ; only v2: {sorted(fa - fb)}; only emit: {sorted(fb - fa)}", note))
+        elif a["rc"] != b["rc"]:
+            rows.append((name, f"exit code {a['rc']} vs {b['rc']}", note))
+        elif a["out"] != b["out"]:
+            la, lb = a["out"].splitlines(), b["out"].splitlines()
+            i = next((i for i in range(max(len(la), len(lb))) if (la[i:i + 1] != lb[i:i + 1])), 0)
+            rows.append((name, f"stdout differs at line {i + 1}: {(la[i:i + 1] or ['<eof>'])[0][:80]!r} vs {(lb[i:i + 1] or ['<eof>'])[0][:80]!r}", note))
+        elif a["files"] != b["files"]:
+            bad = sorted(k for k in set(a["files"]) | set(b["files"]) if a["files"].get(k, "-") != b["files"].get(k, "-"))
+            rows.append((name, f"{len(bad)} file(s) differ, first: {bad[0]}", note))
+        else:
+            rows.append((name, "identical", note))
+    return rows
+
+
+def make_tree(dst: Path, sources: dict):
+    """`git clone --shared` of ROOT (history present), the tracked working-tree files of ROOT laid over it (no private/, no submodule
+    contents), copies of read-only source checkouts under sources/, one commit "stand" on top so that HEAD is the starting state."""
+    subprocess.run(["git", "clone", "-q", "--shared", "--no-checkout", str(ROOT), str(dst)], check=True, capture_output=True)
     names = subprocess.run(["git", "-C", str(ROOT), "ls-files", "-z"], capture_output=True, check=True).stdout.split(b"\0")
     for n in filter(None, names):
         rel = n.decode()
@@ -109,10 +139,13 @@ def make_tree(dst: Path):
         if src.is_file() and not src.is_symlink():
             (dst / rel).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, dst / rel)
+    for rel, path in sources.items():
+        target = dst / "sources" / rel   # a copy: git refuses a symlink where a submodule path is expected
+        shutil.copytree(Path(path).resolve(), target, ignore=shutil.ignore_patterns(".git"))
     g = ["git", "-C", str(dst), "-c", "user.name=harness", "-c", "user.email=harness@localhost"]
-    subprocess.run(["git", "-C", str(dst), "init", "-q"], check=True)
-    subprocess.run([*g, "add", "-A"], check=True)
-    subprocess.run([*g, "commit", "-q", "-m", "stand"], check=True, capture_output=True)
+    subprocess.run([*g, "read-tree", "HEAD"], check=True)
+    subprocess.run([*g, "add", "-A", "--", ".", ":!sources", ":!private"], check=True)
+    subprocess.run([*g, "commit", "-q", "--allow-empty", "-m", "stand"], check=True, capture_output=True)
 
 
 def run(argv, tree: Path, tmp: Path, env_extra: dict):
@@ -120,7 +153,7 @@ def run(argv, tree: Path, tmp: Path, env_extra: dict):
     argv = [a.replace("{tmp}", str(tmp)) for a in argv]
     if argv[0].endswith(".py"):
         argv = [sys.executable, *argv]
-    r = subprocess.run(argv, cwd=tree, env=env, capture_output=True, text=True, errors="replace")
+    r = subprocess.run(argv, cwd=tree, env=env, capture_output=True, text=True, errors="replace", stdin=subprocess.DEVNULL)
     return r.returncode, mask(r.stdout + r.stderr, tree, tmp)
 
 
@@ -145,19 +178,23 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--only", default="")
     ap.add_argument("--skip", default="")
+    ap.add_argument("--source", action="append", default=[], metavar="REL=PATH", help="read-only checkout copied to sources/REL (pinned SHA, not a submodule of the memory clone)")
+    ap.add_argument("--hub", action="append", default=[], metavar="SLUG=PATH", help="also run import_corners --content SLUG=PATH (writes brain/facts)")
     ap.add_argument("--keep", action="store_true", help="keep the temporary trees and print their path")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     only = {x for x in a.only.split(",") if x}
     skip = {x for x in a.skip.split(",") if x}
-    todo = [c for c in CONSUMERS if (not only or c[0] in only) and c[0] not in skip]
+    consumers = CONSUMERS + ([("import_corners --content", ["tools/import_corners.py", "--content", *[f"{k}={Path(v).resolve()}" for k, v in (x.split("=", 1) for x in a.hub)]], {})] if a.hub else [])
+    sources = dict(x.split("=", 1) for x in a.source)
+    todo = [c for c in consumers if (not only or c[0] in only) and c[0] not in skip]
     tmp = Path(tempfile.mkdtemp(prefix="vnext-harness-"))
     try:
         (tmp / "home").mkdir()
         trees = {"v2": tmp / "v2", "emit": tmp / "emit"}
         for t in trees.values():
             t.mkdir()
-            make_tree(t)
+            make_tree(t, sources)
         out = tmp / "emitted"
         r = subprocess.run([sys.executable, "tools/vnext_corpus.py", "--emit", "--out", str(out)], cwd=ROOT, capture_output=True, text=True)
         print("emit:", (r.stdout.strip().splitlines() or [r.stderr.strip()])[-1], file=sys.stderr)
