@@ -50,8 +50,8 @@ statements:
     source:
       source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -102,8 +102,8 @@ statements:
     source:
       source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -115,4 +115,4 @@ statements:
       publisher: tproger.ru
       archive: unknown
     basis: press (fetched 2026-11-21)
-checksum: 987b649d1776a91aa6ebd209dd534a0be89a657b2671b7836ad4735ed75126bc
+checksum: 8b3d2dbdefc0d299d34d279d389f9ddbc3a327a012da2743702cc6d8b790c94c

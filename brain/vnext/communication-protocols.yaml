@@ -52,14 +52,14 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,4 +144,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: a300ac00a35b58c1139e6400d8fb93490027a60b8cad1e4df8633c20cf41ebcd
+checksum: 88bd63809eb38cb13a9d64f0ef4c1040002e697a3cce88008652e03e25363090

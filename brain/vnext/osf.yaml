@@ -50,7 +50,7 @@ statements:
     - source_id: s-c7fd5411f678255524ecab06589bf2ff5e1bb16d409a46b036c281ff46d14455
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -59,4 +59,4 @@ statements:
   extensions:
     note: 'New version 2026-12-21 (round 3 verify, top-5 #2): OSF API record: category project, registration false, created
       2026-03-28.'
-checksum: 449071dc91f66583fa272cb3a269fc0875dc3e65e06b2c4bd416fc02a882831b
+checksum: 98f6b37632847dffc336b0fe2352b5f1883c9c095c0c737f2e217e4db20d03e0

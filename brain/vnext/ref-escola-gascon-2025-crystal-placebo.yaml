@@ -56,7 +56,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -103,20 +103,20 @@ statements:
       source_id: s-46aeeb49bc33382795f583b898cf2608cbf0e29dc3034752ed4369cdc5a6ff62
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9bb72e8c1d7bb185522ee3b4fef97e01ef60e2c02c1ae5b6b6dc24d819a87764
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -206,7 +206,7 @@ statements:
       source_id: s-46aeeb49bc33382795f583b898cf2608cbf0e29dc3034752ed4369cdc5a6ff62
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -216,4 +216,4 @@ statements:
     basis: full text (Europe PMC open text, claim-bearing sections)
     note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14).
-checksum: a89ec183081e4c6334e573ea8a4faa76749ad3270c3aba36c7fe211f78e35e93
+checksum: cdc2018ed11cb06558b9b78d5ceb8c30c6db7ee237ea5174c80299b091ad59b2

@@ -46,14 +46,14 @@ statements:
       source_id: s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -96,7 +96,7 @@ statements:
       source_id: s-aa66a78f791880983bfe68054327a5af6ecd089e1e5653fc9ed0d2fe7339e8ab
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -108,4 +108,4 @@ statements:
       publisher: Ovid Technologies (Wolters Kluwer Health)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: a9b7d53b2a2ea0700070d89a8267a1132ecd140d4f5f320106f2b5367764d262
+checksum: 4e58517e4a5e3f905580489984bf2f0388b8526089c19bf1800de05c2212d9b4

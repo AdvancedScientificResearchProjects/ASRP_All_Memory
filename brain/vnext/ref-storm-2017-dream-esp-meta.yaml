@@ -48,7 +48,7 @@ statements:
       source_id: s-db555df8fba642c14515437deb54886e25661860b7e8106a36db006c136dbc8c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -62,4 +62,4 @@ statements:
     note: Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
       do not cite its figure. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held
       the copy is private (ADR-0009 D4, A14).
-checksum: 556045fda56138714b034e39164e9dd83d7a84dafc81fc268d7363d640147775
+checksum: 2472dbc3fab81b836a8cf57145968c41d5c2ec03ddeed9892745529d891d4959

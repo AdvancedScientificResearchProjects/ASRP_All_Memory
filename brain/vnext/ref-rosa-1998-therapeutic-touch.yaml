@@ -47,14 +47,14 @@ statements:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -99,14 +99,14 @@ statements:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-dc39da18342a04fc24fef2f9eb66b9259d9b82059cf585f1a120c00e41238051
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -149,7 +149,7 @@ statements:
       source_id: s-bbed602437fa382b7d2edba01a1dafe615bc4a821a06b0ea483473f00d7198e6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -161,4 +161,4 @@ statements:
       publisher: American Medical Association (AMA)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: eeeeddde04c127db013a2091c1a859443d7bddf6b2548c9be5be7c997d7e43bf
+checksum: a03f33277f8458e2e495e6eff927fffb910b5b3621817f8cd0796d1e370d4c82

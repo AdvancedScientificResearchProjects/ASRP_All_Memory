@@ -42,7 +42,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -53,4 +53,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: cffe6f085c5a23a75877b16dd4d1332105601545741b4720b2b0ba5e66b58049
+checksum: 43c9619b32df5c0d66ef77dba1a13026b5f1f187bb6c2ab5a3f62021f441625e
