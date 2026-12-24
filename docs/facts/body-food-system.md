@@ -28,7 +28,7 @@ A nutrition concept: the ecosystem map lists it under active development and its
 Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2021-10-07 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L21
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L21
 - **Say (EN):** Body Food System dates from 2018 and was publicly described in 2021.
 - **Говорить (RU):** Body Food System датируется 2018 годом, публично описана в 2021.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

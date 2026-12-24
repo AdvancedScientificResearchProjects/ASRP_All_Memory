@@ -176,7 +176,7 @@ The repository front page counts: 101 photographs, 11 scanned protocol PDFs, 47 
 Not for outside use (status: documented): A "temporal medicine" text on plasma was written in January 2026.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-01-26 · checked 2026-11-20 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml#L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/metadata.yaml#L9
 - **Say (EN):** Not for outside use (status: documented): A "temporal medicine" text on plasma was written in January 2026.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Текст о «временной медицине» с плазмой написан в январе 2026 года.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

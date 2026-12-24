@@ -248,7 +248,7 @@ facts:
 - id: media-documents.kc-brain-imaging-confirms-lucidity-unnamed-studies
   claim: Two explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like
     state, and every such statement rests on 'studies show' with no study, author or year named.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:385
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:381
   say_en: Two explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like
     state, and every such statement rests on 'studies show' with no study, author or year named.
   say_ru: Два объясняющих материала говорят, что исследования мозга (фМРТ, fNIRS, ЭКоГ, ЭЭГ) подтверждают осознанные сны как
@@ -267,7 +267,7 @@ facts:
   claim: Three documents name a clinical use of dream work, nightmares and PTSD; only the Schredl interview names a paper
     (Lüth, Schmitt and Schredl 2021, a single-session intervention that 'may be sufficient'), the history piece names none,
     and Erlacher's survey places dealing with nightmares second among lucid dreamers' uses, after entertainment.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:418
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:414
   say_en: Three documents name a clinical use of dream work, nightmares and PTSD; only the Schredl interview names a paper
     (Lüth, Schmitt and Schredl 2021, a single-session intervention that 'may be sufficient'), the history piece names none,
     and Erlacher's survey places dealing with nightmares second among lucid dreamers' uses, after entertainment.
@@ -287,7 +287,7 @@ facts:
   claim: 'Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple
     motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher
     limits the claim to simple movements and to material first learned awake.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:450
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:446
   say_en: 'Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple
     motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher
     limits the claim to simple movements and to material first learned awake.'
@@ -309,7 +309,7 @@ facts:
     two months of practice under Banchenko's research; none gives a participant count, a rate or a measure. The research hub
     records the report behind it as 18 volunteers, 11 dropouts and success judged by self-report, so these articles retell
     the programme's claim, not a shown result.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:512
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:508
   say_en: Six documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method, increases
     duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and a seventh retells
     two months of practice under Banchenko's research; none gives a participant count, a rate or a measure. The research hub
@@ -334,7 +334,7 @@ facts:
     leading method'' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers
     and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams
     in the laboratory.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:572
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:562
   say_en: 'Where the articles go beyond the study: they say the algorithm works without any inclination or training, is ''the
     leading method'' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers
     and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams
@@ -357,7 +357,7 @@ facts:
     model was trained; in December 2024 one interview says it includes Grivtsova''s stress method and was developed and researched
     for twenty years, and another calls it the leading method of lucid-dream research. The algorithm article itself names
     neither Grivtsova nor an AI model.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:613
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:599
   say_en: 'What the Banchenko algorithm is drifts across documents and dates: in September 2023 it is seven practices (diet,
     day mode, breathing, movement, hand and visual exercises, diary, ten unreal actions) and the study in which an AI dream
     model was trained; in December 2024 one interview says it includes Grivtsova''s stress method and was developed and researched
@@ -382,7 +382,7 @@ facts:
     the 'Kapustin model') that finds common symbols and matches between users' dreams; no accuracy, user data or evaluation
     is given, one feature is admitted not to exist yet, and the research hub records that the matching model's code, data
     and hold-out check are unpublished.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:679
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:665
   say_en: Two documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on research (the Banchenko study,
     the 'Kapustin model') that finds common symbols and matches between users' dreams; no accuracy, user data or evaluation
     is given, one feature is admitted not to exist yet, and the research hub records that the matching model's code, data
@@ -404,7 +404,7 @@ facts:
   claim: ASRP's dream-synchronisation research appears in two interviews only as an aim or a method (shared memes, joint films
     and games); none retells its result. The research catalogue records the pilot as 8 people with group-featuring dreams
     rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:722
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:704
   say_en: ASRP's dream-synchronisation research appears in two interviews only as an aim or a method (shared memes, joint
     films and games); none retells its result. The research catalogue records the pilot as 8 people with group-featuring dreams
     rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
@@ -424,7 +424,7 @@ facts:
   claim: The interviews describe synchronisation as synchronising brain rhythms among groups of people (and use the word for
     brain responses in the bIIrёzka game), while the dream-synchronisation pilot the research hub records measured no brain,
     electromagnetic or physiological signal; 'synchronisation' there meant doing the same activity at the same time.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:759
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:735
   say_en: The interviews describe synchronisation as synchronising brain rhythms among groups of people (and use the word
     for brain responses in the bIIrёzka game), while the dream-synchronisation pilot the research hub records measured no
     brain, electromagnetic or physiological signal; 'synchronisation' there meant doing the same activity at the same time.
@@ -445,7 +445,7 @@ facts:
     dreams (retold), Pavlov''s ''possible by the equations but needs experiments'', employee dreams that reveal intentions
     in advance, and GFS described as predicting social and economic events. No document gives a hit rate or an example; the
     research hub records no aggregate forecast accuracy for dream-based forecasting by GFS.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:966
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:924
   say_en: 'That dreams can carry information about the future recurs in three documents in different forms: Aristotle''s predictive
     dreams (retold), Pavlov''s ''possible by the equations but needs experiments'', employee dreams that reveal intentions
     in advance, and GFS described as predicting social and economic events. No document gives a hit rate or an example; the
@@ -467,7 +467,7 @@ facts:
   claim: The 2024-10 interview chains ASRP projects together (employee-dream observations built GFS, GFS became part of GMS,
     GMS sells states), and the ASRP.art interview names the shared GMS/GFS preprint; these links are stated from ASRP's side
     only, which is what the research hub records for ecosystem data flows.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1011
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:965
   say_en: The 2024-10 interview chains ASRP projects together (employee-dream observations built GFS, GFS became part of GMS,
     GMS sells states), and the ASRP.art interview names the shared GMS/GFS preprint; these links are stated from ASRP's side
     only, which is what the research hub records for ecosystem data flows.
@@ -488,7 +488,7 @@ facts:
     contributed to relaxation) with no data, while the research hub records that it rests on one single-centre uncontrolled
     study of 25 mixed patients whose paper asks for larger studies. The interview with its author also says that a stable
     effect needs comprehensive therapy, which the corpus records as an internal inconsistency. Not supported by clinical evidence.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1042
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:994
   say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Two documents present
     the EEG-matched binaural alpha method as effective (highly effective, no contraindications; contributed to relaxation)
     with no data, while the research hub records that it rests on one single-centre uncontrolled study of 25 mixed patients
@@ -513,7 +513,7 @@ facts:
     a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, and the Banshenko
     interview cites Lazar for EG&G''s secret programmes; the JINR speaker himself says superheavy elements exist as single
     short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not validated.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1339
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1279
   say_en: 'Bob Lazar''s element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame
     a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, and the Banshenko
     interview cites Lazar for EG&G''s secret programmes; the JINR speaker himself says superheavy elements exist as single
@@ -537,7 +537,7 @@ facts:
     a dream, Gorelik (asked about that interview) says he does not understand how shared dreams could be as described and
     asks for tests first, Blokhin offers a model of dream spaces built by several people that he says cannot yet be tested,
     and ASRP''s synchronisation work is retold as an aim.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1426
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1365
   say_en: 'Shared dreaming runs through the corpus without settling: Dorokhov tells his own observation of two workmates sharing
     a dream, Gorelik (asked about that interview) says he does not understand how shared dreams could be as described and
     asks for tests first, Blokhin offers a model of dream spaces built by several people that he says cannot yet be tested,
@@ -560,7 +560,7 @@ facts:
     of bodily experience for which the brain is not the organ (an interviewee); a space several people build together (Blokhin);
     a personal ''Sandbox'' with further locations that cannot be mapped (Nelin); one dimension shared with spirits (the Ngobe,
     as Karkotis reports). These are different stances on one question, not contradictions of quoted statements.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1464
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1403
   say_en: 'Interviewees in ASRP.media describe dreams differently: a real subjective experience but not a separate reality
     (Schredl); a derivative of bodily experience (an interviewee); a space several people build together (Blokhin); a personal
     ''Sandbox'' (Nelin); a dimension shared with spirits (the Ngobe, as Karkotis reports). These are different stances, not
@@ -581,7 +581,7 @@ facts:
   claim: 'Carlos Castaneda''s books supply the vocabulary of two lucid-dreaming interviews: the course participant explains
     her experience as a shift of the assemblage point and names his Emissary, and the interviewer of Nelin names Castaneda''s
     ''double position'' as a dream-control technique; neither treats the books as evidence, they serve as a frame.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1507
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1446
   say_en: 'Carlos Castaneda''s books supply the vocabulary of two lucid-dreaming interviews: the course participant explains
     her experience as a shift of the assemblage point and names his Emissary, and the interviewer of Nelin names Castaneda''s
     ''double position'' as a dream-control technique; neither treats the books as evidence, they serve as a frame.'
@@ -602,7 +602,7 @@ facts:
     shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or substance
     market for lucid dreams, brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art) and the guest
     does not endorse it.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1535
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1474
   say_en: 'A pattern across eight interviews: the editor''s question carries a premise (participants lost their abilities,
     shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or substance
     market for lucid dreams, brain sand as hyperbolic lenses, Lazar''s fuel theory, anyone can sell dream art) and the guest
@@ -625,7 +625,7 @@ facts:
     book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and history
     pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are cross-references
     inside ASRP.media, not support from outside it.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1715
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1654
   say_en: 'The explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream
     book, gadgets) point mainly to each other: the algorithm article sends the reader to the dream-book, LaBerge and history
     pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book. These pointers are cross-references
@@ -646,7 +646,7 @@ facts:
   claim: The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no
     passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming is
     retold, not shown.
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1750
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1689
   say_en: The four history and profile explainers rest on named figures (Aristotle, Al-Hazen, Freud, LaBerge) but quote no
     passage and cite no edition, translation, paper or historian; what Aristotle or Al-Hazen wrote about aware dreaming is
     retold, not shown.
@@ -668,7 +668,7 @@ facts:
     ranges), the Pavlov interview (data lacking vs astonishing results), the life-hacks guide (six titled, five given), the
     2024-10 interview (automation impossible vs possible), the Dubna piece (element 115 vs ''155th element'') and the Gorelik
     interview (science studied dreams from its inception vs no one approached them scientifically).'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1781
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1720
   say_en: 'Several documents contain internal inconsistencies recorded with both quotes: the stress interview (no medication
     and no contraindications vs comprehensive therapy needed; works for any stress vs no method suits everyone; three alpha
     ranges), the Pavlov interview (data lacking vs astonishing results), the life-hacks guide (six titled, five given), the
@@ -693,7 +693,7 @@ facts:
     well-being'', the bot rests on a method with ''a positive impact on health'', alpha neurotraining corrects any addiction
     and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances
     and food for lucid dreaming says the data are inconclusive.'
-  source: sources/knowledge/media-documents/knowledge/claims.yaml:1861
+  source: sources/knowledge/media-documents/knowledge/claims.yaml:1800
   say_en: 'Health benefits are claimed in three documents with no measure: the algorithm ''benefits physical and psychological
     well-being'', the bot rests on a method with ''a positive impact on health'', alpha neurotraining corrects any addiction
     and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances

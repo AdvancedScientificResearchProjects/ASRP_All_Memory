@@ -31,7 +31,7 @@ Not for outside use (status: stated): Independent literature supports the first 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L71
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L71
 - **Say (EN):** Not for outside use (status: stated): Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation, the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme's own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Независимая литература поддерживает первую часть тезиса: обзоры находят низкое методологическое качество исследований вызывания осознанных снов и отсутствие проверенной методики, критики считают исследования межмозговой синхронизации слишком гибкими, а предрегистрированные репликации родственного эксперимента на предвидение не удались. Работы против тезиса - обзоры и метаанализы по предвидению psi и гиперсканинговые исследования; их авторы работают в своих областях, и ни одна не проверяет синхронизацию снов, алгоритм Банченко, прогнозирование рынков по снам или обмен состояниями сознания. Независимых исследований собственных утверждений программы не найдено; поиск частичный, так как у OpenAlex закончился дневной лимит и использовался Europe PMC.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -47,7 +47,7 @@ Not for outside use (status: stated): Knowledge corner research-hub: 344 finding
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/findings.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/findings.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest only on E0–E1; core 57 (57 on the source's own text); 4 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний research-hub: 344 выводов (E0 179, E1 165, E2 0, E3 0, E4 0); критичных посылок 4, из них 4 держатся только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 4.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -63,7 +63,7 @@ Not for outside use (status: stated): The Research Hub reports that most of the 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L155
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L155
 - **Say (EN):** Not for outside use (status: stated): The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence in dreams.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По оценке научного хаба, большинство цитируемых работ посвящено смежным темам, а прямых проверок тезисов программы в этой литературе нет. В одной статье сообщается, что авторы не нашли более раннего исследования поставленного ими вопроса о совместном присутствии в сновидениях.
 - **Replaces:** `research-hub.k-pr-literature-adjacent@2026-12-07`
@@ -80,7 +80,7 @@ Not for outside use (status: stated): The Research Hub's assessment places the e
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L211
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L211
 - **Say (EN):** Not for outside use (status: stated): The Research Hub's assessment places the evidence for the programme's dream synchronisation, lucid-dream induction and forecasting claims at E1 or below. It cites small or uncontrolled studies, null results and gaps in measurement or verification.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По оценке научного хаба, уровень доказательной опоры тезисов программы о синхронизации снов, индукции осознанных сновидений и прогнозировании не превышает E1. Хаб указывает на малые выборки или отсутствие контроля, нулевые результаты и пробелы в измерениях или проверке.
 - **Replaces:** `research-hub.k-pr-no-data-above-e1@2026-12-07`
@@ -97,7 +97,7 @@ Not for outside use (status: stated): The Research Hub attributes to the program
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L87
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L87
 - **Say (EN):** Not for outside use (status: stated): The Research Hub attributes to the programme claims about changes in dream content through synchronisation, induction of lucid dreams, forecasting from dreams, the feasibility of exchanging states of consciousness and the use of EEG-derived audio to modify stress states.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Научный хаб приводит тезисы программы об изменении содержания снов при синхронизации, индукции осознанных сновидений, прогнозировании по снам, осуществимости обмена состояниями сознания и коррекции стрессовых состояний с помощью аудио на основе ЭЭГ.
 - **Replaces:** `research-hub.k-pr-programme-claims@2026-12-07`
@@ -114,7 +114,7 @@ Not for outside use (status: stated): The Research Hub describes the reports as 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L127
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L127
 - **Say (EN):** Not for outside use (status: stated): The Research Hub describes the reports as ASRP's own publications, with authors in common with the programme and reliance on earlier ASRP work. The Hub does not count them as independent validation.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Научный хаб описывает отчёты как собственные публикации ASRP с общими с программой авторами и опорой на предыдущие работы ASRP. Хаб не считает их независимой валидацией.
 - **Replaces:** `research-hub.k-pr-self-published@2026-12-07`
@@ -131,7 +131,7 @@ Not for outside use (status: stated): Core of research-hub rests on 10 sources, 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/sources.yaml#L4-L3553
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/sources.yaml#L4-L3553
 - **Say (EN):** Not for outside use (status: stated): Core of research-hub rests on 10 sources, 6 of them ASRP's own; appraised 10 (read: abstract 2, full-text 7, metadata 1; source level: E0 3, E1 6, E2 1; citation fidelity: matches 7, misreported 2, not-checked 1); follow-up: contested 3, unknown 2.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро research-hub опирается на 10 источников, из них собственных ASRP 6; оценено 10 (прочитано: abstract 2, full-text 7, metadata 1; уровень источников: E0 3, E1 6, E2 1; верность цитирования: matches 7, misreported 2, not-checked 1); судьба источников: contested 3, unknown 2.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -147,7 +147,7 @@ Not for outside use (status: stated): The hub's reports are ASRP's own publicati
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L4
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/argument.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift any claim above E1.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и цитируются самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные данные не поднимают ни одно утверждение выше E1.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -157,15 +157,16 @@ Not for outside use (status: stated): The hub's reports are ASRP's own publicati
 
 ### `research-hub.kc-blind-llm-panels-near-chance-on-field-images`
 
-Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; undermine: hyperbolic-saccharomyces.
+Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L35
-- **Say (EN):** Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; undermine: hyperbolic-saccharomyces.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (спорное, исследований 3): Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; подрывают: hyperbolic-saccharomyces.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L37
+- **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 3): Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.
+- **Replaces:** `research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-07`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-research-hub.kc-blind-llm-pick-above-chance-not-evidence-without-randomised-cues"></a>
@@ -179,7 +180,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L6
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L6
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 2 studies): A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label position, image orientation or prompt content can carry the answer. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 2): Слепой прогон LLM, выбравший обработанный вариант чаще случайного, не доказывает эффект поля, пока позиция метки, ориентация кадра или текст промпта могут подсказывать ответ. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -189,15 +190,16 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 
 ### `research-hub.kc-blinded-llm-scoring-position-and-orientation-confound`
 
-Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
+Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L190
-- **Say (EN):** Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural, hyperbolic-saccharomyces; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural, hyperbolic-saccharomyces; подрывают: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L224
+- **Say (EN):** Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural; подрывают: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
+- **Replaces:** `research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-07`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive"></a>
@@ -207,11 +209,11 @@ Not for outside use (status: stated): Cross-study claim (contested, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and cannot be read as inferential tests. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L164
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L193
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and cannot be read as inferential tests. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 3): Номинальные p-значения в пилотах ASRP не скорректированы, описательны или посчитаны по зависимым единицам и не могут читаться как проверка гипотез. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -223,11 +225,11 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural, uap-reverse-engineering.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L143
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L168
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural, uap-reverse-engineering.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 2): Сессии с перципиентами (ECP) в исследованиях ASRP - единичные, частично не слепые, со скорингом после раскрытия и без базовой вероятности, поэтому годятся лишь для генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -239,11 +241,11 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 4 studies): Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, uap-reverse-engineering.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L90
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L103
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 4 studies): Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, uap-reverse-engineering.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 4): Там, где исследования ASRP ссылаются на пререгистрацию, она не показывает, что исходы и анализ были заданы до данных: даты позже данных, зарегистрированные исходы не измерены или отличаются от анализируемых, либо регистрации нет. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, uap-reverse-engineering.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -255,11 +257,11 @@ Not for outside use (status: stated): Cross-study claim (supported, 4 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale, timing), so image differences can come from capture rather than treatment. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L114
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L132
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale, timing), so image differences can come from capture rather than treatment. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 3): Фотографии со смартфона или через окуляр, используемые как данные об исходе, не стандартизированы (баланс белого, экспозиция, ракурс, масштаб, время), поэтому различия на снимках могут отражать съёмку, а не воздействие. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -271,11 +273,11 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/claims.yaml#L70
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/claims.yaml#L80
 - **Say (EN):** Not for outside use (status: stated): Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -302,7 +304,7 @@ The ASRP Research Hub publication registry lists 11 works, 10 of them with a DOI
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 10 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L484
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L484
 - **Say (EN):** The ASRP Research Hub lists 10 works with a DOI; 3 are self-published by ASRP and 1 is a preprint.
 - **Говорить (RU):** В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -316,7 +318,7 @@ The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entr
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Value:** 14 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L192-L483
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L192-L483
 - **Say (EN):** The ASRP Research Hub lists 14 studies.
 - **Говорить (RU):** В научном хабе ASRP перечислено 14 исследований.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -330,7 +332,7 @@ Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Value:** 5 count
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L192
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L192
 - **Say (EN):** 5 of the 14 studies have public repositories (as of 2026-12-19).
 - **Говорить (RU):** У 5 из 14 исследований публичные репозитории (на 2026-12-19).
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
@@ -344,7 +346,7 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
 - **Value:** 8 families
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L96-L191
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L96-L191
 - **Say (EN):** The studies fall into 8 study families.
 - **Говорить (RU):** Исследования сгруппированы в 8 семейств.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

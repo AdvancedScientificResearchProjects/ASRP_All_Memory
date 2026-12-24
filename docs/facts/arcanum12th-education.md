@@ -175,8 +175,8 @@ In an article of 1 September 2025 ASRP's CTO says that LLM agents already help A
 
 The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both English and Russian files, 20 only Russian and 1 only English. The catalogue counts 46 bilingual articles, 21 Russian only and 1 English only. One folder with both files is classified as Russian only in its metadata.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/metadata.yaml#L31-L34
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/metadata.yaml#L31-L34
 - **Say (EN):** The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67.
 - **Говорить (RU):** В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67.
 - **Replaces:** `arcanum12th-education.hub-article-counts-disagree@2026-11-20`
@@ -190,7 +190,7 @@ The school archive metadata dated 2026-12-19 lists 68 articles. The summary in d
 By content the 68 hub articles fall into five layers: course lessons and fragments of the 2020-2021 school (about 14: dreaming 6, artifacts 4 incl. the 2025 crystals article, tarot 1, totem and others), worldview, caste, service and memoir essays of 2020-2023 (about 20), the 11-part "way home" series (June 2021), 2 parts of the 2026 crystal hypothesis, and technical and research articles of 2025-2026 (about 21). The split between lessons and essays is a reading judgement. The hub's own topic index groups 65 of them into 7 topics.
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/topics/README.md#L7
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/topics/README.md#L7
 - **Say (EN):** The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles.
 - **Говорить (RU):** Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

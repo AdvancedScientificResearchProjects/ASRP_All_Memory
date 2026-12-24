@@ -138,11 +138,11 @@ facts:
   claim: "ASRP states that it worked on the multi-tenant backend, the operator dashboard and the agent-deployment layer of a client's platform for building and running AI agents."
   status: stated
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
-  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:61-63
+  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:95-97
   also:
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:9
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:16
-  - sources/engineering-portfolio/README.md:22
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:24
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:31
+  - sources/engineering-portfolio/README.md:40
   as_of: '2026-08-20'
   checked: '2026-12-24'
   external: caveat
@@ -155,10 +155,10 @@ facts:
   claim: "ASRP states that it delivered three subsystems for a client's cloud-telephony platform: integration with an external phone system, an in-house call-routing engine and a voice AI layer; the portfolio marks the case as a pilot."
   status: stated
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
-  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:26
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:41
   also:
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:9
-  - sources/engineering-portfolio/README.md:23
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:24
+  - sources/engineering-portfolio/README.md:41
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat
@@ -171,9 +171,9 @@ facts:
   claim: "The cloud-telephony case gives no adoption, latency or utilization figures, because none were measured on production-scale traffic; the engagement ended in July 2026, and ASRP makes no claim about the later state."
   status: stated
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
-  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:243
   also:
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:213
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:247
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat

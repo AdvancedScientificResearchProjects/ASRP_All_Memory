@@ -71,7 +71,7 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/README.md:19-22
   - sources/knowledge/arcanum12th-documents/documents/README.md:46-113
   - sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:52-56
-  - sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:151-153
+  - sources/knowledge/arcanum12th-documents/tools/showcase/showcase_facts.py:152-154
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:72-73
   as_of: '2026-12-19'
   checked: '2026-12-21'

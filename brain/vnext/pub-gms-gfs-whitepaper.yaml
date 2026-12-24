@@ -18,8 +18,9 @@ sources:
   s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:90
   s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68: sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:45-47
   s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
-  s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793: sources/ecosystem-map/README.md:475
+  s-2d8444ec860c31ff004e8954578d5dec1d1b0633395c5e91bac38c597eb01c8c: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
   s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0: sources/research-hub/metadata.yaml:521
+  s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793: sources/ecosystem-map/README.md:475
 statements:
 - id: pub-gms-gfs-whitepaper.doi
   revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
@@ -98,7 +99,7 @@ statements:
       resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is
       private (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  revision: f3557fa7840b480133b6753f68bfa87b7cf6b79ecd254fb9eb42bf37fb7eea76
+  revision: 5fbddab0466880b6d7138a59e74be5147ffdadbc82d8f0ba3d95ad864f24e977
   order:
   - id
   - claim
@@ -163,8 +164,9 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: The claim now keeps the false wording itself, as status refuted requires; it stands in the ecosystem map, and the
-      Research Hub note says the DOI was attached by mistake.
+    note: The claim now keeps the false wording itself, as status refuted requires; it stood in the ecosystem map until its
+      commit d22a2c86 (the map now gives the article DOI and calls P9KHU an OSF registration), and the Research Hub note says
+      the DOI was attached by mistake.
 - id: pub-gms-gfs-whitepaper.published-2025-01
   revision: a7d8ce3695d60acb7718b3c508479a353053440e479cf3c2e48d14fdca264151
   order:
@@ -281,7 +283,7 @@ statements:
     note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.marketing-date-oct-2024
-  revision: c4d2ffb506631220c3add89524acdf77d96290ed05ac83e57aa700261657039a
+  revision: f208aed61a116ba9cb1d1e1d6a1baaae929f110aff101d2f7589119c7de10668
   order:
   - id
   - claim
@@ -296,42 +298,50 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The marketing hub's credentials timeline dates the GMS/GFS whitepaper "Oct 2024"; the Research Hub registry, which
-      owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11, acceptance 2025-01-13.
-      The memory follows the Research Hub and the DOI record.
+    claim: The marketing hub's credentials timeline, at its commit d22a2c86, dates the GMS/GFS whitepaper "Oct 2024"; the
+      Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission
+      2024-12-11, acceptance 2025-01-13. The timeline now lists "Oct 2024, Preprint · GMS/GFS" and "Jan 2025, Journal pub.
+      · JIBF". The memory follows the Research Hub and the DOI record for the article.
     status: stated
     external: 'no'
-    say_en: The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the
-      marketing timeline is not supported by the Research Hub or the DOI record.
-    say_ru: Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024); дата «октябрь 2024» в хронологии маркетингового
-      хаба не подтверждается ни Research Hub, ни записью DOI.
+    say_en: The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now
+      gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
+    say_ru: Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024). В хронологии маркетингового хаба октябрь
+      2024 теперь указан только для препринта; ни Research Hub, ни запись DOI эту дату препринта не подтверждают.
   qualifiers:
-    as_of: '2026-12-21'
-    checked: '2026-12-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-21
   measurement: {}
   evidence:
     source:
-      source_id: s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793
+      source_id: s-2d8444ec860c31ff004e8954578d5dec1d1b0633395c5e91bac38c597eb01c8c
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -342,4 +352,6 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: b7b25438ed3df0ff7f76b67092b06262772b816722289166a480bde0cc4bc843
+    note: 'New version 2026-12-24: the timeline separates the preprint from the journal article; the old wording is cited
+      at the commit where it stands.'
+checksum: 10c7e071e1c55fb6a32862680d8bcc6d78a0c79ed328c32390ac88192e30274d

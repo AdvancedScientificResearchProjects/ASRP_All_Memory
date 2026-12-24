@@ -9,7 +9,7 @@ metadata:
   visibility: public
 sources:
   s-9aa17da1f56170e68899bb12bdbab51a556b116bfc7bd76e17e991b31928edec: sources/ecosystem-map/graph/MONEY_FLOW.md:32
-  s-7da888e3c6db5c2c6daaf164891a7c779ab27a528567e05e9cde0ea551f17086: sources/ecosystem-map/docs/VALUATION.md:44
+  s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f: sources/ecosystem-map/docs/VALUATION.md:46
   s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9: sources/ecosystem-map/README.md:644
 statements:
 - id: direct-sales-daat.c6-realised
@@ -70,7 +70,7 @@ statements:
     note: Source text changed 957c07f -> 9d18e62 ('✅ realised' -> '🟡 orders, shipment pending'). closed-sources key direct-sales-daat.c6-realised
       (origin v1 claims-ledger:48) describes the old version only.
 - id: direct-sales-daat.stated-10-units-prepaid
-  revision: f8937f0340b5b70c02200ea261ed39542bc1e0528197e9e7b4deb721d2b96013
+  revision: d4dcf1cc892abadf1a83b85642b6e50a39805ddf002c3b6501b9c7e505755d7d
   order:
   - id
   - claim
@@ -110,10 +110,10 @@ statements:
     unit: count
   evidence:
     source:
-      source_id: s-7da888e3c6db5c2c6daaf164891a7c779ab27a528567e05e9cde0ea551f17086
+      source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
@@ -134,4 +134,4 @@ statements:
     amount_public: true
     note: Row moved README.md:129 (957c07f) -> docs/VALUATION.md:44; values unchanged. README.md:639 now says the DAAT total
       is at most 35,000 USD because 3 of 10 were below full price; owner statement dated 2026-12-01.
-checksum: 8497e8cb3f5da415a5de95b6b834b865890db53c6efad944580269a350779720
+checksum: 4307521aba56a3be8184a96d21013fdad06df14434558a12b442aae4f1503ed0
