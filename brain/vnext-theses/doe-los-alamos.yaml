@@ -2,15 +2,15 @@ format: asrp.memory/vnext-theses-1
 entity: doe-los-alamos
 statements:
 - statement: doe-los-alamos.c22-first-reader
-  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  revision: ce73c1a37211a65b6ca7d03a486ec9641c5e89518ca41467524ecd7d4df3a8fa
   theses:
   - id: doe-los-alamos.c22-first-reader#t1
     text_en: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication.'
-  - id: doe-los-alamos.c22-first-reader#t2
-    text_en: The UAP corpus has no letters, replies or dates.
-  - id: doe-los-alamos.c22-first-reader#t3
-    text_en: DoE/LANL appears only as PURSUE records.
-  - id: doe-los-alamos.c22-first-reader#t4
-    text_en: '''First reader'' is not found anywhere.'
   - id: doe-los-alamos.c22-first-reader#t5
     text_en: Absence is not refutation (LinkedIn correspondence possible).
+  - id: doe-los-alamos.c22-first-reader#t6
+    text_en: 'The UAP corpus has no letters or replies.'
+  - id: doe-los-alamos.c22-first-reader#t7
+    text_en: 'DoE/LANL appears as an issuer of PURSUE records and as an outreach node of the graph.'
+  - id: doe-los-alamos.c22-first-reader#t8
+    text_en: 'The description of the graph node asserts a ''first-reader event'' without a source or a date.'

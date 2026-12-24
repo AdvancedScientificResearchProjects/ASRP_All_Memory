@@ -19,6 +19,9 @@ sources:
   s-817e72b9a3f90608ffd752f2cc584120c71506c682e30759d631280793dcce25: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:20
   s-1f53bee2e6d19d55a6b085bb2c1bd5bc11584faf58f4141427cb8f08502469a5: sources/research-hub/studies/uap-reverse-engineering/README.md:48
   s-26eef29c66304417135f1e2be5546c0344ade4b8c9767860405200808dfb28d8: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:109
+  s-10ea94290004898a9ef6b1b6b105909b77b1a9f071e5aafb1bad957fdb38a430: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:373
+  s-6d33763c2f58cfd866be38c508b493e900b52079f994c7c6fd8a4e2929e5e160: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:385
+  s-554c5f053b0c5fa5463604696b515b828b8b19d5298459d5e8471617caabb7bd: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:397
   s-7416daf99c6b6166e0940bec859f4ea32e2f3ead631a02a024b7ef6e24bff9d4: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:162
   s-572891fe8797873f514a2edb4059ad226e4d724dc199c0f6de7bd77a6d67d0c6: sources/research-hub/studies/uap-reverse-engineering/graph/README.md:57
   s-85b8e86afa0992e81e298154bd7d4bdd776c5f8163f88d521a94d29415c4c78d: sources/research-hub/studies/uap-reverse-engineering/archive/README_2026-11-19_pre-showcase.md:56
@@ -84,6 +87,7 @@ sources:
   s-c802dcd2ae22849892645a2898d4e6821947b48bb488ccaf51b3258b4a4a7206: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:176
   s-6d51844c308a12370e92df376c14cd0be71a13f171d0485e888cbe41707a20cb: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:4711-24248
   s-9f35d5a17a69ca90bff6ef17ac471f5c0a893c127815afc92b34176919435f2e: sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951
+  s-03100bd9553fcddda678ef9142f8212f0150349cd0d69773b49d4d4e30e17583: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:81
   s-87e0cd89276ad9235eaca01794b0f83b9595d3b6a6742d8e314e5ebb1fbcf52b: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:6
   s-e0056dff1152d700d21716e2bc61017b260b5548671cf77ee95eb6072623c2c2: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:9
   s-52866fc37e7ec08bb4630d2daa5bf82a2fcc57e33a9f9d1a534de1dd6e3caf80: ext/ASRP_Courses_Catalog/data/courses/uap-reverse-engineering.yaml:14
@@ -335,7 +339,7 @@ statements:
     ledger: S-UAP-4
     verified_by: provenance-auditor
 - id: uap-reverse-engineering.s-uap-5
-  revision: 39fdf914bfad7304bd871625a64881a575f4bfb4160c8473c7cf29d10dbdb791
+  revision: f2dafb1f24b09ab02e5b999e3204c74e510975258babf7553d74ce0baea2c550
   order:
   - id
   - claim
@@ -353,16 +357,19 @@ statements:
   - verified_by
   assertion:
     claim: 'Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as
-      graph nodes in graph/uap_kumu.json with no source field; no letters, replies or dates.'
+      graph nodes in graph/uap_kumu.json with no source field; no letters or replies are in the repository. Three of the four
+      outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.'
     status: stated
     external: caveat
-    say_en: UAP outreach and funding-target claims are graph nodes only; no correspondence is documented.
-    say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем, ответов, дат нет
+    say_en: UAP outreach and funding-target claims are graph nodes without a source; no letters or replies are documented.
+      Three of the four outreach nodes name a time (February 2026, 2025-10-01, 2026-Q2), without a document for it.
+    say_ru: Только узлы `graph/uap_kumu.json` без поля source; писем и ответов нет. В описаниях трёх из четырёх узлов названо
+      время (февраль 2026, 2025-10-01, II квартал 2026), документа к нему нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: uap-reverse-engineering.s-uap-5@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -374,6 +381,24 @@ statements:
       level: LEVEL_U
     also:
     - source_id: s-26eef29c66304417135f1e2be5546c0344ade4b8c9767860405200808dfb28d8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-10ea94290004898a9ef6b1b6b105909b77b1a9f071e5aafb1bad957fdb38a430
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6d33763c2f58cfd866be38c508b493e900b52079f994c7c6fd8a4e2929e5e160
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-554c5f053b0c5fa5463604696b515b828b8b19d5298459d5e8471617caabb7bd
       relation: cited
       support: unknown
       availability: unknown
@@ -1966,7 +1991,7 @@ statements:
       [also sources/research-hub/studies/uap-reverse-engineering/knowledge/sources.yaml:4-7951]. Recount 2026-12-07/2026-12-21
       matches when sources are selected by the core findings'' references.'
 - id: uap-reverse-engineering.k-context
-  revision: 43d85647332075adb6db3f3e7eac2862a8f3f03431339fe7dde0f28789e5f4df
+  revision: 217fdf0fa89f8f979f3e1dabe19a38e69297ba9191b0ce4117674e0c2ce7120d
   order:
   - id
   - claim
@@ -2008,7 +2033,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-33fabfa5073e79820dc1551c651316e8bd9ee9dfa8c499fd82d63708c3e1e6da
+      source_id: s-03100bd9553fcddda678ef9142f8212f0150349cd0d69773b49d4d4e30e17583
       relation: cited
       support: unknown
       availability: unknown
@@ -2240,4 +2265,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
-checksum: 84fbe3916bc03cc12e51f467fed98a6b8663779e38654a721257e5a2b6483adc
+checksum: 8db5916a92e3fc6bd8eab5f6c0d3a54597d628c5314fb0a2a5be4eb894109811

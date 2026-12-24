@@ -135,8 +135,10 @@ def corner_facts(slug: str, rel: str, kdir: Path, ent: str) -> list[dict]:
                     "supersedes": None, "origin": f"corner:{slug}"})
     ctx = th.get("context") or {}
     if ctx.get("summary_en"):
+        lines = (kdir / "argument.yaml").read_text(encoding="utf-8").splitlines()
+        at = next(i for i, l in enumerate(lines, 1) if l.lstrip().startswith("summary_en:"))
         out.append({"id": f"{ent}.k-context", "claim": ctx["summary_en"], "status": "stated",
-                    "source": src(th["id"]), "as_of": TODAY, "checked": TODAY, "external": "no",
+                    "source": f"sources/research-hub/{rel}knowledge/argument.yaml:{at}", "as_of": TODAY, "checked": TODAY, "external": "no",
                     "say_en": ctx["summary_en"], "say_ru": ctx.get("summary_ru") or ctx["summary_en"],
                     "note": f"Independent literature for the thesis: {len(ctx.get('for') or [])} for, "
                             f"{len(ctx.get('against') or [])} against (ADR-0007 D8; a sample, not a full review).",

@@ -23,6 +23,7 @@ sources:
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  s-ae4cbd1551b212fe30a2ca683e924a391a0cfcade328b966da2414dc0e2b11f5: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:4
   s-3f1c79fea91ef51c1f27b8fc3e38f3d7c7a2e805f13677faeb65ba305b20caab: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3
   s-ddf8c15e153de0c952e1b2833ea70831fab52d4e90a2efd273c8bd314b4169b8: https://api.crossref.org/works/10.33425/2690-8077.1119
   s-8b9c55dfffa834e71481a197bf8794395597fc8ec44a2abe7cca9dcc1a56b155: https://portal.issn.org/resource/ISSN/2690-8077
@@ -584,7 +585,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
-  revision: 786698b95a538d057a639d75c281884fe16b53f98683d7b56bd0b0c9e36188a2
+  revision: db68f2ffaf26c19f41912ac0c7752b51f8f71dfbb49a5afdda6899ca58ef1679
   order:
   - id
   - claim
@@ -602,22 +603,23 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik,
-      Fan and Tan, LaBerge, Erlacher); reference 56 is a 2020 fragment of the school course ''The Art of Lucid Dreaming -
-      The First Gate'' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: ''the mass
-      media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep
-      and dreams''.'
+    claim: 'References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin,
+      Nelin, Gorelik, Fan and Tan, Erlacher) and a biographical article on Stephen LaBerge (reference 28); reference 56 is
+      a 2020 fragment of the school course ''The Art of Lucid Dreaming - The First Gate'' on arcanum12th.education; references
+      37-42 are newspaper pieces. The introduction says: ''the mass media outlet we have created ... has conducted a series
+      of interviews with leading specialists in the field of sleep and dreams''.'
     status: proven
     external: caveat
-    say_en: The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.
-    say_ru: Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в
-      2023 году.
+    say_en: 'The 2024 paper cites ten 2023 pieces of ASRP''s own media outlet: nine interviews on sleep and dreams and one
+      biographical article.'
+    say_ru: 'Статья 2024 года ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и
+      сновидениях и одну биографическую статью.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-forecasting-banchenko-technology.cites-own-media-and-school@2026-11-20
     derived_from:
     - pub-forecasting-banchenko-technology.doi
     independent_sources: 0
@@ -627,20 +629,26 @@ statements:
       source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ae4cbd1551b212fe30a2ca683e924a391a0cfcade328b966da2414dc0e2b11f5
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -879,4 +887,4 @@ statements:
       the ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: 994c394537bde47691849676dec650d4f1dff0abd96cb9fe6ba03c8cd6d11dfd
+checksum: ebfaf078f07a827388ea1179ee6673a0cad63b6772c773087d86cc71c51713e9

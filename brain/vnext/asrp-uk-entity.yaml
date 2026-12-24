@@ -9,14 +9,16 @@ metadata:
   visibility: public
 sources:
   s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f: sources/ecosystem-map/graph/MONEY_FLOW.md:23
+  s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed: https://find-and-update.company-information.service.gov.uk/company/11022831
 statements:
 - id: asrp-uk-entity.mf15-uk
-  revision: 218420024f86cfdbe8f3beb0ea98f57e3b190fee2c6bab006caffe5c01601381
+  revision: 6acb915f5825f39e6ec4725944079b285d914a24f113f99c512b4e7d14b25a56
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -35,7 +37,7 @@ statements:
     say_ru: Британская компания ликвидирована в 2019 году; восстановление не идёт.
   qualifiers:
     as_of: 2026-07-14
-    checked: 2026-11-20
+    checked: '2026-12-24'
   provenance:
     supersedes: null
   measurement: {}
@@ -47,11 +49,18 @@ statements:
       availability: available
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: provenance-auditor
-    note: Line fixed 15->23.
+    note: 'Line fixed 15->23. Companies House, company 11022831: dissolved on 26 March 2019 (read 2026-12-24).'
     ledger: MF-stale
-checksum: 5eefd813f922171bcfacb189a754db8a1a528f952246ebbeba443969e43e78c5
+checksum: cf57abe069e91792d239bbca316c7517fe7fc7f6151dbbe2201ed2be9ab27309

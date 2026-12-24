@@ -27,20 +27,23 @@ facts:
     resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14).
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  claim: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect. OSF identifies P9KHU as a registration.
+  claim: 'The DOI of the GMS/GFS journal article is 10.17605/OSF.IO/P9KHU.'
   status: refuted
   source: https://api.osf.io/v2/guids/p9khu/
   also:
   - https://api.datacite.org/dois/10.17605/osf.io/p9khu
   - https://api.crossref.org/works/10.33140/JIBF.03.01.03
-  as_of: '2026-12-21'
-  checked: '2026-12-21'
+  - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:90
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:45-47
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: caveat
   say_en: "10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is
     not a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record)."
   say_ru: "10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация
     в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref)."
-  supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-11-19
+  supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21
+  note: 'The claim now keeps the false wording itself, as status refuted requires; it stands in the ecosystem map, and the Research Hub note says the DOI was attached by mistake.'
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated

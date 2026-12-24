@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-42b0ec8b024b7d9af9622bfb56f804d749e0541c840abc68b963e6d5f7ec23bd: sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25
+  s-334eb12678d486bfbad25dada41548c37404c10272a0e962c3cdb04e15b402dd: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:25-27
   s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   s-a26fe724a3fe6cbf3dc42687699cb768ecf6d88b78547381664c54ccd7003aa2: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:5-27
   s-06353426311410c8f29369cbb1c5acf6feddad1bbea2a1bb2070f10712f8944c: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7-30
@@ -29,7 +30,7 @@ sources:
   s-6db5a4077b19b01d4ed593c5a30d5cbacefdf8ce542d02dc3810604efbe97d4f: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
 statements:
 - id: asrp-media-2023-lucid-wave.composition
-  revision: 36450f2708362d356b7ec11104ff76d0dc96e168940be6c2d210bb9fc04a1e95
+  revision: ffe205cae99bb1496fc44f468e2406f8e539407f749ef8629d3ac235e1fcc1ee
   order:
   - id
   - claim
@@ -48,8 +49,9 @@ statements:
     claim: 'Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interviews (seven with outside researchers,
       each with its own neuron: Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Gorelik, Erlacher; one with two Chinese researchers;
       one with a lucid-dream book author; one with a course participant) and 10 are short explainers written in September-October
-      2023 (history, methods, gadgets, the bot, the induction method, the market paper). The explainers cross-link each other
-      and end in calls to the Arcanum12th bot or channel.'
+      2023 (history, methods, gadgets, the bot, the induction method, the market paper). Two of the ten explainers (the dream
+      dictionary and the six life hacks) call the reader to the Arcanum12th bot or channel; some name other articles of the
+      wave.'
     status: proven
     external: caveat
     say_en: 'In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers,
@@ -58,24 +60,30 @@ statements:
       исследователями, и десять коротких объяснительных статей.'
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.composition@2023-11-06
   measurement: {}
   evidence:
     source:
       source_id: s-42b0ec8b024b7d9af9622bfb56f804d749e0541c840abc68b963e6d5f7ec23bd
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-334eb12678d486bfbad25dada41548c37404c10272a0e962c3cdb04e15b402dd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -771,4 +779,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
       dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: d3d64b6960f068447310432f5c1ff52f3b3e8d45fa69a08d7ad68a097164113b
+checksum: 4464167773b9a1dbef5c165efc1a3370897a1f1a6ec6119b496e5362c0d953ee

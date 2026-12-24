@@ -49,6 +49,8 @@ Submodules (`sources/…`) are other repositories: the commit fixes their exact 
 | **When** was it published? | GitHub shows a date. A release is not offered as proof that something was written before an event |
 | Is the content true? | No release proves that |
 
+**Source support verdicts.** A random 60 of the 2630 `supports` verdicts in `brain/vnext-edge-events.jsonl` that were given on an excerpt (seed 20261224) were re-checked against the full source text: 3 cover only part of the thesis (5 %, 95 % interval about 1–14 %); the judges and the check are language models, not people.
+
 **The limit of the approval.** Agents prepare a release as a draft; the owner reads it and publishes it. This is an agreement,
 not a technical barrier: the agents work with the same GitHub access, so the release itself does not prove that the owner
 approved it.
