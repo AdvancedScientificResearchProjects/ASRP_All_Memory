@@ -25,7 +25,7 @@ facts:
   also:
   - https://asrp.tech/en/projects/kapusta.money
   - closed ASRP materials
-  - sources/ecosystem-map/docs/VALUATION.md:361
+  - sources/ecosystem-map/docs/VALUATION.md:363
   as_of: '2026-12-24'
   checked: '2026-12-24'
   external: caveat

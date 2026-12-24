@@ -74,11 +74,11 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-  source: sources/ecosystem-map/docs/VALUATION.md:224
+  source: sources/ecosystem-map/docs/VALUATION.md:226
   also:
-  - sources/ecosystem-map/docs/VALUATION.md:227
-  - sources/ecosystem-map/docs/VALUATION.md:228
   - sources/ecosystem-map/docs/VALUATION.md:229
+  - sources/ecosystem-map/docs/VALUATION.md:230
+  - sources/ecosystem-map/docs/VALUATION.md:231
   as_of: '2026-12-01'
   checked: '2026-12-24'
   external: caveat
@@ -97,14 +97,14 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-  source: sources/ecosystem-map/docs/VALUATION.md:238
+  source: sources/ecosystem-map/docs/VALUATION.md:240
   also:
-  - sources/ecosystem-map/docs/VALUATION.md:537
-  - sources/ecosystem-map/docs/VALUATION.md:235
-  - sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
-  - sources/ecosystem-map/docs/VALUATION.md:234
-  - sources/ecosystem-map/docs/VALUATION.md:236
+  - sources/ecosystem-map/docs/VALUATION.md:539
   - sources/ecosystem-map/docs/VALUATION.md:237
+  - sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
+  - sources/ecosystem-map/docs/VALUATION.md:236
+  - sources/ecosystem-map/docs/VALUATION.md:238
+  - sources/ecosystem-map/docs/VALUATION.md:239
   as_of: '2026-12-01'
   checked: '2026-12-24'
   external: 'no'

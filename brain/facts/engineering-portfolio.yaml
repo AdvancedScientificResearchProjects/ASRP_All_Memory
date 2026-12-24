@@ -32,12 +32,12 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:49
+  source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:83
   also:
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:45
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:42
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:47
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:48
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:79
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:76
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:81
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:82
   as_of: '2026-08-20'
   checked: '2026-12-24'
   external: caveat
@@ -58,7 +58,7 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:7
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:22
   also:
   - sources/engineering-portfolio/metadata.yaml:44
   - sources/engineering-portfolio/metadata.yaml:43
@@ -81,11 +81,11 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:145
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:179
   also:
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:147
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:149
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:143
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:181
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:183
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:177
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat
@@ -105,10 +105,10 @@ facts:
     author: ASRP
     publisher: ASRP
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:202
+  source: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:236
   also:
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
-  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:242
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:243
+  - sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:276
   as_of: '2026-07-11'
   checked: '2026-12-24'
   external: caveat

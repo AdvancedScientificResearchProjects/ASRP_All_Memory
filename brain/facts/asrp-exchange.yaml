@@ -13,7 +13,7 @@ facts:
   also:
   - sources/ecosystem-map/README.md:308
   - https://asrp.tech/en/projects/asrp.exchange
-  - sources/ecosystem-map/docs/VALUATION.md:361
+  - sources/ecosystem-map/docs/VALUATION.md:363
   - sources/ecosystem-map/README.md:312
   - sources/ecosystem-map/README.md:293
   as_of: '2026-12-24'
