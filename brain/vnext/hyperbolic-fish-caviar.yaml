@@ -46,15 +46,15 @@ statements:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_supported
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -100,15 +100,15 @@ statements:
     source:
       source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -118,4 +118,4 @@ statements:
     note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to
       the family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
       sources/research-hub/metadata.yaml:96 -> 108'
-checksum: 033b7e30d10bd58d77f8e6d72c12514965b95d577f37e40191fc1d279f70b2b0
+checksum: c8134d7423377e463b61c276ee019f6ab0e8cb9a9246ebedf1df92f6574c3c0b

@@ -17,7 +17,7 @@ ROW = {"statement": "e.one", "slot": "source", "position": 0, "revision": "ab" *
        "judged_at": "2026-12-22", "thesis": None, "note": "Checked against the page."}
 
 
-def tree(d, support=None, theses=None, journal=None):
+def tree(d, support=None, theses=None, journal=None, copy=None):
     root = Path(d)
     (root / "brain").mkdir()
     (root / "brain/entities.yaml").write_text("[]\n")
@@ -27,6 +27,9 @@ def tree(d, support=None, theses=None, journal=None):
     if theses:
         (root / "brain/vnext-theses").mkdir()
         (root / "brain/vnext-theses/e.yaml").write_text(yaml.safe_dump({"statement": "e.one", "revision": "r", "theses": theses}))
+    if copy:
+        (root / "brain/vnext").mkdir()
+        (root / "brain/vnext/e.yaml").write_text(yaml.safe_dump(copy))
     if journal:
         (root / "brain/vnext-edge-events.jsonl").write_text("\n".join(json.dumps(j) for j in journal) + "\n")
     return root
@@ -100,6 +103,45 @@ class T(unittest.TestCase):
             e, _ = cv.check(root)
             self.assertTrue(any("not a mapping" in x for x in e), e)
             self.assertTrue(any("unparseable sidecar line" in x for x in e), e)
+
+    def test_copy_scanned_with_value_shapes(self):
+        leak = "jane.doe" + "@" + "example.com"
+        st = {"id": "e.one", "revision": "ab" * 32, "assertion": {"claim": "Plain claim."},
+              "evidence": {"source": {"source_id": "s-" + "cd" * 32, "relation": "cited"}}, "extensions": {}}
+        doc = {"format": "asrp.memory/v-next-1", "metadata": {"entity": "e", "visibility": "public"},
+               "sources": {"s-" + "cd" * 32: "ext/x/y.yaml:3"}, "statements": [st], "checksum": "ef" * 32}
+        self.assertEqual(errs(copy=doc), [])
+        bad = dict(st, assertion={"claim": "write " + leak})
+        e = errs(copy=dict(doc, statements=[bad]))
+        self.assertTrue(any(x.startswith("V4 brain/vnext/e.yaml:statement 1:claim: email") for x in e), e)
+        e = errs(copy=dict(doc, statements=[dict(st, evidence={"source": {"source_id": leak}})]))
+        self.assertTrue(any("email" in x for x in e), e)
+        e = errs(copy=dict(doc, checksum=leak))
+        self.assertTrue(any("email" in x for x in e), e)
+
+    def test_copy_amount_gated_by_amount_public(self):
+        st = {"id": "e.one", "revision": "ab" * 32, "assertion": {"claim": "Raised " + "$" + "164.1k in total."}, "extensions": {}}
+        doc = {"format": "asrp.memory/v-next-1", "metadata": {"entity": "e"}, "sources": {}, "statements": [st]}
+        e = errs(copy=doc)
+        self.assertTrue(any("claim: amount" in x for x in e), e)
+        ok = dict(st, extensions={"amount_public": True})
+        self.assertEqual(errs(copy=dict(doc, statements=[ok])), [])
+
+    def test_copy_closed_tree_in_locators_only(self):
+        st = {"id": "e.one", "revision": "ab" * 32, "assertion": {"claim": "Moved to a closed module private/ for the course repos."}}
+        doc = {"format": "asrp.memory/v-next-1", "metadata": {"entity": "e"}, "sources": {}, "statements": [st]}
+        self.assertEqual(errs(copy=doc), [])
+        e = errs(copy=dict(doc, sources={"s-" + "cd" * 32: "sources/legal/contracts/x.pdf:1"}))
+        self.assertTrue(any("brain/vnext/e.yaml:sources" in x and "cites a closed source tree" in x for x in e), e)
+
+    def test_copy_stray_and_unparseable(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = tree(d, copy={"format": "f"})
+            (root / "brain/vnext/x.yml").write_text("a: 1\n")
+            (root / "brain/vnext/e.yaml").write_text("statements: [\n")
+            e, _ = cv.check(root)
+            self.assertTrue(any("depth-1 *.yaml" in x for x in e), e)
+            self.assertTrue(any("unparseable sidecar" in x for x in e), e)
 
     def test_gate_exit_code_and_check_py(self):
         import check as ck

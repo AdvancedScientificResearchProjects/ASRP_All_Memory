@@ -67,6 +67,29 @@ class T(unittest.TestCase):
         self.assertEqual(e, [], e)
         self.assertTrue(any(needle in m for m in w), (needle, w))
 
+    def test_flag_vnext_makes_any_sidecar_an_error_naming_the_import_command(self):
+        for flag, want in (("v2", 0), ("vnext", 2)):
+            with tempfile.TemporaryDirectory() as d:
+                root = Path(d)
+                (root / "rules").mkdir()
+                (root / "rules/vnext-switch.yaml").write_text(f"canonical: {flag}\n")
+                (root / "brain/vnext-support").mkdir(parents=True)
+                (root / "brain/vnext-support/late.yaml").write_text("not even yaml: [\n")
+                (root / "brain/vnext-support/notes.txt").write_text("x")
+                e, w = vs.check(root)
+                self.assertEqual(w, [])
+                self.assertEqual(sum("--import-sidecar" in m for m in e), want, e)
+                if want:
+                    self.assertTrue(all("vnext_switch.py --import-sidecar FILE" in m for m in e), e)
+                    self.assertTrue(e[0].startswith("brain/vnext-support/late.yaml:"), e)
+        with tempfile.TemporaryDirectory() as d:  # flag vnext and an empty or missing directory: clean
+            root = Path(d)
+            (root / "rules").mkdir()
+            (root / "rules/vnext-switch.yaml").write_text("canonical: vnext\n")
+            self.assertEqual(vs.check(root), ([], []))
+            (root / "brain/vnext-support").mkdir(parents=True)
+            self.assertEqual(vs.check(root), ([], []))
+
     def test_good(self):
         self.assertEqual(self.run_rows(good()), ([], []))
 

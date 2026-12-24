@@ -176,6 +176,8 @@ class Journal(unittest.TestCase):
         self.assertTrue(ve.verify_prefix(b"abX\n" + b"def\n", cp2))
 
     def test_check_file(self):
+        keep, ve.CHECKPOINTS = ve.CHECKPOINTS, []  # the real list holds the P8 milestone
+        self.addCleanup(setattr, ve, "CHECKPOINTS", keep)
         with tempfile.TemporaryDirectory() as d:
             self.assertEqual(ve.check(d, TODAY), [])  # no file
             p = Path(d) / ve.JOURNAL
@@ -193,6 +195,16 @@ class Journal(unittest.TestCase):
                 self.assertTrue(any("history changed" in m for m in ve.check(d, TODAY)))
             finally:
                 ve.CHECKPOINTS = old
+
+
+class RealJournal(unittest.TestCase):
+    def test_p8_milestone_holds_for_the_committed_journal(self):
+        self.assertEqual(len(ve.CHECKPOINTS), 1)
+        self.assertEqual(ve.check(ve.ROOT), [])
+        raw = (ve.ROOT / ve.JOURNAL).read_bytes()
+        n, h = ve.CHECKPOINTS[0]
+        self.assertGreaterEqual(len(raw), n)
+        self.assertEqual(hashlib.sha256(raw[:n]).hexdigest(), h)  # verdicts appended later follow the milestone
 
 
 class Replay(unittest.TestCase):

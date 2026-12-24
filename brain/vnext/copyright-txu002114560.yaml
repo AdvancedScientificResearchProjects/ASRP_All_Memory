@@ -44,7 +44,7 @@ statements:
       source_id: s-9cdd0c7b0988949906769e24643362fad665f35d4d39db5bdb37b6e86b3b721f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -56,4 +56,4 @@ statements:
       publisher: publicrecords.copyright.gov
       archive: unknown
     note: Re-opened with the US Copyright Office public catalogue record (searched 2026-12-20); claimant and address not carried.
-checksum: 2fc41b0ccd770e8575912a7b7a51650697fa0b049e76336a1c64717366adb365
+checksum: b521571c5a9ecd1f7dca06aa3f8745fd92e5c27a778e5511d37675efd5b801a6

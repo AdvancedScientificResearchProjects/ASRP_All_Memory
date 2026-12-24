@@ -42,8 +42,8 @@ statements:
     source:
       source_id: s-13a7b79758293b3a063394ce94edf25bb715fa025fafcc9ab7e6ae43bf459f8e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -53,4 +53,4 @@ statements:
     verified_by: provenance-auditor
     note: 'Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder
       as the individual Banchenko, not ASRP LLC.'
-checksum: d4947225812d32f8bb15ddf2fe37a2657be449b6ef7ec557a85624db11c6a43c
+checksum: 92578e0e436da69f86a59a64721766ae4e6814446b72750da06003b692ff4d3e

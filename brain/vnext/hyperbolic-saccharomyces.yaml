@@ -141,7 +141,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -182,15 +182,15 @@ statements:
     source:
       source_id: s-4a07dead94376a6ea9c386719482b841c7ee07c0b82a1af2dbc793f8a3dda849
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -821,7 +821,7 @@ statements:
   extensions:
     ledger: SAC-5
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
-  revision: 59e293a45f6be14a8996192bb783cb997e0b092c14787c8d6c7ec2a090f0e3f8
+  revision: 62009eb833df05398ad7c164a549f2a7b0aa9e4d3726c139a068b4c8e4ea82d1
   order:
   - id
   - claim
@@ -834,24 +834,27 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   assertion:
     claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
     status: stated
     external: caveat
-    say_en: The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
-    say_ru: Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
+    say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does
+      not show that the study was preregistered before all data were collected.
+    say_ru: По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает,
+      что исследование зарегистрировали до сбора всех данных.
   qualifiers:
     as_of: '2026-04-04'
     checked: '2026-12-20'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04
   measurement: {}
   evidence:
     source:
       source_id: s-86c93f014fabe2b7a777311980e42dfe4a5d510227848fdc97bff29220a9a955
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -862,6 +865,8 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
+    note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection;
+      the claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3).'
 - id: hyperbolic-saccharomyces.imaging-2026-04-19
   revision: e127d7d3854e34f6cfc2384e809660febffb2bf1cf7db51514fb18051336949c
   order:
@@ -1036,7 +1041,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1789,7 +1794,7 @@ statements:
       source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -2120,8 +2125,8 @@ statements:
     source:
       source_id: s-16ac1c244847c3a53ed68825a4806ffff7358f1bdee256d18436fcb6843b9f35
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2461,4 +2466,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 28ec422ec134eca5852994eec5d2305402b898e39847d785b54e9b8d3ad0495e
+checksum: 08a5fb89adab14c8e8bd02348b919ceae8c6b6a5ff5f6da869a133d9a266f4eb
