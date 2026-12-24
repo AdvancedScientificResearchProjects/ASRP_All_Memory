@@ -13,7 +13,8 @@ support() folds the existing verdicts of the edge journal (brain/vnext-edge-even
   supports        every thesis of the fact (or the whole claim) has a source that supports it
   partial         only some theses are supported, or support is partial; shown with "the rest not checked" when a cited
                   source or a thesis was not read
-  not_supported   every cited source was read for every thesis and none supports it
+  not_supported   judged for every thesis on every cited source, support not found. Most such verdicts read an excerpt
+                  ("not in excerpt"), so a reader sees "not found in the part that was read", not "does not support"
   not_applicable  the fact is about the register itself, there is no outside source to read
   unknown         anything else: not checked, or not checked in full
 """
@@ -32,9 +33,9 @@ NOT_CHECKED = ("unknown", False)
 READ = {"supports", "partial", "not_supported", "not_applicable"}
 LABEL = {"en": {"proven": "documented", "stated": "stated", "open": "open", "refuted": "refuted"},
          "ru": {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"}}
-SUPPORT = {"en": {"supports": "supports", "partial": "supports in part", "not_supported": "does not support",
+SUPPORT = {"en": {"supports": "supports", "partial": "supports in part", "not_supported": "not found in the part that was read",
                   "not_applicable": "not applicable", "unknown": "not checked"},
-           "ru": {"supports": "подтверждает", "partial": "подтверждает частично", "not_supported": "не подтверждает",
+           "ru": {"supports": "подтверждает", "partial": "подтверждает частично", "not_supported": "в прочитанной части не найдено",
                   "not_applicable": "не применимо", "unknown": "не проверено"}}
 # A status label, not the ordinary word: "not proven", quotations and the key `proven` in explanations stay allowed.
 W = r"(?:proven|доказано)\b"

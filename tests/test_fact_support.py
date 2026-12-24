@@ -26,7 +26,7 @@ class Fold(unittest.TestCase):
         self.assertEqual(fold({"f#t1": "supports"}, {"f#t2": "supports"}), "supports")
         self.assertEqual(fold({"f#t1": "supports", "f#t2": "not_supported"}), "partial")
         self.assertEqual(fold({"f#t1": "not_supported", "f#t2": "not_supported"}), "not_supported")
-        # one thesis nobody judged, or one source nobody read: not checked, never "does not support"
+        # one thesis nobody judged, or one source nobody read: not checked, never not_supported
         self.assertEqual(fold({"f#t1": "not_supported"}), "unknown")
         self.assertEqual(fold({"f#t1": "not_supported", "f#t2": "not_supported"}, {None: "unknown"}), "unknown")
 

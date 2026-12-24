@@ -140,7 +140,7 @@ The map names Inspira-X as the respiratory biosensor of the planned DAAT Crystal
 
 Not for outside use (status: stated): Document records of ecosystem-map hold 60 links to research from 9 documents (relation qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1; strength direct 48, thematic 12; target corners research-hub 46, banchenko-dream-research 2, hyperbolic-agricultural 2, hyperbolic-blood-plasma 2, hyperbolic-daat-crystal 2, inspira-x 2, uap-reverse-engineering 2, asrp-drift 1, hyperbolic-saccharomyces 1); document records verified: pending 9.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -189,7 +189,7 @@ Not for outside use (status: stated): ecosystem-map checks the repository's own 
 
 Not for outside use (status: stated): Hub claim registry of ecosystem-map: 28 claims; 20 passed the semantic check by a second agent, 8 failed and stay open; memory holds 20 passing claims as facts and routes 0 to the owner (commerce, money, IP, legal, people).
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

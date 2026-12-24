@@ -27,7 +27,7 @@ Not for outside use (status: stated): Snapshot of press corner main at a170b65 (
 
 Not for outside use (status: stated): Document records of press hold 45 links to research from 17 documents (relation same_topic 24, explains 9, qualifies 9, disputed_by 2, hypothesis_source 1; strength thematic 35, direct 10; target corners research-hub 45); document records verified: pending 17, pass 11.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-13 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -77,7 +77,7 @@ Not for outside use (status: stated): press checks the repository's own statemen
 
 Not for outside use (status: stated): press checks the repository's own statements against outside sources in 16 findings: consistent 8, unconfirmed 8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-13 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

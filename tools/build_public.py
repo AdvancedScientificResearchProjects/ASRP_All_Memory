@@ -1255,7 +1255,7 @@ FACT_FIELDS = {
     "neuron": "id of the neuron the fact is about", "claim": "English statement with verdict for refuted or restricted facts. Original wording in the fact record.",
     "status": "stored value, kept for compatibility; show status_label. proven = documented: a document says so (path:line), not that the claim is true; stated = someone says so; open = unclear; refuted = documents contradict",
     "status_label": "the word to show for status: documented | stated | open | refuted",
-    "source_support": "do the cited sources carry the claim, from the recorded checks: supports | partial | not_supported | not_applicable | unknown (not checked, or not in full). It does not change the status",
+    "source_support": "do the cited sources carry the claim, from the recorded checks: supports | partial | not_supported (not found in the part that was read; often an excerpt) | not_applicable | unknown (not checked, or not in full). It does not change the status",
     "source_check_complete": "false when a cited source or a part of the claim was not read; partial with false means the rest is not checked",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
     "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",

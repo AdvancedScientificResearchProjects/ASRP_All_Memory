@@ -91,7 +91,7 @@ Not for outside use (status: stated): arcanum12th-documents checks the repositor
 
 Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: unconfirmed 176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-13 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

@@ -81,7 +81,7 @@ Not for outside use (status: stated): The UAP archive records testimony and clai
 
 Not for outside use (status: stated): Independent literature on the study's narrow, self-limiting thesis is thin: the supporting works are general methods and replication papers (preregistration, failed psi replications, sighting-report analysis, instrumented UAP science), and none tests this object. The opposing works are remote-viewing and psi meta-analyses, mostly written by researchers of the field, that would give ECP matches more weight than the study does. No independent work on UAP-FRAG-001, ECP scoring against a late-disclosed reference, or SigLIP2 on this object was found.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study

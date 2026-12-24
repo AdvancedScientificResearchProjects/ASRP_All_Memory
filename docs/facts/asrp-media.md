@@ -213,7 +213,7 @@ The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets
 
 Agent comparison of topics: research with no outside coverage found - the DAAT crystal study, the hyperbolic-field yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception session, the ASRP.science journal itself; GFS appears only in ASRP's own Habr report. Coverage with no ASRP research behind it - health advice on LED lamps, melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and religion, IQ decline, crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements. Covered and researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

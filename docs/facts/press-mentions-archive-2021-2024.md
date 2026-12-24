@@ -311,7 +311,7 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?" 
 
 Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of them only as PROBABLE matches: postnews.ru and the 2022-01-18 announcement), and 5 have no outside original (insomnia explainer 2023-02-28; "How to Learn Lucid Dreaming" 2022-01-24; BTC/NFT 2022-09-23; shared-dream digest 2024-01-18; the Moscow Economic Journal page itself, replaced by a phasetoday.com mirror). Liveness was not re-checked on 2026-11-20.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-07-10 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

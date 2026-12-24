@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/media-documents.md) · [de
 
 Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -27,7 +27,7 @@ Not for outside use (status: stated): Document records of media-documents hold 6
 
 Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-13 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -44,7 +44,7 @@ Not for outside use (status: stated): Document records of media-documents hold 6
 
 Not for outside use (status: stated): media-documents checks the repository's own statements against outside sources in 76 findings: partly 50, consistent 18, unconfirmed 5, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -60,7 +60,7 @@ Not for outside use (status: stated): media-documents checks the repository's ow
 
 Not for outside use (status: stated): media-documents checks the repository's own statements against outside sources in 76 findings: unconfirmed 55, consistent 18, contradicted 3 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-13 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

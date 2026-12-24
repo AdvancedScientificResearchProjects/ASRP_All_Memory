@@ -237,7 +237,7 @@ Not for outside use (status: stated): The plasma study record says coagulation w
 
 Not for outside use (status: stated): Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on E0–E1; core 74 (67 on the source's own text); 23 failed the strict check.
 
-- **Status:** stated · **source support:** does not support · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
@@ -418,7 +418,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** does not support · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Зеркальный README (423 строки) расходится с корневым (504 в прежней версии); issues 4, 7, 9 существуют только строками таблицы
@@ -517,7 +517,7 @@ One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not
 
 CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3 %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
 
-- **Status:** documented · **source support:** does not support · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
 - **Say (EN):** Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict.
 - **Говорить (RU):** CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462)
