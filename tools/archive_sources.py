@@ -304,7 +304,7 @@ class Net:
         self.sites, self.last, self.robots = sites, {}, {}
 
     def hop(self, url):
-        """-> {http, next, media_type, body}; http None: no answer. `next`: where a redirect points."""
+        """-> {http, next, media_type, robots_tag, body}; http None: no answer. `next`: where a redirect points."""
         host = urlsplit(url).hostname
         gap = self.sites.pause(url) or self.FAST.get(host, self.PAUSE)
         wait = self.last.get(host, -1e9) + gap - time.monotonic()
@@ -313,14 +313,16 @@ class Net:
         try:
             with tempfile.TemporaryDirectory() as d:
                 p = subprocess.run(["curl", "-q", "-g", "-sS", "--compressed", "--proto", "=http,https", "-m", "40", "--max-filesize", "60000000", "-A", AGENT,
-                                    "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
+                                    "-D", f"{d}/h", "-o", f"{d}/b", "-w", "%{http_code}\n%{redirect_url}\n%{content_type}", "--url", url],
                                    capture_output=True, text=True, timeout=60)
-                code, to, media = (p.stdout.split("\n") + ["", "", ""])[:3]
+                code, to, media = (p.stdout.split("\n") + [""] * 3)[:3]
                 if p.returncode or not code.isdigit() or code == "000" or int(code) > 599:
                     return {"http": None}
                 body = Path(f"{d}/b").read_bytes() if Path(f"{d}/b").exists() else b""
+                head = Path(f"{d}/h").read_text(errors="replace") if Path(f"{d}/h").exists() else ""
+                tag = ", ".join(re.findall(r"(?im)^x-robots-tag:\s*(.*?)\s*$", head))  # there can be several
                 media = media.split(";")[0].strip().lower()
-                return {"http": int(code), "next": to or None, "media_type": media if re.fullmatch(MEDIA, media) else None, "body": body}
+                return {"http": int(code), "next": to or None, "media_type": media if re.fullmatch(MEDIA, media) else None, "robots_tag": tag, "body": body}
         except (OSError, subprocess.TimeoutExpired):
             return {"http": None}
         finally:
@@ -465,7 +467,7 @@ def apply(rec, outcome, entry, extra):
         comparable = first_ok and entry["text_sha256"] and first_ok["text_recipe"] == entry["text_recipe"]
         if comparable and first_ok["text_sha256"] != entry["text_sha256"]:
             rec["state"] = "changed"
-        elif permanent and not same_address(entry["final_url"], rec["url"]):
+        elif permanent and entry["final_url"] and not same_address(entry["final_url"], rec["url"]):
             rec["state"] = "moved"
         else:
             rec["state"] = "live"

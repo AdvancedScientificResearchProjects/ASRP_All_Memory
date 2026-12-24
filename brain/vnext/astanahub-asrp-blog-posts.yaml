@@ -51,14 +51,14 @@ statements:
       source_id: s-6fdbb7c70606fec6f377e98c5991f2388ecb261ec2ba5b70787b3b9c8db8bf12
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -68,4 +68,4 @@ statements:
     basis: web search result only
     format: blog post
     language: ru
-checksum: 3a3907be0aae9035ed36d7d93afbcf7822fcdcea4b708b152fc5be4b58bcc999
+checksum: 42669d4160cae1df2690deccddaceebd577e95896616cf7b6d25aa2defe8164a

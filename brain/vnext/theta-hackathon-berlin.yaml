@@ -46,7 +46,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -111,4 +111,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: 26a576f0005058e999076b7bb807c3ac7da73353c113cc28123fa03306a02a18
+checksum: d59b768ccd2adb80f0143d28e205da55b1f1659d58a8987ea498accf217aa6e6

@@ -45,7 +45,7 @@ statements:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -90,7 +90,7 @@ statements:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -102,4 +102,4 @@ statements:
       publisher: SAGE Publications
       archive: unknown
     verified_by: agent:memory-verify-2026-11-21
-checksum: 9befc38d955ed347bbb2384e7472b7223d1fd9c2b178c14877ce517d2cef8d07
+checksum: 85793839a7b9b491895ce662aa6ba0896b003e8958dce6f2996941a6bf525757

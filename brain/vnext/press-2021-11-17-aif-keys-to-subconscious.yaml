@@ -56,15 +56,15 @@ statements:
     source:
       source_id: s-9a1fb3cf8359e547b5bcb00f790220ca24164cdc5a77d2dc5a54b4c7bb4f48c0
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-0b83b11d9d5fa3b8699305ea9785558a492f95569daf93785498a3ca9ffec35e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -111,8 +111,8 @@ statements:
     source:
       source_id: s-52cbff3666fb4ef63c18afcb3b4f4e808983df8851b6787b2141c547a41df18d
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -237,15 +237,15 @@ statements:
     source:
       source_id: s-645ab48757a626db2aa7c814e3c641dba9a7dbd52869d36a0675df1e4e8e8814
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -258,4 +258,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:47-49 -> article.en.md:51-53'
-checksum: 30e6341369727ec28349a3000f6d5ecf25d2102e3cccbf3eb72bb93eb09acd15
+checksum: 9549098e4467558c9118a4dfc293e7f14984454782c01e9f97cd26bc87381169

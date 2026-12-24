@@ -56,7 +56,7 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -119,7 +119,7 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -212,4 +212,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'
-checksum: 40e9f7e284bf8efab99333187b3ab2ffe9683cde2f21891989eae4f002e631d9
+checksum: ea856d1355c81764740cfd77d17697891f103fe9ba17a261066c6eac702fc85c

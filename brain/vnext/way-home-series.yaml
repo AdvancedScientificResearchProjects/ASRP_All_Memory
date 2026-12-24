@@ -431,15 +431,15 @@ statements:
     source:
       source_id: s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -484,21 +484,21 @@ statements:
     source:
       source_id: s-cf531844c6491caf33e14c668d68fe4d964e813d5ca8c4d04f4a9effb21cde1a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-cbb51c47bf09c4349115fc470d3430371c6867abda38770e740360bb7efd368c
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-03eb0b976e51f0a6f506996820082e0182f1407a24179f8602a16c1308f863c2
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -702,15 +702,15 @@ statements:
     source:
       source_id: s-54d8e3461664146bfbc91c95ff7204dd3ee668c3102bea6db23f5f38257b6a9d
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1100fffdc53e8a874bf36cb6cf4b21d1dca4afe8283e46cddbce01b77e8080d8
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -751,8 +751,8 @@ statements:
     source:
       source_id: s-7a9570686277195731871492cecec842e0a40af80fbf66f4414477bfa46efdbd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -829,4 +829,4 @@ statements:
     note: HTTP status of all four URLs re-run by the writer on 2026-12-12 (404 each). Russian-page wording checked in the
       deep study (verify/src-19.yaml; planes3 attack-supported N5). The psychokinesis article is not part of this series but
       cites one of the four pages.
-checksum: 7e53e0125d88c2035fcb3d34d29120fccb014032ee594a79c219c4ae57dc700f
+checksum: 208d38133b1b0083cdf185b9206303f41c09f5458a5826ed158ad3aaaf1f3aa1

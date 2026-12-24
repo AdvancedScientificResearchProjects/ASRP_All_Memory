@@ -46,7 +46,10 @@ LINK = re.compile(r"^https://github\.com/AdvancedScientificResearchProjects/ASRP
 
 # Milestones only (for example the P8 import): (byte length, SHA-256) of an accepted prefix. Routine verdicts append without
 # touching this list; their append-only property is checked against the merge base (check_base). Older prefixes must still match.
-CHECKPOINTS = []
+CHECKPOINTS = [
+    # P8 switch import: 7446 rows of brain/vnext-support converted by vnext_switch.py --write (link-sha 2712f32369a2e9871f354df208ceba87665ee4b3)
+    (7562486, "f6bfd67b7e413a75b11fe0e27864f76a40ccfee933502a6e15b232bbbcda256d"),
+]
 
 
 def _date(value):
