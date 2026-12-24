@@ -196,6 +196,30 @@ class Marks(Case):
         self.w.grounds("Journal", "journal", marks=[m])
         self.has(self.w.check("Journal")[0], "K26", "no hash")
 
+    def test_language_cannot_be_lost_silently(self):
+        f = self.w.files["Journal"]
+        ru = f.pop("doc/content.ru.md")
+        self.w.commit("Journal")
+        self.has(self.w.check("Journal")[0], "K26", "content.ru.md does not exist")
+        f["doc/content.ru.md"] = ru
+        m = f["knowledge/grounds.yaml"]["marks"][0]
+        for lang in ("en", "ru"):
+            self.w.grounds("Journal", "journal", marks=[{**m, "sha": {**m["sha"], lang: None}}])
+            self.has(self.w.check("Journal")[0], "K26", f"sha.{lang} is null")
+        f["A_en.md"], f["A_ru.md"] = "x\n\nThe order is robust.<!-- /claim:f-robust -->\n", "x\n\nИначе.<!-- /claim:f-robust -->\n"
+        self.w.grounds("Journal", "journal", marks=[m, {**m, "at": "A_en.md"}])
+        self.has(self.w.check("Journal")[0], "K32", "A_en.md", "ru sentence")
+
+    def test_declared_id_in_an_undeclared_file(self):
+        self.w.files["Journal"]["README.md"] = "x\n\nThe order is refuted.<!-- /claim:f-robust -->\n"
+        self.w.commit("Journal")
+        self.has(self.w.check("Journal")[0], "K32", "README.md", "f-robust differs")
+        self.assertTrue(G._copy("{{N}} studies in **{{F}}** families", "14 studies in 8 families"))
+        self.assertFalse(G._copy("{{N}} studies in {{F}} families", "14 studies in no family"))
+        self.w.files["Journal"]["README.md"] = "x\n\nThe order is robust.<!-- /claim:f-robust -->\n"
+        self.w.commit("Journal")
+        self.clean("Journal")
+
     def test_example_in_code_is_not_a_mark(self):
         self.w.files["Journal"]["AGENTS.md"] = "Write `<!-- claim:id -->`.\n\n```\n<!-- claim:id2 -->\n```\n"
         self.w.commit("Journal")
@@ -398,6 +422,23 @@ class Origin(Case):
         c.never = {"press.example"}
         self.assertIsNone(c.outside("https://www.press.example/a"))
 
+    def test_work_and_its_file_are_one_node(self):
+        self.w.files["ASRP_All_Memory"]["brain/evidence.yaml"]["roots"].append({"root": "doi:10.1000/x", "doi": "10.1000/x"})
+        self.w.commit("ASRP_All_Memory")
+        self.assertEqual(self.ground("study:f-out")[0], [])
+        f = self.w.files["Study"]
+        f["knowledge/sources.yaml"]["sources"][1]["publisher_affiliation"] = "author-affiliated"
+        self.w.commit("Study")
+        self.assertEqual(self.ground("study:f-out")[0], [], "declared, read from another file")
+        self.w.grounds("Study", "study", statements=[{"id": "s-g", "at": "guide/G.md", "text": {"en": "guide"}, "kind": "claim", "basis": "grounded",
+                                                      "grounds": [{"rel": "relies_on", "target": "f-out"}]}])
+        self.has(self.w.check("Study")[0], "K30", "s-g")
+
+    def test_evidence_that_undermines_is_not_an_origin(self):
+        self.w.files["Study"]["knowledge/findings.yaml"]["findings"][0]["evidence"][0]["relation"] = "undermines"
+        self.w.commit("Study")
+        self.has(self.ground("study:f-data")[0], "K30", "s-n")
+
     def test_only_an_independent_source_is_outside(self):
         for who in ("author-affiliated", "unknown", None):
             self.w.files["Study"]["knowledge/sources.yaml"]["sources"][1]["publisher_affiliation"] = who
@@ -456,6 +497,39 @@ class Closed(Case):
         self.w.files["ASRP_All_Memory"]["rules/repos.yaml"]["closed_ids"] = "error"
         self.w.commit("ASRP_All_Memory")
         self.has(self.w.check("Journal")[0], "K31")
+
+    def test_closed_id_in_marks_and_ids(self):
+        j = self.w.files["Journal"]
+        marks = j["knowledge/grounds.yaml"]["marks"]
+        j["note.md"] = f"a <!-- claim:{SECRET} -->b<!-- /claim:{SECRET} -->\n\n c <!-- claim:{SECRET} -->d\n"
+        self.w.commit("Journal")
+        r = self.w.check("Journal")
+        self.assertNotIn("hidden", json.dumps(r))
+        self.has(r[0], "K26", "note.md", "not declared")
+        self.has(r[1], "K31", "note.md")
+        for kw in ({"marks": [{**marks[0], "id": SECRET}]}, {"marks": marks, "edges": [{"id": SECRET}]}, {"marks": marks, "retired": [{"id": SECRET, "at": "x", "reason": "r"}]}):
+            self.w.grounds("Journal", "journal", **kw)
+            r = self.w.check("Journal")
+            self.assertNotIn("hidden", json.dumps(r))
+            self.has(r[0], "K1", "local kebab-case id")
+
+    def test_unknown_corner_or_repository_as_a_target(self):
+        for t in ("studdy:f-data", "asrp:Closed_Repo/x#f-the-hidden-result"):
+            self.w.grounds("Hub", "hub", statements=[self.w.field({"rel": "relies_on", "target": t})])
+            r = self.w.check("Hub")
+            self.has(r[0], "K29", "corner of a target is unknown")
+            self.assertNotIn("studdy", json.dumps(r))
+            self.assertNotIn("hidden", json.dumps(r))
+        self.w.files["Hub"]["n.md"] = "See asrp:Closed_Repo/x#f-the-hidden-result\n"
+        self.w.commit("Hub")
+        self.has(self.w.check("Hub")[1], "K31", "n.md:1")
+
+    def test_key_used_twice_across_files(self):
+        j = self.w.files["Journal"]
+        for _ in range(2):
+            j["knowledge/documents.yaml"]["documents"][0]["links_research"].append({"target": "closed", "key": "g-0123456789ab", "relation": "explains"})
+        self.w.commit("Journal")
+        self.has(self.w.check("Journal")[0], "K29", "one link")
 
     def test_only_ordinary_public_files_are_read(self):
         d = self.w.t / "Hub"
@@ -559,6 +633,40 @@ class Impact(Case):
         self.has(skipped, "study")
         self.has(skipped, "K30", "could not be read")
 
+    def test_unreadable_is_not_a_pass(self):
+        run = lambda: G.main(["check", str(self.w.t / "Hub"), "--base", str(self.w.t), "--memory", str(self.w.t / "ASRP_All_Memory"), "--offline"])
+        link = self.w.rel("study:f-data")
+        with contextlib.redirect_stdout(io.StringIO()) as o:
+            self.w.grounds("Hub", "hub", statements=[self.w.field({**link, "pin": {**link["pin"], "commit": "0" * 40}})])
+            self.assertEqual(run(), 2)
+            self.assertEqual(self.w.check("Hub")[4].get("verified", 0), 0)
+            self.w.grounds("Hub", "hub", statements=[self.w.field(link)])
+            self.assertEqual(run(), 0)
+            f = self.w.files["Study"]
+            f["knowledge/sources.yaml"], keep = "a: [\n", f["knowledge/sources.yaml"]
+            self.w.commit("Study")
+            self.assertEqual(run(), 2)
+            f["knowledge/sources.yaml"] = keep
+        self.assertIn("NOT CHECKED: 0 errors", o.getvalue())
+
+    def test_retired_target_is_a_recheck(self):
+        s = {"id": "s-old", "at": "guide/G.md", "text": {"en": "guide"}, "kind": "claim", "basis": "own"}
+        self.w.grounds("Study", "study", statements=[s])
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("study:s-old"), basis="missing")])
+        self.clean("Hub")
+        self.w.grounds("Study", "study", statements=[{**s, "id": "s-new"}], retired=[{"id": "s-old", "at": "2026-12-24", "reason": "r", "replaced_by": "s-new"}])
+        e, _, finds, *_ = self.w.check("Hub")
+        self.assertEqual(e, [])
+        self.has(finds, "recheck", "replaced by s-new")
+
+    def test_malformed_forms_do_not_crash(self):
+        ok = self.w.files["Hub"]["knowledge/claims.yaml"]
+        ok["claims"][0]["members"][0]["pin"] = "abc"
+        self.w.grounds("Hub", "hub", marks={"a": 1})
+        self.has(self.w.check("Hub")[0], "K1", "must be a list")
+        self.w.grounds("Hub", "hub", statements=[{"id": "s-n", "at": 5, "kind": "claim", "basis": "own"}])
+        self.has(self.w.check("Hub")[0], "K1", "`at` has a wrong value")
+
     def test_command_line(self):
         def run(*a):
             with contextlib.redirect_stdout(io.StringIO()) as o:
@@ -580,11 +688,15 @@ class Format(Case):
            {"statements": [{"id": "x", "at": "a.md", "kind": "claim", "basis": "own"}]}, {"statements": [{"id": "s-x", "at": "a.md", "kind": "poem", "basis": "own"}]},
            {"statements": [{"id": "s-x", "at": "a.yaml", "kind": "claim", "basis": "own", "text": {"en": "x"}}]},
            {"edges": [{"id": "f-x", "grounds": [{"rel": "explains", "target": "a:b"}]}]}, {"edges": [{"id": "f-x", "grounds": [{"rel": "cites", "target": "closed"}]}]},
-           {"edges": [{"id": "f-x", "grounds": [{"rel": "cites", "target": "a:b", "pin": {"commit": "1", "sha": {"en": None}}}]}]}, {"retired": [{"id": "x"}]}]
+           {"edges": [{"id": "f-x", "grounds": [{"rel": "cites", "target": "a:b", "pin": {"commit": "1", "sha": {"en": None}}}]}]}, {"retired": [{"id": "x"}]}, {"marks": None}, {"retired": [{"id": "x", "at": "soon", "reason": "r"}]}, {"edges": [{"id": "a:b"}]},
+           {"statements": [{"id": "s-x", "at": "a.md", "kind": "claim", "basis": "own", "text": {"en": ""}}]},
+           {"statements": [{"id": "s-x", "at": "a.md", "kind": "claim", "basis": "own", "text": {"en": None, "ru": None}}]},
+           {"edges": [{"id": "f-x", "grounds": [{"rel": "cites", "target": "a:b", "checked": {"by": 1, "at": "2026-12-24", "verdict": "holds"}}]}]}]
 
     def test_shape_and_json_schema_agree(self):
         ok = {"standard": "asrp-knowledge/1.4", "corner": "hub", "statements": [self.w.field(self.w.rel("study:f-data")), {"id": "s-t", "at": "a.md", "kind": "claim", "basis": "own", "text": {"en": "x"}}]}
         self.assertEqual(G.shape(ok, "hub"), [])
+        self.assertEqual(G.shape(yaml.safe_load(yaml.safe_dump(ok).replace("'2026-12-24'", "2026-12-24")), "hub"), [], "a date without quotes")
         for b in self.BAD:
             self.assertTrue(G.shape({**ok, **b}, "hub"), b)
         try:

@@ -66,6 +66,8 @@ CLOSE = re.compile(r"<!--\s*/claim:([^\s>]+)\s*-->")
 FIRST = re.compile(r"(?m)^\s*(?:[-*+>]\s+|\d+\.\s+)*<!--\s*/?claim:")
 GENERATED = re.compile(r"<!-- excerpt .*?<!-- /excerpt -->|<!-- asrp-grounds:begin .*?<!-- asrp-grounds:end -->", re.S)
 CODE_SPAN = re.compile(r"(?ms)^```.*?^```|`[^`\n]+`")
+LOCAL = re.compile(r"[a-z0-9][a-z0-9-]*")
+DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 BLOCK = re.compile(r"(?m)^[ \t]*(?:(?:[-*+]|\d+[.)])[ \t]+|>[ \t]?|#{1,6}[ \t]+)+")
 STEP = re.compile(r"([^.\[\]]+)|\[([^\[\]]+)\]")
 OLD_FORM = re.compile(r"\((?:private finding|closed ASRP materials)\)")   # `<corner>:(…)`, replaced by `closed` with a key
@@ -166,7 +168,14 @@ def h1(v):
 def twin(path):
     if path.endswith((".ru.md", ".en.md")):
         return path[:-6] + ".ru.md"
+    if path.endswith(("_en.md", "_ru.md")):
+        return path[:-6] + "_ru.md"
     return path[:-3] + ".ru.md"
+
+
+def shown(ident):
+    """An id for the report. Anything but a plain local id may name closed material and is not printed."""
+    return str(ident) if LOCAL.fullmatch(str(ident)) else "(id not printed)"
 
 
 def fragments(text):
@@ -188,9 +197,9 @@ def fragments(text):
                         max((m.end() for m in BLOCK.finditer(text, 0, c.start())), default=0))
         for i in c.group(1).split(","):
             if i in out:
-                bad.append(f"line {line(c.start())}: mark {i} is repeated")
+                bad.append(f"line {line(c.start())}: mark {shown(i)} is repeated")
             out[i] = text[start:c.start()]
-    bad += [f"line {line(m.start())}: mark {i} is not closed" for i, m in opened.items()]
+    bad += [f"line {line(m.start())}: mark {','.join(map(shown, i.split(',')))} is not closed" for i, m in opened.items()]
     return out, bad
 
 
@@ -237,6 +246,7 @@ class Node:
     parents: tuple = ()                         # recorded origins (derived_from of a memory fact)
     at: str = ""
     basis: str | None = None
+    aside: frozenset = frozenset()              # places cited by evidence that does not support: no origin through them
 
     @property
     def sha(self):
@@ -277,6 +287,7 @@ class Config:
         self.by_repo.update({old: k for k, c in self.corners.items() for old in c.get("former") or []})
         self.mounts = sorted(((m.rstrip("/") + "/", k) for k, c in self.corners.items() for m in c.get("mounts") or []),
                              key=lambda x: -len(x[0]))
+        self.works = {r["root"] for r in self.roots if str(r.get("root", "")).startswith("doi:")}
         self.dois = {r["doi"].lower(): r for r in self.roots if r.get("doi")}
 
     def readable(self, corner):
@@ -305,10 +316,10 @@ class Config:
             return None if doi.split("/")[0] in ("10.66082", "10.17605", "10.31219", "10.5281", "10.13140") or doi in self.own_dois \
                 else f"doi:{doi}"
         m = re.match(r"https?://(?:www\.)?([^/\s:]+)([^\s#?]*)", ref)
-        if not m or re.search(r"(^|\.)(asrp\.\w+|arcanum12th\.\w+|osf\.io|researchgate\.net)$", m.group(1)) \
-                or f"/{ORG}".lower() in m.group(2).lower() or m.group(1).endswith("github.io") or m.group(1).lower() in self.never:
+        if not m or re.search(r"(^|\.)(asrp\.\w+|arcanum12th\.\w+|osf\.io|researchgate\.net|zenodo\.org|archive\.org)$", m.group(1), re.I) \
+                or f"/{ORG}".lower() in m.group(2).lower() or m.group(1).lower().endswith("github.io") or m.group(1).lower() in self.never:
             return None                         # OSF and ResearchGate pages hold our own deposits: declare them as roots
-        return f"url:{m.group(1)}{m.group(2).rstrip('/')}"
+        return f"url:{m.group(1).lower()}{m.group(2).rstrip('/')}"
 
     own_dois: set = frozenset()
 
@@ -332,7 +343,7 @@ class Graph:
         self.cfg, self.nodes, self.edges = cfg, {}, []
         self.read, self.unread = {}, {}         # corner -> commit; corner -> reason
         self.problems = []                      # (corner, rule, severity, message)
-        self.disputed, self.losing = set(), set()
+        self.disputed, self.losing, self.retired = set(), set(), {}
         self._standing = None
 
     def add(self, node, corner):
@@ -398,9 +409,13 @@ class Graph:
             return "closed"
         n = self.nodes.get(e.dst)
         if n is None:
+            if e.dst in self.retired:
+                return "recheck"
             c = e.dst.split(":", 1)[0]
+            if f"{c} grounds.yaml" in self.unread:
+                return "not checked"
             return "not checked" if c in self.unread or c != "memory" and c not in self.cfg.corners else "broken"
-        if not e.pin:
+        if not isinstance(e.pin, dict) or not isinstance(e.pin.get("sha"), dict):
             return "unpinned"
         now, was = n.sha, e.pin.get("sha") or {}
         if was.get("en") != now["en"]:
@@ -416,10 +431,11 @@ class Graph:
                 continue
             seen.add(k)
             n = self.nodes[k]
-            found |= n.outside
-            circular = any(covers(o, p) for o in own for p in n.places)     # memory took it from the subject's own file
+            circular = any(covers(o, p) for o in own for p in n.places)     # taken from the subject's own file
+            # a declared article is a work of ours: its DOI and its file are one node, so it cannot ground its own text
+            found |= {r for r in n.outside if not (circular and r in self.cfg.works)}
             for p in n.places:
-                if not any(covers(o, p) for o in own):
+                if p not in n.aside and not any(covers(o, p) for o in own):
                     found |= self.cfg.declared(*p)
             todo += [e.dst for e in self.out(k) if e.rel in SUPPORT and not e.idea]
             if not circular:
@@ -458,6 +474,8 @@ def address(cfg, corner, raw):
         repo = head.split("/", 1)[0]
         if repo == "ASRP_All_Memory":
             return "memory:" + frag
+        if repo not in cfg.by_repo and not cfg.closed:
+            return "closed"
         return f"{cfg.by_repo.get(repo, repo)}:{frag}"
     if ":" not in raw:
         return f"{corner}:{raw}"
@@ -493,19 +511,34 @@ def shape(gr, corner):
         return all(k in x for k in need)
 
     def items(x, name):
-        v = x.get(name)
-        if v is None:
+        if name not in x:
             return []
+        v = x[name]
         if not isinstance(v, list):
             bad.append(f"{name}: must be a list")
             return []
         return v
+
+    def ident(x):
+        i = x.get("id") if isinstance(x, dict) else None
+        if isinstance(x, dict) and "id" in x and not LOCAL.fullmatch(str(i)):
+            bad.append("grounds.yaml: an id is a local kebab-case id of this corner; the value is not printed")
+        return shown(i)
+
+    def word(x, name, where, rx=None):
+        v = x.get(name)
+        if name in x and rx is DATE and type(v).__name__ == "date":
+            return                              # YAML reads an unquoted 2026-12-24 as a date
+        if name in x and not (isinstance(v, str) and (rx or re.compile(r".+", re.S)).fullmatch(v)):
+            bad.append(f"{where}: `{name}` has a wrong value")
 
     def pair(x, where, rx=None):
         if not isinstance(x, dict) or not x or set(x) - {"en", "ru"}:
             bad.append(f"{where}: must be {{en, ru}}")
         elif rx and any(v is not None and not (isinstance(v, str) and rx.fullmatch(v)) for v in x.values()):
             bad.append(f"{where}: a hash is `h1:` and 64 hex digits")
+        elif not rx and (not any(x.values()) or any(v is not None and not (isinstance(v, str) and v.strip()) for v in x.values())):
+            bad.append(f"{where}: must be a text")
 
     def grounds(x, where):
         for n, g in enumerate(items(x, "grounds")):
@@ -526,9 +559,11 @@ def shape(gr, corner):
                     bad.append(f"{w}: pin.commit is 40 hex digits")
                 pair(g["pin"]["sha"], w + " pin.sha", SHA)
             c = g.get("checked")
-            if c is not None and keys(c, w + " checked", ("by", "at", "verdict"), ("accepts", "note_en", "note_ru")) \
-                    and c["verdict"] not in ("proposed", "holds"):
-                bad.append(f"{w}: checked.verdict is proposed or holds")
+            if c is not None and keys(c, w + " checked", ("by", "at", "verdict"), ("accepts", "note_en", "note_ru")):
+                word(c, "by", w + " checked")
+                word(c, "at", w + " checked", DATE)
+                if c["verdict"] not in ("proposed", "holds"):
+                    bad.append(f"{w}: checked.verdict is proposed or holds")
 
     if not keys(gr, "grounds.yaml", ("standard", "corner"), ("enforce", "marks", "statements", "edges", "retired")):
         return bad
@@ -539,13 +574,15 @@ def shape(gr, corner):
     if gr.get("enforce", "warn") not in ("warn", "error"):
         bad.append("grounds.yaml: enforce is warn or error")
     for m in items(gr, "marks"):
-        w = f"mark {m.get('id') if isinstance(m, dict) else '?'}"
+        w = f"mark {ident(m)}"
         if keys(m, w, ("id", "at", "sha"), ()):
+            word(m, "at", w)
             pair(m["sha"], w, SHA)
     for s in items(gr, "statements"):
-        w = f"statement {s.get('id') if isinstance(s, dict) else '?'}"
+        w = f"statement {ident(s)}"
         if not keys(s, w, ("id", "at", "kind", "basis"), ("field", "text", "stage", "grounds", "note_en", "note_ru")):
             continue
+        word(s, "at", w)
         if not re.fullmatch(r"s-[a-z0-9][a-z0-9-]*", str(s["id"])):
             bad.append(f"{w}: an id of a statement is s-<kebab-case>")
         if s["kind"] not in KINDS or s["basis"] not in BASIS or s.get("stage") not in (None, *STAGES):
@@ -559,13 +596,15 @@ def shape(gr, corner):
                 bad.append(f"{w}: `text` without `field` is only for a Markdown file")
         grounds(s, w)
     for e in items(gr, "edges"):
-        w = f"edges {e.get('id') if isinstance(e, dict) else '?'}"
+        w = f"edges {ident(e)}"
         if keys(e, w, ("id",), ("stage", "grounds", "note_en", "note_ru")):
             if e.get("stage") not in (None, *STAGES):
                 bad.append(f"{w}: unknown stage")
             grounds(e, w)
     for r in items(gr, "retired"):
-        keys(r, f"retired {r.get('id') if isinstance(r, dict) else '?'}", ("id", "at", "reason"), ("replaced_by",))
+        w = f"retired {ident(r)}"
+        if keys(r, w, ("id", "at", "reason"), ("replaced_by",)):
+            word(r, "at", w, DATE)
     return bad
 
 
@@ -590,7 +629,9 @@ def add_corner(g, corner, tree, full=False):
             say("K1", "error", f"{home}: unknown relation in {src.split(':', 1)[1]}")
             return
         dst = address(cfg, corner, target)
-        if dst == "closed" and str(target) != "closed":
+        if dst == "closed" and str(target) != "closed" and home.endswith("grounds.yaml") and not OLD_FORM.search(str(target)):
+            say("K29", "error", f"{home}: {src.split(':', 1)[1]}: the corner of a target is unknown; a closed target is `closed` with a key")
+        elif dst == "closed" and str(target) != "closed":
             sev = "error" if cfg.k31 == "error" else "warning"
             say("K31", sev, f"{home}: {src.split(':', 1)[1]}: id or old form of a closed claim; write `target: closed` with a key")
         g.edges.append(Edge(src, rel, dst, pin, home, idea, **kw))
@@ -614,17 +655,20 @@ def add_corner(g, corner, tree, full=False):
                        outside=frozenset({root} if root else ()), at=f"{p}:{s['id']}"), corner)
     for p, d in part("findings"):
         for f in d.get("findings") or []:
-            places, outside, bad = set(), set(), f.get("record_status") == "refuted"
+            places, backed, outside, bad = set(), set(), set(), f.get("record_status") == "refuted"
             for ev in f.get("evidence") or []:
                 loc = re.sub(r":\d+(?:-\d+)?$", "", str(ev.get("locator", "")))
                 if loc in tree.files:
                     places.add((corner, loc))
+                    if ev.get("relation", "supports") == "supports":
+                        backed.add((corner, loc))
                 n = g.nodes.get(key(str(ev.get("source"))))
                 if n and n.kind == "source" and ev.get("relation", "supports") == "supports":
                     outside |= n.outside
                     bad = bad or n.own == "weak"
             g.add(Node(key(f["id"]), f.get("claim_en"), f.get("claim_ru"), "finding", "weak" if bad else "sound",
-                       f.get("evidence_level"), frozenset(places), frozenset(outside), at=f"{p}:{f['id']}"), corner)
+                       f.get("evidence_level"), frozenset(places), frozenset(outside), at=f"{p}:{f['id']}",
+                       aside=frozenset(places - backed)), corner)
     for p, a in part("argument"):
         t = a.get("thesis") or {}
         for x in [t, *(a.get("premises") or [])]:
@@ -677,11 +721,15 @@ def _grounds(g, corner, tree, p, gr, link, say):
     marks, stm = gr.get("marks") or [], gr.get("statements") or []
     files, seen_bad = {}, set()
 
-    def text_of(at, i, absent=()):
+    def text_of(at, i, sha=None):
         """[en, ru] fragments of mark `i`. A language is None, and not required, when its file does not exist or when
         marks.sha says null for it: a repository with Russian texts only is not a difference between languages."""
         got = []
-        only_ru = at.endswith(".ru.md") or "en" in absent
+        absent = [x for x in ("en", "ru") if sha is not None and sha.get(x) is None]
+        only_ru = at.endswith((".ru.md", "_ru.md")) or "en" in absent
+        for lang, path in (("en", at), ("ru", twin(at))):       # null is for a text that does not exist, not for one left out
+            if lang in absent and twin(at) != at and twin(at) in tree.files and tree.read(path) and i in fragments(tree.read(path))[0]:
+                say("K26", "error", f"{path}: mark {shown(i)} stands here, but its sha.{lang} is null")
         for lang, path in (("en", at), ("ru", at if only_ru and twin(at) not in tree.files else twin(at))):
             if lang == "en" and only_ru or lang in absent:
                 got.append(None)
@@ -695,7 +743,7 @@ def _grounds(g, corner, tree, p, gr, link, say):
                         say("K26", "error", f"{path}: {b}")
             f = files[path]
             if f is None:
-                if lang == "en" or only_ru:
+                if lang == "en" or only_ru or sha:
                     say("K26", "error", f"{p}: {i}: file {path} does not exist")
                 got.append(None)
             else:
@@ -716,7 +764,7 @@ def _grounds(g, corner, tree, p, gr, link, say):
             en, ru = text_of(s["at"], s["id"])
         g.add(Node(key(s["id"]), en, ru, "statement", places=frozenset({(corner, s["at"])}), at=f"{p}:{s['id']}", basis=s["basis"]), corner)
     for m in marks:
-        en, ru = text_of(m["at"], m["id"], [x for x in ("en", "ru") if (m["sha"] or {}).get(x) is None])
+        en, ru = text_of(m["at"], m["id"], m["sha"] or {})
         if en is None and ru is None and not any((m["sha"] or {}).values()):
             say("K26", "error", f"{p}: mark {m['id']} has no hash in any language")
         n = g.nodes.get(key(m["id"]))
@@ -730,20 +778,15 @@ def _grounds(g, corner, tree, p, gr, link, say):
     declared = {x["id"] for x in marks + stm}
     for path, f in files.items():
         for i in sorted(set(f[0]) - declared if f else ()):
-            say("K26", "error", f"{path}: mark {i} is not declared in grounds.yaml")
-    keys = defaultdict(int)
+            say("K26", "error", f"{path}: mark {shown(i)} is not declared in grounds.yaml")
     for s in stm + (gr.get("edges") or []):
         if key(s["id"]) not in g.nodes:
             say("K26", "error", f"{p}: edges names no record of this corner: {s['id']}")
             continue
         for x in s.get("grounds") or []:
-            if x["target"] == "closed":
-                keys[x["key"]] += 1
             link(key(s["id"]), x["rel"], x["target"], x.get("pin"), p, checked=x.get("checked") or {}, key=x.get("key"))
-    for k, n in keys.items():
-        if n > 1:
-            say("K29", "error", f"{p}: a closed key is used {n} times; a key belongs to one link")
     gone = {r["id"]: r.get("replaced_by") for r in gr.get("retired") or []}
+    g.retired.update({key(i): new for i, new in gone.items()})
     for i in gone:
         if key(i) in g.nodes:
             say("K27", "error", f"{p}: retired id {i} is used again")
@@ -905,7 +948,11 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
     for k, t in trees.items():
         if isinstance(t, Tree):
             for p in t.under("knowledge/sources"):
-                for s in load_yaml(t.read(p)).get("sources") or []:
+                try:
+                    rows = load_yaml(t.read(p)).get("sources") or []
+                except yaml.YAMLError:
+                    continue                    # add_corner reports the corner as not checked
+                for s in rows:
                     if s.get("publisher_affiliation") in ("asrp-affiliated", "author-affiliated") and (s.get("ids") or {}).get("doi"):
                         own.add(str(s["ids"]["doi"]).lower())
     cfg.own_dois = own
@@ -957,6 +1004,9 @@ def check(cfg, inputs, hub, worktree=False):
     finds, skipped = [], [f"{k}: {why}" for k, why in sorted(g.unread.items())]
     tree = g.trees[corner]
     gr = load_yaml(tree.read("knowledge/grounds.yaml"))
+    malformed = f"{corner} grounds.yaml" in g.unread
+    if malformed:                               # its errors are already reported
+        gr = {}
     strict = gr.get("enforce") == "error"
     st = g.standings()
     mine = [e for e in g.edges if e.src.startswith(corner + ":") and not e.home.endswith("#critical")]
@@ -972,8 +1022,14 @@ def check(cfg, inputs, hub, worktree=False):
         if len(es) > 1 and any(e.home.endswith("grounds.yaml") for e in es):
             err.append(f"K28 {where(es[-1])}: the same {rel} link is written {len(es)} times")
 
+    used = defaultdict(int)
+    for e in mine:
+        if e.dst == "closed" and e.key:
+            used[e.key] += 1
+    err += [f"K29 knowledge: a closed key is used {n} times; a key belongs to one link" for n in used.values() if n > 1]
+
     # pins, state, standing
-    old = {}
+    old, unproven = {}, set()
     for e in mine:
         state, sd = g.state(e), st.get(e.dst)
         if e.dst == "closed":
@@ -984,6 +1040,12 @@ def check(cfg, inputs, hub, worktree=False):
             (err if e.home.endswith("grounds.yaml") else warn).append(f"K29 {where(e)}: broken")
             continue
         if state == "not checked":
+            if e.dst.split(":", 1)[0] in g.unread:
+                skipped.append(f"K29 {where(e)}: the target could not be read")
+            continue
+        if e.dst not in g.nodes:
+            new = g.retired.get(e.dst)
+            finds.append(f"{where(e)}: recheck, {e.dst} was retired" + (f" and replaced by {shown(new)}" if new else ""))
             continue
         if e.pin:
             if not isinstance(e.pin, dict) or not COMMIT.fullmatch(str(e.pin.get("commit"))) or not isinstance(e.pin.get("sha"), dict):
@@ -991,6 +1053,7 @@ def check(cfg, inputs, hub, worktree=False):
                 continue
             why = _pin_true(g, inputs, e, old)
             if why:
+                unproven.add(id(e))
                 (skipped if why.startswith("not checked") else err).append(f"K29 {where(e)}: {why}")
         elif strict:
             err.append(f"K29 {where(e)}: the link has no pin")
@@ -1014,7 +1077,7 @@ def check(cfg, inputs, hub, worktree=False):
         numbers[n.basis] += 1
         sup = [e for e in g.out(k) if e.rel in SUPPORT and not e.idea]
         roots = {e.dst: g.roots(k, e.dst) for e in sup if e.dst in g.nodes}
-        good = [e for e in sup if roots.get(e.dst) and st.get(e.dst) != "weak" and g.state(e) == "ok"]
+        good = [e for e in sup if roots.get(e.dst) and st.get(e.dst) != "weak" and g.state(e) == "ok" and id(e) not in unproven]
         if any(e.checked.get("verdict") == "holds" for e in good):
             numbers["verified"] += 1
         at = f"knowledge/grounds.yaml:{_line(tree.read('knowledge/grounds.yaml'), local(k))} {local(k)}"
@@ -1046,7 +1109,13 @@ def check(cfg, inputs, hub, worktree=False):
                     err.append(f"K33 {where(e)}: a date or stage rests on a channel, not on its owner hub")
 
     # K26, K31: the rest of the repository
-    declared = {x["id"] for x in (gr.get("marks") or []) + (gr.get("statements") or []) if isinstance(x, dict) and "id" in x}
+    declared = {(x["id"], y) for x in (gr.get("marks") or []) + (gr.get("statements") or []) for y in (x["at"], twin(x["at"]))}
+    texts_of = defaultdict(set)                 # id -> its declared texts, for copies in generated pages
+    for x in (gr.get("marks") or []) + (gr.get("statements") or []):
+        n = g.nodes.get(f"{corner}:{x['id']}")
+        texts_of[x["id"]] |= {str(v) for v in (n.en, n.ru) if v is not None} if n and n.kind == "statement" else set()
+        for y in {x["at"], twin(x["at"])} if x["at"].endswith(".md") else ():
+            texts_of[x["id"]].add(fragments(tree.read(y) or "")[0].get(x["id"]))
     closed_at = defaultdict(int)
     texts = [p for p in sorted(tree.files) if p.endswith((".md", ".yaml")) and not p.startswith(("knowledge/files/", "knowledge/runs/", "tests/", "tools/"))]
     tree.prefetch(texts)
@@ -1055,10 +1124,21 @@ def check(cfg, inputs, hub, worktree=False):
         if path.endswith(".md") and "claim:" in t:
             t = CODE_SPAN.sub(lambda m: "\n" * m.group().count("\n"), t)      # an example of a mark is not a mark
             for i in sorted({i for m in OPEN.finditer(t) for i in m.group(1).split(",")} | {i for m in CLOSE.finditer(t) for i in m.group(1).split(",")}):
-                if i not in declared and f"mark {i} is not declared" not in "\n".join(err):
-                    err.append(f"K26 {path}: mark {i} is not declared in grounds.yaml")
+                if ":" in i:
+                    closed_at[path, t.count("\n", 0, t.index(i)) + 1] += 1
+                if malformed or (i, path) in declared:
+                    continue
+                if i in texts_of:               # a copy: a generated page carries the marks of its source
+                    now = fragments(tree.read(path))[0].get(i)
+                    if now is not None and not any(_copy(x, now) for x in texts_of[i] - {None}):
+                        err.append(f"K32 {path}: the marked text of {i} differs from its declared text")
+                else:
+                    err.append(f"K26 {path}: mark {shown(i)} is not declared in grounds.yaml")
         for m in RECORD_ID.finditer(t):
             if m.group(1) not in cfg.corners and m.group(1) not in ("asrp", "memory", "fact", "claim"):
+                closed_at[path, t.count("\n", 0, m.start()) + 1] += 1
+        for m in re.finditer(r"\basrp:([\w.-]+)/[^\s#]*#", t):
+            if m.group(1) not in cfg.by_repo and m.group(1) not in ("ASRP_All_Memory", "fact"):
                 closed_at[path, t.count("\n", 0, m.start()) + 1] += 1
         for m in re.finditer(r"[a-z0-9]:" + OLD_FORM.pattern, t):
             closed_at[path, t.count("\n", 0, m.start()) + 1] += 1
@@ -1073,6 +1153,12 @@ def check(cfg, inputs, hub, worktree=False):
         warn += impact
     numbers["links"] = len(mine)
     return sorted(set(err)), sorted(set(warn)), sorted(set(finds)), sorted(set(skipped)), dict(numbers), tree.commit
+
+
+def _copy(source, text):
+    """`text` is the source sentence; a template's {{NAME}} stands for any value."""
+    parts = re.split(r"\{\{[^{}]*\}\}", norm(source))
+    return bool(re.fullmatch(".+?".join(map(re.escape, parts)), norm(text)))
 
 
 def _at_commit(g, inputs, corner, commit, files=None):
@@ -1256,11 +1342,12 @@ def main(argv=None):
     for title, rows in (("ERROR", err), ("RECHECK", finds), ("warn", warn), ("NOT CHECKED", skipped)):
         for r in rows:
             print(f"{title:12}{r}")
-    verdict = "FAILED" if err else "OK"
+    open_ = any(r.startswith(("K29", "K30")) for r in skipped)      # unread grounds are not a passing result
+    verdict = "FAILED" if err else "NOT CHECKED" if open_ else "OK"
     print(f"grounds-check {VERSION} {commit[:8]}{' (files on disk)' if a.worktree else ''}: {verdict}: {len(err)} errors, "
           f"{len(finds)} for recheck, {len(warn)} warnings, {len(skipped)} not checked · "
           + ", ".join(f"{k} {v}" for k, v in num.items()))
-    return bool(err)
+    return 1 if err else 2 if open_ else 0
 
 
 def _pin(cfg, inputs, targets):

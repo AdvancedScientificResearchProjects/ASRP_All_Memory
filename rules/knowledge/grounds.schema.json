@@ -110,16 +110,40 @@
         "type": [
          "string",
          "null"
-        ]
+        ],
+        "pattern": "\\S"
        },
        "ru": {
         "type": [
          "string",
          "null"
-        ]
+        ],
+        "pattern": "\\S"
        }
       },
-      "description": "verbatim part of the field, or, without `field`, of a Markdown file that must not carry marks; the hash covers the part only"
+      "description": "verbatim part of the field, or, without `field`, of a Markdown file that must not carry marks; the hash covers the part only",
+      "anyOf": [
+       {
+        "required": [
+         "en"
+        ],
+        "properties": {
+         "en": {
+          "type": "string"
+         }
+        }
+       },
+       {
+        "required": [
+         "ru"
+        ],
+        "properties": {
+         "ru": {
+          "type": "string"
+         }
+        }
+       }
+      ]
      },
      "kind": {
       "enum": [

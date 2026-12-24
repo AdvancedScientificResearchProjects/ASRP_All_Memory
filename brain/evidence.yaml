@@ -125,9 +125,10 @@ roots:
 - {root: 'doi:10.33140/jibf.03.01.03', doi: 10.33140/jibf.03.01.03}
 - {root: 'doi:10.55186/2413046x_2023_8_8_414', doi: 10.55186/2413046X_2023_8_8_414}
 - {root: 'doi:10.33425/2690-8077.1119', doi: 10.33425/2690-8077.1119}
+- {root: 'doi:10.15761/jbn.1000134', corner: research-hub, path: reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf}
 - {root: 'doi:10.58372/2835-6276.1206', doi: 10.58372/2835-6276.1206}
 - {root: 'doi:10.58372/2835-6276.1206', corner: research-hub, path: reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf}
 - {root: 'doc:osf-gwa9e', doi: 10.17605/OSF.IO/GWA9E}
 
-# Hosts whose pages are never a root: press, blogs and profiles, also when ASRP people wrote or paid for the page (ADR-0018 D15).
-never_roots: [astanahub.com, eurekalert.org, habr.com, medium.com, tproger.ru, udemy.com]
+# Hosts whose pages are never a root: press, blogs, profiles, second addresses of a declared article (oatext.com = JBN); also when ASRP people wrote or paid for the page (ADR-0018 D15).
+never_roots: [astanahub.com, eurekalert.org, habr.com, medium.com, oatext.com, orcid.org, pub.orcid.org, tproger.ru, udemy.com]
