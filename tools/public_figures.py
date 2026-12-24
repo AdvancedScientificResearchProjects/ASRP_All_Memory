@@ -8,7 +8,7 @@ Every number drawn is counted from D; every position is computed (no randomness 
 Text goes through svg_engine.Canvas, which aborts the build on overflow, text below the floor (14 desktop / 12 phone)
 or a word that would have to break. Glyphs (brief §3): status is always a shape AND a word.
 
-  hero-banner      neural field (clusters of neurons on panel islands, synapses, status rings) + title and chips
+  hero-banner      brain with the connectome inside, statuses, one synapse: tools/brain_header.py
   memory-overview  curated links between kinds of neuron (desktop: bands; phone: matrix)
   link-map         static overview of the public graph (desktop: seeded force layout; phone: list of clusters)
   evidence-strip   facts by status per direction tag, 100 % stacked bars with every count printed
@@ -24,13 +24,11 @@ from svg_engine import (C, DESKTOP_W, PHONE_W, Canvas, LayoutError, THEME, est, 
                         wrap)
 
 STATUSES = ["proven", "stated", "open", "refuted"]
-GOLDEN = math.pi * (3 - math.sqrt(5))
 
 
 T = {
     "en": {
         "title": "ASRP memory map",
-        "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP",
         "sub": "Who ASRP is, what it did and where each fact comes from",
         "corner": "ASRP",
         "st": {"proven": "documented", "stated": "stated", "open": "open", "refuted": "refuted"},
@@ -42,13 +40,6 @@ T = {
         "links_u": lambda n: f"{n} {'link' if n == 1 else 'links'}",
         "neurons": lambda n: f"{n} {'neuron' if n == 1 else 'neurons'}",
         "facts": lambda n: f"{n} {'fact' if n == 1 else 'facts'}",
-        "note": ("Disc = neuron with a story page, ring = without; area grows with its public facts. "
-                 "Ring = its facts by status: solid cyan documented (a document says so, not that the claim is true), "
-                 "white dots stated, grey dashes open, red dash-dot refuted. Dashed grey line = hypothesis."),
-        "drawn": ("Each dot is one neuron (a thing the memory knows), grouped by kind on an island; violet lines are "
-                  "curated links, grey dashed lines are hypotheses (the lines show density; each link is on the link map); "
-                  "the ring around a neuron with a story page shows its facts by status, in proportion, each status with "
-                  "its own line pattern"),
         "src": "Source: brain/ (public tree) · tools/build_public.py",
         "ov_k": "LINKS BETWEEN KINDS",
         "ov_t": lambda n, k: f"{n} curated links between {k} kinds of neuron",
@@ -86,7 +77,6 @@ T = {
     },
     "ru": {
         "title": "Карта памяти ASRP",
-        "kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ",
         "sub": "Кто такой ASRP, что он сделал и откуда каждый факт",
         "corner": "ПНИР",
         "st": {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"},
@@ -98,13 +88,6 @@ T = {
         "links_u": lambda n: f"{n} {plural_ru(n, 'связь', 'связи', 'связей')}",
         "neurons": lambda n: f"{n} {plural_ru(n, 'нейрон', 'нейрона', 'нейронов')}",
         "facts": lambda n: f"{n} {plural_ru(n, 'факт', 'факта', 'фактов')}",
-        "note": ("Диск — нейрон со страницей, кольцо — без неё; площадь растёт с числом публичных фактов. "
-                 "Кольцо — факты по статусам: сплошное голубое — задокументировано (так написано в документе, а не «это правда»), "
-                 "белые точки — заявлено, серые штрихи — открыто, красный штрих-пунктир — опровергнуто. Серый пунктир-линия — гипотеза."),
-        "drawn": ("Каждая точка — один нейрон (то, о чём знает память), нейроны сгруппированы по видам на островах; "
-                  "фиолетовые линии — курируемые связи, серый пунктир — гипотезы (линии показывают плотность; каждая связь — "
-                  "на карте связей); кольцо вокруг нейрона со страницей показывает его факты по статусам, пропорционально, "
-                  "у каждого статуса свой рисунок линии"),
         "src": "Источник: brain/ (публичное дерево) · tools/build_public.py",
         "ov_k": "СВЯЗИ МЕЖДУ ВИДАМИ",
         "ov_t": lambda n, k: f"{n} {plural_ru(n, 'курируемая связь', 'курируемые связи', 'курируемых связей')} между {k} {plural_ru(k, 'видом', 'видами', 'видами')} нейронов",
@@ -197,195 +180,7 @@ def node_r(n_facts: int, k: float = 1.25) -> float:
     return k * math.sqrt(n_facts + 1)  # AREA is proportional to (public facts + 1)
 
 
-def _arc(cx, cy, r, a0, a1):
-    x0, y0 = cx + r * math.cos(a0), cy + r * math.sin(a0)
-    x1, y1 = cx + r * math.cos(a1), cy + r * math.sin(a1)
-    large = 1 if a1 - a0 > math.pi else 0
-    return f"M{x0:.1f} {y0:.1f}A{r:.1f} {r:.1f} 0 {large} 1 {x1:.1f} {y1:.1f}"
-
-
-def status_ring(cv: Canvas, x: float, y: float, r: float, cnt: Counter) -> None:
-    """Facts of one neuron by status, as arcs proportional to the counts (stated: thin text line, open: dashed)."""
-    tot = sum(cnt[s] for s in STATUSES)
-    if not tot:
-        return
-    a = -math.pi / 2
-    sw = 3.6  # >= 3 px at the 846 px column
-    style = {"proven": f'stroke="{C["accent"]}" stroke-width="{sw}"',
-             "stated": f'stroke="{C["text"]}" stroke-width="{sw}" stroke-dasharray="0.1 2.6" stroke-linecap="round"',
-             "open": f'stroke="{C["planned"]}" stroke-width="{sw}" stroke-dasharray="3 2"',
-             "refuted": f'stroke="{C["blocked"]}" stroke-width="{sw}" stroke-dasharray="4 1.5 1 1.5"'}
-    cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="none" stroke="{C["bg"]}" stroke-width="{sw + 2}"/>')
-    for s in STATUSES:
-        if not cnt[s]:
-            continue
-        b = a + 2 * math.pi * cnt[s] / tot
-        if cnt[s] == tot:
-            cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="none" {style[s]}/>')
-        else:
-            cv.add(f'<path d="{_arc(x, y, r, a, b)}" fill="none" {style[s]}/>')
-        a = b
-
-
 # ------------------------------------------------------------------------------------------ chips (hub legend_chips)
-def chips(cv: Canvas, lang: str, D: dict, x0: float, y: float, maxx: float, one_per_row: bool = False) -> float:
-    """The hero's legend doubles as its key numbers: every chip carries its glyph and a word."""
-    t, n = T[lang], D["n"]
-    items = [("proven", f'{n["proven"]} {t["st"]["proven"]}', C["accent"]),
-             ("stated", f'{n["stated"]} {t["st"]["stated"]}', C["text"]),
-             ("open", f'{n["open"]} {t["st"]["open"]}', C["planned"]),
-             ("refuted", f'{n["refuted"]} {t["st"]["refuted"]}', C["blocked"]),
-             ("strong", t["links"](n["strong"]), C["accent2"]),
-             ("weak", t["hyp"](n["weak"]), C["planned"])]
-    na = len(D["patents"])  # the one source (build_public: kind patent-application)
-    if na:
-        items.append(("patent", (f"{na} application{'' if na == 1 else 's'} in this map, not granted" if lang == "en"
-                                 else f"заявок в карте: {na}, не выданы"), C["accent2"]))
-    x = x0
-    for k, label, col in items:
-        wc = est(label, 14, True) * 1.06 + 44
-        if x > x0 and (x + wc > maxx or one_per_row):
-            x, y = x0, y + 40
-        cv.add(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wc:.0f}" height="30" rx="15" fill="{C["bg"]}" '
-               f'stroke="{col}" stroke-opacity=".65" stroke-width="1.4"/>')
-        gx, gy = x + 17, y + 15
-        if k in STATUSES:  # a sample of the status ring, so the chips are the key of the rings
-            status_ring(cv, gx, gy, 6.5, Counter({k: 1}))
-        elif k == "patent":
-            pub_glyph(cv, "patent", gx, gy + 1, 6)
-        else:
-            link_glyph(cv, k == "weak", gx - 8, gy, 16)
-        cv.text(x + 32, y + 20, label, 14, weight=700, fill=col, maxw=wc - 36)
-        x += wc + 10
-    return y + 30
-
-
-# ------------------------------------------------------------------------------------------ hero: neural field
-def _pack(members: list, k: float) -> tuple[dict, float]:
-    """Deterministic spiral packing, largest first; returns ({id: (dx, dy, r)}, island radius)."""
-    pos, placed = {}, []
-    for e in members:
-        r = node_r(e["nf"], k)
-        i = 0
-        while True:
-            rad, ang = 2.0 * math.sqrt(i), i * GOLDEN
-            px, py = rad * math.cos(ang), rad * math.sin(ang)
-            if all(math.hypot(px - qx, py - qy) >= r + qr + 1.6 for qx, qy, qr in placed):
-                break
-            i += 1
-        placed.append((px, py, r))
-        pos[e["id"]] = (px, py, r)
-    R = max((math.hypot(px, py) + r for px, py, r in placed), default=4) + 7
-    return pos, R
-
-
-def field(cv: Canvas, lang: str, D: dict, x0: float, y0: float, width: float, cols: int, k: float) -> float:
-    """Clusters as panel islands in a grid of `cols`; returns the bottom y. Draws synapses between real positions."""
-    t = T[lang]
-    slot = width / cols
-    packs = [(cl, *_pack(D["cluster_members"][cl["id"]], k)) for cl in D["clusters"]]
-    pos, labels, panels, y, bottom = {}, [], [], y0, y0
-    isl, cl_of = {}, {}
-    fs = 14 if cv.w == DESKTOP_W else 12
-    for i0 in range(0, len(packs), cols):
-        row = packs[i0:i0 + cols]
-        rmax = max(R for _, _, R in row)
-        cy = y + rmax
-        off = (cols - len(row)) * slot / 2
-        for j, (cl, pk, R) in enumerate(row):
-            cx = x0 + off + slot * (j + .5)
-            panels.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{R:.1f}" fill="{C["panel"]}" fill-opacity=".72" '
-                          f'stroke="{C["border"]}" stroke-width="1"/>')
-            isl[cl["id"]] = (cx, cy, R)
-            for nid, (dx, dy, r) in pk.items():
-                pos[nid] = (cx + dx, cy + dy, r)
-                cl_of[nid] = cl["id"]
-            ty = cy + rmax + 18
-            name = cl["short_ru" if lang == "ru" else "short_en"]
-            for ln in wrap(name, fs, slot - 8, True):
-                labels.append((cx, ty, ln, 700, C["text"], slot - 8))
-                ty += fs + 3
-            labels.append((cx, ty, t["neurons"](len(pk)), 400, C["muted"], slot - 8))
-            bottom = max(bottom, ty + 6)
-        y = bottom + 16
-    # synapses first, then the islands over them, then the neurons: links never run over a neuron.
-    # Links inside an island are drawn one by one; links between islands are one bundle per island pair and kind,
-    # its width growing with the count, which is printed on it.
-    bund = Counter()
-    for weak, links in ((True, D["weak_e"]), (False, D["strong_e"])):
-        for a, b in links:
-            if a in pos and b in pos and a != b and cl_of[a] != cl_of[b]:
-                bund[tuple(sorted((cl_of[a], cl_of[b]))) + (weak,)] += 1
-    blabels = []
-    for (ca, cb, weak), k_ in sorted(bund.items(), key=lambda kv: (not kv[0][2], kv[0])):
-        (ax, ay, _), (bx, by, _) = isl[ca], isl[cb]
-        off = 5 if weak else -5  # curated and hypotheses side by side
-        dx, dy = bx - ax, by - ay
-        L_ = math.hypot(dx, dy) or 1
-        ox, oy = -dy / L_ * off, dx / L_ * off
-        sw = round(min(1 + .12 * k_, 6), 2)
-        st = (f'stroke="{C["planned"]}" stroke-opacity=".75" stroke-dasharray="5 3.5"' if weak else
-              f'stroke="{C["accent2"]}" stroke-opacity=".8"')
-        cv.add(f'<line x1="{ax + ox:.1f}" y1="{ay + oy:.1f}" x2="{bx + ox:.1f}" y2="{by + oy:.1f}" {st} stroke-width="{sw}"/>')
-        if not weak and k_ >= 3:
-            blabels.append(((ax + bx) / 2 + ox, (ay + by) / 2 + oy, str(k_)))
-    for weak, links in ((True, D["weak_e"]), (False, D["strong_e"])):
-        for a, b in links:
-            if a in pos and b in pos and a != b and cl_of[a] == cl_of[b]:
-                (ax, ay, _), (bx, by, _) = pos[a], pos[b]
-                if weak:
-                    cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["planned"]}" '
-                           f'stroke-opacity=".6" stroke-width=".7" stroke-dasharray="4 3"/>')
-                else:
-                    cv.add(f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{C["accent2"]}" '
-                           f'stroke-opacity=".65" stroke-width=".9"/>')
-    for pnl in panels:
-        cv.add(pnl)
-    for nid, (x, y_, r) in pos.items():
-        e = D["E"][nid]
-        if e.get("_glyph"):
-            pub_glyph(cv, e["_glyph"], x, y_, max(r, 2.6))
-        else:
-            neuron_glyph(cv, x, y_, r, bool(e.get("home")))
-    for nid, (x, y_, r) in pos.items():  # status rings last, on a dark halo, so no neighbour covers them
-        e = D["E"][nid]
-        if e.get("home") and e["nf"]:
-            status_ring(cv, x, y_, r + 3.4, D["cnt"][nid])
-    taken_b = []
-    for x, y_, s in blabels:  # bundle counts: on a plate, between the islands
-        lw = text_w(s, fs, True)
-        if any(math.hypot(x - cx_, y_ - cy_) < R_ + lw for cx_, cy_, R_ in isl.values()):
-            continue  # the midpoint falls on an island: the count is in the figure description
-        box = (x - lw / 2 - 9, y_ - fs / 2 - 8, x + lw / 2 + 9, y_ + fs / 2 + 8)
-        occ = [(lx - text_w(ls, fs, lwt >= 600) / 2 - 4, ly - fs - 2, lx + text_w(ls, fs, lwt >= 600) / 2 + 4, ly + 6)
-               for lx, ly, ls, lwt, _, _ in labels] + taken_b
-        if any(box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3] for o in occ):
-            continue  # would cover a label or another count: the count is in the figure description
-        taken_b.append(box)
-        cv.add(f'<rect x="{x - lw / 2 - 5:.1f}" y="{y_ - fs / 2 - 4:.1f}" width="{lw + 10:.1f}" height="{fs + 8}" rx="6" '
-               f'fill="{C["bg"]}" stroke="{C["accent2"]}" stroke-opacity=".8"/>')
-        cv.text(x, y_ + fs * .36, s, fs, weight=700, fill=C["text"], anchor="middle")
-    for x, y_, s, wt, col, mw in labels:  # a background plate keeps synapses from running through the words
-        lw = text_w(s, fs, wt >= 600)
-        cv.add(f'<rect x="{x - lw / 2 - 4:.1f}" y="{y_ - fs:.1f}" width="{lw + 8:.1f}" height="{fs + 5}" rx="4" '
-               f'fill="{C["bg"]}" fill-opacity=".82"/>')
-        cv.text(x, y_, s, fs, weight=wt, fill=col, anchor="middle", maxw=mw)
-    return bottom
-
-
-def hero_desc(lang: str, D: dict) -> str:
-    t, n = T[lang], D["n"]
-    parts = []
-    for cl in D["clusters"]:
-        mem = D["cluster_members"][cl["id"]]
-        parts.append(f'{cl["name_ru" if lang == "ru" else "name_en"]}: {t["neurons"](len(mem))}, '
-                     f'{t["facts"](sum(e["nf"] for e in mem))}')
-    st = "; ".join(f'{t["st_long"][s]}: {n[s]}' for s in STATUSES)
-    return (f'{t["title"]}. {t["sub"]}. {t["neurons"](n["neurons"])}, {t["facts"](n["facts"])} ({st}); '
-            f'{t["links"](n["strong"])}; {t["hyp"](n["weak"])}. ' + "; ".join(parts) + f'. {t["drawn"]}. {t["note"]} '
-            f'{t["asof"](D["as_of"])}.')
-
-
 def _title_lines(s: str, size: float, maxw: float) -> list[str]:
     """Balanced title wrap: the break that makes the two lines most even (no orphan word)."""
     if text_w(s, size, True) <= maxw:
@@ -394,73 +189,6 @@ def _title_lines(s: str, size: float, maxw: float) -> list[str]:
     best = min(((abs(text_w(" ".join(w[:i]), size, True) - text_w(" ".join(w[i:]), size, True)), i)
                 for i in range(1, len(w))))
     return [" ".join(w[:best[1]]), " ".join(w[best[1]:])]
-
-
-def _kicker(cv: Canvas, lang: str, x: float, y: float, maxw: float) -> float:
-    """The family kicker, wrapped as the hub does (14 u, letter-spacing 1.5). Returns the next baseline."""
-    kw = lambda line: text_w(line, 14, True) + 1.5 * len(line)
-    lines, cur = [], ""
-    for w in T[lang]["kicker"].replace(" · ", "\u00a7·\u00a7").split(" "):
-        cand = f"{cur} {w}".strip()
-        if cur and kw(cand.replace("\u00a7", " ")) > maxw:
-            lines.append(cur)
-            cand = w
-        cur = cand
-    lines.append(cur)
-    for ln in lines:
-        cv.text(x, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], spacing=1.5, maxw=maxw + 40)
-        y += 20
-    return y
-
-
-def _title_size(s: str, maxw: float, top: float) -> float:
-    size = top
-    while size > 30 and text_w(s, size, True) > maxw:
-        size -= 1
-    return size
-
-
-def _fit_field(lang: str, D: dict, x0: float, y0: float, width: float, cols: int, bottom: float, kmax: float) -> float:
-    """Largest k (step .05) whose field ends above `bottom`; dry runs on a scratch canvas."""
-    k = kmax
-    while k > .6:
-        if field(Canvas(DESKTOP_W if width > 400 else PHONE_W, THEME), lang, D, x0, y0, width, cols, k) <= bottom:
-            return k
-        k = round(k - .05, 2)
-    return k
-
-
-def hero(lang: str, D: dict) -> str:
-    t = T[lang]
-    cv = Canvas(DESKTOP_W, THEME)
-    W, x0 = DESKTOP_W, 588
-    cv.text(W - 28, 40, t["corner"], 15, weight=700, fill=C["accent"], anchor="end")
-    y = _kicker(cv, lang, x0, 64, W - x0 - 90)
-    ts = _title_size(t["title"], W - x0 - 28, 46)
-    cv.text(x0, y + ts * .9, t["title"], ts, weight=700, maxw=W - x0 - 28)
-    y = cv.para(x0, y + ts * .9 + 30, t["sub"], 16, W - x0 - 28, 21, fill=C["muted"])
-    y = chips(cv, lang, D, x0, y + 2, W - 24)
-    y = cv.para(x0, y + 26, t["asof"](D["as_of"]), 14, W - x0 - 28, 20, weight=700, fill=C["implemented"])
-    h = max(352, y + 18)
-    k = _fit_field(lang, D, 30, 30, 540 - 30, 4, h - 14, 1.5)
-    fb = field(cv, lang, D, 30, 30, 540 - 30, 4, k)
-    return cv.svg(max(h, fb + 14), t["title"], hero_desc(lang, D))
-
-
-def hero_mobile(lang: str, D: dict) -> str:
-    t = T[lang]
-    cv = Canvas(PHONE_W, THEME)
-    W, pad = PHONE_W, 20
-    cv.text(W - pad, 36, t["corner"], 15, weight=700, fill=C["accent"], anchor="end")
-    y = _kicker(cv, lang, pad, 36, W - 2 * pad - 60)
-    for ln in _title_lines(t["title"], 34, W - 2 * pad):
-        cv.text(pad, y + 34, ln, 34, weight=700, maxw=W - 2 * pad)
-        y += 42
-    y = cv.para(pad, y + 22, t["sub"], 14, W - 2 * pad, 19, fill=C["muted"])
-    y = field(cv, lang, D, pad, y + 6, W - 2 * pad, 2, 1.1)
-    y = chips(cv, lang, D, pad, y + 4, W - pad, one_per_row=True)
-    y = cv.para(pad, y + 26, t["asof"](D["as_of"]), 14, W - 2 * pad, 19, weight=700, fill=C["implemented"])
-    return cv.svg(y + 14, t["title"], hero_desc(lang, D))
 
 
 # ------------------------------------------------------------------------------------------ memory overview
@@ -945,11 +673,12 @@ PLUGGED: set[str] = set()  # figures drawn by a plugged module: their descriptio
 
 def plugged(D: dict, out: dict) -> None:
     """Figures from separate modules, fed with the exported memory.json dict (D["_mj"]).
-    evidence_chart -> evidence-chart (new) · howbuilt -> howbuilt (new) · linkmap -> replaces link-map when it arrives."""
+    brain_header -> hero-banner · evidence_chart -> evidence-chart (new) · howbuilt -> howbuilt (new) · linkmap -> replaces link-map when it arrives."""
     mj = D.get("_mj")
     if mj is None:
         return
-    for mod, name, fn in (("evidence_chart", "evidence-chart", lambda m, l, mob: m.render(mj, l, mob)),
+    for mod, name, fn in (("brain_header", "hero-banner", lambda m, l, mob: m.render(mj, l, mob, D["_header_layout"])),
+                          ("evidence_chart", "evidence-chart", lambda m, l, mob: m.render(mj, l, mob)),
                           ("howbuilt", "howbuilt", lambda m, l, mob: m.howbuilt_svg(mj, l, mob)),
                           ("howbuilt", "howbuilt-rules", lambda m, l, mob: m.howbuilt_svg(mj, l, mob, part="rules")),
                           ("linkmap", "link-map", lambda m, l, mob: (m.link_map_mobile_svg if mob else m.link_map_svg)(mj, l))):
@@ -967,8 +696,6 @@ def build(D: dict) -> dict[str, str]:
     """{file name: svg} for docs/assets/visuals/."""
     out = {}
     for lang in ("en", "ru"):
-        out[f"hero-banner.{lang}.svg"] = hero(lang, D)
-        out[f"hero-banner-mobile.{lang}.svg"] = hero_mobile(lang, D)
         out[f"memory-overview.{lang}.svg"] = overview(lang, D)
         out[f"memory-overview-mobile.{lang}.svg"] = overview_mobile(lang, D)
         out[f"link-map.{lang}.svg"] = link_map(lang, D)
@@ -979,7 +706,7 @@ def build(D: dict) -> dict[str, str]:
     return out
 
 
-DESCS = {"hero-banner": hero_desc, "memory-overview": _ov_desc, "link-map": _lm_desc}
+DESCS = {"memory-overview": _ov_desc, "link-map": _lm_desc}
 
 
 def desc(name: str, lang: str, D: dict) -> str:
