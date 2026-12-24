@@ -25,15 +25,16 @@ The account shows 22 videos; the newest is from 2026-04-20 (date derived from th
 
 ### `tiktok-asrp-tech.main-reach`
 
-TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (stated, as of 2026-Q2, not re-measured); content is mostly derivative.
+TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (stated, as of 2026-Q2, not re-measured).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L168
 - **Say (EN):** ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).
+- **Replaces:** `tiktok-asrp-tech.main-reach@2026-06-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-tiktok-asrp-tech.same-brand-as-asrptech"></a>

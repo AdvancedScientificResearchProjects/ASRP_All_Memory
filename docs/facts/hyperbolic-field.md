@@ -9,12 +9,13 @@ Around these facts: [story page](../../pages/directions/hyperbolic-field.md) · 
 
 ### `hyperbolic-field.no-independent-replication`
 
-The only publication on the field is the self-published article with DOI 10.66082/asrp-2026-003; its authors call the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary so external replication is not possible.
+The field results are published in a self-published article, DOI 10.66082/asrp-2026-003; its authors call the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary so external replication is not possible.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137
 - **Say (EN):** Results so far are preliminary, self-published, and not independently replicated.
 - **Говорить (RU):** Результаты предварительные, самоопубликованные и независимо не воспроизведены.
+- **Replaces:** `hyperbolic-field.no-independent-replication@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.osf-jgt3h-live-2026-11-20"></a>

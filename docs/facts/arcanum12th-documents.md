@@ -76,13 +76,14 @@ Not for outside use (status: stated): Document records of arcanum12th-documents 
 
 Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L272
 - **Say (EN):** Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: partly 143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
+- **Replaces:** `arcanum12th-documents.k-checks@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-checks-2026-12-13"></a>
@@ -354,13 +355,14 @@ Not for outside use (status: stated): The basis of the caste doctrine shifts bet
 
 Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1977
 - **Say (EN):** Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта «чакра — сплетение — железа» дана в статье о кристаллах как гипотеза собственным голосом, а эпифиз связан с Аджной и «истинным видением» в учении 2020 года.
+- **Replaces:** `arcanum12th-documents.kc-chakra-gland-map@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-critics-explained-by-suppression"></a>
@@ -464,15 +466,16 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 
 ### `arcanum12th-documents.kc-lm-studio-guide-twice`
 
-Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself a draft.
+Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2492
-- **Say (EN):** Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself a draft.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Руководство по LM Studio существует как два документа (английский и русский) с одной миссией, одним утверждением по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; русский текст называет себя черновиком.
+- **Say (EN):** Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Руководство по LM Studio существует как два документа (английский и русский) с одной миссией, одним утверждением по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; оба текста называют себя черновиками.
+- **Replaces:** `arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-magic-lead-2000-vs-8000-years"></a>

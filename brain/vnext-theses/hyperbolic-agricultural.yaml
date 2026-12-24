@@ -267,12 +267,12 @@ statements:
   - id: hyperbolic-agricultural.incoming-batch-2026-07-08#t6
     text_en: The requested analysis is not done.
 - statement: hyperbolic-agricultural.no-backer-object
-  revision: c7dc5aa9288437940684acfb0691e66a289d14e8b812e5580e16e61aff6f955c
+  revision: 79ae0433dfcd69d9149d21edfc046e2f284348c14bbdb75c89e96cdb03c85808
   theses:
   - id: hyperbolic-agricultural.no-backer-object#t1
     text_en: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest.
   - id: hyperbolic-agricultural.no-backer-object#t2
-    text_en: The crops photographed are pea, chickpea, radish and broccoli microgreens grown in shop trays.
+    text_en: "The crops photographed are pea, chickpea, radish and broccoli microgreens grown in trays."
   - id: hyperbolic-agricultural.no-backer-object#t3
     text_en: No seed variety, supplier or batch is recorded.
 - statement: hyperbolic-agricultural.live-repo-2026-11-20

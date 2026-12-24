@@ -17,7 +17,7 @@ sources:
   s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:204
 statements:
 - id: asrp-media-grivtsova-stress-interview-2024.what
-  revision: 83a9b92487ec211beae219d10cafa2b1ce4a0581f09911566b2b701731337a5b
+  revision: c4b6fed602285043ee8b16ba85892e80b2217c1a2dc20feb063a97fbe60eb2b4
   order:
   - id
   - claim
@@ -32,10 +32,11 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with
       alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: two ASRP.media authors, translation and
-      editing Mykhailo Kapustin. It is the media companion of the journal paper on the stress method.'
+      editing Mykhailo Kapustin.'
     status: proven
     external: caveat
     say_en: In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside
@@ -44,31 +45,32 @@ statements:
       который применяется вместе с программой индукции осознанных снов.
   qualifiers:
     as_of: '2024-12-26'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-grivtsova-stress-interview-2024.what@2024-12-26
   measurement: {}
   evidence:
     source:
       source_id: s-279f09c7b7f0baba56106f3293c1b4ec9bf01862fa4df875e0dc18cf05e52ffe
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f07824dac1aa263b98377121a31786ec6019667cb5bd5e971c6182e61aa17135
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: the interview does not call itself a companion of the journal paper.'
 - id: asrp-media-grivtsova-stress-interview-2024.method-described
   revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
   order:
@@ -238,4 +240,4 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21 New version 2026-12-21 (round
       4 narrowing): caveat restored: the three statements are at :21, :198, :204; the corrections need primary neurophysiology
       sources.'
-checksum: e1fd5a84bdb4c627b5278634937ed69a563f8fa4a6bdd2bba884118d7270df44
+checksum: e13a65e4b0841cad53226ba212bfd5d92d38d351f439289890549d19202c4a0c

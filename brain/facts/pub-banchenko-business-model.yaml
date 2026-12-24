@@ -2,27 +2,37 @@ entity: pub-banchenko-business-model
 visibility: public
 facts:
 - id: pub-banchenko-business-model.osf-doi
-  claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn and no other DOI.
+  claim: Banchenko Business Model (NFT-funding variant) has OSF DOI 10.31219/osf.io/3k7tn; no other DOI was found.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: unknown
   source: https://doi.org/10.31219/osf.io/3k7tn
   as_of: '2026-11-19'
-  checked: '2026-12-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: An OSF preprint (10.31219/osf.io/3k7tn).
   say_ru: Препринт на OSF (10.31219/osf.io/3k7tn).
-  supersedes: null
+  supersedes: pub-banchenko-business-model.osf-doi@2026-11-19
+  note: 'New version 2026-12-24: absence stated as a search result.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: pub-banchenko-business-model.osf-2024
-  claim: 'Publication #10 (Banchenko Business Model), OSF 3k7tn, listed under 2024.'
+  claim: Banchenko Business Model, OSF 3k7tn, listed under 2024.
   status: stated
-  provenance: {"author": "unknown", "publisher": "osf.io", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: osf.io
+    archive: unknown
   source: https://osf.io/3k7tn
   as_of: '2024'
-  checked: '2026-12-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: The Banchenko Business Model text is an OSF preprint, not a journal article.
   say_ru: Banchenko Business Model — препринт на OSF, не журнальная статья.
-  supersedes: null
+  supersedes: pub-banchenko-business-model.osf-2024@2024
+  note: 'New version 2026-12-24: "#10" was a row number of an earlier README.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: pub-banchenko-business-model.osf-preprint-registered-2024-06-27
   claim: 'Web check 2026-11-20: DOI 10.31219/osf.io/3k7tn is registered in Crossref by the Center for Open Science as posted
     content (a preprint, not a journal article), dated 2024-06-27, title beginning ''The "Banchenko Business Model": Funding

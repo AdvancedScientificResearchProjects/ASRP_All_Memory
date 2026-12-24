@@ -11,7 +11,7 @@ statements:
   - id: ref-jain-mills-2010-biofield.record#t3
     text_en: PubMed lists an erratum for the article with PMID 19856109 in Int J Behav Med 2011;18(1):79-82.
 - statement: ref-jain-mills-2010-biofield.finding
-  revision: 7fe7248cbb623facf7ffc85697258a9ed5bb0053aefe6d55177cc880f7df2c58
+  revision: 3106950ece33746055440c17f0dcc70fdbb9d068aa3559f8ed705e86c0a9a4e4
   theses:
   - id: ref-jain-mills-2010-biofield.finding#t1
     text_en: The abstract reports a systematic review of 66 clinical studies of biofield therapies.
@@ -24,9 +24,9 @@ statements:
   - id: ref-jain-mills-2010-biofield.finding#t5
     text_en: The biofield therapies review abstract reports moderate evidence for pain in hospitalised and cancer populations.
   - id: ref-jain-mills-2010-biofield.finding#t6
-    text_en: The biofield therapies review abstract reports moderate evidence for anxiety in hospitalised patients.
+    text_en: "The biofield therapies review abstract reports moderate evidence for anxiety in hospitalised patients and for decreasing negative behavioural symptoms in dementia."
   - id: ref-jain-mills-2010-biofield.finding#t7
-    text_en: The biofield therapies review abstract reports equivocal evidence elsewhere.
+    text_en: "The biofield therapies review abstract reports equivocal evidence for fatigue and quality of life in cancer patients, for comprehensive pain outcomes and affect in pain patients, and for anxiety in cardiovascular patients."
   - id: ref-jain-mills-2010-biofield.finding#t8
     text_en: The biofield therapies review abstract concludes that more high-quality studies are needed.
 - statement: ref-jain-mills-2010-biofield.reading

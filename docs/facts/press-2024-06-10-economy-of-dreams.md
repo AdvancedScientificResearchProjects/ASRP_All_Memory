@@ -26,15 +26,16 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 
 ### `press-2024-06-10-economy-of-dreams.dual-use-and-personal`
 
-Not for outside use (status: stated): Dual-use and "combat parapsychology" framing contradicts the outside researcher's own 2023 answer and should stay out of campaigns.
+Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L111
-- **Say (EN):** Not for outside use (status: stated): Dual-use and "combat parapsychology" framing contradicts the outside researcher's own 2023 answer and should stay out of campaigns.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» и «боевой парапсихологии» противоречит ответу самого стороннего исследователя (2023) и в кампании не идёт.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L115
+- **Say (EN):** Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» противоречит ответу самого Блохина 2023 года («скорее нет, чем да»); её и рамку «боевой парапсихологии» в кампаниях не используем.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.dual-use-and-personal@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.four-countries"></a>
@@ -76,13 +77,14 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 
 Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 
-- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
 - **Say (EN):** Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.seven-person-sync"></a>
@@ -109,13 +111,14 @@ Not for outside use (status: stated): In a 2024 interview Banchenko said AI iden
 
 Not for outside use (status: stated): Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
 
-- **Status:** stated · **source support:** supports · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L47
 - **Say (EN):** Not for outside use (status: stated): Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Результат о стрессе и снах в интервью лишь анонсирован; при необходимости ссылаться на опубликованную работу.
+- **Replaces:** `press-2024-06-10-economy-of-dreams.stress-collab@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.tdi-advertising"></a>

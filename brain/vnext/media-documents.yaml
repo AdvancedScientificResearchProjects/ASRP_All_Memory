@@ -11,6 +11,7 @@ sources:
   s-66b86da660762095033d567c38604894435ef332fe7124b2a4ff5777e9682287: sources/knowledge/media-documents/knowledge/manifest.yaml:4
   s-5249c6a94a5ab2d4be24c1cf5d50e87256436318f92d39f6a2c6cc1d42e9041a: sources/knowledge/media-documents/knowledge/README.md:1
   s-04a890422cbfdb8bfbf43aaa7633ce340cffbb99b0ed192a0bd22fabe2a4c8f3: sources/knowledge/media-documents/knowledge/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml:1
+  s-32405a862b3e78552f26ebfd2a934c9f8c502ac1bfa1b24072719d119879eab4: sources/knowledge/media-documents/knowledge/README.md:36
   s-b4dfd7468d68af1b37d6745baabb79f29a8e20680235393d451ae05d4b158841: sources/knowledge/media-documents/knowledge/claims.yaml:1
   s-c0516a1a38f7f3d748e2eec3b4a92a50c20d86f4756d15d4e13761aa53b7a87f: sources/knowledge/media-documents/knowledge/claims.yaml:66
   s-06a59ac30bd9338cf4b3d3b467f3adbc1dbcbe4f52b58c0f455fe51c4937541d: sources/knowledge/media-documents/knowledge/claims.yaml:98
@@ -38,7 +39,7 @@ sources:
   s-b67827ad0ac650b8d5c67f27bb5d2200b76e70a9fc01ef08c59abb2dfef20454: sources/knowledge/media-documents/knowledge/claims.yaml:1800
 statements:
 - id: media-documents.k-corpus-2026-12-12
-  revision: 3d242a4300871f0f70b5df544bdf983fcb350b08138560e1a4fa634714b13d39
+  revision: 06869ef15680b827709becb066804e108fbb4244a9b3fe767595d4de873c0e09
   order:
   - id
   - claim
@@ -54,23 +55,23 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-      1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70,
-      probable 32, unresolved 133; 237 before merging duplicates), 30 run records.'
+    claim: 'As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280
+      findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235
+      sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.'
     status: stated
     external: 'no'
-    say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-      1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70,
-      probable 32, unresolved 133; 237 before merging duplicates), 30 run records.'
-    say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё
-      1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано
-      70, вероятно 32, не опознано 133; до слияния дублей 237), записей прогонов 30.'
+    say_en: 'As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280
+      findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235
+      sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.'
+    say_ru: 'На 12 декабря 2026 года: Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов
+      1280 (ядро 239, сырьё 1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников
+      235 (опознано 70, вероятно 32, не опознано 133; до слияния дублей 237), записей прогонов 30.'
   qualifiers:
-    as_of: '2026-12-12'
-    checked: '2026-12-12'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-12
-    supersedes: media-documents.k-corpus@2026-12-09
+    supersedes: media-documents.k-corpus-2026-12-12@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -92,9 +93,9 @@ statements:
       content hub): 29 document records, 1109 fi...). Counted with tools/import_corners.py content_corner() over corner branch
       feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full re-import.
       Corner is agent-made and agent-verified (ADR-0006 D8). The corner hub text still shows 1109 findings, E0 834, E1 275
-      (knowledge/hub.md:13).'
+      (knowledge/hub.md:13). Wording 2026-12-24: the date of the count is named in the text; newer counts are in media-documents.k-corpus.'
 - id: media-documents.k-evidence-2026-12-12
-  revision: bdca1eea296e984822046103fd50a88df8d23c62cc090cfe1aabfc08d9c159ac
+  revision: 9d045d0c152a546ca52a3855a54f77e9bde5947545f3e91039b5385c9286fb82
   order:
   - id
   - claim
@@ -110,20 +111,23 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-      154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
+    claim: 'As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174,
+      E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says
+      it.'
     status: stated
     external: 'no'
-    say_en: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-      154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
-    say_ru: 'Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text
-      154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+    say_en: 'As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0
+      174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document
+      says it.'
+    say_ru: 'На 12 декабря 2026 года: Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174,
+      E1 65, по основе own-text 154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это
+      говорит.'
   qualifiers:
-    as_of: '2026-12-12'
-    checked: '2026-12-12'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-12
-    supersedes: media-documents.k-evidence@2026-12-09
+    supersedes: media-documents.k-evidence-2026-12-12@2026-12-12
   measurement: {}
   evidence:
     source:
@@ -144,7 +148,8 @@ statements:
     note: 'New version: the corner grew after the 2026-12-09 import (old: Findings of media-documents by evidence level: E0
       834, E1 275; core 231 by level E0 166, E...). Counted with tools/import_corners.py content_corner() over corner branch
       feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next full re-import.
-      Corner is agent-made and agent-verified (ADR-0006 D8).'
+      Corner is agent-made and agent-verified (ADR-0006 D8). Wording 2026-12-24: the date of the count is named in the text;
+      newer counts are in media-documents.k-evidence.'
 - id: media-documents.k-bridges-2026-12-13
   revision: ca48f57eaa6edc2dcd76149db1200dbbd77e6cbd7f46afa94bae0ecaee4c01bd
   order:
@@ -257,7 +262,7 @@ statements:
       over corner branch feat/knowledge-corner at 50b2a81; the generated block in this file is left as it was until the next
       full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
 - id: media-documents.k-corpus
-  revision: d4d3e930d545dfde42c73bcfb36a75ce18627ef597f86aefb7691f457949dac4
+  revision: cb4639807ff2ba144ca2df970343e2520cf06ffbe667e9a25fa3216b16405e4d
   order:
   - id
   - claim
@@ -272,24 +277,26 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-      1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94,
+    claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw
+      1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94,
       probable 50, unresolved 91; 237 before merging duplicates), 30 run records.'
     status: stated
     external: 'no'
-    say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-      1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94,
+    say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw
+      1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94,
       probable 50, unresolved 91; 237 before merging duplicates), 30 run records.'
-    say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё
-      1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано
+    say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1271 (ядро 237, сырьё
+      1034; статус записи proven 679, stated 492, open 100; основа own-text 744, study-text 527), источников 235 (опознано
       94, вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
   qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.k-corpus@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -299,18 +306,27 @@ statements:
       availability: unknown
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-32405a862b3e78552f26ebfd2a934c9f8c502ac1bfa1b24072719d119879eab4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is
-      agent-made and agent-verified (ADR-0006 D8).
+    note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agreed on 2026-12-09.
+      The corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest
+      still says 1280 because a privacy sweep later removed findings. It also replaces media-documents.k-corpus-2026-12-12.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: media-documents.k-evidence
-  revision: ebf59b6d96eea23d27e65f166c377e06a7f8b3ed97fb4594ccfdabbfeb8f32c0
+  revision: 50eb37375b78366e4cbfcfe6836731d503dcd9891eadc9b8a5d2ad8c8fd89fcf
   order:
   - id
   - claim
@@ -325,21 +341,22 @@ statements:
   - external
   - supersedes
   - origin
+  - verified_by
   assertion:
-    claim: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-      154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
+    claim: 'Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text
+      152, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
     status: stated
     external: 'no'
-    say_en: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-      154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
-    say_ru: 'Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text
-      154, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+    say_en: 'Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text
+      152, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
+    say_ru: 'Выводы media-documents по уровню опоры: E0 997, E1 274; ядро 237 по уровню E0 174, E1 63, по основе own-text
+      152, study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: media-documents.k-evidence@2026-12-09
   measurement: {}
   evidence:
     source:
@@ -353,11 +370,13 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: recounted from
+      the files after the privacy sweep. It also replaces media-documents.k-evidence-2026-12-12.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:fullcheck-2026-12-24
 - id: media-documents.k-bridges
   revision: 752f0ef16a3180d0fffcb2725af24a781249a7a0a6d8e4bb20b940fadf79ab20
   order:
@@ -1838,4 +1857,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: 0996ef78b71c0b036e39cf4f4b9b6cf1d1b2d3d64c9fcfa5d360c4497c4a62b4
+checksum: 62fe1e0098c9631b68c0878177d7c28c928b562c5bf9cf19a6497f6c45f03f94

@@ -25,21 +25,23 @@ facts:
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).
   status: stated
-  provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
-  source: https://doi.org/10.33425/2690-8077.1119
+  provenance:
+    author: unknown
+    publisher: SciVision Publishers LLC
+    archive: unknown
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   also:
-  - sources/research-hub/metadata.yaml:553
+  - https://doi.org/10.33425/2690-8077.1119
+  - sources/research-hub/metadata.yaml:565
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
   say_en: The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
   say_ru: DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.
-  supersedes: null
-  note: 'STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting article
-    itself does so is not confirmed by a primary source. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the
-    study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541
-    -> 553'
-  verified_by: provenance-auditor
+  supersedes: pub-forecasting-banchenko-technology.bkfhx-citation-error@2026-11-19
+  note: 'New version 2026-12-24: confirmed in the article itself, reference 31 (PDF p. 14) gives 10.17605/OSF.IO/BKFHX; the
+    earlier note said a primary source was missing.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: pub-forecasting-banchenko-technology.published-2024
   claim: 'Publication #5 (Forecasting / Banchenko-Technology), DOI 10.33425/2690-8077.1119, 2024.'
   status: stated
@@ -210,23 +212,23 @@ facts:
   claim: 'For ''event predictability'' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña
     2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem,
     Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers
-    are shifted by one against the reference list (the Bem passage is marked [36] correctly, the Mossbridge passage is marked
-    [35]).'
+    [34], [35] and [36] match the reference list.'
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p3
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very
     small pooled effect (g = 0.09).
   say_ru: Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень
     малым суммарным эффектом (g = 0,09).
-  supersedes: null
+  supersedes: pub-forecasting-banchenko-technology.psi-meta-analyses-cited@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the numbers are not shifted: 34 Cardeña, 35 Mossbridge, 36 Bem in the text and in the list.'
 - id: pub-forecasting-banchenko-technology.licence-cc-by-4
   claim: The article is open access under Creative Commons Attribution 4.0 International, copyright 2024 the authors; it lists
     14 authors.

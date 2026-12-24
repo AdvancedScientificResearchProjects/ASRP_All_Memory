@@ -266,7 +266,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.train-example
-  revision: 9d97c845f675704bd56033d1d8bb0f47dbefdadf92a7cde8eaeac051cc3ea24d
+  revision: bfd0ad7279b82b80628ae213dfd08023eb3b6a06757b742e4022804fdb644009
   order:
   - id
   - claim
@@ -280,36 +280,47 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - also
   assertion:
     claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
-      dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described
-      a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.
+      dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member "had a vivid
+      experience related to a train", and the paper concludes that the train 'also became a form of tag-meme'.
     status: proven
     external: caveat
-    say_en: One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven
-      dreams in all, against one dream before.
-    say_ru: Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего
-      семь снов против одного раньше.
+    say_en: Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the
+      eight participants dreamed of trains, seven dreams in all, against one dream before.
+    say_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
+      четверым из восьми, всего семь снов против одного раньше.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.train-example@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: wording follows p. 11 ("had a vivid experience related to a train"); the table on p. 10
+      calls it an "active discussed experience of one member". The paper does not call it a journey.'
 - id: pub-dream-synchronisation.own-alternative-explanation
   revision: 80366da945b8ca03df3a7a415f0b2b37f0bd5875614eb8e5b47f352c2002ab3d
   order:
@@ -796,4 +807,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 212f83883d1562443a531202924d4f5389d8a55256f0a64def1ea6b3451c471b
+checksum: 09b3a8e978cf927c291f5ddaa9683c7a659dbc3b264cc4723657279629a0a4ae

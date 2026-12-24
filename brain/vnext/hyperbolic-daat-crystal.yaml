@@ -10,7 +10,7 @@ metadata:
 sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
   s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
@@ -59,7 +59,7 @@ statements:
       to /v2/users/m9h6g/ (type users), so the identifier is a user account, not a DAAT Crystal protocol, registration, version
       or date. See hyperbolic-field.osf-jgt3h-live-2026-11-20.'
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
-  revision: 769c2b431b9d9f773fd0b9f999ef1af69a0cd6f8cba9b7e2cd4705786d203520
+  revision: 074501569cc1ba3c0394c2e5e3d7e122552f4f66ada70edd33dcfc92831f0c45
   order:
   - id
   - claim
@@ -73,6 +73,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
     claim: 'The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29,
       the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name
@@ -83,10 +85,10 @@ statements:
     say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
   qualifiers:
     as_of: '2025-09-29'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29
   measurement: {}
   evidence:
     source:
@@ -103,7 +105,7 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
-    - source_id: s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908
+    - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
       relation: cited
       support: unknown
       availability: unknown
@@ -112,7 +114,9 @@ statements:
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-daat-crystal.current-status
   revision: 620750d5120bcfd3bf51958231924be793f9a403e747d1493b171886157a821e
   order:
@@ -163,4 +167,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 6a69fa71f9e15755b12d49376235e2ccbb2d45683af929325eaa50f1c34059db
+checksum: 6631f9733177d41b773f66ce6862d8ef3bbb0c2e462a042b013656191e89fa02

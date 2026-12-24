@@ -36,7 +36,7 @@
 <details><summary><b>Arcanum12th BOT — дневник снов</b> (3)</summary>
 
 - Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось. (с оговоркой) <sub>[arcanum12th-bot.current-status](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
-- Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
+- Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). (с оговоркой) <sub>[arcanum12th-bot.origin-2023-media](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
 </details>
@@ -90,7 +90,7 @@
 - Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр и резервный сервер в лекции — сравнения для сефир, а не для каналов. (с оговоркой) <sub>[artifacts.channels-as-data-lines](../../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - Курс «Артефакты» 2020 года - четырёхнедельный курс выходного дня в западной эзотерической традиции. (с оговоркой) <sub>[artifacts.course-shape](../../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
 - В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине». (с оговоркой) <sub>[artifacts.daat-ver-2-origin-story](../../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
-- У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год. (с оговоркой) <sub>[artifacts.hub-lessons](../../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
+- У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год. (с оговоркой) <sub>[artifacts.hub-lessons](../../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - В 2020 году основатель объяснял артефакт как предмет с добавленным слоем, подобно дополненной реальности поверх физического мира. (с оговоркой) <sub>[artifacts.link-object-to-person-ar-analogy](../../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
 - На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод. (с оговоркой) <sub>[artifacts.public-catalog-entry-2026-12-21](../../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты. (с оговоркой) <sub>[artifacts.seven-base-courses](../../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>

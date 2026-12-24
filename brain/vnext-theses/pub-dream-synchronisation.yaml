@@ -58,7 +58,7 @@ statements:
   - id: pub-dream-synchronisation.tag-meme-table#t12
     text_en: Table 1 of the paper reports that the bed dream count went from 12 before the shared viewing to 6 after.
 - statement: pub-dream-synchronisation.train-example
-  revision: 9d97c845f675704bd56033d1d8bb0f47dbefdadf92a7cde8eaeac051cc3ea24d
+  revision: bfd0ad7279b82b80628ae213dfd08023eb3b6a06757b742e4022804fdb644009
   theses:
   - id: pub-dream-synchronisation.train-example#t1
     text_en: The dream synchronisation paper notes that trains did not appear in the series.
@@ -69,7 +69,7 @@ statements:
   - id: pub-dream-synchronisation.train-example#t4
     text_en: The dream synchronisation paper reports that the number of dreamers reporting train dreams rose from 1 to 4.
   - id: pub-dream-synchronisation.train-example#t5
-    text_en: The dream synchronisation paper notes that shortly before the viewing began, one group member had described a vivid train experience.
+    text_en: "The dream synchronisation paper notes that shortly before the synchronisation one group member \"had a vivid experience related to a train\"."
   - id: pub-dream-synchronisation.train-example#t6
     text_en: The dream synchronisation paper concludes that the train 'also became a form of tag-meme'.
 - statement: pub-dream-synchronisation.own-alternative-explanation

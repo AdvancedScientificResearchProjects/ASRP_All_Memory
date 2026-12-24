@@ -24,14 +24,16 @@ facts:
   source: closed ASRP materials
   also:
   - closed ASRP materials
-  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
   as_of: '2025-09-29'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
   say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
-  supersedes: null
+  supersedes: hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29
   origin: sleep:B1
+  note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-daat-crystal.current-status
   claim: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
     an unpublished repository and no results claimed.'

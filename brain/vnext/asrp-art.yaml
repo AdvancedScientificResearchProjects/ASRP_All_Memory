@@ -11,6 +11,7 @@ sources:
   s-6909540820b7e03053891edd6bf0d2a9f80ad027701743e36a004baebb9a1c1b: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:183
   s-7af23f46ef54ebd47fc4165e21cec6e75722cc7b5813f5b0ed514907bb506752: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:179
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
   s-2851386114fb5aaf47943481880de7975a5d48709681759041faed5cbdeba70c: https://asrp.art/en
   s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e: sources/research-hub/docs/studies/axionetic-art.md:34
 statements:
@@ -70,7 +71,7 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-art.printed-mention-2024
-  revision: 75b54cc0b4b117478b6472048e225796b554ce90d87cb786a270ce63ef33b87c
+  revision: e451668bb9ce3aacba47c9876f62b948e44dd83ba95f2f2f8912521cc54e243a
   order:
   - id
   - claim
@@ -83,25 +84,38 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
+  - verified_by
+  - also
   assertion:
-    claim: 'First print mention of ASRP.art: article ''Awakening of art: creativity through lucid dreams...'' in the magazine
-      ''Russkaya Galereya XXI'' no. 6/2024, pp. 67-69 (panor.ru).'
+    claim: 'The article ''Awakening of art: creativity through lucid dreams...'' appeared in the magazine ''Russkaya Galereya
+      XXI'' no. 6/2024, pp. 66-69 (panor.ru). The published annotation names ASRP; whether the text names ASRP.art was not
+      checked.'
     status: stated
     external: caveat
-    say_en: ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
-    say_ru: Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
+    say_en: An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024
+      (pp. 66-69).
+    say_ru: Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI»
+      №6/2024, стр. 66–69.
   qualifiers:
     as_of: '2024'
-    checked: '2026-11-19'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: asrp-art.printed-mention-2024@2024
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -112,6 +126,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    note: 'New version 2026-12-24: pages 66-69 per the press archive; "first" and the mention of ASRP.art itself are not established
+      by the annotation.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: asrp-art.current-status
   revision: f6c2f81626c606ba21012db4520a431da4565c94ecd040aa4651162d3488463f
   order:
@@ -167,4 +184,4 @@ statements:
       author: unknown
       publisher: asrp.art
       archive: unknown
-checksum: 3bb50761119235ce53cd88a85d1f091f83b673b2c1f89449fe057bc22db6ea11
+checksum: e8e576229a230e95fbc91d25cba72f20df31a9395773c87b40aa8e1825832dd7

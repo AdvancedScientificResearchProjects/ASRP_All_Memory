@@ -172,13 +172,14 @@ The interview presents three paintings made by the project's artist from her own
 
 Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project's co-author; it says ASRP.art was first mentioned in the founder's article "Awakening of Art: Creativity through Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L7-L15
-- **Say (EN):** ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024.
-- **Говорить (RU):** ASRP.art впервые описан в статье в журнале «Русская галерея XXI» (№ 6, 2024, с. 67–69), затем в интервью ASRP.media в декабре 2024 года.
+- **Say (EN):** An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69.
+- **Говорить (RU):** В интервью ASRP.media (декабрь 2024 года) сказано, что ASRP.art впервые упомянут в статье журнала «Русская галерея XXI» (№ 6, 2024). В интервью указаны с. 67–69, в архиве прессы — с. 66–69.
+- **Replaces:** `asrp-media.asrpart-what@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.blockjam-2025-09-10"></a>
@@ -375,15 +376,16 @@ On UFO sightings Pavlov says: "I am extremely skeptical about any messages regar
 
 ### `asrp-media.giza-what`
 
-Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12, topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.
+Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12, topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov, introduced as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-03-12 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-03-12 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L3-L9
 - **Say (EN):** In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry models of space-time.
 - **Говорить (RU):** В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени.
+- **Replaces:** `asrp-media.giza-what@2025-03-12`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.hyperbolic-fields-2025-03-12"></a>
@@ -501,15 +503,16 @@ Not for outside use (status: stated): The publication dates are real (confirmed 
 
 ### `asrp-media.no-independent-coverage-2026-11-21`
 
-Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th, Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian) found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger, Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
+Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th, Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian) found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger, Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press archive, updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** habr.com
 - **Archive:** unknown
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention ASRP; say "quoted by" or "mentioned in", not "covered by".
 - **Говорить (RU):** Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
+- **Replaces:** `asrp-media.no-independent-coverage-2026-11-21@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.no-journal-links"></a>

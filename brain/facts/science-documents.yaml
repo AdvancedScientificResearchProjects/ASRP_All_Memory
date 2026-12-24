@@ -70,22 +70,24 @@ facts:
 - id: science-documents.k-evidence
   claim: 'Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text
     17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.'
-  source: sources/science-documents/knowledge/README.md:1
+  source: sources/science-documents/knowledge/README.md:34
   say_en: 'Findings of science-documents by evidence level: E0 269, E1 461; core 33 by level E0 12, E1 21, by basis own-text
     17, own-data 9, study-text 7. In a content hub `proven` on own-text means only that the document says it.'
   say_ru: 'Выводы science-documents по уровню опоры: E0 269, E1 461; ядро 33 по уровню E0 12, E1 21, по основе own-text 17,
     own-data 9, study-text 7. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
-  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: pointer :1 ->
+    :34.'
   status: stated
   as_of: '2026-12-22'
-  checked: '2026-12-22'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: science-documents.k-evidence@2026-12-22
   origin: agent:2026-12-22
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
+  verified_by: agent:fullcheck-2026-12-24
 - id: science-documents.k-bridges
   claim: 'Document records of science-documents hold 44 links to research from 3 documents (relation disputed_by 13, qualifies
     12, explains 11, same_topic 6, supports 2; strength direct 25, unknown 13, thematic 6; target corners closed 13, research-hub

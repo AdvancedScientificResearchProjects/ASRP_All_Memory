@@ -15,7 +15,7 @@ statements:
   - id: arcanum12th-bot.origin-2023-media#t5
     text_en: The media article states the bot finds similarities between users' dreams with statistics of matches.
 - statement: arcanum12th-bot.media-chain
-  revision: 26ff1ab5c869cfcfc79d541c13d813f860018fa56166fc019b03180ceaa626c4
+  revision: 99390ade8c6ae15b3aafbfbbb0947b90741d553fc09bc9c3fe5c9a970076c5e0
   theses:
   - id: arcanum12th-bot.media-chain#t1
     text_en: 'Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article.'

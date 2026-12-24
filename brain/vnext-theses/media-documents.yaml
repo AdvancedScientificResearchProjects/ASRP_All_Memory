@@ -87,26 +87,26 @@ statements:
   - id: media-documents.k-bridges-2026-12-13#t15
     text_en: 'The media-documents document records have these verification statuses: pending 20, pass 10, none 1.'
 - statement: media-documents.k-corpus
-  revision: d4d3e930d545dfde42c73bcfb36a75ce18627ef597f86aefb7691f457949dac4
+  revision: cb4639807ff2ba144ca2df970343e2520cf06ffbe667e9a25fa3216b16405e4d
   theses:
   - id: media-documents.k-corpus#t1
     text_en: The media-documents knowledge corner is a content hub under standard 1.2.
   - id: media-documents.k-corpus#t2
     text_en: The media-documents knowledge corner contains 31 document records.
   - id: media-documents.k-corpus#t3
-    text_en: The media-documents knowledge corner contains 1280 findings.
+    text_en: "The media-documents knowledge corner contains 1271 findings."
   - id: media-documents.k-corpus#t4
-    text_en: The media-documents knowledge corner classifies 239 findings as core.
+    text_en: "The media-documents knowledge corner classifies 237 findings as core."
   - id: media-documents.k-corpus#t5
-    text_en: The media-documents knowledge corner classifies 1041 findings as raw.
+    text_en: "The media-documents knowledge corner classifies 1034 findings as raw."
   - id: media-documents.k-corpus#t6
-    text_en: The media-documents knowledge corner records 688 findings with status proven.
+    text_en: "The media-documents knowledge corner records 679 findings with status proven."
   - id: media-documents.k-corpus#t7
     text_en: The media-documents knowledge corner records 492 findings with status stated.
   - id: media-documents.k-corpus#t8
     text_en: The media-documents knowledge corner records 100 findings with status open.
   - id: media-documents.k-corpus#t9
-    text_en: The media-documents knowledge corner records 753 findings with basis own-text.
+    text_en: "The media-documents knowledge corner records 744 findings with basis own-text."
   - id: media-documents.k-corpus#t10
     text_en: The media-documents knowledge corner records 527 findings with basis study-text.
   - id: media-documents.k-corpus#t11
@@ -120,22 +120,22 @@ statements:
   - id: media-documents.k-corpus#t15
     text_en: The media-documents knowledge corner contains 30 run records.
 - statement: media-documents.k-evidence
-  revision: ebf59b6d96eea23d27e65f166c377e06a7f8b3ed97fb4594ccfdabbfeb8f32c0
+  revision: 50eb37375b78366e4cbfcfe6836731d503dcd9891eadc9b8a5d2ad8c8fd89fcf
   theses:
   - id: media-documents.k-evidence#t1
-    text_en: media-documents records 1000 findings at evidence level E0.
+    text_en: "media-documents records 997 findings at evidence level E0."
   - id: media-documents.k-evidence#t2
-    text_en: media-documents records 280 findings at evidence level E1.
+    text_en: "media-documents records 274 findings at evidence level E1."
   - id: media-documents.k-evidence#t3
-    text_en: media-documents records 239 core findings.
+    text_en: "media-documents records 237 core findings."
   - id: media-documents.k-evidence#t4
     text_en: Of the core media-documents findings, 174 are at evidence level E0.
   - id: media-documents.k-evidence#t5
-    text_en: Of the 239 core media-documents findings, 65 are at evidence level E1.
+    text_en: "Of the 237 core media-documents findings, 63 are at evidence level E1."
   - id: media-documents.k-evidence#t6
-    text_en: Of the 239 core media-documents findings, 154 have basis own-text.
+    text_en: "Of the 237 core media-documents findings, 152 have basis own-text."
   - id: media-documents.k-evidence#t7
-    text_en: Of the 239 core media-documents findings, 85 have basis study-text.
+    text_en: "Of the 237 core media-documents findings, 85 have basis study-text."
   - id: media-documents.k-evidence#t8
     text_en: In a content hub, `proven` on own-text means only that the document says it.
 - statement: media-documents.k-bridges

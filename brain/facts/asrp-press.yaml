@@ -620,15 +620,19 @@ facts:
   say_ru: 'Осознанные сновидения преподносятся как навык, которому можно научиться техниками: дневник снов, проверки реальности,
     план сна, самовнушение и пробуждение примерно через 4,5 часа (сотрудница лаборатории РАН); «несколько эффективных методик»
     Банченко названы рядом с MILD и WILD. Доли успеха не приводит ни один материал.'
-  note: Hub claim press:c-lucid-dreaming-learnable-skill (7 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
+  note: Hub claim press:c-lucid-dreaming-learnable-skill (6 member findings; verified by agent:sonnet:run-press-0702). A statement
+    about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-lucid-dream-definitions-drift
   claim: 'The corpus defines a lucid dream in different registers that do not conflict: as personal consciousness waking during
     subconscious activity with all but motor areas available (2022), as the prefrontal cortex waking (editor, 2022), as levels
@@ -708,15 +712,19 @@ facts:
   say_ru: 'Повторяющаяся идея: сны несут информацию, которую можно расшифровать: все сны вещие, не хватает лишь алгоритмов
     расшифровки (2021); модель ИИ, обученная на базе снов, выявляет скрытые закономерности (2023); из работы группы появится
     новое поколение сонников с очень высокой точностью (2024). Утверждение 2021 года предшествует статьям ASRP о прогнозировании.'
-  note: Hub claim press:c-dreams-carry-hidden-information (4 member findings; verified by agent:sonnet:run-press-0702). A
-    statement about what the corpus says, not about whether it is true.
+  note: Hub claim press:c-dreams-carry-hidden-information (3 member findings; verified by agent:sonnet:run-press-0702). A
+    statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-who-leads-the-field
   claim: 'Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream
     research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then the
@@ -772,15 +780,19 @@ facts:
   say_ru: 'Об осознанных снах пересказы расходятся: колонка 2023 года говорит, что сны синхронизировались «включая осознанные»,
     а новость 2024 года — что число осознанных снов не выросло, как и сообщает исследование (62 → 48). Оба утверждения могут
     быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.'
-  note: Hub claim press:c-dream-sync-lucid-result-diverges (4 member findings; verified by agent:sonnet:run-press-0702). A
-    statement about what the corpus says, not about whether it is true.
+  note: Hub claim press:c-dream-sync-lucid-result-diverges (2 member findings; verified by agent:sonnet:run-press-0702). A
+    statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-dream-ai-model-accuracy-claimed
   claim: 'ASRP''s AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable'' (2023-06),
     ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09), and as having
@@ -791,15 +803,19 @@ facts:
     check are not published.
   say_ru: Пресс-тексты ASRP называют модель ИИ для сопоставления снов точной (2023-2024), но не дают цифр; её код, данные
     и проверка на отложенной выборке не опубликованы.
-  note: Hub claim press:c-dream-ai-model-accuracy-claimed (8 member findings; verified by agent:sonnet:run-press-0702). A
-    statement about what the corpus says, not about whether it is true.
+  note: Hub claim press:c-dream-ai-model-accuracy-claimed (5 member findings; verified by agent:sonnet:run-press-0702). A
+    statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
   claim: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
     different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
@@ -815,15 +831,19 @@ facts:
     (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
     сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах,
     11 из которых выбыли, с самоотчётом.'
-  note: Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (8 member findings; verified by agent:sonnet:run-press-0702).
-    A statement about what the corpus says, not about whether it is true.
+  note: Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (5 member findings; verified by agent:sonnet:run-press-0702).
+    A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-soviet-psi-tradition-as-basis
   claim: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
     rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
@@ -848,22 +868,27 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: asrp-press.kc-implicit-science-catch-all
-  claim: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings in 18 of 23 documents
-    rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American scientists''), 22 of
-    them core.'
+  claim: 'As of 9 December 2026 ''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings
+    in 18 of 23 documents rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American
+    scientists''), 22 of them core.'
   source: sources/press/knowledge/claims.yaml:1897
-  say_en: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings in 18 of 23 documents
-    rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American scientists''), 22 of
-    them core.'
-  say_ru: '«Учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75 находок в 18 из 23 документов
-    опираются только на неявные источники (неназванные «последние научные данные», «исследования показывают», «американские
-    учёные»), 22 из них — core.'
-  note: Hub claim press:c-implicit-science-catch-all (8 member findings; verified by agent:sonnet:run-press-0702). A statement
-    about what the corpus says, not about whether it is true.
+  say_en: 'As of 9 December 2026 ''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice: 75 findings
+    in 18 of 23 documents rest only on implicit sources (unnamed ''latest scientific data'', ''research shows'', ''American
+    scientists''), 22 of them core.'
+  say_ru: 'На 9 декабря 2026 года «учёные говорят» — самое частое основание корпуса после собственного голоса текстов: 75
+    находок в 18 из 23 документов опираются только на неявные источники (неназванные «последние научные данные», «исследования
+    показывают», «американские учёные»), 22 из них — core.'
+  note: 'Hub claim press:c-implicit-science-catch-all (8 member findings; verified by agent:sonnet:run-press-0702). A statement
+    about what the corpus says, not about whether it is true. New version 2026-12-24: dated: the corner has since grown to
+    55 documents and the count no longer holds as current.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: asrp-press.kc-implicit-science-catch-all@2026-12-09
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24

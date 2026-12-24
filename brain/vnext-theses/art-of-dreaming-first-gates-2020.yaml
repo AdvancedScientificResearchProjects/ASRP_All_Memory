@@ -21,7 +21,7 @@ statements:
   - id: art-of-dreaming-first-gates-2020.course-shape#t8
     text_en: The quoted prices are not a memory fact.
 - statement: art-of-dreaming-first-gates-2020.fragments-on-hub
-  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  revision: facf01c8375003b2d6545f9e55bd33eeca403f44ad1a30105f34f5f1f68d4a76
   theses:
   - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t1
     text_en: Six lessons on the school hub carry the course id aac1c47f-...
@@ -36,7 +36,7 @@ statements:
   - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t6
     text_en: The dates are hub publish dates.
   - id: art-of-dreaming-first-gates-2020.fragments-on-hub#t7
-    text_en: The texts say they were first published on Medium.
+    text_en: "One of them, \"What are dreams\", says it was first published on Medium."
 - statement: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
   revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
   theses:

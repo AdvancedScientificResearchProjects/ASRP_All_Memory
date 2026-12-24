@@ -11,14 +11,15 @@ Around these facts: [definition](../../pages/definitions.md#forecasting-paper-ba
 
 Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
-- **Source:** https://doi.org/10.33425/2690-8077.1119
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-20
+- **Replaces:** `pub-forecasting-banchenko-technology.bkfhx-citation-error@2026-11-19`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-forecasting-banchenko-technology.cites-own-media-and-school"></a>
 <a id="pub-forecasting-banchenko-technology.cites-own-media-and-school"></a>
@@ -152,13 +153,14 @@ Not for outside use (status: documented): Never quote the paper's passages on to
 
 ### `pub-forecasting-banchenko-technology.psi-meta-analyses-cited`
 
-For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers are shifted by one against the reference list (the Bem passage is marked [36] correctly, the Mossbridge passage is marked [35]).
+For 'event predictability' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text numbers [34], [35] and [36] match the reference list.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
 - **Say (EN):** The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very small pooled effect (g = 0.09).
 - **Говорить (RU):** Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень малым суммарным эффектом (g = 0,09).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `pub-forecasting-banchenko-technology.psi-meta-analyses-cited@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-forecasting-banchenko-technology.published-2024"></a>
 <a id="pub-forecasting-banchenko-technology.published-2024"></a>

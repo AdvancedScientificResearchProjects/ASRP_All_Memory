@@ -38,15 +38,16 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 
 ### `gms.definition`
 
-GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness economy (inputs: dreams plus biosensors from arcanum12th).
+GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map). Dream and biosensor input is listed there for GFS, not for GMS.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
 - **Говорить (RU):** GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
+- **Replaces:** `gms.definition@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.k-3-whitepaper-mechanism"></a>

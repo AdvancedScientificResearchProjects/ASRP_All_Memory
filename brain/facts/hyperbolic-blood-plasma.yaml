@@ -187,48 +187,67 @@ facts:
     r=0.72, D-dimer). No manuscript or submission record; registration dated 25.01.2026 with an earlier donor log; biochemistry
     folders are ''planned'' with no data.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/OSF_PREREGISTRATION.md
   as_of: 2026-11-19
-  checked: 2026-11-19
+  checked: '2026-12-24'
   external: caveat
   say_en: No manuscript, submission record or biochemistry data exists; the preregistration date is later than an earlier
     donor log.
   say_ru: Рукописи, записи подачи и биохимических данных нет; дата регистрации позже раннего лога донора.
   ledger: S-BLP-6
-  supersedes: null
+  supersedes: hyperbolic-blood-plasma.s-blp-6@2026-11-19
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/OPEN.md:24
+  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/ISSUE_8_UPDATED.md:50
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:41-43
+  note: 'New version 2026-12-24: pointers added for the publication date, the donor log and the biochemistry.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-7
   claim: 'Claim: ''reproducible signal across different models'', ''time-lapse 1 frame/5 min'', patent ''protects technology''.
     Most blind runs are at or below chance (GPT-5 23.6 %, Groq 33.3 %); the dataset is 101 still photos; KZ 2025/1095.1 is
     an application not a patent.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
   as_of: 2026-11-19
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   say_en: No reproducible cross-model signal is shown; the dataset is still photos; KZ 2025/1095.1 is an application.
   say_ru: Воспроизводимого сигнала между моделями не показано; набор данных - статичные фотографии; KZ 2025/1095.1 - заявка.
   ledger: S-BLP-7
   supersedes: hyperbolic-blood-plasma.s-blp-7@2026-11-19
   note: 'New version 2026-12-21 (round 4 narrowing): say_ru cut to the content of say_en (blind-run percentages and dataset
-    size stay in the claim). Review fixes (PR #89): RU says static photos, as EN.'
+    size stay in the claim). Review fixes (PR #89): RU says static photos, as EN. New version 2026-12-24: pointers added for
+    the time-lapse, model and patent statements.'
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:44-49
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.s-blp-8
   claim: 'Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels,
-    manuscript, 30 donors; no data, fixed A/B/C order, plans only.'
+    manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.'
   status: open
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
   as_of: 2026-11-19
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed
-    and there are no data yet.
-  say_ru: 'Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован,
-    данных пока нет.'
+  say_en: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them,
+    and the A/B/C order is fixed.
+  say_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
+    порядок A/B/C зафиксирован.
   ledger: S-BLP-8
   supersedes: hyperbolic-blood-plasma.s-blp-8@2026-11-19
   note: 'New version 2026-12-21 (round 4 narrowing): say_ru was a fragment of the claim; both languages now state the same
-    content.'
+    content. New version 2026-12-24: "no data yet" read as if the study had none; it has 101 photographs.'
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/EVIDENCE.md:52-61
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.oq-blp-1
   claim: 'Protocols disagree: exposure time (about 1 h 12 min / 35-40 / 30 min / 68-94 min windows in logs); tubes and centrifuge
     (EDTA, 3000 rpm, 10 min in issue 3 vs no anticoagulant in issues 1-2 and 2000 rpm, 5 min in logs); anticoagulant type
@@ -392,18 +411,27 @@ facts:
   supersedes: hyperbolic-blood-plasma.first-concept-text@2026-01-26
   origin: sleep:B1
 - id: hyperbolic-blood-plasma.c19-data-unlocated
-  claim: '19 triplets from 5 donors and a single operator: not located in data/README (a CV/ML report refers to ''19 sets''
-    only).'
+  claim: 'The 19 triplets come from 5 donors: P02 5 sets, P03 4, P04 1, P05 3, P07 6. The number of operators is not recorded
+    in the repository.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"}
-  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:231
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
+  source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:37-45
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here.
-  say_ru: Анализ использует 19 триплетов (наборов); число доноров и операторов за ними здесь не подтверждено.
-  note: 'absence in corpus: ''5 donors'' / ''one operator'' not found in data/README'
-  supersedes: null
+  say_en: The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded.
+  say_ru: Анализ использует 19 триплетов (наборов) от 5 доноров; число операторов не записано.
+  note: 'New version 2026-12-24: the donor count is located (README.md:138; table of sets per patient in the 2026-03-14 report,
+    lines 37-45); the earlier version said it was not. The article DOI 10.66082/asrp-2026-003 says seven donors with complete
+    triplets; the repository table gives five. A single operator is still not found.'
+  supersedes: hyperbolic-blood-plasma.c19-data-unlocated@2026-11-20
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/README.md:138
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/DATA.md:29
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
   claim: The exact one-sided binomial for 11 of 19 at 1/3 is 0.024. The 2026-03-14 report names this test and prints 0.027 for
     11 of 19; its four other p-values reproduce exactly. No script in the study repository

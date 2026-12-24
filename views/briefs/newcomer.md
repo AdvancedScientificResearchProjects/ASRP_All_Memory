@@ -173,7 +173,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 - After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object. (caveat) <sub>[jambyl-childhood-encounter.aftermath](../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.aftermath)</sub>
 - He says that evening split his life into before and after. (caveat) <sub>[jambyl-childhood-encounter.life-divider](../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.life-divider)</sub>
-- He says he looked for an earthly explanation first. (caveat) <sub>[jambyl-childhood-encounter.rational-explanation-search](../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.rational-explanation-search)</sub>
+- He says that while writing he also looked for the most rational earthly explanation. (caveat) <sub>[jambyl-childhood-encounter.rational-explanation-search](../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.rational-explanation-search)</sub>
 - He describes a childhood encounter in Jambul one summer evening. (caveat) <sub>[jambyl-childhood-encounter.setting](../../docs/facts/jambyl-childhood-encounter.md#jambyl-childhood-encounter.setting)</sub>
 
 </details>
@@ -198,7 +198,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The dream-synchronisation article was published in 2024. (caveat) <sub>[pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.published-2024)</sub>
 - The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024. (caveat) <sub>[pub-dream-synchronisation.submit-accept-publish-2024](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.submit-accept-publish-2024)</sub>
 - In Table 1 of the dream-synchronisation paper, doors appeared in 5 dreams before shared viewing and 10 after, trees in 4 and 8. (caveat) <sub>[pub-dream-synchronisation.tag-meme-table](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.tag-meme-table)</sub>
-- One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven dreams in all, against one dream before. (caveat) <sub>[pub-dream-synchronisation.train-example](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example)</sub>
+- Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the eight participants dreamed of trains, seven dreams in all, against one dream before. (caveat) <sub>[pub-dream-synchronisation.train-example](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.train-example)</sub>
 - Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog. (caveat) <sub>[pub-dream-synchronisation.venue-status-2026-11-20](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.venue-status-2026-11-20)</sub>
 
 </details>
@@ -216,7 +216,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - DOI 10.55186/2413046X_2023_8_8_414. <sub>[pub-banchenko-market.doi](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.doi)</sub>
 - The 2023 Moscow Economic Journal article is a 27-page text with 48 references. (caveat) <sub>[pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located)</sub>
 - A 2013 BMJ Open study found that a new grant proposal takes a researcher 38 working days on average. (caveat) <sub>[pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic)</sub>
-- In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times. (caveat) <sub>[pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated)</sub>
+- In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five reported between two and six. (caveat) <sub>[pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated)</sub>
 - Banchenko-Market was published in the Moscow Economic Journal in August 2023. (caveat) <sub>[pub-banchenko-market.published-2023-08](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.published-2023-08)</sub>
 - Published in August 2023 in the Moscow Economic Journal, a Russian economics journal on the national VAK list (category K3) and in the Russian citation index. (caveat) <sub>[pub-banchenko-market.venue-status-2026-11-20](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.venue-status-2026-11-20)</sub>
 - A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result. (caveat) <sub>[pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is)</sub>
@@ -505,7 +505,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The 2023 paper is open access under a Creative Commons Attribution licence. (caveat) <sub>[pub-lucid-dreaming-induction.licence-cc-by](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.licence-cc-by)</sub>
 - The seven people who finished recorded 19 lucid dreams between them in 68 days, from one to six each; two of those came just after the course ended. (caveat) <sub>[pub-lucid-dreaming-induction.lucid-dream-counts-table2](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2)</sub>
 - Lucid dreams were self-reported against seven awareness criteria; no EEG was recorded, and the authors call the results subjective. (caveat) <sub>[pub-lucid-dreaming-induction.no-eeg-self-report](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report)</sub>
-- The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a handwritten dream journal and hourly reality checks. (caveat) <sub>[pub-lucid-dreaming-induction.routine-components](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)</sub>
+- The 2023 paper describes a daily routine of breathing, hand exercises, diet, walking, red light in the evening, a dream journal and reality checks several times a day. (caveat) <sub>[pub-lucid-dreaming-induction.routine-components](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.routine-components)</sub>
 - A 2023 pilot: 18 volunteers started a 68-day programme, 7 finished it. (caveat) <sub>[pub-lucid-dreaming-induction.sample-and-dropout](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout)</sub>
 - The lucid-dreaming article was received 10 March, accepted 21 March and published 24 March 2023. (caveat) <sub>[pub-lucid-dreaming-induction.submit-accept-publish-2023](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023)</sub>
 - Published in 2023 in 'Brain and Nerves' (OAText), an open-access journal that charges authors a fee and is not indexed in PubMed or DOAJ. (caveat) <sub>[pub-lucid-dreaming-induction.venue-status-2026-11-20](../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.venue-status-2026-11-20)</sub>
@@ -629,7 +629,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>ASRP.art</b> (3)</summary>
 
 - A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study. (caveat) <sub>[asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status)</sub>
-- ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69). (caveat) <sub>[asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
+- An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 66-69). (caveat) <sub>[asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
 - ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The check of 17 November 2026 opened the project page without re-checking its content; the study repository is not public. (caveat) <sub>[asrp-art.prototype-and-podcast-stated-2026-11-17](../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17)</sub>
 
 </details>
@@ -786,7 +786,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.academic-council](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.academic-council)</sub>
 - Dorokhov, in an ASRP.media interview: dialogue with a dreamer is a way to study dreams objectively rather than from reports after waking. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.dialogue-objective-tool](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-objective-tool)</sub>
 - Dorokhov says his laboratory's dialogue-with-a-sleeper results (one experienced dreamer) appeared in a Russian journal and were dropped from the international joint paper (his account). Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.dialogue-study-dropped](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.dialogue-study-dropped)</sub>
-- Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.keys-2021-comment](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment)</sub>
+- Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as a comment to AiF Samara (17 November 2021), never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.keys-2021-comment](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.keys-2021-comment)</sub>
 - Dorokhov told ASRP.media a personal anecdote of two sleeping co-workers talking to each other about their shared work; it is an anecdote, and the dreams themselves were not verified. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement. (caveat) <sub>[asrp-media-interview-2023-dorokhov.sleep-talk-anecdote](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.sleep-talk-anecdote)</sub>
 - In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous Activity and Neurophysiology, RAS). (caveat) <sub>[asrp-media-interview-2023-dorokhov.what](../../docs/facts/asrp-media-interview-2023-dorokhov.md#asrp-media-interview-2023-dorokhov.what)</sub>
 
@@ -874,7 +874,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data centre and the backup server in the lecture are comparisons for sephiroth, not for channels. (caveat) <sub>[artifacts.channels-as-data-lines](../../docs/facts/artifacts.md#artifacts.channels-as-data-lines)</sub>
 - The 2020 Artifacts course was a four-week weekend course in the Western esoteric tradition. (caveat) <sub>[artifacts.course-shape](../../docs/facts/artifacts.md#artifacts.course-shape)</sub>
 - A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine". (caveat) <sub>[artifacts.daat-ver-2-origin-story](../../docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story)</sub>
-- The Artifacts course has four published fragments on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
+- The Artifacts course has six published lessons on the school site, from 2020 to 2025. (caveat) <sub>[artifacts.hub-lessons](../../docs/facts/artifacts.md#artifacts.hub-lessons)</sub>
 - In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the physical world. (caveat) <sub>[artifacts.link-object-to-person-ar-analogy](../../docs/facts/artifacts.md#artifacts.link-object-to-person-ar-analogy)</sub>
 - As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method. (caveat) <sub>[artifacts.public-catalog-entry-2026-12-21](../../docs/facts/artifacts.md#artifacts.public-catalog-entry-2026-12-21)</sub>
 - The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts. (caveat) <sub>[artifacts.seven-base-courses](../../docs/facts/artifacts.md#artifacts.seven-base-courses)</sub>
@@ -1092,7 +1092,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The ASRP.art study design (announced December 2024): record the artist's sleep and brain activity while painting, then record viewers' brain activity in front of the canvas. No results were reported in the interview. (caveat) <sub>[asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan)</sub>
 - The interview points to existing dream-based artists (for example Dave Green in the UK); they are references, not collaborators. (caveat) <sub>[asrp-media.asrpart-outside-artists](../../docs/facts/asrp-media.md#asrp-media.asrpart-outside-artists)</sub>
 - The December 2024 ASRPART interview presents three paintings based on the artist's dreams with descriptions of the states she experienced. (caveat) <sub>[asrp-media.asrpart-three-paintings](../../docs/facts/asrp-media.md#asrp-media.asrpart-three-paintings)</sub>
-- ASRP.art was first described in an article in the art magazine "Russian Gallery XXI" (No. 6, 2024, pp. 67-69) and then in an ASRP.media interview in December 2024. (caveat) <sub>[asrp-media.asrpart-what](../../docs/facts/asrp-media.md#asrp-media.asrpart-what)</sub>
+- An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian Gallery XXI" (No. 6, 2024). The interview gives pp. 67-69; the press archive records pp. 66-69. (caveat) <sub>[asrp-media.asrpart-what](../../docs/facts/asrp-media.md#asrp-media.asrpart-what)</sub>
 - The media archive also covers the 2025 BlockJam event. (caveat) <sub>[asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10)</sub>
 - Media articles lead readers to the dream-diary bot. <sub>[asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles)</sub>
 - A search on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research. (caveat) <sub>[asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21)</sub>
@@ -1139,7 +1139,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- ASRP has a Facebook page used for cross-posting. <sub>[facebook-asrp-tech.crosspost](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.crosspost)</sub>
+- ASRP has a Facebook page, described as a cross-industry AI solutions page. <sub>[facebook-asrp-tech.crosspost](../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.crosspost)</sub>
 
 </details>
 
@@ -1151,7 +1151,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
 
-- ASRP has a LinkedIn company page with about 50+ followers. (caveat) <sub>[linkedin-asrp-llc.company-page](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page)</sub>
+- ASRP has a LinkedIn company page with 50+ followers. (caveat) <sub>[linkedin-asrp-llc.company-page](../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.company-page)</sub>
 
 </details>
 
@@ -1375,7 +1375,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (23)</summary>
 
 - The plasma study dataset: 7 participants, 101 photographs, 33 samples, collected 24 January - 7 February 2026. <sub>[hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data)</sub>
-- The analysis uses 19 triplets (sets); the number of distinct donors and operators behind them is not confirmed here. (caveat) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
+- The analysis uses 19 triplets (sets) from 5 donors; the number of operators is not recorded. (caveat) <sub>[hyperbolic-blood-plasma.c19-data-unlocated](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data-unlocated)</sub>
 - The -37%/-42% figures come from a detector with over 95% false positives. <sub>[hyperbolic-blood-plasma.c19-detector](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-detector)</sub>
 - The authors state the result does not survive multiplicity correction. <sub>[hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity)</sub>
 - The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
@@ -1402,9 +1402,9 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (34)</summary>
 
-- The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
+- The repository holds 972 microscope photos and five report charts; there is no photo of the emitter or of the dishes during exposure. (caveat) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - One of three yeast cycles contradicts the result. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
-- The reported +83% is a two-cycle image count contrast sensitive to label matching. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
+- The reported +83% is a difference in image cell counts from two cycles only. <sub>[hyperbolic-saccharomyces.c20-n2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-n2)</sub>
 - The yeast preregistration file was committed after the data, so it is not a prospective preregistration. <sub>[hyperbolic-saccharomyces.c20-prereg](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - In the yeast study at 100×, mean cell counts per field for CH17 and control were 226 and 95 in cycle 2, and 191 and 128 in cycle 3. Cycle 1 had no 100× fields. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and viability are not shown, and the effect is not yet reproducible. (caveat) <sub>[hyperbolic-saccharomyces.current-status](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.current-status)</sub>
@@ -1412,7 +1412,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - A June 2026 image-density analysis of yeast reports channel differences; exploratory, agent-recalculated figures. (caveat) <sub>[hyperbolic-saccharomyces.density-analysis-2026-06-09](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.density-analysis-2026-06-09)</sub>
 - The yeast study log identifies 48 dishes, including one spilled control sample in cycle 2. (caveat) <sub>[hyperbolic-saccharomyces.dishes-48](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - Cells were actually counted in 398 of the 972 photos; the other measures cover more photos. (caveat) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
-- The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
+- The reported +83% is a preliminary difference in cell counts on images from cycles 2–3; cycle 1 has no counts, and its occupancy measure gives a different order. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
 - 198 of 990 yeast images are dated, 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
@@ -1427,7 +1427,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The pilot used ordinary shop-bought dry baker's yeast in two media (neutral and nutrient); the media recipes are not written down. (caveat) <sub>[hyperbolic-saccharomyces.protocol-organism-batch](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-organism-batch)</sub>
 - Seven observation times were planned; the analysed photos are single endpoint snapshots without a recorded time point. (caveat) <sub>[hyperbolic-saccharomyces.protocol-schedule-vs-data](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-schedule-vs-data)</sub>
 - The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-correlation](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation)</sub>
-- The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
+- The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-count](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count)</sub>
 - The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition. (caveat) <sub>[hyperbolic-saccharomyces.reanalysis-mix](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix)</sub>
 - Yeast cell density at 100x in cycles 2-3 was +83 % for CH17; this is preliminary. <sub>[hyperbolic-saccharomyces.s-sac-1](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-1)</sub>
 - In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least five cycles under one imaging protocol are needed. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
@@ -1643,7 +1643,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
-- The Banchenko Algorithm was published in March 2023. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
+- The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 

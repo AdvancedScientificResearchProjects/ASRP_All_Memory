@@ -29,7 +29,7 @@ passed a second agent's check, and links. Everything here is `stated` and `exter
 - Document records, findings, record status, basis, sources and runs: [f:media-documents.k-corpus](../../docs/facts/media-documents.md#media-documents.k-corpus). Own voice
   dominates: most findings are the text speaking for itself, the rest retell a source.
 - Evidence levels: [f:media-documents.k-evidence](../../docs/facts/media-documents.md#media-documents.k-evidence) - nothing above E1.
-- Newer counts (2026-12-12, after the corner grew): [f:media-documents.k-corpus-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-corpus-2026-12-12), evidence levels
+- Earlier counts (2026-12-12), kept as history: [f:media-documents.k-corpus-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-corpus-2026-12-12), evidence levels
   [f:media-documents.k-evidence-2026-12-12](../../docs/facts/media-documents.md#media-documents.k-evidence-2026-12-12); the corner's own hub text still shows the older total.
 - Hub claims passed, failed and routed to the owner: [f:media-documents.k-claims](../../docs/facts/media-documents.md#media-documents.k-claims).
 

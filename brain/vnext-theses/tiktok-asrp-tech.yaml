@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: tiktok-asrp-tech
 statements:
 - statement: tiktok-asrp-tech.main-reach
-  revision: b60d835dbb5f83e69eeae2191ac2a9ccc018ac8e89b27a181e07dc7498f81dc0
+  revision: b2d29ef8f833da6cd2165259cca3fad247c1914f7f1ad77b67437f039e65793e
   theses:
   - id: tiktok-asrp-tech.main-reach#t1
     text_en: TikTok @asrp.tech is the main TikTok account.
@@ -10,5 +10,3 @@ statements:
     text_en: The stated follower count for TikTok @asrp.tech as of 2026-Q2 is 6 014, not re-measured.
   - id: tiktok-asrp-tech.main-reach#t3
     text_en: The stated like count for TikTok @asrp.tech as of 2026-Q2 is 51.4K, not re-measured.
-  - id: tiktok-asrp-tech.main-reach#t4
-    text_en: Most content on TikTok @asrp.tech is derivative.

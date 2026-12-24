@@ -14,7 +14,7 @@ sources:
   s-19eb8ea16c8c51df5702b4474bfa35537a7d3830e17556fc9735518d27c3bd37: https://www.youtube.com/@ASRPtech
 statements:
 - id: youtube-asrptech.main-reach
-  revision: 36ae323b18aaeb54f2e6c55f9ccf1729507cb27bf011f3924b6c86c7f26cbde1
+  revision: f87bac48077ccc354194932288130f7ea3d52fc75fcb9a56c9ebe8067712a541
   order:
   - id
   - claim
@@ -29,39 +29,39 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
     claim: 'YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2,
-      not re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere
-      else.'
+      not re-measured, start date not checked).'
     status: stated
     external: caveat
     say_en: ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
     say_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
   qualifiers:
     as_of: '2026-06-30'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: youtube-asrptech.main-reach@2026-06-30
   measurement: {}
   evidence:
     source:
       source_id: s-bab493d82f9c31c930b34063170b77fcdd6659980aa556115094cabc68c8418f
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-5971c7cb90138fa505b90bc45de0f25aa6b315e7d60eaa16a0b946ae058e08a9
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -72,7 +72,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: "lives nowhere else" is not in the source.'
 - id: youtube-asrptech.current-status
   revision: c894a97e123ab2f92c57940b26f4aaf0facfc48d968fc26abebfff34e793af8e
   order:
@@ -117,4 +118,4 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: 478aebcb3befe26646b4c682d8dc53d6e3621ab102f8c8b068a0fe8a20395bc0
+checksum: ce56e5de702d5cf9221ee0e9c4d58358ee1c08b3dbc987a271ac4fa7c979e611

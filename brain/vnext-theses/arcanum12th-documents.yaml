@@ -431,7 +431,7 @@ statements:
   - id: arcanum12th-documents.kc-castaneda-most-named-outside-author#t6
     text_en: Another memoir says the author's group confirmed practically all of Castaneda's account.
 - statement: arcanum12th-documents.kc-chakra-gland-map
-  revision: 5334bf906980266c6527cab64df3b16b4c1ad6042b85c5a5e321f2c0318193e6
+  revision: ce8ce0d3fb3a466a1bb16332d1c91f3a0158a5b7abb626520f26e4413e1b164d
   theses:
   - id: arcanum12th-documents.kc-chakra-gland-map#t1
     text_en: The crystals article presents the chakra-to-plexus-and-gland map as a hypothesis in the article's own voice.
@@ -449,7 +449,7 @@ statements:
   - id: arcanum12th-documents.kc-decomposition-without-metric#t3
     text_en: Neither of the two articles on splitting an overloaded agent gives a metric for the improvement in quality.
 - statement: arcanum12th-documents.kc-lm-studio-guide-twice
-  revision: 5da8302bf39d52a0fd6dd6c2da99c8924aecfae729e68eca776661d7663499f0
+  revision: 2163299bcd98616dd414f083bc870b8d1baafb87d4dc7e38d9f45ab08d31ce74
   theses:
   - id: arcanum12th-documents.kc-lm-studio-guide-twice#t1
     text_en: The LM Studio guide exists as two documents, one English and one Russian.
@@ -462,7 +462,7 @@ statements:
   - id: arcanum12th-documents.kc-lm-studio-guide-twice#t5
     text_en: The English and Russian LM Studio guides give the same verdict.
   - id: arcanum12th-documents.kc-lm-studio-guide-twice#t6
-    text_en: The Russian LM Studio guide labels itself a draft.
+    text_en: "Both the English and the Russian LM Studio guide label themselves drafts."
 - statement: arcanum12th-documents.kc-electronics-lessons-unsourced
   revision: 621c7df81e3b5aac2145bbf3a8e9b9371ccb1d0bd2f9a4bb1e518d8a95d14256
   theses:

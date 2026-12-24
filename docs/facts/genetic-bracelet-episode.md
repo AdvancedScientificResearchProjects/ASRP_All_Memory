@@ -59,13 +59,14 @@ The author says two screen works (District 9 and the series Taken) and a former 
 
 Not for outside use (status: stated): He says he was given a device called a genetic bracelet.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-23 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** not checked · **as of** 2021-06-23 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
 - **Say (EN):** Not for outside use (status: stated): He says he was given a device called a genetic bracelet.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что получил устройство под названием «генетический браслет».
+- **Replaces:** `genetic-bracelet-episode.origin-circumstances@2021-06-23`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.purpose-vimana-control"></a>

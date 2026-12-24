@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: public-claims
 statements:
 - statement: public-claims.algorithm-health-title-2023
-  revision: 705aba9940d90d71a4f4eaa7147c738e53df9e412b89e547be3c98c962859b27
+  revision: 20059cf8157f5251df1cdc5fbfd19c963f2dc5c95d08a128b1d54c789a51c491
   theses:
   - id: public-claims.algorithm-health-title-2023#t1
     text_en: The ASRP.media explainer title dated 2023-09-15 describes the Banchenko Algorithm as a method for stimulating lucid dreaming.

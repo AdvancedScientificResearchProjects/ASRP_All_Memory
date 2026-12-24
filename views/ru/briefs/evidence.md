@@ -375,7 +375,7 @@
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Не сделаны: измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; порядок A/B/C зафиксирован, данных пока нет. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет, порядок A/B/C зафиксирован. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
@@ -510,7 +510,7 @@
 
 <details><summary><b>Алгоритм Банченко</b> (1)</summary>
 
-- Алгоритм Банченко опубликован в марте 2023 года. (с оговоркой) <sub>[banchenko-algorithm.first-appearance](../../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
+- Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён к 2022 году. (с оговоркой) <sub>[banchenko-algorithm.first-appearance](../../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 
@@ -810,7 +810,7 @@
 - **[зависит от расчёта](../../../tools/reproductions/aggregate/diagnostics.tsv#L2)** · Для 19 независимых равновероятных выборов из трёх меток 11 или более голосов за заданную метку дают p = 0,024072. Для самой частой метки p = 0,072215. Это условные расчёты, физиологический эффект не установлен. [`hyperbolic-blood-plasma.reanalysis-selection`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [код](../../../tools/reproductions/aggregate/reproduce.py)
 - **[нет](../../../tools/reproductions/aggregate/results.tsv#L8)** · Опубликовано p = 0,027. Названный авторами односторонний биномиальный тест для 11 из 19 при вероятности 1/3 даёт 0,024072. Причина расхождения неизвестна. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась. [`hyperbolic-blood-plasma.reanalysis-tail`](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [код](../../../tools/reproductions/aggregate/reproduce.py)
 - **[да](../../../tools/reproductions/yeast/dependence.tsv#L3)** · Ранговая корреляция 0,88 воспроизводится (0,883345, 398 пар). В двух столбцах счёта совпали все 398 значений. Совпадение не даёт независимого подтверждения. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [код](../../../tools/reproductions/yeast/reproduce.py)
-- **[зависит от расчёта](../../../tools/reproductions/yeast/results.tsv#L19)** · Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта восстановления меток дают +82,81 %. Скорость не измерялась. [`hyperbolic-saccharomyces.reanalysis-count`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [код](../../../tools/reproductions/yeast/reproduce.py)
+- **[зависит от расчёта](../../../tools/reproductions/yeast/results.tsv#L19)** · Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась. [`hyperbolic-saccharomyces.reanalysis-count`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[зависит от расчёта](../../../tools/reproductions/yeast/mix.tsv#L2-L4)** · Относительное отличие медианы оценок изображений в группе 19 от медианы группы 0 меняется с −6,45 % (290 против 310) на +20 % (300 против 250) при общих весах классов. Наблюдения те же. Знак зависит от состава. [`hyperbolic-saccharomyces.reanalysis-mix`](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [код](../../../tools/reproductions/yeast/reproduce.py)
 - **[недостаточно данных](../../../tools/reproductions/qtdsa/results.tsv#L20)** · В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно. [`qtdsa.reanalysis-readout`](../../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [код](../../../tools/reproductions/qtdsa/reproduce.py)
 - **[да](../../../tools/reproductions/aggregate/results.tsv#L34)** · В контрольном отчёте опубликовано z = 0,916. Пересчёт по указанным в отчёте оценке, среднему и SD даёт z = 0,915995. Оценка изображения находится в пределах контрольного диапазона и не позволяет установить происхождение. [`uap-reverse-engineering.reanalysis-score`](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [код](../../../tools/reproductions/aggregate/reproduce.py)

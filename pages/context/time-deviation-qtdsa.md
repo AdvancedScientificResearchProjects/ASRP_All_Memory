@@ -20,7 +20,7 @@ visibility: public
 - The specification lists as design values: quartz resonators, TCXO, OCXO and MCU clocks as an auxiliary experimental channel; an FPGA with a time-to-digital converter; references (GPSDO, rubidium standard, OCXO fallback); output metrics delta-f/f, phase deviation over time and Allan deviation. None is built or measured [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components).
 - Stated targets: at least 8 channels (target 16-64) and resolution 10-50 ps; these are design targets without hardware or measurements, and the delay-model formula is not validated [f:qtdsa.s-qtd-2](../../docs/facts/qtdsa.md#qtdsa.s-qtd-2).
 - The specification states its own limits: "Quartz is not absolute time. MCU is not a precision time source. Wireless link is not precise measurement", and its principle "This system is not a clock - it is a detector of instability" [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits).
-- Three-dimensional time (T+/T0/T-) is described in ASRP's fact record as the temporal backbone of the platform; it is an external publication (DOI 10.1142/S2424942425500045), not ASRP work [f:three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition).
+- The T+/T0/T- notation is ASRP's own; the external three-dimensional time theory (DOI 10.1142/S2424942425500045) is not ASRP work, and its abstract does not use this notation [f:three-dimensional-time.definition](../../docs/facts/three-dimensional-time.md#three-dimensional-time.definition).
 - ASRP has published no measurement on QTDSA or on three-dimensional time.
 
 ## What published research reports

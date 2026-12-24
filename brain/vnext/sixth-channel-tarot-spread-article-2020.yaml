@@ -33,7 +33,7 @@ sources:
   s-58f4df5d8db138aab3362adfb54cf2c3907948689ef65cae685b6cb997f1e34f: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:278
 statements:
 - id: sixth-channel-tarot-spread-article-2020.what-it-is
-  revision: be6f944d35b98e1f3ea05c2929a602ac257b5457a5efa3681555769c57893cdd
+  revision: a61880d79c59930ac0797d707e9f530398443ec7e3a2f937057cbc011ee5f9a1
   order:
   - id
   - claim
@@ -48,19 +48,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN and RU, 293 lines, signed
-      "Lord Banchenko Denis"; it is the only text on the hub that gives a complete tarot spread with its rule of reading.
+    claim: A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN (290 lines) and RU (295
+      lines), signed "Lord Banchenko Denis"; it is the only text on the hub that gives a complete tarot spread with its rule
+      of reading.
     status: proven
     external: caveat
     say_en: The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020.
     say_ru: Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году.
   qualifiers:
     as_of: '2020-09-23'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: sixth-channel-tarot-spread-article-2020.what-it-is@2020-09-23
   measurement: {}
   evidence:
     source:
@@ -93,7 +95,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: recounted.'
 - id: sixth-channel-tarot-spread-article-2020.thesis
   revision: 2c9889cbfa34470a7857a6ed00e8fd5504b0aa805d2f742aadc712152bd1479c
   order:
@@ -618,4 +621,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:279 -> content.en.md:278 New version 2026-12-21 (round
       4 narrowing): "offered as a service" narrowed to "states a price"; no sale is in the source.'
-checksum: 204a91ea9e7dacd7e225e3ec6d5e0327ac0911dd4d785481da6ba40979706558
+checksum: 4b338acd77fc0c1adaaf0d3dd3822f34dd4001b5c8726f32d3a644be6a8fb120

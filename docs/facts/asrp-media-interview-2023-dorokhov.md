@@ -59,13 +59,14 @@ Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one hig
 
 In the AiF Samara article of 2021-11-17 Dorokhov gives a "special opinion": he experienced lucid dreams in his youth; "70% of young people have lucid dreams, but they disappear with age"; travel to other places in such dreams "is not scientifically proven"; "The practice of lucid dreaming does no harm. But one shouldn't get carried away ... One cannot practice lucid dreams at the expense of regular sleep."
 
-- **Status:** stated · **source support:** supports · **as of** 2021-11-17 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-24 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L45
-- **Say (EN):** Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-- **Говорить (RU):** Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L49
+- **Say (EN):** Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims of travel in such dreams are not scientifically proven. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as a comment to AiF Samara (17 November 2021), never as an endorsement.
+- **Говорить (RU):** Дорохов (АиФ-Самара, 2021): осознанные сны нельзя практиковать в ущерб обычному сну; путешествия в таких снах научно не доказаны. Цитировать на странице кампании только с разрешения собеседника; это комментарий газете «АиФ-Самара» (17.11.2021), а не поддержка проекта.
+- **Replaces:** `asrp-media-interview-2023-dorokhov.keys-2021-comment@2021-11-17`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-dorokhov.sleep-talk-anecdote"></a>

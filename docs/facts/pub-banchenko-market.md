@@ -76,13 +76,14 @@ For the case that researchers need other funding routes the article cites Herber
 
 ### `pub-banchenko-market.induction-result-as-restated`
 
-The article restates the 2023 induction pilot as: 'out of 18 participants, 7 were able to achieve a lucid dream state, and 5 of them did so 2 to 6 times during the study'. This matches Table 2 of the induction paper (counts 6, 3, 3, 3, 2 for five people and one each for two).
+The article restates the 2023 induction pilot as: 'out of 18 participants, 7 were able to achieve a lucid dream state, and 5 of them did so 2 to 6 times during the study'. This matches Table 2 of the induction paper (counts 6, 3, 3, 3, 2 for five people and one each for two). The induction paper adds that two of the seven had the lucid dream shortly after the course ended and reported it on video, not in the journals (p. 5).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** In the 2023 pilot 7 of 18 participants reported a lucid dream, five of them between two and six times.
-- **Говорить (RU):** В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, пятеро из них от двух до шести раз.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** In the 2023 pilot 7 of 18 participants reported a lucid dream, two of them shortly after the course ended; five reported between two and six.
+- **Говорить (RU):** В пилоте 2023 года 7 из 18 участников сообщили об осознанном сновидении, двое из них — вскоре после окончания курса; у пятерых таких снов было от двух до шести.
+- **Replaces:** `pub-banchenko-market.induction-result-as-restated@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
 <a id="f-pub-banchenko-market.investment-and-military-wording"></a>
 <a id="pub-banchenko-market.investment-and-military-wording"></a>
@@ -173,10 +174,11 @@ Not for outside use (status: documented): Do not reuse the article's statements 
 
 ### `pub-banchenko-market.what-it-is`
 
-The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), proposes the 'NFT creator' model for funding lucid-dream research, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.
+The article is a market essay, not an empirical study: it names four NFT business models (NFT creator; NFT marketplace; company with its own fan token; game with NFT sales), bases its funding model for lucid-dream research on the sale of authors' own NFT tokens, and describes a 'Banchenko Market' as the sum of adjacent markets (induction devices, breathing trainers, herbal teas, cocoa, essential oils, pillows, courses, films and books). It reports no sale, no token and no money raised.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Say (EN):** A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result.
 - **Говорить (RU):** Эссе 2023 года в экономическом журнале с предложением финансировать исследования осознанных сновидений продажей авторских цифровых токенов; описана идея, а не результат.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Replaces:** `pub-banchenko-market.what-it-is@2026-11-20`
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24

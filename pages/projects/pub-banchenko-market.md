@@ -26,7 +26,7 @@ A 2023 essay in an economics journal proposing that lucid-dream research could b
 ## Study card
 | Field | Value |
 |---|---|
-| Question as stated | Whether the "NFT creator" model can fund lucid-dream research; it names four NFT business models and defines a "Banchenko Market" as the sum of adjacent markets [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
+| Question as stated | Whether the sale of authors' own NFT tokens can fund lucid-dream research; it names four NFT business models and defines a "Banchenko Market" as the sum of adjacent markets [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 | Kind | Conceptual: market essay, "not an empirical study" [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 | Design | None empirical; a comparison table of thirteen lucid-dream induction devices credited to a 2022 review [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table) |
 | Sample | Not applicable; it restates a 2023 induction pilot of 18 participants [f:pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated) |

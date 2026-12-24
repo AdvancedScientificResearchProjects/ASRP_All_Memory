@@ -26,13 +26,14 @@ facts:
   also:
   - sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
   as_of: 2023
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
   say_en: ASRP media articles on the dream research lead readers to the Arcanum12th bot.
-  say_ru: Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th.
-  supersedes: null
+  say_ru: Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
+  supersedes: arcanum12th-bot.media-chain@2023
   origin: fill:G3
-  verified_by: provenance-auditor
+  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: typo in say_ru.'
 - id: arcanum12th-bot.current-status
   claim: The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether
     the bot answers was not tested.

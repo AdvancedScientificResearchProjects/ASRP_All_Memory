@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: asrp-media-interview-2023-dorokhov
 statements:
 - statement: asrp-media-interview-2023-dorokhov.keys-2021-comment
-  revision: 3f5b09790da6a9e6b809ea3fb8ba9b2ce876fed4e567b3384d553512636fc69a
+  revision: ad482ef2d35cd78f62cd3ab2119cee88644d078ba75534b4d1eb9bfbab96a496
   theses:
   - id: asrp-media-interview-2023-dorokhov.keys-2021-comment#t1
     text_en: In his "special opinion" in the AiF Samara article of 2021-11-17, Dorokhov reports experiencing lucid dreams in his youth.
