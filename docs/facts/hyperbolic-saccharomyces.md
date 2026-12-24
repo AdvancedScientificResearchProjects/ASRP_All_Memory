@@ -587,8 +587,8 @@ The reported +83% image count contrast reproduces: with the channel labels of th
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/yeast/reproduce.py) · [result](../../tools/reproductions/yeast/results.tsv#L19)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
-- **Say (EN):** The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a blind AI score give +84.04%. This is not a rate measurement.
-- **Говорить (RU):** Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась.
+- **Say (EN):** The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.
+- **Говорить (RU):** Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81 %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.
 - **Replaces:** `hyperbolic-saccharomyces.reanalysis-count@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

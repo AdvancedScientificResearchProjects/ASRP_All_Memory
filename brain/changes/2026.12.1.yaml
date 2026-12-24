@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: 7f6c59c083bc2fbe048c56feb2ac1d5401ff14f6
+to: bb95fdb709d835dd94c8273c66da3e4cbbe8fe9f
 scope: full
 counted:
   source_changed: 237
@@ -269,8 +269,8 @@ entries:
   new_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
   new_ru: У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
-  reason_en: "Six lessons carry the course id, not four; line counts of one lesson are recounted."
-  reason_ru: "Идентификатор курса стоит у шести уроков, а не у четырёх; пересчитаны строки одного урока."
+  reason_en: Six lessons carry the course id, not four; line counts of one lesson are recounted.
+  reason_ru: Идентификатор курса стоит у шести уроков, а не у четырёх; пересчитаны строки одного урока.
 - id: artifacts.magic-ahead-of-science
   class: weakened
   by: editor
@@ -2319,11 +2319,11 @@ entries:
   status:
   - null
   - stated
-  key: 673ef885cf8ab7ef5db2befc3f21ac7fa040d6d5b49644b4fffdd5670cc4ab15
+  key: a1d2d20b693434497bbbeefe9f94ee1e860b25dde92792c89b91ea96d7dcae06
   new_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
-    +82.81%; the 377 fields that also have a blind AI score give +84.04%. This is not a rate measurement.'
+    +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.'
   new_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
-    %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась.'
+    %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.'
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
 - id: hyperbolic-saccharomyces.reanalysis-mix
   class: added
