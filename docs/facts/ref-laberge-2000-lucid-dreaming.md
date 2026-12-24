@@ -25,7 +25,7 @@ LaBerge, "Lucid dreaming: Evidence and methodology", Behav. Brain Sci. 23(6), 20
 
 The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6) as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** Stephen LaBerge
 - **Publisher:** Cambridge University Press (CUP)
 - **Archive:** unknown

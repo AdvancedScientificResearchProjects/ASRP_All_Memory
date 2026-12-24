@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#gmsgfs-whitepaper--p
 
 GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 388438082. Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of. A version link to the journal article remains unverified.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-07-14 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
@@ -27,7 +27,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
 
 Not for outside use (status: stated): The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024); an "October 2024" date in the marketing timeline is not supported by the Research Hub or the DOI record.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -74,7 +74,7 @@ The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, D
 
 Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown

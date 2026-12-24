@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming topics), 3 are 2024 and 6 are 2025; the deep-tech items (you-have-match, asrpart, hyperbolic fields, UAP interview, Blockjam, Dubna) fall in 2024-10 to 2025-12.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/you-have-match/metadata.yaml#L11
 - **Say (EN):** ASRP media began with lucid-dreaming topics in 2023 and moved to deep-tech themes from late 2024.
 - **Говорить (RU):** Медиа ASRP начинались с тем осознанных снов в 2023 году и перешли к deep-tech темам с конца 2024 года.

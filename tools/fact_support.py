@@ -11,7 +11,8 @@ a document says so, not that the claim is true. Nothing here changes a stored st
 support() folds the existing verdicts of the edge journal (brain/vnext-edge-events.jsonl), whole-edge and per-thesis
 (the copy brain/vnext holds whole-edge verdicts only, so it cannot be used for this). It never makes a verdict:
   supports        every thesis of the fact (or the whole claim) has a source that supports it
-  partial         only some theses are supported, or support is partial
+  partial         only some theses are supported, or support is partial; shown with "the rest not checked" when a cited
+                  source or a thesis was not read
   not_supported   every cited source was read for every thesis and none supports it
   not_applicable  the fact is about the register itself, there is no outside source to read
   unknown         anything else: not checked, or not checked in full
@@ -27,6 +28,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vnext_events as events  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+NOT_CHECKED = ("unknown", False)
+READ = {"supports", "partial", "not_supported", "not_applicable"}
 LABEL = {"en": {"proven": "documented", "stated": "stated", "open": "open", "refuted": "refuted"},
          "ru": {"proven": "задокументировано", "stated": "заявлено", "open": "открыто", "refuted": "опровергнуто"}}
 SUPPORT = {"en": {"supports": "supports", "partial": "supports in part", "not_supported": "does not support",
@@ -34,42 +37,50 @@ SUPPORT = {"en": {"supports": "supports", "partial": "supports in part", "not_su
            "ru": {"supports": "подтверждает", "partial": "подтверждает частично", "not_supported": "не подтверждает",
                   "not_applicable": "не применимо", "unknown": "не проверено"}}
 # A status label, not the ordinary word: "not proven", quotations and the key `proven` in explanations stay allowed.
+W = r"(?:proven|доказано)\b"
 SHOWN = [re.compile(p, re.I) for p in (
-    r"\*\*(?:Status|Статус):\*\*\s*`?(?:proven|доказано)\b", r"_\((?:proven|доказано)\b",
-    r"^\s*(?:[-*]\s+)?(?:\*\*)?(?:Proven|Доказано)(?: \([^)]*\))?:", r"\|\s*`?(?:proven|доказано)`?\s*\|",
-    r"\(status: proven\)", r"\(статус: (?:proven|доказано)\)", r'"status: proven"')]
+    rf"\b(?:status|статус)\**:\**\s*[`*]*{W}", rf"_\({W}", rf"\({W}\)", rf"\*\*{W}[^*]*\*\*",
+    rf"^\s*(?:[-*]\s+)?{W}(?: \([^)]*\))?:",
+    rf"\|\s*(?:\w+;\s*)*{W}[^|]*\|", rf"<(?:text|tspan)[^>]*>\s*{W}(?!\))")]
 SURFACES = ("README.md", "README.ru.md", "START.md", "llms.txt", "docs/facts/*.md", "docs/data/memory.jsonld",
-            "views/**/*.md", "pages/**/*.md")
+            "views/**/*.md", "pages/**/*.md", "docs/assets/visuals/*.svg")
 # The register of contradictions quotes files as they were.
 QUOTES = {"views/conflicts.md", "views/ru/conflicts.md"}
+
+
+def words(result, lang="en") -> str:
+    """Text for (support, checked in full)."""
+    support, full = result
+    rest = {"en": ", the rest not checked", "ru": ", остальное не проверено"}[lang]
+    return SUPPORT[lang][support] + (rest if support == "partial" and not full else "")
 
 
 def label(status, lang="en") -> str:
     return LABEL[lang].get(status, str(status))
 
 
-def fold(rows, theses) -> str:
-    """rows: {(slot, position): {thesis id or None: support}} of one fact; theses: its current thesis ids."""
-    whole = [v[None] for v in rows.values() if None in v]
+def fold(rows, theses) -> tuple:
+    """-> (support, checked in full). rows: {(slot, position): {thesis id or None: support}} of one fact, theses: its
+    current thesis ids. A verdict `unknown`, or a thesis an edge does not name, is something nobody has read."""
+    edges = list(rows.values())
+    whole = [v[None] for v in edges if None in v]
+    split = [v for v in edges if None not in v]
     if "supports" in whole:
-        return "supports"
-    split = [v for v in rows.values() if None not in v]
-    if split:
-        by = {t: {v[t] for v in split if t in v} for t in theses}
-        if by and all("supports" in s for s in by.values()):
-            return "supports"
-        if "partial" in whole or any(s & {"supports", "partial"} for s in by.values()):
-            return "partial"
-        # an edge need not name every thesis: a thesis nobody judged is not checked
-        read = bool(by) and all(s and s <= {"not_supported"} for s in by.values())
-        return "not_supported" if read and all(w in ("not_supported", "not_applicable") for w in whole) else "unknown"
-    if "partial" in whole:
-        return "partial"
-    if whole and set(whole) == {"not_applicable"}:
-        return "not_applicable"
-    if "not_supported" in whole and set(whole) <= {"not_supported", "not_applicable"}:
-        return "not_supported"
-    return "unknown"
+        return "supports", True
+    by = {t: {v[t] for v in split if t in v} for t in theses} if split else {}
+    by = {t: s for t, s in by.items() if s != {"not_applicable"}}  # an editorial rule has no source to read
+    if by and all("supports" in s for s in by.values()):
+        return "supports", True
+    every_edge_read = all(set(v.values()) & READ for v in edges)
+    if "partial" in whole or any(s & {"supports", "partial"} for s in by.values()):
+        return "partial", every_edge_read and all(s & READ for s in by.values())
+    seen = set(whole) | {x for v in split for x in v.values()}
+    if seen == {"not_applicable"}:
+        return "not_applicable", True
+    named = all(set(theses) <= set(v) for v in split)
+    if named and "not_supported" in seen and seen <= {"not_supported", "not_applicable"}:
+        return "not_supported", True
+    return "unknown", False
 
 
 def _load(path):
@@ -77,7 +88,7 @@ def _load(path):
 
 
 def load(root=ROOT) -> dict:
-    """{fact id: folded support}. Facts absent here have no edge in the copy: use .get(id, "unknown")."""
+    """{fact id: (support, checked in full)}. Facts absent here have no edge in the copy: use .get(id, NOT_CHECKED)."""
     root = Path(root)
     copy, journal = root / events.COPY, root / events.JOURNAL
     if not copy.is_dir() or not journal.is_file():
@@ -86,7 +97,8 @@ def load(root=ROOT) -> dict:
     state, _ = events.replay([r for _, r in events.parse(journal.read_bytes())[0]], index, events.load_aliases(root))
     rows = {}
     for (sid, slot, pos, thesis), v in state.items():
-        rows.setdefault(sid, {}).setdefault((slot, pos), {})[thesis] = v["support"]
+        rows.setdefault(sid, {}).setdefault((slot, pos), {})[thesis] = (
+            "unknown" if v["support"] == "not_applicable" and v["availability"] != "available" else v["support"])
     out = {}
     for sid, st in index.items():
         edges = rows.get(sid, {})
@@ -115,6 +127,6 @@ if __name__ == "__main__":
     found = check()
     for e in found:
         print("ERROR", e)
-    print("support:", dict(Counter(load().values()).most_common()))
+    print("support:", dict(Counter(words(v) for v in load().values()).most_common()))
     print(f"fact_support: {len(found)} errors")
     sys.exit(1 if found else 0)

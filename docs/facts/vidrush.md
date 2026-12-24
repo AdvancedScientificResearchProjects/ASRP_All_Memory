@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): Social posts are mostly automated derivatives of a few primary sources.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

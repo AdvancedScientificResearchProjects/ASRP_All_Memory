@@ -1220,7 +1220,8 @@ def memory_json(D: dict) -> dict:
     hyps = [{"from": l["from"], "to": l["to"], "kind": l.get("kind"), "weight": l.get("weight"),
              "confidence": l.get("confidence"), "why": open_text(l.get("why"))} for l in D["weak"]]
     facts = [{"id": x["id"], "neuron": x["_e"], "claim": claim_text(x), "status": x.get("status"),
-              "status_label": SW("en", x.get("status")), "source_support": support_of(x),
+              "status_label": SW("en", x.get("status")), "source_support": support_of(x)[0],
+              "source_check_complete": support_of(x)[1],
               "source": open_text(x.get("source")),
               "as_of": str(x.get("as_of")), "checked": x["last_verified_at"], "external": x.get("external"),
               "last_verified_at": x["last_verified_at"], "next_review_at": x["next_review_at"],
@@ -1255,6 +1256,7 @@ FACT_FIELDS = {
     "status": "stored value, kept for compatibility; show status_label. proven = documented: a document says so (path:line), not that the claim is true; stated = someone says so; open = unclear; refuted = documents contradict",
     "status_label": "the word to show for status: documented | stated | open | refuted",
     "source_support": "do the cited sources carry the claim, from the recorded checks: supports | partial | not_supported | not_applicable | unknown (not checked, or not in full). It does not change the status",
+    "source_check_complete": "false when a cited source or a part of the claim was not read; partial with false means the rest is not checked",
     "source": "path:line, URL, owner:<date> (owner ruling) or `closed ASRP materials`", "source_url": "link a reader can open, or the closed label",
     "as_of": "date or period the record describes. See status for support. Multiple revisions can share this date.", "checked": "legacy alias for last_verified_at",
     "last_verified_at": "last check against the source", "next_review_at": "scheduled review date, if applicable",
@@ -1281,9 +1283,9 @@ def supports(root) -> dict:
     return fact_support.load(root)
 
 
-def support_of(x) -> str:
+def support_of(x) -> tuple:
     """Recorded support of the cited sources; a fact without a verdict was not checked."""
-    return supports(ROOT).get(x["id"], "unknown")
+    return supports(ROOT).get(x["id"], fact_support.NOT_CHECKED)
 
 
 def canonical_fact_id(id_: str) -> str:
@@ -1331,7 +1333,7 @@ def fact_pages(D: dict) -> dict:
                 if alias != x["id"]:
                     L.append(f'<a id="{alias}"></a>')
             L += [f'<a id="{x["id"]}"></a>', "", f"### `{x['id']}`", "", str(claim_text(x) or "").strip(), "",
-                  f"- **Status:** {SW('en', x.get('status'))} · **source support:** {fact_support.SUPPORT['en'][support_of(x)]} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
+                  f"- **Status:** {SW('en', x.get('status'))} · **source support:** {fact_support.words(support_of(x))} · **as of** {x.get('as_of')} · checked {x['last_verified_at'] or '—'} · external: {x.get('external')}"]
             for field, value in exported_provenance(x).get("provenance", {}).items():
                 L.append(f"- **{field.title()}:** {value}")
             if x.get("value") is not None:
@@ -1426,7 +1428,7 @@ def memory_jsonld(D: dict) -> dict:
                   "alternateName": f"asrp:fact/{x['id']}",
                   "sameAs": [{"@id": canonical_fact_id(old)} for old in D["aliases_by_fact"].get(x["id"], [])],
                   "isPartOf": {"@id": f"{GH}#memory-map"},
-                  "keywords": [f"status: {SW('en', x.get('status'))}", f"source support: {fact_support.SUPPORT['en'][support_of(x)]}",
+                  "keywords": [f"status: {SW('en', x.get('status'))}", f"source support: {fact_support.words(support_of(x))}",
                                f"external use: {x.get('external')}"]})
     return {"@context": "https://schema.org", "@graph": g}
 

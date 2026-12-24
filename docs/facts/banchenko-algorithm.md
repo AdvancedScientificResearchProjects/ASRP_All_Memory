@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/banchenko-dream-research.m
 
 The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24 (18 participants, 7 reached lucid dreams per the 2023 market article); the ASRP.media article about it is dated 2023-09-15; the algorithm already contains a diet and breathing techniques.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-03-24 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2023-03-24 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
 - **Say (EN):** The Banchenko Algorithm was published in March 2023.
 - **Говорить (RU):** Алгоритм Банченко опубликован в марте 2023 года.

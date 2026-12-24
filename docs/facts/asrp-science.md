@@ -43,7 +43,7 @@ Article 003 Methods describes the yeast arm as 'a laboratory study at arcanum12t
 
 Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scientific Research Projects LLC' (member id 55651). The three DOIs 10.66082/asrp-2026-001, -002 and -003 resolve in Crossref with container title 'ASRP Science', record type 'dataset' (not 'journal-article'), no ISSN, no issue date, 0 deposited references and cited-by 0. Crossref registration is a paid membership service and is not a review or indexing of content.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** ASRP registers its own DOIs through Crossref; the three texts published so far are self-published and not peer-reviewed.
 - **Говорить (RU):** ASRP регистрирует собственные DOI через Crossref; три опубликованных текста — самостоятельные публикации без рецензирования.
@@ -56,7 +56,7 @@ Web check 2026-11-20: Crossref prefix 10.66082 belongs to member 'Advanced Scien
 
 Web check 2026-11-20 of the venues of the six ASRP-authored papers published outside ASRP.science (Brain and Nerves / OAText 2023; Moscow Economic Journal 2023; International Internal Medicine Journal / Opast 2024; Japan Journal of Research / SciVision 2024; American Journal of Medical and Clinical Research & Reviews 2024; Journal of Investment, Banking and Finance / Opast 2025): all six DOIs resolve in Crossref; none of the six journals is in DOAJ or has an NLM Catalog record; Crossref shows cited-by 0 for all six; the five with printed dates went from receipt to acceptance in 9 to 33 days (11, 20, 9, 10 and 33). Only the Moscow Economic Journal has a national listing (VAK K3, RINC).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
 - **Say (EN):** ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'.
 - **Говорить (RU):** Статьи ASRP опубликованы с DOI в журналах открытого доступа, не индексируемых в PubMed и DOAJ; говорить «опубликовано», но не «рецензировано в ведущем журнале».
@@ -69,7 +69,7 @@ Web check 2026-11-20 of the venues of the six ASRP-authored papers published out
 
 The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13), although the journal record is dated 2026-04-11.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2025-09-13 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2025-09-13 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The article header carries the date 13 Sept 2025; the journal record was created in April 2026.
 - **Говорить (RU):** В шапке статьи стоит дата 13 сентября 2025 г.; запись в журнале создана в апреле 2026 г.
@@ -173,7 +173,7 @@ ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal 
 
 Not for outside use (status: open): Do not quote the journal's view counters until their meaning and origin are known.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** https://asrp.science/
 - **Say (EN):** Not for outside use (status: open): Do not quote the journal's view counters until their meaning and origin are known.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не цитировать счётчики журнала, пока не ясно, что они считают.
@@ -199,7 +199,7 @@ The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial b
 
 The journal documents folder holds three articles with DOIs 10.66082/asrp-2026-001 (Inspira-X), -002 (reincarnation) and -003 (chrono-regulatory hyperbolic field).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L490
 - **Say (EN):** The journal has three articles with DOIs under ASRP's own prefix.
 - **Говорить (RU):** В журнале три статьи с DOI под собственным префиксом ASRP.

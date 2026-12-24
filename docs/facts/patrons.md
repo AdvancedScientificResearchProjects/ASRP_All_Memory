@@ -11,7 +11,7 @@ Around these facts: cited on: [ASRP — the company as a whole](../../pages/comp
 
 Founder-disclosed figure: the funding page gives patron community support of about 165k USD as 'stated (self-reported; the list below sums to $164.1 k) - gifts, not revenue'; the list has 22 named patrons; no bank statement or third-party confirmation. At 957c07f the same line called it 'cumulative confirmed ≈$165 k', the wording inherited verbatim into the v1 commerce canon.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: ok
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: ok
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

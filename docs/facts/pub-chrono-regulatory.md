@@ -40,7 +40,7 @@ Article 003 says in its section 10 that no ethics-committee approval and no docu
 
 The single p = 0.027 (plasma, blind LLM scoring, 11/19) does not survive multiplicity correction; the authors call the result exploratory; self-assessment: 'preliminary cross-system signal, not proof'.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The plasma result is exploratory and not corrected for multiple comparisons.
 - **Говорить (RU):** Результат по плазме — предварительный, без поправки на множественные сравнения.
@@ -79,7 +79,7 @@ Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
 
 'Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants' (combined report on three experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003; on the website since 2026-07-19, Crossref deposit date 2026-07-18.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-07-19 · checked 2026-11-20 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -202,7 +202,7 @@ The article places itself against mainstream physics: the only accepted mechanis
 
 The article's own verdict, in the abstract and again in the conclusion: 'This is a reproducible but preliminary cross-system signal, not proof' and 'This is not proof but a signal requiring an expanded sample, unified imaging protocols, an independent reference, and a fully populated RCT design'.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** The authors themselves call the result 'a signal, not proof'.
 - **Говорить (RU):** Сами авторы называют результат «сигналом, а не доказательством».

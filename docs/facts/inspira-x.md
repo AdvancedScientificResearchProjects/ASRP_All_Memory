@@ -28,7 +28,7 @@ Not for outside use (status: stated): ASRP's own imprint ASRP Science published 
 
 Not for outside use (status: stated): The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown

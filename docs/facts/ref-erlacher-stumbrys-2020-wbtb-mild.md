@@ -24,7 +24,7 @@ The abstract reports a sleep-laboratory experiment: participants were woken afte
 
 The sample was mainly students. The three MILD groups (11, 15 and 14 participants) spent one laboratory night each; the control group (11 participants) spent two non-consecutive nights; a quoted induction rate should carry these limits.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-21 · external: caveat
 - **Author:** Daniel Erlacher; Tadas Stumbrys
 - **Publisher:** Frontiers Media SA
 - **Archive:** unknown

@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/asrp-media.md) · [definit
 
 The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles served from the press archive.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -262,7 +262,7 @@ Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest
 
 The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting paper (refs 20-27).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-03-10 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2023-03-10 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L11
 - **Say (EN):** ASRP.media began on 10 March 2023; its early articles are cited in later papers.
 - **Говорить (RU):** ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.

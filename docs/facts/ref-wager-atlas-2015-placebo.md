@@ -27,7 +27,7 @@ The review shows that expectancy alters autonomic and brain measures, so studies
 
 Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20. A narrative review, outside ASRP.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1038/nrn3976
 - **Say (EN):** External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.
 - **Говорить (RU):** Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.

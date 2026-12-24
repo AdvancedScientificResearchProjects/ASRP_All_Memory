@@ -40,7 +40,7 @@ Not for outside use (status: stated): Statement of the funnel design; the code i
 
 Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026 cohort).
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown

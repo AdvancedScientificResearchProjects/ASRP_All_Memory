@@ -458,7 +458,7 @@ def _viz_facts(c, x, y, w, s, T, M):
     c.text(x + 12, y + 10, T["ex_head"], M["small"], cls="mut", weight=700)
     yy = y + 10 + M["lh"]
     yy = c.para(x + 12, yy, ex["id"], M["mono"], w - 24, M["lh"] - 2, mono=True)
-    yy = c.para(x + 12, yy, f"status: {ex['status']} · external: {ex['external']}", M["mono"], w - 24,
+    yy = c.para(x + 12, yy, f"status: {fact_support.label(ex['status'])} · external: {ex['external']}", M["mono"], w - 24,
                 M["lh"] - 2, mono=True, cls="mut")
     yy = c.para(x + 12, yy, f"source: {ex['source']}", M["mono"], w - 24, M["lh"] - 2, mono=True)
     yy = c.para(x + 12, yy, f"say_en: \"{ex['say_en']}\"", M["small"], w - 24, M["lh"] - 2, cls="mut")

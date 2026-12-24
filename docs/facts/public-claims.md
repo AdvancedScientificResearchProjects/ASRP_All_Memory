@@ -25,7 +25,7 @@ Not for outside use (status: open): NOT FOUND: the 2023 article says the model c
 
 Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Stated only: ASRP's own paper infers health benefit from one participant's two blood tests, with dropouts as the 'control group'. Retitle.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-09-15 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2023-09-15 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -80,7 +80,7 @@ Not for outside use (status: open): NOT FOUND.
 
 Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible but preliminary cross-system signal, not proof".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -156,7 +156,7 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2023-09-05 · checked 2026-11-21 · external: no
+- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2023-09-05 · checked 2026-11-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **Say (EN):** Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
@@ -247,7 +247,7 @@ Public claim (ASRP.media, 2023): ASRP.media interviewed outside dream researcher
 
 Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows) shows no significant coefficient, so the comparison has no evidence. Never compare GFS with Aladdin.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-09-17 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2025-09-17 · checked 2026-11-21 · external: no
 - **Source:** https://habr.com/ru/articles/947040/
 - **Say (EN):** Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows) shows no significant coefficient, so the comparison has no evidence. Never compare GFS with Aladdin.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: собственная статья 2024 года (десять строк данных) не показывает ни одного значимого коэффициента; сравнение не имеет доказательств.
@@ -260,7 +260,7 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2025-09 · checked 2026-11-21 · external: no
+- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2025-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
@@ -329,7 +329,7 @@ Not for outside use (status: open): NOT FOUND: no measurement; the same intervie
 
 Not for outside use (status: stated): The ASRP.media interview describes the Banchenko Algorithm as the leading method for inducing lucid dreams. This is the interview’s assessment.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2024-12-18 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -358,7 +358,7 @@ Public claim (tproger.ru 2023 and ASRP.media 2023): the Banchenko Algorithm stud
 
 Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The article's title does not by itself establish clinical or regulatory validation; the article describes a before-and-after pilot, and no comparison group is described.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана.
@@ -371,7 +371,7 @@ Original claim refuted. Correction — The article's title does not by itself es
 
 Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
+- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2026-04-11 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not more than 25%. This is a reported before-and-after result, not proof of treatment efficacy.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности.
@@ -384,7 +384,7 @@ Original claim refuted. Correction — Table 1 reports a 24.70% reduction, not m
 
 Not for outside use (status: open): NOT FOUND: the article prints no test, p-value or confidence interval.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-04-11 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2026-04-11 · checked 2026-11-21 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): NOT FOUND: the article prints no test, p-value or confidence interval.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: в статье нет ни теста, ни p-значения.
@@ -476,7 +476,7 @@ Original claim refuted. Correction — The catalogue observed on 2026-11-21 show
 
 Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-11-21 · external: no
+- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных клинических исследований.
@@ -670,7 +670,7 @@ Not for outside use (status: open): NOT FOUND: the founder says in a 2022 interv
 
 Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ... We managed to combine dream elements in a group of seven people."
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2024-06-10 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -687,7 +687,7 @@ Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to
 
 Not for outside use (status: stated): Stated only (overstated): the published paper notes, without numbers, that some clients' dreams turned negative and then neutral.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2024-06-10 · checked 2026-11-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents

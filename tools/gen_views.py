@@ -113,7 +113,7 @@ def status_words(x, ru=False):
     word = fact_support.label(x.get("status"), lang)
     if x.get("status") != "proven":
         return word
-    support = fact_support.SUPPORT[lang][_supports(ROOT).get(x["id"], "unknown")]
+    support = fact_support.words(_supports(ROOT).get(x["id"], fact_support.NOT_CHECKED), lang)
     return f"{word}; {'источник' if ru else 'source'}: {support}"
 
 

@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere else.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

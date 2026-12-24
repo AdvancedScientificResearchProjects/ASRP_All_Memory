@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#asrptech--asrp-tech)
 
 The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode title, outlet or date visible; no "They talk about us" press block is rendered on the page.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown
@@ -67,7 +67,7 @@ The asrp.tech about page says ASRP "unites alternative media, research institute
 
 Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-20 · external: no
+- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-07-09 · checked 2026-12-20 · external: no
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown

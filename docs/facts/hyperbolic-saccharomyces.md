@@ -166,7 +166,7 @@ Not for outside use (status: stated): Photos of the channel-17 dishes are on ave
 
 Regen-protection: 'stat. group-2 superiority' was replaced by 'CH17 +83% cell count superiority (cycles 2-3, preliminary)'; the failed sample was a single spilled sample 2-0-P1, not the whole group 2 (bilateral-verify 2026-07-13, refined 2026-11-19). Fixed in seed but not in kumu/build_blueprint.py.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106
 - **Say (EN):** The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
 - **Говорить (RU):** Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
@@ -492,7 +492,7 @@ osf.io/vxkum is the yeast registration (2026-04-04/04-07); non-public (HTTP 401)
 
 The yeast texts attribute 'CH19 = time acceleration (fast clot and lysis), CH21 = time deceleration (dense slow clot)' to the plasma study's OSF record, DOI 10.17605/OSF.IO/GWA9E. The registration text, read through the public OSF API on 2026-11-20, contains no channel numbers, no 'acceleration' or 'deceleration' and no clot results; it names hyperbolic irradiation 'system A' and 'system B' and describes work still to be done. Files attached to the OSF project and the plasma repository's own reports were not checked in that reading.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** The meanings given to settings 19 and 21 come from our own unpublished observations, not from a registered result.
 - **Говорить (RU):** Значения настроек 19 и 21 взяты из наших неопубликованных наблюдений, а не из зарегистрированного результата.
