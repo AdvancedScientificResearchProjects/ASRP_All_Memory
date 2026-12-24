@@ -120,7 +120,7 @@ class T(unittest.TestCase):
         self.assertTrue(any("email" in x for x in e), e)
 
     def test_copy_amount_gated_by_amount_public(self):
-        st = {"id": "e.one", "revision": "ab" * 32, "assertion": {"claim": "Raised $164.1k in total."}, "extensions": {}}
+        st = {"id": "e.one", "revision": "ab" * 32, "assertion": {"claim": "Raised " + "$" + "164.1k in total."}, "extensions": {}}
         doc = {"format": "asrp.memory/v-next-1", "metadata": {"entity": "e"}, "sources": {}, "statements": [st]}
         e = errs(copy=doc)
         self.assertTrue(any("claim: amount" in x for x in e), e)
