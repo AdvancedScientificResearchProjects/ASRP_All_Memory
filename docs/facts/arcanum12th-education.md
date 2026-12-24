@@ -191,7 +191,7 @@ The school site is online; its course page counts 14 courses, and three of the f
 
 The school archive metadata dated 2026-12-19 lists 68 articles. The summary in documents/README.md says 67, but its table links to 68 distinct article folders, matching the 68 folders with metadata. By filename, 47 contain both English and Russian files, 20 only Russian and 1 only English. The catalogue counts 46 bilingual articles, 21 Russian only and 1 English only. One folder with both files is classified as Russian only in its metadata.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/metadata.yaml#L31-L34
 - **Say (EN):** The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67.
 - **Говорить (RU):** В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67.

@@ -304,7 +304,7 @@ Not for outside use (status: stated): Findings of ecosystem-map by evidence leve
 
 Not for outside use (status: stated): The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in the claim table, the figure description and the claims file, but contradicted in one gap entry that cites an AARO secondary statement that no such programme exists.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -320,7 +320,7 @@ Not for outside use (status: stated): The repository's '~$40M a year per technol
 
 Not for outside use (status: stated): The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal access, not an award; the market pages find no public source for 'already active'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -336,7 +336,7 @@ Not for outside use (status: stated): The ecosystem page states that the organis
 
 Not for outside use (status: stated): Three pages record that their English and Russian texts differ: the ecosystem page flags three passages without saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the media page gives press item 7 two different topics.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -384,7 +384,7 @@ Not for outside use (status: stated): The ecosystem page lists GMS and ASRP.exch
 
 Not for outside use (status: stated): The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024, extended preprint, article in the Journal of Investment Banking and Finance, January 2025), and the whitepaper page gives it the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU; the research hub records citing the OSF project DOI as the whitepaper DOI among ASRP's recurring DOI misattributions.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -400,7 +400,7 @@ Not for outside use (status: stated): The research-and-IP page and the whitepape
 
 Not for outside use (status: stated): The repository grounds its ecosystem, monetisation model and science in its own group's publications: the whitepaper page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP page calls them peer-reviewed; the research hub records ASRP's own papers as not independent validation.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -416,7 +416,7 @@ Not for outside use (status: stated): The repository grounds its ecosystem, mone
 
 Not for outside use (status: stated): The market pages grade their own outside figures rather than take them whole: company states are VERIFIED 109, SECONDARY 17 and UNKNOWN 6; agency market sizes that differ up to 8.54 times are not used as a TAM; a GFI cost figure is counted as one claim, not two; and the players register records an outcome for fewer than half its rows, which are not a sample of the field.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -432,7 +432,7 @@ Not for outside use (status: stated): The market pages grade their own outside f
 
 Not for outside use (status: stated): The repository's own market work sets its figures against sourced registers and, on three pages, finds two of them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give for 2025, and the NFT 'now ~$10B' matches 2024, not 2025; of 19 repository claims checked, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not checked.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -464,7 +464,7 @@ Not for outside use (status: stated): Across the README, the ecosystem page and 
 
 Not for outside use (status: stated): Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -480,7 +480,7 @@ Not for outside use (status: stated): Several pages limit their own statements: 
 
 Not for outside use (status: stated): Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the cocoa rise after the Banchenko-Market article are unconfirmed and the NFT 'now' figure is contradicted.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -496,7 +496,7 @@ Not for outside use (status: stated): Of the five figures the repository present
 
 Not for outside use (status: stated): Three pages repeat one publication picture (eight canonical works, seven called journal articles, all published except the BCI technical report, which will become a journal article 'shortly'); the README and the research-and-IP page grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused the automated check, and the PDFs are not kept in the repository.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -512,7 +512,7 @@ Not for outside use (status: stated): Three pages repeat one publication picture
 
 Not for outside use (status: stated): The media page's ladder speaks of about 1M viewers for a YouTube explainer, while the channel figures the media page and the README print, graded STATED, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok @asrp.tech 6 014 followers, and the other TikTok and YouTube channels printed under 400.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -544,7 +544,7 @@ Not for outside use (status: stated): The ecosystem page calls ASRP.science a pe
 
 Not for outside use (status: stated): The ecosystem page and the track record present the hyperbolic-field studies as advanced: blood plasma with 'lab results published' and the protocol reproduced, the agricultural study in 'field trials (Day 4+)' with a double-blind Day-4 signal; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the agricultural study, and the research hub finds no independent replication.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -576,7 +576,7 @@ Not for outside use (status: stated): The README, the ecosystem page and the res
 
 Not for outside use (status: stated): The README names UAP reverse engineering as a research line, the ecosystem page lists the UAP study with NDA-tier materials for defense clients, and the track record names a federal first reader and a lineage to government craft programmes (graded NOT VERIFIED); the repository's own claim check finds the premise that such programmes exist to be funded contradicted, on secondary evidence only.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -820,7 +820,7 @@ On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 T
 
 The ecosystem valuation page states, as an owner disclosure graded NOT VERIFIED, that 60 bars of 19-channel irradiated chocolate (80 g) were sold at 50 EUR each, about 3,240 USD (3,000 EUR).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

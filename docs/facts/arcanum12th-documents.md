@@ -257,7 +257,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 
 Not for outside use (status: stated): When ASRP is named, it is described differently from text to text: a transatlantic research infrastructure for AI, blockchain and consciousness research, a transatlantic holding of companies, a company developing educational projects, the builder of the journal ASRP.science, and a house with a biomedical department developing time-based therapies.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -273,7 +273,7 @@ Not for outside use (status: stated): When ASRP is named, it is described differ
 
 Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -289,7 +289,7 @@ Not for outside use (status: stated): The assembly point rests on Castaneda for 
 
 Not for outside use (status: stated): Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -305,7 +305,7 @@ Not for outside use (status: stated): Seven documents make the position of the a
 
 Not for outside use (status: stated): One text teaches that the assembly point cannot jump and moves only smoothly, while a memoir tells of a one-night reading that left the author 'completely another' person and the Assembly Point lecture lists strong shifts by substances; the stances differ in emphasis but are not shown to exclude each other.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -321,7 +321,7 @@ Not for outside use (status: stated): One text teaches that the assembly point c
 
 Not for outside use (status: stated): Castaneda is the outside author the corpus leans on most (21 source records in 12 documents): he supplies the assembly point, the cocoon, recapitulation and the warrior's path; one memoir prints that his claim of reality is doubted, while another says the author's group confirmed practically all of it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -353,7 +353,7 @@ Not for outside use (status: stated): The basis of the caste doctrine shifts bet
 
 Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -369,7 +369,7 @@ Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stat
 
 Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields the claims from ordinary objection.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -385,7 +385,7 @@ Not for outside use (status: stated): Eight documents explain the lack of public
 
 Not for outside use (status: stated): Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither gives a metric for the decline or the improvement.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -401,7 +401,7 @@ Not for outside use (status: stated): Two articles report that splitting one ove
 
 Not for outside use (status: stated): The five electronics lessons state standard textbook facts (bit and byte, protocols, I2C, flip-flops and the RS latch) against unidentified sources — numbered markers with no reference list, one video file, or nothing — and the RS-latch lesson repeats the flip-flop part of the electronics outline.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -433,7 +433,7 @@ Not for outside use (status: stated): Eight documents present Earth as a conscio
 
 Not for outside use (status: stated): Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -449,7 +449,7 @@ Not for outside use (status: stated): Five documents say that peer-reviewed rese
 
 Not for outside use (status: stated): Bob Lazar's account is the reference point of the 'How I found my way home' series: parts five to nine match a childhood sighting, a friend's story of a soft-metal craft and the author's own bracelet to Lazar's craft, element 115 and Zeta Reticuli.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -465,7 +465,7 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 
 Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself a draft.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -481,7 +481,7 @@ Not for outside use (status: stated): The LM Studio guide exists as two document
 
 Not for outside use (status: stated): The corpus gives two incompatible figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -497,7 +497,7 @@ Not for outside use (status: stated): The corpus gives two incompatible figures 
 
 Not for outside use (status: stated): Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication sources in 36 documents.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -513,7 +513,7 @@ Not for outside use (status: stated): Six documents defer their key mechanisms (
 
 Not for outside use (status: stated): Four documents state that human brains are linked into one planet-wide system: the brains of all REM sleepers join into a 'biological mainframe' (two texts, near-identical wording), and the Schumann resonance synchronises the brains of all living beings (two texts); none cites a study of sleeping or synchronised humans.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -529,7 +529,7 @@ Not for outside use (status: stated): Four documents state that human brains are
 
 Not for outside use (status: stated): Four documents teach the same anatomy: a person is a complex of seven bodies of which the physical is one, the subtle bodies have their own organs, mass and structure, and the source given is the author's own courses.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -545,7 +545,7 @@ Not for outside use (status: stated): Four documents teach the same anatomy: a p
 
 Not for outside use (status: stated): The teaching that a species Totem withdraws its consciousness from animals before an earthquake, leaving them in a state like suspended animation, is told the same way in the Covid memoir (2020-10) and the Totem lecture (2021-03).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents

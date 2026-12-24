@@ -1076,8 +1076,8 @@ statements:
     source:
       source_id: s-e60cb771250cac89cebf0ad1f7d11b2998014aa5fe1ea44d929829d2cf252cc6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1319,4 +1319,4 @@ statements:
       author: unknown
       publisher: github.com
       archive: unknown
-checksum: 957328e71eb1d8a0cf04f14ebcd796f6ae0875502da3a270a63ff7204d56c47a
+checksum: 35c15e60b44b48ecaed98a42f4445442a58493b86e309e59a3dd57b3c855e2b6

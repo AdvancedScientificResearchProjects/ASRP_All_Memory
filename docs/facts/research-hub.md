@@ -159,7 +159,7 @@ Not for outside use (status: stated): The hub's reports are ASRP's own publicati
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -192,7 +192,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 
 Not for outside use (status: stated): Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -209,7 +209,7 @@ Not for outside use (status: stated): Cross-study claim (contested, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and cannot be read as inferential tests. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -225,7 +225,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural, uap-reverse-engineering.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -241,7 +241,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 4 studies): Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, uap-reverse-engineering.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -257,7 +257,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 4 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 3 studies): Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle, scale, timing), so image differences can come from capture rather than treatment. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -273,7 +273,7 @@ Not for outside use (status: stated): Cross-study claim (supported, 3 studies): 
 
 Not for outside use (status: stated): Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub

@@ -880,8 +880,8 @@ statements:
     source:
       source_id: s-f1bb0f8941bfe07810340e0b2cd48fb87c933a425b2a9910aebb7b9032a71f10
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1212,8 +1212,8 @@ statements:
     source:
       source_id: s-5dccabab298c7692eecc738ca323ab36a8994d18b245e682255cb5cb9fce0662
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1265,8 +1265,8 @@ statements:
     source:
       source_id: s-db098463958ca1aeb7f3733b2e4668cef6d7b05483ed78426db7b88793cbd6f3
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1383,8 +1383,8 @@ statements:
     source:
       source_id: s-c8a17a6df8b4718889cfea12f48562d96e7b92f46950c0313ab9706e38fad981
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1603,8 +1603,8 @@ statements:
     source:
       source_id: s-08c994161b5d9047101b8cc6eb417c2673fd80e56c99ea517b7f82066a6ffc2c
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1840,4 +1840,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-checksum: ed282874e44e16c6162eb112230b37dd72723ae9ae8b1145b690ff70080d7e94
+checksum: 7d594fb30abc1a05bcc3acf24c23442d36504600755e2afd889bc835bc3ce91c
