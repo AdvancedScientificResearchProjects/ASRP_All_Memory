@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: 30808f8f2cf40bcd53f5a0e0992f85dc97da0163
+to: f0f9e7ba974dce9c0ef63f7091b5b4b18662ea9b
 scope: full
 counted:
   source_changed: 235
@@ -689,7 +689,7 @@ entries:
   status:
   - stated
   - stated
-  key: f132e08dd7066bb01b9a8dd204dcbd98c0659e9ec4b2a3b6bf9514f310a1f277
+  key: 2872e6a58cb5cf4f2216eb88f9df0978a717bfb06bed6b85255f8c670b3c80ce
   old_en: Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only
     an application.
   old_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор p=0.027 не выдерживает поправки Bonferroni;
@@ -698,14 +698,16 @@ entries:
   new_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
     does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
     approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
-    The yeast data on OSF are unavailable (HTTP 401).'
+    The yeast registration on OSF is not public (HTTP 401).'
   new_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
     не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
-    комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast
-    недоступен (HTTP 401)'
+    комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; регистрация
+    дрожжевого опыта на OSF не публична (HTTP 401)'
   source: https://doi.org/10.66082/asrp-2026-003
-  reason_en: 0.027 is marked as the published number; the recalculation gives 0.024.
-  reason_ru: Число 0,027 помечено как опубликованное; пересчёт даёт 0,024.
+  reason_en: 0.027 is marked as the published number (recalculated 0.024), the English wording now carries the content of
+    the Russian one, and the yeast registration on OSF is named as not public.
+  reason_ru: Число 0,027 помечено как опубликованное (пересчёт 0,024), английская формулировка приведена к содержанию русской,
+    о дрожжах сказано, что не публична регистрация на OSF.
 - id: asrp-science.s-jrn-5
   class: weakened
   by: editor
@@ -1529,8 +1531,8 @@ entries:
   new_en: The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.
   new_ru: p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
-  reason_en: The earlier record said that no method is given for 0.027. The reports name the test.
-  reason_ru: Прежняя запись говорила, что метод для 0,027 не указан. Отчёты называют тест.
+  reason_en: The earlier record said that no method is given for 0.027. The 2026-03-14 report and article 003 name the test.
+  reason_ru: Прежняя запись говорила, что метод для 0,027 не указан. Отчёт 2026-03-14 и статья 003 называют тест.
 - id: hyperbolic-blood-plasma.comparative-llm-p-exact
   class: value_fixed
   by: editor
@@ -1546,9 +1548,10 @@ entries:
   new_ru: В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный
     тест даёт 0,024.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:222
-  reason_en: The earlier wording said that 0.027 has no documented method. The reports do name the test; the number does not
-    reproduce with it.
-  reason_ru: Прежняя формулировка говорила, что метод для 0,027 не описан. Отчёты называют тест; число этим тестом не воспроизводится.
+  reason_en: The earlier wording said that 0.027 has no documented method. The 2026-03-14 report and article 003 do name the
+    test; the number does not reproduce with it.
+  reason_ru: Прежняя формулировка говорила, что метод для 0,027 не описан. Отчёт 2026-03-14 и статья 003 называют тест; число
+    этим тестом не воспроизводится.
 - id: hyperbolic-blood-plasma.gwa9e-timing-field
   class: weakened
   by: editor
@@ -1734,9 +1737,9 @@ entries:
     а для −37 %/−42 % теста нет.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md:233
   reason_en: The Russian wording said that there was no inferential test and that no method was given for 0.027. The p-value
-    comes from a blinded run and the reports name the test.
+    comes from a blinded run and the 2026-03-14 report and article 003 name the test.
   reason_ru: Русская формулировка говорила, что статистического теста нет и метод для 0,027 не указан. Число получено в слепом
-    прогоне, и отчёты называют тест.
+    прогоне, и отчёт 2026-03-14 и статья 003 называют тест.
 - id: hyperbolic-blood-plasma.s-blp-7
   class: clarified
   by: editor

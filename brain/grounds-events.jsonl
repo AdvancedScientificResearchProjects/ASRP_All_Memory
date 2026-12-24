@@ -25,3 +25,4 @@
 {"id":"ge-000025","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:hyperbolic-blood-plasma.c19-pvalue","what":["text"],"human":["health"]}
 {"id":"ge-000026","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:hyperbolic-blood-plasma.comparative-llm-p-exact","what":["text"],"human":["health"]}
 {"id":"ge-000027","event":"changed","date":"2026-12-24","commit":"30808f8f2cf40bcd53f5a0e0992f85dc97da0163","target":"memory:public-claims.dream-sync-confirmed-2023","what":["text"]}
+{"id":"ge-000028","event":"changed","date":"2026-12-24","commit":"f0f9e7ba974dce9c0ef63f7091b5b4b18662ea9b","target":"memory:asrp-science.s-jrn-4","what":["text"],"human":["health","patents"]}
