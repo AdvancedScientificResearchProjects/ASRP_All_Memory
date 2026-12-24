@@ -51,7 +51,8 @@ repository that has a closed module (ASRP_Research_Hub, ASRP_Courses_Catalog, AS
 | Generated files (README, views, docs/, publications) | only through `tools/build_public.py`; never edited by hand |
 
 **Checks before a pull request:** `python3 tools/check_visibility.py` (V0–V5, V7; 0 errors) ·
-`python3 tools/check.py --schema` · `python3 tools/check.py --cites` · `python3 tools/build_public.py --check`.
+`python3 tools/check.py --schema` · `python3 tools/check.py --cites` · `python3 tools/build_public.py --check` ·
+`python3 tools/commit_identity.py` ([commit signatures](COMMIT-IDENTITY.md)).
 
 ## Rules
 

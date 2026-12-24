@@ -165,7 +165,7 @@ ROUTE_END = ("Story, reference and context pages cite a fact as `[f:<id>]`; gene
              "`docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. "
              "The record itself is `brain/facts/<neuron>.yaml`. \"Claims vs documents\" gives the source path:line instead of a fact link: "
              "find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.",
-             "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые сводки дают ссылку на сам идентификатор факта. "
+             "Страницы-рассказы, справочные страницы и страницы контекста ссылаются на факт как `[f:<id>]`; генерируемые представления (views) дают ссылку на сам идентификатор факта. "
              "Обе ссылки открывают карточку факта `docs/facts/<neuron>.md#<id>`: статус, источник (путь:строка), дата и формулировка, допустимая вовне. "
              "Сама запись — `brain/facts/<neuron>.yaml`. «Заявления и документы» дают путь:строку источника вместо ссылки на факт: "
              "факт находится поиском текста по `brain/facts/`. Цитируйте факт, а не страницу.")
@@ -624,16 +624,16 @@ def readme(D: dict, lang: str) -> str:
         f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} neurons, "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
         f"{n['strong']} curated links and {n['weak']} suggested links.** Every fact names its source document (path:line) and "
-        f"its status, and every story page links each number to the fact it comes from.",
+        f"its status, and every story page links each number to the fact it comes from. Counts as of {D['as_of']}.",
         f"**Карта памяти ASRP — публичная запись о ПНИР (Перспективные научно-исследовательские разработки, ASRP): "
         f"нейронов {n['neurons']}, фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
         f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
-        f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом."))
+        f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом. Числа на {D['as_of']}."))
     out += ["", T(
-        "> **How to read it.** *documented* means a primary document says so (path:line), not that the claim is true "
+        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true "
         "(the data keeps `proven` as a compatibility synonym, ADR-0010). *stated* = someone says so.\n"
         f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_EN}.",
-        "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка), а не что "
+        "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
         "утверждение верно (в данных остаётся совместимый синоним `proven`, ADR-0010). *заявлено* — так кто-то говорит.\n"
         f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_RU}."), ""]
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
@@ -651,7 +651,7 @@ def readme(D: dict, lang: str) -> str:
     S = lambda k: SECTIONS[k][0 if en else 1]
     rows = [
         ("ecosystem", L[lang]["company"], "pages/company.md",
-         T("The whole picture: idea cores, entities, people, eras, directions (EN)", "Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN)")),
+         T("The whole picture: idea cores, entities, people, eras, directions", "Вся картина: ядра идей, юрлица, люди, эпохи, направления (EN)")),
         ("direction", L[lang]["directions"], S("directions"),
          T("Research directions, direction tags, flows between them", "Направления, метки направлений, потоки между ними")),
         ("neuron", L[lang]["ideas"], S("ideas"),
@@ -733,7 +733,7 @@ def readme(D: dict, lang: str) -> str:
                   f"Все метки направлений и потоки между ними: [Направления]({S('directions')})."), ""]
     # Projects
     pr = D["cluster_members"]["projects"]
-    row = lambda e: (f"- {page_link(frm, e, lang)} — " + (T(f"{e['nf']} facts ({counts(D['cnt'][e['id']], lang)})",
+    row = lambda e: (f"- {page_link(frm, e, lang)} — " + (T(f"{e['nf']} fact{'' if e['nf'] == 1 else 's'} ({counts(D['cnt'][e['id']], lang)})",
                                                             f"фактов: {e['nf']} ({counts(D['cnt'][e['id']], lang)})")
                      if e["nf"] else T("story page only; public facts pending", "только страница-рассказ; публичных фактов пока нет")))
     withp = sorted((e for e in pr if e.get("home")), key=lambda e: short_name(e).lower())
@@ -755,10 +755,10 @@ def readme(D: dict, lang: str) -> str:
     refs = [p for p in D["pubs"] if not p["asrp"]]
     out += [T("## Publications", "## Публикации"), "", T(
         f"{len(own) + len(jr) + len(pp)} ASRP works with a DOI: {len(own)} in asrp.science (ASRP's own imprint, DOI prefix `10.66082`), "
-        f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} cited works with a DOI and "
+        f"{len(jr)} with an external journal DOI, {len(pp)} preprint; plus {len(refs)} works by others with a DOI that this memory cites (not ASRP work) and "
         f"{len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'} with a neuron in this map (applications, not granted patents; filed by researchers as individuals; the Patents Hub registry lists more, see the note under the patent table in Publications). List: [Publications]({S('publications')}); full patent registry: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).",
         f"Работ ASRP с DOI: {len(own) + len(jr) + len(pp)}: в asrp.science (собственный импринт ASRP, DOI-префикс `10.66082`) — {len(own)}, "
-        f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также цитируемых работ с DOI — {len(refs)} и патентных "
+        f"с внешним DOI журнала — {len(jr)}, препринтов — {len(pp)}; а также чужих работ с DOI, на которые ссылается эта память (не работы ASRP), — {len(refs)} и патентных "
         f"заявок с нейроном в этой карте — {len(D['patents'])} (заявки, патенты не выданы; подавали исследователи как физлица; в реестре Patents Hub заявок больше, см. примечание под таблицей заявок в «Публикациях»). Список: [Публикации]({S('publications')}); полный реестр патентов: [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."), ""]
     # People
     out += [T("## People in public roles", "## Люди в публичных ролях"), "", T("| Name | Public role |", "| Имя | Публичная роль |"), "|---|---|"]
@@ -775,16 +775,16 @@ def readme(D: dict, lang: str) -> str:
     for s in STATUSES:
         out.append(f"| {gl[s]} **{n[s]}**<br>{SW(lang, s)} (`{s}`) | {PF.T[lang]['st_long'][s].split(' — ', 1)[1]} |")
     out += ["", T("This is the status of the record against its source (axis 1 of the knowledge standard), not the strength "
-                  "of the claim: evidence levels E0–E4 (axis 2) live in the hub's study findings. "
+                  "of the claim: evidence levels E0–E4 (axis 2) live in the study findings of [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), a separate repository of studies. "
                   "[`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).",
                   "Это статус записи относительно её источника (ось 1 стандарта знаний), а не сила утверждения: уровни "
-                  "доказательности E0–E4 (ось 2) ведутся в выводах исследований хаба. "
+                  "опоры E0–E4 (ось 2) ведутся в выводах исследований [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) (отдельный репозиторий исследований). "
                   "[`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4)."), ""]
     if "evidence-chart" in PF.PLUGGED:
         out += [T("The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the "
-                  "memory facts (B). They are different scales; never add them up.",
+                  "memory facts (B). A knowledge corner is a repository that keeps its own knowledge under one standard: a study repository, the research hub or a content hub (rules/knowledge-standard.md). They are different scales; never add them up.",
                   "Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). "
-                  "Это разные шкалы; их нельзя складывать."), "",
+                  "Это разные шкалы; их нельзя складывать. Уголок знаний — репозиторий, который ведёт своё знание по общему стандарту: репозиторий исследования, исследовательский хаб или контентный хаб (rules/knowledge-standard.md)."), "",
                 picture(frm, "evidence-chart", lang, T(f"Evidence level of {ncorners(D)} knowledge corners (none at E3–E4) and status of {n['facts']} facts: {stc(D, 'en')}",
                                                        f"Уровень опоры {ncorners(D)} уголков знаний (E3–E4 нет) и статус {n['facts']} фактов: {stc(D, 'ru')}"), D), ""]
     # Standard
@@ -807,7 +807,7 @@ def readme(D: dict, lang: str) -> str:
             T("├── README.md, README.ru.md   this page (generated)", "├── README.md, README.ru.md   эта страница (генерируется)"),
             T("├── START.md, AGENTS.md       entry for agents; the contract", "├── START.md, AGENTS.md       вход для агентов; контракт"),
             T("├── brain/                    neurons, facts, links, usage log (source of truth)", "├── brain/                    нейроны, факты, связи, журнал использования (источник истины)"),
-            T("│   └── vnext/                generated v-next copy of the facts with edge verdicts from vnext-edge-events.jsonl (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править"),
+            T("│   └── vnext/                generated v-next copy of the facts with link verdicts from the journal vnext-edge-events.jsonl (ADR-0014); do not edit", "│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править"),
             T("├── pages/                    story pages (EN) + generated index pages", "├── pages/                    страницы-рассказы (EN) + генерируемые оглавления"),
             T("├── publications/             works with a DOI and patent applications (generated)", "├── publications/             работы с DOI и патентные заявки (генерируется)"),
             T("├── views/                    generated views EN + views/ru/", "├── views/                    генерируемые представления EN + views/ru/"),
@@ -827,7 +827,7 @@ def readme(D: dict, lang: str) -> str:
         out += [picture(frm, "howbuilt-rules", lang, T(f"What may be shown and said: of {n['facts']} public facts, external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}",
                                                        f"Что можно показывать и говорить: из {n['facts']} публичных фактов external ok {ext(D)['ok']}, caveat {ext(D)['caveat']}, no {ext(D)['no']}"), D), ""]
     out += [f"<details><summary>{T('The generator and its checks', 'Генератор и его проверки')}</summary>", "", T(
-        "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` (and, inside `brain/`, the copy `brain/vnext/`, whose edge verdicts come from the journal `brain/vnext-edge-events.jsonl`) is generated by "
+        "Everything outside `brain/`, `rules/`, `decisions/` and the narrative of `pages/` (and, inside `brain/`, the copy `brain/vnext/`, whose link verdicts come from the journal `brain/vnext-edge-events.jsonl`) is generated by "
         "[`tools/build_public.py`](tools/build_public.py) from the public tree only (it wraps `tools/gen_views.py`). "
         "`python3 tools/build_public.py --check` fails on any stale or extra file, checks that two runs are byte-identical "
         "and parses the JSON-LD. Figures are drawn by `tools/public_figures.py` (the header by `tools/brain_header.py`) on the hub's engine (`tools/svg_engine.py`, "
@@ -996,11 +996,11 @@ def index_page(D: dict, key: str, lang: str) -> str:
         refs = [p for p in D["pubs"] if not p["asrp"]]
         out += [T(f"Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` "
                   f"marks a row whose DOI or year is also stated in a fact. {len(asrp)} ASRP works with a DOI, "
-                  f"{len(refs)} cited works with a DOI, {len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'}. "
+                  f"{len(refs)} works by others with a DOI that this memory cites, {len(D['patents'])} patent application{'' if len(D['patents']) == 1 else 's'}. "
                   "◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.",
                   f"Собрано из нейронов, у которых есть DOI или номер патентной заявки (`ids` в brain/entities.yaml); `[f:…]` "
                   f"отмечает строку, где DOI или год есть и в факте. Работ ASRP с DOI: {len(asrp)}, "
-                  f"цитируемых работ с DOI: {len(refs)}, патентных заявок: {len(D['patents'])}. "
+                  f"чужих работ с DOI, на которые ссылается эта память: {len(refs)}, патентных заявок: {len(D['patents'])}. "
                   "◆ собственный импринт ASRP · ◉ DOI журнала · ○ препринт · ▲ патентная заявка."), "",
                 T("## ASRP works with a DOI", "## Работы ASRP с DOI"), "", T("| | Work |", "| | Работа |"), "|:-:|---|"]
         for p in asrp:
@@ -1175,7 +1175,7 @@ def nav_region(D: dict, path: str, fm: dict) -> str:
         c = D["cnt"][i]
         where = (f"in [`brain/facts/{i}.yaml`]({rel(path, f'brain/facts/{i}.yaml')})" if (ROOT / f"brain/facts/{i}.yaml").exists()
                  else "(no public fact file yet)")
-        lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public facts ({counts(c, 'en')}) {where} · Russian views: "
+        lines.append(f"> Neuron `{i}` · kind `{e['kind']}` · {e['nf']} public fact{'' if e['nf'] == 1 else 's'} ({counts(c, 'en')}), as of {D['as_of']}, {where} · Russian views: "
                      f"[`views/ru/`]({rel(path, 'views/ru/catalog.md')})")
         lines.append("")
     if e:
@@ -1539,7 +1539,7 @@ def llms(D: dict, sizes: dict) -> str:
            "", "## Topic pages"]
     for k, d in (("directions", "research directions, direction tags, flows"), ("projects", "projects, products, studies, channels"),
                  ("ideas", "ideas, concepts, methods"), ("people", "people in public roles (name and role only)"),
-                 ("publications", "works with a DOI, patent applications (not granted), cited works"),
+                 ("publications", "works with a DOI, patent applications (not granted), works by others that this memory cites"),
                  ("linkmap", "the public graph as SVG and an offline viewer"), ("flows", "flows between directions")):
         out.append(b(SECTIONS[k][0], L["en"][k] if k != "people" else "People in public roles", d))
     for path, lab, d in (("pages/context/README.md", "Research context", "per topic: what ASRP states, what published research with a DOI reports, the gap (EN + RU)"),

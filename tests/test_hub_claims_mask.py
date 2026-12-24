@@ -1,4 +1,3 @@
-import io
 import json
 import subprocess
 import sys
@@ -16,6 +15,8 @@ import import_corners as IC  # noqa: E402
 import mask_closed_sources as MC  # noqa: E402
 import refresh_source_lines as RS  # noqa: E402
 import source_links as SL  # noqa: E402
+sys.path.insert(0, str(ROOT / "tests"))
+import schema_fixture  # noqa: E402
 
 def rec(cid, rels):
     return f"- id: {cid}\n  claim_en: x\n  claim_ru: x\n  members:\n" + "".join(
@@ -191,18 +192,11 @@ class MaskTool(unittest.TestCase):
 
 class Checker(unittest.TestCase):
     def test_past_eof_hub_locator_is_an_error_and_masked_is_not(self):
-        import check as C
         base = {"from": "asrp-art", "type": "supports", "to": "asrp-drift", "status": "stated"}
         links = [{**base, "source": SL.HUB_CLAIMS + ":99999"}, {**base, "source": SL.HUB_CLAIMS + ":90-99999"}, {**base, "source": "closed ASRP materials"}]
-        real = C.ld
-        C.ld = lambda p: links if str(p).endswith("brain/links/strong.yaml") else real(p)
-        try:
-            with mock.patch("sys.stdout", new_callable=io.StringIO) as out:
-                rc = C.schema()
-            err = [e for e in out.getvalue().splitlines() if "past the end of the public" in e]
-            self.assertEqual(rc, 1)
-        finally:
-            C.ld = real
+        rc, out = schema_fixture.schema(lambda p: links if p.endswith("brain/links/strong.yaml") else None)
+        err = [e for e in out.splitlines() if "past the end of the public" in e]
+        self.assertEqual(rc, 1)
         self.assertEqual(len(err), 2)   # the start past EOF and the range end past EOF; the mask is fine
 
 

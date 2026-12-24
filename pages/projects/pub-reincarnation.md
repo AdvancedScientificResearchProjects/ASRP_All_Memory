@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Reincarnation as an Object of Interdisciplinary Research**
 
-> Neuron `pub-reincarnation` · kind `work` · 8 public facts (6 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/pub-reincarnation.yaml`](../../brain/facts/pub-reincarnation.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-reincarnation` · kind `work` · 8 public facts (6 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/pub-reincarnation.yaml`](../../brain/facts/pub-reincarnation.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#reincarnation-article-asrpscience-002--pub-reincarnation) · [chronology](../chronology.md) (1 dated event) · research context: [Reincarnation](../context/reincarnation-cases.md)
 

@@ -120,6 +120,15 @@ class CiExtrasTest(unittest.TestCase):
 
 
 class MainTest(unittest.TestCase):
+    def test_nested_modules_run_exactly_once(self):
+        for argv, env, nested in ((["--schema"], {}, True), (["--schema", "--with-tests"], {}, False),
+                                  (["--schema"], {"GITHUB_ACTIONS": "true"}, False),
+                                  (["--schema"], {"GITHUB_ACTIONS": "true", "ASRP_CHECK_IN_PYTEST": "1"}, True)):
+            with self.subTest(argv=argv, env=env), mock.patch.dict(os.environ, env, clear=True), \
+                    mock.patch.object(check, "schema", return_value=0) as sc, mock.patch.object(check, "ci_extras", return_value=[]):
+                check.main(argv)
+                self.assertEqual(sc.call_args.kwargs, {"nested": nested})
+
     def main(self, argv, schema_rc=0, extras=()):
         with mock.patch.object(check, "schema", return_value=schema_rc), \
                 mock.patch.object(check, "ci_extras", return_value=list(extras)), redirect_stdout(io.StringIO()):

@@ -8,6 +8,8 @@ from unittest import mock
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import import_corners as IC  # noqa: E402
 import source_links as SL  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import schema_fixture  # noqa: E402
 
 
 def rec(cid):
@@ -28,6 +30,13 @@ def run(hub_ids, public=PUB, existing_facts=None, loc=LOC, private=None):
             facts, _ = IC.claims_import(Path(t), {"a": "ent-a", "b": "ent-b"}, public_text=public, existing={},
                                         existing_facts=existing_facts, private_facts=private)
     return facts, out.getvalue()
+
+
+def schema_with_kc(line):
+    """check.schema() when the only research-hub fact cites this line of the public claims.yaml."""
+    fact = {"id": "research-hub.kc-x", "claim": "c", "status": "stated", "source": SL.HUB_CLAIMS + line, "external": "no",
+            "as_of": "2026-01-01", "checked": "2026-01-01"}
+    return schema_fixture.schema(lambda p: {"entity": "research-hub", "facts": [fact]} if p.endswith("brain/facts/research-hub.yaml") else None)
 
 
 class KcFacts(unittest.TestCase):
@@ -81,17 +90,8 @@ class KcChecker(unittest.TestCase):
         self.assertIsNone(SL.kc_source_error("research-hub.kc-two", SL.HUB_CLAIMS + ":10", None, 21))   # no text: EOF only
 
     def test_schema_flags_past_eof_kc_source(self):
-        import check as C
-        fact = {"id": "research-hub.kc-x", "claim": "c", "status": "stated", "source": SL.HUB_CLAIMS + ":99999", "external": "no",
-                "as_of": "2026-01-01", "checked": "2026-01-01"}
-        real = C.ld
-        C.ld = lambda p: {"entity": "research-hub", "facts": [fact]} if str(p).endswith("brain/facts/research-hub.yaml") else real(p)
-        try:
-            with mock.patch("sys.stdout", new_callable=io.StringIO) as out:
-                rc = C.schema()
-            err = [e for e in out.getvalue().splitlines() if "kc-x" in e and "past the end" in e]
-        finally:
-            C.ld = real
+        rc, out = schema_with_kc(":99999")
+        err = [e for e in out.splitlines() if "kc-x" in e and "past the end" in e]
         self.assertEqual((rc, len(err)), (1, 1))
 
 
@@ -123,11 +123,6 @@ class PrivateWrite(unittest.TestCase):
 
 class KcCheckOffline(unittest.TestCase):
     def schema(self, text, n_lines):
-        import check as C
-        fact = {"id": "research-hub.kc-x", "claim": "c", "status": "stated", "source": SL.HUB_CLAIMS + ":5", "external": "no",
-                "as_of": "2026-01-01", "checked": "2026-01-01"}
-        real = C.ld
-        C.ld = lambda p: {"entity": "research-hub", "facts": [fact]} if str(p).endswith("brain/facts/research-hub.yaml") else real(p)
         RealLinks = SL.Links
 
         def links(root=None):
@@ -135,13 +130,9 @@ class KcCheckOffline(unittest.TestCase):
             L.mods, L.sha = {"sources/research-hub": "x"}, {"sources/research-hub": "y"}
             L.files = {**L.files, "x@y": {"knowledge/claims.yaml": n_lines}} if n_lines else L.files
             return L
-        try:
-            with mock.patch.object(SL, "kc_public_text", return_value=text), mock.patch.object(SL, "Links", links), \
-                    mock.patch("sys.stdout", new_callable=io.StringIO) as out:
-                C.schema()
-        finally:
-            C.ld = real
-        return [l for l in out.getvalue().splitlines() if "kc-x" in l]
+        with mock.patch.object(SL, "kc_public_text", return_value=text), mock.patch.object(SL, "Links", links):
+            _, out = schema_with_kc(":5")
+        return [l for l in out.splitlines() if "kc-x" in l]
 
     def test_no_text_no_count_warns_not_errors(self):
         got = self.schema(None, None)

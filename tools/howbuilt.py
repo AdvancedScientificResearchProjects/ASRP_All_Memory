@@ -182,13 +182,13 @@ def stats(d: dict) -> dict:
     F, N, L, H = d["facts"], d["neurons"], d["links"], d["hypotheses"]
     st = Counter(f["status"] for f in F)
     homes = [n["home"] for n in N if n.get("home")]
-    pages = Counter(h.split("/")[1] for h in homes)
+    pages = Counter(h.split("/")[1] for h in set(homes))  # two neurons may share one page
     ex = sorted((f for f in F if f["status"] == "proven" and str(f["source"]).startswith("sources/")
                  and f.get("external") in ("ok", "caveat")), key=lambda f: (len(f["source"]), f["id"]))
     pref = [f for f in ex if f["id"] == "asrp-science.three-doi-articles"]
     return {
         "as_of": d["meta"]["as_of"], "fp": d["meta"].get("fingerprint", ""),
-        "n": len(N), "f": len(F), "l": len(L), "h": len(H), "pages": len(homes),
+        "n": len(N), "f": len(F), "l": len(L), "h": len(H), "pages": len(set(homes)),
         "status": {k: st.get(k, 0) for k in ("proven", "stated", "open", "refuted")},
         "kinds": Counter(n["kind"] for n in N).most_common(),
         "with_page": len(homes),
@@ -244,7 +244,7 @@ def words(lang: str, s: dict) -> dict:
                   "a link joins two neurons; a curated link carries its own source and status",
                   "a page tells one neuron's story along its links and cites facts as [f:<id>]",
                   "the fact behind each [f:<id>] points to a line in a document"],
-            n_page=f"has a story page {s['with_page']}", n_nopage=f"no page {s['n'] - s['with_page']}",
+            n_page=f"neurons with a page {s['with_page']}", n_nopage=f"no page {s['n'] - s['with_page']}",
             n_kinds=f"{nk} kinds in use: {kinds_top} · other {rest}",
             st_lbl=[f"documented {st['proven']} (stored as proven) — a document says so",
                     f"stated {st['stated']} — someone says so",
@@ -325,7 +325,7 @@ def words(lang: str, s: dict) -> dict:
               "связь соединяет два нейрона; у курированной связи свой источник и статус",
               "страница рассказывает о нейроне по его связям и ссылается на факты [f:<id>]",
               "факт за каждой ссылкой [f:<id>] указывает на строку документа"],
-        n_page=f"есть страница {s['with_page']}", n_nopage=f"без страницы {s['n'] - s['with_page']}",
+        n_page=f"нейронов со страницей {s['with_page']}", n_nopage=f"без страницы {s['n'] - s['with_page']}",
         n_kinds=f"{nk} {plural_ru(nk, 'вид', 'вида', 'видов')} в деле: {kinds_top} · прочие {rest}",
         st_lbl=[f"задокументировано {st['proven']} (в данных proven) — так написано в документе",
                 f"заявлено {st['stated']} — так кто-то говорит",
