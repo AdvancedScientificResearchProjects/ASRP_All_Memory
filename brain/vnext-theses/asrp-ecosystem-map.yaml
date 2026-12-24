@@ -256,7 +256,7 @@ statements:
   - id: asrp-ecosystem-map.kc-one-cross-linked-system#t4
     text_en: The repository presents the system as served to the public through one content funnel.
 - statement: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only
-  revision: e2aaeb6c57e9197a7dcb6aeb626d01fad9acd10ddcbf8aacf3e38fa8721b9b1e
+  revision: 053bdd904b45b405b529b9bf96ce0ba9fdbf1becae26d2f597ccd2ffef51cc1a
   theses:
   - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t1
     text_en: The ecosystem page lists GMS and ASRP.exchange under Active Development.
@@ -270,12 +270,8 @@ statements:
     text_en: The whitepaper page defines the Mental Object market.
   - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t6
     text_en: The research hub records GMS and the exchange as design only.
-  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t7
-    text_en: The research hub records the Kapusta rating as only described.
-  - id: asrp-ecosystem-map.kc-gms-exchange-listed-active-design-only#t8
-    text_en: The verified code reports find no GMS or exchange code.
 - statement: asrp-ecosystem-map.kc-science-journal-framing-beyond-record
-  revision: 700c17b4f133fac59330a90d33e2624ff14e3742ec149cc8ed20568dea8a2bb9
+  revision: 428f41f94c8089118f712e8cd56ea6221381208a8146d73b76a4edb7662bd948
   theses:
   - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t1
     text_en: The ecosystem page calls ASRP.science a peer-review journal.
@@ -287,8 +283,6 @@ statements:
     text_en: The research hub records ASRP Science papers as self-published under ASRP's own DOI prefix.
   - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t5
     text_en: The research hub records that ASRP Science papers are not independent validation.
-  - id: asrp-ecosystem-map.kc-science-journal-framing-beyond-record#t6
-    text_en: The verified code report finds an internal staff review workflow with no external reviewers.
 - statement: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
   revision: bedee99963ed382d8d65af6b65c5ba8e79284ccfc49881f056234220ed8373ed
   theses:
@@ -305,7 +299,7 @@ statements:
   - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies#t6
     text_en: The research hub finds no independent replication.
 - statement: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy
-  revision: beb37f77f668c7e7cda73c6f7aba2c15992a4801924023667f2fb4741b2a6f46
+  revision: 60de0e584144f910c0f5fed5bd7f58714a8508a15aec5bd603f09fbc6bde1fc2
   theses:
   - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t1
     text_en: The track record says a GFS early flag matched later public events.
@@ -313,8 +307,6 @@ statements:
     text_en: The ecosystem page lists GFS as dream and biosensor analysis producing forecasts, sold to B2G and B2B clients.
   - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t3
     text_en: The research hub records no aggregate accuracy for dream-to-event forecasting by GFS.
-  - id: asrp-ecosystem-map.kc-gfs-forecast-match-without-accuracy#t4
-    text_en: The verified code report finds no accuracy measurement on the dream path.
 - statement: asrp-ecosystem-map.kc-uap-line-beyond-checks
   revision: 08227808257a9406c8c9b798e57ef66de80c295cf1e2864b8260302364b8e262
   theses:
