@@ -362,10 +362,17 @@ def verify(version):
                 bad.append(str(e))
         git("clone", "-q", "--depth", "1", "--branch", tag, f"{GH}.git", f"{d}/tree", cwd=d)
         head = git("rev-parse", "HEAD", cwd=f"{d}/tree").strip()
+        if commit_of(f"{d}/tree", f"refs/tags/{tag}") != head:       # `clone --branch` prefers a branch of the same name
+            bad.append(f"{tag} is also a branch, or the tag cannot be read: the files of the tag were not checked")
         meta, sums = json.loads(Path(d, "RELEASE.json").read_text()), parse_sums(Path(d, "SHA256SUMS").read_text())
         if (meta["commit"], meta["tag"], meta["version"]) != (head, tag, version):
             bad.append("RELEASE.json names another commit, tag or version")
-        hashes = blob_hashes(f"{d}/tree", tracked(f"{d}/tree", head)) | {n: file_hash(Path(d, n)) for n in names if n != "SHA256SUMS"}
+        if meta.get("tree") != git("rev-parse", "HEAD^{tree}", cwd=f"{d}/tree").strip():
+            bad.append("RELEASE.json names another tree")
+        hashes = blob_hashes(f"{d}/tree", tracked(f"{d}/tree", head))
+        attached = {n: file_hash(Path(d, n)) for n in names if n != "SHA256SUMS"}
+        bad += [f"{n}: both a tracked file and an attached one, so the list cannot cover both" for n in sorted(hashes.keys() & attached.keys())]
+        hashes |= attached
         bad += compare(sums, hashes)
     print(f"{tag}: commit {head}, published {view['publishedAt']}, {len(sums)} files in the list, {len(bad)} problems")
     return bad
