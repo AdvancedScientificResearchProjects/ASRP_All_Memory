@@ -116,11 +116,13 @@ facts:
     in one imaging protocol are needed.'
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
-  as_of: 2026-11-19
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: ok
-  say_en: "In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. At least five cycles under one imaging protocol are needed."
-  say_ru: "В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Нужно минимум пять циклов с единым протоколом съёмки."
+  say_en: 'In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts
+    cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed.'
+  say_ru: 'В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это
+    противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки.'
   ledger: S-SAC-2
   supersedes: hyperbolic-saccharomyces.s-sac-2@2026-11-19
 - id: hyperbolic-saccharomyces.s-sac-3
