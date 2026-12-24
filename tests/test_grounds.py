@@ -389,6 +389,34 @@ class Origin(Case):
             self.assertIsNone(c.outside(r), r)
         self.assertEqual(c.outside("https://doi.org/10.1000/ABC."), "doi:10.1000/abc")
 
+    def test_registry_record_of_our_article_is_not_outside(self):
+        c = self.w.cfg()
+        for r in ("https://api.crossref.org/works/10.66082/asrp-2026-003", "https://api.datacite.org/dois/10.17605/osf.io/abcde",
+                  "https://api.crossref.org/prefixes/10.66082", "doi:10.31219/osf.io/abcde", "https://doi.org/10.31219/osf.io/abcde"):
+            self.assertIsNone(c.outside(r), r)
+        self.assertEqual(c.outside("https://api.crossref.org/works/10.1000/abc"), c.outside("https://doi.org/10.1000/abc"))
+        c.never = {"press.example"}
+        self.assertIsNone(c.outside("https://www.press.example/a"))
+
+    def test_only_an_independent_source_is_outside(self):
+        for who in ("author-affiliated", "unknown", None):
+            self.w.files["Study"]["knowledge/sources.yaml"]["sources"][1]["publisher_affiliation"] = who
+            self.w.commit("Study")
+            self.has(self.ground("study:f-out")[0], "K30", "s-n")
+
+    def test_fact_taken_from_the_same_file_with_a_series_behind_it(self):
+        facts = self.w.files["ASRP_All_Memory"]["brain/facts/a.yaml"]["facts"]
+        facts.append({"id": "a.copy", "claim": "Card.", "status": "stated", "source": "ext/Hub/data/card.yaml:1", "derived_from": ["series:one"]})
+        facts.append({"id": "a.series", "claim": "Series.", "status": "stated", "source": "sources/journal/x.md:1", "derived_from": ["series:one"]})
+        self.w.commit("ASRP_All_Memory")
+        self.has(self.ground("memory:a.copy")[0], "K30", "s-n")
+        self.assertEqual(self.ground("memory:a.series")[0], [])
+
+    def test_own_imprint_cannot_be_declared(self):
+        self.w.files["ASRP_All_Memory"]["brain/evidence.yaml"]["roots"].append({"root": "doi:x", "doi": "10.66082/asrp-2026-001"})
+        self.w.commit("ASRP_All_Memory")
+        self.has(G.memory_part(self.w.t / "ASRP_All_Memory")[0], "never a root")
+
     def test_date_from_a_channel(self):
         self.w.files["Hub"]["data/card.yaml"]["filed_date"] = "2026-05-01"
         self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("press:f-news"), field="filed_date")])

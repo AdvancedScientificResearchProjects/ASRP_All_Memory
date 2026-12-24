@@ -271,6 +271,7 @@ class Config:
         self.nested = {e["path"].rstrip("/"): e.get("nested") or [] for e in get("rules/public-sources.yaml").get("public") or []}
         ev = get("brain/evidence.yaml")
         self.roots = ev.get("roots") or []
+        self.never = {str(h).lower() for h in ev.get("never_roots") or []}
         self.series = {f"series:{s}" for f in (ev.get("families") or {}).values() for s in f.get("series") or []}
         self.by_repo = {c["repo"]: k for k, c in self.corners.items()}
         self.by_repo.update({old: k for k, c in self.corners.items() for old in c.get("former") or []})
@@ -295,16 +296,17 @@ class Config:
 
     def outside(self, ref):
         """Outside root of a web reference, or None: ASRP's own sites, repositories and DOIs are not outside."""
-        m = re.search(r"(?:doi\.org/|^doi:)(10\.\d{4,9}/[^\s#?]+)", ref, re.I)
+        m = re.search(r"(?:^doi:|/)(10\.\d{4,9}(?:/[^\s#?]+)?)", ref, re.I)     # a registry record of a work is that work
         if m:
-            doi = m.group(1).lower().rstrip(".,;)")
+            doi = re.sub(r"/(?:full|pdf|abstract|epdf)$", "", m.group(1).lower().rstrip(".,;)/"))
             if doi in self.dois:
                 return self.dois[doi]["root"]
             # 10.66082 is ASRP Science; OSF, Zenodo and ResearchGate deposits may be our own, so they must be declared
-            return None if doi.startswith(("10.66082/", "10.17605/", "10.5281/", "10.13140/")) or doi in self.own_dois else f"doi:{doi}"
+            return None if doi.split("/")[0] in ("10.66082", "10.17605", "10.31219", "10.5281", "10.13140") or doi in self.own_dois \
+                else f"doi:{doi}"
         m = re.match(r"https?://(?:www\.)?([^/\s:]+)([^\s#?]*)", ref)
         if not m or re.search(r"(^|\.)(asrp\.\w+|arcanum12th\.\w+|osf\.io|researchgate\.net)$", m.group(1)) \
-                or f"/{ORG}".lower() in m.group(2).lower() or m.group(1).endswith("github.io"):
+                or f"/{ORG}".lower() in m.group(2).lower() or m.group(1).endswith("github.io") or m.group(1).lower() in self.never:
             return None                         # OSF and ResearchGate pages hold our own deposits: declare them as roots
         return f"url:{m.group(1)}{m.group(2).rstrip('/')}"
 
@@ -415,11 +417,14 @@ class Graph:
             seen.add(k)
             n = self.nodes[k]
             found |= n.outside
+            circular = any(covers(o, p) for o in own for p in n.places)     # memory took it from the subject's own file
             for p in n.places:
                 if not any(covers(o, p) for o in own):
                     found |= self.cfg.declared(*p)
             todo += [e.dst for e in self.out(k) if e.rel in SUPPORT and not e.idea]
-            todo += n.parents
+            if not circular:
+                found |= self.cfg.series & set(n.parents)
+                todo += n.parents
         return found
 
     def flagged(self, weak):
@@ -595,7 +600,7 @@ def add_corner(g, corner, tree, full=False):
         for s in d.get("sources") or []:
             sources[s["id"]] = s
             ids = {k: v for k, v in (s.get("ids") or {}).items() if v}
-            own = s.get("publisher_affiliation") == "asrp-affiliated" or s.get("asrp_ref") or \
+            own = s.get("publisher_affiliation") != "independent" or s.get("asrp_ref") or \
                 s.get("kind") in ("own-publication", "internal-experiment", "asrp-study")
             ref = f"doi:{ids['doi']}" if ids.get("doi") else str(ids.get("url") or "")
             root = cfg.outside(ref) if ref else None
@@ -817,11 +822,10 @@ def add_memory(g, tree, only=None, closed=False):
             par = [str(x) for x in f.get("derived_from") or []]
             places = {x for x in map(cfg.place, refs) if x}
             outside = {x for x in map(cfg.outside, [r for r in refs if r.startswith("http")]) if x}
-            outside |= {x for x in par if x in cfg.series}
             st = str(f.get("status"))
             g.add(Node("memory:" + f["id"], f.get("claim"), None, "fact", "weak" if st in WEAK else "unsettled" if st == "open" else "sound",
                        places=frozenset(places), outside=frozenset(outside),
-                       parents=tuple("memory:" + x for x in par if ":" not in x), at=f"{home}{p}:{f['id']}"), "memory")
+                       parents=tuple(x if x in cfg.series else "memory:" + x for x in par if x in cfg.series or ":" not in x), at=f"{home}{p}:{f['id']}"), "memory")
     for p in tree.under("brain/vnext-theses/"):
         if only is not None and Path(p).stem not in only:
             continue
@@ -902,7 +906,7 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
         if isinstance(t, Tree):
             for p in t.under("knowledge/sources"):
                 for s in load_yaml(t.read(p)).get("sources") or []:
-                    if s.get("publisher_affiliation") == "asrp-affiliated" and (s.get("ids") or {}).get("doi"):
+                    if s.get("publisher_affiliation") in ("asrp-affiliated", "author-affiliated") and (s.get("ids") or {}).get("doi"):
                         own.add(str(s["ids"]["doi"]).lower())
     cfg.own_dois = own
     try:
@@ -1175,6 +1179,8 @@ def memory_part(root=HERE):
         if set(r) - {"root", "corner", "path", "doi", "pin_required", "note_en", "note_ru"} or not r.get("root") \
                 or bool(r.get("path")) == bool(r.get("doi")) or bool(r.get("path")) != bool(r.get("corner")):
             err.append("grounds: brain/evidence.yaml roots: a root has `root` and either `corner` with `path`, or `doi`")
+        elif str(r.get("doi", "")).startswith("10.66082"):
+            err.append("grounds: brain/evidence.yaml roots: 10.66082 (ASRP Science) is our own imprint and never a root")
         elif r.get("corner") and r["corner"] not in cfg.corners:
             err.append("grounds: brain/evidence.yaml roots: unknown corner")
         elif re.search(r"(^|/)(README(\.ru)?\.md|guide|knowledge|press)(/|$)", r.get("path", "")):

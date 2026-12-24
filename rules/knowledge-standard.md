@@ -476,12 +476,13 @@ They are closed here; numbering follows the ADR.
 - ADR-0008 A14 (link to a private study) is the corner-side case of ADR-0009 D4: the public side shows only the fact
   that a link exists.
 - Nothing else in 1.2 changes; corners that pass 1.2 pass 1.3.
-- Since 1.4 the form `<study-slug>:(private finding)` is being replaced by `target: closed` (§15.5); until the schema
-  has the key, a cleaned record is written `<corner>:(closed ASRP materials)` (§13.3).
+- Since 1.4 the form `<study-slug>:(private finding)` and the form `<corner>:(closed ASRP materials)` (§13.3) are replaced by
+  `target: closed` with a key (§15.5); they are accepted with a warning.
 
 ## 15. Version 1.4 — grounds: what a statement rests on (2026-12-24, ADR-0018)
 
 A corner declares what its statements rest on. Memory reads the declarations of all corners and computes one graph.
+Not implemented yet: the snapshot, `refresh`, `sync` and the generated blocks. `grounds-check` and the schemas are.
 1.4 adds one file (`knowledge/grounds.yaml`), one optional field (`pin`) and marks in texts. It renames and removes
 nothing: a corner that passes 1.0–1.3 passes 1.4, except for K31 once it is an error (§15.5). A repository without a corner may hold `grounds.yaml` alone.
 
@@ -615,8 +616,12 @@ disproved; a public mark says which of the two happened.
 2. **A ground must reach a root** without passing through the statement, its record or the file it stands in. Roots are
    an outside source (not made by ASRP or its people and not a retelling of ASRP material), or a data series, protocol,
    registration or original document declared in `brain/evidence.yaml`. ASRP's own publication is a root only if declared
-   there. The DOI, URL and file of one work are one node. A source of unknown origin does not count. A memory fact, a hub claim, a README and a press text are never roots. Otherwise the ground is circular and does not
-   count: a warning in old data, an error in a new link.
+   there: an article in an outside journal, a deposit with a DOI. ASRP Science (10.66082) is our own imprint and is never
+   a root. The DOI, URL, registry record and file of one work are one node. A source of unknown origin does not count, so
+   `publisher_affiliation` must be `independent`. A memory fact, a hub claim, a README, a press text, a blog and a profile
+   (`never_roots`) are never roots. Otherwise the ground is circular and does not count: an error for
+   `basis: grounded`, a warning for the other values of `basis`. A root with `pin_required` (a specification, a plan) needs a
+   pin on every link of a statement with `basis: grounded` that reaches it.
 3. **Roots are counted, not links.** Three retellings of one series are one root.
 4. **Only `relies_on` and `derived_from` can ground a statement,** and `replicates` through its own data. A `derived_from`
    read from `hypothesis_source` shows where the idea came from and never grounds. `same` in a hub claim counts only
