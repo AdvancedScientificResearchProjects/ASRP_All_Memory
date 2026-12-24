@@ -26,7 +26,7 @@ HUB_RE = re.compile(r"(?<![\w/:.-])(?:asrp\.)?research-hub:(c-[a-z0-9-]*[a-z0-9]
 HUB_LIST_RE = re.compile(r"(?<!passing )\bhub claim\(s\): ((?:(?:c-[a-z0-9-]*[a-z0-9]|closed ASRP materials)(?:,\s*)?)+)")   # note of a generated hub-claims link
 CORNER_RE = re.compile(r"(?<![\w/:.-])([a-z0-9][a-z0-9-]*):[a-z]{1,3}-[a-z0-9…-]*[a-z0-9]")   # `…`: a shortened id still tells the finding
 CLOSED_ID_RE = re.compile(r"([a-z0-9][a-z0-9.-]*):[a-z]{1,3}-[a-z0-9…-]+")   # `<corner>:<id>`; masked as `<corner>:(closed …)`
-GH_RE = re.compile(r"https?://github\.com/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
+GH_RE = re.compile(r"(?<![\w.-])(?:https?://)?(?:www\.)?(?:github\.com|raw\.githubusercontent\.com)/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
 
 
 def _ld(p):

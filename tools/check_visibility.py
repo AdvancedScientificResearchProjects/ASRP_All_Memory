@@ -24,9 +24,20 @@ LEAKS = [
     ("iban", re.compile(r"\b[A-Z]{2}\d{2}[A-Z0-9]{14,30}\b")),
     ("card", re.compile(r"\b(?:\d{4}[ -]){3}\d{4}\b")),
     ("phone", re.compile(r"(?<![\w/.])(\+\d[\d ()\-]{9,}\d|\b8\s?\(\d{3}\)\s?\d{3}[\s-]?\d{2}[\s-]?\d{2})")),
-    ("email", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
+    # phone forms without brackets: 8 + spaced groups, local dashed groups, dotted international
+    ("phone-spaced", re.compile(r"(?<![\w/.-])(?:8[ -]\d{3}[ -]\d{3}[ -]?\d{2}[ -]?\d{2}|\d{3}-\d{3}-\d{2}-\d{2}|\+\d{1,3}\.\d{2,4}\.\d{3,4}\.\d{3,4})(?![\w-])")),
+    ("email", re.compile(r"[\w.+-]+[@＠][\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
+    # obfuscated address: bracketed at/dot words, or plain at + dot words
+    ("email-obf", re.compile(r"(?i)[\w.+-]+(?:\s?[\[({]\s?at\s?[\])}]\s?[\w-]+(?:(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+)*|\s+at\s+[\w-]+(?:\s+dot\s+[\w-]+)+)")),
+    ("messenger", re.compile(r"(?i)(?<![\w.-])(?:t\.me|telegram\.me|wa\.me|api\.whatsapp\.com)/[\w+@./?=&%-]+")),
+    # a bare IIN: YYMMDD + century/sex digit 1-6 + 5 digits, not inside a longer token, number or DOI
+    ("iin-bare", re.compile(r"(?<![\w.:/#+-])\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])[1-6]\d{5}(?![\w-]|[.,]\d)")),
     ("contract-no", re.compile(r"\bASRP-CTR-[\w-]+|\bICA-\d+\b|(?i:договор\w*\s+№\s*\S+)")),
-    ("amount", re.compile(r"(?i)(?:[$€₸£¥]\s?\d[\d,.\s]*(?:k|m|млн|тыс)?\b|\b\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?(?:usd|eur|kzt|rub|руб\w*|тенге|₸|€|долл\w*)\b)")),
+    ("amount", re.compile(r"(?i)(?:[$€₸£¥₽]\s?\d[\d,.\s]*(?:k|m|млн|тыс)?\b|\b\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?(?:usd|eur|kzt|rub|руб\w*|тенге|₸|€|долл\w*)\b)")),
+    # a currency sign after the number, and an ISO code before a number of 4+ digits or with a k/m scale (smaller
+    # code-first numbers are fees and market sizes quoted from public sources)
+    ("amount-after-sign", re.compile(r"(?i)(?<![\w.])\d[\d,.\s]*\s?(?:k|m|млн|тыс\.?)?\s?[₸€$£¥₽]")),
+    ("amount-code-first", re.compile(r"\b(?:USD|EUR|KZT|RUB|GBP|CHF|AED|CNY|UAH|BYN)\s?(?:(?:\d{1,3}(?:[, ]\d{3})+|\d{4,})(?:[.,]\d+)?|\d[\d.]*\s?[kKmM]\b)")),
 ]
 EMAIL_OK = re.compile(r"^(info@asrp\.tech|noreply@[\w.]+|[\w.+-]+@users\.noreply\.github\.com)$", re.I)
 PHONE_OK = re.compile(r"\d{4}-\d{2}-\d{2}|10\.\d{4,}/|\d{4}-\d{4}-\d{4}-\d{3}[\dX]")  # dates, DOIs, ORCIDs
@@ -110,7 +121,8 @@ def sidecar_strings(root):
         elif o is not None and not isinstance(o, bool):
             sv = str(o)
             rx = SIDECAR_SHAPES.get(key)
-            if not (rx and rx.fullmatch(sv)):
+            # a value of the key's shape is skipped only when it is no leak either (an id can carry money or a contact)
+            if not (rx and rx.fullmatch(sv) and not leaks_in(sv)):
                 yield key, sv
     root = Path(root)
     for d in SIDECAR_DIRS:
@@ -165,7 +177,7 @@ def leaks_in(text, allowed_amount=False):
                 continue
             if name == "card" and re.fullmatch(r"000\d-\d{4}-\d{4}-\d{3}[\dX]", s):  # ORCID iD (0000-000x-…), not a card
                 continue
-            if name == "amount" and allowed_amount:
+            if name.startswith("amount") and allowed_amount:
                 continue
             out.append((name, s))
     return out
@@ -277,7 +289,7 @@ def check(root, deny=None, key=None):
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
             export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
             texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
-    CLOSED_SRC = re.compile(r"(^|[\s'\"])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
+    CLOSED_SRC = re.compile(r"(^|[\s'\"(\[=`,;:/.])(sources/legal/(contracts|corporate|grants|data-dumps|[\w-]+-2026-08)|sources/(commerce|partnerships)-hub|private/)")
     for where, k, sv in sidecar_strings(t.root):
         if k is None:
             err.append(f"V4 {where}: {sv}")
