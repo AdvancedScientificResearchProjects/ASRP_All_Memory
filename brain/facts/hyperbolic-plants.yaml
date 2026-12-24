@@ -39,3 +39,19 @@ facts:
   say_ru: Единственные данные по растениям пока относятся к пилоту сельскохозяйственного исследования.
   supersedes: null
   origin: agent:2026-11-20
+- id: hyperbolic-plants.current-status
+  claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
+    it was made.'
+  status: proven
+  source: sources/research-hub/docs/families/hyperbolic-field.md:42
+  also:
+  - sources/ecosystem-map/README.md:337
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
+    it was made.'
+  say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
+    ли она.'
+  supersedes: null
+  origin: agent:2026-12-24

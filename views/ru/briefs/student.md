@@ -11,9 +11,9 @@
 
 Эта справка не делает медицинских или оздоровительных утверждений и не является медицинской рекомендацией; описания курсов взяты из каталога - проверяйте страницу школы; фактов с медицинской формулировкой исключено: 10.
 
-## Курсы и статус (фактов: 62)
+## Курсы и статус (фактов: 67)
 
-<details><summary><b>Arcanum12th.education — образовательная платформа</b> (13)</summary>
+<details><summary><b>Arcanum12th.education — образовательная платформа</b> (14)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>[arcanum12th-education.about-page-self-description](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - В каталоге платформы 14 курсов. <sub>[arcanum12th-education.catalogue-14-courses](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -24,6 +24,7 @@
 - Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- Сайт школы работает; страница курсов при проверке показала 14 курсов. (с оговоркой) <sub>[arcanum12th-education.current-status](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -31,8 +32,9 @@
 
 </details>
 
-<details><summary><b>Arcanum12th BOT — дневник снов</b> (2)</summary>
+<details><summary><b>Arcanum12th BOT — дневник снов</b> (3)</summary>
 
+- Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось. (с оговоркой) <sub>[arcanum12th-bot.current-status](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
 - Статьи медиа ASRP о исследовании сновидений ведут читателя к боту Arcanum12th. <sub>[arcanum12th-bot.media-chain](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP). (с оговоркой) <sub>[arcanum12th-bot.origin-2023-media](../../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
@@ -55,8 +57,15 @@
 
 </details>
 
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+<details><summary><b>TikTok @arcanum12th</b> (1)</summary>
 
+- Аккаунт существует, видео в нём нет: пока ничего не опубликовано. (с оговоркой) <sub>[tiktok-arcanum12th.current-status](../../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (2)</summary>
+
+- При последнем прочтении профиль преподавателя был открыт, в нём два курса; при последней проверке он отклонил автоматический запрос (403). (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 - У Банченко два курса на Udemy (самоотчёт). (с оговоркой) <sub>[udemy-denis-banchenko.profile](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
 
 </details>
@@ -64,6 +73,12 @@
 <details><summary><b>Woolf University</b> (1)</summary>
 
 - Woolf University указан как партнёр на сайте ASRP. (с оговоркой) <sub>[woolf-university.partner-collaborations-page](../../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+<details><summary><b>YouTube @Arcanum12th</b> (1)</summary>
+
+- Канал существует, но пуст: в нём ничего не опубликовано. Перечень каналов называет его активным. (с оговоркой) <sub>[youtube-arcanum12th.current-status](../../../docs/facts/youtube-arcanum12th.md#youtube-arcanum12th.current-status)</sub>
 
 </details>
 

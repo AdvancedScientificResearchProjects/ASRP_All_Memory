@@ -10,6 +10,8 @@ metadata:
 sources:
   s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-2aaeb3286013819f5c778e68630eadeb7d1b0c5e3037a55069d1afc6f61be0e7: sources/ecosystem-map/README.md:303
+  s-517fdf0a15775947e949773f71338e1531c132ac91953898d3ad60cfb4bb7fa6: https://asrp.tech/en/projects/body_food_system
 statements:
 - id: body-food-system.first-appearance
   revision: 70a0c6ed837f4e4b83d4cf9e5cba32d99fd70d29007e282f9b85a6924f0b1e21
@@ -102,4 +104,54 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 0e0f182142fd9bac57540682c3ad8535fd0b80496349f14014e5bdb45656e7b4
+- id: body-food-system.current-status
+  revision: 69fbaa584ced02bb4b605c5d64979da4331d5a1c2d476d62b015183f81c81ca5
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service
+      or data set is in the sources.'
+    status: open
+    external: caveat
+    say_en: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product,
+      service or data set is in the sources.'
+    say_ru: 'Состояние не задокументировано: карта экосистемы относит концепцию питания к активной разработке, но ни продукта,
+      ни сервиса, ни набора данных в источниках нет.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-2aaeb3286013819f5c778e68630eadeb7d1b0c5e3037a55069d1afc6f61be0e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-517fdf0a15775947e949773f71338e1531c132ac91953898d3ad60cfb4bb7fa6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: e38288cb94cdfa9926c0ff5d840a3774a04fc3fe73b02fd1d1b9669429641716

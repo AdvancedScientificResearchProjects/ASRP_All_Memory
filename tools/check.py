@@ -38,6 +38,7 @@ import time
 from pathlib import Path
 import yaml
 
+import current_state
 from fact_metadata import SCHEMA_VERSION, fact_aliases, fact_errors
 from gen_views import has_card
 from source_links import parse as parse_citation
@@ -595,6 +596,7 @@ def schema():
                 if not PII_OK.search(m.group(0)) and not ORG_EMAIL.match(m.group(0)):
                     err.append(f"{f.name}:{fid}: possible PII {m.group(0)!r}")
     err.extend(source_links.export_errors(ROOT, citations))
+    err.extend(current_state.errors(ents, facts))
     aliases, alias_errors = fact_aliases(fact_rows, facts)
     err.extend(f"rules/id-aliases.yaml: {msg}" for msg in alias_errors)
     for name, types, key in (("strong", LINK_TYPES, "type"), ("weak", WEAK_KINDS, "kind")):

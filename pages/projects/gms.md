@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Global Mental System (GMS)**
 
-> Neuron `gms` · kind `project` · 2 public facts (0 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `gms` · kind `project` · 3 public facts (1 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#global-mental-system-gms--gms)
 

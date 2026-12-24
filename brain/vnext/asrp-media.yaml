@@ -2433,4 +2433,48 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd
+- id: asrp-media.current-status
+  revision: 0091c43f0b86be46385609692068b95ea7042cc8ca2ef38cc2181cbb36de87df
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The site is online with 31 articles; the newest one shown at the check is dated 2025-12-09.
+    status: stated
+    external: caveat
+    say_en: The site is online with 31 articles; the newest one shown at the check is dated 2025-12-09.
+    say_ru: Сайт работает, на нём 31 статья; самая новая из показанных при проверке датирована 2025-12-09.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: asrp.media
+      archive: unknown
+checksum: 37f5f05662260d056406fa7e7ce42877311a19614a6d47ea8722cfab39c5c7cb

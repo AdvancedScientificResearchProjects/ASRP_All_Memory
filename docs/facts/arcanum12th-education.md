@@ -152,6 +152,22 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 - **Replaces:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-arcanum12th-education.current-status"></a>
+<a id="arcanum12th-education.current-status"></a>
+
+### `arcanum12th-education.current-status`
+
+The school site is online; its course page listed 14 courses at the check.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** arcanum12th.education
+- **Archive:** unknown
+- **Source:** https://arcanum12th.education/en/courses
+- **Say (EN):** The school site is online; its course page listed 14 courses at the check.
+- **Говорить (RU):** Сайт школы работает; страница курсов при проверке показала 14 курсов.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-arcanum12th-education.hub-article-counts-disagree"></a>
 <a id="arcanum12th-education.hub-article-counts-disagree"></a>
 

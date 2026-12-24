@@ -1,0 +1,19 @@
+entity: asrp-fashion
+visibility: public
+facts:
+- id: asrp-fashion.current-status
+  claim: 'No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment
+    or product document is in the sources.'
+  status: open
+  source: sources/ecosystem-map/README.md:306
+  also:
+  - https://asrp.tech/en/projects/asrp.fashion
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'No documented state: the ecosystem map lists ASRP.fashion under active development, but no prototype, experiment
+    or product document is in the sources.'
+  say_ru: 'Состояние не задокументировано: карта экосистемы относит ASRP.fashion к активной разработке, но ни прототипа, ни
+    эксперимента, ни документа на продукт в источниках нет.'
+  supersedes: null
+  origin: agent:2026-12-24

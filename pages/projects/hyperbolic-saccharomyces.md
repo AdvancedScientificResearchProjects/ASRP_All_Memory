@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Hyperbolic field yeast study**
 
-> Neuron `hyperbolic-saccharomyces` · kind `project` · 48 public facts (21 documented, 22 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-saccharomyces.yaml`](../../brain/facts/hyperbolic-saccharomyces.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-saccharomyces` · kind `project` · 49 public facts (22 documented, 22 stated, 4 open, 1 refuted) in [`brain/facts/hyperbolic-saccharomyces.yaml`](../../brain/facts/hyperbolic-saccharomyces.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#yeast-study-saccharomyces-cerevisiae--hyperbolic-saccharomyces) · [chronology](../chronology.md) (3 dated events) · research context: [Hyperbolic field experiments](../context/hyperbolic-field-bioeffects.md)
 

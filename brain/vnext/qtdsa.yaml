@@ -48,6 +48,8 @@ sources:
   s-b3a492308905de49df99d408d770553bc457c09bfc8f7a71426e5c878d008438: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
   s-f13cae9236251f0da3584cd75222ceeb140d6a3ac3318881d0c8254f7eb1c439: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:19
   s-8f8e68020ff562f037c6f9eb6f090c267bd60b6db29862b098f26bbae5aca2d6: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
+  s-ed8ced6c58dc7fdf256503f8df2dfc6d7c8e9625905ee8807205e759a1ab8fd8: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/README.md:75
+  s-0e7ccfeed0ae78c847936dff07bce7e4ad689e72866171d52c572aa64a54cd69: sources/research-hub/docs/studies/qtdsa.md:34
 statements:
 - id: qtdsa.c24-biochronal
   revision: 94e2aa5eec2f12d8dbc7680282ce1ae62250f4c59604f87c2316d872d6f6dade
@@ -1417,4 +1419,51 @@ statements:
       code: tools/reproductions/qtdsa/reproduce.py
       result: results.tsv:20
       metric: resolution_observed
-checksum: 369f8264f5e7f88a4d63e5449491729e23bf0691a1f91c430091cda83dcc6117
+- id: qtdsa.current-status
+  revision: 206b60ab2739483269417c6009284632fb289cb26327e2aa2fe809ef652d674b
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+    status: proven
+    external: caveat
+    say_en: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+    say_ru: 'Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ed8ced6c58dc7fdf256503f8df2dfc6d7c8e9625905ee8807205e759a1ab8fd8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0e7ccfeed0ae78c847936dff07bce7e4ad689e72866171d52c572aa64a54cd69
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 2526719b2872103ed4ec227706565e7da168cf28ead190c1bb7536c16379c255

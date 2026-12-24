@@ -17,3 +17,18 @@ facts:
   say_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
   supersedes: null
   verified_by: provenance-auditor
+- id: youtube-asrptech.current-status
+  claim: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
+  status: stated
+  provenance:
+    author: unknown
+    publisher: youtube.com
+    archive: unknown
+  source: https://www.youtube.com/@ASRPtech
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
+  say_ru: 'Канал публикует: самое новое видео при проверке датировано 2026-06-07.'
+  supersedes: null
+  origin: agent:2026-12-24

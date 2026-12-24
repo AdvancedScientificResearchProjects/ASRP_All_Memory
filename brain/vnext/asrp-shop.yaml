@@ -7,6 +7,51 @@ order:
 metadata:
   entity: asrp-shop
   visibility: public
-sources: {}
-statements: []
-checksum: e92016fbb69b539fc10d9831452eda29e498abe07e23fa8854a0168f2431722f
+sources:
+  s-5338ebdfb128e64901b1b709aa79d23262accb1dc23ecb7ea66199b962911684: sources/ecosystem-map/README.md:314
+statements:
+- id: asrp-shop.current-status
+  revision: c0c0408694b3830666790dc13809df007e8daf2a34b51fb2ec2b15553813829b
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The ecosystem map lists the shop as planned, technical launch pending.
+    status: stated
+    external: caveat
+    say_en: The ecosystem map lists the shop as planned, technical launch pending.
+    say_ru: Карта экосистемы числит магазин запланированным, технический запуск впереди.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5338ebdfb128e64901b1b709aa79d23262accb1dc23ecb7ea66199b962911684
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+checksum: 23b839de8e976246227a74a3c0ab038e15b786c81ad9cb563486288570e48bf4

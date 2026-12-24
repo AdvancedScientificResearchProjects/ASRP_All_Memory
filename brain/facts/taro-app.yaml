@@ -1,0 +1,17 @@
+entity: taro-app
+visibility: public
+facts:
+- id: taro-app.current-status
+  claim: 'Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check)
+    and no other store address is recorded.'
+  status: open
+  source: https://play.google.com/store/apps/details?id=tech.asrp.tarot
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Availability not established: no Google Play page opens under the package name tech.asrp.tarot (404 at the check)
+    and no other store address is recorded.'
+  say_ru: 'Доступность не установлена: страница Google Play по имени пакета tech.asrp.tarot не открывается (404 при проверке),
+    адрес в другом магазине не записан.'
+  supersedes: null
+  origin: agent:2026-12-24

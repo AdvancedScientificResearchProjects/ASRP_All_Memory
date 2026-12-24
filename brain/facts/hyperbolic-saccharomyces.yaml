@@ -847,3 +847,20 @@ facts:
     code: tools/reproductions/yeast/reproduce.py
     result: dependence.tsv:3
     metric: WO/all
+- id: hyperbolic-saccharomyces.current-status
+  claim: 'The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and viability
+    are not shown, and the effect is not yet reproducible.'
+  status: proven
+  source: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/README.md:13
+  also:
+  - sources/research-hub/docs/studies/hyperbolic-saccharomyces.md:34
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and
+    viability are not shown, and the effect is not yet reproducible.'
+  say_ru: 'Исследование помечено как «предварительные результаты»: плотность клеток проанализирована (отчёт 2026-06-09), брожение
+    и жизнеспособность не показаны, эффект пока не воспроизводим.'
+  supersedes: null
+  origin: agent:2026-12-24

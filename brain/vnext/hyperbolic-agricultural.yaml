@@ -67,6 +67,8 @@ sources:
   s-252dcf27dc1812ed90900495ffe11b876c1b554573d3bb81a12bde8ab6648192: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
   s-8ce9477f96ada6cf1f93c2d4a75d0aeb01dc2facf3afe04f19fb8bb3e08937d9: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
   s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+  s-a3c8d6b0d557a0c4e609ef58623c5fb84f04648cc916cc5ceb44a388aea111ee: sources/research-hub/docs/studies/hyperbolic-agricultural.md:34
+  s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393: sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
 statements:
 - id: hyperbolic-agricultural.c21-claim
   revision: 08fad8f1cb63394d5254ee29477eca69b374fa034d0633d0e039bc2bb05fd172
@@ -2069,4 +2071,54 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: 8ffeb4f2a7ff775b01a4ff22b182aeb9455569ae78e8494da451170e7b5cb209
+- id: hyperbolic-agricultural.current-status
+  revision: bda365d8c5b68d776a33d1ac819b499cf35d11dc0f8ef4f18bb29732ffdaeb8a
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
+      without a result.
+    status: proven
+    external: caveat
+    say_en: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
+      without a result.
+    say_ru: Рандомизированное испытание запланировано, результатов нет; предварительные пилотные материалы включают один опыт
+      по всхожести без результата.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-a3c8d6b0d557a0c4e609ef58623c5fb84f04648cc916cc5ceb44a388aea111ee
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 93471603a43ee1f4e4a5014649a1b086054b65b2e512210bd86f115d5c1b038f

@@ -52,4 +52,51 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: aa47e343443d777d8b5a28bb1b62d2ead974f3f03bfb554f1a866a08e6537b70
+- id: udemy-denis-banchenko.current-status
+  revision: 5b4fabe05ea5a80cc2d0093bbc8f21fa72f79a7360d2611c09079a0c8c0d53d2
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The instructor profile was open with two courses when last read; at the latest check it refused an automated request
+      (403).
+    status: stated
+    external: caveat
+    say_en: The instructor profile was open with two courses when last read; at the latest check it refused an automated request
+      (403).
+    say_ru: При последнем прочтении профиль преподавателя был открыт, в нём два курса; при последней проверке он отклонил
+      автоматический запрос (403).
+  qualifiers:
+    as_of: '2026-11-19'
+    checked: '2026-11-19'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-0070579d83d60d20b5e8a20e239ac65681b521634f2a3d2306926f76828f0fcd
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: udemy.com
+      archive: unknown
+checksum: 9de1335edab4b21adbf1b9170b9cc1fb6de97c62c00c221ed24d1bdc31dc5c93

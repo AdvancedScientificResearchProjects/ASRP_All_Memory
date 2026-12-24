@@ -100,6 +100,9 @@ sources:
   s-229e956b2e16cbb05cbdd400aeb38be352b5bdc56b9eadf951dd305fd7ed6369: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:95
   s-9a10966ae4edd20ef272e5d53ddbe9788c9e31abdb6cf89fb835b2467dbd42d8: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:93-96
   s-713948cdc04f299ac00f2c3d9c4b5df891ebf0e0f5f3770c939c9ddd11592b74: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/240e5c1cca8a34832f28eb1f100d666927c424aa/brain/facts/uap-reverse-engineering.yaml#L327
+  s-1e88d708967e648dabe25cb3ee3671e728b178ab2197d67fc0e8cafbda75e743: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:13
+  s-5b0321c2ef55a731aea65d3c67caed2e1f642704099b73be6a83dfe8f66890e3: sources/research-hub/docs/studies/uap-reverse-engineering.md:34
+  s-7164b4c46600eedbcef3808b80ba8f0f5b5decc8b64191c47169cbd60ca8fd76: sources/research-hub/studies/uap-reverse-engineering/reports/ai_reports/AI-2026-04-09-control-test.md:234
 statements:
 - id: uap-reverse-engineering.s-uap-1
   revision: bc5d891488cf3472ab4cdecd0476562040a9dfc023f44e3689b035850c5c0e9f
@@ -2265,4 +2268,60 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
-checksum: 8db5916a92e3fc6bd8eab5f6c0d3a54597d628c5314fb0a2a5be4eb894109811
+- id: uap-reverse-engineering.current-status
+  revision: 578f9e5b268ee4b665efcf9d15fa2484e420abc926cfe2c8773505c54364dcb0
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The study repository labels itself active; one session and one AI control test (2026-04-09) gave descriptive results
+      only, not a validation.
+    status: proven
+    external: caveat
+    say_en: The study repository labels itself active; one session and one AI control test (2026-04-09) gave descriptive results
+      only, not a validation.
+    say_ru: Репозиторий исследования помечен как активный; одна сессия и один контрольный тест ИИ (2026-04-09) дали только
+      описательные результаты, это не валидация.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-1e88d708967e648dabe25cb3ee3671e728b178ab2197d67fc0e8cafbda75e743
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-5b0321c2ef55a731aea65d3c67caed2e1f642704099b73be6a83dfe8f66890e3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7164b4c46600eedbcef3808b80ba8f0f5b5decc8b64191c47169cbd60ca8fd76
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 9b22e0bc641b756a95f034e9675a85d8b4474167d8bec86bacfe4fe088593187

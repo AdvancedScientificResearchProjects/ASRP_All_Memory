@@ -686,3 +686,19 @@ facts:
     code: tools/reproductions/agro/reproduce.py
     result: results.tsv:41
     metric: logreg.BA
+- id: hyperbolic-agricultural.current-status
+  claim: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
+    without a result.
+  status: proven
+  source: sources/research-hub/docs/studies/hyperbolic-agricultural.md:34
+  also:
+  - sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The randomised trial is planned and has no results; the preliminary pilot layer includes one germination experiment
+    without a result.
+  say_ru: Рандомизированное испытание запланировано, результатов нет; предварительные пилотные материалы включают один опыт
+    по всхожести без результата.
+  supersedes: null
+  origin: agent:2026-12-24

@@ -11,6 +11,8 @@ sources:
   s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   s-186192a402d5b4baa7fea71d753173daedad298e5bef0cd1d5b055ecf24cbe91: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:27
   s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
+  s-6236078bc674e514bdf3bbdf516835c6bd18685d61369318586ff920c59cbb2c: https://t.me/Arcanum12th_BOT
+  s-31c650a5e9dd4d685fdac89bdbe64b6ed000e02d8f2a13e09c3b7a061fcd8009: sources/ecosystem-map/README.md:286
 statements:
 - id: arcanum12th-bot.origin-2023-media
   revision: f9029639ba7284f137189adb744ec1b85727826a32a24b9756438955f9430e44
@@ -112,4 +114,59 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: e8d711ae569333969d62237a83a81fe905d9c25a09ba3238680e9e165de029fb
+- id: arcanum12th-bot.current-status
+  revision: ea59f97838ce8fb6a289b87da4be97ae0f4d080e40a3b9a891068c7a17a2e215
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether
+      the bot answers was not tested.
+    status: stated
+    external: caveat
+    say_en: The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether
+      the bot answers was not tested.
+    say_ru: Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает
+      ли бот, не проверялось.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-6236078bc674e514bdf3bbdf516835c6bd18685d61369318586ff920c59cbb2c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-31c650a5e9dd4d685fdac89bdbe64b6ed000e02d8f2a13e09c3b7a061fcd8009
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: t.me
+      archive: unknown
+checksum: 9dd9da035b94735a9ff11986c5d9c3c119f574cb59c459b47bc8c3ea37630f48

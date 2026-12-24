@@ -254,3 +254,18 @@ facts:
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
   note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not known
+- id: asrp-science.current-status
+  claim: The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: asrp.science
+    archive: unknown
+  source: https://asrp.science/en
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The site of ASRP's own journal is online with three articles; the newest is dated 2026-07-19.
+  say_ru: Сайт собственного журнала ASRP работает, на нём три статьи; самая новая датирована 2026-07-19.
+  supersedes: null
+  origin: agent:2026-12-24

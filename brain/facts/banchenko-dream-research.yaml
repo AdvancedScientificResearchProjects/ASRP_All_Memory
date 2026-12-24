@@ -205,3 +205,19 @@ facts:
     pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
   supersedes: banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07
   origin: corner:banchenko-dream-research:p-pilot-small-uncontrolled
+- id: banchenko-dream-research.current-status
+  claim: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+    (2023) and dream synchronisation (2024) are published.
+  status: proven
+  source: sources/research-hub/docs/studies/banchenko-dream-research.md:34
+  also:
+  - sources/research-hub/docs/studies/banchenko-dream-research.md:26
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction
+    (2023) and dream synchronisation (2024) are published.
+  say_ru: Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи
+    об индукции осознанных снов (2023) и синхронизации снов (2024).
+  supersedes: null
+  origin: agent:2026-12-24

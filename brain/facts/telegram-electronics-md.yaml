@@ -1,0 +1,18 @@
+entity: telegram-electronics-md
+visibility: public
+facts:
+- id: telegram-electronics-md.current-status
+  claim: 'The channel posts: the last entry at the check was dated 2026-09-24. The channel''s own title is Enigma.'
+  status: stated
+  provenance:
+    author: unknown
+    publisher: t.me
+    archive: unknown
+  source: https://t.me/s/electronics_MD
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The channel posts: the last entry at the check was dated 2026-09-24. The channel''s own title is Enigma.'
+  say_ru: 'Канал публикует: последняя запись при проверке датирована 2026-09-24. Собственное название канала — Enigma.'
+  supersedes: null
+  origin: agent:2026-12-24

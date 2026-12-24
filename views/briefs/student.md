@@ -11,7 +11,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 This brief makes no medical or health claim and is not medical advice; course descriptions come from the catalog - check the school page; 10 facts with health wording are left out.
 
-## Courses and status (facts: 62)
+## Courses and status (facts: 67)
 
 <details><summary><b>AI agents: from theory to living systems (course repo ai-agents-course, draft)</b> (1)</summary>
 
@@ -19,7 +19,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
-<details><summary><b>Arcanum12th.education</b> (13)</summary>
+<details><summary><b>Arcanum12th.education</b> (14)</summary>
 
 - The school describes itself as presenting practices once considered mystical in the light of scientific data. (caveat) <sub>[arcanum12th-education.about-page-self-description](../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - The platform catalogue has 14 courses. <sub>[arcanum12th-education.catalogue-14-courses](../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -30,6 +30,7 @@ This brief makes no medical or health claim and is not medical advice; course de
 - The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed. (caveat) <sub>[arcanum12th-education.courses-catalog-from-courses-hub](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-from-courses-hub)</sub>
 - The catalog texts are CC BY 4.0 and its code MIT; the courses themselves are a commercial product of the school and are not openly licensed. (caveat) <sub>[arcanum12th-education.courses-catalog-licence](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website. (caveat) <sub>[arcanum12th-education.courses-catalog-repo-public](../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- The school site is online; its course page listed 14 courses at the check. (caveat) <sub>[arcanum12th-education.current-status](../../docs/facts/arcanum12th-education.md#arcanum12th-education.current-status)</sub>
 - The school archive lists 68 articles in its metadata and article table. The summary above the table still says 67. (caveat) <sub>[arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - The school archive spans the esoteric courses of 2020-2021, a UAP memoir series, the crystal hypothesis texts and recent engineering articles. (caveat) <sub>[arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - The school landing promotes ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -37,8 +38,9 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
-<details><summary><b>Arcanum12th BOT</b> (2)</summary>
+<details><summary><b>Arcanum12th BOT</b> (3)</summary>
 
+- The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested. (caveat) <sub>[arcanum12th-bot.current-status](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.current-status)</sub>
 - ASRP media articles on the dream research lead readers to the Arcanum12th bot. <sub>[arcanum12th-bot.media-chain](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.media-chain)</sub>
 - The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media). (caveat) <sub>[arcanum12th-bot.origin-2023-media](../../docs/facts/arcanum12th-bot.md#arcanum12th-bot.origin-2023-media)</sub>
 
@@ -167,8 +169,15 @@ This brief makes no medical or health claim and is not medical advice; course de
 
 </details>
 
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+<details><summary><b>TikTok @arcanum12th</b> (1)</summary>
 
+- The account exists and shows no videos: nothing has been published yet. (caveat) <sub>[tiktok-arcanum12th.current-status](../../docs/facts/tiktok-arcanum12th.md#tiktok-arcanum12th.current-status)</sub>
+
+</details>
+
+<details><summary><b>Udemy instructor profile denis-banchenko</b> (2)</summary>
+
+- The instructor profile was open with two courses when last read; at the latest check it refused an automated request (403). (caveat) <sub>[udemy-denis-banchenko.current-status](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 - Banchenko has two courses on Udemy (self-reported figures). (caveat) <sub>[udemy-denis-banchenko.profile](../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.profile)</sub>
 
 </details>
@@ -176,6 +185,12 @@ This brief makes no medical or health claim and is not medical advice; course de
 <details><summary><b>Woolf University</b> (1)</summary>
 
 - Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+
+</details>
+
+<details><summary><b>YouTube @Arcanum12th</b> (1)</summary>
+
+- The channel exists and shows no content: nothing is published there. The channel inventory calls it active. (caveat) <sub>[youtube-arcanum12th.current-status](../../docs/facts/youtube-arcanum12th.md#youtube-arcanum12th.current-status)</sub>
 
 </details>
 

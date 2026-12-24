@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:185
+  s-ea21abb36b18b8d92342f5266fd4eca86bd6d4ba1b6a163e73f9238e2f6672a2: https://www.instagram.com/asrp.media/
 statements:
 - id: instagram-asrp-media.crosspost
   revision: f24cd7a6743e3fa2c5d04f981bdd12e2b3e830de197fb82cca7c2cc0975d98a1
@@ -56,4 +57,54 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
     note: self-description
-checksum: 6b61d8e36f99fc6196264b5146506ec4f695afcd31427b1a56c53bb6bf7a360f
+- id: instagram-asrp-media.current-status
+  revision: 3221c7c46524a3f403fc39681772a31b77ff07ff40ddb3703d76206489fe4691
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
+      not be read without signing in.'
+    status: open
+    external: caveat
+    say_en: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
+      not be read without signing in.'
+    say_ru: 'Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа
+      прочитать не удалось.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c4d90740651278046b52f5ec79e5c7ea62ff07b15a7112de58a65e314ca59f02
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-ea21abb36b18b8d92342f5266fd4eca86bd6d4ba1b6a163e73f9238e2f6672a2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 1ad4d307dce9e690fa415b285d77e9556cb5aaee6299b80c071c38fc81ff51fb

@@ -488,3 +488,16 @@ facts:
     code: tools/reproductions/qtdsa/reproduce.py
     result: results.tsv:20
     metric: resolution_observed
+- id: qtdsa.current-status
+  claim: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+  status: proven
+  source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/README.md:75
+  also:
+  - sources/research-hub/docs/studies/qtdsa.md:34
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
+  say_ru: 'Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.'
+  supersedes: null
+  origin: agent:2026-12-24

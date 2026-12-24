@@ -75,6 +75,7 @@ sources:
   s-a96f1f51bd048b1924b24040f159df18b3c7317ac7b6ed43423e1fdbf3c58f49: ext/ASRP_Courses_Catalog/metadata.yaml:28
   s-6c1491c35cf93065db9f580b983d74b985edc7ebc5cec7c3dafe5c8895427868: ext/ASRP_Courses_Catalog/metadata.yaml:26
   s-6c682443ab877551d19a538ade514615763292d24f598b7669a7bc0c41600aa6: ext/ASRP_Courses_Catalog/metadata.yaml:27
+  s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482: https://arcanum12th.education/en/courses
 statements:
 - id: arcanum12th-education.catalogue-14-courses
   revision: 483344932c73b5ae5526471db52a9cb76e2f63834bcf94d9a9f6e3112aeb5607
@@ -1190,4 +1191,48 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f
+- id: arcanum12th-education.current-status
+  revision: 8ed27e58202b45feaa22d46af508f3928e6905be7bfdf1ce2abb5f301d1fc16a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The school site is online; its course page listed 14 courses at the check.
+    status: stated
+    external: caveat
+    say_en: The school site is online; its course page listed 14 courses at the check.
+    say_ru: Сайт школы работает; страница курсов при проверке показала 14 курсов.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-370eac74d9bab29ee86316bb55756c98b6ced8dbda83e2bdc9c747e3b5047482
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: arcanum12th.education
+      archive: unknown
+checksum: f956196ad3e2b01f844cab3ea71f0b8fdbb642adf3bf6abf07ce8695ca5215ab

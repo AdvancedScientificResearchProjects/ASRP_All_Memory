@@ -9,6 +9,8 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e: sources/research-hub/docs/studies/axionetic-art.md:34
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: asrp-art.printed-mention-2024
   revision: 75b54cc0b4b117478b6472048e225796b554ce90d87cb786a270ce63ef33b87c
@@ -53,4 +55,54 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 43c9619b32df5c0d66ef77dba1a13026b5f1f187bb6c2ab5a3f62021f441625e
+- id: asrp-art.current-status
+  revision: ac9709b00435d68cfe11b10eabaf802dec98bbad25b567a4d8db8bd4c9b14789
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository
+      is not published and claims no results.'
+    status: open
+    external: caveat
+    say_en: 'No documented state: the site labels ASRP.art Active, while the Research Hub records only that the study repository
+      is not published and claims no results.'
+    say_ru: 'Состояние не задокументировано: сайт ставит ASRP.art метку Active, а Research Hub записывает только, что репозиторий
+      исследования не опубликован, и результатов не заявляет.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ad27434732dfe8de61d1cc28473f0654561095735f9f2efdc98706b6e3483b4e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 16209709fa6eb06c88347e67eeb54e9b740ea5d3d8341d7fe09e035ead8e8a95

@@ -29,6 +29,7 @@ sources:
   s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf: sources/research-hub/metadata.yaml:96-191
   s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a: sources/research-hub/metadata.yaml:192
   s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6: sources/research-hub/metadata.yaml:484
+  s-93735623aceed0d4a11452fea78368853b7e04ca434a6cb8355d005532df5600: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
 statements:
 - id: research-hub.k-thesis
   revision: 7fdd2d32fcebe85a7034d98b6e93400e83a546ad4d0965ae4cc80633f953fe18
@@ -1082,4 +1083,48 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
-checksum: 4fb023afe85a0c784484e728245d69e06c221e85e45db1a544bc714db39d8b5f
+- id: research-hub.current-status
+  revision: d14b6865ffefb7cdeefc0faf354e36f5e1aaf5b9de1f28f562ffd6ece262198f
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The repository is public and was updated on the day of the check.
+    status: stated
+    external: caveat
+    say_en: The repository is public and was updated on the day of the check.
+    say_ru: Репозиторий публичный, обновлён в день проверки.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-93735623aceed0d4a11452fea78368853b7e04ca434a6cb8355d005532df5600
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: github.com
+      archive: unknown
+checksum: b0b988c757ab04d7a21e32f1ea72f90bfbd64db6f0ec42b926a73c48d23b2eda

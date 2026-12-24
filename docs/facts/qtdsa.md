@@ -31,6 +31,19 @@ The repo is a single README (409 lines of spec); no hardware, firmware, data, pa
 - **Говорить (RU):** QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-qtdsa.current-status"></a>
+<a id="qtdsa.current-status"></a>
+
+### `qtdsa.current-status`
+
+Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Source:** source held in a closed ASRP repository
+- **Say (EN):** Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.
+- **Говорить (RU):** Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-qtdsa.definition"></a>
 <a id="qtdsa.definition"></a>
 

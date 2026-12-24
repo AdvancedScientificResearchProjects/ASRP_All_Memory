@@ -20,6 +20,22 @@ The live asrp.tech about page (2026-11-21) carries an embedded audio player titl
 - **Говорить (RU):** На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-asrp-tech.current-status"></a>
+<a id="asrp-tech.current-status"></a>
+
+### `asrp-tech.current-status`
+
+The site is online; its project page opened at the check.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** unknown
+- **Publisher:** asrp.tech
+- **Archive:** unknown
+- **Source:** https://asrp.tech/en/projects
+- **Say (EN):** The site is online; its project page opened at the check.
+- **Говорить (RU):** Сайт работает; страница проектов при проверке открылась.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
 <a id="f-asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 <a id="asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 

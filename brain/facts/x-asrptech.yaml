@@ -14,3 +14,19 @@ facts:
   supersedes: null
   verified_by: provenance-auditor
   note: self-description
+- id: x-asrptech.current-status
+  claim: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
+    not be read without signing in.'
+  status: open
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
+  also:
+  - https://x.com/ASRPtech
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Activity not established: the channel inventory lists the account as active, but the date of the last post could
+    not be read without signing in.'
+  say_ru: 'Активность не установлена: в перечне каналов есть аккаунт с пометкой Active, но дату последней записи без входа
+    прочитать не удалось.'
+  supersedes: null
+  origin: agent:2026-12-24

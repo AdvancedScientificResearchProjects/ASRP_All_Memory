@@ -60,6 +60,8 @@ sources:
   s-d8d478582ba50c11d8893ba8f1f43f49c41d9237428066eacfdae89ab03455f0: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
   s-7dcc869285b702f03f764ef6c7b50539ffe470a7ad1e5d67545e4bed513865a6: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
   s-7c221e86d82f2d4dd6a203dc72acb5b52ae9d76cba0eb342ec5ab058a083a30a: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
+  s-c0bcf1e5617ae63fffeba379764823d46428acf6f4e6139e1a7efcf1da902c85: ext/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/README.md:13
+  s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63: sources/research-hub/docs/studies/hyperbolic-saccharomyces.md:34
 statements:
 - id: hyperbolic-saccharomyces.osf-vxkum
   revision: 3cc092b8566e287c0c078e68358b4c86044a6faecaa5acad4cdb4b776207ff1b
@@ -2469,4 +2471,60 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: bb8ec3445b631ec3467c46fed61e36a66467ca6469a8989930f9da89f5f3fc9b
+- id: hyperbolic-saccharomyces.current-status
+  revision: c5e7d631470a56a7fd8579003bf15785aa073bacfd9644c01bad501f34557df4
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and
+      viability are not shown, and the effect is not yet reproducible.'
+    status: proven
+    external: caveat
+    say_en: 'The study labels itself preliminary results: cell density is analysed (report of 2026-06-09), fermentation and
+      viability are not shown, and the effect is not yet reproducible.'
+    say_ru: 'Исследование помечено как «предварительные результаты»: плотность клеток проанализирована (отчёт 2026-06-09),
+      брожение и жизнеспособность не показаны, эффект пока не воспроизводим.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c0bcf1e5617ae63fffeba379764823d46428acf6f4e6139e1a7efcf1da902c85
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-1ec6845f09fc316b127416a70817a45c99aa6bde3981459f09c44b24f1c6ab63
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ee6f6fb9c8c986588bb768a3ca9d015c64b56fef53e16d6574e2bbbbd66693d6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: 8f02665f1d7f1743f7936fa0ff63b993b1a5c15f4a24b2368095e21adc233c75

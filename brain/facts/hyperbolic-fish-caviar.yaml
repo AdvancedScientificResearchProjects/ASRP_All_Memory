@@ -37,3 +37,19 @@ facts:
   note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to the
     family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
     sources/research-hub/metadata.yaml:96 -> 108'
+- id: hyperbolic-fish-caviar.current-status
+  claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
+    it was made.'
+  status: proven
+  source: sources/research-hub/docs/families/hyperbolic-field.md:43
+  also:
+  - sources/ecosystem-map/README.md:338
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
+    it was made.'
+  say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
+    ли она.'
+  supersedes: null
+  origin: agent:2026-12-24

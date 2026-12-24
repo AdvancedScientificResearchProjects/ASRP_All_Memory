@@ -13,30 +13,30 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `facebook-asrp-tech` | Facebook /asrp.tech/ | 1 | unknown |
-| `instagram-asrp-media` | Instagram @asrp.media | 1 | unknown |
-| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 1 | unknown |
-| `medium-cto-blog` | Medium (CTO engineering blog) | 0 | active |
-| `medium-planned` | Medium (planned per-project) | 0 | unknown |
-| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 1 | dormant |
-| `pinterest-boards-planned` | Pinterest boards (planned) | 1 | unknown |
-| `researchgate-lab` | ResearchGate Lab | 1 | unknown |
-| `telegram-asrpmedia` | Telegram @asrpmedia | 0 | active |
-| `telegram-asrptech` | Telegram @ASRPtech | 0 | unknown |
-| `telegram-electronics-md` | Telegram @electronics_MD | 0 | unknown |
-| `tiktok-arcanum12th` | TikTok @arcanum12th | 0 | unknown |
-| `tiktok-asrp-art` | TikTok @asrp.art | 0 | unknown |
-| `tiktok-asrp-media` | TikTok @asrp.media | 0 | unknown |
-| `tiktok-asrp-science` | TikTok @asrp.science | 0 | unknown |
-| `tiktok-asrp-tech` | TikTok @asrp.tech | 2 | unknown |
-| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 1 | active |
-| `vk-planned` | VK (planned) | 0 | unknown |
-| `x-asrptech` | X (Twitter) @ASRPtech | 1 | unknown |
-| `youtube-arcanum12th` | YouTube @Arcanum12th | 0 | unknown |
-| `youtube-asrpart` | YouTube @ASRPart | 0 | unknown |
-| `youtube-asrpfashion` | YouTube @ASRPfashion | 0 | unknown |
-| `youtube-asrpmedia` | YouTube @ASRPmedia | 0 | unknown |
-| `youtube-asrptech` | YouTube @ASRPtech | 1 | unknown |
+| `facebook-asrp-tech` | Facebook /asrp.tech/ | 2 | unknown |
+| `instagram-asrp-media` | Instagram @asrp.media | 2 | unknown |
+| `linkedin-asrp-llc` | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC | 2 | unknown |
+| `medium-cto-blog` | Medium (CTO engineering blog) | 1 | unknown |
+| `medium-planned` | Medium (planned per-project) | 1 | planned |
+| `medium-lorddenisbanchenko` | Medium @lorddenisbanchenko | 2 | dormant |
+| `pinterest-boards-planned` | Pinterest boards (planned) | 2 | planned |
+| `researchgate-lab` | ResearchGate Lab | 2 | unknown |
+| `telegram-asrpmedia` | Telegram @asrpmedia | 1 | dormant |
+| `telegram-asrptech` | Telegram @ASRPtech | 1 | dormant |
+| `telegram-electronics-md` | Telegram @electronics_MD | 1 | active |
+| `tiktok-arcanum12th` | TikTok @arcanum12th | 1 | planned |
+| `tiktok-asrp-art` | TikTok @asrp.art | 1 | dormant |
+| `tiktok-asrp-media` | TikTok @asrp.media | 1 | dormant |
+| `tiktok-asrp-science` | TikTok @asrp.science | 1 | dormant |
+| `tiktok-asrp-tech` | TikTok @asrp.tech | 3 | active |
+| `udemy-denis-banchenko` | Udemy instructor profile denis-banchenko | 2 | active |
+| `vk-planned` | VK (planned) | 1 | planned |
+| `x-asrptech` | X (Twitter) @ASRPtech | 2 | unknown |
+| `youtube-arcanum12th` | YouTube @Arcanum12th | 1 | planned |
+| `youtube-asrpart` | YouTube @ASRPart | 1 | planned |
+| `youtube-asrpfashion` | YouTube @ASRPfashion | 1 | planned |
+| `youtube-asrpmedia` | YouTube @ASRPmedia | 1 | dormant |
+| `youtube-asrptech` | YouTube @ASRPtech | 2 | active |
 
 ## company (1)
 
@@ -195,46 +195,46 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `taro-app` | TARO — справочник по картам Таро, приложение для Android | 0 | active |
+| `taro-app` | TARO — справочник по картам Таро, приложение для Android | 1 | unknown |
 
 ## project (27)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 16 | unknown |
-| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 2 | unknown |
-| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 1 | unknown |
-| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 0 | unknown |
-| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 0 | unknown |
-| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 0 | unknown |
-| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 44 | unknown |
-| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 14 | unknown |
-| `asrp-tech` | asrp.tech — портфолио проектов и патентов | 8 | unknown |
-| `asrp-shop` | ASRPshop — B2C-витрина | 0 | unknown |
-| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 10 | unknown |
-| `body-food-system` | Body Food System — персональное питание по генетике | 2 | unknown |
-| `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 1 | unknown |
-| `gfs` | GFS — Глобальная система прогнозирования | 7 | unknown |
-| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 2 | unknown |
-| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 2 | unknown |
-| `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 2 | unknown |
-| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 38 | unknown |
-| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 41 | unknown |
-| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 2 | planned |
-| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 48 | unknown |
-| `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 3 | unknown |
-| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 1 | unknown |
-| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 25 | unknown |
-| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 34 | unknown |
-| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 8 | active |
-| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 20 | active |
+| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 17 | active |
+| `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | active |
+| `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.md) | 2 | unknown |
+| `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.md) | 1 | planned |
+| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | planned |
+| `asrp-fashion` | ASRP.fashion — живые биосовместимые ткани | 1 | unknown |
+| `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.md) | 45 | active |
+| `asrp-science` | [ASRP.science — журнал (self-published; peer review не задокументирован)](../../pages/projects/asrp-science-journal.md) | 15 | active |
+| `asrp-tech` | asrp.tech — портфолио проектов и патентов | 9 | active |
+| `asrp-shop` | ASRPshop — B2C-витрина | 1 | planned |
+| `banchenko-dream-research` | [Banchenko Dream Research Study — исследование сновидений](../../pages/projects/banchenko-dream-research.md) | 11 | planned |
+| `body-food-system` | Body Food System — персональное питание по генетике | 3 | unknown |
+| `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 2 | unknown |
+| `gfs` | GFS — Глобальная система прогнозирования | 8 | planned |
+| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.md) | 3 | planned |
+| `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)](../../pages/projects/hyperbolic-fish-caviar.md) | 3 | planned |
+| `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения (OSF)](../../pages/projects/hyperbolic-plants.md) | 3 | planned |
+| `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)](../../pages/projects/hyperbolic-agricultural.md) | 39 | planned |
+| `hyperbolic-blood-plasma` | [Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)](../../pages/projects/hyperbolic-blood-plasma.md) | 42 | active |
+| `hyperbolic-daat-crystal` | [Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла](../../pages/projects/hyperbolic-daat-crystal.md) | 3 | unknown |
+| `hyperbolic-saccharomyces` | [Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи](../../pages/projects/hyperbolic-saccharomyces.md) | 49 | active |
+| `inspira-x` | [Inspira-X — двухканальный пневмограф + ЭКГ](../../pages/projects/inspira-x.md) | 4 | planned |
+| `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 2 | planned |
+| `qtdsa` | [QTDSA — массив датчиков отклонения времени](../../pages/projects/qtdsa.md) | 26 | planned |
+| `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.md) | 35 | active |
+| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 9 | active |
+| `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 21 | active |
 
 ## study (2)
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 1 | unknown |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 0 | unknown |
+| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../../pages/projects/global-forecasting-system.md) | 2 | planned |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../../pages/projects/hyperbolic-platform.md) | 1 | planned |
 
 ## work (107)
 

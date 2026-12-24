@@ -29,3 +29,19 @@ facts:
   say_ru: Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.
   supersedes: null
   origin: sleep:B1
+- id: body-food-system.current-status
+  claim: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service
+    or data set is in the sources.'
+  status: open
+  source: sources/ecosystem-map/README.md:303
+  also:
+  - https://asrp.tech/en/projects/body_food_system
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'No documented state: the ecosystem map lists the nutrition concept under active development, but no product, service
+    or data set is in the sources.'
+  say_ru: 'Состояние не задокументировано: карта экосистемы относит концепцию питания к активной разработке, но ни продукта,
+    ни сервиса, ни набора данных в источниках нет.'
+  supersedes: null
+  origin: agent:2026-12-24

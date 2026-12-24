@@ -22,6 +22,9 @@ sources:
   s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-238adb9e98d8f9e4d70815553911066b07f883d50fcce69b021a70c45ab6503e: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   s-b21f37771850eeace2277991c6d6dd6b25607cf30407c3c6ae9e5db66dfd3b7f: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
+  s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c: sources/research-hub/docs/studies/global-forecasting-system.md:34
+  s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66: sources/research-hub/docs/studies/global-forecasting-system.md:26
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: gfs.mf59-title
   revision: 60ee49600cc7b603d61fd4a04164f433d7b9b0825f9f1839ce3ea00acb90453a
@@ -422,4 +425,57 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 76868bafdb1475c52efdddfcce4198b862ebc9c33dc434b4630ef4d166794cc7
+- id: gfs.current-status
+  revision: 0ae9b9ecc6adace4193412bee8210c4d00861141b60029b8091145f18c984e82
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+    status: proven
+    external: caveat
+    say_en: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
+    say_ru: Research Hub описывает GFS как предложенную концепцию, не развёрнутую; сайт ставит метку Active.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f3f4fabe92c8a375316e2dbbfa0dd415d29bddfe86257cc4e94f9757e49efb1c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0d59c985c1283525909a9cfe99262c664f2fb97c707138826fde2feccf5a9b66
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+checksum: bf326faac13ed2310b6f7e04094829f1cdf0aa4760d711d656f0a7369a76c82d

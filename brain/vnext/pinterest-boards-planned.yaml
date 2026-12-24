@@ -66,4 +66,51 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
     note: self-description
-checksum: 2e1f779415375589288be8e80ad3e3ba33660d1aae6215a373ab714802a15d1e
+- id: pinterest-boards-planned.current-status
+  revision: af526c4238ac143beae63bda7f6ea3f3dc28d6d06853dfa92d4b7cce3121a88c
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Planned: the channel inventory names Pinterest as in scope and not yet represented; a statement elsewhere on the
+      same page that three boards are running is marked not verified.'
+    status: stated
+    external: caveat
+    say_en: 'Planned: the channel inventory names Pinterest as in scope and not yet represented; a statement elsewhere on
+      the same page that three boards are running is marked not verified.'
+    say_ru: 'В планах: перечень каналов называет Pinterest среди намеченных и ещё не представленных площадок; утверждение
+      на той же странице о трёх работающих досках помечено как непроверенное.'
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+checksum: 6a70a62cf3fbda516afb61398cd3fb5533bb21729933bbd2463874b3c184cfd2

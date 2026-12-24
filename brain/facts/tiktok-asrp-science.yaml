@@ -1,0 +1,20 @@
+entity: tiktok-asrp-science
+visibility: public
+facts:
+- id: tiktok-asrp-science.current-status
+  claim: The account shows 4 videos; the newest is from 2025-07-16 (date derived from the video ID), more than a year before
+    the check.
+  status: stated
+  provenance:
+    author: unknown
+    publisher: tiktok.com
+    archive: unknown
+  source: https://www.tiktok.com/@asrp.science
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The account shows 4 videos; the newest is from 2025-07-16 (date derived from the video ID), more than a year before
+    the check.
+  say_ru: В аккаунте 4 видео; самое новое — от 2025-07-16 (дата получена из ID видео), больше чем за год до проверки.
+  supersedes: null
+  origin: agent:2026-12-24
