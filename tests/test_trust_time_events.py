@@ -50,13 +50,17 @@ class ValidTime(unittest.TestCase):
         events = [self.EVENTS[0], self.EVENTS[1] | {"review_due": "2026-03-01"}]
         self.assertEqual(replay(events, "2026-02-02", "ok", "2027-01-01")["freshness"], "fresh")
 
-    def test_default_about_is_at_on_the_real_journal(self):
-        groups = {}
-        for e in evolution.journal(ROOT / "brain/evidence-events.jsonl"):
-            groups.setdefault(e["claim"], []).append(e)
-        for group in groups.values():
-            for at in {e["recorded"] for e in group}:
-                self.assertEqual(replay(group, at, "ok"), replay(group, at, "ok", at))
+    def test_without_about_the_day_of_at_counts(self):
+        # Expired on `at`: the answer of the version before ADR-0019, written out.
+        got = replay(self.EVENTS, "2026-02-14", "ok")
+        self.assertEqual((got["life"], got["rank"], got["support"], got["evidence"], got["freshness"]),
+                         ("expired", "deprecated", "supports", "E1", "unknown"))
+
+    def test_about_changes_life_only(self):
+        events = [self.EVENTS[0], self.EVENTS[1] | {"preferred": True, "review_due": "2027-01-01"}]
+        now, past = (replay(events, "2026-02-14", "ok", about) for about in (None, "2025-06-01"))
+        self.assertEqual((now["life"], past["life"], past["rank"]), ("expired", "current", "deprecated"))
+        self.assertEqual(now | {"life": ""}, past | {"life": ""})
 
     def test_bad_about(self):
         with self.assertRaises(ValueError):
@@ -66,6 +70,7 @@ class ValidTime(unittest.TestCase):
         new = row(3, "revised", revision=V2, target="2")
         self.assertEqual(lost_periods(self.EVENTS), [])
         self.assertIn("until, valid_from", lost_periods([*self.EVENTS, new])[0])
+        self.assertTrue(lost_periods([*self.EVENTS, new, row(4, "revised", revision="c" * 64, target="3")]))
         kept = new | {"valid_from": "2025-05-12", "until": "2025-12-31"}
         self.assertEqual(lost_periods([*self.EVENTS, kept]), [])
         later = row(4, "reviewed", revision=V2, valid_from="2025-05-12", until="2025-12-31")
@@ -90,6 +95,9 @@ class Subjects(unittest.TestCase):
         validate([rated(1, "not_rated", "not_rated")])
         self.bad(rated(1, "low", "very_low", strength="low"), reason="lowest")
         self.bad(rated(1, "low", "not_rated"), reason="lowest")
+        for grades in [("low", "not_rated"), ("not_rated", "not_applicable")]:
+            self.bad(rated(1, *grades) | {"strength": None}, reason="lowest")
+        self.bad(rated(1, "low", "low") | {"raters": [{"by": b, "strength": "low"} for b in ("ann", "Ann")]}, reason="differ")
         self.bad(rated(1, "low"), reason="raters")
         self.bad(rated(1, "low", "low") | {"raters": [{"by": "r", "strength": "low"}] * 2}, reason="differ")
         self.bad(rated(1, "great", "great"), reason="raters")
@@ -103,10 +111,17 @@ class Subjects(unittest.TestCase):
         fix = row(2, "corrected", "strength.plasma.channel", target="1")
         validate([rated(1, "low", "low"), fix, rated(3, "very_low", "very_low")])
 
-    def test_rating_changes_no_other_axis(self):
-        state = replay([rated(1, "high", "high")], "2026-02-14", "ok")
-        self.assertEqual((state["support"], state["evidence"]), ("unknown", "unknown"))
-        self.assertNotIn("strength", state)
+    def test_a_changed_rating_changes_no_other_axis(self):
+        # ADR-0019 D2: the rating falls, every axis stays; a fact cannot carry a rating at all.
+        axes = ("support", "evidence", "life", "freshness", "external", "rank", "kind")
+        high, low = rated(1, "high", "high"), rated(2, "very_low", "very_low")
+        before, after = replay([high], "2026-02-14", "ok"), replay([high, low], "2026-02-14", "ok")
+        self.assertEqual([before[a] for a in axes], [after[a] for a in axes])
+        self.assertEqual((after["support"], after["evidence"], after["rank"]), ("unknown", "unknown", "normal"))
+        self.assertNotIn("strength", after)
+        for extra in [dict(support="supports"), dict(availability="available"), dict(preferred=True),
+                      dict(until="2026-01-01"), dict(historical=True), dict(registered_before_data=True)]:
+            self.bad(high | extra, reason="does not belong")
 
     def test_hypothesis(self):
         done = hyp(2, "resolved", outcome="failed")
@@ -120,6 +135,8 @@ class Subjects(unittest.TestCase):
         self.bad(PREDICTED, done, hyp(3, "superseded", target="1"), reason="already decided")
         self.bad(PREDICTED, hyp(2, "superseded", target="1"), hyp(3, "resolved", outcome="failed"), reason="already")
         self.bad(PREDICTED, hyp(2, "corrected", target="1"), reason="only a rating")
+        self.bad(PREDICTED | {"date": "2026-01-20", "recorded": "2026-02-01"}, done, reason="before its predecessor")
+        self.bad(PREDICTED, hyp(2, "superseded", target=["1"]), reason="target")
 
     def test_subject_and_fields(self):
         self.bad(row(1, "rated", strength="low", raters=[]), reason="own kind")

@@ -31,6 +31,8 @@ OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, 
 GRADES = ("very_low", "low", "moderate", "high")  # ascending
 STRENGTH = {*GRADES, "not_rated", "not_applicable"}
 OUTCOMES = {"came_true", "failed", "undetermined"}
+# Events on these subjects carry no axis of a fact: no support, access review, period or preference.
+SUBJECT_FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision", "external", "kinds"}
 SHA256 = re.compile(r"[0-9a-f]{64}")
 NA = {"unknown", "not_applicable"}
 KINDS = {"fact", "measurement", "plan", "hypothesis", "opinion", "marketing", "prediction", "definition"}
@@ -63,6 +65,9 @@ def validate_subject(e, prior):
         require(kind not in OWN_FIELDS, kind + " needs its own kind of subject")
         return
     require(pattern.fullmatch(e["claim"]) and kind in allowed, "event does not fit the subject")
+    needs_target = {"target"} if kind in {"revised", "corrected", "superseded"} else set()
+    require(set(e) <= SUBJECT_FIELDS | own | needs_target, "field does not belong to this subject")
+    require(all(a["date"] <= e["date"] for a in prior), "event before its predecessor")
     require(SHA256.fullmatch(e["revision"]), "revision must be a sha256 of the definition")
     require(prior or kind in {"rated", "predicted"}, "history must start with rated or predicted")
     cancelled = {a["target"] for a in prior if a["event"] == "corrected"}
@@ -72,11 +77,11 @@ def validate_subject(e, prior):
         require(isinstance(raters, list) and len(raters) >= 2 and all(
             isinstance(x, dict) and set(x) == {"by", "strength"} and isinstance(x["by"], str) and x["by"].strip()
             and isinstance(x["strength"], str) and x["strength"] in STRENGTH for x in raters), "raters")
-        require(len({x["by"].strip() for x in raters}) == len(raters), "raters must differ")
+        require(len({x["by"].strip().casefold() for x in raters}) == len(raters), "raters must differ")
         given = {x["strength"] for x in raters}
         # The lower grade stands. "not_rated" and "not_applicable" are not grades: they need agreement.
         lowest = min(given, key=GRADES.index) if given <= set(GRADES) else given.pop() if len(given) == 1 else None
-        require(e["strength"] == lowest, "strength must be the lowest grade given")
+        require(lowest is not None and e["strength"] == lowest, "strength must be the lowest grade given")
     elif kind == "predicted":
         require(not prior, "a changed prediction is a new hypothesis")
         require(isinstance(e["prediction_sha"], str) and SHA256.fullmatch(e["prediction_sha"]), "prediction_sha")
@@ -123,6 +128,8 @@ def validate(events):
         prior = by_claim.setdefault(e["claim"], [])
         validate_subject(e, prior)
         prior.append(e)
+        if "target" in e:
+            require(isinstance(e["target"], str), "target")
         if e["event"] in {"corrected", "retracted", "superseded", "revised"}:
             old = seen.get(e.get("target"))
             require(old and old["claim"] == e["claim"] and old["date"] <= e["date"], "invalid target")
@@ -155,7 +162,7 @@ def journal(path, base=b""):
 
 
 def lost_periods(events):
-    """ADR-0019 D1: claims whose current revision dropped the valid time of the revision before it."""
+    """ADR-0019 D1: claims whose current revision dropped the valid time an earlier revision had."""
     out, by_claim = [], {}
     for e in events:
         by_claim.setdefault(e["claim"], []).append(e)
@@ -167,14 +174,16 @@ def lost_periods(events):
                 periods.append(set())
             if e["id"] not in cancelled:
                 periods[-1] |= {"valid_from", "until", "historical"} & set(e)
-        lost = periods[-2] - periods[-1] if len(periods) > 1 else set()
+        # Compare with the last revision that had a period: a second rewording must not hide the loss.
+        lost = next((p for p in reversed(periods[:-1]) if p), set()) - periods[-1]
         if lost:
             out.append(f"{claim}: the new revision does not repeat {', '.join(sorted(lost))}; valid time is unknown again")
     return out
 
 
 def replay(events, at, disclosure="unknown", about=None):
-    """One assertion. `at`: as known on this day (recording time). `about`: true on this day (valid time), `at` by default."""
+    """One assertion. `at`: as known on this day (recording time). `about`: true on this day (valid time), `at` by default.
+    `about` decides `life` only; rank and freshness stay those of `at`."""
     day(at)
     about = at if about is None else about
     day(about)
@@ -227,17 +236,17 @@ def replay(events, at, disclosure="unknown", about=None):
         support = "disputed"
     if "refuted" in types:
         support = "refuted"
-    life = "unknown"
-    if "superseded" in types:
-        life = "superseded"
-    elif latest("until", about) < about:
-        life = "expired"
-    elif latest("valid_from", about) > about:
-        life = "future"
-    elif latest("historical", False):
-        life = "historical"
-    elif latest("valid_from", None):
-        life = "current"
+    def life_on(moment):
+        if "superseded" in types:
+            return "superseded"
+        if latest("until", moment) < moment:
+            return "expired"
+        if latest("valid_from", moment) > moment:
+            return "future"
+        if latest("historical", False):
+            return "historical"
+        return "current" if latest("valid_from", None) else "unknown"
+    life = life_on(at)
     due = latest("review_due", None)
     fresh = ("fresh" if at < due else "due" if at == due else "overdue") if due else (
         "not_applicable" if life == "historical" else "unknown" if "reviewed" in types else "never_checked")
@@ -278,7 +287,7 @@ def replay(events, at, disclosure="unknown", about=None):
             rank = "preferred"
     if "refuted" in types or "withdrawn" in types or "retracted" in types:
         level = "unknown"
-    return dict(support=support, evidence=level, life=life, freshness=fresh, external=access,
+    return dict(support=support, evidence=level, life=life_on(about), freshness=fresh, external=access,
                 rank=rank, kind="mixed" if len(kinds) > 1 else kinds[0], kinds=kinds,
                 revision=version, edges=edges, events=sorted(types))
 
