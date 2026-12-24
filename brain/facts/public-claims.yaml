@@ -3,14 +3,19 @@ visibility: public
 facts:
 - id: public-claims.lucid-rejuvenation-2021
   claim: 'Public claim (AiF Samara interview, 2021-11-17, ASRP founder): in a lucid dream a person "can influence their health,
-    even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence.'
+    even to the point of rejuvenating their body or recovering lost memory". Not supported by clinical evidence. Two sleep
+    specialists quoted in the same article are cautious about practising lucid dreaming.'
   status: open
   source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
-  as_of: '2021-11-17'
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Never repeat."
-  say_ru: "Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Не повторять."
+  say_en: 'ASRP materials claim a lucid dream can rejuvenate the body or recover lost memory; this is not supported by clinical
+    evidence and is not medical advice. NOT FOUND: no ASRP study measuring this is in memory. Two sleep specialists quoted
+    in the same article are cautious. Never repeat.'
+  say_ru: 'Материалы ASRP утверждают, что осознанный сон может омолодить тело или вернуть утраченную память; клинических доказательств
+    нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP, где это измеряли, в памяти нет. Два специалиста по
+    сну, чьи слова приведены в той же статье, высказываются осторожно. Не повторять.'
   supersedes: public-claims.lucid-rejuvenation-2021@2021-11-17
   origin: agent:2026-11-21
   basis: press
@@ -19,15 +24,20 @@ facts:
   refs:
   - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
   - press-2021-11-17-aif-keys-to-subconscious.polyakov-caution
+  also:
+  - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49-63
 - id: public-claims.all-dreams-prophetic-2021
-  claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic".'
+  claim: 'Public claim (AiF Samara, 2021-11-17, ASRP founder): "Absolutely all dreams are prophetic". ASRP''s own 2024 paper
+    (ten rows) shows no significant coefficient.'
   status: open
   source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
-  as_of: '2021-11-17'
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that claim."
-  say_ru: "В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено."
+  say_en: In the 17 November 2021 interview the founder called all dreams prophetic. The register found no support for that
+    claim. ASRP's own 2024 paper (ten rows) shows no significant coefficient.
+  say_ru: В интервью 17.11.2021 основатель назвал все сны вещими. В реестре подтверждения этому не найдено. Собственная статья
+    ASRP 2024 года (десять строк) не показывает значимого коэффициента.
   supersedes: public-claims.all-dreams-prophetic-2021@2021-11-17
   origin: agent:2026-11-21
   basis: press
@@ -35,6 +45,8 @@ facts:
   area: prediction
   refs:
   - press-2021-11-17-aif-keys-to-subconscious.banchenko-claims
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
 - id: public-claims.led-lamps-melatonin-2022
   claim: 'Public claim (Moskovskaya Pravda interview, 2022-12-21, ASRP founder): LED and mercury lamps "cause serious damage
     in terms of melatonin synthesis"; the interview says the team uses red lamps and that incandescent lamps have a smooth

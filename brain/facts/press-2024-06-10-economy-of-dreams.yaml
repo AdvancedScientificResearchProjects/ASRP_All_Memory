@@ -63,14 +63,20 @@ facts:
     and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised
     product".
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
-  as_of: '2024-06-10'
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test."
-  say_ru: "В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан."
+  say_en: The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for
+    ways to invade dreams, and a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no
+    source for the test.
+  say_ru: В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться
+    в сны, и тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
   supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43 New version 2026-12-21 (round 4 narrowing):
