@@ -13,6 +13,8 @@ Options:  --base DIR     folder with clones of the ASRP repositories; a missing 
           --offline      clone nothing; an input that is not there is "not checked" and keeps its last known records
           --only CORNER  refresh: read only this corner (repeatable; `memory` = nothing but memory itself)
           --out DIR      read and write the three files under DIR instead of the memory clone
+          --removed CORNER  refresh: a file of records of this corner is gone on purpose (else the corner is "not checked")
+          --author LOGIN sync: count the issues of this account too (repeatable; the account of gh always counts)
           --force        snapshot: replace an existing state without recording events
 
 Exit code: 0 done; 1 verify found errors, or an issue failed; 2 stopped, nothing written.
@@ -48,21 +50,33 @@ REASONS = FACT_STATUS | {"record_refuted", "source_weak", "registry"}
 EVENT = {"linked", "changed", "weakened", "rechecked", "unlinked", "retired", "closed"}
 WHAT = {"text", "translation", "level", "standing", "broken"}
 ROW = ("id", "event", "date", "commit", "source", "rel", "idea", "target", "key", "what", "reason", "from", "to", "replaced_by",
-       "verdict", "accepts", "redacted")
+       "verdict", "accepts", "human", "redacted")
 EID = re.compile(r"ge-\d{6}")
 DAY = re.compile(r"\d{4}-\d\d-\d\d")
 ROLE = re.compile(r"[a-z]+:[A-Za-z0-9._-]{1,60}")
 # Q8: a person closes a recheck about health, patents or money. The words err on the side of a person.
 HUMAN = {
-    "health": re.compile(r"health|medic|clinic|disease|illness|disorder|patient|therap|treat(?:s|ed|ing|ment)|diagnos|symptom|\bcur(?:e|es|ed|ing)\b|heal(?:s|ed|ing)\b"
-                         r"|blood|plasma|coagul|cancer|tumou?r|depress|anxiety|insomnia|epilep|pregnan|dosage|\bdos(?:e|es|ing)\b|drug|contraindic|breath|body-building"
-                         r"|здоров|медиц|клини[кч]|болезн|заболев|расстройств|пациент|терапи|лечени|лечит|вылеч|исцел|диагно|симптом|кров|плазм|коагул|онколог|опухол|депресс"
-                         r"|тревожн|бессонниц|эпилеп|беремен|дозиров|\bдоз[аыу]\b|препарат|противопоказ|дыхан|дыхат", re.I),
-    "patents": re.compile(r"patent|\bpct\b|application:|invention|licen[cs]|royalt|патент|изобретен|лиценз|роялти|заявк|заявок", re.I),
-    "money": re.compile(r"[$€₸£¥₽]|\b(?:usd|eur|kzt|rub|price|prices|priced|cost|costs|fee|fees|paid|pay|pays|payment|payments|salary|invest\w*|fund|funds|funding|funded|grant|grants"
-                        r"|budget|revenue|donat\w*|discount|financ\w*|tariff|money|profit\w*|sales)\b|\bцен[аыеу]?\b|стоимост|оплат|платеж|плата\b|платн|рубл|\bруб\b|тенге|доллар|евро\b"
-                        r"|инвест|финанс|грант|бюджет|выручк|донат|скидк|деньг|денеж|зарплат|прибыл", re.I),
+    "health": re.compile(
+        r"health|medic|clinic|disease|illness|disorder|patient|therap|\btreat|diagnos|symptom|syndrome|patholog|\bcur(?:e|es|ed|ing|able)\b|\bheal(?:s|ed|ing|er)?\b"
+        r"|blood|plasma|coagul|cancer|tumou?r|depress|anxiety|insomnia|epilep|pregnan|dosage|\bdos(?:e|es|ing)\b|\bdrugs?\b|pharma|contraindic|adverse|side effect"
+        r"|breath|body-building|virus|viral|infect|bacteri|vaccin|\bpain|doctor|physician|nurse|hospital|surg(?:ery|ical|eon)|heart|cardi|stress|mortality|\bdeaths?\b|suicid"
+        r"|ptsd|trauma|injur|wound|diabet|insulin|glucose|cholesterol|hormon|covid|pandemic|epidemi|immun|allerg|inflamm|toxic|fever|psychiatr|mental|dementia|alzheimer|parkinson"
+        r"|autis|stroke|kidney|\bliver\b|\blungs?\b|nutrition|\bdiets?\b"
+        r"|здоров|медиц|клини[кч]|болезн|заболев|расстройств|пациент|терапи|лечен|лечеб|лечит|вылеч|излеч|исцел|диагно|симптом|синдром|патолог|кров|плазм|коагул|онколог|опухол"
+        r"|\bрак(?:а|ом|у|е)?\b|депресс|тревожн|бессонниц|эпилеп|беремен|дозиров|\bдоз[аыуе]?\b|препарат|лекарств|фарма|противопоказ|побочн|дыхан|дыхат|бодибилдинг|вирус|инфекц|инфицир"
+        r"|заражен|бактери|вакцин|\bбол(?:ь|и|ью|ей|ям|ями|ях|ит|ят)\b|болев|\bбольн(?:ой|ого|ому|ым|ые|ых|ая|иц)|врач|доктор|госпитал|хирург|сердц|сердеч|кардио|стресс|смертн|\bсмерт[ьи]"
+        r"|суицид|птср|травм|ранени|диабет|инсулин|глюкоз|холестерин|гормон|ковид|пандеми|эпидеми|иммун|аллерг|воспал|токсич|психиатр|психическ|деменц|аутизм|инсульт|питани|диет", re.I),
+    "patents": re.compile(
+        r"patent|\bpct\b|\bwipo\b|application:|invention|inventor|licen[cs]|royalt|intellectual property|trademark|copyright|utility model|\bfiled\b|\bfilings?\b"
+        r"|патент|изобрет|лиценз|роялти|заявк|заявок|интеллектуальн\w* собственн|товарн\w* знак|полезн\w* модел|авторск\w* прав|правообладател", re.I),
+    "money": re.compile(
+        r"[$€₸£¥₽]|\b(?:usd|eur|kzt|rub|rubles?|dollars?|euros?|tenge|pric(?:e|es|ed|ing)|costs?|fees?|paid|pay|pays|paying|payments?|salar(?:y|ies)|wages?|invest\w*|fund\w*|grants?"
+        r"|budget\w*|revenue\w*|income|earn\w*|donat\w*|discount\w*|financ\w*|tariff\w*|money|cash|profit\w*|sales|loans?|debts?|expens\w*|sponsor\w*|subsid\w*|tax(?:es)?|banks?)\b"
+        r"|\bцен(?:а|ы|е|у|ой|ам|ами|ах)?\b|стоимост|\bстоит \d|оплат|плат[её]ж|плата\b|платн|рубл|\bруб\b|тенге|доллар|\bевро\b|инвест|финанс|\bгрант|бюджет|выручк|донат|скидк|деньг|денеж"
+        r"|зарплат|прибыл|кредит|\bзайм|\bдолг(?:а|и|ов|ом)?\b|налог|субсид|спонсор|доход|расход|валют|\bбанк", re.I),
 }
+CLASSES = {*HUMAN, "corner", "unknown"}
+NOCLASS = "none"
 
 
 class Stop(Exception):
@@ -163,6 +177,10 @@ class Lines:
     def __init__(self, tree):
         self.tree, self.ids = tree, {}
 
+    def count(self, path):
+        self.of(path, "")
+        return len(self.ids[path][0]) - ("" in self.ids[path][0])
+
     def of(self, path, ident):
         if path not in self.ids:
             got, text = {}, self.tree.read(path) or ""
@@ -172,10 +190,10 @@ class Lines:
                     got.setdefault(m.group(1), n)
             self.ids[path] = got, text
         got, text = self.ids[path]
-        if ident not in got:                    # a subject that is only named here
+        if ident and ident not in got:          # a subject that is only named here
             m = re.search(rf"(?<![\w.:-]){re.escape(ident)}(?![\w-])", text)
             got[ident] = text.count("\n", 0, m.start()) + 1 if m else 0
-        return got[ident]
+        return got.get(ident, 0)
 
 
 def _checked(c):
@@ -219,6 +237,11 @@ def fragment(cfg, g, corner, tree):
             folders.add(f)
     here = lambda p: p in tree.files or p.rstrip("/") in folders
     nodes, edges = {}, {}
+    if corner == "memory":
+        records = tree.under("brain/facts/")
+    else:
+        names = ("sources", "findings", "argument", "claims", "documents", "grounds")
+        records = [p for p in tree.under("knowledge/") if p.startswith(tuple(f"knowledge/{x}{y}" for x in names for y in ("/", ".yaml")))]
     for k, n in g.nodes.items():
         if not k.startswith(pre):
             continue
@@ -226,7 +249,7 @@ def fragment(cfg, g, corner, tree):
         ok = cfg.public_place if corner == "memory" else lambda c, p: here(p)
         x = {"kind": n.kind, "path": path, "line": lines.of(path, ident), "sha": n.sha, "own": n.own, "level": n.level if n.level in G.LEVEL else None, "basis": n.basis,
              "reason": _reason(cache, tree, n), "places": sorted([c, p] for c, p in n.places if ok(c, p)),
-             "aside": sorted([c, p] for c, p in n.aside if ok(c, p)),
+             "aside": sorted([c, p] for c, p in n.aside if ok(c, p)), "human": _human(k, n),
              "outside": sorted(n.outside), "parents": sorted(n.parents)}
         nodes[k] = {a: b for a, b in x.items() if b not in (None, [], ())}
     for e in g.edges:
@@ -251,7 +274,16 @@ def fragment(cfg, g, corner, tree):
         gone = {str(r["id"]): r.get("replaced_by") for r in data.get("retired") or []}
     retired = {pre + i: G.address(cfg, corner, by) if by and (":" in str(by) or corner != "memory") else pre + str(by) if by else None
                for i, by in gone.items()}
-    return {"nodes": nodes, "edges": edges, "retired": retired}
+    return {"nodes": nodes, "edges": edges, "retired": retired, "files": [p for p in records if lines.count(p)]}
+
+
+def lost_records(old, new):
+    """Did a file of records disappear or become empty? That is an accident until somebody says that it is not (`--removed`):
+    the corner is then not checked. Records that moved to another file are not lost."""
+    gone = set(old.get("files") or []) - set(new["files"])
+    kind = lambda p: re.split(r"[/.]", p)[1]
+    fresh = {kind(p) for p in set(new["files"]) - set(old.get("files") or [])}
+    return any(kind(p) not in fresh or any(n["path"] == p and k not in new["nodes"] and k not in new["retired"] for k, n in old["nodes"].items()) for p in gone)
 
 
 def link_id(e):
@@ -330,19 +362,27 @@ def marked_up(tree, nodes):
 
 # ---------------------------------------------------------------- the state: public form, then everything computed from it
 
-def _human(g, src, dst):
-    a, b = g.nodes.get(src), g.nodes.get(dst)
-    texts = [n and [n.en, n.ru] for n in (a, b)]
-    blob = " ".join([src, dst, *(str(t) for x in texts if x for t in x if t is not None)]).replace("_", " ")
-    out = sorted(k for k, rx in HUMAN.items() if rx.search(blob))
-    if "patents-hub" in (corner_of(src), corner_of(dst)) and "patents" not in out:
-        out = sorted([*out, "patents"])
-    if any(not x or all(t is None for t in x) for x in texts):
-        out.append("unknown")                   # without both texts nobody can say that it is none of the three
+def _human(key, n):
+    """Which of the subjects of Q8 a record touches: a property of the record, so that it is known when its corner is not read."""
+    texts = [str(x) for x in (n.en, n.ru) if x is not None and str(x).strip()]
+    blob = " ".join([key, *texts]).replace("_", " ")
+    out = {k for k, rx in HUMAN.items() if rx.search(blob)}
+    return sorted(out if texts else out | {"unknown"})      # without a text nobody can say that it is none of them
+
+
+def _classes(cfg, raw, e):
+    """Classes of a link: both ends, their corners and the text that was pinned."""
+    t = e["target"] if e["target"] in raw["nodes"] else raw["retired"].get(e["target"])
+    out = set(e.get("pin_human") or [])
+    for k in (e["source"], t):
+        n = raw["nodes"].get(k)
+        out |= set(n.get("human") or []) if n else {"unknown"}
+        if n and (cfg.corners.get(corner_of(k)) or {}).get("human"):
+            out.add("corner")
     return out
 
 
-def raw_state(cfg, frags, inputs, g=None, pins=None):
+def raw_state(cfg, frags, inputs, pins=None):
     """The public form of the state, without anything computed. Only what is linked or is a statement is kept."""
     nodes, retired, edges, keep = {}, {}, [], set()
     for f in frags.values():
@@ -368,16 +408,12 @@ def raw_state(cfg, frags, inputs, g=None, pins=None):
                 e.update(target=None, unresolved="broken")
             t = e["target"]
             if t in (None, "closed"):
-                e = {x: v for x, v in e.items() if x not in ("pin", "pin_level", "pin_problem", "human") and (x != "key" or t == "closed")}
+                e = {x: v for x, v in e.items() if x not in ("pin", "pin_level", "pin_problem", "pin_human") and (x != "key" or t == "closed")}
             else:
                 e.pop("key", None)
                 e.pop("unresolved", None)
                 if pins:
                     pins(e)
-                if g is not None and c in g.read and "human" not in e:
-                    e["human"] = _human(g, e["source"], t if t in nodes else retired[t])
-                    if not e["human"]:
-                        del e["human"]
                 keep.add(t if t in nodes else retired[t])
             keep.add(e["source"])
             edges.append(e)
@@ -393,6 +429,9 @@ def raw_state(cfg, frags, inputs, g=None, pins=None):
         n = dict(nodes[k])
         n["parents"] = [p for p in n.get("parents") or [] if p in keep or p in cfg.series]     # an id that is not public is not named
         out[k] = {a: b for a, b in n.items() if b not in (None, [])}
+    if "memory" in frags and "files" in frags["memory"]:
+        cited = {n["path"] for k, n in out.items() if k.startswith("memory:")}
+        inputs["memory"]["files"] = [p for p in frags["memory"]["files"] if p in cited]
     named = {e["target"] for e in edges} - set(out) - {None, "closed"}
     reg = (frags.get("memory") or {}).get("registry") or {}
     return {"format": FORMAT, "inputs": inputs,
@@ -450,10 +489,11 @@ class Journal:
     """Events by target and by link."""
 
     def __init__(self, rows):
-        self.by_target, self.by_link = defaultdict(list), defaultdict(list)
+        self.by_target, self.by_link, self.by_id = defaultdict(list), defaultdict(list), {}
         for r in rows:
             if r.get("redacted"):
                 continue
+            self.by_id[r["id"]] = r
             if "source" in r:
                 self.by_link[link_id(r)].append(r)
             elif r.get("target"):
@@ -461,6 +501,12 @@ class Journal:
 
     def link(self, e):
         return self.by_link.get(link_id(e), [])
+
+    def accepted(self, e, ground=None):
+        """Id of the event that this link accepts: a checked one, of the ground itself, from the journal. Anything else accepts nothing."""
+        c = e.get("checked") or {}
+        r = self.by_id.get(c.get("accepts")) if c.get("verdict") == "holds" else None
+        return r["id"] if r and "source" not in r and r.get("target") == (ground or e["target"]) else ""
 
     def target(self, e, kind):
         rows = self.by_target.get(e["target"] or "", [])
@@ -478,7 +524,7 @@ def _open(raw, j, e, state, why):
     if e["target"] in (None, "closed"):
         return []
     since = max((r["id"] for r in mine if r["event"] == "linked" or r["event"] == "rechecked" and r.get("verdict") == "holds"), default="")
-    accepted = (e.get("checked") or {}).get("accepts", "")
+    accepted = j.accepted(e)
     out = []
     if set(why) & {"text", "level", "retired"}:
         rows = [r["id"] for r in j.target(e, "text")]
@@ -509,7 +555,7 @@ def _marks(raw, h, j, rows):
                 if e["rel"] == "announces":
                     mine = j.link(e)
                     done = max([x["id"] for x in mine if x["event"] == "rechecked" and x.get("verdict") == "holds"] +
-                               [(e.get("checked") or {}).get("accepts", "")])
+                               [j.accepted(e, k)])
                     old = r["id"] > max((x["id"] for x in mine if x["event"] == "linked"), default="")
                     if done < r["id"] and (still or old):
                         m = {"event": r["id"], "ground": k, "reason": r["reason"]}
@@ -530,7 +576,7 @@ def compute(cfg, raw, rows):
     marks = _marks(raw, h, j, rows)
     edges, roots_of, verified = [], defaultdict(set), set()
     for e, ge in zip(raw["edges"], h.edges):
-        e = {k: v for k, v in e.items() if k not in ("state", "why", "standing", "roots", "open", "event", "verified")}
+        e = {k: v for k, v in e.items() if k not in ("state", "why", "standing", "roots", "open", "event", "verified", "human")}
         state, why = _state(raw, h, e, ge)
         e["state"] = state
         if why:
@@ -546,6 +592,10 @@ def compute(cfg, raw, rows):
         opened = _open(raw, j, e, state, why)
         if opened:
             e["open"] = opened
+        if t != "closed":
+            human = _classes(cfg, raw, e).union(*(j.by_id[i].get("human") or [] for i in opened))
+            if human:
+                e["human"] = sorted(human)
         last = [r["id"] for r in j.link(e)] + [r["id"] for r in j.by_target.get(t or "", [])]
         if last:
             e["event"] = max(last)
@@ -582,12 +632,13 @@ def compute(cfg, raw, rows):
 def carried(old, corner):
     """What the last state knows of a corner that is not read now."""
     pre = corner + ":"
-    drop_n, drop_e = ("standing", "roots", "marks", "disputed"), ("state", "why", "standing", "roots", "open", "event", "verified")
+    drop_n, drop_e = ("standing", "roots", "marks", "disputed"), ("state", "why", "standing", "roots", "open", "event", "verified", "human")
     edges = {}
     for n, e in enumerate(e for e in old["edges"] if e["source"].startswith(pre)):
         edges[(*link_id(e), n)] = {a: b for a, b in e.items() if a not in drop_e}
     return {"nodes": {k: {a: b for a, b in n.items() if a not in drop_n} for k, n in old["nodes"].items() if k.startswith(pre)},
-            "edges": edges, "retired": {k: v for k, v in old["retired"].items() if k.startswith(pre)}}
+            "edges": edges, "retired": {k: v for k, v in old["retired"].items() if k.startswith(pre)},
+            "files": (old["inputs"].get(corner) or {}).get("files") or []}
 
 
 # ---------------------------------------------------------------- history
@@ -601,6 +652,12 @@ def _standing(node, reg, k):
 
 
 NOREG = {"disputed": [], "losing": []}
+
+
+def _event(event, base, k, *nodes, **more):
+    """An event of a target, with its classes before and after: a health word that was deleted stays in the history."""
+    human = sorted({x for n in nodes if n for x in n.get("human") or []})
+    return {"event": event, **base, "target": k, **more, **({"human": human} if human else {})}
 
 
 def differences(frags, corner, new, when):
@@ -623,7 +680,7 @@ def differences(frags, corner, new, when):
             continue
         if b is None:
             if k in new["retired"]:
-                out.append({"event": "retired", **base, "target": k, "replaced_by": new["retired"][k]})
+                out.append(_event("retired", base, k, a, replaced_by=new["retired"][k]))
             continue                            # otherwise the link is broken: see `complete`
         what, more = [], {}
         if a["sha"]["en"] != b["sha"]["en"]:
@@ -637,9 +694,9 @@ def differences(frags, corner, new, when):
             what.append("standing")
             more = {"from": s0, "to": s1}
         if what:
-            out.append({"event": "changed", **base, "target": k, "what": what, **more})
+            out.append(_event("changed", base, k, a, b, what=what, **more))
         if s1 == "weak" and (s0, r0) != (s1, r1):
-            out.append({"event": "weakened", **base, "target": k, "reason": r1})
+            out.append(_event("weakened", base, k, a, b, reason=r1))
     name = lambda e: {k: e[k] for k in ("source", "rel", "idea", "target", "key") if k in e}
     by_id = lambda f: {link_id(e): e for e in f["edges"].values()}
     was, now = by_id(old), by_id(new)
@@ -683,9 +740,9 @@ def steps_of(cfg, inputs, corner, old, new, frag):
         return None
 
 
-def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes):
+def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes, removed=()):
     """Events between the last state and now, commit by commit over all inputs in the order of their dates."""
-    world, queue = {}, {}
+    world, queue, blind = {}, {}, set()
     for c, new in frags.items():
         was = old["inputs"].get(c) or {}
         if c not in fresh or not was.get("commit"):
@@ -700,6 +757,7 @@ def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes):
         if start is None:
             notes.append(f"{c}: history between the two states: only the two ends were compared")
             start, steps = carried(old, c), None
+            blind.add(c)
             if c == "memory":
                 start["registry"] = old["registry"]
         world[c] = start
@@ -712,12 +770,28 @@ def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes):
         if new is None:
             notes.append(f"{c}: commit {commit[:8]} could not be read")
             continue
+        if c not in removed and queue[c] and lost_records(world[c], new):
+            notes.append(f"{c}: a file of records is missing or empty at commit {commit[:8]}; that commit was left out")
+            continue
         got = differences(world, c, new, (day, commit))
+        if c in blind:                          # the last state holds linked records only: which links came or went is not known
+            got = [r for r in got if r["event"] not in ("linked", "unlinked")]
+        for k, n in new["nodes"].items():       # a class is kept, also of a wording between the two states
+            stick(frags, k, n)
         if got:
             moved.add(c)
         out += got
         world[c] = new
     return out, moved
+
+
+def stick(frags, k, n):
+    """Add the classes of an earlier wording of a record to the present one. A record that names no subject any more may still
+    be about it. `unknown` is not kept: it only says that there was no text."""
+    now = (frags.get(corner_of(k)) or {"nodes": {}})["nodes"].get(k)
+    more = set(n.get("human") or []) - {"unknown"}
+    if now is not None and more - set(now.get("human") or []):
+        now["human"] = sorted(more | set(now.get("human") or []))
 
 
 def complete(cfg, raw, rows, broken=None):
@@ -740,12 +814,13 @@ def complete(cfg, raw, rows, broken=None):
         what = [w for w in e.get("why") or [] if w in ("text", "level")]
         if (what or "retired" in (e.get("why") or [])) and not j.target(e, "text") and (t, "text") not in seen:
             seen.add((t, "text"))
-            new.append({"event": "changed", **base, "target": t, "what": what} if what else
-                       {"event": "retired", **base, "target": t, "replaced_by": raw["retired"][t]})
+            n = raw["nodes"].get(t) or raw["nodes"][raw["retired"][t]]
+            new.append(_event("changed", base, t, n, {"human": e.get("pin_human")}, what=what) if what else
+                       _event("retired", base, t, n, {"human": e.get("pin_human")}, replaced_by=raw["retired"][t]))
         reason = weak_reason(raw, t)
         if reason and e["rel"] != "contradicts" and not j.target(e, "weak") and (t, "weak") not in seen:
             seen.add((t, "weak"))
-            new.append({"event": "weakened", **base, "target": t, "reason": reason})
+            new.append(_event("weakened", base, t, raw["nodes"][t], reason=reason))
     return new
 
 
@@ -772,14 +847,14 @@ def pin_checker(g, inputs, old):
     cache, past, proven = {}, {}, {}
     for e in (old or {}).get("edges") or []:
         if e.get("pin"):
-            proven[link_id(e), json.dumps(e["pin"], sort_keys=True)] = e.get("pin_level")
+            proven[link_id(e), json.dumps(e["pin"], sort_keys=True)] = e.get("pin_level"), e.get("pin_human")
 
     def check(e):
         if not e.get("pin") or "pin_level" in e:
             return
         k = link_id(e), json.dumps(e["pin"], sort_keys=True)
         if k in proven:
-            level = proven[k]
+            level, human = proven[k]
         else:
             n, corner = g.nodes.get(e["target"]), corner_of(e["target"])
             if n is None and corner in g.read:                                  # retired: its text is in the past only
@@ -804,13 +879,15 @@ def pin_checker(g, inputs, old):
             if e["target"] in g.nodes and e["pin"]["commit"] != g.read.get(corner):
                 stem = Path(n.at.split(":", 1)[0]).stem if corner == "memory" else ""
                 n = cache[corner, e["pin"]["commit"], stem].nodes[e["target"]]
-            level = n.level if n.level in G.LEVEL else None
+            level, human = n.level if n.level in G.LEVEL else None, [x for x in _human(e["target"], n) if x != "unknown"]
         if level:
             e["pin_level"] = level
+        if human:
+            e["pin_human"] = human
     return check
 
 
-def read_all(cfg, inputs, old=None, only=None):
+def read_all(cfg, inputs, old=None, only=None, removed=()):
     """(fragments, inputs block, graph, corners read now, notes)."""
     dirty = G._git(cfg.memory, "status", "--porcelain", "--", *MEMORY_INPUT).strip()
     if dirty:
@@ -819,8 +896,8 @@ def read_all(cfg, inputs, old=None, only=None):
         cfg.known_dois |= set(i.get("own_dois") or [])
     corners = [c for c in cfg.corners if cfg.readable(c)]
     want = corners if not only else [c for c in corners if c in only]
-    if set(only or ()) - set(corners) - {"memory"}:
-        raise Stop("--only names a corner that is not a public input")
+    if (set(only or ()) | set(removed)) - set(corners) - {"memory"}:
+        raise Stop("--only or --removed names a corner that is not a public input")
     g = G.build(cfg, inputs, corners=want or ["memory"])
     unread = {k.split()[0] for k in g.unread}
     if "memory" in unread:
@@ -829,15 +906,27 @@ def read_all(cfg, inputs, old=None, only=None):
     frags = {"memory": {**fragment(cfg, g, "memory", mem), "registry": registry(cfg, mem)}}
     state = {"memory": {"commit": mem.commit, "date": _commit(cfg.memory, mem.commit)[1], "read": True}}
     fresh, notes = {"memory"}, []
+    if old and "memory" not in removed and lost_records(carried(old, "memory"), frags["memory"]):
+        raise Stop("a file of cited facts is missing or empty; if that is meant, run again with --removed memory")
     for c in corners:
         if c in want and c not in unread and c in g.trees:
             tree = g.trees[c]
-            frags[c] = fragment(cfg, g, c, tree)
+            try:
+                got = fragment(cfg, g, c, tree)
+            except Exception:                   # a record of an unexpected form: this corner only
+                got = None
+            if got and c in (old or {}).get("inputs", {}) and c not in removed and lost_records(carried(old, c), got):
+                notes.append(f"{c}: a file of records that was there is missing or empty; if that is meant, run again with --removed {c}")
+                got = None
+        else:
+            got = None
+        if got:
+            frags[c] = got
             dois = {str(s["ids"]["doi"]).lower() for p in tree.under("knowledge/sources") for s in G.load_yaml(tree.read(p)).get("sources") or []
                     if s.get("publisher_affiliation") in ("asrp-affiliated", "author-affiliated") and (s.get("ids") or {}).get("doi")}
             full = marked_up(tree, frags[c]["nodes"])
             state[c] = {"commit": tree.commit, "date": _commit(tree.dir, tree.commit)[1], "read": True,
-                        "materials": sum(n["kind"] == "material" for n in frags[c]["nodes"].values()),
+                        "files": got["files"], "materials": sum(n["kind"] == "material" for n in frags[c]["nodes"].values()),
                         **({"own_dois": sorted(dois)} if dois else {}), **({"marked_up": full} if full else {})}
             fresh.add(c)
             continue
@@ -878,28 +967,39 @@ def write(cfg, out, state, rows, journal=True):
 
 def snapshot(cfg, inputs, out, force=False):
     """The present state, without events."""
+    old = load_state(out)
     frags, state_inputs, g, _, notes = read_all(cfg, inputs)
     rows = load_journal(out)
-    new = compute(cfg, raw_state(cfg, frags, state_inputs, g, pin_checker(g, inputs, None)), rows)
+    for k, n in (old or {"nodes": {}})["nodes"].items():
+        stick(frags, k, n)
+    raw = raw_state(cfg, frags, state_inputs, pin_checker(g, inputs, None))
+    names = {k for f in frags.values() for x in ("nodes", "retired") for k in f[x]}
+    if complete(cfg, raw, rows) or redact(rows, names.__contains__) != rows:
+        raise Stop("this state needs events (a ground is weak or changed): run refresh")
+    new = compute(cfg, raw, rows)
     if (out / SNAPSHOT).exists() and not force and (out / SNAPSHOT).read_text(encoding="utf-8") != dumps(new):
         raise Stop("a state exists and differs: run refresh, which also records the events (or snapshot --force)")
     write(cfg, out, new, rows, journal=False)
     return new, [], notes
 
 
-def refresh(cfg, inputs, out, only=None):
+def refresh(cfg, inputs, out, only=None, removed=()):
     old, rows = load_state(out), load_journal(out)
-    frags, state_inputs, g, fresh, notes = read_all(cfg, inputs, old, only)
+    frags, state_inputs, g, fresh, notes = read_all(cfg, inputs, old, only, removed)
     events, moved = [], set()
     if old:
         cited = {e["target"] for f in frags.values() for e in f["edges"].values()} | {e["target"] for e in old["edges"]}
         paths = [n["path"] for src in (frags["memory"]["nodes"], old["nodes"]) for k, n in src.items() if k in cited and k.startswith("memory:")]
-        events, moved = walk(cfg, inputs, old, frags, state_inputs, fresh, {Path(p).stem for p in paths}, notes)
-    raw = raw_state(cfg, frags, state_inputs, g, pin_checker(g, inputs, old))
+        events, moved = walk(cfg, inputs, old, frags, state_inputs, fresh, {Path(p).stem for p in paths}, notes, removed)
+        for k, n in old["nodes"].items():
+            stick(frags, k, n)
+    raw = raw_state(cfg, frags, state_inputs, pin_checker(g, inputs, old))
 
     names = {k for f in frags.values() for x in ("nodes", "retired") for k in f[x]}
     kept = redact(rows, lambda k: k in names or corner_of(k) in frags and corner_of(k) not in fresh)    # a corner not read now keeps its old rows
     allrows = number(kept, redact(events, lambda k: k in names))
+    ids = {r["id"] for r in kept}
+    allrows = [r if r.get("accepts") in (None, *ids) else {k: v for k, v in r.items() if k != "accepts"} for r in allrows]
     broken = {link_id(e) for e in old["edges"] if e["state"] == "broken"} if old else None
     allrows = number(allrows, complete(cfg, raw, allrows, broken))
     new = compute(cfg, raw, allrows)
@@ -936,9 +1036,9 @@ def public_files(root=HERE):
 
 # ---------------------------------------------------------------- verify (check C3)
 
-_INPUT = {"commit", "date", "read", "materials", "own_dois", "marked_up"}
-_NODE = {"kind", "path", "line", "sha", "own", "level", "basis", "reason", "places", "aside", "outside", "parents", "standing", "roots", "marks", "disputed"}
-_EDGE = {"source", "rel", "target", "path", "line", "idea", "critical", "checked", "key", "pin", "pin_level", "pin_problem", "unresolved", "human", "state",
+_INPUT = {"commit", "date", "read", "files", "materials", "own_dois", "marked_up"}
+_NODE = {"kind", "path", "line", "sha", "own", "level", "basis", "reason", "places", "aside", "outside", "parents", "standing", "roots", "marks", "disputed", "human"}
+_EDGE = {"source", "rel", "target", "path", "line", "idea", "critical", "checked", "key", "pin", "pin_level", "pin_problem", "pin_human", "unresolved", "human", "state",
          "why", "standing", "roots", "open", "event", "verified"}
 
 
@@ -955,7 +1055,7 @@ def _form(s, cfg):
     for k, n in s["nodes"].items():
         if corner_of(k) not in s["inputs"]:
             bad.append("a node belongs to no input")
-        if set(n) - _NODE or not {"kind", "path", "line", "sha", "own", "standing"} <= set(n) or not sha(n["sha"]) or n.get("reason") not in (None, *REASONS) \
+        if set(n) - _NODE or not {"kind", "path", "line", "sha", "own", "standing"} <= set(n) or not sha(n["sha"]) or n.get("reason") not in (None, *REASONS) or set(n.get("human") or []) - CLASSES \
                 or n["path"].startswith("private/"):
             bad.append("a node has a wrong form")
     for e in s["edges"]:
@@ -976,7 +1076,7 @@ def _journal_form(rows):
         if ok and r.get("redacted"):
             ok = set(r) == {"id", "event", "date", "redacted"}
         elif ok:
-            ok = not set(r.get("what") or []) - WHAT and r.get("reason") in (None, *REASONS) and ("source" in r or r.get("target"))
+            ok = not set(r.get("what") or []) - WHAT and r.get("reason") in (None, *REASONS) and not set(r.get("human") or []) - CLASSES and ("source" in r or r.get("target"))
         if not ok:
             bad.append(f"{EVENTS}:{n}: the event has a wrong form or number")
     return bad
@@ -1031,9 +1131,9 @@ def _verify(root):
     # memory's own part as it is now
     tree = G.Tree(root, "HEAD", worktree=True)
     g = G.Graph(cfg)
-    stems = {Path(n["path"]).stem for k, n in s["nodes"].items() if k.startswith("memory:")}
-    G.add_memory(g, tree, stems)
-    now = fragment(cfg, g, "memory", tree)["nodes"]
+    G.add_memory(g, tree)                       # all facts: a new origin of a cited fact may stand in any file
+    mem = fragment(cfg, g, "memory", tree)
+    now = mem["nodes"]
     raw = {**s, "nodes": dict(s["nodes"]), "registry": registry(cfg, tree)}
     raw["registry"] = {k: [x for x in v if x in s["nodes"]] for k, v in raw["registry"].items()}
     lost = 0
@@ -1044,10 +1144,10 @@ def _verify(root):
             lost += 1
             continue
         m = {**now[k], "path": n["path"], "line": n["line"]}        # a moved line is not a change
-        m["parents"] = [p for p in m.get("parents") or [] if p in s["nodes"] or p in cfg.series]
+        m["parents"] = [p for p in m.get("parents") or [] if p in now or p in cfg.series]       # a new public origin is a difference
+        m["human"] = sorted(set(m.get("human") or []) | set(n.get("human") or []) - {"unknown"})
         raw["nodes"][k] = {a: b for a, b in m.items() if b not in (None, [])}
     fix = "commit the change, then run: python3 tools/grounds_state.py refresh --only memory"
-    known = lambda k: corner_of(k) != "memory" or k in now or k in s["nodes"] or k in s["retired"]
     if lost:
         err.append(f"{lost} cited memory facts are not public any more; {fix}")
     else:
@@ -1061,13 +1161,9 @@ def _verify(root):
             err.append(f"{n} links of the snapshot differ from the present state of memory; {fix}")
         if complete(cfg, raw, rows):
             err.append(f"a link waits for a recheck without an event; {fix}")
-    # rows of the journal that name a fact which is not public: read all facts only when a name is not in the snapshot
-    loose = {r[k] for r in rows for k in ("source", "target", "replaced_by") if r.get(k) and not known(r[k])}
-    if loose:
-        g = G.Graph(cfg)
-        G.add_memory(g, tree)
-        if loose - set(g.nodes) - set(fragment(cfg, G.Graph(cfg), "memory", tree)["retired"]):
-            err.append(f"{EVENTS} names a fact that is not public; {fix}")
+    names = {r[k] for r in rows for k in ("source", "target", "replaced_by") if r.get(k)}
+    if any(corner_of(k) == "memory" and k not in now and k not in mem["retired"] for k in names):
+        err.append(f"{EVENTS} names a fact that is not public; {fix}")
     if any(corner_of(r[k]) not in s["inputs"] for r in rows for k in ("source", "target") if r.get(k) not in (None, "closed")):
         err.append(f"{EVENTS} names a corner that is not public; {fix}")
     pub = root / PUBLIC
@@ -1083,6 +1179,7 @@ def _verify(root):
 
 # ---------------------------------------------------------------- sync: issues for direct dependents
 
+CLASS = re.compile(r"<!-- asrp-grounds-class: ([a-z, ]+) -->")
 MARK = re.compile(r"<!-- asrp-grounds-issue: (\S+ [a-z_]+(?: idea)? \S+ ge-\d{6}) -->")
 
 
@@ -1113,7 +1210,7 @@ def plan(state, rows):
                         chain.append((x["source"], x["rel"]))
                         if x["rel"] != "announces":
                             todo.append(x["source"])
-            why = e.get("human") or ([] if e["target"] else ["unknown"])
+            why = e.get("human") or []
             (human if why else want)[issue_key(e, r["id"])] = {"edge": e, "event": r, "chain": chain, "why": why}
     return want, human, still, unchecked
 
@@ -1142,7 +1239,7 @@ def issue_text(cfg, state, key, item):
         body += [f"- and {len(item['chain']) - 30} more"] * (len(item["chain"]) > 30) + [""]
     body += ["This ends with a pull request that renews the pin (`checked.verdict: holds`), changes the statement or the link, or removes the link. "
              "If the ground is weak and the link still holds, `checked.accepts` names the event. The checker is not the author of the change (ADR-0018 D7).",
-             "", f"<!-- asrp-grounds-issue: {key} -->"]
+             "", f"<!-- asrp-grounds-issue: {key} -->", f"<!-- asrp-grounds-class: {', '.join(item['why']) or NOCLASS} -->"]
     return f"Recheck {ident}: " + (f"{e['rel']} {e['target']}" if e["target"] else "broken link"), "\n".join(body) + "\n"
 
 
@@ -1154,7 +1251,7 @@ def _gh(*a, body=None):
     return r.stdout if r.returncode == 0 else None      # its error text is not shown
 
 
-def sync(cfg, out, apply=False):
+def sync(cfg, out, apply=False, authors=()):
     """Print the plan; with `apply` carry it out. The second result is False when something failed."""
     state, rows = load_state(out), load_journal(out)
     if not state:
@@ -1169,15 +1266,20 @@ def sync(cfg, out, apply=False):
                 raise Stop("--apply works on the state merged into main only; run git fetch, or merge the refresh first")
     want, human, still, unchecked = plan(state, rows)
     lines, ok, have, failed = [], True, {}, set()
+    me = (_gh("api", "user", "--jq", ".login") or "").strip()
+    ours = {x.lower() for x in (me, *authors) if x}      # anybody can write a mark into an issue of a public repository
     for c in sorted(set(state["inputs"]) - {"memory"}):
-        got = _gh("issue", "list", "-R", f"{G.ORG}/{cfg.corners[c]['repo']}", "--state", "all", "--limit", "10000", "--json", "number,state,body")
+        got = me and _gh("issue", "list", "-R", f"{G.ORG}/{cfg.corners[c]['repo']}", "--state", "all", "--limit", "10000", "--json", "number,state,body,author") or None
         try:
             for i in json.loads(got) if got is not None else failed.add(c) or []:
+                if str((i.get("author") or {}).get("login")).lower() not in ours:
+                    continue
+                kind = CLASS.search(i.get("body") or "")
                 for k in MARK.findall(i.get("body") or ""):
                     if corner_of(k) == c:
                         old = have.get(k)
                         if old is None or old[2] != "OPEN":
-                            have[k] = c, int(i["number"]), str(i["state"]).upper()
+                            have[k] = c, int(i["number"]), str(i["state"]).upper(), kind and kind.group(1)
         except (ValueError, KeyError, TypeError):
             failed.add(c)
     for c in sorted(failed):
@@ -1193,22 +1295,22 @@ def sync(cfg, out, apply=False):
             ok = ok and done == "opened"
         lines.append(f"{done:12} {k}")
     in_doubt = lambda k: k.rsplit(" ", 1)[0] in unchecked or not state["inputs"][corner_of(k)]["read"]
-    person = {k.rsplit(" ", 1)[0] for k in human} | {issue_key(e, "").strip() for e in state["edges"] if e.get("human")}
-    lasting = {issue_key(e, "").strip() for e in state["edges"]}
-    for k, (c, n, st) in sorted(have.items()):
+    links = {issue_key(e, "").strip(): e for e in state["edges"]}
+    plainly = {r["id"] for r in rows if not r.get("redacted") and not r.get("human")}
+    for k, (c, n, st, kind) in sorted(have.items()):
         if st != "OPEN" or k in still or in_doubt(k):
             continue
-        link = k.rsplit(" ", 1)[0]
-        if link in person:
-            lines.append(f"{'a person':12} closes issue {n} in {c}: {k}")
+        link, event = k.rsplit(" ", 1)
+        e = links.get(link)
+        if e is None or e.get("human") or kind != NOCLASS or event not in plainly:      # a class, or nobody knows the class
+            lines.append(f"{'a person':12} closes issue {n} in {c}: {k if e else event}")   # a link that is gone may name what is not public now
             continue
-        name = k if link in lasting else f"{c} {k.rsplit(' ', 1)[1]}"       # a link that is gone may name what is not public now
         done = "would close"
         if apply:
             done = "closed" if _gh("issue", "close", str(n), "-R", f"{G.ORG}/{cfg.corners[c]['repo']}", "--comment",
-                                   "The link was rechecked, changed or removed (ADR-0018 D7).") is not None else "FAILED to close"
+                                   "The link was rechecked (ADR-0018 D7).") is not None else "FAILED to close"
             ok = ok and done == "closed"
-        lines.append(f"{done:12} issue {n} in {c}: {name}")
+        lines.append(f"{done:12} issue {n} in {c}: {k}")
     lines += [f"{'needs a human':13} {k} ({', '.join(item['why'])})" for k, item in sorted(human.items())]
     return lines, ok
 
@@ -1232,12 +1334,12 @@ def run(a):
         print(*(f"ERROR {e}" for e in err), *(f"warn  {w}" for w in warn), f"grounds state: {len(err)} errors", sep="\n")
         return int(bool(err))
     if a.command == "sync":
-        lines, ok = sync(cfg, out, a.apply)
+        lines, ok = sync(cfg, out, a.apply, a.author or ())
         print(*lines, f"grounds sync{'' if a.apply else ' (plan, nothing changed)'}: {len(lines)} lines", sep="\n")
         return 0 if ok else 1
     with tempfile.TemporaryDirectory(prefix="grounds-") as tmp:
         inputs = G.Inputs(a.base, a.cache or tmp, a.offline)
-        state, events, notes = snapshot(cfg, inputs, out, a.force) if a.command == "snapshot" else refresh(cfg, inputs, out, set(a.only or ()))
+        state, events, notes = snapshot(cfg, inputs, out, a.force) if a.command == "snapshot" else refresh(cfg, inputs, out, set(a.only or ()), set(a.removed or ()))
     print(*(f"NOT CHECKED  {n}" for n in notes), *(f"event  {row_text(r)}" for r in events),
           f"grounds {a.command}: {_summary(state)}, {len(events)} new events", sep="\n")
     return 0
@@ -1248,7 +1350,8 @@ def main(argv=None):
     ap.add_argument("command", choices=("snapshot", "refresh", "sync", "verify"))
     for o in ("--base", "--memory", "--cache", "--out"):
         ap.add_argument(o)
-    ap.add_argument("--only", action="append")
+    for o in ("--only", "--removed", "--author"):
+        ap.add_argument(o, action="append")
     for o in ("--offline", "--force", "--apply"):
         ap.add_argument(o, action="store_true")
     a = ap.parse_args(argv)

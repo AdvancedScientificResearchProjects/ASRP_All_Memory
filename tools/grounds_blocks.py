@@ -12,6 +12,8 @@ Options:  --base DIR, --memory DIR, --cache DIR, --offline   as in tools/grounds
 The hub is read at its last commit, every other repository at its main. Output depends on those inputs only.
 Exit code: 0 ok; 1 the pages differ (--check); 2 nothing was done (an input cannot be read, or a page cannot be replaced).
 An input that cannot be read stops the run: a missing entry must never look like a removed link.
+When memory has an accepted state (brain/grounds-snapshot.json, tools/grounds_state.py), states, open rechecks and marks come
+from it, the texts from the repositories. Links inside one repository are counted; only those that need attention are listed.
 A closed ground is printed only as "closed ASRP materials"; a link that does not resolve, without its target.
 """
 from __future__ import annotations
@@ -26,6 +28,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import grounds as G
+import grounds_state as S
 from closed_sources import MASK, Closed
 
 PAGES = {"en": "GROUNDS.md", "ru": "GROUNDS.ru.md"}
@@ -34,7 +37,8 @@ END = "<!-- asrp-grounds:end -->"
 BLOCK = re.compile(r"<!-- asrp-grounds:begin sha256:([0-9a-f]{64}) [^\n]*-->\n(.*?)" + END, re.S)
 SIGN = "tools/grounds_blocks.py, do not edit"
 MEMORY_REPO = "ASRP_All_Memory"
-LIMIT = 320                                     # characters of one statement text
+LIMITS = (320, 160, 80, 40)                     # characters of one statement text; a page that is too large takes the next one
+SIZE = 400_000                                  # bytes of one page: GitHub shows no rendered Markdown far above it
 ORDER = ("relies_on", "derived_from", "idea", "replicates", "qualifies", "contradicts", "corrects", "supersedes", "announces", "cites")
 
 # relation: (read from the statement that rests, read from the statement that is cited)
@@ -69,6 +73,13 @@ WORDS = {
         "closed": MASK, "broken": "target not shown", "lost": "text not shown",
         "weak": "the target is weak",
         "unsettled": "the target is unsettled",
+        "retired": "retired", "replaced": "replaced by", "gone": "without a replacement",
+        "open": "recheck open", "mark": "Mark", "event": "event",
+        "own": "Links between records of this repository: {n}. They are in `knowledge/`; those that need attention are listed.",
+        "reason": {"refuted": "the ground was refuted", "corrected": "the ground was corrected", "retracted": "the ground was retracted",
+                   "withdrawn": "the ground was withdrawn", "superseded": "the ground was replaced", "replication_failed": "the ground was not replicated",
+                   "record_refuted": "the record of the ground was wrong (this does not disprove the claim)",
+                   "source_weak": "the source of the ground was retracted or not replicated", "registry": "a conflict was decided against the ground"},
         "notext": "(no text in the record)", "other": "*(no English text; Russian original)*",
     },
     "ru": {
@@ -86,6 +97,13 @@ WORDS = {
         "closed": "закрытые материалы ASRP", "broken": "цель не показывается", "lost": "текст не показывается",
         "weak": "цель слаба",
         "unsettled": "цель под вопросом",
+        "retired": "выведено из обращения", "replaced": "замена", "gone": "без замены",
+        "open": "перепроверка открыта", "mark": "Пометка", "event": "событие",
+        "own": "Связи между записями этого репозитория: {n}. Они находятся в `knowledge/`; те, что требуют внимания, перечислены.",
+        "reason": {"refuted": "основание опровергнуто", "corrected": "основание исправлено", "retracted": "основание отозвано",
+                   "withdrawn": "основание отозвано", "superseded": "основание заменено", "replication_failed": "основание не воспроизвелось",
+                   "record_refuted": "запись основания была неверной (само утверждение этим не опровергнуто)",
+                   "source_weak": "источник основания отозван или не воспроизвёлся", "registry": "спор решён не в пользу основания"},
         "notext": "(в записи нет текста)", "other": "*(перевода нет; английский текст)*",
     },
 }
@@ -154,7 +172,7 @@ def escape(s):
     return re.sub(r"^(\s*)([-+=]|\d+(?=[.)]))", lambda m: m[1] + (m[2] + "\\" if m[2].isdigit() else "\\" + m[2]), "".join(out))
 
 
-def plain(v, mask):
+def plain(v, mask, limit=LIMITS[0]):
     """Readable text of a statement value: one line, no comments, images or link targets, masked, then shortened."""
     if isinstance(v, dict):
         v = v.get("title")
@@ -165,8 +183,8 @@ def plain(v, mask):
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", s)
     s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
     s = mask(re.sub(r"\s+", " ", re.sub(r"[*`]", "", s)).strip())
-    if len(s) > LIMIT:
-        s = s[:LIMIT].rsplit(" ", 1)[0] + " …"
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0] + " …"
     return s or None
 
 
@@ -184,7 +202,18 @@ class Book:
         self.trees = {**g.trees, "memory": G.Tree(cfg.memory, "HEAD", worktree=True)}
         self.standing = g.standings()
         self.edges = [e for e in g.edges if e.src in g.nodes and not e.home.endswith("#critical")]
-        self._lines = {}
+        self._lines, self.limit = {}, LIMITS[0]
+        self.accepted = S.load_state(cfg.memory)
+        live = {self.link_id(e) for e in g.edges}
+        self.links, self.converted = {}, {}
+        for x in (self.accepted or {"edges": []})["edges"]:
+            self.links[S.link_id(x)] = x
+            if x["target"] in (None, "closed") and S.link_id(x) not in live:
+                self.converted[S.link_id(x)[:3]] = "closed" if x["target"] else x["state"]
+
+    @staticmethod
+    def link_id(e):
+        return e.src, e.rel, bool(e.idea), e.dst, (e.key or "") if e.dst == "closed" else ""
 
     def where(self, key, lang="en"):
         """(corner, path, line) of a node; path is None when it is not an ordinary public file."""
@@ -218,20 +247,53 @@ class Book:
         return f"https://github.com/{G.ORG}/{repo}/blob/main/{quote(path)}{anchor}"
 
     def state(self, e):
-        """(state, note about the target): text state of the pin and standing of the target now (D7)."""
-        s = self.g.state(e)
+        """(state, note about the target, open events): state of the text and standing of the target (D7), from the accepted
+        state when there is one; a link that is newer than it is read as it stands."""
+        s, x = self.g.state(e), self.links.get(self.link_id(e))
+        if e.dst not in self.g.nodes and e.dst in self.g.retired:
+            return ("recheck" if self.replacement(e) else "broken"), None, []
         if s in ("closed", "broken", "not checked"):
-            return s, None
-        s = "not checked" if s == "unpinned" else s
+            return s, None, []
         standing, note = self.standing.get(e.dst), None
+        if x:
+            s = x["state"]
+            if x.get("standing") == "weak" or standing != "unsettled":      # a mere dispute is shown in the graph only
+                standing = x.get("standing") if x.get("standing") == "weak" else None
+        elif self.accepted and self.link_id(e)[:3] in self.converted:
+            return self.converted[self.link_id(e)[:3]], None, []
+        s = "not checked" if s == "unpinned" else s
+        opened = (x or {}).get("open") or []
+        if opened:
+            s = "recheck"
         if e.rel != "contradicts" and standing in ("weak", "unsettled"):
             note = standing
             if standing == "weak" and e.rel in G.SUPPORT and not e.idea:
                 s = "recheck"
-        return s, note
+        return s, note, opened
+
+    def replacement(self, e):
+        """Key of the record that stands for a retired target, or None."""
+        by = self.g.retired.get(e.dst)
+        k = G.address(self.cfg, e.dst.split(":", 1)[0], by) if by else None
+        return k if k in self.g.nodes else None
+
+    def marks(self, key):
+        """Public marks of an announcement whose ground weakened (D13)."""
+        return ((self.accepted or {"nodes": {}})["nodes"].get(key) or {}).get("marks") or []
+
+    def quiet(self, e):
+        """A link between two records of one repository that needs nothing from the reader."""
+        if e.src.split(":", 1)[0] != e.dst.split(":", 1)[0] or e.dst not in self.g.nodes or self.marks(e.src):
+            return False
+        state, note, opened = self.state(e)
+        return state in ("ok", "not checked") and not note and not opened
 
 
 # ---------------------------------------------------------------- pages
+
+def _event(i):
+    return f"[`{i}`](https://github.com/{G.ORG}/{MEMORY_REPO}/blob/main/{S.EVENTS}#L{int(i[3:])})"
+
 
 def _ref(book, key, lang, label):
     name = book.mask.ident(label).replace("`", "").replace("\n", " ")
@@ -242,10 +304,10 @@ def _ref(book, key, lang, label):
 def _text(book, key, lang):
     n, w = book.g.nodes[key], WORDS[lang]
     mine, theirs = (n.en, n.ru) if lang == "en" else (n.ru, n.en)
-    t = plain(mine, book.mask)
+    t = plain(mine, book.mask, book.limit)
     if t:
         return escape(t)
-    t = plain(theirs, book.mask)
+    t = plain(theirs, book.mask, book.limit)
     if not t:
         return w["notext"]
     if isinstance(theirs, str) or isinstance(theirs, dict) and lang == "ru" and n.kind != "source":
@@ -255,13 +317,17 @@ def _text(book, key, lang):
 
 def _link_line(book, e, lang, incoming):
     w, rel = WORDS[lang], "idea" if e.idea else e.rel
-    state, note = book.state(e)
+    state, note, opened = book.state(e)
     head = f"- *{RELATION[lang][rel][incoming]}* · **{w['state'][state]}**"
-    head += f" ({w[note]})" if note else ""
+    notes = ([w[note]] if note else []) + ([f"{w['open']}: " + ", ".join(map(_event, opened))] if opened else [])
+    head += f" ({'; '.join(notes)})" if notes else ""
     other = e.src if incoming else e.dst
-    if other == "closed":
+    if state == "closed" or other == "closed":
         body = w["closed"]
-    elif other not in book.g.nodes:
+    elif not incoming and other in book.g.retired and other not in book.g.nodes:
+        new = book.replacement(e)
+        body = f"{w['retired']}, " + (f"{w['replaced']}: {_text(book, new, lang)} — {_ref(book, new, lang, new)}" if new else w["gone"])
+    elif state == "broken" or other not in book.g.nodes:
         body = w["broken"]
     else:
         body = f"{_text(book, other, lang)} — {_ref(book, other, lang, other)}"
@@ -278,25 +344,40 @@ def _section(book, groups, lang, incoming):
         last = path
         lines = sorted({_link_line(book, e, lang, incoming) for e in groups[key]})
         out.append(f"**{_text(book, key, lang)}** — {_ref(book, key, lang, key.split(':', 1)[1])}\n")
+        for m in book.marks(key) if not incoming else ():
+            ground = f" — {_ref(book, m['ground'], lang, m['ground'])}" if m["ground"] in book.g.nodes else ""
+            out.append(f"> **{WORDS[lang]['mark']}:** {WORDS[lang]['reason'][m['reason']]}{ground}, {WORDS[lang]['event']} {_event(m['event'])}\n")
         out.append("\n".join(x for _, x in lines) + "\n")
     return "\n".join(out) if out else WORDS[lang]["none"]["cited" if incoming else "rests"] + "\n"
 
 
 def render(book, corner):
     """{language: body of the generated block} of one corner; None when it has no link either way."""
-    rests, cited = {}, {}
+    rests, cited, own = {}, {}, 0
     for e in book.edges:
         src, dst = e.src.split(":", 1)[0], e.dst.split(":", 1)[0]
-        if src == corner:
+        if src == corner and book.quiet(e):
+            own += 1
+        elif src == corner:
             rests.setdefault(e.src, []).append(e)
-        elif dst == corner and e.dst in book.g.nodes:
+        elif dst == corner and e.dst in book.g.nodes and book.state(e)[0] not in ("closed", "broken"):
             cited.setdefault(e.dst, []).append(e)
-    if not rests and not cited:
+    if not rests and not cited and not own:
         return None
+    for book.limit in LIMITS:
+        out = _bodies(book, rests, cited, own)
+        if max(len(t.encode()) for t in out.values()) <= SIZE:
+            return out
+    raise Stop("a page would be too large; nothing is written")
+
+
+def _bodies(book, rests, cited, own):
     out = {}
     for lang, w in WORDS.items():
+        count = w["own"].format(n=own) + "\n"
         out[lang] = (f"{w['switch']}\n\n# {w['title']}\n\n{w['intro']}\n\n{w['legend']}\n\n"
-                     f"## {w['rests']}\n\n{_section(book, rests, lang, 0)}\n"
+                     f"## {w['rests']}\n\n{_section(book, rests, lang, 0) if rests or not own else ''}"
+                     + ("\n" * bool(rests) + count if own else "") + "\n"
                      f"## {w['cited']}\n\n{_section(book, cited, lang, 1)}")
         if any(d.lower() in out[lang].lower() for d in book.mask.deny):
             raise Stop("a closed reference would be written; nothing is written")
@@ -365,10 +446,12 @@ def cited_by(book):
         src, dst = e.src.split(":", 1)[0], e.dst.split(":", 1)[0]
         if e.dst not in book.g.nodes or src == dst:
             continue                            # closed, broken and own links are no back reference
-        state, note = book.state(e)
+        state, note, opened = book.state(e)
+        if state in ("closed", "broken"):
+            continue
         _, path, line = book.where(e.src)
         entry = {"by": clean(e.src), "rel": e.rel, "state": state, "path": path, "line": line or None,
-                 "url": book.url(e.src), **({"hypothesis_only": True} if e.idea else {}), **({"target": note} if note else {})}
+                 "url": book.url(e.src), **({"hypothesis_only": True} if e.idea else {}), **({"target": note} if note else {}), **({"open": opened} if opened else {})}
         rows = out[dst].setdefault(clean(e.dst.split(":", 1)[1]), [])
         if entry not in rows:
             rows.append(entry)

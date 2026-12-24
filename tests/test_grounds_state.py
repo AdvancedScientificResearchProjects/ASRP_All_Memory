@@ -29,6 +29,8 @@ d, a = Path(os.environ["FAKE_GH"]), sys.argv[1:]
 with (d / "calls").open("a") as f:
     f.write(json.dumps(a) + "\\n")
 db = json.loads((d / "db").read_text()) if (d / "db").exists() else []
+if a[0] == "api":
+    sys.exit(print("agent"))
 repo = a[a.index("-R") + 1]
 if a[1] == "list":
     if (d / "fail").exists():
@@ -36,7 +38,7 @@ if a[1] == "list":
         sys.exit(1)
     print(json.dumps([x for x in db if x["repo"] == repo]))
 elif a[1] == "create":
-    db.append({{"repo": repo, "number": len(db) + 1, "state": "OPEN", "title": a[a.index("--title") + 1], "body": sys.stdin.read()}})
+    db.append({{"repo": repo, "number": len(db) + 1, "state": "OPEN", "author": {{"login": "agent"}}, "title": a[a.index("--title") + 1], "body": sys.stdin.read()}})
 else:
     db[int(a[2]) - 1]["state"] = "CLOSED"
 (d / "db").write_text(json.dumps(db))
@@ -208,6 +210,13 @@ class Snapshot(Case):
         self.assertIn("run refresh", self.w.run("snapshot", rc=2))
         self.assertEqual(self.w.text(), old)
 
+    def test_a_state_that_needs_events_is_refused(self):
+        self.w.hub(self.w.field(self.w.rel("memory:a.refuted")))
+        for p in (S.SNAPSHOT, S.PUBLIC):
+            (self.w.t / MEM / p).unlink()
+        self.assertIn("run refresh", self.w.run("snapshot", rc=2))
+        self.assertEqual(self.w.text(), "")
+
     def test_uncommitted_memory_is_refused(self):
         (self.w.t / MEM / "brain/facts/a.yaml").write_text("facts: []\n")
         self.assertIn("uncommitted", self.w.run("refresh", rc=2))
@@ -292,6 +301,65 @@ class Refresh(Case):
         self.assertEqual(self.w.edge("hub:s-n")["open"], [self.w.events()[-1]["id"]], "the next event raises it again")
         self.verified()
 
+    def test_accepts_only_a_checked_event_of_this_ground(self):
+        self.w.fact("a.open", claim="Reworded.")
+        self.w.hub(self.w.field(self.w.rel("study:f-data"), self.w.rel("memory:a.data")))
+        self.w.refresh()
+        self.w.finding(record_status="refuted")
+        self.w.fact("a.data", status="refuted")
+        self.w.refresh()
+        rows = {r["target"]: r["id"] for r in self.w.events() if r["event"] == "weakened"}
+        for accepts, verdict in (("ge-999999", "holds"), (rows["memory:a.data"], "holds"), (rows["study:f-data"], "proposed")):
+            r = self.w.rel("study:f-data")
+            r["checked"].update(accepts=accepts, verdict=verdict)
+            self.w.hub(self.w.field(r, self.w.rel("memory:a.data")))
+            self.w.refresh()
+            self.assertEqual(self.w.edge("hub:s-n", "study:f-data").get("open"), [rows["study:f-data"]], (accepts, verdict))
+        self.verified()
+
+    def test_a_lost_file_of_records_is_not_a_removal(self):
+        f, name = self.w.files["Study"], "knowledge/findings.yaml"
+        good = f[name]
+        for bad in (None, {"standard": "asrp-knowledge/1.2", "corner": "study", "findings": []}):
+            f.pop(name) if bad is None else f.update({name: bad})
+            self.w.commit("Study")
+            self.assertIn("--removed study", self.w.run("refresh"))
+            e = self.w.edge("hub:s-n")
+            self.assertEqual((self.w.events(), e["target"], e["state"]), ([], "study:f-data", "not checked"))
+            f[name] = good
+            self.w.commit("Study")
+            self.assertEqual(self.w.refresh(), [], "lost and back again between two states")
+        f["knowledge/findings/all.yaml"] = f.pop(name)
+        self.w.commit("Study")
+        self.assertNotIn("NOT CHECKED", self.w.run("refresh"), "moved to another file")
+        del f["knowledge/findings/all.yaml"]
+        self.w.commit("Study")
+        self.assertNotIn("NOT CHECKED", self.w.run("refresh", "--removed", "study"))
+        self.assertEqual(self.w.edge("hub:s-n")["state"], "broken")
+        self.verified()
+
+    def test_a_lost_file_of_facts_stops_the_run(self):
+        self.w.hub(self.w.field(self.w.rel("memory:a.data")))
+        self.w.refresh()
+        del self.w.files[MEM]["brain/facts/a.yaml"]
+        self.w.commit(MEM)
+        self.assertIn("--removed memory", self.w.run("refresh", rc=2))
+        self.w.run("refresh", "--removed", "memory")
+        self.assertEqual(self.w.edge("hub:s-n")["state"], "broken")
+
+    def test_a_list_instead_of_a_mapping_stops_one_corner_only(self):
+        for name in ("sources", "documents", "findings"):
+            old = self.w.files["Journal"].get(f"knowledge/{name}.yaml")
+            self.w.files["Journal"][f"knowledge/{name}.yaml"] = [{"id": "x"}]
+            self.w.commit("Journal")
+            self.w.finding(claim_en=f"Words {name}.")
+            out = self.w.run("refresh")
+            self.assertIn("NOT CHECKED  journal", out)
+            self.assertEqual((self.w.events()[-1]["target"], self.w.edge("journal:f-robust")["state"]), ("study:f-data", "not checked"))
+            self.w.files["Journal"][f"knowledge/{name}.yaml"] = old
+            if old is None:
+                del self.w.files["Journal"][f"knowledge/{name}.yaml"]
+
     def test_weak_before_the_first_state(self):
         self.w.hub(self.w.field(self.w.rel("memory:a.refuted")))
         for p in (S.SNAPSHOT, S.PUBLIC):
@@ -326,6 +394,12 @@ class Refresh(Case):
         self.w.finding(record_status="refuted")
         self.assertIn("two ends", self.w.run("refresh"))
         self.assertEqual(self.kinds(self.w.events()), [("weakened", "study:f-data")])
+        s = self.w.state()
+        s["inputs"]["hub"]["commit"] = "1" * 40
+        (self.w.t / MEM / S.SNAPSHOT).write_text(S.dumps(s))
+        self.w.hub(self.w.field(self.w.rel("study:f-out")))
+        self.assertEqual(self.w.refresh(), [], "which links came and went is not known")
+        self.assertEqual(self.w.edge("hub:s-n")["target"], "study:f-out")
 
     def test_only_memory(self):
         self.w.hub(self.w.field(self.w.rel("memory:a.data")))
@@ -538,6 +612,14 @@ class Verify(Case):
         self.w.refresh("--only", "memory")
         self.verified()
 
+    def test_a_new_origin_of_a_cited_fact(self):
+        self.w.hub(self.w.field(self.w.rel("memory:a.data")))
+        self.w.refresh()
+        self.w.fact("a.data", derived_from=["a.open"])
+        self.assertIn("memory:a.data", self.errors())
+        self.w.refresh("--only", "memory")
+        self.verified()
+
     def test_edited_by_hand(self):
         p = self.w.t / MEM / S.SNAPSHOT
         good = p.read_text()
@@ -586,7 +668,7 @@ class Sync(Case):
         out = self.merged()
         self.assertIn("would open   hub:s-n relies_on study:f-data ge-000001", out)
         self.assertNotIn("press:", out, "no issue for a distant dependent (Q5)")
-        self.assertEqual({json.loads(x)[1] for x in (d / "calls").read_text().splitlines()}, {"list"})
+        self.assertEqual({json.loads(x)[1] for x in (d / "calls").read_text().splitlines()}, {"list", "user"})
 
     def test_open_once_and_close_after_the_recheck(self):
         d = self.gh()
@@ -611,17 +693,82 @@ class Sync(Case):
             self.assertIn("needs a human hub:s-n relies_on study:f-data", self.merged("--apply"))
         self.assertEqual(self.db(d), [])
         self.w.hub(self.w.field(self.w.rel("study:f-data")))
-        (d / "db").write_text(json.dumps([{"repo": f"{G.ORG}/Hub", "number": 1, "state": "OPEN", "body": "<!-- asrp-grounds-issue: hub:s-n relies_on study:f-data ge-000001 -->"}]))
+        (d / "db").write_text(json.dumps([{"repo": f"{G.ORG}/Hub", "number": 1, "state": "OPEN", "author": {"login": "agent"}, "body": "<!-- asrp-grounds-issue: hub:s-n relies_on study:f-data ge-000001 -->"}]))
         self.assertIn("a person", self.merged("--apply"))
         self.assertEqual(self.db(d)[0]["state"], "OPEN")
 
     def test_words(self):
-        g = G.Graph(None)
-        g.nodes["a:x"] = G.Node("a:x", "Plain.")
-        for n, (text, want) in enumerate((("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
-                                          ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]))):
-            g.nodes[f"a:{n}"] = G.Node(f"a:{n}", text)
-            self.assertEqual(S._human(g, "a:x", f"a:{n}"), want, text)
+        for text, want in (("The order is robust.", []), ("Blood clots faster.", ["health"]), ("Анализ крови пациента.", ["health"]), ("PCT application filed.", ["patents"]),
+                                          ("Стоимость в тенге.", ["money"]), ("A grant paid for it.", ["money"]), (None, ["unknown"]),
+                           ("Стало больше и болота.", []), ("The order is secure and accurate.", [])):
+            self.assertEqual(S._human("a:x", G.Node("a:x", text)), want, text)
+        for want, words in (("health", "virus infection vaccine pain doctor hospital surgery heart stress mortality PTSD diabetes covid immune treat cure symptom drug врач боль вакцина "
+                                       "инфекция вирус иммунитет лечение симптом лекарство"), ("money", "tenge investor invest price pricing тенге инвестор цена"), ("patents", "patent патент изобретение")):
+            for word in words.split():
+                self.assertEqual(S._human("a:x", G.Node("a:x", f"One {word} here.")), [want], word)
+
+    def test_a_corner_can_be_for_people_only(self):
+        d = self.gh()
+        c = self.w.files[MEM]["rules/repos.yaml"]["corners"]
+        c[1]["human"] = True
+        self.w.commit(MEM)
+        self.w.finding(record_status="refuted")
+        self.assertIn("ge-000001 (corner)", self.merged("--apply"))
+        self.assertEqual(self.db(d), [])
+        self.assertEqual(G.memory_part(self.w.t / MEM)[0], [])
+        c[1]["human"] = "yes"
+        self.w.commit(MEM)
+        self.assertTrue(G.memory_part(self.w.t / MEM)[0])
+        real = {x["key"] for x in yaml.safe_load((ROOT / "rules/repos.yaml").read_text(encoding="utf-8"))["corners"] if x.get("human")}
+        self.assertEqual(real, {"patents-hub", "hyperbolic-blood-plasma", "arcanum12th-documents", "media-documents"})
+
+    def test_class_of_an_end_when_the_other_is_not_read(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.w.refresh("--only", "study")
+        self.w.commit(MEM)
+        self.assertIn("needs a human hub:s-n relies_on study:f-data", self.w.run("sync", "--apply"))
+        self.assertEqual(self.db(d), [])
+
+    def test_a_class_stays_when_the_word_is_deleted(self):
+        d = self.gh()
+        self.w.finding(claim_en="The patient recovered.")
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        out = self.merged("--apply")
+        self.assertIn("needs a human", out)
+        self.assertEqual([r["human"] for r in self.w.events()], [["health"], ["health"]])
+        self.w.hub(self.w.field(self.w.rel("study:f-data")))
+        self.merged("--apply")
+        self.w.finding(claim_en="Gemini picked 13 of 19.")
+        self.assertIn("needs a human", self.merged("--apply"))
+        self.assertEqual(self.db(d), [])
+        self.verified()
+
+    def test_issue_of_a_link_that_is_gone_or_has_no_class_is_for_a_person(self):
+        d = self.gh()
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        self.merged("--apply")
+        self.assertIn("<!-- asrp-grounds-class: none -->", self.db(d)[0]["body"])
+        self.w.hub(self.w.field(basis="missing"))
+        self.assertIn("a person", self.merged("--apply"))
+        self.assertEqual(self.db(d)[0]["state"], "OPEN")
+        self.w.hub(self.w.field(self.w.rel("study:f-data")))
+        (d / "db").write_text((d / "db").read_text().replace("<!-- asrp-grounds-class: none -->", ""))
+        self.assertIn("a person", self.merged("--apply"))
+        self.assertEqual(self.db(d)[0]["state"], "OPEN")
+
+    def test_only_issues_of_our_accounts_count(self):
+        d = self.gh()
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        spoof = {"repo": f"{G.ORG}/Hub", "number": 1, "state": "OPEN", "author": {"login": "stranger"},
+                 "body": "<!-- asrp-grounds-issue: hub:s-n relies_on study:f-data ge-000001 -->\n<!-- asrp-grounds-class: none -->"}
+        (d / "db").write_text(json.dumps([spoof]))
+        self.w.refresh()
+        self.w.commit(MEM)
+        self.w.run("sync", "--apply")
+        self.assertEqual(len(self.db(d)), 2, "a mark in the issue of a stranger does not stop ours")
+        (d / "db").write_text(json.dumps([spoof]))
+        self.assertNotIn("would open", self.w.run("sync", "--author", "stranger"))
 
     def test_broken_link_is_for_a_person_and_names_no_target(self):
         self.gh()

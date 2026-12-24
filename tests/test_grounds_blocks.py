@@ -14,6 +14,7 @@ sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tests")]
 import grounds as G  # noqa: E402
 import grounds_blocks as B  # noqa: E402
 import test_grounds as T  # noqa: E402
+import test_grounds_state as X  # noqa: E402
 
 KEY = "g-0123456789ab"
 PLANTED = (f"See {T.SECRET} and f-the-hidden-result, private/brain/x.md, sources/commerce-hub/deals.yaml, "
@@ -24,7 +25,7 @@ NEEDLES = ("the-hidden-result", "secret-study", "z.hidden", "commerce", "private
            "private/deal", KEY, "g-abcabcabcabc", "f-not-there", "deep-closed-name")
 
 
-class Base(T.Case):
+class Runs:
     def run_(self, *args):
         out = io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
@@ -52,6 +53,10 @@ class Base(T.Case):
 
     def finding(self, repo="Study", n=0):
         return self.w.files[repo]["knowledge/findings.yaml"]["findings"][n]
+
+
+class Base(Runs, T.Case):
+    pass
 
 
 class Pages(Base):
@@ -253,6 +258,70 @@ class Closed(Base):
         rc, out = self.pages("Hub")
         self.assertEqual((rc, (self.w.t / "Hub/GROUNDS.md").exists()), (2, False), out)
         self.assertNotIn("hidden", out)
+
+
+def setUpModule():
+    X.setUpModule()
+
+
+class Accepted(Runs, X.Case):
+    """With an accepted state in memory."""
+
+    def test_state_and_marks_come_from_the_accepted_state(self):
+        self.assertIn("**ok**: Gemini", self.written("Hub")[0])
+        self.w.finding(record_status="refuted")
+        self.w.refresh()
+        self.w.finding(record_status="stated")   # the live graph looks fine again, the recheck is still open
+        en, ru = self.written("Hub")
+        self.assertNotIn("**ok**: Gemini", en)
+        self.assertIn(f"recheck open: [`ge-000001`](https://github.com/{G.ORG}/ASRP_All_Memory/blob/main/brain/grounds-events.jsonl#L1)): Gemini", en)
+        self.assertIn("перепроверка открыта", ru)
+        en, ru = self.written("Press")
+        self.assertIn("> **Mark:** the record of the ground was wrong", en)
+        self.assertIn("> **Пометка:** запись основания была неверной", ru)
+        self.assertEqual(en.count("**Mark:**"), 1, "not the neighbour")
+        self.assertEqual(self.run_("cited-by", "--out", str(self.w.t / "out"))[0], 0)
+        row = json.loads((self.w.t / "out/study.json").read_text())["statements"]["f-data"]["cited_by"]
+        self.assertEqual([(r["state"], r.get("open")) for r in row if r["by"] == "hub:s-n"], [("recheck", ["ge-000001"])])
+
+    def test_closed_in_the_state_is_closed_on_the_page(self):
+        self.w.hub(self.w.field({"rel": "relies_on", "target": "closed", "key": KEY}))
+        self.w.refresh()
+        self.w.hub(self.w.field(self.w.rel("study:f-data")))
+        en, _ = self.written("Hub")
+        part = en[en.index("s-n`]"):en.index("### knowledge/claims.yaml")]
+        self.assertIn("**closed**: closed ASRP materials", part)
+        self.assertNotIn("f-data", part)
+        self.assertNotIn("hub:s-n", self.written("Study")[0])
+
+    def test_retired_ground_names_its_replacement(self):
+        fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
+        fs.append({**fs.pop(0), "id": "f-new", "claim_en": "The new words."})
+        self.w.grounds("Study", "study", retired=[{"id": "f-data", "at": "2026-12-24", "reason": "r", "replaced_by": "f-new"}])
+        en, ru = self.written("Hub")
+        self.assertIn("**recheck**: retired, replaced by: The new words. — [`study:f-new`]", en)
+        self.assertIn("выведено из обращения, замена:", ru)
+
+    def test_links_inside_a_repository_are_counted(self):
+        self.w.hub(self.w.field(self.w.rel("study:f-data")), {**self.w.field(self.w.rel("hub:c-main")), "id": "s-own"})
+        self.w.refresh()
+        en, _ = self.written("Hub")
+        self.assertIn("Links between records of this repository: 1.", en)
+        self.assertNotIn("s-own", en)
+        self.w.files["Hub"]["knowledge/claims.yaml"]["claims"][0]["claim_en"] = "Reworded."
+        self.w.commit("Hub")
+        self.w.refresh()
+        self.assertIn("s-own", self.written("Hub")[0], "one that needs a recheck is listed")
+
+    def test_size_of_a_page(self):
+        self.w.finding(claim_en="Long words. " * 100, claim_ru="Длинный текст. " * 100)
+        self.written("Hub")
+        full = max((self.w.t / "Hub" / n).stat().st_size for n in B.PAGES.values())
+        with X.mock.patch.object(B, "SIZE", full - 400):
+            self.written("Hub")
+            self.assertLess(max((self.w.t / "Hub" / n).stat().st_size for n in B.PAGES.values()), full - 100)
+        with X.mock.patch.object(B, "SIZE", 10):
+            self.assertEqual(self.pages("Hub")[0], 2)
 
 
 if __name__ == "__main__":
