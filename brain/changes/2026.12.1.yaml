@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: e9a43a650ccb57d39836ed5fe88106105774fa92
+to: deea5dd2effa056ea0ba4f110faa4d97f8ffd83e
 scope: full
 counted:
   source_changed: 253
@@ -793,7 +793,7 @@ entries:
     даёт DOI статьи 10.33140/JIBF.03.01.03, а P9KHU называет регистрацией OSF.'
   source: sources/ecosystem-map/knowledge/claims.yaml:1411
 - id: asrp-ecosystem-map.kc-grounded-in-own-publications
-  class: value_fixed
+  class: weakened
   by: editor
   external: 'no'
   status:
@@ -830,7 +830,7 @@ entries:
   source: sources/ecosystem-map/knowledge/claims.yaml:491
   redacted: true
 - id: asrp-ecosystem-map.kc-study-stages-stronger-than-studies
-  class: value_fixed
+  class: weakened
   by: editor
   external: 'no'
   status:
@@ -924,7 +924,7 @@ entries:
     что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен для ASRPshop приобретён.'
   source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:186
 - id: asrp-ecosystem-map.one-account-claim
-  class: clarified
+  class: weakened
   by: editor
   external: 'no'
   status:
@@ -936,7 +936,7 @@ entries:
     утверждение.'
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:19
 - id: asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status
-  class: value_fixed
+  class: clarified
   by: editor
   external: 'no'
   status:
@@ -1897,13 +1897,13 @@ entries:
   status:
   - open
   - open
-  key: 7f58fa60e3ca53df5c3a65006094b624c28357831d75c12bd7408e49d6083ac1
+  key: 8d7e741a4125759d02fab7f488c0dedeee16233dc2dc54bd8973614bc5d9fb45
   new_en: 'Not for outside use (status: open): Article 001: 5 of 12 percentages do not recompute from their own before and
-    after values, table 4 differs from tables 1-2, no statistical method or ethics statement is given, and the dates disagree.
-    Unresolved; cite these data only with this caveat.'
+    after values, table 4 differs from tables 1-2, no statistical method is given, there is no ethics statement although the
+    sample includes children and older adults, and the dates disagree. Unresolved; cite these data only with this caveat.'
   new_ru: 'Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 процентов не пересчитываются из своих «до»
-    и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, даты расходятся.
-    Не устранено; эти данные приводить только с оговоркой.'
+    и «после», таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, хотя в выборке
+    есть дети и пожилые, даты расходятся. Не устранено; эти данные приводить только с оговоркой.'
   source: https://doi.org/10.66082/asrp-2026-001
 - id: asrp-science.oq-jrn-3
   class: clarified
@@ -1912,15 +1912,17 @@ entries:
   status:
   - open
   - open
-  key: 534fa415d777d23cf6581b60f00cbd9720e1c52635cf88bc7c6379827bce02f5
+  key: 491c307036da0abb0323253d33dc1d4494bd1c1d98d75ffd6d33648785e77f76
   new_en: 'Not for outside use (status: open): Article 003 says ''confirmed'' although significance is lost after correction;
     its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3
-    %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Unresolved;
+    %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Article
+    002 cites empirical correlates in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved;
     cite these data only with this caveat.'
   new_ru: 'Не для внешнего использования (статус: открыто): Статья 003 пишет «confirmed», хотя после поправки значимость теряется;
     ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть
-    на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Не устранено; эти данные
-    приводить только с оговоркой.'
+    на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Статья 002 ссылается на эмпирические
+    корреляты в растениях и плазме, а статья 003 говорит, что фото растений не несут доказательной силы. Не устранено; эти
+    данные приводить только с оговоркой.'
   source: https://doi.org/10.66082/asrp-2026-003
 - id: asrp-science.s-jrn-3
   class: weakened
@@ -1997,7 +1999,7 @@ entries:
   new_ru: Журнал ASRP — самиздат; не называть его рецензируемым.
   source: https://doi.org/10.66082/asrp-2026-001
 - id: asrp-science.site-no-editorial-pages
-  class: clarified
+  class: weakened
   by: editor
   external: caveat
   status:
@@ -2009,6 +2011,8 @@ entries:
   new_en: On 9 July 2026 the crawl found no editorial board listing or issue archive on the journal site.
   new_ru: 09.07.2026 на сайте журнала не нашли сведений о редколлегии и архива выпусков.
   source: closed ASRP materials
+  reason_en: The statement is now limited to what one crawl of the site found on 9 July 2026.
+  reason_ru: Утверждение теперь ограничено тем, что нашёл один обход сайта 09.07.2026.
 - id: asrp-shop.current-status
   class: added
   by: script
@@ -2255,8 +2259,8 @@ entries:
   new_ru: В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в
     статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку.
   source: https://doi.org/10.33140/iimj.02.01.06
-  reason_en: The wording says what was recorded after synchronisation began, not what caused it, and keeps the note on the
-    small sample. The Russian wording no longer gives the detailed counts or says there was no funding.
+  reason_en: The wording says what was recorded after synchronisation began, not its cause, and keeps the small-sample note.
+    The Russian wording drops the detailed counts and the no-funding remark.
   reason_ru: Сказано, что записано после начала синхронизации, а не что стало причиной; оговорка о малой выборке сохранена.
     Из русской формулировки убраны подробные числа и сообщение об отсутствии финансирования.
 - id: banchenko-dream-research.s-drm-2
@@ -3346,17 +3350,17 @@ entries:
   status:
   - proven
   - proven
-  key: 436a84f1c0df7c69f7e19b8f550726d643746523ea20027efc3ed55853c109b4
+  key: f2fef5898b727aa6941723d40a1f501dfeb4e0e400c1d45a1da434f8146203f8
   old_en: Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect.
   old_ru: 'Паттерн-анализ 52 кадров (34 контроль/18 обработка): balanced accuracy 0.921, perm. p=0.001; слепая LLM-панель
     51 % (шанс) - Кадровый уровень с утечкой (признано отчётом); вывод отчёта — «distinguishable, но не доказательство эффекта»
     (pseudoreplication); greenness 02.07 не воспроизвелась (g_chroma 0.514 vs 0.517)'
   new_en: On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy
     0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment
-    effect.
+    effect. The greenness difference seen in the 2 July set was not reproduced.
   new_ru: На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную
     точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить
-    об эффекте.
+    об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
   reason_en: 'The limits are now stated: data leakage, a blind panel at chance level and pseudoreplication.'
   reason_ru: 'Теперь названы ограничения: утечка данных, слепая панель на уровне случайности и псевдорепликация.'
@@ -3796,7 +3800,7 @@ entries:
   source: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
 - id: hyperbolic-daat-crystal.osf-m9h6g
   class: refuted
-  by: script
+  by: editor
   external: caveat
   status:
   - stated
@@ -3809,6 +3813,8 @@ entries:
   new_ru: Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT
     Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.
   source: https://api.osf.io/v2/guids/m9h6g/
+  reason_en: The OSF API returns a user account for this identifier, not a protocol or a registration.
+  reason_ru: API OSF возвращает по этому идентификатору учётную запись пользователя, а не протокол или регистрацию.
 - id: hyperbolic-field.no-independent-replication
   class: weakened
   by: editor
@@ -4349,11 +4355,13 @@ entries:
   status:
   - null
   - stated
-  key: a1d2d20b693434497bbbeefe9f94ee1e860b25dde92792c89b91ea96d7dcae06
+  key: 016cb504bba4c06d23a6122b2a8680ea709b34cefb7faed16d146adc2089cbf0
   new_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
-    +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement.'
+    +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is a recount of the same
+    images from cycles 2–3, not a replication of the effect and not a rate measurement.'
   new_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
-    %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Скорость не измерялась.'
+    %, а 377 полей, для которых есть и запись в файле слепой оценки ИИ, — +84,04 %. Это пересчёт тех же снимков циклов 2–3,
+    а не повторение эффекта; скорость не измерялась.'
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
 - id: hyperbolic-saccharomyces.reanalysis-mix
   class: added
@@ -5035,16 +5043,18 @@ entries:
   status:
   - stated
   - stated
-  key: d2659a05933755d10a52a1dbc09b0d874ab89421d213fef2b0a71db89ce70dae
-  new_en: The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised
-    product; it gives no source for the test.
-  new_ru: В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых;
-    источник теста не указан.
+  key: a70834d823b182eaa813afd15db445cc54706b8d3cc73fc56589c84690aa221f
+  new_en: The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for
+    ways to invade dreams, and a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no
+    source for the test.
+  new_ru: В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться
+    в сны, и тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
   withheld: true
-  reason_en: The year and document type that the interview does not give were removed; this does not withdraw concerns about
-    such advertising.
-  reason_ru: Убраны год и вид документа, которых нет в интервью; опасений по поводу такой рекламы это не отменяет.
+  reason_en: 'The year and the words "open letter" are removed: the interview speaks of an essay and gives no year. This does
+    not withdraw concerns about such advertising.'
+  reason_ru: 'Убраны год и слова «открытое письмо»: в интервью названо эссе, год не указан. Опасений по поводу такой рекламы
+    это не отменяет.'
 - id: press-2025-09-17-habr-gfs-hackathon.what
   class: clarified
   by: editor
@@ -5277,11 +5287,12 @@ entries:
   status:
   - proven
   - proven
-  key: 3b3bf6dcc6c47160a527c2ca8fbc013eabe11c516f3eaf8344ea901f8c940d64
+  key: 7ebf6829a0fb4b47d7c2935cf854b25526d23f1e6e21af0a7c32f9c3b44ca689
   old_en: The yeast effect appears in two of three cycles; the first cycle reverses it.
   old_ru: Эффект на дрожжах — в 2 из 3 циклов; в первом цикле порядок обратный.
-  new_en: The yeast CH17 figure of +83% applies to two of three cycles. Cycle 1 reverses the order.
-  new_ru: Для дрожжей показатель CH17 +83% относится к двум из трёх циклов. В первом порядок обратный.
+  new_en: The yeast CH17 figure of +83% is a difference in image cell counts from two of three cycles. Cycle 1 reverses the
+    order.
+  new_ru: Для дрожжей показатель CH17 +83% — разница в счёте клеток на снимках в двух из трёх циклов. В первом порядок обратный.
   source: https://doi.org/10.66082/asrp-2026-003
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
   class: weakened
@@ -5714,11 +5725,11 @@ entries:
   status:
   - open
   - open
-  key: 2c401dc035eae0c111def5edd92348a9fa55367fdc78da2d1b7a4d9d054b36d5
+  key: 0713fbd2be9b4f9ed85156f3c8503efe48b044ddffa55e29aeb3b5767402c8c9
   new_en: 'Not for outside use (status: open): In the 17 November 2021 interview the founder called all dreams prophetic.
-    The register found no support for that claim.'
+    The register found no support for that claim. ASRP''s own 2024 paper (ten rows) shows no significant coefficient.'
   new_ru: 'Не для внешнего использования (статус: открыто): В интервью 17.11.2021 основатель назвал все сны вещими. В реестре
-    подтверждения этому не найдено.'
+    подтверждения этому не найдено. Собственная статья ASRP 2024 года (десять строк) не показывает значимого коэффициента.'
   source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:41
 - id: public-claims.asrpart-canvas-valuations-2024
   class: clarified
@@ -6001,13 +6012,14 @@ entries:
   status:
   - open
   - open
-  key: dc4e712e2c6d103f5490957f60301a89a88cb1d5a5d4bd4a2b17838cb42a7549
+  key: f944e0a19e294369ff609d7190d4b47fa1c0dbfb71f67ba3336f18436fd45215
   new_en: 'Not for outside use (status: open): ASRP materials claim a lucid dream can rejuvenate the body or recover lost
     memory; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP study measuring this
-    is in memory. Never repeat.'
+    is in memory. Two sleep specialists quoted in the same article are cautious. Never repeat.'
   new_ru: 'Не для внешнего использования (статус: открыто): Материалы ASRP утверждают, что осознанный сон может омолодить
     тело или вернуть утраченную память; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований
-    ASRP, где это измеряли, в памяти нет. Не повторять.'
+    ASRP, где это измеряли, в памяти нет. Два специалиста по сну, чьи слова приведены в той же статье, высказываются осторожно.
+    Не повторять.'
   source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:17
 - id: public-claims.media-13-languages-100-articles
   class: value_fixed
@@ -6435,17 +6447,20 @@ entries:
   status:
   - stated
   - stated
-  key: 1624da8cf753d03328a865a06bac3659bd68f0a834c6ffb1ad21fe548dd0b7b0
+  key: c2fb1dc2d70f636ecc70dac8e538b58a5e174868701f73f6f38380b53e9e6edb
   old_en: Small studies tend to overstate effects (Button et al., 2013); ASRP's pilots are small, so their effects need a
     larger blinded test.
   old_ru: Малые исследования завышают эффекты (Button и др., 2013); пилоты ASRP малы, их эффекты требуют большей слепой проверки.
-  new_en: Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies
-    to ASRP's small pilots too.
-  new_ru: По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта
-    могут быть завышены. Это относится и к малым пилотам ASRP.
+  new_en: 'Button et al. (2013) report that low power in small neuroscience studies can inflate effect estimates. This applies
+    to ASRP''s small pilots too: a significant result there is less likely to reflect a true effect.'
+  new_ru: 'По обзору Button и др. (2013), при низкой статистической мощности в малых нейронаучных исследованиях оценки эффекта
+    могут быть завышены. Это относится и к малым пилотам ASRP: значимый результат в них с меньшей вероятностью отражает настоящий
+    эффект.'
   source: https://doi.org/10.1038/nrn3475
-  reason_en: The finding is limited to low power in small neuroscience studies, where estimates can be inflated.
-  reason_ru: Вывод ограничен низкой мощностью в малых нейронаучных исследованиях, где оценки могут быть завышены.
+  reason_en: The finding is limited to low power in small neuroscience studies; the call for a larger blinded test of ASRP's
+    pilots is no longer given.
+  reason_ru: Вывод ограничен низкой мощностью в малых нейронаучных исследованиях; фраза о том, что пилотам ASRP нужна большая
+    слепая проверка, снята.
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.finding
   class: value_fixed
   by: editor
@@ -6454,11 +6469,6 @@ entries:
   - proven
   - proven
   key: 68dadcec9daa2c3a4e8e7a287a8fe3128bad0061e17c8500ed734e599e9b0441
-  old_en: In a sleep laboratory, about half of unselected participants reported a lucid dream after being woken for an hour
-    of practice, and about a quarter confirmed it with an agreed eye signal; one in eleven did so after just reading (Erlacher
-    & Stumbrys, 2020).
-  old_ru: В лаборатории сна около половины обычных участников сообщили об осознанном сне после часа практики при ночном пробуждении,
-    около четверти подтвердили его условным сигналом глазами (Erlacher & Stumbrys, 2020).
   new_en: In a sleep-laboratory study (Erlacher & Stumbrys, 2020), after waking at 6 hours and 30 or 60 minutes of practice,
     the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading,
     1 of 11 reported one and none was verified.
@@ -6468,6 +6478,7 @@ entries:
   source: https://doi.org/10.3389/fpsyg.2020.01383
   reason_en: Practice lasted 30 or 60 minutes, not always an hour; one of the three MILD groups had lower rates, 36% and 14%.
   reason_ru: 'Практика длилась 30 или 60 минут, а не всегда час; в одной из трёх групп MILD доли были ниже: 36% и 14%.'
+  withheld: true
 - id: ref-erlacher-stumbrys-2020-wbtb-mild.reading
   class: value_fixed
   by: editor
@@ -6476,8 +6487,6 @@ entries:
   - stated
   - stated
   key: cae94aa44088fb60ab99f19c43d0efdc320f38e134eccf4ef2f35cc4884d8071
-  old_en: 'Erlacher and Stumbrys (2020): small groups, one night each; quote rates with that caveat.'
-  old_ru: 'Erlacher, Stumbrys (2020): малые группы, одна ночь; цифры приводить с этой оговоркой.'
   new_en: 'Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each,
     the control group (11) two nights with a break; quote rates with that caveat.'
   new_ru: 'Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в
@@ -6485,6 +6494,7 @@ entries:
   source: https://doi.org/10.3389/fpsyg.2020.01383
   reason_en: The paper shows one night for each MILD group and two nights for the control group of 11.
   reason_ru: По статье в каждой группе MILD была одна ночь, а в контрольной из 11 человек две.
+  withheld: true
 - id: ref-french-2001-crystal-power.finding
   class: weakened
   by: editor
@@ -6606,14 +6616,13 @@ entries:
   - stated
   - stated
   key: 8f4a5a8e4d33fa067d054543e499dbab820462e7323ec309057433ef7b078542
-  old_en: LaBerge 2000 is a commentary; the experiment is LaBerge et al. 1981.
-  old_ru: LaBerge 2000 — комментарий; сам эксперимент — LaBerge и др., 1981.
   new_en: The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
   new_ru: Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др.,
     1981.
   source: https://doi.org/10.1017/S0140525X00574020
   reason_en: The publisher lists the 2000 item as a Brief Report; the experiment is cited to the 1981 paper.
   reason_ru: Издатель относит публикацию 2000 года к кратким сообщениям; для эксперимента ссылка дана на статью 1981 года.
+  withheld: true
 - id: ref-pavlov-2020-vacuum-diode.finding
   class: weakened
   by: editor
@@ -6661,18 +6670,20 @@ entries:
   status:
   - proven
   - proven
-  key: ce6e647e0ab3f486041c4c7bc73c3f2e97006b06363df3ad683e9250a3a91abf
+  key: dd3af6578e70b8551e7aa0fff545a2f3bebe4270c6cdc111810e2f17b9720432
   old_en: A physicist's calculation found that quantum states in the brain would fall apart about ten billion times too fast
     to matter for thought (Tegmark, 2000); the authors of the quantum-consciousness theory dispute the numbers.
   old_ru: Расчёт физика показал, что квантовые состояния в мозге распадаются примерно в десять миллиардов раз быстрее, чем
     нужно для мышления (Tegmark, 2000); авторы квантовой теории сознания эти числа оспаривают.
-  new_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. Hagan,
-    Hameroff and Tuszynski disputed them in a 2002 reply.
-  new_ru: По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Хаган,
-    Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года.
+  new_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The
+    paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski
+    disputed them in a 2002 reply.
+  new_ru: 'По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод
+    статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили
+    эти оценки в ответе 2002 года.'
   source: https://doi.org/10.1103/PhysRevE.61.4194
-  reason_en: The single ratio and the conclusion about thought are replaced by the ranges Tegmark estimated.
-  reason_ru: Единое соотношение и вывод о мышлении заменены диапазонами, которые оценил Тегмарк.
+  reason_en: The single ratio is replaced by the ranges Tegmark estimated.
+  reason_ru: Единое соотношение заменено диапазонами, которые оценил Тегмарк.
 - id: research-hub.current-status
   class: added
   by: script
@@ -7976,7 +7987,7 @@ entries:
   reason_ru: Из русской формулировки убраны десять стадий, их сохранённые результаты и проверка рассказа Лазара по открытым
     источникам.
 - id: uap-reverse-engineering.s-uap-4
-  class: clarified
+  class: weakened
   by: editor
   external: caveat
   status:
@@ -7991,6 +8002,10 @@ entries:
   new_ru: Функция артефакта, «биометалл» и переменная радиоактивность известны только со слов директора программы; результатов
     SEM, XRF и гамма-измерений в репозитории нет. Оценка ИИ «био/органика» — 0,98 на фрагменте фото и 0,89 на полном снимке.
   source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:124
+  reason_en: The absence of measurements is now stated only for the repository; the properties still rest on the programme
+    director's word.
+  reason_ru: Отсутствие измерений теперь указано только для репозитория; свойства по-прежнему известны лишь со слов директора
+    программы.
 - id: uap-reverse-engineering.s-uap-5
   class: value_fixed
   by: editor
