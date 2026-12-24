@@ -98,8 +98,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Table 2 compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000."
-  say_ru: "Таблица 2 сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов."
+  say_en: "Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000."
+  say_ru: "Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов."
   supersedes: pub-banchenko-market.device-comparison-table@2026-11-20
   origin: agent:2026-11-20
   amount_public: true

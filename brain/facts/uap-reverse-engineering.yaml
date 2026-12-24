@@ -139,8 +139,8 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: 'no'
-  say_en: "The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat."
-  say_ru: "Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой."
+  say_en: "The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the previous README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat."
+  say_ru: "Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в прежнем README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой."
   ledger: UAP-1
   supersedes: uap-reverse-engineering.oq-uap-1@2026-11-19
   verified_by: provenance-auditor

@@ -120,8 +120,8 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: caveat
-  say_en: "The repository contains no fermentation, gas, OD600 or kinetics data. LME was not run."
-  say_ru: "В репозитории нет данных о ферментации, газе, OD600 и кинетике. LME не запускали."
+  say_en: "The yeast study repository contains no fermentation, gas, OD600 or kinetics data. LME was not run."
+  say_ru: "В репозитории исследования дрожжей нет данных о ферментации, газе, OD600 и кинетике. LME не запускали."
   ledger: S-SAC-3
   supersedes: hyperbolic-saccharomyces.s-sac-3@2026-11-19
 - id: hyperbolic-saccharomyces.s-sac-4
@@ -194,16 +194,14 @@ facts:
   ledger: SAC-1
   supersedes: hyperbolic-saccharomyces.oq-sac-1@2026-11-19
 - id: hyperbolic-saccharomyces.oq-sac-2
-  claim: README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB
-    + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are
-    software IDs, not frequencies'.
+  claim: "earlier README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 % MB + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers are software IDs, not frequencies'."
   status: open
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: 'no'
-  say_en: "The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat."
-  say_ru: "README по дрожжам пишет «reproducible», а отчёт — «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой."
+  say_en: "The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat."
+  say_ru: "Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой."
   ledger: SAC-2
   supersedes: hyperbolic-saccharomyces.oq-sac-2@2026-11-19
 - id: hyperbolic-saccharomyces.oq-sac-3
@@ -398,8 +396,8 @@ facts:
   as_of: '2026-06-09'
   checked: '2026-12-24'
   external: caveat
-  say_en: "At 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias."
-  say_ru: "При 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки."
+  say_en: "In the yeast study at 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias."
+  say_ru: "В опыте с дрожжами при 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки."
   supersedes: hyperbolic-saccharomyces.llm-median-crosscheck@2026-06-09
   origin: agent:2026-11-20
 - id: hyperbolic-saccharomyces.morphometry-area
@@ -493,8 +491,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "In cycle 1 CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3."
-  say_ru: "В цикле 1 по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3."
+  say_en: "In cycle 1 of the yeast study CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3."
+  say_ru: "В цикле 1 опыта с дрожжами по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3."
   supersedes: hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20
   origin: agent:2026-11-20
   also:

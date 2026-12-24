@@ -35,7 +35,7 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility."
-  say_ru: "По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью."
+  say_en: "According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind), sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility."
+  say_ru: "По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года — двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью."
   supersedes: ref-french-2001-crystal-power.finding@2026-11-20
   origin: agent:2026-11-20

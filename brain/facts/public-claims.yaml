@@ -85,12 +85,13 @@ facts:
   status: open
   source: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
   also:
+  - sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:15
   - sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:11-13
   as_of: '2024-01-10'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory."
-  say_ru: "Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет."
+  say_en: "ASRP materials state that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly people; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory."
+  say_ru: "Материалы ASRP утверждают, что кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых людей; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет."
   supersedes: public-claims.pineal-calcification-insomnia-2024@2024-01-10
   origin: agent:2026-11-21
   basis: press
@@ -818,8 +819,7 @@ facts:
   refs:
   - asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
 - id: public-claims.named-companies-uap-2025
-  claim: 'Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) "continue reverse
-    engineering UAP technologies".'
+  claim: "Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) are said to continue reverse engineering UAP technologies."
   status: open
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-272
   as_of: '2025-08-10'
@@ -860,8 +860,8 @@ facts:
   as_of: '2025-12-09'
   checked: '2026-12-24'
   external: 'no'
-  say_en: "The editorial note interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended."
-  say_ru: "Редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка."
+  say_en: "The editorial note to the December 2025 ASRP.media Dubna article interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended."
+  say_ru: "В примечании к статье ASRP.media о Дубне (декабрь 2025) редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка."
   supersedes: public-claims.dubna-psycholinguistic-note-2025@2025-12-09
   origin: agent:2026-11-21
   basis: ASRP media

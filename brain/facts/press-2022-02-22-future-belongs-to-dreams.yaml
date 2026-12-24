@@ -28,7 +28,7 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match."
+  say_en: "An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match."
   say_ru: "В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение."
   supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18
   origin: agent:2026-11-20

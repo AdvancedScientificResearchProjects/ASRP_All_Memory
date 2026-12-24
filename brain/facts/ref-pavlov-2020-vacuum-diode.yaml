@@ -31,8 +31,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The authors call the Terek-2 results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results were not independently checked in this review."
-  say_ru: "Авторы называют результаты опытов на Терек-2 предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21» в этом обзоре независимо не проверяли."
+  say_en: "The authors of a 2020 paper on experiments at the Terek-2 electron accelerator call the results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results it reproduces were not independently checked in this review."
+  say_ru: "Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» называют результаты предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21», которые она воспроизводит, в этом обзоре независимо не проверяли."
   supersedes: ref-pavlov-2020-vacuum-diode.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-pavlov-2020-vacuum-diode.reading

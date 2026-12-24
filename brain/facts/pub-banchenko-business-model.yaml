@@ -35,7 +35,7 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Crossref lists the work as an OSF preprint dated 27 June 2024. The server itself does not conduct peer review."
-  say_ru: "В Crossref работа зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования не проводит."
+  say_en: "Crossref lists \"The Banchenko Business Model\" as an OSF preprint dated 27 June 2024. The server itself does not conduct peer review."
+  say_ru: "В Crossref работа «The Banchenko Business Model» зарегистрирована как препринт OSF от 27.06.2024. Сам сервер рецензирования не проводит."
   supersedes: pub-banchenko-business-model.osf-preprint-registered-2024-06-27@2026-11-20
   origin: agent:2026-11-20

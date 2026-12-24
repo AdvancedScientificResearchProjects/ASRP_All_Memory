@@ -123,8 +123,8 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: ok
-  say_en: "In one blind run Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded."
-  say_ru: "В одном слепом прогоне Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено."
+  say_en: "In one blind run on blood-plasma photos Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded."
+  say_ru: "В одном слепом прогоне по фото плазмы крови Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено."
   ledger: S-BLP-2
   supersedes: hyperbolic-blood-plasma.s-blp-2@2026-11-19
 - id: hyperbolic-blood-plasma.s-blp-3
@@ -135,8 +135,8 @@ facts:
   as_of: 2026-11-19
   checked: '2026-12-24'
   external: ok
-  say_en: "No CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops."
-  say_ru: "На 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез."
+  say_en: "In the blood-plasma study no CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops."
+  say_ru: "В исследовании плазмы крови на 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез."
   ledger: S-BLP-3
   supersedes: hyperbolic-blood-plasma.s-blp-3@2026-11-19
 - id: hyperbolic-blood-plasma.s-blp-4

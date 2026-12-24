@@ -50,8 +50,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The article says Docling was explored while automating manuscript submissions for ASRP.science."
-  say_ru: "По статье, Docling изучали при автоматизации подачи рукописей в ASRP.science."
+  say_en: "A school article says Docling was explored while automating manuscript submissions for ASRP.science."
+  say_ru: "По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science."
   supersedes: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
@@ -98,8 +98,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The review proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment."
-  say_ru: "Обзор предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет."
+  say_en: "A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment."
+  say_ru: "Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет."
   supersedes: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims

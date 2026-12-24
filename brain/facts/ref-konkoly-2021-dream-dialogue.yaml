@@ -26,8 +26,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The abstract reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked."
-  say_ru: "По аннотации, в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали."
+  say_en: "The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked."
+  say_ru: "По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали."
   supersedes: ref-konkoly-2021-dream-dialogue.finding@2026-11-20
   origin: agent:2026-11-20
 - id: ref-konkoly-2021-dream-dialogue.asrp-use

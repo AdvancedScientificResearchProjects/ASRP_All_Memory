@@ -14,8 +14,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice, in four cycles."
-  say_ru: "Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой, в четыре цикла."
+  say_en: "Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles."
+  say_ru: "Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре."
   supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
@@ -310,8 +310,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: "The lecture says a brief light pulse is enough to interrupt melatonin production."
-  say_ru: "Лекция утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина."
+  say_en: "A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production."
+  say_ru: "Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина."
   supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
@@ -375,8 +375,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "The lecture names four states: waking, sleep, lucid dreaming and a \"magical\" one. Its adrenochrome biochemistry is unsupported; do not repeat it."
-  say_ru: "Лекция называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять."
+  say_en: "The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a \"magical\" one. Its adrenochrome biochemistry is unsupported; do not repeat it."
+  say_ru: "Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять."
   supersedes: art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.adrenochrome-conspiracy-passage

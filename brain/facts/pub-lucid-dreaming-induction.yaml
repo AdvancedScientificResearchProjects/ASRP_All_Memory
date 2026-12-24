@@ -214,8 +214,8 @@ facts:
   checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: 'no'
-  say_en: "Tables 1 and 2 print participant names alongside data. Do not reproduce the names or Tables 1-3."
-  say_ru: "В таблицах 1 и 2 напечатаны имена участников рядом с данными. Имена и таблицы 1–3 не воспроизводить."
+  say_en: "Tables 1 and 2 of the lucid-dreaming induction paper print participant names alongside data. Do not reproduce the names or Tables 1-3."
+  say_ru: "В таблицах 1 и 2 статьи об индукции осознанных снов напечатаны имена участников рядом с данными. Имена и таблицы 1–3 не воспроизводить."
   supersedes: pub-lucid-dreaming-induction.participant-table-names@2026-11-20
   origin: agent:2026-11-20
 - id: pub-lucid-dreaming-induction.licence-cc-by

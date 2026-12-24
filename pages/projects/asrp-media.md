@@ -24,7 +24,7 @@ visibility: public
 Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
 
 ## How it came to be (chronology)
-- **2023: lucid dreams.** 20 of 29 mirrored articles are dated 2023, mostly on sleep and lucid dreams [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
+- **2023: lucid dreams.** 20 of the 29 mirrored articles that carry a date are from 2023, mostly on sleep and lucid dreams [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster).
 - **2024-10 to 2025-12: deep-tech.** forecasting idea [f:asrp-media.you-have-match-2024-10-06](../../docs/facts/asrp-media.md#asrp-media.you-have-match-2024-10-06); ASRPART interview
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18); hyperbolic fields [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12); UAP interview
   [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); BlockJam [f:asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10); Dubna [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
