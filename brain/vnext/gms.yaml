@@ -8,10 +8,58 @@ metadata:
   entity: gms
   visibility: public
 sources:
+  s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4: https://doi.org/10.33140/JIBF.03.01.03
   s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184: sources/research-hub/metadata.yaml:518
 statements:
+- id: gms.concept-flow-only-entry-runs
+  revision: 6408de3a3b9ed1f6cea78d9b5717d10de352abb2ecc7bd1989d9e1c00368b181
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first
+      step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
+    status: stated
+    external: caveat
+    say_en: The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first
+      step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.
+    say_ru: Карта экосистемы рисует GMS как схему из восьми шагов (на второй квартал 2026 года), где работает только первый
+      — пользователь в боте Arcanum12th; дальнейшие шаги помечены как концепция, разработка, план или цель.
+  qualifiers:
+    as_of: '2026-06-30'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-fba69ae731cef099ac7d36cb863f85ca58010556cad0a94f01498aa537d94f27
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: gms.definition
   revision: bf56d514f3bebf7a7e1c8449e6411394137e5ca29346a05724ff3695a7db8d5d
   order:
@@ -122,4 +170,4 @@ statements:
       (round 4 narrowing): RU term aligned with EN: the source calls the document a white paper (claim and publication id),
       RU said "architecture document". Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:506 -> 518'
-checksum: 363a6eeef1207c104431e70ab6441ae20459255c5e98882d27af6fac5deeb147
+checksum: ef2215e0b994d253a703b86ea8c9328064fbc6ea1bbadb5042016b76dbf9b851

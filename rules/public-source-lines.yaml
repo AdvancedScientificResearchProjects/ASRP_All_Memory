@@ -58,6 +58,7 @@ files:
     ? documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md
     : blank: 2,4,6,8,10,12,14,18,20,22,24,27,29,31,33
       n: 34
+    documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml: 25
     documents/lucid-dreams-neurophysiological-research-methods/content.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28
       n: 29
@@ -95,6 +96,9 @@ files:
     documents/you-have-match/content.en.md:
       blank: 2,4,12,14,16,18,22,24,26,28,30,32,34,36,38,40,42,44,46,48,56,58,60,62,70,72,74,76,78,82,84,86,88,90,92,94,96,100,102,104,106,108,110,112,114,118,120,122,124,126,128,130,132,134,136,138,140,142,146,148,150,152,156
       n: 157
+    documents/you-have-match/content.ru.md:
+      blank: 2,4,12,14,16,18,22,24,26,28,30,32,34,36,38,40,42,44,46,48,56,58,60,62,70,72,74,76,78,82,84,86,88,90,92,94,96,100,102,104,106,108,110,112,114,118,120,122,124,126,128,130,132,134,136,138,140,142,146,148,150,152,156
+      n: 157
     documents/you-have-match/metadata.yaml: 63
     knowledge/README.md:
       blank: 2,4,6,15,18,20,25,27,29,31
@@ -104,6 +108,9 @@ files:
     : 92
     knowledge/manifest.yaml: 23
   ASRP_ASRP.press_Documents@1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6:
+    CHANGELOG.md:
+      blank: 2,5,7,19
+      n: 25
     README.md:
       blank: 2,4,6,8,10,12,14,17,19,21,24,27,29,31,42,44,46,48,50,52,54,56,61,63,65,67,69,71,73,87,89,91,93,95,97,99,101,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,146,148,151,153,155,157,159,161,168,170,172,176,178,180,186,188,190,192,202,204,206,208,210,212
       n: 213
@@ -118,6 +125,9 @@ files:
       n: 41
     knowledge/claims.yaml: 2011
     knowledge/manifest.yaml: 48
+    metadata.yaml:
+      blank: 4,14,27,30,37,60,68,75,83,89,97,103,105
+      n: 107
     press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42
       n: 43
@@ -146,11 +156,16 @@ files:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,27,29,31,33,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135
       n: 136
     press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/meta.yaml: 18
+    press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:
+      blank: 2,5,7,9,11,13,15,17,19
+      n: 20
+    press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/meta.yaml: 25
     press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml: 19
     press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128
       n: 129
     press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml: 18
+    press-mentions/frequent-interior-design-mistakes/meta.yaml: 28
     press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52
       n: 53
@@ -164,9 +179,11 @@ files:
     press-mentions/how-does-sleep-quality-affect-health/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,42,44,46,48
       n: 49
+    press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml: 25
     press-mentions/how-to-learn-lucid-dreaming/article.en.md:
       blank: 2,4,6,8,10,12,16,18,20,22,24,26,28,31,33,35,45,47,49,51,53
       n: 54
+    press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml: 26
     press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml: 19
     press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,48,50,52,54,56,60,62,64,66
@@ -175,17 +192,32 @@ files:
     press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20
       n: 21
+    press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml: 28
+    press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml: 27
+    press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90
+      n: 91
+    press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml: 27
+    press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md:
+      blank: 2,5,7,9,11,13,15,17
+      n: 18
     press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,39,41,43,45,47,49,51,53
       n: 54
     press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56
       n: 57
+    press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:
+      blank: 2,4
+      n: 85
     press-mentions/study-of-clear-dreams-in-russia/article.en.md:
       blank: 2,4,6,8,10,12,14,16
       n: 17
     press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml: 18
     press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml: 19
+    press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,33,35,37,39,42,44-45,47,49,51,53,55,57,59,61,63,67,69,71,73,75,77,79,81,83,85,87,89,93,95,97,99,101,103,105,107,109,111,113,115,117,119,121,123,126,128,130,132,134,136,138,140,142,145,147-148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,181,183,185,187,189,191,193,195,197,200,202,206,208,211,213,216,218,221,223,226,228,230
+      n: 231
     press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36
       n: 37
@@ -213,7 +245,11 @@ files:
     knowledge/claims.yaml: 423
     knowledge/documents/chrono-regulatory-hyperbolic-field.yaml: 274
     knowledge/manifest.yaml: 235
+    metadata.yaml: 159
   ASRP_Arcanum12th_Documents@8c9d2df19e2e84f397ba4410f35be7c88e0eb692:
+    CHANGELOG.md:
+      blank: 2,4,6,8,19,21,23
+      n: 40
     ? documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md
     : blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,176,178,180,182,184,186,188,190,192,194,196,198,200
       n: 201
@@ -291,6 +327,9 @@ files:
     documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:
       blank: 2,4,9,11,13,15,17,19,21,23,25,27,29,31,33,35,44,46,48,76,78,80,82,84,86,88,90,92,97,101,103,105,107,121,123,125,129,131,133,135,140,142,144,152,154,156,158,160,162,164,166,168,170,172,174,178,181,185,187,189,193,196,198,200,202,204,208,211,214,217,221,223,225,228,234,244,249,251,254,256,258,263,266,268,270,274,278,284,286,288,290,292,294,300,302,309,311,317,319,324,326,328,335,340,345,350,352,354,356,358,360,362,364,366,374,376,378,380,383,385,387,389,391,393,395,401,403,405,410,412,414,419,421,423,425,427,431,436,438,440,442,444,446,455,457,459
       n: 460
+    documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128,130,132,134,136,138,140,142,144,146,148,150,152,154,156,158,160,162,164,166,168,170,172,174,177,179,181,183,185,187,189,191,193,195,197,199,201,203,205,207,209,211,213,215,217,219,221,223,225,227,229,231,233,235,237,239,241
+      n: 242
     documents/know-your-caste/content.ru.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,75,77,79,81,83,85,87,89,91,93,95,97,99,101,103,105,107,109,111,113,115,117,119
       n: 120
@@ -303,6 +342,9 @@ files:
     documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90
       n: 91
+    documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,73,75,77
+      n: 80
     documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100,105,107,109,111,113,115,117,119,121,123,125,127,129,131,133,135,137,139,141,143,145,147,149,151,153,155
       n: 156
@@ -416,6 +458,9 @@ files:
     docs/MEDIA_AND_CHANNELS.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,32,34,36,38,40,42,44,46,48,50,52,77,131,133,135,139,141,149,151,153,155,157,159,161,163,165,167,186,188,190,192,194,204,206,208,210,212
       n: 224
+    docs/PARTNERSHIPS_AND_TERMS.md:
+      blank: 2,4,6,8,10,12,14,16,24,31,33,35,42,44,46,48,51,53,55,57
+      n: 68
     docs/PATHS_TO_MONEY_PRODUCTS.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,27,29,35,41,47,49,51,53,58,60,62,66,68,70,74,76,78,80,82,84,86,95,97,99,101,103,105,110,112,114,116,122,124,126,128,137,139,141,143,145,147,149,151,153,155,157,159,161,163,165,167,169,174,176,178,180
       n: 200
@@ -598,6 +643,9 @@ files:
     docs/families/hyperbolic-field.md:
       blank: 2,4,6,8,10,12,14,16,18,20,22,24,31,33,35,37,39,41,44,46,48,50
       n: 51
+    docs/studies/README.md:
+      blank: 2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,49,51,56,58,61,63,78,80,82,84
+      n: 85
     knowledge/argument.yaml: 384
     knowledge/claims.yaml: 224
     knowledge/findings.yaml: 18845
@@ -712,6 +760,7 @@ files:
     README.md:
       blank: 2,4,6,8,10,17,19,24,26,33,35,37,39,49,51,53
       n: 54
+    metadata.yaml: 55
     projects/ai-agent-platform/README.md:
       blank: 2,4,6,8,13,15,21,25,27,32,38,40,58,60,66
       n: 67

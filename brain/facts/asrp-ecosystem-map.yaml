@@ -1,6 +1,117 @@
 entity: asrp-ecosystem-map
 visibility: public
 facts:
+- id: asrp-ecosystem-map.not-verified-prototypes-recruitment-domain
+  claim: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
+    has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:186
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:195
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:199
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:179
+  as_of: '2026-11-17'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
+    has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+  say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что
+    у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен.'
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17
+  claim: On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook,
+    X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are
+    active.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:213
+  also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211
+  as_of: '2026-11-17'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook,
+    X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are
+    active.
+  say_ru: 17 ноября 2026 года открылись все 16 ссылок карты экосистемы на социальные каналы (6 TikTok, 5 YouTube, 2 Telegram,
+    Facebook, X, Instagram); страница ResearchGate отклонила автоматический запрос. Это показывает, что страницы есть, а не
+    что в них публикуют.
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified
+  claim: The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November
+    2026 marks this as not verified, with no saved answers.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:221
+  also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211
+  as_of: '2026-11-17'
+  checked: '2026-12-24'
+  external: 'no'
+  say_en: The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November
+    2026 marks this as not verified, with no saved answers.
+  say_ru: 'Карта экосистемы утверждает, что ChatGPT, Perplexity, Gemini и Claude цитируют исследования ASRP; её собственная
+    проверка от 17 ноября 2026 года помечает это как непроверенное: сохранённых ответов нет.'
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-ecosystem-map.site-crawl-composition-2026-12-01
+  claim: A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on
+    asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/VALUATION.md:224
+  also:
+  - sources/ecosystem-map/docs/VALUATION.md:227
+  - sources/ecosystem-map/docs/VALUATION.md:228
+  - sources/ecosystem-map/docs/VALUATION.md:229
+  as_of: '2026-12-01'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on
+    asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
+  say_ru: Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21
+    интервью на asrp.media, 20 учебных разделов, 8 открытых статей и 4 открытые страницы курсов на arcanum12th.education.
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-ecosystem-map.site-crawl-url-totals-disagree
+  claim: 'The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and
+    1,537 localized addresses (58 + 373 + 658 + 448), its total line says 1,448, the summary says 122 pages and 1,360 addresses,
+    and the data file gives 364 instead of 373 for asrp.science.'
+  status: open
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/docs/VALUATION.md:238
+  also:
+  - sources/ecosystem-map/docs/VALUATION.md:537
+  - sources/ecosystem-map/docs/VALUATION.md:235
+  - sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
+  as_of: '2026-12-01'
+  checked: '2026-12-24'
+  external: 'no'
+  say_en: 'The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and
+    1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one figure
+    until it is recounted.'
+  say_ru: 'У обхода четырёх сайтов ASRP от 1 декабря 2026 года нет единого итога: строки таблицы дают 134 страницы и 1537
+    адресов, итоговая строка — 1448, а сводка — 122 страницы и 1360 адресов. До пересчёта одну цифру не приводить.'
+  supersedes: null
+  origin: agent:2026-12-24
 - id: asrp-ecosystem-map.claims-vs-evidence-count
   claim: 'Thirteen detail pages each end with an evidence-status table; 121 rows are marked NOT VERIFIED (most: TRACK_RECORD
     15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10) and the pages

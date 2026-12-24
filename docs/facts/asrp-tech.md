@@ -20,6 +20,22 @@ The live asrp.tech about page (2026-11-21) carries an embedded audio player titl
 - **Говорить (RU):** На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-asrp-tech.contacts-address-404-2026-12-24"></a>
+<a id="asrp-tech.contacts-address-404-2026-12-24"></a>
+
+### `asrp-tech.contacts-address-404-2026-12-24`
+
+The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. Write to info@asrp.tech instead.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Author:** ASRP
+- **Publisher:** ASRP
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PARTNERSHIPS_AND_TERMS.md#L63
+- **Say (EN):** The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. Write to info@asrp.tech instead.
+- **Говорить (RU):** Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря 2026 года. Писать на info@asrp.tech.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
 <a id="f-asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 <a id="asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 

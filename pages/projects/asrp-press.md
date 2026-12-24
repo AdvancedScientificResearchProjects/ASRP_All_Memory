@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Press corpus about ASRP - outside press pieces as a knowledge corner**
 
-> Neuron `asrp-press` · kind `work` · 30 public facts (0 documented, 30 stated, 0 open, 0 refuted) in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-press` · kind `work` · 41 public facts (2 documented, 39 stated, 0 open, 0 refuted) in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#press-corpus-about-asrp--asrp-press)
 

@@ -1,6 +1,244 @@
 entity: asrp-press
 visibility: public
 facts:
+- id: asrp-press.forbes-column-names-asrp-2026-02-26
+  claim: A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage; the
+    passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted.
+  status: stated
+  provenance:
+    author: two guest authors
+    publisher: forbes.ru
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md:16
+  also:
+  - sources/press/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml:13
+  - https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+  as_of: '2026-02-26'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage; the
+    passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted.
+  say_ru: Гостевая колонка о социальном джетлаге на forbes.ru (26 февраля 2026) в одном месте ссылается на исследования сна
+    ASRP; ссылка ведёт на статью на tproger.ru. Колонка не об ASRP, сотрудники ASRP в ней не цитируются.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: Date and link read in the web-archive copy of 2026-02-28 on 2026-12-24 (datePublished 2026-02-26). A mention, not
+    a confirmation of the research.
+- id: asrp-press.ria-moon-phases-protocols-since-2021
+  claim: A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols
+    on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols.
+  status: stated
+  provenance:
+    author: RIA Novosti
+    publisher: RIA Novosti
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
+  also:
+  - https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+  as_of: '2025-06-20'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols
+    on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols.
+  say_ru: Справочный материал РИА Новости о фазах Луны (20 июня 2025) цитирует Дениса Банченко и сообщает, что ASRP с 2021
+    года ведёт протоколы об осознанных сновидениях и астрономических циклах. Самих протоколов в статье нет.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: 'Sentence compared with the web-archive copy of 2026-11-03 on 2026-12-24: same wording. It is not evidence of a link
+    between dreams and the moon.'
+- id: asrp-press.tproger-expert-roundup-2024-03-25
+  claim: A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who
+    says that ASRP's dream research began as a pet project.
+  status: stated
+  provenance:
+    author: Denis Banchenko (expert answer)
+    publisher: tproger.ru
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+  also:
+  - sources/press/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
+  - https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+  as_of: '2024-03-25'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who
+    says that ASRP's dream research began as a pet project.
+  say_ru: 'Подборка ответов экспертов о пет-проектах на tproger.ru (25 марта 2024) содержит комментарий Дениса Банченко: он
+    говорит, что исследование сновидений ASRP началось с пет-проекта.'
+  supersedes: null
+  origin: agent:2026-12-24
+  note: The web-archive copy of 2026-07-11 gives datePublished 2024-03-25; its title says 2025 while the address says 2024.
+    Experts send answers to the column themselves.
+- id: asrp-press.mospravda-chatgpt-comment-2023-02-08
+  claim: Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to an engineer of Kaspersky Lab, and
+    named Advanced Scientific Research Projects in full.
+  status: stated
+  provenance:
+    author: Moskovskaya Pravda
+    publisher: Moskovskaya Pravda
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+  also:
+  - sources/press/press-mentions/mospravda-chatgpt-2023-02-08/meta.yaml:6
+  - https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+  as_of: '2023-02-08'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to an engineer of Kaspersky Lab, and
+    named Advanced Scientific Research Projects in full.
+  say_ru: «Московская правда» 8 февраля 2023 года процитировала Дениса Банченко о ChatGPT рядом с инженером «Лаборатории Касперского»
+    и назвала Advanced Scientific Research Projects полностью.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: Wording compared with the web-archive copy of 2026-08-17 on 2026-12-24.
+- id: asrp-press.izvestia-geomagnetic-comment-2024-09-04
+  claim: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
+    Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+  status: stated
+  provenance:
+    author: Izvestia
+    publisher: Izvestia
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml:14
+  also:
+  - sources/press/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml:13
+  - sources/press/press-mentions/magnetic-storms-september-2024-izvestia/README.md:18
+  as_of: '2024-09-04'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
+    Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+  say_ru: «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности под названием «Перспективные
+    Научно-Исследовательские Разработки (ПНИР)»; имени ASRP в тексте нет.
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-press.decornews-hoff-same-wording
+  claim: Two interior-design pages, DecorNews (25 July 2023) and the Hoff store blog (10 September 2026), attribute red-light
+    research to ASRP with the same misspelled journal name. The press archive considers copying likely, so they are not two
+    independent sources.
+  status: stated
+  provenance:
+    author: ASRP press archive
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/frequent-interior-design-mistakes/meta.yaml:14
+  also:
+  - sources/press/press-mentions/frequent-interior-design-mistakes/meta.yaml:5
+  - sources/press/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml:14
+  - sources/press/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml:5
+  as_of: '2026-12-14'
+  checked: '2026-12-24'
+  external: 'no'
+  say_en: Two interior-design pages, DecorNews (25 July 2023) and the Hoff store blog (10 September 2026), attribute red-light
+    research to ASRP with the same misspelled journal name. The press archive considers copying likely, so they are not two
+    independent sources.
+  say_ru: Две страницы об интерьере, DecorNews (25 июля 2023) и блог магазина Hoff (10 сентября 2026), приписывают ASRP исследование
+    красного света с одинаковой опечаткой в названии журнала. Архив прессы считает копирование вероятным, поэтому это не два
+    независимых источника.
+  supersedes: null
+  origin: agent:2026-12-24
+  note: The pages do not show the research and do not support any effect of red light.
+- id: asrp-press.public-release-1-0-0-and-licence
+  claim: The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under
+    CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP.
+  status: proven
+  source: sources/press/CHANGELOG.md:6
+  also:
+  - sources/press/metadata.yaml:77
+  - sources/press/metadata.yaml:78
+  - sources/press/metadata.yaml:79
+  as_of: '2026-12-19'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under
+    CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP.
+  say_ru: Архив прессы вышел публично версией 1.0.0 19 декабря 2026 года. Собственные материалы ASRP в нём — под CC BY 4.0,
+    код — под MIT; тексты третьих лиц ASRP не лицензирует.
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-press.entries-full-text-and-own-split
+  claim: Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP publications,
+    4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms.
+  status: proven
+  source: sources/press/metadata.yaml:43
+  also:
+  - sources/press/metadata.yaml:44
+  - sources/press/metadata.yaml:50
+  - sources/press/metadata.yaml:51
+  as_of: '2026-12-19'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP publications,
+    4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms.
+  say_ru: Из 61 записи архива прессы полный русский текст есть у 28, у 33 только карточка. Из 25 публикаций ASRP 4 вышли на
+    собственных каналах, 21 написана авторами ASRP на сторонних площадках.
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-press.habr-cto-articles-dates
+  claim: 'The press archive dates six Habr articles by ASRP''s CTO: Google ADK interface (4 August 2025), Docling (9 August
+    2025), exam agent (1 September 2025), Voice AI on Jambonz (21 October 2025), agent infrastructure (26 October 2025) and
+    LM Studio (28 February 2026). They are ASRP''s own publications.'
+  status: stated
+  provenance:
+    author: ASRP's CTO
+    publisher: habr.com
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/meta.yaml:5
+  also:
+  - sources/press/press-mentions/how-to-integrate-google-adk-with-custom-interface/meta.yaml:5
+  - sources/press/press-mentions/docling-in-working-with-texts-languages-and-knowledge/meta.yaml:5
+  - sources/press/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml:5
+  - sources/press/press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/meta.yaml:5
+  - sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/meta.yaml:5
+  as_of: '2026-12-14'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The press archive dates six Habr articles by ASRP''s CTO: Google ADK interface (4 August 2025), Docling (9 August
+    2025), exam agent (1 September 2025), Voice AI on Jambonz (21 October 2025), agent infrastructure (26 October 2025) and
+    LM Studio (28 February 2026). They are ASRP''s own publications.'
+  say_ru: 'Архив прессы датирует шесть статей технического директора ASRP на Хабре: интерфейс для Google ADK (4 августа 2025),
+    Docling (9 августа 2025), агент-экзаменатор (1 сентября 2025), Voice AI на Jambonz (21 октября 2025), инфраструктура агентов
+    (26 октября 2025), LM Studio (28 февраля 2026). Это собственные публикации ASRP.'
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-press.lm-studio-braintools-reprint
+  claim: 'The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint of the Habr article of the same
+    date: one text on two sites.'
+  status: stated
+  provenance:
+    author: ASRP's CTO
+    publisher: braintools.ru
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:12
+  as_of: '2026-02-28'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: 'The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint of the Habr article of the same
+    date: one text on two sites.'
+  say_ru: 'Руководство по LM Studio на braintools.ru (28 февраля 2026) — перепечатка агрегатором статьи с Хабра от той же
+    даты: один текст на двух площадках.'
+  supersedes: null
+  origin: agent:2026-12-24
+- id: asrp-press.dzen-founder-column-2025-05-07
+  claim: Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel on
+    7 May 2025. It is an own publication, not outside coverage.
+  status: stated
+  provenance:
+    author: Denis Banchenko
+    publisher: dzen.ru
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:5
+  also:
+  - sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:13
+  as_of: '2025-05-07'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel on
+    7 May 2025. It is an own publication, not outside coverage.
+  say_ru: Денис Банченко опубликовал колонку об исследованиях осознанных снов и представлениях о сознании на своём канале
+    в «Дзене» 7 мая 2025 года. Это собственная публикация, а не внешнее освещение.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: asrp-press.k-corpus-2026-12-12
   claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
     status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20, unresolved

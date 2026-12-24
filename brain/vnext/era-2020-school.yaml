@@ -8,6 +8,8 @@ metadata:
   entity: era-2020-school
   visibility: public
 sources:
+  s-1a4ca218e38cb6d2e79cc12f3e61f8ac4f39870f41eb6f5b612ff5171421d082: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md:123
+  s-dfce6344bea5ab03bc7a1b0c0afd44be0ee9fde0fa2756bb7b1b807edf40e92e: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml:8
   s-f899f88bea0f3f1b29a25007972a32f6299f0624c2eba41fa8c2d0b68be4aeff: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:139
   s-90bb7743c84d29b221fd3a9fe5f2bb73bee266bc1234de7dc1b2f6b33a6f486c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
   s-050ba142c534b7d63d58e8222b0ea83c96671248cc82b54da844636a59c45046: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:165
@@ -28,6 +30,61 @@ sources:
   s-8dd17c4fe3a29af0d9bc95f99b43d13d9f2cd9e0f5d64f00f49cfeb0c4ebe9ac: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:117
   s-0c4e0263335e3bac081c56a9b82de249c7752711c278ba67cc9965522774c9b6: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:43
 statements:
+- id: era-2020-school.extrasensory-course-february-2020
+  revision: 5def570a233dbf1e64684f364a60bb4f425eee83883f659689fbe1a3a2e2067c
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
+      February 2020: the earliest dated school event recorded here.'
+    status: stated
+    external: caveat
+    say_en: 'A school text dated 3 December 2020 lists a past course, "Fundamentals of extrasensory perception", held on 7-9
+      February 2020: the earliest dated school event recorded here.'
+    say_ru: Текст школы от 3 декабря 2020 года называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020
+      года — самое раннее датированное мероприятие школы в этой памяти.
+  qualifiers:
+    as_of: '2020-02-09'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-1a4ca218e38cb6d2e79cc12f3e61f8ac4f39870f41eb6f5b612ff5171421d082
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-dfce6344bea5ab03bc7a1b0c0afd44be0ee9fde0fa2756bb7b1b807edf40e92e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Denis Banchenko
+      publisher: Arcanum12th school
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: era-2020-school.first-gates-course-2020
   revision: 00b4031df7457d4451b45e40bd4a88e6b501b207ec69cba1f74b9aaeb0eeeb31
   order:
@@ -516,4 +573,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 8abc9a781d2f772b1b206e83eb0bc897fd8063bd55e7b7f06ccfc89949e96d39
+checksum: 980a40e0618010eb3dd7b567ee8513c1e304cf91b50b3017c049b2824ead616b

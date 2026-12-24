@@ -8,6 +8,20 @@ metadata:
   entity: engineering-portfolio
   visibility: public
 sources:
+  s-381b364fb11f7a6af539f40bbd4da65d13877540a4d4768f406fd75be5641932: sources/engineering-portfolio/metadata.yaml:28
+  s-97ac6556827dc247d2fd594d38f717efcf54cece6cb17d80745f18f3073da2ed: sources/engineering-portfolio/metadata.yaml:29
+  s-92db9372609c2710efc1d220a363cfa0703c9321cbb48aff76171a2d79126f4b: sources/engineering-portfolio/metadata.yaml:26
+  s-0b3bf2d9979b13e3ae1907fea8fe6b7e122baccc76dd8b7266b711601e4cc7de: sources/engineering-portfolio/projects/ai-agent-platform/README.md:49
+  s-2ede090d8f1182a504c2c4bdf1238cdd602e50667323d34f7bae235edea1a97e: sources/engineering-portfolio/projects/ai-agent-platform/README.md:45
+  s-0935248c98ad8c887450f62858751610544fe0aa059685c27356a14ecee8484a: sources/engineering-portfolio/projects/ai-agent-platform/README.md:42
+  s-ef2b68fe17bb312b4d3fdb4eecacb8899d9d7f6eb64a30bfcfcff1e0436dd6f6: sources/engineering-portfolio/projects/ai-agent-platform/README.md:47
+  s-7b73bc2a61ec5eb9e70ad0c6b91c326cca5cec25cb16d6326489243a24c19897: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:7
+  s-59b5925e2a809ddb743736c7442465e7c3a0d78367ae137b792db7c6cc6ed0f5: sources/engineering-portfolio/metadata.yaml:44
+  s-847279e2b77ae39e618501329748ebbcb0eeae58afd917ebb5b70ae9651b0ad0: sources/engineering-portfolio/metadata.yaml:43
+  s-adf442feb10606eb105bccb2b843a30e0a4bf839bf89446f6a8bba8783ac05c3: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:145
+  s-d93fb969ac27bab8f6762412b4a6a9eddf84f0dcf7b325c9a96bb8999c0cfd80: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:147
+  s-529d3ca43408ee178f821b6619fb1729a6212dd4f10a1d583e2c95269f83b446: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:149
+  s-22ed1d3c462dc0c369ddf01c380430578de968925e89bdc90c806ba3722da56b: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:202
   s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9: sources/engineering-portfolio/README.md:7
   s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348: sources/engineering-portfolio/README.md:9
   s-464ed4763252c24a589eefe42c9be1680189947c65c9494cc4aa8d82317ddf30: sources/engineering-portfolio/projects/ai-agent-platform/README.md:61-63
@@ -20,6 +34,318 @@ sources:
   s-b949f50bd46a9aff15327a06669edeeaefbdda603f56af562f4dc061e34ac386: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:209
   s-e404518aec3b1f8b94464cdef2353bf7b25f3a358a2c0fc827b1ffa8d4b60d32: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:213
 statements:
+- id: engineering-portfolio.ai-agent-platform-in-production
+  revision: 0f08541e34cd0f0c69ab9c7f1401334023947ec200695949deef098d88289eef
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last
+      checked on 20 August 2026.
+    status: stated
+    external: caveat
+    say_en: ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last
+      checked on 20 August 2026.
+    say_ru: Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус
+      последний раз проверяли 20 августа 2026 года.
+  qualifiers:
+    as_of: '2026-08-20'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-381b364fb11f7a6af539f40bbd4da65d13877540a4d4768f406fd75be5641932
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-97ac6556827dc247d2fd594d38f717efcf54cece6cb17d80745f18f3073da2ed
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-92db9372609c2710efc1d220a363cfa0703c9321cbb48aff76171a2d79126f4b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.ai-agent-platform-functions
+  revision: 939557c867108dec74480686f1ccbbaaa74d4457148887b2cf750c5cc0fc9e17
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
+      in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
+      search index. No independent audit is cited.
+    status: stated
+    external: caveat
+    say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
+      in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the
+      search index. No independent audit is cited.
+    say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в
+      трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент) и разделяет данные клиентов в хранилище и в
+      поисковом индексе. Независимый аудит не указан.
+  qualifiers:
+    as_of: '2026-08-20'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-0b3bf2d9979b13e3ae1907fea8fe6b7e122baccc76dd8b7266b711601e4cc7de
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-2ede090d8f1182a504c2c4bdf1238cdd602e50667323d34f7bae235edea1a97e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0935248c98ad8c887450f62858751610544fe0aa059685c27356a14ecee8484a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ef2b68fe17bb312b4d3fdb4eecacb8899d9d7f6eb64a30bfcfcff1e0436dd6f6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-period
+  revision: 06e10543b47f0aa45ddad0c8f60fe7564af76714ba45d9c8a4aaa9946ce2f1fb
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status,
+      on 11 July 2026, is pilot.
+    status: stated
+    external: caveat
+    say_en: The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status,
+      on 11 July 2026, is pilot.
+    say_ru: Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный
+      статус, на 11 июля 2026 года, — пилот.
+  qualifiers:
+    as_of: '2026-07-11'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-7b73bc2a61ec5eb9e70ad0c6b91c326cca5cec25cb16d6326489243a24c19897
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-59b5925e2a809ddb743736c7442465e7c3a0d78367ae137b792db7c6cc6ed0f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-847279e2b77ae39e618501329748ebbcb0eeae58afd917ebb5b70ae9651b0ad0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-queue-rebuilt
+  revision: a0e4f90766289ced89e7338637b7fc3470261351984abb704115c19519285315
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
+      reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered
+      one.
+    status: stated
+    external: caveat
+    say_en: In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully
+      reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered
+      one.
+    say_ru: В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили;
+      позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено.
+  qualifiers:
+    as_of: '2026-07-11'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-adf442feb10606eb105bccb2b843a30e0a4bf839bf89446f6a8bba8783ac05c3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-d93fb969ac27bab8f6762412b4a6a9eddf84f0dcf7b325c9a96bb8999c0cfd80
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-529d3ca43408ee178f821b6619fb1729a6212dd4f10a1d583e2c95269f83b446
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+- id: engineering-portfolio.cloud-telephony-voice-self-test
+  revision: f54dd66cb96274ac48d41c4e1bc5a8f7fe8b4e8938edb0733a1f8d48856d8651
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case
+      reports no quality figures from production traffic.
+    status: stated
+    external: caveat
+    say_en: The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The
+      case reports no quality figures from production traffic.
+    say_ru: В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества
+      на промышленном трафике кейс не приводит.
+  qualifiers:
+    as_of: '2026-07-11'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-22ed1d3c462dc0c369ddf01c380430578de968925e89bdc90c806ba3722da56b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
+    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.two-anonymized-cases
   revision: 88347c5400a853827d2a8df993610f0d23d3f9df75cb37ce8b4d61b8b38f406f
   order:
@@ -263,4 +589,4 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: e2476bced6b550743df14cd81767b4e6f0a78d624f9c9f32de924988c64ccbc4
+checksum: ae35029a90fbfba8902dc1b813a43b7b3f899c5ddc855850057f6e3de44e0eb0

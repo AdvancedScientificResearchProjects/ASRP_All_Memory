@@ -8,6 +8,10 @@ metadata:
   entity: arcanum12th-documents
   visibility: public
 sources:
+  s-f620e9be91afc9acdbfdf679ee24d9464ea39e42cfbfba5e76e0a8fdafaa1e88: sources/knowledge/arcanum12th-documents/CHANGELOG.md:20
+  s-b578c326a06e0d9a5a622ba52bd4968cc5bedb87adcdf44e5b1be55ed53f6cab: sources/knowledge/arcanum12th-documents/CHANGELOG.md:24
+  s-4011167c9dcaf315191c950d4dc463a68bd64e6eb4461ab3c21ebadca480b6cc: sources/knowledge/arcanum12th-documents/CHANGELOG.md:27
+  s-19e3ef79edc3ee5812b57f4c1a2aa06e2232b17662fa011c5a6a7488c2877091: sources/knowledge/arcanum12th-documents/CHANGELOG.md:28
   s-e93ab4e4cc36c4090cba79db73b3dce5991409ac796b5f4788a586b44e3bdfcf: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
   s-0cd501c0bb1bdeb357de39f5be77303a76d775b640f1fb8ae8eda2339317f22d: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
   s-ad34ee1dd3c7d862ea8b9086ea88918ed5dee2c954aa40717e82da7620465c9a: sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:49
@@ -37,6 +41,68 @@ sources:
   s-7dc1e41cb4c20774f6a4a63d47a7e4f14974c9f91c204dac388914e863e6bd37: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2553
   s-65083870c572193a251999eee64705b64acf5c34102e3cd77cacf0b54b5f2805: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2607
 statements:
+- id: arcanum12th-documents.public-release-1-0-0-and-licence
+  revision: b8f6e8cbd76e5480d0f76bb4afee506f70afdf1168e9a430cc09418d5b9ce1fd
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0;
+      third-party material is not covered by the licence.
+    status: proven
+    external: caveat
+    say_en: The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0;
+      third-party material is not covered by the licence.
+    say_ru: Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы
+      третьих лиц лицензия не распространяется.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f620e9be91afc9acdbfdf679ee24d9464ea39e42cfbfba5e76e0a8fdafaa1e88
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b578c326a06e0d9a5a622ba52bd4968cc5bedb87adcdf44e5b1be55ed53f6cab
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-4011167c9dcaf315191c950d4dc463a68bd64e6eb4461ab3c21ebadca480b6cc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-19e3ef79edc3ee5812b57f4c1a2aa06e2232b17662fa011c5a6a7488c2877091
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
 - id: arcanum12th-documents.k-corpus-2026-12-12
   revision: 6a5a8dfe24e6a05bc80f27a3380abaeece37481fc4355ad5d41448cfcce7fef1
   order:
@@ -1905,4 +1971,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 3ffd4fe7f3475e9017dc92747f634c28000208f41761778669db3243b963fee7
+checksum: 24de80df0c23cc64b0f3462c052b156e68e68ea0f50d9928b67330391bc1fb88

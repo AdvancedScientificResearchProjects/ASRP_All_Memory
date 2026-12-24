@@ -9,7 +9,7 @@
 
 Places where memory or its sources disagree, and questions without evidence yet. Only public sides are shown; a side that rests on non-public material is marked withheld. An open entry is not a verdict on which side is right. The free text of the registry is in Russian and is marked (RU). Schema: [`rules/conflicts-schema.md`](../rules/conflicts-schema.md), decision: [ADR-0016](../decisions/ADR-0016-conflicts-registry.md).
 
-Entries: 283 · open: 271 · resolved: 12
+Entries: 285 · open: 273 · resolved: 12
 
 | id | type | importance | status | finding |
 |---|---|---|---|---|
@@ -296,6 +296,8 @@ Entries: 283 · open: 271 · resolved: 12
 | [`R3-F1118`](#r3-f1118) | SRC | M | open | documented_disagreement |
 | [`R3-F1130`](#r3-f1130) | F-F | M | open | open_question |
 | [`R3-F1136`](#r3-f1136) | SRC | M | open | documented_disagreement |
+| [`R3-F2001`](#r3-f2001) | F-F | L | open | documented_disagreement |
+| [`R3-F2002`](#r3-f2002) | F-F | M | open | documented_disagreement |
 
 ## Resolved (12)
 
@@ -593,7 +595,7 @@ Evidence needed (RU): Исправить START по публичному спи�
 
 Deciding role (RU): Редактор входной документации памяти
 
-## Open (271)
+## Open (273)
 
 ### P2
 
@@ -5217,5 +5219,38 @@ Snapshot (RU): Память раунда 3 и снимки источников 
   - crosscheck: [Arcanum12th_Documents:content.en.md#L1](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L1)
 
 Evidence needed (RU): Строка 65 подтверждает финальную фразу части 10. Наличие части 10 II опровергает утверждение об отсутствии продолжения в наборе. Завершённость серии остаётся открытым вопросом.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F2001
+
+type `F-F` · importance L · status `open` · `documented_disagreement`
+
+- **A** (RU): Память указывает страницы 67–69 для первой печатной статьи об ASRP.art.
+  - snapshot (RU): Память на 2026-12-24.
+  - facts: [`asrp-art.printed-mention-2024`](../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
+
+- **B** (RU): Архив прессы по странице издателя указывает страницы 66–69 того же номера; русская и английская карточки описывают одну статью.
+  - snapshot (RU): Архив прессы, снимок 1b5ad71; страница издателя прочитана по копии от 2025-03-12.
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/meta.yaml#L13) · [ASRP.press_Documents:README.md#L12](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12)
+
+Evidence needed (RU): Открыть печатный номер «Русская галерея-XXI век» № 6 (48), 2024, или его содержание у издателя и записать страницы статьи.
+
+Deciding role (RU): Редактор ссылок и атрибуции
+
+### R3-F2002
+
+type `F-F` · importance M · status `open` · `documented_disagreement`
+
+- **A** (RU): Поиск 2026-11-21 не нашёл независимых материалов об ASRP за 2024–2026 годы; все находки написаны людьми ASRP.
+  - snapshot (RU): Веб-поиск 2026-11-21.
+  - facts: [`asrp-media.no-independent-coverage-2026-11-21`](../docs/facts/asrp-media.md#asrp-media.no-independent-coverage-2026-11-21)
+
+- **B** (RU): Архив прессы хранит тексты чужих изданий за те же годы, где ASRP или её основатель упомянуты: «Известия» 2024-09-04, РИА Новости 2025-06-20, колонка на forbes.ru 2026-02-26. Это упоминания и комментарии, а не материалы об ASRP.
+  - snapshot (RU): Архив прессы, снимок 1b5ad71.
+  - facts: [`asrp-press.izvestia-geomagnetic-comment-2024-09-04`](../docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04), [`asrp-press.ria-moon-phases-protocols-since-2021`](../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021), [`asrp-press.forbes-column-names-asrp-2026-02-26`](../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)
+  - crosscheck: [ASRP.press_Documents:meta.yaml#L14](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14) · [ASRP.press_Documents:article.ru.md#L75](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75) · [ASRP.press_Documents:meta.yaml#L13](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml#L13)
+
+Evidence needed (RU): Решить, что считать независимой публикацией об ASRP, отдельно от упоминания или комментария в чужом тексте, и по проверке происхождения записей архива прессы уточнить формулировку для внешнего ответа.
 
 Deciding role (RU): Редактор ссылок и атрибуции

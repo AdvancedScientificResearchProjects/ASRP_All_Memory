@@ -375,6 +375,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-release-1-0-0-and-licence"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.reimann-2017-numbers-misstated"
      },
      "value": "unverifiable"
@@ -472,6 +480,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.courses-catalog-repo-public"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.cto-says-llm-agents-in-platform"
      },
      "value": "unverifiable"
     },
@@ -879,7 +895,23 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-art.prototype-and-podcast-stated-2026-11-17"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.accreditation-framing"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified"
      },
      "value": "unverifiable"
     },
@@ -1207,6 +1239,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.not-verified-prototypes-recruitment-domain"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.one-account-claim"
      },
      "value": "unverifiable"
@@ -1239,7 +1279,31 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.site-crawl-composition-2026-12-01"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.site-crawl-url-totals-disagree"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.six-clusters"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17"
      },
      "value": "unverifiable"
     },
@@ -1943,6 +2007,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media-you-have-match-interview-2024.employee-dream-claim"
      },
      "value": "unverifiable"
@@ -2191,6 +2263,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.induction-interview-video-and-text-dates"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.journal-cites-media"
      },
      "value": "unverifiable"
@@ -2295,6 +2375,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.sepehri-interview-2025-03-05"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.site-about-scope"
      },
      "value": "unverifiable"
@@ -2344,6 +2432,54 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.you-have-match-2024-10-06"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.decornews-hoff-same-wording"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.dzen-founder-column-2025-05-07"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.entries-full-text-and-own-split"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.forbes-column-names-asrp-2026-02-26"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.habr-cto-articles-dates"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.izvestia-geomagnetic-comment-2024-09-04"
      },
      "value": "unverifiable"
     },
@@ -2591,6 +2727,46 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.lm-studio-braintools-reprint"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.mospravda-chatgpt-comment-2023-02-08"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.public-release-1-0-0-and-licence"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.ria-moon-phases-protocols-since-2021"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.tproger-expert-roundup-2024-03-25"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-science.003-patent-holder-wording"
      },
      "value": "unverifiable"
@@ -2719,6 +2895,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-tech.contacts-address-404-2026-12-24"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-tech.events-page-gfs-hackathon-demonstration"
      },
      "value": "unverifiable"
@@ -2832,6 +3016,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp.whitepaper-seven-coauthors"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-astanahub-asrp-blog-posts.two-posts-listed-2025-10-29"
      },
      "value": "unverifiable"
     },
@@ -3407,6 +3599,22 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-functions"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-in-production"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope"
      },
      "value": "unverifiable"
@@ -3423,7 +3631,31 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-period"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-queue-rebuilt"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-scope"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-voice-self-test"
      },
      "value": "unverifiable"
     },
@@ -3472,6 +3704,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.daat-artifact-auction-2020"
+     },
+     "value": "current"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.extrasensory-course-february-2020"
      },
      "value": "current"
     },
@@ -3680,6 +3920,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-global-forecasting-system.k-only-test-null"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.concept-flow-only-entry-runs"
      },
      "value": "unverifiable"
     },
@@ -9727,6 +9975,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.public-since-2026-12-19"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-10-dois"
      },
      "value": "unverifiable"
@@ -9752,6 +10008,30 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-8-families"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-status-split-2026-12-19"
+     },
+     "value": "current"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "next_review_at",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-status-split-2026-12-19"
+     },
+     "value": "2027-06-22"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.two-large-studies-by-pointer"
      },
      "value": "unverifiable"
     },
@@ -10000,6 +10280,22 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-school-to-research-participants.yeast-cohort-at-school"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-science-documents.articles-licence-cc-by-and-figure-exception"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-science-documents.files-held-per-article-2026-12-22"
      },
      "value": "unverifiable"
     },
@@ -10320,6 +10616,14 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-theta-hackathon-berlin.gfs-presented-2025-09-11"
+     },
+     "value": "current"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-theta-hackathon-berlin.linkedin-post-third-place-wording"
      },
      "value": "current"
     },
@@ -14825,6 +15129,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.public-release-1-0-0-and-licence",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence"
+   },
+   "identifier": "arcanum12th-documents.public-release-1-0-0-and-licence",
+   "text": "The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-documents"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/CHANGELOG.md#L20",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/arcanum12th-documents.public-release-1-0-0-and-licence",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-documents.reimann-2017-numbers-misstated",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-documents.yaml",
    "subjectOf": {
@@ -15171,6 +15502,33 @@
    "keywords": [
     "status: documented",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.cto-says-llm-agents-in-platform",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform"
+   },
+   "identifier": "arcanum12th-education.cto-says-llm-agents-in-platform",
+   "text": "In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51",
+   "dateCreated": "2025-09-01",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/arcanum12th-education.cto-says-llm-agents-in-platform",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -16526,6 +16884,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-art.prototype-and-podcast-stated-2026-11-17",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-art.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17"
+   },
+   "identifier": "asrp-art.prototype-and-podcast-stated-2026-11-17",
+   "text": "ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The check of 17 November 2026 opened the project page without re-checking its content; the study repository is not public.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-art"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L183",
+   "dateCreated": "2026-11-17",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-art.prototype-and-podcast-stated-2026-11-17",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.accreditation-framing",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
    "subjectOf": {
@@ -16548,6 +16933,33 @@
    "keywords": [
     "status: documented",
     "source support: supports",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified"
+   },
+   "identifier": "asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified",
+   "text": "Not for outside use (status: stated): The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November 2026 marks this as not verified, with no saved answers.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L221",
+   "dateCreated": "2026-11-17",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -17633,6 +18045,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.not-verified-prototypes-recruitment-domain",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.not-verified-prototypes-recruitment-domain"
+   },
+   "identifier": "asrp-ecosystem-map.not-verified-prototypes-recruitment-domain",
+   "text": "The ecosystem map's own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L186",
+   "dateCreated": "2026-11-17",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.not-verified-prototypes-recruitment-domain",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.one-account-claim",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
    "subjectOf": {
@@ -17714,6 +18153,60 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.site-crawl-composition-2026-12-01",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.site-crawl-composition-2026-12-01"
+   },
+   "identifier": "asrp-ecosystem-map.site-crawl-composition-2026-12-01",
+   "text": "A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L224",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.site-crawl-composition-2026-12-01",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.site-crawl-url-totals-disagree",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.site-crawl-url-totals-disagree"
+   },
+   "identifier": "asrp-ecosystem-map.site-crawl-url-totals-disagree",
+   "text": "Not for outside use (status: open): The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and 1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one figure until it is recounted.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/VALUATION.md#L238",
+   "dateCreated": "2026-12-01",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.site-crawl-url-totals-disagree",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: open",
+    "source support: not checked",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.six-clusters",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
    "subjectOf": {
@@ -17736,6 +18229,33 @@
    "keywords": [
     "status: stated",
     "source support: supports",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17"
+   },
+   "identifier": "asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17",
+   "text": "On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are active.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L213",
+   "dateCreated": "2026-11-17",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -20063,6 +20583,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media-you-have-match-interview-2024.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces"
+   },
+   "identifier": "asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces",
+   "text": "In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices and works with those who do. This describes the position at that date.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-you-have-match-interview-2024"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/you-have-match/content.ru.md#L9",
+   "dateCreated": "2024-10-06",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media-you-have-match-interview-2024.employee-dream-claim",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media-you-have-match-interview-2024.yaml",
    "subjectOf": {
@@ -20900,6 +21447,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.induction-interview-video-and-text-dates",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates"
+   },
+   "identifier": "asrp-media.induction-interview-video-and-text-dates",
+   "text": "ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025 and as a text on ASRP.media on 6 March 2025. The page calls the interviewer an Izvestia journalist; no Izvestia publication was found.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml#L6",
+   "dateCreated": "2025-03-06",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-media.induction-interview-video-and-text-dates",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.journal-cites-media",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media.yaml",
    "subjectOf": {
@@ -21251,6 +21825,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.sepehri-interview-2025-03-05",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05"
+   },
+   "identifier": "asrp-media.sepehri-interview-2025-03-05",
+   "text": "ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian, English, Persian and Spanish. It is ASRP's own interview.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml#L9",
+   "dateCreated": "2025-03-05",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-media.sepehri-interview-2025-03-05",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-media.site-about-scope",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-media.yaml",
    "subjectOf": {
@@ -21435,6 +22036,168 @@
    "keywords": [
     "status: stated",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.decornews-hoff-same-wording",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.decornews-hoff-same-wording"
+   },
+   "identifier": "asrp-press.decornews-hoff-same-wording",
+   "text": "Not for outside use (status: stated): Two interior-design pages, DecorNews (25 July 2023) and the Hoff store blog (10 September 2026), attribute red-light research to ASRP with the same misspelled journal name. The press archive considers copying likely, so they are not two independent sources.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/frequent-interior-design-mistakes/meta.yaml#L14",
+   "dateCreated": "2026-12-14",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.decornews-hoff-same-wording",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.dzen-founder-column-2025-05-07",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07"
+   },
+   "identifier": "asrp-press.dzen-founder-column-2025-05-07",
+   "text": "Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel on 7 May 2025. It is an own publication, not outside coverage.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml#L5",
+   "dateCreated": "2025-05-07",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.dzen-founder-column-2025-05-07",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.entries-full-text-and-own-split",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.entries-full-text-and-own-split"
+   },
+   "identifier": "asrp-press.entries-full-text-and-own-split",
+   "text": "Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP publications, 4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/metadata.yaml#L43",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.entries-full-text-and-own-split",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.forbes-column-names-asrp-2026-02-26",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26"
+   },
+   "identifier": "asrp-press.forbes-column-names-asrp-2026-02-26",
+   "text": "A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage; the passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md#L16",
+   "dateCreated": "2026-02-26",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.forbes-column-names-asrp-2026-02-26",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.habr-cto-articles-dates",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.habr-cto-articles-dates"
+   },
+   "identifier": "asrp-press.habr-cto-articles-dates",
+   "text": "The press archive dates six Habr articles by ASRP's CTO: Google ADK interface (4 August 2025), Docling (9 August 2025), exam agent (1 September 2025), Voice AI on Jambonz (21 October 2025), agent infrastructure (26 October 2025) and LM Studio (28 February 2026). They are ASRP's own publications.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/meta.yaml#L5",
+   "dateCreated": "2026-12-14",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.habr-cto-articles-dates",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.izvestia-geomagnetic-comment-2024-09-04",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04"
+   },
+   "identifier": "asrp-press.izvestia-geomagnetic-comment-2024-09-04",
+   "text": "Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name \"Перспективные Научно-Исследовательские Разработки (ПНИР)\"; the name ASRP is not in the text.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14",
+   "dateCreated": "2024-09-04",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.izvestia-geomagnetic-comment-2024-09-04",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -22250,6 +23013,141 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.lm-studio-braintools-reprint",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.lm-studio-braintools-reprint"
+   },
+   "identifier": "asrp-press.lm-studio-braintools-reprint",
+   "text": "The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint of the Habr article of the same date: one text on two sites.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml#L12",
+   "dateCreated": "2026-02-28",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.lm-studio-braintools-reprint",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.mospravda-chatgpt-comment-2023-02-08",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.mospravda-chatgpt-comment-2023-02-08"
+   },
+   "identifier": "asrp-press.mospravda-chatgpt-comment-2023-02-08",
+   "text": "Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to an engineer of Kaspersky Lab, and named Advanced Scientific Research Projects in full.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md#L57",
+   "dateCreated": "2023-02-08",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.mospravda-chatgpt-comment-2023-02-08",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.public-release-1-0-0-and-licence",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.public-release-1-0-0-and-licence"
+   },
+   "identifier": "asrp-press.public-release-1-0-0-and-licence",
+   "text": "The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/CHANGELOG.md#L6",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.public-release-1-0-0-and-licence",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.ria-moon-phases-protocols-since-2021",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021"
+   },
+   "identifier": "asrp-press.ria-moon-phases-protocols-since-2021",
+   "text": "A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75",
+   "dateCreated": "2025-06-20",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.ria-moon-phases-protocols-since-2021",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-press.tproger-expert-roundup-2024-03-25",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-press.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-press.md#asrp-press.tproger-expert-roundup-2024-03-25"
+   },
+   "identifier": "asrp-press.tproger-expert-roundup-2024-03-25",
+   "text": "A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who says that ASRP's dream research began as a pet project.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-press"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md#L27",
+   "dateCreated": "2024-03-25",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-press.tproger-expert-roundup-2024-03-25",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-science.003-patent-holder-wording",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-science.yaml",
    "subjectOf": {
@@ -22650,6 +23548,33 @@
    "keywords": [
     "status: stated",
     "source support: supports in part, not checked in full",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-tech.contacts-address-404-2026-12-24",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-tech.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24"
+   },
+   "identifier": "asrp-tech.contacts-address-404-2026-12-24",
+   "text": "The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. Write to info@asrp.tech instead.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-tech"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PARTNERSHIPS_AND_TERMS.md#L63",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/asrp-tech.contacts-address-404-2026-12-24",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -23056,6 +23981,33 @@
     "status: stated",
     "source support: supports in part",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-astanahub-asrp-blog-posts.two-posts-listed-2025-10-29",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/astanahub-asrp-blog-posts.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.two-posts-listed-2025-10-29"
+   },
+   "identifier": "astanahub-asrp-blog-posts.two-posts-listed-2025-10-29",
+   "text": "Two more ASRP posts on the Astana Hub blog are listed under 29 October 2025: one retells the September 2025 GFS hackathon, the other, on AI and lucid dreams, shows 16 June 2023 on its page, the date of the earlier tproger.ru article.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-astanahub-asrp-blog-posts"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml#L13",
+   "dateCreated": "2025-10-29",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/astanahub-asrp-blog-posts.two-posts-listed-2025-10-29",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
    ]
   },
   {
@@ -24977,6 +25929,60 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-functions",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-functions"
+   },
+   "identifier": "engineering-portfolio.ai-agent-platform-functions",
+   "text": "By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent) and separates client data in storage and in the search index. No independent audit is cited.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/ai-agent-platform/README.md#L49",
+   "dateCreated": "2026-08-20",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.ai-agent-platform-functions",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-in-production",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-in-production"
+   },
+   "identifier": "engineering-portfolio.ai-agent-platform-in-production",
+   "text": "ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in production; that status was last checked on 20 August 2026.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/metadata.yaml#L28",
+   "dateCreated": "2026-08-20",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.ai-agent-platform-in-production",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.ai-agent-platform-scope",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
    "subjectOf": {
@@ -25031,6 +26037,60 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-period",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-period"
+   },
+   "identifier": "engineering-portfolio.cloud-telephony-period",
+   "text": "The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status, on 11 July 2026, is pilot.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L7",
+   "dateCreated": "2026-07-11",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-period",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-queue-rebuilt",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-queue-rebuilt"
+   },
+   "identifier": "engineering-portfolio.cloud-telephony-queue-rebuilt",
+   "text": "In the telephony case the first call queue, with a conference bridge and a key press, was merged and then fully reverted; it was later rebuilt without either, and the first answered call wins. The first design is not the delivered one.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L145",
+   "dateCreated": "2026-07-11",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-queue-rebuilt",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-scope",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
    "subjectOf": {
@@ -25046,6 +26106,33 @@
    "dateCreated": "2026-07-11",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-scope",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-engineering-portfolio.cloud-telephony-voice-self-test",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/engineering-portfolio.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-voice-self-test"
+   },
+   "identifier": "engineering-portfolio.cloud-telephony-voice-self-test",
+   "text": "The telephony delivery included a self-testing framework for the voice agent, based on scripted sessions. The case reports no quality figures from production traffic.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-engineering-portfolio"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/d66b9f3ba9e86fb22a973c8340e92d71efc046cf/projects/cloud-telephony-platform/README.md#L202",
+   "dateCreated": "2026-07-11",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/engineering-portfolio.cloud-telephony-voice-self-test",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -25216,6 +26303,33 @@
     "status: stated",
     "source support: supports in part",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-era-2020-school.extrasensory-course-february-2020",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/era-2020-school.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.extrasensory-course-february-2020"
+   },
+   "identifier": "era-2020-school.extrasensory-course-february-2020",
+   "text": "A school text dated 3 December 2020 lists a past course, \"Fundamentals of extrasensory perception\", held on 7-9 February 2020: the earliest dated school event recorded here.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md#L123",
+   "dateCreated": "2020-02-09",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/era-2020-school.extrasensory-course-february-2020",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
    ]
   },
   {
@@ -25918,6 +27032,33 @@
     "status: stated",
     "source support: not checked",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.concept-flow-only-entry-runs",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/gms.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gms.md#gms.concept-flow-only-entry-runs"
+   },
+   "identifier": "gms.concept-flow-only-entry-runs",
+   "text": "The ecosystem map draws GMS as an eight-step flow (state of the second quarter of 2026) in which only the first step, a user in the Arcanum12th bot, runs; later steps are marked as concept, in development, planned or target.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_PRODUCTS.md#L166",
+   "dateCreated": "2026-06-30",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/gms.concept-flow-only-entry-runs",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
    ]
   },
   {
@@ -41123,6 +42264,33 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.public-since-2026-12-19",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/research-hub.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.public-since-2026-12-19"
+   },
+   "identifier": "research-hub.public-since-2026-12-19",
+   "text": "The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L15",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/research-hub.public-since-2026-12-19",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-10-dois",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/research-hub.yaml",
    "subjectOf": {
@@ -41219,6 +42387,60 @@
    "dateCreated": "2026-12-19",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/research-hub.registry-8-families",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.registry-status-split-2026-12-19",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/research-hub.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19"
+   },
+   "identifier": "research-hub.registry-status-split-2026-12-19",
+   "text": "The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as \"Planned, no results\" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/README.md#L52",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/research-hub.registry-status-split-2026-12-19",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-research-hub.two-large-studies-by-pointer",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/research-hub.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.two-large-studies-by-pointer"
+   },
+   "identifier": "research-hub.two-large-studies-by-pointer",
+   "text": "The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L236",
+   "dateCreated": "2026-12-19",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/research-hub.two-large-studies-by-pointer",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
@@ -42063,6 +43285,60 @@
    "keywords": [
     "status: stated",
     "source support: supports in part, not checked in full",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-science-documents.articles-licence-cc-by-and-figure-exception",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/science-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.articles-licence-cc-by-and-figure-exception"
+   },
+   "identifier": "science-documents.articles-licence-cc-by-and-figure-exception",
+   "text": "The three ASRP.science articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure 1 of article 002 (PDF page 16) is under CC BY-SA 4.0.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/metadata.yaml#L7",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/science-documents.articles-licence-cc-by-and-figure-exception",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-science-documents.files-held-per-article-2026-12-22",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/science-documents.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/science-documents.md#science-documents.files-held-per-article-2026-12-22"
+   },
+   "identifier": "science-documents.files-held-per-article-2026-12-22",
+   "text": "What the journal repository holds: article 001 (Inspira-X) as full text and PDF in English and Russian; article 002 (reincarnation) as abstracts in both languages and a Russian PDF; article 003 (hyperbolic field) as full text in both languages, without the PDF and Figure 2.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-science-documents"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/metadata.yaml#L44",
+   "dateCreated": "2026-12-22",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/science-documents.files-held-per-article-2026-12-22",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -43143,6 +44419,33 @@
    "keywords": [
     "status: stated",
     "source support: supports",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-theta-hackathon-berlin.linkedin-post-third-place-wording",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/theta-hackathon-berlin.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.linkedin-post-third-place-wording"
+   },
+   "identifier": "theta-hackathon-berlin.linkedin-post-third-place-wording",
+   "text": "ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place for GFS.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-theta-hackathon-berlin"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L18",
+   "dateCreated": "2025-09-14",
+   "dateModified": "2026-12-24",
+   "alternateName": "asrp:fact/theta-hackathon-berlin.linkedin-post-third-place-wording",
+   "sameAs": [],
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },

@@ -8,6 +8,21 @@ metadata:
   entity: asrp-ecosystem-map
   visibility: public
 sources:
+  s-2e607e4896c064aa09b1f33ca209f8c744c9fdcbefb046f9e8fdf5cf56665a3f: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:186
+  s-9706aebef2a318a96511b902b164653bbb7beed4ad900bba1e136a0ad933bb68: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:195
+  s-d9cb56563c59eea11f03bc46df287bfc5f26b8927551b28916a1e8c2f53f73bc: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:199
+  s-7af23f46ef54ebd47fc4165e21cec6e75722cc7b5813f5b0ed514907bb506752: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:179
+  s-4661146db71cb17161d3516f843cc673e0e8e7f296337591b14473124c0f953d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:213
+  s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:211
+  s-bbf0477051e0a74ab4cc24e45ee1d73ebd7849231add4674f3a9137e7ab97e96: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:221
+  s-f1fd9d32de6d9ed6f3d1ecd362bb01bb3c57f5a2d4d117b6c9fd6b7515bedd34: sources/ecosystem-map/docs/VALUATION.md:224
+  s-1b198bb451cd5bd762185c2e3588adbc5e7dadbf6d4d47e37e43408c6a63c689: sources/ecosystem-map/docs/VALUATION.md:227
+  s-a531d72669165720de3f3b5fa289d993331ef6fe20cddda77fb7230e1fbf248f: sources/ecosystem-map/docs/VALUATION.md:228
+  s-10caa6fbb07a192b0676faa10505ee3145c8d250cf4e16e5b6a4e3d530b7fb77: sources/ecosystem-map/docs/VALUATION.md:229
+  s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9: sources/ecosystem-map/docs/VALUATION.md:238
+  s-893dbe63ebd7c4df5d8e7ed5e5a8cb8417ea5489121b5b450d309eb4e5216e2d: sources/ecosystem-map/docs/VALUATION.md:537
+  s-7ac5a6f38c2b7d9154dab7538145cacd0b43ea9e1e3b95885719f45c2cd4015d: sources/ecosystem-map/docs/VALUATION.md:235
+  s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e: sources/ecosystem-map/docs/valuation/ecosystem_valuation.json:377
   s-cc86a1bacc9295e69f00204e51a223b69ea33e19052a7bfe08513195ded7cd19: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:11
   s-4a69fdc9d50347351f25b1791405a3d9e3f2a01ecfca8583c96cf2869d019040: sources/ecosystem-map/docs/TRACK_RECORD.md
   s-23cdbc09fd33862f7c7eb17d0de316c15f82588f8e6710c21a7428b1e8a03fea: sources/ecosystem-map/docs/OUTREACH.md
@@ -71,6 +86,322 @@ sources:
   s-1c36dfca88377e6754f95d4cbd7d536085c98909e42d679b315e04e587188c4e: sources/ecosystem-map/docs/VALUATION.md:34
   s-825708f848c8560fe605a40080d5228900caeba6ebf95b7faf30e8e1c58cbd53: sources/ecosystem-map/docs/VALUATION.md:35
 statements:
+- id: asrp-ecosystem-map.not-verified-prototypes-recruitment-domain
+  revision: 30528a6251411a0f2c2fdd57360bc9377ac98099e9741f66e7eff5f6a23939fa
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
+      has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+    status: stated
+    external: caveat
+    say_en: 'The ecosystem map''s own check of 17 November 2026 marks three of its statements as not verified: that ASRP.drift
+      has prototypes, that the DAAT crystal study is recruiting and that a domain for ASRPshop was acquired.'
+    say_ru: 'Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что
+      у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен.'
+  qualifiers:
+    as_of: '2026-11-17'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-2e607e4896c064aa09b1f33ca209f8c744c9fdcbefb046f9e8fdf5cf56665a3f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-9706aebef2a318a96511b902b164653bbb7beed4ad900bba1e136a0ad933bb68
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d9cb56563c59eea11f03bc46df287bfc5f26b8927551b28916a1e8c2f53f73bc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7af23f46ef54ebd47fc4165e21cec6e75722cc7b5813f5b0ed514907bb506752
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- id: asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17
+  revision: ff1f38b8713c2631a2320eaf62715c6469546a538bf17d8c24754a81d8b6cc3a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram, Facebook,
+      X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that they are
+      active.
+    status: stated
+    external: caveat
+    say_en: On 17 November 2026 all 16 social-channel links of the ecosystem map opened (6 TikTok, 5 YouTube, 2 Telegram,
+      Facebook, X, Instagram); the ResearchGate page refused the automated request. This shows that the pages exist, not that
+      they are active.
+    say_ru: 17 ноября 2026 года открылись все 16 ссылок карты экосистемы на социальные каналы (6 TikTok, 5 YouTube, 2 Telegram,
+      Facebook, X, Instagram); страница ResearchGate отклонила автоматический запрос. Это показывает, что страницы есть, а
+      не что в них публикуют.
+  qualifiers:
+    as_of: '2026-11-17'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-4661146db71cb17161d3516f843cc673e0e8e7f296337591b14473124c0f953d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- id: asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified
+  revision: f84b438809ee4400b6bbe0c7387783e7ee638212635afeb5df14a639c13fb361
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November
+      2026 marks this as not verified, with no saved answers.
+    status: stated
+    external: 'no'
+    say_en: The ecosystem map says that ChatGPT, Perplexity, Gemini and Claude cite ASRP research; its own check of 17 November
+      2026 marks this as not verified, with no saved answers.
+    say_ru: 'Карта экосистемы утверждает, что ChatGPT, Perplexity, Gemini и Claude цитируют исследования ASRP; её собственная
+      проверка от 17 ноября 2026 года помечает это как непроверенное: сохранённых ответов нет.'
+  qualifiers:
+    as_of: '2026-11-17'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-bbf0477051e0a74ab4cc24e45ee1d73ebd7849231add4674f3a9137e7ab97e96
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-6d28b8a4c0b91c8d564c82d2416fe524a95771e539ceeee28b1783dd54cef63d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- id: asrp-ecosystem-map.site-crawl-composition-2026-12-01
+  revision: 8d0bde3b8695c912836fa44bc640fc03e14e2fab58516400914caebbdb9ae451
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews on
+      asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
+    status: stated
+    external: caveat
+    say_en: A crawl of 1 December 2026 counted 11 project and 5 research pages on asrp.tech, 9 articles and 21 interviews
+      on asrp.media, and 20 learning sections, 8 open articles and 4 open course pages on arcanum12th.education.
+    say_ru: Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21
+      интервью на asrp.media, 20 учебных разделов, 8 открытых статей и 4 открытые страницы курсов на arcanum12th.education.
+  qualifiers:
+    as_of: '2026-12-01'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f1fd9d32de6d9ed6f3d1ecd362bb01bb3c57f5a2d4d117b6c9fd6b7515bedd34
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-1b198bb451cd5bd762185c2e3588adbc5e7dadbf6d4d47e37e43408c6a63c689
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a531d72669165720de3f3b5fa289d993331ef6fe20cddda77fb7230e1fbf248f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-10caa6fbb07a192b0676faa10505ee3145c8d250cf4e16e5b6a4e3d530b7fb77
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+- id: asrp-ecosystem-map.site-crawl-url-totals-disagree
+  revision: e52ac7973c0dc68482d19d601477c6995791d17f7e5e67cea7ef348a0caa9217
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages and
+      1,537 localized addresses (58 + 373 + 658 + 448), its total line says 1,448, the summary says 122 pages and 1,360 addresses,
+      and the data file gives 364 instead of 373 for asrp.science.'
+    status: open
+    external: 'no'
+    say_en: 'The 1 December 2026 crawl of four ASRP sites has no single address total: the table rows add up to 134 pages
+      and 1,537 addresses, its total line says 1,448, and the summary says 122 pages and 1,360 addresses. Do not quote one
+      figure until it is recounted.'
+    say_ru: 'У обхода четырёх сайтов ASRP от 1 декабря 2026 года нет единого итога: строки таблицы дают 134 страницы и 1537
+      адресов, итоговая строка — 1448, а сводка — 122 страницы и 1360 адресов. До пересчёта одну цифру не приводить.'
+  qualifiers:
+    as_of: '2026-12-01'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-d797e320be36832539bde64831775c898e787a74a8be0a54c8763e9916a11bb9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-893dbe63ebd7c4df5d8e7ed5e5a8cb8417ea5489121b5b450d309eb4e5216e2d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7ac5a6f38c2b7d9154dab7538145cacd0b43ea9e1e3b95885719f45c2cd4015d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f6c55f8db5a6963b87e2053fd47e717c366044ccaf191e6d059341f0a24e8e4e
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.claims-vs-evidence-count
   revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
   order:
@@ -2778,4 +3109,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: b58a87f765a9db04f18373be755b35fe0bc70142f1950278f9f8823742e85496
+checksum: 9681023474b9a96f256a01619f902c21d884b3a670a13dac2eae1d4dfd0e0150

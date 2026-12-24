@@ -152,6 +152,22 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 - **Replaces:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-arcanum12th-education.cto-says-llm-agents-in-platform"></a>
+<a id="arcanum12th-education.cto-says-llm-agents-in-platform"></a>
+
+### `arcanum12th-education.cto-says-llm-agents-in-platform`
+
+In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.
+
+- **Status:** stated · **source support:** not checked · **as of** 2025-09-01 · checked 2026-12-24 · external: caveat
+- **Author:** ASRP's CTO
+- **Publisher:** habr.com
+- **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51
+- **Say (EN):** In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.
+- **Говорить (RU):** В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
 <a id="f-arcanum12th-education.hub-article-counts-disagree"></a>
 <a id="arcanum12th-education.hub-article-counts-disagree"></a>
 

@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 249 neurons, 1164 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 249 neurons, 1201 facts
 > with source (path:line) and status, 431 curated links and 228 suggested links. documented means a
 > document says so, not that the claim is true. Machine-readable data (raw JSON): https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json
 
@@ -47,7 +47,7 @@
 - Story, reference and context pages cite a fact as `[f:<id>]`; generated views link the fact id itself. Both open the fact card `docs/facts/<neuron>.md#<id>`: status, source (path:line), date, and the wording allowed outside. The record itself is `brain/facts/<neuron>.yaml`. "Claims vs documents" gives the source path:line instead of a fact link: find the fact by searching `brain/facts/` for the text. Quote the fact, not the page.
 
 ## Optional
-- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~2.7 MB, raw file)
+- [Memory as JSON](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~2.8 MB, raw file)
 - [Memory as JSON-LD](https://raw.githubusercontent.com/AdvancedScientificResearchProjects/ASRP_All_Memory/main/docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.3 MB, raw file)
 
 ## Topic pages
@@ -115,7 +115,7 @@
   | E4 | independent replication or documented external peer review |
 
   Standard: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4
-- The 1164 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
+- The 1201 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
 - Suggested links are weak links: hints where to look, never evidence.
 - Patent entries are applications, not granted patents; the applicants are individuals; the stage is printed with the date after which it is not confirmed.
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
@@ -169,6 +169,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | arcanum12th-documents.kc-planet-wide-brain-sync | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | arcanum12th-documents.kc-seven-bodies | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | arcanum12th-documents.kc-totem-earthquake-consistent | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| arcanum12th-documents.public-release-1-0-0-and-licence | 2026-12-19 | 2026-12-24 | — | unverifiable |
 | arcanum12th-documents.reimann-2017-numbers-misstated | 2026-12-12 | 2026-12-12 | — | unverifiable |
 | arcanum12th-documents.society-of-magi-en-truncated | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.about-page-self-description | 2026-07-09 | 2026-11-21 | — | unverifiable |
@@ -182,6 +183,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | arcanum12th-education.courses-catalog-licence | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-open-gaps | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.courses-catalog-repo-public | 2026-12-21 | 2026-12-21 | — | unverifiable |
+| arcanum12th-education.cto-says-llm-agents-in-platform | 2025-09-01 | 2026-12-24 | — | unverifiable |
 | arcanum12th-education.hub-article-counts-disagree | 2026-12-19 | 2026-12-21 | — | unverifiable |
 | arcanum12th-education.hub-layers | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | arcanum12th-education.landing-cross-promotes-media | 2026-11-20 | 2026-11-20 | — | unverifiable |
@@ -232,7 +234,9 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | artifacts.society-of-magi-thesis | 2024-03-03 | 2026-11-21 | — | unverifiable |
 | artifacts.tarot-as-tuning-glyphs | 2020-10-21 | 2026-12-21 | — | unverifiable |
 | asrp-art.printed-mention-2024 | 2024 | 2026-11-19 | — | unverifiable |
+| asrp-art.prototype-and-podcast-stated-2026-11-17 | 2026-11-17 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.accreditation-framing | 2026-11-20 | 2026-12-21 | — | unverifiable |
+| asrp-ecosystem-map.ai-assistants-cite-asrp-not-verified | 2026-11-17 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.claims-vs-evidence-count | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-ecosystem-map.components-active-development-12 | 2026-06-30 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.components-live-4 | 2026-06-30 | 2026-12-21 | — | unverifiable |
@@ -273,10 +277,14 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-ecosystem-map.model-repo-portfolio-1-81m | 2026-12-01 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.model-upside-scenario-10-22m | 2026-12-01 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.model-web-properties-140-7k | 2026-12-01 | 2026-12-21 | — | unverifiable |
+| asrp-ecosystem-map.not-verified-prototypes-recruitment-domain | 2026-11-17 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.one-account-claim | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.patron-figure | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.roadmap-plasma-tick-and-agri-status | 2026-12-12 | 2026-12-21 | 2027-06-19 | current |
+| asrp-ecosystem-map.site-crawl-composition-2026-12-01 | 2026-12-01 | 2026-12-24 | — | unverifiable |
+| asrp-ecosystem-map.site-crawl-url-totals-disagree | 2026-12-01 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.six-clusters | 2026-11-20 | 2026-11-21 | — | unverifiable |
+| asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17 | 2026-11-17 | 2026-12-24 | — | unverifiable |
 | asrp-ecosystem-map.stated-chocolate-60-bars | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.stated-product-revenue-38240 | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | asrp-ecosystem-map.studies-seven-stated | 2026-12-21 | 2026-12-21 | — | unverifiable |
@@ -363,6 +371,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media-interview-2023-schredl.no-food-substance-advice | 2023-03-10 | 2026-11-21 | — | unverifiable |
 | asrp-media-interview-2023-schredl.two-key-works | 2023-03-10 | 2026-11-21 | — | unverifiable |
 | asrp-media-interview-2023-schredl.what | 2023-03-10 | 2026-11-21 | — | unverifiable |
+| asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces | 2024-10-06 | 2026-12-24 | — | unverifiable |
 | asrp-media-you-have-match-interview-2024.employee-dream-claim | 2024-10-06 | 2026-11-21 | — | unverifiable |
 | asrp-media-you-have-match-interview-2024.onboarding-cost | 2024-10-06 | 2026-11-21 | — | unverifiable |
 | asrp-media-you-have-match-interview-2024.outside-voice-limits | 2024-10-06 | 2026-11-21 | — | unverifiable |
@@ -394,6 +403,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.giza-ufo-skeptic | 2025-03-12 | 2026-11-21 | — | unverifiable |
 | asrp-media.giza-what | 2025-03-12 | 2026-11-21 | — | unverifiable |
 | asrp-media.hyperbolic-fields-2025-03-12 | 2025-03-12 | 2026-11-20 | — | unverifiable |
+| asrp-media.induction-interview-video-and-text-dates | 2025-03-06 | 2026-12-24 | — | unverifiable |
 | asrp-media.journal-cites-media | 2024-07-04 | 2026-11-20 | — | unverifiable |
 | asrp-media.journal-creator-line | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.journal-listed-as-channel | 2026-11-20 | 2026-12-21 | — | unverifiable |
@@ -407,6 +417,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-12-21 | — | unverifiable |
 | asrp-media.press-archive-61-entries-2026-12-14 | 2026-12-14 | 2026-12-21 | — | unverifiable |
 | asrp-media.repetition-pattern-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
+| asrp-media.sepehri-interview-2025-03-05 | 2025-03-05 | 2026-12-24 | — | unverifiable |
 | asrp-media.site-about-scope | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | asrp-media.site-landing-medical-title | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | asrp-media.site-live-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
@@ -414,6 +425,12 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.tone-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.uap-lineage-claims | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.you-have-match-2024-10-06 | 2024-10-06 | 2026-12-21 | — | unverifiable |
+| asrp-press.decornews-hoff-same-wording | 2026-12-14 | 2026-12-24 | — | unverifiable |
+| asrp-press.dzen-founder-column-2025-05-07 | 2025-05-07 | 2026-12-24 | — | unverifiable |
+| asrp-press.entries-full-text-and-own-split | 2026-12-19 | 2026-12-24 | — | unverifiable |
+| asrp-press.forbes-column-names-asrp-2026-02-26 | 2026-02-26 | 2026-12-24 | — | unverifiable |
+| asrp-press.habr-cto-articles-dates | 2026-12-14 | 2026-12-24 | — | unverifiable |
+| asrp-press.izvestia-geomagnetic-comment-2024-09-04 | 2024-09-04 | 2026-12-24 | — | unverifiable |
 | asrp-press.k-bridges | 2026-12-14 | 2026-12-21 | — | unverifiable |
 | asrp-press.k-bridges-2026-12-13 | 2026-12-13 | 2026-12-21 | — | unverifiable |
 | asrp-press.k-bridges-2026-12-19 | 2026-12-19 | 2026-12-21 | — | unverifiable |
@@ -444,6 +461,11 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-press.kc-sleep-as-health-lever | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | asrp-press.kc-soviet-psi-tradition-as-basis | 2026-12-09 | 2026-12-09 | — | unverifiable |
 | asrp-press.kc-who-leads-the-field | 2026-12-09 | 2026-12-09 | — | unverifiable |
+| asrp-press.lm-studio-braintools-reprint | 2026-02-28 | 2026-12-24 | — | unverifiable |
+| asrp-press.mospravda-chatgpt-comment-2023-02-08 | 2023-02-08 | 2026-12-24 | — | unverifiable |
+| asrp-press.public-release-1-0-0-and-licence | 2026-12-19 | 2026-12-24 | — | unverifiable |
+| asrp-press.ria-moon-phases-protocols-since-2021 | 2025-06-20 | 2026-12-24 | — | unverifiable |
+| asrp-press.tproger-expert-roundup-2024-03-25 | 2024-03-25 | 2026-12-24 | — | unverifiable |
 | asrp-science.003-patent-holder-wording | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-science.003-uses-school-cohort | 2026-04-30 | 2026-11-20 | — | unverifiable |
 | asrp-science.crossref-records-typed-dataset | 2026-11-20 | 2026-11-21 | — | unverifiable |
@@ -459,6 +481,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-science.site-no-editorial-pages | 2026-07-09 | 2026-11-20 | — | unverifiable |
 | asrp-science.three-doi-articles | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-tech.about-podcast-embed-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
+| asrp-tech.contacts-address-404-2026-12-24 | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | asrp-tech.events-page-gfs-hackathon-demonstration | 2026-07-09 | 2026-11-20 | — | unverifiable |
 | asrp-tech.public-partner-count | 2026-07-14 | 2026-11-20 | — | unverifiable |
 | asrp-tech.site-about-scope | 2026-07-09 | 2026-11-21 | — | unverifiable |
@@ -474,6 +497,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp.team-roles-stated | 2026-11-17 | 2026-12-21 | — | unverifiable |
 | asrp.three-cores | 2026-11-19 | 2026-11-20 | — | unverifiable |
 | asrp.whitepaper-seven-coauthors | 2026-11-17 | 2026-11-20 | — | unverifiable |
+| astanahub-asrp-blog-posts.two-posts-listed-2025-10-29 | 2025-10-29 | 2026-12-24 | — | unverifiable |
 | astanahub-asrp-blog-posts.what | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | banchenko-algorithm.first-appearance | 2023-03-24 | 2026-11-20 | — | unverifiable |
 | banchenko-dream-research.dream-sync-experiment-2023 | 2023-05 | 2026-11-20 | — | unverifiable |
@@ -545,15 +569,21 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | ecp-protocol.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | embedded-systems.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | embedded-systems.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
+| engineering-portfolio.ai-agent-platform-functions | 2026-08-20 | 2026-12-24 | — | unverifiable |
+| engineering-portfolio.ai-agent-platform-in-production | 2026-08-20 | 2026-12-24 | — | unverifiable |
 | engineering-portfolio.ai-agent-platform-scope | 2026-08-20 | 2026-12-24 | — | unverifiable |
 | engineering-portfolio.cloud-telephony-limits | 2026-07-11 | 2026-12-24 | — | unverifiable |
+| engineering-portfolio.cloud-telephony-period | 2026-07-11 | 2026-12-24 | — | unverifiable |
+| engineering-portfolio.cloud-telephony-queue-rebuilt | 2026-07-11 | 2026-12-24 | — | unverifiable |
 | engineering-portfolio.cloud-telephony-scope | 2026-07-11 | 2026-12-24 | — | unverifiable |
+| engineering-portfolio.cloud-telephony-voice-self-test | 2026-07-11 | 2026-12-24 | — | unverifiable |
 | engineering-portfolio.two-anonymized-cases | 2026-12-24 | 2026-12-24 | — | unverifiable |
 | era-2017-founding.founded-2017-owner-statement | 2026-12-22 | 2026-12-22 | — | current |
 | era-2020-school.channels-17-15-daat-artifact | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.course-format-and-price | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.covid-article-published-2020-10-09 | 2020-10-09 | 2026-11-20 | — | current |
 | era-2020-school.daat-artifact-auction-2020 | 2020-10-09 | 2026-12-21 | — | current |
+| era-2020-school.extrasensory-course-february-2020 | 2020-02-09 | 2026-12-24 | — | current |
 | era-2020-school.first-gates-course-2020 | 2020-08-08 | 2026-11-20 | — | current |
 | era-2020-school.first-published-on-medium-facebook | 2020-11-14 | 2026-11-21 | — | current |
 | era-2020-school.press-mentions-2021-2024 | 2024-06-10 | 2026-11-20 | — | current |
@@ -580,6 +610,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | gfs.paper-2024-self-critique | 2024-07-04 | 2026-11-20 | — | unverifiable |
 | gfs.publication-chain-cites | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | global-forecasting-system.k-only-test-null | 2026-12-07 | 2026-12-21 | — | unverifiable |
+| gms.concept-flow-only-entry-runs | 2026-06-30 | 2026-12-24 | — | unverifiable |
 | gms.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | gms.k-3-whitepaper-mechanism | 2026-12-07 | 2026-12-21 | — | unverifiable |
 | grivtsova-method.definition | 2026-11-19 | 2026-12-20 | — | unverifiable |
@@ -1143,10 +1174,13 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | research-hub.kc-preregistration-did-not-fix-analysis-before-data | 2026-12-07 | 2026-12-07 | — | unverifiable |
 | research-hub.kc-smartphone-photo-capture-not-standardised | 2026-12-07 | 2026-12-07 | — | unverifiable |
 | research-hub.kc-unblinded-llm-image-analysis-label-primed | 2026-12-07 | 2026-12-07 | — | unverifiable |
+| research-hub.public-since-2026-12-19 | 2026-12-19 | 2026-12-24 | — | unverifiable |
 | research-hub.registry-10-dois | 2026-12-19 | 2026-12-21 | — | unverifiable |
 | research-hub.registry-14-studies | 2026-12-19 | 2026-12-24 | — | unverifiable |
 | research-hub.registry-5-public-studies | 2026-12-19 | 2026-12-21 | — | unverifiable |
 | research-hub.registry-8-families | 2026-12-19 | 2026-12-24 | — | unverifiable |
+| research-hub.registry-status-split-2026-12-19 | 2026-12-19 | 2026-12-24 | 2027-06-22 | current |
+| research-hub.two-large-studies-by-pointer | 2026-12-19 | 2026-12-24 | — | unverifiable |
 | researchgate-lab.profiles | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | robotics.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | robotics.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
@@ -1178,6 +1212,8 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | school-to-research-participants.biodata-claim-not-verified | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | school-to-research-participants.user-funnel-claim | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | school-to-research-participants.yeast-cohort-at-school | 2026-11-20 | 2026-11-20 | — | unverifiable |
+| science-documents.articles-licence-cc-by-and-figure-exception | 2026-12-22 | 2026-12-24 | — | unverifiable |
+| science-documents.files-held-per-article-2026-12-22 | 2026-12-22 | 2026-12-24 | — | unverifiable |
 | science-documents.k-bridges | 2026-12-22 | 2026-12-22 | — | unverifiable |
 | science-documents.k-claims | 2026-12-22 | 2026-12-22 | — | unverifiable |
 | science-documents.k-corpus | 2026-12-22 | 2026-12-22 | — | unverifiable |
@@ -1218,6 +1254,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | tesla-business-program.accredited-2025-08-22 | 2025-08-22 | 2026-11-19 | — | unverifiable |
 | theta-hackathon-berlin.c12-win | 2026-08-11 | 2026-08-11 | — | current |
 | theta-hackathon-berlin.gfs-presented-2025-09-11 | 2025-09-11 | 2026-12-21 | — | current |
+| theta-hackathon-berlin.linkedin-post-third-place-wording | 2025-09-14 | 2026-12-24 | — | current |
 | three-dimensional-time.definition | 2026-11-19 | 2026-12-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-doi | 2026-07-14 | 2026-11-20 | — | unverifiable |
 | three-dimensional-time.kletetschka-reception | 2026-11-20 | 2026-11-21 | — | unverifiable |

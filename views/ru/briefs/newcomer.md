@@ -19,7 +19,7 @@
 
 </details>
 
-<details><summary><b>Карта экосистемы ASRP</b> (15)</summary>
+<details><summary><b>Карта экосистемы ASRP</b> (18)</summary>
 
 - 12 компонентов в разработке по метке самого проекта (это не готовые продукты). (с оговоркой) <sub>[asrp-ecosystem-map.components-active-development-12](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12)</sub>
 - 4 сервиса ASRP работают онлайн (по собственному списку проекта). (с оговоркой) <sub>[asrp-ecosystem-map.components-live-4](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4)</sub>
@@ -32,7 +32,10 @@
 - Модельная оценка по затратам - около $1,81 млн за репозитории кода (оценка стоимости создания, а не рыночная цена). (с оговоркой) <sub>[asrp-ecosystem-map.model-repo-portfolio-1-81m](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m)</sub> <!-- vis:ok asrp-ecosystem-map.model-repo-portfolio-1-81m -->
 - Повышающий сценарий модели $10-22 млн возможен только при выдаче патентов и заключении контрактов; это не прогноз, не цена сделки и не независимая оценка. (с оговоркой) <sub>[asrp-ecosystem-map.model-upside-scenario-10-22m](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-upside-scenario-10-22m)</sub> <!-- vis:ok asrp-ecosystem-map.model-upside-scenario-10-22m -->
 - Оценка четырёх сайтов - около $141 тыс. (замер контента и аналогии). (с оговоркой) <sub>[asrp-ecosystem-map.model-web-properties-140-7k](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-web-properties-140-7k)</sub> <!-- vis:ok asrp-ecosystem-map.model-web-properties-140-7k -->
+- Собственная проверка карты экосистемы от 17 ноября 2026 года помечает три её утверждения как непроверенные: что у ASRP.drift есть прототипы, что исследование DAAT ведёт набор и что домен ASRPshop куплен. (с оговоркой) <sub>[asrp-ecosystem-map.not-verified-prototypes-recruitment-domain](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.not-verified-prototypes-recruitment-domain)</sub>
+- Обход сайтов 1 декабря 2026 года насчитал 11 страниц проектов и 5 исследовательских на asrp.tech, 9 статей и 21 интервью на asrp.media, 20 учебных разделов, 8 открытых статей и 4 открытые страницы курсов на arcanum12th.education. (с оговоркой) <sub>[asrp-ecosystem-map.site-crawl-composition-2026-12-01](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.site-crawl-composition-2026-12-01)</sub>
 - ASRP описывает себя как шесть кластеров. (с оговоркой) <sub>[asrp-ecosystem-map.six-clusters](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.six-clusters)</sub>
+- 17 ноября 2026 года открылись все 16 ссылок карты экосистемы на социальные каналы (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram); страница ResearchGate отклонила автоматический запрос. Это показывает, что страницы есть, а не что в них публикуют. (с оговоркой) <sub>[asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.sixteen-channel-links-open-2026-11-17)</sub>
 - По словам владельца, продано 60 плиток шоколада по 50 евро (независимо не проверено). (с оговоркой) <sub>[asrp-ecosystem-map.stated-chocolate-60-bars](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-chocolate-60-bars)</sub> <!-- vis:ok asrp-ecosystem-map.stated-chocolate-60-bars -->
 - По словам владельца, заказы и продажи продуктов - около $38 тыс.: $35 тыс. по договорам и предоплатам за кристаллы DAAT (ещё не отгружены) и около $3,2 тыс. от продажи шоколада; независимо не проверено. Объём полученных средств и признанной выручки здесь не подтверждён. (с оговоркой) <sub>[asrp-ecosystem-map.stated-product-revenue-38240](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-product-revenue-38240)</sub> <!-- vis:ok asrp-ecosystem-map.stated-product-revenue-38240 -->
 - На странице экосистемы названо 5 публичных исследований из 14 в ASRP Research Hub; остальные 9 закрыты. (с оговоркой) <sub>[asrp-ecosystem-map.studies-seven-stated](../../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.studies-seven-stated)</sub>
@@ -441,11 +444,16 @@
 
 </details>
 
-<details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (4)</summary>
+<details><summary><b>Инженерное портфолио ASRP (анонимизированные кейсы разработки; уголок знаний `portfolio`)</b> (9)</summary>
 
+- По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент) и разделяет данные клиентов в хранилище и в поисковом индексе. Независимый аудит не указан. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-functions](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-functions)</sub>
+- Портфолио ASRP ведёт кейс платформы ИИ-агентов с 2025 года и отмечает его как работающий в продакшне; этот статус последний раз проверяли 20 августа 2026 года. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-in-production](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-in-production)</sub>
 - ASRP сообщает, что работала над мультитенантной платформой ИИ-агентов клиента: бэкенд, панель оператора и развёртывание агентов. (с оговоркой) <sub>[engineering-portfolio.ai-agent-platform-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.ai-agent-platform-scope)</sub>
 - Кейс по телефонии заявляет только объём работ: без показателей продакшн-масштаба и без утверждений о системе после июля 2026 года. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-limits](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-limits)</sub>
+- Портфолио указывает для кейса облачной телефонии период с ноября 2025 по июль 2026 года; последний записанный статус, на 11 июля 2026 года, — пилот. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-period](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-period)</sub>
+- В кейсе телефонии первую очередь вызовов, с конференц-мостом и нажатием клавиши, влили и затем полностью откатили; позже её построили заново без них, и вызов достаётся первому ответившему. Первый вариант — не то, что поставлено. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-queue-rebuilt](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-queue-rebuilt)</sub>
 - ASRP сообщает, что поставила три подсистемы платформы облачной телефонии клиента: интеграцию с внешней телефонной системой, маршрутизацию вызовов и голосовой ИИ. Кейс помечен как пилот. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-scope](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-scope)</sub>
+- В поставку по телефонии вошёл фреймворк самотестирования голосового агента на сценарных сессиях. Показателей качества на промышленном трафике кейс не приводит. (с оговоркой) <sub>[engineering-portfolio.cloud-telephony-voice-self-test](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.cloud-telephony-voice-self-test)</sub>
 - В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP. (с оговоркой) <sub>[engineering-portfolio.two-anonymized-cases](../../../docs/facts/engineering-portfolio.md#engineering-portfolio.two-anonymized-cases)</sub>
 
 </details>
@@ -550,12 +558,15 @@
 
 </details>
 
-<details><summary><b>Хаб исследований ASRP (исследования + отчёты)</b> (4)</summary>
+<details><summary><b>Хаб исследований ASRP (исследования + отчёты)</b> (7)</summary>
 
+- Репозиторий Research Hub публичен с 19 декабря 2026 года; репозитории исследований с пометкой private это не открывает. (с оговоркой) <sub>[research-hub.public-since-2026-12-19](../../../docs/facts/research-hub.md#research-hub.public-since-2026-12-19)</sub>
 - В научном хабе ASRP перечислено 10 работ с DOI; 3 изданы самой ASRP, 1 - препринт. (с оговоркой) <sub>[research-hub.registry-10-dois](../../../docs/facts/research-hub.md#research-hub.registry-10-dois)</sub>
 - В научном хабе ASRP перечислено 14 исследований. (с оговоркой) <sub>[research-hub.registry-14-studies](../../../docs/facts/research-hub.md#research-hub.registry-14-studies)</sub>
 - У 5 из 14 исследований публичные репозитории (на 2026-12-19). (с оговоркой) <sub>[research-hub.registry-5-public-studies](../../../docs/facts/research-hub.md#research-hub.registry-5-public-studies)</sub>
 - Исследования сгруппированы в 8 семейств. (с оговоркой) <sub>[research-hub.registry-8-families](../../../docs/facts/research-hub.md#research-hub.registry-8-families)</sub>
+- Каталог Research Hub из 14 исследований отмечает 3 как Available (плазма крови, дрожжи, QTDSA), 2 публичных как «Planned, no results» (сельское хозяйство, UAP) и 7 неопубликованных как Planned и 2 только как Not yet published (кристалл DAAT, ASRP.art). Available значит, что материалы можно открыть, а не что эффект доказан. (с оговоркой) <sub>[research-hub.registry-status-split-2026-12-19](../../../docs/facts/research-hub.md#research-hub.registry-status-split-2026-12-19)</sub>
+- Research Hub подключает два больших исследования только указателем: плазма крови (около 948 МБ) и дрожжи (около 2,4 ГБ). Пустая папка в клоне хаба не означает, что данных нет. (с оговоркой) <sub>[research-hub.two-large-studies-by-pointer](../../../docs/facts/research-hub.md#research-hub.two-large-studies-by-pointer)</sub>
 
 </details>
 
@@ -581,9 +592,10 @@
 
 ## consciousness
 
-<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (1)</summary>
+<details><summary><b>ASRP.art — нейрофизиологическая оценка искусства</b> (2)</summary>
 
 - Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69. (с оговоркой) <sub>[asrp-art.printed-mention-2024](../../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)</sub>
+- ASRP заявляет, что у ASRP.art есть прототип платформы и двуязычный подкаст. При проверке 17 ноября 2026 года страница проекта открылась, но содержание не сверяли; репозиторий исследования не публичный. (с оговоркой) <sub>[asrp-art.prototype-and-podcast-stated-2026-11-17](../../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17)</sub>
 
 </details>
 
@@ -593,8 +605,9 @@
 
 </details>
 
-<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (1)</summary>
+<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (2)</summary>
 
+- Карта экосистемы рисует GMS как схему из восьми шагов (на второй квартал 2026 года), где работает только первый — пользователь в боте Arcanum12th; дальнейшие шаги помечены как концепция, разработка, план или цель. (с оговоркой) <sub>[gms.concept-flow-only-entry-runs](../../../docs/facts/gms.md#gms.concept-flow-only-entry-runs)</sub>
 - GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми. (с оговоркой) <sub>[gms.definition](../../../docs/facts/gms.md#gms.definition)</sub>
 
 </details>
@@ -656,8 +669,9 @@
 
 </details>
 
-<details><summary><b>Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)</b> (3)</summary>
+<details><summary><b>Беседа ASRP.media «You have match» (Денис Банченко и Александра Бернадотт о синхронии ритмов мозга, HR и рынке состояний сознания; 2024-10-06)</b> (4)</summary>
 
+- В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства, а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью. (с оговоркой) <sub>[asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces](../../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces)</sub>
 - Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга потребует полностью размеченных воспроизводимых данных и её можно обмануть обучением. (с оговоркой) <sub>[asrp-media-you-have-match-interview-2024.outside-voice-limits](../../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.outside-voice-limits)</sub>
 - Бернадотт в беседе ASRP.media: наука не ограничивает предмет опыта, она требует, чтобы опыт был воспроизводим и описан. Для цитирования нужно её разрешение. (с оговоркой) <sub>[asrp-media-you-have-match-interview-2024.science-repeatable-quote](../../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.science-repeatable-quote)</sub>
 - В октябре 2024 года ASRP.media опубликовало беседу с основательницей нейротехнологических компаний Александрой Бернадотт о синхронии сигналов мозга в командах. (с оговоркой) <sub>[asrp-media-you-have-match-interview-2024.what](../../../docs/facts/asrp-media-you-have-match-interview-2024.md#asrp-media-you-have-match-interview-2024.what)</sub>
@@ -763,7 +777,7 @@
 
 ## education
 
-<details><summary><b>Arcanum12th.education — образовательная платформа</b> (15)</summary>
+<details><summary><b>Arcanum12th.education — образовательная платформа</b> (16)</summary>
 
 - Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных. (с оговоркой) <sub>[arcanum12th-education.about-page-self-description](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.about-page-self-description)</sub>
 - В каталоге платформы 14 курсов. <sub>[arcanum12th-education.catalogue-14-courses](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.catalogue-14-courses)</sub>
@@ -775,6 +789,7 @@
 - Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-groups](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-groups)</sub>
 - Тексты каталога — CC BY 4.0, код — MIT; сами курсы — коммерческий продукт школы и под открытую лицензию не подпадают. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-licence](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-licence)</sub>
 - ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы. (с оговоркой) <sub>[arcanum12th-education.courses-catalog-repo-public](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.courses-catalog-repo-public)</sub>
+- В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет. (с оговоркой) <sub>[arcanum12th-education.cto-says-llm-agents-in-platform](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.cto-says-llm-agents-in-platform)</sub>
 - В метаданных и таблице архива школы 68 статей. В сводке над таблицей по-прежнему указано 67. (с оговоркой) <sub>[arcanum12th-education.hub-article-counts-disagree](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree)</sub>
 - Архив школы охватывает эзотерические курсы 2020-2021 годов, мемуарную серию об UAP, тексты гипотезы о кристаллах и недавние инженерные статьи. (с оговоркой) <sub>[arcanum12th-education.hub-layers](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers)</sub>
 - Лендинг школы продвигает ASRP.media. <sub>[arcanum12th-education.landing-cross-promotes-media](../../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media)</sub>
@@ -952,9 +967,10 @@
 
 </details>
 
-<details><summary><b>Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе</b> (5)</summary>
+<details><summary><b>Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе</b> (6)</summary>
 
 - Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года. (с оговоркой) <sub>[era-2020-school.covid-article-published-2020-10-09](../../../docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09)</sub>
+- Текст школы от 3 декабря 2020 года называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года — самое раннее датированное мероприятие школы в этой памяти. (с оговоркой) <sub>[era-2020-school.extrasensory-course-february-2020](../../../docs/facts/era-2020-school.md#era-2020-school.extrasensory-course-february-2020)</sub>
 - Банченко провёл первый курс по сновидениям летом 2020 года. (с оговоркой) <sub>[era-2020-school.first-gates-course-2020](../../../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)</sub>
 - Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы. (с оговоркой) <sub>[era-2020-school.first-published-on-medium-facebook](../../../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)</sub>
 - Упоминания в прессе охватывают период с 2021 до середины 2024 года. (с оговоркой) <sub>[era-2020-school.press-mentions-2021-2024](../../../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)</sub>
@@ -998,7 +1014,7 @@
 
 ## media
 
-<details><summary><b>ASRP.media — официальное СМИ</b> (35)</summary>
+<details><summary><b>ASRP.media — официальное СМИ</b> (37)</summary>
 
 - Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий. (с оговоркой) <sub>[asrp-media.about-us-seven-topics-stated](../../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025. (с оговоркой) <sub>[asrp-media.activity-by-year-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
@@ -1020,6 +1036,7 @@
 - Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного взгляда, что пирамиды построила более ранняя развитая цивилизация. (с оговоркой) <sub>[asrp-media.giza-ufo-skeptic](../../../docs/facts/asrp-media.md#asrp-media.giza-ufo-skeptic)</sub>
 - В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института, работающего над финслеровыми моделями пространства-времени. (с оговоркой) <sub>[asrp-media.giza-what](../../../docs/facts/asrp-media.md#asrp-media.giza-what)</sub>
 - Гиперболическое поле попало в медиа в 2025-03 как интервью, до исследований 2026. (с оговоркой) <sub>[asrp-media.hyperbolic-fields-2025-03-12](../../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12)</sub>
+- Интервью ASRP об индукции осознанных снов вышло видео на YouTube-канале ASRPmedia 5 февраля 2025 года и текстом на ASRP.media 6 марта 2025 года. Страница называет интервьюера журналистом «Известий»; публикации в «Известиях» не нашли. (с оговоркой) <sub>[asrp-media.induction-interview-video-and-text-dates](../../../docs/facts/asrp-media.md#asrp-media.induction-interview-video-and-text-dates)</sub>
 - Некоторые работы ASRP цитируют интервью ASRP.media как источники. (с оговоркой) <sub>[asrp-media.journal-cites-media](../../../docs/facts/asrp-media.md#asrp-media.journal-cites-media)</sub>
 - Журнал — собственное самоиздаваемое издание ASRP. (с оговоркой) <sub>[asrp-media.journal-creator-line](../../../docs/facts/asrp-media.md#asrp-media.journal-creator-line)</sub>
 - ASRP.science — собственный журнал; рецензирование не задокументировано. (с оговоркой) <sub>[asrp-media.journal-listed-as-channel](../../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel)</sub>
@@ -1031,6 +1048,7 @@
 - По данным архива, при проверке 2026-07-10 из 29 исходных упоминаний в прессе за 2021–2024 годы 24 были доступны, а 5 найти не удалось. (с оговоркой) <sub>[asrp-media.press-archive-24-live-5-not-found](../../../docs/facts/asrp-media.md#asrp-media.press-archive-24-live-5-not-found)</sub>
 - Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены. (с оговоркой) <sub>[asrp-media.press-archive-61-entries-2026-12-14](../../../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)</sub>
 - Значительная часть внешних публикаций ASRP — пересказ собственных материалов в новых изданиях. (с оговоркой) <sub>[asrp-media.repetition-pattern-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.repetition-pattern-2026-11-21)</sub>
+- ASRP.media опубликовало интервью с Алирезой Сепехри 5 марта 2025 года; в его карточке четыре языка: русский, английский, фарси и испанский. Это собственное интервью ASRP. (с оговоркой) <sub>[asrp-media.sepehri-interview-2025-03-05](../../../docs/facts/asrp-media.md#asrp-media.sepehri-interview-2025-03-05)</sub>
 - ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными» лучше говорить как «брало интервью у исследователей, таких как…». (с оговоркой) <sub>[asrp-media.site-about-scope](../../../docs/facts/asrp-media.md#asrp-media.site-about-scope)</sub>
 - ASRP.media показывает 31 статью 12 авторов (счётчик сайта, ноябрь 2026); последняя — декабрь 2025. (с оговоркой) <sub>[asrp-media.site-live-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21)</sub>
 - Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными. (с оговоркой) <sub>[asrp-media.tone-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21)</sub>
@@ -1038,9 +1056,10 @@
 
 </details>
 
-<details><summary><b>asrp.tech — портфолио проектов и патентов</b> (5)</summary>
+<details><summary><b>asrp.tech — портфолио проектов и патентов</b> (6)</summary>
 
 - На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны. (с оговоркой) <sub>[asrp-tech.about-podcast-embed-2026-11-21](../../../docs/facts/asrp-tech.md#asrp-tech.about-podcast-embed-2026-11-21)</sub>
+- Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря 2026 года. Писать на info@asrp.tech. (с оговоркой) <sub>[asrp-tech.contacts-address-404-2026-12-24](../../../docs/facts/asrp-tech.md#asrp-tech.contacts-address-404-2026-12-24)</sub>
 - На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается. <sub>[asrp-tech.events-page-gfs-hackathon-demonstration](../../../docs/facts/asrp-tech.md#asrp-tech.events-page-gfs-hackathon-demonstration)</sub>
 - ASRP указывает девять публичных партнёров на странице сотрудничества. <sub>[asrp-tech.public-partner-count](../../../docs/facts/asrp-tech.md#asrp-tech.public-partner-count)</sub>
 - На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике. (с оговоркой) <sub>[asrp-tech.site-about-scope](../../../docs/facts/asrp-tech.md#asrp-tech.site-about-scope)</sub>
@@ -1248,9 +1267,10 @@
 
 </details>
 
-<details><summary><b>Theta Network Hackathon — Berlin</b> (1)</summary>
+<details><summary><b>Theta Network Hackathon — Berlin</b> (2)</summary>
 
 - По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[theta-hackathon-berlin.gfs-presented-2025-09-11](../../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11)</sub>
+- Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места для GFS нет. (с оговоркой) <sub>[theta-hackathon-berlin.linkedin-post-third-place-wording](../../../docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.linkedin-post-third-place-wording)</sub>
 
 </details>
 
@@ -1408,6 +1428,33 @@
 
 </details>
 
+<details><summary><b>Документы школы Arcanum12th (тексты школы; уголок знаний)</b> (1)</summary>
+
+- Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих лиц лицензия не распространяется. (с оговоркой) <sub>[arcanum12th-documents.public-release-1-0-0-and-licence](../../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence)</sub>
+
+</details>
+
+<details><summary><b>Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)</b> (10)</summary>
+
+- Денис Банченко опубликовал колонку об исследованиях осознанных снов и представлениях о сознании на своём канале в «Дзене» 7 мая 2025 года. Это собственная публикация, а не внешнее освещение. (с оговоркой) <sub>[asrp-press.dzen-founder-column-2025-05-07](../../../docs/facts/asrp-press.md#asrp-press.dzen-founder-column-2025-05-07)</sub>
+- Из 61 записи архива прессы полный русский текст есть у 28, у 33 только карточка. Из 25 публикаций ASRP 4 вышли на собственных каналах, 21 написана авторами ASRP на сторонних площадках. (с оговоркой) <sub>[asrp-press.entries-full-text-and-own-split](../../../docs/facts/asrp-press.md#asrp-press.entries-full-text-and-own-split)</sub>
+- Гостевая колонка о социальном джетлаге на forbes.ru (26 февраля 2026) в одном месте ссылается на исследования сна ASRP; ссылка ведёт на статью на tproger.ru. Колонка не об ASRP, сотрудники ASRP в ней не цитируются. (с оговоркой) <sub>[asrp-press.forbes-column-names-asrp-2026-02-26](../../../docs/facts/asrp-press.md#asrp-press.forbes-column-names-asrp-2026-02-26)</sub>
+- Архив прессы датирует шесть статей технического директора ASRP на Хабре: интерфейс для Google ADK (4 августа 2025), Docling (9 августа 2025), агент-экзаменатор (1 сентября 2025), Voice AI на Jambonz (21 октября 2025), инфраструктура агентов (26 октября 2025), LM Studio (28 февраля 2026). Это собственные публикации ASRP. (с оговоркой) <sub>[asrp-press.habr-cto-articles-dates](../../../docs/facts/asrp-press.md#asrp-press.habr-cto-articles-dates)</sub>
+- «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности под названием «Перспективные Научно-Исследовательские Разработки (ПНИР)»; имени ASRP в тексте нет. (с оговоркой) <sub>[asrp-press.izvestia-geomagnetic-comment-2024-09-04](../../../docs/facts/asrp-press.md#asrp-press.izvestia-geomagnetic-comment-2024-09-04)</sub>
+- Руководство по LM Studio на braintools.ru (28 февраля 2026) — перепечатка агрегатором статьи с Хабра от той же даты: один текст на двух площадках. (с оговоркой) <sub>[asrp-press.lm-studio-braintools-reprint](../../../docs/facts/asrp-press.md#asrp-press.lm-studio-braintools-reprint)</sub>
+- «Московская правда» 8 февраля 2023 года процитировала Дениса Банченко о ChatGPT рядом с инженером «Лаборатории Касперского» и назвала Advanced Scientific Research Projects полностью. (с оговоркой) <sub>[asrp-press.mospravda-chatgpt-comment-2023-02-08](../../../docs/facts/asrp-press.md#asrp-press.mospravda-chatgpt-comment-2023-02-08)</sub>
+- Архив прессы вышел публично версией 1.0.0 19 декабря 2026 года. Собственные материалы ASRP в нём — под CC BY 4.0, код — под MIT; тексты третьих лиц ASRP не лицензирует. (с оговоркой) <sub>[asrp-press.public-release-1-0-0-and-licence](../../../docs/facts/asrp-press.md#asrp-press.public-release-1-0-0-and-licence)</sub>
+- Справочный материал РИА Новости о фазах Луны (20 июня 2025) цитирует Дениса Банченко и сообщает, что ASRP с 2021 года ведёт протоколы об осознанных сновидениях и астрономических циклах. Самих протоколов в статье нет. (с оговоркой) <sub>[asrp-press.ria-moon-phases-protocols-since-2021](../../../docs/facts/asrp-press.md#asrp-press.ria-moon-phases-protocols-since-2021)</sub>
+- Подборка ответов экспертов о пет-проектах на tproger.ru (25 марта 2024) содержит комментарий Дениса Банченко: он говорит, что исследование сновидений ASRP началось с пет-проекта. (с оговоркой) <sub>[asrp-press.tproger-expert-roundup-2024-03-25](../../../docs/facts/asrp-press.md#asrp-press.tproger-expert-roundup-2024-03-25)</sub>
+
+</details>
+
+<details><summary><b>Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)</b> (1)</summary>
+
+- Ещё две записи ASRP в блоге Astana Hub стоят в списке под 29 октября 2025 года: одна пересказывает сентябрьский хакатон 2025 года с GFS, другая, об ИИ и осознанных снах, на своей странице показывает 16 июня 2023 года — дату более ранней статьи на tproger.ru. (с оговоркой) <sub>[astanahub-asrp-blog-posts.two-posts-listed-2025-10-29](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.two-posts-listed-2025-10-29)</sub>
+
+</details>
+
 <details><summary><b>Поток: один аккаунт для медиа, школы и журнала (заявление)</b> (1)</summary>
 
 - Описывать как собственную схему связей ASRP. (с оговоркой) <sub>[media-to-school-to-journal.reinforce-claim](../../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)</sub>
@@ -1488,6 +1535,13 @@
 - Banchenko Business Model — препринт на OSF, не журнальная статья. (с оговоркой) <sub>[pub-banchenko-business-model.osf-2024](../../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-2024)</sub>
 - Препринт на OSF (10.31219/osf.io/3k7tn). (с оговоркой) <sub>[pub-banchenko-business-model.osf-doi](../../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-doi)</sub>
 - Препринт 2024 года на OSF; рецензирования не проходил. (с оговоркой) <sub>[pub-banchenko-business-model.osf-preprint-registered-2024-06-27](../../../docs/facts/pub-banchenko-business-model.md#pub-banchenko-business-model.osf-preprint-registered-2024-06-27)</sub>
+
+</details>
+
+<details><summary><b>Документы ASRP.science (статьи журнала; уголок знаний `science-documents`)</b> (2)</summary>
+
+- Три статьи ASRP.science с 22 декабря 2026 года — под CC BY 4.0, исключения перечислены в NOTICE; рисунок 1 статьи 002 (с. 16 PDF) — под CC BY-SA 4.0. (с оговоркой) <sub>[science-documents.articles-licence-cc-by-and-figure-exception](../../../docs/facts/science-documents.md#science-documents.articles-licence-cc-by-and-figure-exception)</sub>
+- Что лежит в репозитории журнала: статья 001 (Inspira-X) — полный текст и PDF на английском и русском; статья 002 (реинкарнация) — аннотации на двух языках и русский PDF; статья 003 (гиперболическое поле) — полный текст на двух языках, без PDF и рисунка 2. (с оговоркой) <sub>[science-documents.files-held-per-article-2026-12-22](../../../docs/facts/science-documents.md#science-documents.files-held-per-article-2026-12-22)</sub>
 
 </details>
 

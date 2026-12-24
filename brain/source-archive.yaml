@@ -7910,6 +7910,66 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:17Z'
+    final_url: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+    http: 200
+    media_type: text/html
+    bytes: 297124
+    text_sha256: 55a08775bff62ce7cd77961615b7e7adf35d8bd05b3c54cffafbb847b46f160c
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:27Z'
+    final_url: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+    http: 200
+    media_type: text/html
+    bytes: 459480
+    text_sha256: aa04f773d08a6e635618e242011e8f0c08013d03b21e5155c4473282dd9a30fe
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:38Z'
+    final_url: https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+    http: 200
+    media_type: text/html
+    bytes: 157133
+    text_sha256: c55b3e2f3baebf4350f1a6786e14ccb1a0baf6bc52a9f737dc9859c1cdbe5938
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T18:28:47Z'
+    final_url: https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+    http: 200
+    media_type: text/html
+    bytes: 299841
+    text_sha256: 2bfe7cd205012b31975f15121f5750ba1730fcda1b07c2f60aad653529b4a672
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   class: page
   state: live

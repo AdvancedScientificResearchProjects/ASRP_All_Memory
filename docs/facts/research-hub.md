@@ -264,6 +264,19 @@ Not for outside use (status: stated): Cross-study claim (supported, 2 studies): 
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
+<a id="f-research-hub.public-since-2026-12-19"></a>
+<a id="research-hub.public-since-2026-12-19"></a>
+
+### `research-hub.public-since-2026-12-19`
+
+The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L15
+- **Say (EN):** The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that it marks as private.
+- **Говорить (RU):** Репозиторий Research Hub публичен с 19 декабря 2026 года; репозитории исследований с пометкой private это не открывает.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
 <a id="f-research-hub.registry-10-dois"></a>
 <a id="research-hub.registry-10-dois"></a>
 
@@ -318,4 +331,30 @@ The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L96-L191
 - **Say (EN):** The studies fall into 8 study families.
 - **Говорить (RU):** Исследования сгруппированы в 8 семейств.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+
+<a id="f-research-hub.registry-status-split-2026-12-19"></a>
+<a id="research-hub.registry-status-split-2026-12-19"></a>
+
+### `research-hub.registry-status-split-2026-12-19`
+
+The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned, no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/docs/studies/README.md#L52
+- **Say (EN):** The Research Hub catalogue of 14 studies marks 3 as Available (blood plasma, yeast, QTDSA), 2 public ones as "Planned, no results" (agricultural, UAP) and 7 unpublished ones as Planned and 2 only as Not yet published (DAAT crystal, ASRP.art). Available means that material can be opened, not that an effect is proven.
+- **Говорить (RU):** Каталог Research Hub из 14 исследований отмечает 3 как Available (плазма крови, дрожжи, QTDSA), 2 публичных как «Planned, no results» (сельское хозяйство, UAP) и 7 неопубликованных как Planned и 2 только как Not yet published (кристалл DAAT, ASRP.art). Available значит, что материалы можно открыть, а не что эффект доказан.
+- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+
+<a id="f-research-hub.two-large-studies-by-pointer"></a>
+<a id="research-hub.two-large-studies-by-pointer"></a>
+
+### `research-hub.two-large-studies-by-pointer`
+
+The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing.
+
+- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L236
+- **Say (EN):** The Research Hub links two large studies by pointer only: blood plasma (about 948 MB) and yeast (about 2.4 GB). An empty folder in a clone of the hub does not mean that the data are missing.
+- **Говорить (RU):** Research Hub подключает два больших исследования только указателем: плазма крови (около 948 МБ) и дрожжи (около 2,4 ГБ). Пустая папка в клоне хаба не означает, что данных нет.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

@@ -8,6 +8,41 @@ metadata:
   entity: asrp-press
   visibility: public
 sources:
+  s-009d5cf9f4244f42a49bdc56043d51ba3e3467eb1266c7f5aa4eff48419b3ae8: sources/press/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md:16
+  s-5ed63ade5e8aadcaaafb871991000023d16b726d64f2291e510e46f385ce440a: sources/press/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml:13
+  s-7f669c0fc1cd090ce97e3a2914241a408b73dc9be837220943569aa528c96891: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
+  s-d2ba714b914dc98abaf60c4dee8421a12112b59b7de4445777cc7357a947518f: sources/press/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md:75
+  s-b29848009827bdd1ccec522413f06bc13e2576dad7f127070434b7e09790cff9: https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html
+  s-ccc8d32f0ddb9ec9f933cda08696ab188282a9be6cc38e80bfd8bcc271f2bf48: sources/press/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:27
+  s-b6190aaebafe58efa88bce4e70c6ed3d90a8dc6e872e51f93183ada745360d76: sources/press/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md:29
+  s-00625feded1cbfe305794a73db862da884fa0c0bf316c81cbd2a797a8ca64056: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
+  s-ad7614746545fa7e3898445dc34a606d4f474989e6dce3ebd0f59cd9b75f75a3: sources/press/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md:57
+  s-ab758c2d8347a1d59e8eef17baf6603e0da3a9537cd095a105bd6ea166b6b515: sources/press/press-mentions/mospravda-chatgpt-2023-02-08/meta.yaml:6
+  s-55d4a0e7be38f0eb544e731e568be145f86bf2c04bcd59a861a0b0501f3cb5eb: https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/
+  s-a559eb6d803ce7a98f8fe3b962f9df47cd229bc67fca8f68122eb87221761c13: sources/press/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml:14
+  s-432c0788f3b46739692b9c621e1f320a80ac7edbe611d29c3dce2b5a8845fe48: sources/press/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml:13
+  s-0f24147a128d2bceda804ec167ad2e7013cbe99e032254606aaedbb3eb794a58: sources/press/press-mentions/magnetic-storms-september-2024-izvestia/README.md:18
+  s-7e2d7d1add60bd81ca40aaa8bf926fa4499ab18fb4a16082ce9cf3027dce7384: sources/press/press-mentions/frequent-interior-design-mistakes/meta.yaml:14
+  s-d982cd11d8eedbf9afb689769a11fe9bcaa7ca7dbbe20b3fe8601df175a58ece: sources/press/press-mentions/frequent-interior-design-mistakes/meta.yaml:5
+  s-f2cc0457942e41854c16dc9dd701e52cd3becf90e17ddea61c01f914b89d75e2: sources/press/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml:14
+  s-2596429cf8536de160bfff20e429c4ed740bb1c082d2d93b917f88ae0df37d45: sources/press/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml:5
+  s-5f0e56623f8d1a7f42863353fa034b8cb334c94e1da381dc298970e616d542d0: sources/press/CHANGELOG.md:6
+  s-28b2b691586ddf9ad3fa8fb4dd45a237ace84e3422e0f490ac713b69a409567d: sources/press/metadata.yaml:77
+  s-ba627abbfead13dadf8371baf106e45b3591272126aa403ba2af496318d93e67: sources/press/metadata.yaml:78
+  s-9edcd0340a6baa7c2ecd2b0771e278202d06cebd801bfc4227f7b0148431b9e0: sources/press/metadata.yaml:79
+  s-f3801fd768aa650f4f41ba9ee42d4f0a7091c3f7301aae6e9a7e1e329555fbb4: sources/press/metadata.yaml:43
+  s-2b942f77fdff958dab40b69fc07862099271990316a9aa2cc3055d6e05e1805a: sources/press/metadata.yaml:44
+  s-700564b63a0213695fd94ce12b9aa783a9d2f2dda58f154418d1c5ec8b516989: sources/press/metadata.yaml:50
+  s-6c64bdff25529718d29e405b4df9d9adef4d53082c9fec2c110e59013ed7abe0: sources/press/metadata.yaml:51
+  s-cd35e2513fb257aa53be84718029089123519f2016b26d8212d4229b81bb3cb7: sources/press/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/meta.yaml:5
+  s-603f72ad568b42710987c788b52f6009bf9f69b796de15d8e01248274ed09981: sources/press/press-mentions/how-to-integrate-google-adk-with-custom-interface/meta.yaml:5
+  s-ba921feceb134c0ee172fbecbb7f91946348447589853c70b27e69ce8553956d: sources/press/press-mentions/docling-in-working-with-texts-languages-and-knowledge/meta.yaml:5
+  s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30: sources/press/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml:5
+  s-fa2c7fafcfd9903c926cf5168769df6d70b82b12a3024a79e5808e955eb41c1d: sources/press/press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/meta.yaml:5
+  s-e22ad0108b48c511d9e358b84e49366c3d5f3ffad078e7a0e374dedcdff09799: sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/meta.yaml:5
+  s-514ff33dd79b458551b7aa26258eea3f8904299a2579f8b8ca130fe69c78f3ae: sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:12
+  s-85efd4a4a13894f8b5402edb2eaf974b781bae1db9ca251bda8a0b0f71b12362: sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:5
+  s-60c87d9f7d7803515598fa6b56d71410b92be36f03ee35ef4d3e6dfdf15d7aa9: sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:13
   s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89: sources/press/knowledge/manifest.yaml:4
   s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be: sources/press/knowledge/README.md:1
   s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents
@@ -34,6 +69,696 @@ sources:
   s-0d138bac9f2be3769e719b452b642042d0e649079542f3978d823135d7df6318: sources/press/knowledge/claims.yaml:1744
   s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4: sources/press/knowledge/claims.yaml:1897
 statements:
+- id: asrp-press.forbes-column-names-asrp-2026-02-26
+  revision: ce30afbe4666b12fe5d0e9d8b2a884545425b964cf990afe9c08ce2dbe9747de
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage;
+      the passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted.
+    status: stated
+    external: caveat
+    say_en: A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP sleep research in one passage;
+      the passage links to an article on tproger.ru. The column is not about ASRP, and no ASRP staff member is quoted.
+    say_ru: Гостевая колонка о социальном джетлаге на forbes.ru (26 февраля 2026) в одном месте ссылается на исследования
+      сна ASRP; ссылка ведёт на статью на tproger.ru. Колонка не об ASRP, сотрудники ASRP в ней не цитируются.
+  qualifiers:
+    as_of: '2026-02-26'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-009d5cf9f4244f42a49bdc56043d51ba3e3467eb1266c7f5aa4eff48419b3ae8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-5ed63ade5e8aadcaaafb871991000023d16b726d64f2291e510e46f385ce440a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-7f669c0fc1cd090ce97e3a2914241a408b73dc9be837220943569aa528c96891
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: two guest authors
+      publisher: forbes.ru
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    note: Date and link read in the web-archive copy of 2026-02-28 on 2026-12-24 (datePublished 2026-02-26). A mention, not
+      a confirmation of the research.
+- id: asrp-press.ria-moon-phases-protocols-since-2021
+  revision: 7afb0bf4163a9dfa960f0be96c0723d8bdc1baf5fe0fdf4f6a82dea87826012a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols
+      on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols.
+    status: stated
+    external: caveat
+    say_en: A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and says that ASRP has kept protocols
+      on lucid dreaming and astronomical cycles since 2021. The article does not show the protocols.
+    say_ru: Справочный материал РИА Новости о фазах Луны (20 июня 2025) цитирует Дениса Банченко и сообщает, что ASRP с 2021
+      года ведёт протоколы об осознанных сновидениях и астрономических циклах. Самих протоколов в статье нет.
+  qualifiers:
+    as_of: '2025-06-20'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-d2ba714b914dc98abaf60c4dee8421a12112b59b7de4445777cc7357a947518f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b29848009827bdd1ccec522413f06bc13e2576dad7f127070434b7e09790cff9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: RIA Novosti
+      publisher: RIA Novosti
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    note: 'Sentence compared with the web-archive copy of 2026-11-03 on 2026-12-24: same wording. It is not evidence of a
+      link between dreams and the moon.'
+- id: asrp-press.tproger-expert-roundup-2024-03-25
+  revision: d94d0c714d13640a079c9fce68cfa0fba6a8b16fdc96ad2a278a858f74905b04
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko, who
+      says that ASRP's dream research began as a pet project.
+    status: stated
+    external: caveat
+    say_en: A tproger.ru round-up of expert answers on pet projects (25 March 2024) carries a comment by Denis Banchenko,
+      who says that ASRP's dream research began as a pet project.
+    say_ru: 'Подборка ответов экспертов о пет-проектах на tproger.ru (25 марта 2024) содержит комментарий Дениса Банченко:
+      он говорит, что исследование сновидений ASRP началось с пет-проекта.'
+  qualifiers:
+    as_of: '2024-03-25'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ccc8d32f0ddb9ec9f933cda08696ab188282a9be6cc38e80bfd8bcc271f2bf48
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-b6190aaebafe58efa88bce4e70c6ed3d90a8dc6e872e51f93183ada745360d76
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-00625feded1cbfe305794a73db862da884fa0c0bf316c81cbd2a797a8ca64056
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Denis Banchenko (expert answer)
+      publisher: tproger.ru
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    note: The web-archive copy of 2026-07-11 gives datePublished 2024-03-25; its title says 2025 while the address says 2024.
+      Experts send answers to the column themselves.
+- id: asrp-press.mospravda-chatgpt-comment-2023-02-08
+  revision: 29afaaca99c0d989fcfe6914c31aec92e1244ca480c84886f86aff711e0572ab
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to an engineer of Kaspersky Lab,
+      and named Advanced Scientific Research Projects in full.
+    status: stated
+    external: caveat
+    say_en: Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to an engineer of Kaspersky Lab,
+      and named Advanced Scientific Research Projects in full.
+    say_ru: «Московская правда» 8 февраля 2023 года процитировала Дениса Банченко о ChatGPT рядом с инженером «Лаборатории
+      Касперского» и назвала Advanced Scientific Research Projects полностью.
+  qualifiers:
+    as_of: '2023-02-08'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-ad7614746545fa7e3898445dc34a606d4f474989e6dce3ebd0f59cd9b75f75a3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-ab758c2d8347a1d59e8eef17baf6603e0da3a9537cd095a105bd6ea166b6b515
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-55d4a0e7be38f0eb544e731e568be145f86bf2c04bcd59a861a0b0501f3cb5eb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Moskovskaya Pravda
+      publisher: Moskovskaya Pravda
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    note: Wording compared with the web-archive copy of 2026-08-17 on 2026-12-24.
+- id: asrp-press.izvestia-geomagnetic-comment-2024-09-04
+  revision: fc9eadeaae392136a8be9d39da3a162e58410cd26285b69d2c50297f5f4cd700
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
+      Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+    status: stated
+    external: caveat
+    say_en: Izvestia quoted Denis Banchenko on geomagnetic activity on 4 September 2024 under the Russian name "Перспективные
+      Научно-Исследовательские Разработки (ПНИР)"; the name ASRP is not in the text.
+    say_ru: «Известия» 4 сентября 2024 года процитировали Дениса Банченко о геомагнитной активности под названием «Перспективные
+      Научно-Исследовательские Разработки (ПНИР)»; имени ASRP в тексте нет.
+  qualifiers:
+    as_of: '2024-09-04'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-a559eb6d803ce7a98f8fe3b962f9df47cd229bc67fca8f68122eb87221761c13
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-432c0788f3b46739692b9c621e1f320a80ac7edbe611d29c3dce2b5a8845fe48
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0f24147a128d2bceda804ec167ad2e7013cbe99e032254606aaedbb3eb794a58
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Izvestia
+      publisher: Izvestia
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+- id: asrp-press.decornews-hoff-same-wording
+  revision: bf92526cfc9e67efd36567286d2d54285f4a130c681d405a8b3c4072ebdca805
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: Two interior-design pages, DecorNews (25 July 2023) and the Hoff store blog (10 September 2026), attribute red-light
+      research to ASRP with the same misspelled journal name. The press archive considers copying likely, so they are not
+      two independent sources.
+    status: stated
+    external: 'no'
+    say_en: Two interior-design pages, DecorNews (25 July 2023) and the Hoff store blog (10 September 2026), attribute red-light
+      research to ASRP with the same misspelled journal name. The press archive considers copying likely, so they are not
+      two independent sources.
+    say_ru: Две страницы об интерьере, DecorNews (25 июля 2023) и блог магазина Hoff (10 сентября 2026), приписывают ASRP
+      исследование красного света с одинаковой опечаткой в названии журнала. Архив прессы считает копирование вероятным, поэтому
+      это не два независимых источника.
+  qualifiers:
+    as_of: '2026-12-14'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-7e2d7d1add60bd81ca40aaa8bf926fa4499ab18fb4a16082ce9cf3027dce7384
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-d982cd11d8eedbf9afb689769a11fe9bcaa7ca7dbbe20b3fe8601df175a58ece
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f2cc0457942e41854c16dc9dd701e52cd3becf90e17ddea61c01f914b89d75e2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2596429cf8536de160bfff20e429c4ed740bb1c082d2d93b917f88ae0df37d45
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP press archive
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    note: The pages do not show the research and do not support any effect of red light.
+- id: asrp-press.public-release-1-0-0-and-licence
+  revision: 01b21103ba3c08989b54a39b03dbe2731afe58ad828666e51f74f52bca8a22ee
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under
+      CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP.
+    status: proven
+    external: caveat
+    say_en: The press archive was released publicly as version 1.0.0 on 19 December 2026. ASRP's own material in it is under
+      CC BY 4.0 and the code under MIT; third-party texts are not licensed by ASRP.
+    say_ru: Архив прессы вышел публично версией 1.0.0 19 декабря 2026 года. Собственные материалы ASRP в нём — под CC BY 4.0,
+      код — под MIT; тексты третьих лиц ASRP не лицензирует.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-5f0e56623f8d1a7f42863353fa034b8cb334c94e1da381dc298970e616d542d0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-28b2b691586ddf9ad3fa8fb4dd45a237ace84e3422e0f490ac713b69a409567d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ba627abbfead13dadf8371baf106e45b3591272126aa403ba2af496318d93e67
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9edcd0340a6baa7c2ecd2b0771e278202d06cebd801bfc4227f7b0148431b9e0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: asrp-press.entries-full-text-and-own-split
+  revision: 3ac46df5a958321da86e0215c38b93b3d871c216de5c859dea36dc1dae4aea24
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP publications,
+      4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms.
+    status: proven
+    external: caveat
+    say_en: Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only a record card. Of the 25 ASRP
+      publications, 4 are on ASRP's own channels and 21 were written by ASRP authors on third-party platforms.
+    say_ru: Из 61 записи архива прессы полный русский текст есть у 28, у 33 только карточка. Из 25 публикаций ASRP 4 вышли
+      на собственных каналах, 21 написана авторами ASRP на сторонних площадках.
+  qualifiers:
+    as_of: '2026-12-19'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-f3801fd768aa650f4f41ba9ee42d4f0a7091c3f7301aae6e9a7e1e329555fbb4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-2b942f77fdff958dab40b69fc07862099271990316a9aa2cc3055d6e05e1805a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-700564b63a0213695fd94ce12b9aa783a9d2f2dda58f154418d1c5ec8b516989
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-6c64bdff25529718d29e405b4df9d9adef4d53082c9fec2c110e59013ed7abe0
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions: {}
+- id: asrp-press.habr-cto-articles-dates
+  revision: 10f05b138abcb5f2fb1ab67e5729d542479cdffbb16ac7b26c3af87beaab7634
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The press archive dates six Habr articles by ASRP''s CTO: Google ADK interface (4 August 2025), Docling (9 August
+      2025), exam agent (1 September 2025), Voice AI on Jambonz (21 October 2025), agent infrastructure (26 October 2025)
+      and LM Studio (28 February 2026). They are ASRP''s own publications.'
+    status: stated
+    external: caveat
+    say_en: 'The press archive dates six Habr articles by ASRP''s CTO: Google ADK interface (4 August 2025), Docling (9 August
+      2025), exam agent (1 September 2025), Voice AI on Jambonz (21 October 2025), agent infrastructure (26 October 2025)
+      and LM Studio (28 February 2026). They are ASRP''s own publications.'
+    say_ru: 'Архив прессы датирует шесть статей технического директора ASRP на Хабре: интерфейс для Google ADK (4 августа
+      2025), Docling (9 августа 2025), агент-экзаменатор (1 сентября 2025), Voice AI на Jambonz (21 октября 2025), инфраструктура
+      агентов (26 октября 2025), LM Studio (28 февраля 2026). Это собственные публикации ASRP.'
+  qualifiers:
+    as_of: '2026-12-14'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-cd35e2513fb257aa53be84718029089123519f2016b26d8212d4229b81bb3cb7
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-603f72ad568b42710987c788b52f6009bf9f69b796de15d8e01248274ed09981
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ba921feceb134c0ee172fbecbb7f91946348447589853c70b27e69ce8553956d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f91538d5588aa253e9e44de2eb24079c61811fa42905b824b2750f6e525f9d30
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fa2c7fafcfd9903c926cf5168769df6d70b82b12a3024a79e5808e955eb41c1d
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-e22ad0108b48c511d9e358b84e49366c3d5f3ffad078e7a0e374dedcdff09799
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP's CTO
+      publisher: habr.com
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+- id: asrp-press.lm-studio-braintools-reprint
+  revision: 9e794d5b16f62974241120f3eb7f4b96a0c79e4caa464656595f9d9ebb74028a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint of the Habr article of the same
+      date: one text on two sites.'
+    status: stated
+    external: caveat
+    say_en: 'The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint of the Habr article of the same
+      date: one text on two sites.'
+    say_ru: 'Руководство по LM Studio на braintools.ru (28 февраля 2026) — перепечатка агрегатором статьи с Хабра от той же
+      даты: один текст на двух площадках.'
+  qualifiers:
+    as_of: '2026-02-28'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-514ff33dd79b458551b7aa26258eea3f8904299a2579f8b8ca130fe69c78f3ae
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP's CTO
+      publisher: braintools.ru
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+- id: asrp-press.dzen-founder-column-2025-05-07
+  revision: 0c452ba17714471199202dbd3567c80986f67634db6f1587baa4800a9b4de970
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel on
+      7 May 2025. It is an own publication, not outside coverage.
+    status: stated
+    external: caveat
+    say_en: Denis Banchenko published a column on lucid-dream research and ideas of consciousness on his own Dzen channel
+      on 7 May 2025. It is an own publication, not outside coverage.
+    say_ru: Денис Банченко опубликовал колонку об исследованиях осознанных снов и представлениях о сознании на своём канале
+      в «Дзене» 7 мая 2025 года. Это собственная публикация, а не внешнее освещение.
+  qualifiers:
+    as_of: '2025-05-07'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-85efd4a4a13894f8b5402edb2eaf974b781bae1db9ca251bda8a0b0f71b12362
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-60c87d9f7d7803515598fa6b56d71410b92be36f03ee35ef4d3e6dfdf15d7aa9
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Denis Banchenko
+      publisher: dzen.ru
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.k-corpus-2026-12-12
   revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
   order:
@@ -1659,4 +2384,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-checksum: faae7ac8b211ccca1d5d53504e8dec4b4c970007c47bd891ceea10467e3aa9ee
+checksum: 02a4334a1d24edf605e000da08d0dca1a5459e74777ea1579c9aa5db6d405fee

@@ -8,8 +8,9 @@ metadata:
   entity: asrp-media-you-have-match-interview-2024
   visibility: public
 sources:
-  s-1eebd62a5a2a79b9a3277793817725c80d738917c454f2de4a79082cbf7366fd: sources/knowledge/media-documents/documents/you-have-match/content.en.md:1-157
+  s-55edc78d8b545616f5998899d8598999dee07779db95035cdfd7eaf3f9b4dd76: sources/knowledge/media-documents/documents/you-have-match/content.ru.md:9
   s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  s-1eebd62a5a2a79b9a3277793817725c80d738917c454f2de4a79082cbf7366fd: sources/knowledge/media-documents/documents/you-have-match/content.en.md:1-157
   s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11: sources/knowledge/media-documents/documents/you-have-match/content.en.md:63-79
   s-d8879999cbc6dfe90d9431685b111577cc05e1360fc5bb88be0f9fc43b5b47da: sources/knowledge/media-documents/documents/you-have-match/content.en.md:117-153
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
@@ -17,6 +18,61 @@ sources:
   s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
   s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
 statements:
+- id: asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces
+  revision: 68b4ba39f4f5c4fc694aa240fd23cadf3e5342bade24447f463f0640f8082168
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices
+      and works with those who do. This describes the position at that date.
+    status: stated
+    external: caveat
+    say_en: In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices
+      and works with those who do. This describes the position at that date.
+    say_ru: В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства,
+      а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью.
+  qualifiers:
+    as_of: '2024-10-06'
+    checked: '2026-12-24'
+  provenance:
+    origin: agent:2026-12-24
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-55edc78d8b545616f5998899d8598999dee07779db95035cdfd7eaf3f9b4dd76
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Denis Banchenko
+      publisher: ASRP.media
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - id: asrp-media-you-have-match-interview-2024.what
   revision: 2bb685215bc510aee7d4e46e8c355f92bc7d60aef9d0b21bc81a957617d3167c
   order:
@@ -371,4 +427,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 840b9602bf49a19cf79c3731428b5ef250420b8bc869119061b25f754a14e8ce
+checksum: c6d8bb8e03e733d81a5c259642ae06b2c8f964bdb98c765d379f0dc878dcea84

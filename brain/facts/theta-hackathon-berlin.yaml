@@ -1,6 +1,30 @@
 entity: theta-hackathon-berlin
 visibility: public
 facts:
+- id: theta-hackathon-berlin.linkedin-post-third-place-wording
+  claim: ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place
+    winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place
+    for GFS.
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: linkedin.com
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md:18
+  also:
+  - sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:13
+  - sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:13
+  as_of: '2025-09-14'
+  checked: '2026-12-24'
+  external: caveat
+  say_en: ASRP's LinkedIn post of about 14 September 2025 says that the team presented GFS in Berlin and that a third-place
+    winner was announced on 12 September. The archived quotes do not say who won, and nothing independent confirms a place
+    for GFS.
+  say_ru: Пост ASRP в LinkedIn (около 14 сентября 2025) сообщает, что команда представила GFS в Берлине и что 12 сентября
+    объявили обладателя третьего места. В сохранённых цитатах не сказано, кто его занял; независимых подтверждений места для
+    GFS нет.
+  supersedes: null
+  origin: agent:2026-12-24
 - id: theta-hackathon-berlin.c12-win
   claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
     shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
