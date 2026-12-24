@@ -294,6 +294,45 @@ class Accepted(Runs, X.Case):
         self.assertNotIn("f-data", part)
         self.assertNotIn("hub:s-n", self.written("Study")[0])
 
+    def test_a_ground_that_was_refuted_after_the_state(self):
+        self.w.finding(record_status="refuted")             # no refresh here and in the next three
+        self.assertIn("**recheck** (the target is weak): Gemini", self.written("Hub")[0])
+
+    def test_a_ground_whose_level_fell_after_the_state(self):
+        self.w.finding(evidence_level="E0")
+        self.assertIn("**recheck**: Gemini", self.written("Hub")[0])
+
+    def test_a_ground_that_was_reworded_after_the_state(self):
+        self.w.finding(claim_en="Gemini picked 12 of 19.")
+        en, ru = self.written("Hub")
+        self.assertIn("**recheck**: Gemini picked 12", en)
+        self.assertIn("**перепроверить**", ru)
+        self.w.finding(claim_en="Gemini picked 11 of 19.", claim_ru="другое")
+        self.assertIn("**translation**: Gemini", self.written("Hub")[0])
+        self.assertEqual(self.run_("cited-by", "--out", str(self.w.t / "out"))[0], 0)
+        row = json.loads((self.w.t / "out/study.json").read_text())["statements"]["f-data"]["cited_by"]
+        self.assertEqual([r["state"] for r in row if r["by"] == "hub:s-n"], ["translation"])
+
+    def test_an_own_ground_that_changed_after_the_state_is_listed(self):
+        self.w.hub({**self.w.field(self.w.rel("hub:c-main")), "id": "s-own"})
+        self.w.refresh()
+        self.assertNotIn("s-own", self.written("Hub")[0])
+        self.w.files["Hub"]["knowledge/claims.yaml"]["claims"][0]["claim_en"] = "Reworded."
+        self.w.commit("Hub")
+        en, _ = self.written("Hub")
+        self.assertIn("s-own", en)
+        self.assertIn("**recheck**: Reworded.", en)
+
+    def test_a_repository_that_is_not_public_any_more_is_closed_on_the_page(self):
+        self.w.hub(self.w.field(self.w.rel("study:f-data"), {"rel": "relies_on", "target": "journal:d-not-there"}))
+        self.w.files[X.MEM]["rules/public-repos.yaml"]["public"].remove("Study")     # it stays in rules/repos.yaml
+        self.w.commit(X.MEM)
+        self.w.refresh()
+        en, _ = self.written("Hub")
+        part = en[en.index("s-n`]"):en.index("### knowledge/claims.yaml")]
+        self.assertEqual((part.count("**closed**: closed ASRP materials"), part.count("**broken**")), (1, 1), part)
+        self.assertNotIn("f-data", en)
+
     def test_retired_ground_names_its_replacement(self):
         fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
         fs.append({**fs.pop(0), "id": "f-new", "claim_en": "The new words."})

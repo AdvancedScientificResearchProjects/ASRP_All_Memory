@@ -680,7 +680,8 @@ def differences(frags, corner, new, when):
             continue
         if b is None:
             if k in new["retired"]:
-                out.append(_event("retired", base, k, a, replaced_by=new["retired"][k]))
+                by = new["retired"][k]
+                out.append(_event("retired", base, k, a, by and (new["nodes"].get(by) or next((x["nodes"][by] for x in rest if by in x["nodes"]), None)), replaced_by=by))
             continue                            # otherwise the link is broken: see `complete`
         what, more = [], {}
         if a["sha"]["en"] != b["sha"]["en"]:
@@ -760,6 +761,9 @@ def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes, removed=())
             blind.add(c)
             if c == "memory":
                 start["registry"] = old["registry"]
+        for k, n in old["nodes"].items():       # the files of that commit do not say which classes were kept until then
+            if corner_of(k) == c:
+                stick({c: start}, k, n)
         world[c] = start
         queue[c] = steps or [(*_commit(cfg.memory if c == "memory" else inputs.clone(cfg.corners[c]["repo"])[0], here["commit"]), here["commit"])]
     out, moved = [], set()
@@ -773,6 +777,8 @@ def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes, removed=())
         if c not in removed and queue[c] and lost_records(world[c], new):
             notes.append(f"{c}: a file of records is missing or empty at commit {commit[:8]}; that commit was left out")
             continue
+        for k, n in world[c]["nodes"].items():  # before the comparison: its events and the next step need the kept classes
+            stick({**world, c: new}, k, n)
         got = differences(world, c, new, (day, commit))
         if c in blind:                          # the last state holds linked records only: which links came or went is not known
             got = [r for r in got if r["event"] not in ("linked", "unlinked")]
@@ -786,12 +792,18 @@ def walk(cfg, inputs, old, frags, state_inputs, fresh, stems, notes, removed=())
 
 
 def stick(frags, k, n):
-    """Add the classes of an earlier wording of a record to the present one. A record that names no subject any more may still
-    be about it. `unknown` is not kept: it only says that there was no text."""
-    now = (frags.get(corner_of(k)) or {"nodes": {}})["nodes"].get(k)
-    more = set(n.get("human") or []) - {"unknown"}
-    if now is not None and more - set(now.get("human") or []):
-        now["human"] = sorted(more | set(now.get("human") or []))
+    """Add the classes of an earlier wording of a record to the present one, or to the record that replaced it. A record that
+    names no subject any more may still be about it. `unknown` is not kept: it only says that there was no text."""
+    more, seen = set(n.get("human") or []) - {"unknown"}, set()
+    while more and k and k not in seen:
+        seen.add(k)
+        f = frags.get(corner_of(k)) or {"nodes": {}, "retired": {}}
+        now = f["nodes"].get(k)
+        if now is not None:
+            if more - set(now.get("human") or []):
+                now["human"] = sorted(more | set(now.get("human") or []))
+            return
+        k = f["retired"].get(k)
 
 
 def complete(cfg, raw, rows, broken=None):
@@ -990,9 +1002,9 @@ def refresh(cfg, inputs, out, only=None, removed=()):
     if old:
         cited = {e["target"] for f in frags.values() for e in f["edges"].values()} | {e["target"] for e in old["edges"]}
         paths = [n["path"] for src in (frags["memory"]["nodes"], old["nodes"]) for k, n in src.items() if k in cited and k.startswith("memory:")]
-        events, moved = walk(cfg, inputs, old, frags, state_inputs, fresh, {Path(p).stem for p in paths}, notes, removed)
         for k, n in old["nodes"].items():
             stick(frags, k, n)
+        events, moved = walk(cfg, inputs, old, frags, state_inputs, fresh, {Path(p).stem for p in paths}, notes, removed)
     raw = raw_state(cfg, frags, state_inputs, pin_checker(g, inputs, old))
 
     names = {k for f in frags.values() for x in ("nodes", "retired") for k in f[x]}
@@ -1265,7 +1277,7 @@ def sync(cfg, out, apply=False, authors=()):
             if main is None or not (out / p).exists() or main != (out / p).read_text(encoding="utf-8"):
                 raise Stop("--apply works on the state merged into main only; run git fetch, or merge the refresh first")
     want, human, still, unchecked = plan(state, rows)
-    lines, ok, have, failed = [], True, {}, set()
+    lines, ok, have, failed, others = [], True, {}, set(), defaultdict(int)
     me = (_gh("api", "user", "--jq", ".login") or "").strip()
     ours = {x.lower() for x in (me, *authors) if x}      # anybody can write a mark into an issue of a public repository
     for c in sorted(set(state["inputs"]) - {"memory"}):
@@ -1273,6 +1285,7 @@ def sync(cfg, out, apply=False, authors=()):
         try:
             for i in json.loads(got) if got is not None else failed.add(c) or []:
                 if str((i.get("author") or {}).get("login")).lower() not in ours:
+                    others[c] += any(corner_of(k) == c for k in MARK.findall(i.get("body") or ""))
                     continue
                 kind = CLASS.search(i.get("body") or "")
                 for k in MARK.findall(i.get("body") or ""):
@@ -1284,6 +1297,9 @@ def sync(cfg, out, apply=False, authors=()):
             failed.add(c)
     for c in sorted(failed):
         lines.append(f"NOT CHECKED  {c}: its issues could not be listed; nothing is opened or closed there")
+    for c, n in sorted(others.items()):         # the number only: a stranger wrote the rest
+        if n:
+            lines.append(f"not counted  {c}: {n} issue{'s' * (n > 1)} with our mark by other authors; there may be duplicates (see --author)")
     for k, item in sorted(want.items()):
         c = corner_of(k)
         if c in failed or k in have:
