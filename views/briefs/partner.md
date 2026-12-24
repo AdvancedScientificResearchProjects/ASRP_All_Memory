@@ -261,7 +261,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. <sub>[hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)</sub>
 - The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. (caveat) <sub>[hyperbolic-agricultural.s-agr-4](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-4)</sub>
 - Channel 14, regolith survival and a crystal arm are claimed without any data. (caveat) <sub>[hyperbolic-agricultural.s-agr-5](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-5)</sub>
-- Percipient impressions on plant trays have no evidential value by the repo's own assessment. (caveat) <sub>[hyperbolic-agricultural.s-agr-6](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6)</sub>
+- Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective, coded afterwards, and by the study's own summary good for hypotheses, not for proof. (caveat) <sub>[hyperbolic-agricultural.s-agr-6](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6)</sub>
 - The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet. (caveat) <sub>[hyperbolic-agricultural.substrate-matrix](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.substrate-matrix)</sub>
 
 </details>

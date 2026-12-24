@@ -261,7 +261,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 
 <details><summary><b>Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology</b> (9)</summary>
 
-- The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023. (caveat) <sub>[pub-forecasting-banchenko-technology.cites-own-media-and-school](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.cites-own-media-and-school)</sub>
+- The 2024 paper cites ten 2023 pieces of ASRP's own media outlet: nine interviews on sleep and dreams and one biographical article. (caveat) <sub>[pub-forecasting-banchenko-technology.cites-own-media-and-school](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.cites-own-media-and-school)</sub>
 - The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no results from that system. (caveat) <sub>[pub-forecasting-banchenko-technology.data-pipeline-as-stated](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.data-pipeline-as-stated)</sub>
 - DOI 10.33425/2690-8077.1119. (caveat) <sub>[pub-forecasting-banchenko-technology.doi](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.doi)</sub>
 - The 2024 forecasting paper is open access under CC BY 4.0. (caveat) <sub>[pub-forecasting-banchenko-technology.licence-cc-by-4](../../docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.licence-cc-by-4)</sub>
@@ -1217,7 +1217,7 @@ These records are marked external ok or caveat. Keep the caveats when quoting th
 - Treated and control frames are distinguishable, but the report states this is not proof of a treatment effect. <sub>[hyperbolic-agricultural.s-agr-3](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3)</sub>
 - The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo. (caveat) <sub>[hyperbolic-agricultural.s-agr-4](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-4)</sub>
 - Channel 14, regolith survival and a crystal arm are claimed without any data. (caveat) <sub>[hyperbolic-agricultural.s-agr-5](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-5)</sub>
-- Percipient impressions on plant trays have no evidential value by the repo's own assessment. (caveat) <sub>[hyperbolic-agricultural.s-agr-6](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6)</sub>
+- Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective, coded afterwards, and by the study's own summary good for hypotheses, not for proof. (caveat) <sub>[hyperbolic-agricultural.s-agr-6](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6)</sub>
 - The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet. (caveat) <sub>[hyperbolic-agricultural.substrate-matrix](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.substrate-matrix)</sub>
 
 </details>

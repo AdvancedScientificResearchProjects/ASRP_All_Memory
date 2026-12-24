@@ -3865,7 +3865,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-agricultural.oq-agr-2"
      },
-     "value": "2027-05-18"
+     "value": "2027-06-22"
     },
     {
      "@type": "PropertyValue",
@@ -6833,7 +6833,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-forecasting-banchenko-technology.cites-own-media-and-school"
      },
-     "value": "2027-11-21"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -7089,7 +7089,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-gms-gfs-whitepaper.p9khu-not-article-doi"
      },
-     "value": "2027-12-21"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -17835,7 +17835,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/LEGAL_ENTITIES.md#L17",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-ecosystem-map.uk-reinstatement-claim",
    "sameAs": [],
    "isPartOf": {
@@ -17843,7 +17843,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -17964,13 +17964,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media-2023-lucid-wave.md#asrp-media-2023-lucid-wave.composition"
    },
    "identifier": "asrp-media-2023-lucid-wave.composition",
-   "text": "Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interviews (seven with outside researchers, each with its own neuron: Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Gorelik, Erlacher; one with two Chinese researchers; one with a lucid-dream book author; one with a course participant) and 10 are short explainers written in September-October 2023 (history, methods, gadgets, the bot, the induction method, the market paper). The explainers cross-link each other and end in calls to the Arcanum12th bot or channel.",
+   "text": "Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interviews (seven with outside researchers, each with its own neuron: Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Gorelik, Erlacher; one with two Chinese researchers; one with a lucid-dream book author; one with a course participant) and 10 are short explainers written in September-October 2023 (history, methods, gadgets, the bot, the induction method, the market paper). Two of the ten explainers (the dream dictionary and the six life hacks) call the reader to the Arcanum12th bot or channel; some name other articles of the wave.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media-2023-lucid-wave"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md#L25",
    "dateCreated": "2023-11-06",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-media-2023-lucid-wave.composition",
    "sameAs": [],
    "isPartOf": {
@@ -17978,7 +17978,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -22884,7 +22884,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23",
    "dateCreated": "2026-07-14",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-uk-entity.mf15-uk",
    "sameAs": [],
    "isPartOf": {
@@ -22892,7 +22892,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -26016,7 +26016,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-agricultural.c21-claim",
    "sameAs": [],
    "isPartOf": {
@@ -26024,7 +26024,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not found in the part that was read",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -26149,7 +26149,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L88",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/hyperbolic-agricultural.k-context",
@@ -26159,7 +26159,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -26473,9 +26473,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L285",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-agricultural.oq-agr-2",
    "sameAs": [],
    "isPartOf": {
@@ -26483,7 +26483,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -26955,13 +26955,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-6"
    },
    "identifier": "hyperbolic-agricultural.s-agr-6",
-   "text": "Claim: percipient impressions on plant trays (n=3) and 'censored' sessions. Subjective, post-hoc codes, not blind, 'zero evidential value'.",
+   "text": "Claim: one percipient session on plant trays (n=3), blind to the percipient. The impressions are subjective, the outcome codes were added post hoc by the researcher, and the summary allows them for generating hypotheses, not for proving an effect. Its words 'NOT blind' and 'zero value' are about other sessions, on the fractal, not on plants.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-agricultural"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L17",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-19",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-agricultural.s-agr-6",
    "sameAs": [],
    "isPartOf": {
@@ -26969,7 +26969,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -27418,7 +27418,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/knowledge/argument.yaml#L41",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/hyperbolic-blood-plasma.k-context",
@@ -27428,7 +27428,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -28849,7 +28849,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L77",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.k-context",
@@ -28859,7 +28859,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -32980,9 +32980,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L11",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L3-L12",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2021-10-14-kp-ritual",
    "sameAs": [],
    "isPartOf": {
@@ -32990,7 +32990,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -33007,9 +33007,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L19",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L23",
    "dateCreated": "2021-10-27",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum",
    "sameAs": [],
    "isPartOf": {
@@ -33017,7 +33017,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -33061,9 +33061,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L11",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L3-L11",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay",
    "sameAs": [],
    "isPartOf": {
@@ -33071,7 +33071,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -33115,9 +33115,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L11",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L3-L11",
    "dateCreated": "2026-07-10",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god",
    "sameAs": [],
    "isPartOf": {
@@ -33125,7 +33125,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -33304,9 +33304,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-press-mentions-archive-2021-2024"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15",
-   "dateCreated": "2023-09-02",
-   "dateModified": "2026-11-21",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L19",
+   "dateCreated": "2023-10-02",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code",
    "sameAs": [],
    "isPartOf": {
@@ -33314,7 +33314,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -35001,13 +35001,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.cites-own-media-and-school"
    },
    "identifier": "pub-forecasting-banchenko-technology.cites-own-media-and-school",
-   "text": "References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, LaBerge, Erlacher); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.",
+   "text": "References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik, Fan and Tan, Erlacher) and a biographical article on Stephen LaBerge (reference 28); reference 56 is a 2020 fragment of the school course 'The Art of Lucid Dreaming - The First Gate' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: 'the mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams'.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-forecasting-banchenko-technology"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-forecasting-banchenko-technology.cites-own-media-and-school",
    "sameAs": [],
    "isPartOf": {
@@ -35438,8 +35438,8 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-gms-gfs-whitepaper"
    },
    "citation": "https://api.osf.io/v2/guids/p9khu/",
-   "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-21",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-gms-gfs-whitepaper.p9khu-not-article-doi",
    "sameAs": [],
    "isPartOf": {
@@ -35447,7 +35447,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -37302,7 +37302,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L127",
    "dateCreated": "2025-03-12",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/public-claims.hyperbolic-no-dark-matter-2025",
    "sameAs": [],
    "isPartOf": {
@@ -37310,7 +37310,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: supports in part, not checked in full",
     "external use: no"
    ]
   },
@@ -37894,9 +37894,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L15",
-   "dateCreated": "2023-09-02",
-   "dateModified": "2026-11-21",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L19",
+   "dateCreated": "2023-10-02",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/public-claims.programmers-led-induction-2023",
    "sameAs": [],
    "isPartOf": {
@@ -37904,7 +37904,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -38218,7 +38218,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-qtdsa"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L19",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/qtdsa.k-context",
@@ -38228,7 +38228,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -40702,7 +40702,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/knowledge/argument.yaml#L71",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/research-hub.k-context",
@@ -40712,7 +40712,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -41161,9 +41161,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L192",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L192-L483",
    "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/research-hub.registry-14-studies",
    "sameAs": [],
    "isPartOf": {
@@ -41171,7 +41171,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -41215,9 +41215,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-research-hub"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L96",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/metadata.yaml#L96-L191",
    "dateCreated": "2026-12-19",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/research-hub.registry-8-families",
    "sameAs": [],
    "isPartOf": {
@@ -41225,7 +41225,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -43807,7 +43807,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L4",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L81",
    "dateCreated": "2026-12-07",
    "dateModified": "2026-12-07",
    "alternateName": "asrp:fact/uap-reverse-engineering.k-context",
@@ -43817,7 +43817,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: not found in the part that was read",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -44424,13 +44424,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5"
    },
    "identifier": "uap-reverse-engineering.s-uap-5",
-   "text": "Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json with no source field; no letters, replies or dates.",
+   "text": "Claim: outreach and funding targets (government laboratories, universities, funding programmes) appear only as graph nodes in graph/uap_kumu.json with no source field; no letters or replies are in the repository. Three of the four outreach nodes name a time in their description (Feb 2026, 2025-10-01, 2026-Q2), without a document for it.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-reverse-engineering"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L48",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/uap-reverse-engineering.s-uap-5",
    "sameAs": [],
    "isPartOf": {
@@ -44438,7 +44438,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -45103,9 +45103,9 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-way-home-series"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L1",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97",
    "dateCreated": "2021-06-09",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/way-home-series.title-meaning-open",
    "sameAs": [],
    "isPartOf": {
@@ -45113,7 +45113,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
