@@ -20,7 +20,7 @@
 
 <details><summary><b>Direct sales (DAAT crystals)</b> (1)</summary>
 
-- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (на 2026-12-21) (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
+- По словам владельца, 10 кристаллов DAAT оформлены по договорам или предоплате по цене $3500 (3 из них ниже полной цены или на условиях предоплаты), ещё не отгружены; независимо не проверено. (дата факта: 2026-12-21) (с оговоркой) <sub>[direct-sales-daat.stated-10-units-prepaid](../../../docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid)</sub> <!-- vis:ok direct-sales-daat.stated-10-units-prepaid -->
 
 </details>
 
@@ -32,7 +32,7 @@
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. (на 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено. (дата факта: 2026-12-21) <sub>[patrons.c4-165k](../../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
 - Цифра по патронам - сумма публичного списка. <sub>[patrons.table-sums-164k](../../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

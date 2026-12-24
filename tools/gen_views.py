@@ -431,7 +431,7 @@ def _short(t, n=300):
     return t if cut == t[:n] or cut.count('"') % 2 else cut + "."
 
 
-MONEY = re.compile(r"[$€]\s?\d|\bEUR\s?\d|\bUSD\b")
+MONEY = re.compile(r"[$€]\s?\d|\bEUR\s?\d|\bUSD\b|\d\s?(?:евро|долл|руб|тенге)")
 YEAR = re.compile(r"\b20[12]\d\b")
 IDS = defaultdict(lambda: {False: set(), True: set()})  # brief -> language -> fact ids shown
 CUR = [None]
@@ -456,7 +456,7 @@ def _dated(say, x, ru):
     """A sum of money without a year gets the fact's own as_of; the sum is not touched."""
     if not MONEY.search(say) or YEAR.search(say) or not x.get("as_of"):
         return ""
-    return f" ({'на' if ru else 'as of'} {x['as_of']})"
+    return f" ({'дата факта:' if ru else 'fact dated'} {x['as_of']})"
 
 
 def _as_of(facts) -> str:

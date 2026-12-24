@@ -782,9 +782,9 @@ def readme(D: dict, lang: str) -> str:
                   "[`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4)."), ""]
     if "evidence-chart" in PF.PLUGGED:
         out += [T("The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the "
-                  "memory facts (B). A knowledge corner is a topic area with its own registry of findings (rules/knowledge-standard.md). They are different scales; never add them up.",
+                  "memory facts (B). A knowledge corner is a repository that keeps its own knowledge under one standard: a study repository, the research hub or a content hub (rules/knowledge-standard.md). They are different scales; never add them up.",
                   "Обе оси рядом: уровень опоры E0–E4 выводов каждого уголка знаний (A) и статус фактов памяти (B). "
-                  "Это разные шкалы; их нельзя складывать. Уголок знаний — тема со своим реестром выводов (rules/knowledge-standard.md)."), "",
+                  "Это разные шкалы; их нельзя складывать. Уголок знаний — репозиторий, который ведёт своё знание по общему стандарту: репозиторий исследования, исследовательский хаб или контентный хаб (rules/knowledge-standard.md)."), "",
                 picture(frm, "evidence-chart", lang, T(f"Evidence level of {ncorners(D)} knowledge corners (none at E3–E4) and status of {n['facts']} facts: {stc(D, 'en')}",
                                                        f"Уровень опоры {ncorners(D)} уголков знаний (E3–E4 нет) и статус {n['facts']} фактов: {stc(D, 'ru')}"), D), ""]
     # Standard

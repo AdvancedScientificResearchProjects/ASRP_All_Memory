@@ -171,7 +171,7 @@ Names and roles only: no contact details, no portraits, no private persons (ADR-
 
 This is the status of the record against its source (axis 1 of the knowledge standard), not the strength of the claim: evidence levels E0–E4 (axis 2) live in the study findings of [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), a separate repository of studies. [`rules/knowledge-standard.md`](rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4).
 
-The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the memory facts (B). A knowledge corner is a topic area with its own registry of findings (rules/knowledge-standard.md). They are different scales; never add them up.
+The two axes side by side: evidence level E0–E4 of each knowledge corner's findings (A) and the status of the memory facts (B). A knowledge corner is a repository that keeps its own knowledge under one standard: a study repository, the research hub or a content hub (rules/knowledge-standard.md). They are different scales; never add them up.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-chart-mobile.en.svg"><img src="docs/assets/visuals/evidence-chart.en.svg" width="100%" alt="Evidence level of 11 knowledge corners (none at E3–E4) and status of 1164 facts: 421 documented, 640 stated, 74 open, 29 refuted"></picture>
 
