@@ -69,14 +69,14 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     - source_id: s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c
@@ -155,7 +155,7 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -207,14 +207,14 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     - source_id: s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513
@@ -273,7 +273,7 @@ statements:
       source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -323,7 +323,7 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -370,7 +370,7 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -412,7 +412,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -456,14 +456,14 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -514,14 +514,14 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -570,7 +570,7 @@ statements:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -687,7 +687,7 @@ statements:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -761,7 +761,7 @@ statements:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -834,4 +834,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: 49c86a7dca7fcf560822b9ea852d569a6968e1d077d034e2b0c9763a5e62773e
+checksum: cd6f7681128f46d09bf4e650a6ec96c0eff16470f1890e3aad502a86b346fbb6

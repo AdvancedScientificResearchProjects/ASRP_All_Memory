@@ -48,14 +48,14 @@ statements:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -103,14 +103,14 @@ statements:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ea3ace349a71f06f015abd5cddcd8eac66a4e56cbc1a1d56357a7e620cc8bb78
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -153,7 +153,7 @@ statements:
       source_id: s-8c7fc702fbd2b0b103576cffad35f83e90fe493564ec4c7b3de01afdafb4555f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -165,4 +165,4 @@ statements:
       publisher: Peoples' Friendship University of Russia
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 8c00a95729dfe537ba692f1145e653fb5da50ade5294250eb943a96bdf5f5815
+checksum: 5945340fd226fd80e1c8556315473974d050de39b4a65e2605ea60dc5fd27b60

@@ -3,4 +3,4 @@
 # vnext  the copy + edge journal are canonical for verdicts and for fields that exist only in v-next; v2 fields are still edited
 #        in brain/facts and must equal emit(copy) (enabled by the P8 switch).
 # Only these two values are accepted. While the value is v2 nothing else changes behaviour.
-canonical: v2
+canonical: vnext

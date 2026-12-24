@@ -43,7 +43,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,4 +55,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: provenance-auditor
-checksum: 5086554e5ec125f61fc4d796c5b48416c936176decbb1785b92d40f811ab223c
+checksum: 9230a1619a469a27a82f04d76518d2d6ad56c94fc3ceb379ffe4410a49857c64

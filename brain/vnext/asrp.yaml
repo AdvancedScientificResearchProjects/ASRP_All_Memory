@@ -61,14 +61,14 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-0146e9f270d88cf2b64042f1c3c5ab753ab9498851acab53489cdbfc766b3fca
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -116,15 +116,15 @@ statements:
     source:
       source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-d1c3a718e61d8158f1ab9902d62055c00c34e67c37d677fcb22e9a45cb4ddf4b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -170,8 +170,8 @@ statements:
     source:
       source_id: s-b2316610afae81ed37ea11a37a314512f1826d061ca5e08bc13aa6e9d5ec20bd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -219,21 +219,21 @@ statements:
     source:
       source_id: s-90d77cdcd931c7e83cd9252a727a7d4c5427bf322b52629eb221f5333e2123bc
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-891f8407d744cd463113fba43d5fb861b6f4841fcd1381b0f91c4385e3a1e318
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-4d3ea450212d5130b9b2f5110070bf7e9d1dc7d7d0026f37e3d8bae2574a0c26
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -279,21 +279,21 @@ statements:
     source:
       source_id: s-90d77cdcd931c7e83cd9252a727a7d4c5427bf322b52629eb221f5333e2123bc
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4db073a8b26cd08e3980571c94bfcad8f0cd8811f1153ad3dff56e7d0efdca26
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-58dcb64544dcf7f0036aaa58910e883a6e45f0e82ab9b919bb8474835d6e918b
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -335,15 +335,15 @@ statements:
     source:
       source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -355,4 +355,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version: the team table now reads "Founder, CBE" (old: "Co-Founder and CBE").'
-checksum: 7471d38e0ac7f92323600e0ea05b53891b09272010075768b3e5f2f298905575
+checksum: a3e5af8d71787d174dda5d700e4757b5b1e51afde216bb3d738a0145087fa33d

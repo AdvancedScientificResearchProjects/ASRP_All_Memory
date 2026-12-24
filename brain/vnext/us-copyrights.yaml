@@ -51,26 +51,26 @@ statements:
       source_id: s-9cdd0c7b0988949906769e24643362fad665f35d4d39db5bdb37b6e86b3b721f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-0a5440130fd325cfddb645eb2461fd3ac9477bc6f05e9a86289c020c95fdd537
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-c47a652bef3a35fa97b01a8f40a0a2474648b7054b43bc77f245667d6946c182
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -117,7 +117,7 @@ statements:
       source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -175,4 +175,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 69eaa81e575c9e3ac6d328e15ccdb4e9075683a6d803628547fdc673bc665489
+checksum: e0b7479d9d72438628abcbd3d14ea29d75c18094c3bec212340e15bf63c6c921

@@ -47,14 +47,14 @@ statements:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -100,14 +100,14 @@ statements:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-95018ef38fb67db0d289c3563e50f179234d6269921923c31a2cbb1045ede975
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -150,7 +150,7 @@ statements:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -162,4 +162,4 @@ statements:
       publisher: American Chemical Society (ACS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: ea2012df21aab8623f11a3134133dce58eee8b404e2aaf00dcb005aaba658a43
+checksum: ab95d61ade846cd2bc10e977d195e6073b7bf9bcac05a5f4c77defb74c694df2

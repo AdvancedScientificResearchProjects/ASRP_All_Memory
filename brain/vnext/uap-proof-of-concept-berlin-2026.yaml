@@ -47,14 +47,14 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -66,4 +66,4 @@ statements:
       publisher: unknown
       archive: unknown
     basis: ASRP document (website)
-checksum: 0662ad66f73f141abeeb444c3670b041b8463210f61a828f4a92b2e35256f418
+checksum: f4c4c7afe3ac09897b944405695616d61a19c74f5e04d9a976e33231eb0fc9bf
