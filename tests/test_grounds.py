@@ -216,6 +216,7 @@ class Marks(Case):
         self.has(self.w.check("Journal")[0], "K32", "README.md", "f-robust differs")
         self.assertTrue(G._copy("{{N}} studies in **{{F}}** families", "14 studies in 8 families"))
         self.assertFalse(G._copy("{{N}} studies in {{F}} families", "14 studies in no family"))
+        self.assertFalse(G._copy("We have {{N}} items.", "We have refuted it. There are no items."))
         self.w.files["Journal"]["README.md"] = "x\n\nThe order is robust.<!-- /claim:f-robust -->\n"
         self.w.commit("Journal")
         self.clean("Journal")
@@ -433,6 +434,22 @@ class Origin(Case):
         self.w.grounds("Study", "study", statements=[{"id": "s-g", "at": "guide/G.md", "text": {"en": "guide"}, "kind": "claim", "basis": "grounded",
                                                       "grounds": [{"rel": "relies_on", "target": "f-out"}]}])
         self.has(self.w.check("Study")[0], "K30", "s-g")
+
+    def test_declared_registration_with_a_doi_cannot_ground_its_own_text(self):
+        self.w.files["ASRP_All_Memory"]["brain/evidence.yaml"]["roots"].append({"root": "doc:osf-x", "doi": "10.17605/osf.io/x"})
+        self.w.commit("ASRP_All_Memory")
+        f = self.w.files["Study"]
+        f["knowledge/sources.yaml"]["sources"][1].update(ids={"doi": "10.17605/osf.io/x"}, publisher_affiliation="asrp-affiliated")
+        self.w.grounds("Study", "study", statements=[{"id": "s-g", "at": "guide/G.md", "text": {"en": "guide"}, "kind": "claim", "basis": "grounded",
+                                                      "grounds": [{"rel": "relies_on", "target": "f-out"}]}])
+        self.has(self.w.check("Study")[0], "K30", "s-g")
+        self.assertEqual(self.ground("study:f-out")[0], [])
+
+    def test_mark_in_a_data_folder_adds_no_origin(self):
+        f = self.w.files["Study"]
+        f["data/notes.md"] = "x\n\nGuide only.<!-- /claim:f-guide -->\n"
+        self.w.grounds("Study", "study", marks=[{"id": "f-guide", "at": "data/notes.md", "sha": {"en": G.h1("Guide only."), "ru": None}}])
+        self.has(self.ground("study:f-guide")[0], "K30", "s-n")
 
     def test_evidence_that_undermines_is_not_an_origin(self):
         self.w.files["Study"]["knowledge/findings.yaml"]["findings"][0]["evidence"][0]["relation"] = "undermines"
@@ -658,6 +675,20 @@ class Impact(Case):
         e, _, finds, *_ = self.w.check("Hub")
         self.assertEqual(e, [])
         self.has(finds, "recheck", "replaced by s-new")
+        g = self.w.files["Hub"]["knowledge/grounds.yaml"]
+        g["statements"][0]["basis"] = "grounded"
+        self.w.grounds("Hub", "hub", statements=g["statements"])
+        e, warn, *_ = self.w.check("Hub")
+        self.assertEqual(e, [], "a rename elsewhere does not block")
+        self.has(warn, "K30", "retired")
+
+    def test_malformed_grounds_of_another_corner(self):
+        self.w.grounds("Study", "study", marks={"a": 1})
+        for basis in ("missing", "grounded"):
+            self.w.grounds("Hub", "hub", statements=[self.w.field({"rel": "relies_on", "target": "study:s-any"}, basis=basis)])
+            e, _, _, skipped, _ = self.w.check("Hub")
+            self.assertEqual(e, [], basis)
+            self.has(skipped, "K29", "could not be read")
 
     def test_malformed_forms_do_not_crash(self):
         ok = self.w.files["Hub"]["knowledge/claims.yaml"]

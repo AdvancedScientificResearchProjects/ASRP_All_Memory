@@ -287,7 +287,7 @@ class Config:
         self.by_repo.update({old: k for k, c in self.corners.items() for old in c.get("former") or []})
         self.mounts = sorted(((m.rstrip("/") + "/", k) for k, c in self.corners.items() for m in c.get("mounts") or []),
                              key=lambda x: -len(x[0]))
-        self.works = {r["root"] for r in self.roots if str(r.get("root", "")).startswith("doi:")}
+        self.works = {r["root"] for r in self.roots if r.get("doi")}
         self.dois = {r["doi"].lower(): r for r in self.roots if r.get("doi")}
 
     def readable(self, corner):
@@ -423,6 +423,11 @@ class Graph:
         return "ok" if was.get("ru") == now["ru"] else "translation"
 
     # origin: roots reachable from the target without passing the subject or its own files (ADR-0018 D15)
+    def unreadable(self, key):
+        """The corner of a target, or its grounds.yaml, could not be read."""
+        c = key.split(":", 1)[0]
+        return c in self.unread or key not in self.nodes and f"{c} grounds.yaml" in self.unread
+
     def roots(self, subject, target):
         own, found, seen, todo = self.nodes[subject].places, set(), {subject}, [target]
         while todo:
@@ -771,7 +776,12 @@ def _grounds(g, corner, tree, p, gr, link, say):
         if n is None:
             say("K26", "error", f"{p}: mark {m['id']} names no record of this corner")
             continue
-        n.places |= {(corner, m["at"])}         # the sentence stands here: this file cannot ground its own record
+        if (corner, m["at"]) not in n.places:   # the sentence stands here: this file neither grounds its record nor adds an origin
+            n.places |= {(corner, m["at"])}
+            n.aside |= {(corner, m["at"])}
+        for lang, path in (("en", m["at"]), ("ru", twin(m["at"]))):
+            if (m["sha"] or {}).get(lang) is None and twin(m["at"]) != m["at"] and twin(m["at"]) in tree.files:
+                say("K26", "warning", f"{path}: the {lang} text exists, but {m['id']} has no mark and no sha.{lang} there")
         for lang, now in (("en", h1(en)), ("ru", h1(ru))):
             if now != (m["sha"] or {}).get(lang) and now:
                 say("K32", "error", f"{m['at']}: the {lang} sentence of {m['id']} changed; compare it with its record and renew marks.sha")
@@ -1040,7 +1050,7 @@ def check(cfg, inputs, hub, worktree=False):
             (err if e.home.endswith("grounds.yaml") else warn).append(f"K29 {where(e)}: broken")
             continue
         if state == "not checked":
-            if e.dst.split(":", 1)[0] in g.unread:
+            if g.unreadable(e.dst):
                 skipped.append(f"K29 {where(e)}: the target could not be read")
             continue
         if e.dst not in g.nodes:
@@ -1081,10 +1091,12 @@ def check(cfg, inputs, hub, worktree=False):
         if any(e.checked.get("verdict") == "holds" for e in good):
             numbers["verified"] += 1
         at = f"knowledge/grounds.yaml:{_line(tree.read('knowledge/grounds.yaml'), local(k))} {local(k)}"
-        unknown = any(e.dst.split(":", 1)[0] in g.unread for e in sup)
+        unknown = any(g.unreadable(e.dst) for e in sup)
         if n.basis == "grounded" and not any(roots.values()):
             if unknown:
                 skipped.append(f"K30 {at}: a ground could not be read")
+            elif any(e.dst in g.retired and e.dst not in g.nodes for e in sup):
+                warn.append(f"K30 {at}: a ground was retired; it does not count until it is checked again")
             elif not sup:
                 err.append(f"K30 {at}: basis is grounded, but no link supports it")
             elif all(e.dst == "closed" for e in sup):
@@ -1158,7 +1170,7 @@ def check(cfg, inputs, hub, worktree=False):
 def _copy(source, text):
     """`text` is the source sentence; a template's {{NAME}} stands for any value."""
     parts = re.split(r"\{\{[^{}]*\}\}", norm(source))
-    return bool(re.fullmatch(".+?".join(map(re.escape, parts)), norm(text)))
+    return bool(re.fullmatch("[^.!?]{1,60}?".join(map(re.escape, parts)), norm(text)))      # a value, not a sentence
 
 
 def _at_commit(g, inputs, corner, commit, files=None):
