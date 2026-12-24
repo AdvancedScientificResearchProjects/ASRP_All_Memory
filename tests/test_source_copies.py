@@ -82,7 +82,8 @@ class Redaction(unittest.TestCase):
     def test_comment_sections(self):
         for open_, close in (("<div class=CommentsList>", "</div>"), ("<div class=commentsSection>", "</div>"), ("<div data-testid=comments>", "</div>"),
                              ("<custom-comments>", "</custom-comments>"), ("<p itemprop=comment>", "</p>"), ("<div role=comment>", "</div>"),
-                             ("<div class=testimonial>", "</div>"), ("<ul class=liked-by>", "</ul>"), ("<ul class=attendees>", "</ul>")):
+                             ("<div class=testimonial>", "</div>"), ("<ul class=liked-by>", "</ul>"), ("<ul class=attendees>", "</ul>"), ("<div class=reviews>", "</div>"),
+                             ("<div class=review-list>", "</div>"), ("<div id=hypercomments_widget>", "</div>"), ("<div data-comment-id=5>", "</div>")):
             r = C.redact(f"<article>{BODY}{open_}Commenter Name{close} After.</article>".encode())
             self.assertNotIn("Commenter", r["text"], open_)
             self.assertIn("After.", r["text"], open_)
@@ -96,13 +97,18 @@ class Redaction(unittest.TestCase):
     def test_personal_data(self):
         for s in ("jane at example dot com", "jane [at] example [dot] com", "@jane_doe", "https://t.me/jane", "WhatsApp 87011234567", "Telegram: @jane", "020 7946 0958",
                   "+1\u2011202\u2011555\u20110100", "87011234567", "born 12 March 1980", "Date of birth: 12.03.1980", "passport N1234567", "192.168.10.20",
-                  "https://example.org/x?utm_source=a&uid=7"):
+                  "https://example.org/x?utm_source=a&uid=7", "Telegram @jane_d", "WhatsApp +7 701 1234567", "Signal: +7 701 1234567", "Instagram: jane_doe",
+                  "8 (7172) 55-44-33", "(020) 7946-0958", "12.03.1980 г.р."):
             left = C.take_out(f"Before {s} after", {})
             self.assertIn("removed]", left, s)
-            for part in ("jane", "7011", "0958", "0100", "1980", "1234567", "192", "uid"):
+            for part in ("jane", "7011", "0958", "0100", "1980", "1234567", "192", "uid", "7172"):
                 self.assertNotIn(part, left, s)
 
     def test_evidence_stays(self):
+        for s in ("EEG signal processing was used", "signal-to-noise ratio", "signal amplitude 2020", "Signal analysis", "Telegram channels", "a skype-based protocol",
+                  "peaked at 9.5 Hz", "at p.001", "at 0.05 level", "at 10.5 kHz", "shown at Fig.2", "published at doi.org", "born between 2001 and 2003",
+                  "signal 12 dB at 40 Hz", "the Instagram study"):
+            self.assertEqual(C.take_out(s, {}), s)
         s = "n = 355, 2020-07-17, 10.3389/fpsyg.2020.01746, 0009-0004-6680-7349, 1 234 567, p < 0.001, 16.5 %, looked at the data. In 2020 we"
         self.assertEqual(C.take_out(s, {}), s)
 
@@ -116,6 +122,20 @@ class Selection(unittest.TestCase):
                     Net(PAGE.replace("<title>", "<meta name=robots content=noarchive><title>")), Net(http=302, next="https://www.researchgate.net/publication/1")):
             self.assertIsNone(C.make(URL, "a", net, A.Sites(), "x")[0])
         self.assertIsNone(C.make("https://habr.com/ru/articles/1/", "a", Net(), A.Sites(), "x")[0])
+
+    def test_redirect_to_a_removed_page(self):
+        net = Net()
+        other = "https://example.org/b"
+        net.hop = lambda u: {"http": 302, "next": other} if u == URL else net.answer
+        self.assertEqual(C.make(URL, "a", net, A.Sites(), "x")[0]["final_url"], other)
+        self.assertIsNone(C.make(URL, "a", net, A.Sites(), "x", C.never_copied([{"url": other, "state": "never"}]))[0])
+
+    def test_removal_request_as_people_write_it(self):
+        recs = {URL: record()}
+        for u in (URL + "#comment-5", URL + "?utm_source=x", "http://www.example.org/A/"):
+            self.assertEqual(C.requested(u, recs, []), URL)
+        with self.assertRaises(SystemExit):
+            C.requested("https://example.org/unknown", recs, [])
 
     def test_wanted(self):
         kept = {"url": URL, "state": "kept", "record_sha256": "a" * 64}

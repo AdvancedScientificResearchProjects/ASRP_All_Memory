@@ -34,16 +34,17 @@ RELEASE = "copies"
 INDEX = "index.jsonl"
 REDACTION = "r1"  # version of redact(); named in the index
 TAKE_OUT = [(n, re.compile(rx, re.I)) for n, rx in (
-    ("email", r"[\w.+-]+\s?(?:@|\[at\]|\(at\)|\sat\s)\s?[\w-]+(?:(?:\.|\s?\[dot\]\s?|\s?\(dot\)\s?|\sdot\s)[\w-]+)+"),
-    ("messenger", r"(?:https?://)?(?:www\.)?(?:t\.me|wa\.me|telegram\.me|vk\.com|instagram\.com|facebook\.com|discord\.gg)/\S+|(?:whatsapp|telegram|viber|skype|signal)\s*:?\s*[+@]?[\w().-]{5,}"),
+    ("email", r"[\w.+-]+\s?(?:@|\[at\]|\(at\))\s?[\w-]+(?:(?:\.|\s?\[dot\]\s?|\s?\(dot\)\s?|\sdot\s)[\w-]+)+|[\w.+-]+\sat\s[\w-]+(?:\s(?:dot|\[dot\]|\(dot\))\s[\w-]+)+"),
+    ("messenger", r"(?:https?://)?(?:www\.)?(?:t\.me|wa\.me|telegram\.me|vk\.com|instagram\.com|facebook\.com|discord\.gg)/\S+"
+                  r"|\b(?:whatsapp|telegram|viber|skype|instagram)\b(?:\s*:\s*@?[\w.+()-]{4,}|\s+(?=[@+\d])@?[+\w()][\w ()-]{5,}\d|\s+@\w[\w.]+)|\bsignal\s*:?\s+\+\d[\d ()-]{7,}\d"),
     ("handle", r"(?<![\w/.])@[a-z_][\w.]{2,}"),
     ("address query", r"(?<=\w)\?[\w.%-]+=[^\s)\]]*"),
-    ("birth date", r"\b(?:born|date of birth|dob|дата рождения|родил(?:ся|ась))\b\W{0,3}(?:on\s)?[\w ,./-]{0,20}\d{4}"),
+    ("birth date", r"\b(?:born|date of birth|dob|дата рождения|родил(?:ся|ась))\b(?!\W*(?:between|before|after))\W{0,3}(?:on\s|in\s)?[\w ,./-]{0,20}?\d{4}|\b\d{1,2}\.\d{1,2}\.\d{4}\s?г\.\s?р\."),
     ("document", r"\b(?:passport|паспорт\w*|iin|иин|bin|бин|ssn|snils|снилс)\b\W{0,4}(?:no\.?|number|№|серия)?\W{0,3}[A-ZА-Я]{0,2}\s?\d[\d -]{5,}"),
     ("ip", r"(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.])"),
-    ("phone", r"(?<![\w/.-])(?:\+\d[\d ()\-.]{7,}\d|\(\d{3}\)\s?\d{3}[- .]\d{4}|\d{3}[-.]\d{3}[-.]\d{4}|0\d{2,4} \d{3,4} \d{3,4}|[78]\s?\(?\d{3}\)?[ -]?\d{3}[ -]?\d{2}[ -]?\d{2})(?![\w/-])"),
+    ("phone", r"(?<![\w/.-])(?:\+\d[\d ()\-.]{7,}\d|\(\d{3}\)\s?\d{3}[- .]\d{4}|\(0\d{2,4}\)\s?\d{3,4}[- ]\d{3,4}|[78]\s?\(\d{3,5}\)\s?\d{1,3}(?:[- ]\d{2,3}){2}|\d{3}[-.]\d{3}[-.]\d{4}|0\d{2,4} \d{3,4} \d{3,4}|[78]\s?\(?\d{3}\)?[ -]?\d{3}[ -]?\d{2}[ -]?\d{2})(?![\w/-])"),
 )]
-COMMENTS = re.compile(r"(?i)(?:^|[\s_:-])(comments?|comentarios|commentaires|commentlist|commenters?|disqus\w*|repl(?:y|ies)|respond|discussions?|(?:user|customer|reader)[\s_-]reviews?"
+COMMENTS = re.compile(r"(?i)(?:^|[\s_:-])(comments?|comentarios|commentaires|commentlist|commenters?|disqus\w*|repl(?:y|ies)|respond|discussions?|(?:user|customer|reader)[\s_-]reviews?|review[\s_-]?list|\w*comments"
                       r"|testimonials?|likes|liked|kudos|followers|participants|attendees|avatars?)(?:[\s_:-]|$)")
 HEADING = re.compile(r"(?i)^\W*\d*\s*(comments?|responses?|repl(?:y|ies)|leave a (?:comment|reply)|discussion|комментари\w*|обсуждение|отзывы)\b[\s(:]*\d*\W*$")
 README = """# ASRP_Source_Archive
@@ -61,6 +62,8 @@ Closed text copies of outside web pages that the public memory (ASRP_All_Memory)
 
 
 def says_comments(tag, a):
+    if any(k.startswith("data-comment") for k in a) or re.fullmatch(r"(?i)\s*reviews\s*", a.get("class") or a.get("id") or ""):
+        return True
     words = [tag] + [str(v) for k, v in a.items() if v and (k in ("class", "id", "aria-label", "role", "itemprop", "itemtype") or k.startswith("data-"))]
     return any(COMMENTS.search(re.sub(r"(?<=[a-z])(?=[A-Z])", "-", w)) for w in words)
 
@@ -134,9 +137,13 @@ def forms(row):
     return {norm_address(u) for u in (row["url"], row.get("final_url")) if u}
 
 
+def never_copied(index):
+    return set().union(*(forms(i) for i in index if i["state"] == "never"))
+
+
 def wanted(recs, index, sites, cited):
     """Pages to copy: cited, open, hashed as HTML text, not copied in this version of the text, never removed on request."""
-    out, never = [], set().union(*(forms(i) for i in index if i["state"] == "never"))
+    out, never = [], never_copied(index)
     for u, r in sorted(recs.items()):
         ok = [c for c in r["checks"] if c["text_sha256"]]
         if (r["class"] == "page" and u in cited and sites.mode(u) == "fetch" and r["state"] in ("live", "changed", "moved") and ok
@@ -146,7 +153,7 @@ def wanted(recs, index, sites, cited):
     return out
 
 
-def make(url, record_sha256, net, sites, now):
+def make(url, record_sha256, net, sites, now, never=frozenset()):
     """-> (index row, file bytes), or (None, reason)."""
     at = url
     for _ in range(9):
@@ -158,6 +165,8 @@ def make(url, record_sha256, net, sites, now):
         if r["http"] not in A.REDIRECTS or not r["next"]:
             break
         at = r["next"]
+    if norm_address(A.plain(at)) in never:
+        return None, "this address is never copied (removal request, or unfit)"
     if r["http"] != 200 or r["media_type"] not in ("text/html", "application/xhtml+xml"):
         return None, f"answer {r['http']} {r.get('media_type')}"
     red = redact(r["body"])
@@ -277,6 +286,16 @@ class Store:
         return rows
 
 
+def requested(url, recs, index):
+    """The recorded address a removal request means: `#comment-5`, tracking and spelling do not matter. An unknown address is refused."""
+    want = norm_address(A.plain(A.clean(url)))
+    known = [i["url"] for i in index if want in forms(i)]
+    known += [u for u, r in sorted(recs.items()) if want in {norm_address(u), *(norm_address(c["final_url"]) for c in r["checks"] if c["final_url"])}]
+    if not want or not known:
+        raise SystemExit(f"{url}: no record and no copy has this address; check the spelling")
+    return known[0]
+
+
 def current_main():
     """Which pages are cited is read from this checkout, so it must be the published state."""
     run("git", "fetch", "-q", "origin", "main", cwd=A.ROOT)
@@ -297,8 +316,9 @@ def main(argv):
     with tempfile.TemporaryDirectory() as d:
         store = Store(GitHub(d))
         if a.delete:
-            last = next((c["final_url"] for c in reversed((recs.get(a.delete) or {}).get("checks") or []) if c["final_url"]), None)
-            print(f"{store.remove(a.delete, last)} copies removed; this address will not be copied again. Delete local downloads too.")
+            url = requested(a.delete, recs, store.index)
+            last = next((c["final_url"] for c in reversed((recs.get(url) or {}).get("checks") or []) if c["final_url"]), None)
+            print(f"{store.remove(url, last)} copies removed; {url} will not be copied again. Delete local downloads too.")
         elif a.prune:
             for i in store.prune(A.addresses()):
                 print("removed, not cited:", i["url"])
@@ -309,19 +329,24 @@ def main(argv):
             out.mkdir(parents=True, exist_ok=True)
             for u in wanted(recs, store.index, sites, A.addresses()):
                 ok = [c for c in recs[u]["checks"] if c["text_sha256"]][-1]
-                row, data = make(u, ok["text_sha256"], net, sites, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+                row, data = make(u, ok["text_sha256"], net, sites, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), never_copied(store.index))
                 print(f"  {'text, taken out: ' + str(row['removed']) if row else 'no copy: ' + data:<50} {u}")
                 if row:
                     (out / (row["file_sha256"] + ".txt")).write_bytes(data)
                     (out / (row["file_sha256"] + ".json")).write_text(json.dumps(row, ensure_ascii=False), encoding="utf-8")
-            print("Read every text. Delete those with comments, contacts, private persons or health data about a person. Then --upload.")
+            print("Read every text. Delete those with comments, contacts, private persons or health data about a person, and run --delete URL for them, "
+                  "or they come back next time. Check also that no evidence was taken out by mistake. Then --upload.")
         else:
             ready = wanted(recs, store.index, sites, A.addresses())
             for f in sorted(Path(a.upload).glob("*.txt")):
                 row = json.loads(f.with_suffix(".json").read_text(encoding="utf-8"))
-                if row["url"] in ready:
+                if row["url"] in ready and not forms(row) & never_copied(store.index):
                     store.add(row, f.read_bytes())
+                    f.unlink()
+                    f.with_suffix(".json").unlink()
                     print("kept:", row["url"])
+                else:
+                    print("skipped, not wanted any more:", row["url"])
     return 0
 
 
