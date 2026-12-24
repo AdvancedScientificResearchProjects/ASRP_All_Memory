@@ -136,12 +136,17 @@ def resolve(fact_id, aliases):
     return fact_id
 
 
-def merge(entries, earlier, new):
-    """Keep the editor's class, reasons and `others` where both wordings are the ones the editor saw. `new`: {id: fact}."""
+def merge(entries, earlier, new, clean=()):
+    """Keep the editor's class, reasons and `others` where both wordings are the ones the editor saw. `new`: {id: fact}.
+    A cleaned entry stays clean whatever the wordings are now; `clean`: ids cleaned in other lists."""
     before = {e["id"]: e for e in earlier}
     for e in entries:
         last = before.get(e["id"])
-        if not last or e["class"] == "retired" or last.get("key") != e.get("key"):
+        if e["class"] == "retired":
+            continue
+        if e["id"] in clean or (last and last.get("redacted")):
+            e.update(redacted=True)
+        if not last or last.get("key") != e.get("key"):
             continue
         for k in ("reason_en", "reason_ru", "others"):
             if k in last:
@@ -151,10 +156,7 @@ def merge(entries, earlier, new):
         if isinstance(e.get("others"), dict) and e["others"].get("word") in tuple(OTHERS):
             e.pop("old_en", None), e.pop("old_ru", None)  # a wrong old wording of ASRP about someone else is not repeated
             e.update(wording(new[e["id"]], e["others"]["word"]))
-        if last.get("redacted"):
-            clean = redacted(e, new[e["id"]])
-            e.clear(), e.update(clean)
-    return entries
+    return [redacted(e, new[e["id"]]) if e.get("redacted") else e for e in entries]
 
 
 def load_aliases(root):
@@ -244,7 +246,7 @@ def only_redacted(tested, mine, facts, aliases):
         if m is None:
             out += [f"{e['id']}: missing"] if now else []
         elif m != e and not (now and e.get("class") != "retired" and m == redacted(e, now)):
-            out.append(f"{e['id']}: edited")
+            out.append(f"{e['id']}: edited (if it was only cleaned, take the list of the candidate and run --redact again)")
     return out + [f"{i}: not in the tested list" for i in have]
 
 
@@ -543,7 +545,9 @@ def main(argv):
     if not isinstance(earlier, dict) or not isinstance(earlier.get("entries", []), list):
         print(f"release_diff: {path} does not parse; repair or remove it", file=sys.stderr)
         return 2
-    entries = merge(entries, earlier.get("entries", []), new)
+    # A wording removed from one list must not come back through the next one.
+    clean = {e["id"] for d in load(ROOT).values() if isinstance(d, dict) for e in d.get("entries") or [] if isinstance(e, dict) and e.get("redacted")}
+    entries = merge(entries, earlier.get("entries", []), new, clean)
     previous = a.previous or max((v for v in released(ROOT) if v != a.version), key=order_key)
     doc = {"version": a.version, "previous": previous, "from": old_sha, "to": new_sha, "scope": a.scope or earlier.get("scope", "full"),
            "counted": counted, "entries": entries}
