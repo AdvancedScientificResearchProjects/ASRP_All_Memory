@@ -242,7 +242,7 @@ Not for outside use (status: stated): The yeast study record reports that across
 
 Not for outside use (status: stated): Knowledge corner hyperbolic-saccharomyces: 232 findings across evidence levels, not 232 independent studies (E0 61, E1 167, E2 4, E3 0, E4 0); 4 critical premises, 2 of them rest only on E0–E1; core 44 (23 on the source's own text); 6 failed the strict check.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study

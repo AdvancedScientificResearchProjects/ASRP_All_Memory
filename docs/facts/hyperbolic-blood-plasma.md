@@ -237,7 +237,7 @@ Not for outside use (status: stated): The plasma study record says coagulation w
 
 Not for outside use (status: stated): Knowledge corner hyperbolic-blood-plasma: 291 findings (E0 87, E1 204, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on E0–E1; core 74 (67 on the source's own text); 23 failed the strict check.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
@@ -304,7 +304,7 @@ Not for outside use (status: stated): According to the plasma study record, regi
 
 Not for outside use (status: stated): Core of hyperbolic-blood-plasma rests on 20 sources, 20 of them ASRP's own; appraised 20 (read: abstract 1, full-text 19; source level: E0 19, E1 1; citation fidelity: matches 19, not-checked 1); follow-up: unknown 1.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
@@ -418,7 +418,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Зеркальный README (423 строки) расходится с корневым (504 в прежней версии); issues 4, 7, 9 существуют только строками таблицы

@@ -67,7 +67,7 @@ Not for outside use (status: documented): The QTDSA delay formula leaves connect
 
 The specification lists as design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, and MCU clocks as an auxiliary experimental channel), a measurement core with FPGA and time-to-digital converter, references (GPSDO, rubidium standard, OCXO fallback), and output metrics delta-f/f, phase deviation over time and Allan deviation. None is built or measured.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L30
 - **Say (EN):** QTDSA is a written design for comparing many oscillators against a reference; nothing has been built.
 - **Говорить (RU):** QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено.
