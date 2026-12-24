@@ -63,7 +63,7 @@ SUPPORT = "**Support:** if this work is valuable to you — [asrp.tech/en/patron
 SUPPORT_RU = "**Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)"
 # the journal's peer review, in the words of rules/speech.yaml and r-halluc (2026-12-20)
 JOURNAL_EN = "the journal states it is peer-reviewed; no review records are documented"
-JOURNAL_RU = "журнал заявляет, что статьи рецензируются; записей о рецензировании нет"
+JOURNAL_RU = "журнал заявляет, что статьи рецензируются; записи о рецензировании не задокументированы"
 # facts that only inventory a private repository (its name, push date or contents) are internal (ADR-0009 D1):
 # they are never exported, drawn or counted here, whatever their visibility flag says
 PRIVATE_INVENTORY = gen_views.PRIVATE_INVENTORY
@@ -184,7 +184,7 @@ ECOSYSTEM = [  # order and wording of the hub's llms.txt, Research Hub first
     ("ASRP_Ecosystem_Marketing", "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support",
      "хаб экосистемы ASRP: что построено, на чём это держится, как стать партнёром или поддержать"),
     ("ASRP_ASRP.media_Documents", "media catalogue, interviews, articles and research pieces about ASRP",
-     "каталог медиа, интервью, статьи и материалы об исследованиях ASRP"),
+     "каталог медиа, интервью, статьи и материалы об ASRP"),
     ("ASRP_ASRP.press_Documents", "press and publication documents", "документы прессы и публикаций"),
     ("ASRP_Arcanum12th_Documents", "Arcanum 12th documents", "документы Arcanum 12th"),
 ]

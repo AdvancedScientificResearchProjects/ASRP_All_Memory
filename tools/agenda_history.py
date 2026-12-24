@@ -28,12 +28,13 @@ REVISIONS = {
     }),
     "e805e99f8f803d48d4e3b2ea430683143247e90c": ("2026-12-22", {"inspira": 320}),
     "7b711a5c1c00e6bfd392058aded8468bda4a20c6": ("2026-12-22", {"inspira": 320}),
+    "d8c7581f1c719763a41e43ea2dfa2e515e8da183": ("2026-12-24", {"field": 2}),
 }
 
 
 # Canonical content at the last revision. Full-history tests compare it to
 # Git. The schema job also needs to detect unrecorded edits in shallow clones.
-LATEST_CARDS_SHA256 = "f316d7f937c69e36fe3124a754730e1bda0f148ee993939613280b37b03ab4ed"
+LATEST_CARDS_SHA256 = "c85482dca13a18ff4e6c7701a63f9aa6e5cec6942e53e47ad5f9bf5c1c1302ec"
 
 
 def cards_digest(cards):

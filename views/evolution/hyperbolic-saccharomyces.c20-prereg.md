@@ -11,7 +11,7 @@
 
 The yeast preregistration file was committed after the data, so it is not a prospective preregistration.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-19 · Journal cutoff 2026-12-22
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-19 · Journal cutoff 2026-12-24
 
 E1 · supports · ok · normal
 
