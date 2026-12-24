@@ -1,0 +1,4 @@
+#!/bin/sh
+# Example of a local pre-push hook: stops a push whose new commits carry an address outside the allowed list.
+# Install and limits: docs/agents/COMMIT-IDENTITY.md
+exec python3 "$(git rev-parse --show-toplevel)/tools/commit_identity.py" --pre-push
