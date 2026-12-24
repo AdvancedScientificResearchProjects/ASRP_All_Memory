@@ -7,6 +7,8 @@ import subprocess
 import sys
 import unittest
 
+import yaml
+
 from tools import agenda_history, project_events
 
 
@@ -34,8 +36,12 @@ class ProjectHistoryTest(unittest.TestCase):
             raise
         appended = list(map(json.loads, cls.raw[len(cls.base):].splitlines()))
         cls.rows = [r for r in appended if project_events.is_project_event(r)]
-        if any(not project_events.is_project_event(r) and not r["claim"].startswith("agenda.") for r in appended):
-            raise ValueError("unclassified event in project and agenda batch")
+        # Since ADR-0019 the journal also takes hypotheses of the registry and dated events of facts.
+        facts = {f["id"] for p in (ROOT / "brain/facts").glob("*.yaml") for f in yaml.safe_load(p.read_text(encoding="utf-8"))["facts"]}
+        registry = {f"hypothesis.{key}" for key in yaml.safe_load((ROOT / "brain/hypotheses.yaml").read_text(encoding="utf-8"))}
+        for r in appended:
+            if not (project_events.is_project_event(r) or r["claim"].startswith("agenda.") or r["claim"] in facts | registry):
+                raise ValueError(f"unclassified event {r['id']}")
 
     def test_append_and_checkpoint(self):
         self.assertTrue(self.raw.startswith(self.base))
