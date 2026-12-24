@@ -154,7 +154,8 @@ ROUTE = [
      [("Chronology", "Хронология (EN)", "pages/chronology.md", "pages/chronology.md"),
       ("Evidence history", "История свидетельств", "views/evolution.md", "views/ru/evolution.md")]),
     ("What is planned, and what result would count?", "Что запланировано и какой результат будет засчитан?",
-     [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md")]),
+     [("Research agenda", "Исследовательская повестка", "pages/research-agenda.md", "pages/research-agenda.ru.md"),
+      ("Hypothesis registry", "Реестр гипотез", "views/hypotheses.md", "views/ru/hypotheses.md")]),
     ("What is open or refuted?", "Что открыто или опровергнуто?",
      [("Open questions", "Открытые вопросы", "views/open-questions.md", "views/ru/open-questions.md"),
       ("Claims vs documents", "Заявления и документы", "views/claims.md", "views/ru/claims.md"),
@@ -1548,6 +1549,7 @@ def llms(D: dict, sizes: dict) -> str:
                          ("pages/research-agenda.md", "Research agenda", "proposed thresholds, aggregate checks, registration drafts"),
                          ("views/evidence-map.md", "Evidence map", "which facts rest on which evidence"),
                          ("views/evolution.md", "Evidence history", "documentary events (documented, reviewed, corrections) for selected statements and per research project"),
+                         ("views/hypotheses.md", "Hypothesis registry", "predictions with a rule for every outcome; which were fixed before the data; the share that came true"),
                          ("views/corrections.md", "Corrections", "refuted claims and corrected values per release; feed: docs/data/feed.json"),
                          ("views/open-questions.md", "Open questions", "open facts; refuted claims are in views/claims.md")):
         out.append(b(path, lab, d))

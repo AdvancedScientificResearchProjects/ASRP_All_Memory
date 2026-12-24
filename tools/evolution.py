@@ -28,6 +28,7 @@ SUBJECTS = {
                    {"predicted", "resolved", "superseded", "corrected"}),
 }
 OWN_FIELDS = {"rated": {"strength", "raters"}, "predicted": {"prediction_sha"}, "resolved": {"outcome"}}
+OPTIONAL_FIELDS = {"resolved": {"approved_by"}}  # required for health topics, see tools/hypotheses.py
 GRADES = ("very_low", "low", "moderate", "high")  # ascending
 STRENGTH = {*GRADES, "not_rated", "not_applicable"}
 OUTCOMES = {"came_true", "failed", "undetermined"}
@@ -41,7 +42,7 @@ SUPPORT = {"supports", "partial", "not_supported"} | NA
 LIFE = {"current", "historical", "superseded", "expired", "future"} | NA
 FIELDS = {"id", "claim", "event", "date", "recorded", "by", "source", "link", "revision",
           "support", "availability", "inferred", "external", "kinds", "target", "until",
-          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values())
+          "review_due", "preferred", "valid_from", "historical", "registered_before_data", "analysis_reproducible"} | project_events.PROJECT_FIELDS | set().union(*OWN_FIELDS.values(), *OPTIONAL_FIELDS.values())
 
 
 def require(test, reason):
@@ -62,11 +63,11 @@ def validate_subject(e, prior):
     require(own == OWN_FIELDS.get(kind, set()), "own fields of " + kind)
     pattern, allowed = SUBJECTS.get(e["claim"].split(".", 1)[0], (None, None))
     if pattern is None:
-        require(kind not in OWN_FIELDS, kind + " needs its own kind of subject")
+        require(kind not in OWN_FIELDS and "approved_by" not in e, kind + " needs its own kind of subject")
         return
     require(pattern.fullmatch(e["claim"]) and kind in allowed, "event does not fit the subject")
     needs_target = {"target"} if kind in {"revised", "corrected", "superseded"} else set()
-    require(set(e) <= SUBJECT_FIELDS | own | needs_target, "field does not belong to this subject")
+    require(set(e) <= SUBJECT_FIELDS | own | needs_target | OPTIONAL_FIELDS.get(kind, set()), "field does not belong to this subject")
     require(SHA256.fullmatch(e["revision"]), "revision must be a sha256 of the definition")
     require(prior or kind in {"rated", "predicted"}, "history must start with rated or predicted")
     cancelled = {a["target"] for a in prior if a["event"] == "corrected"}
@@ -88,6 +89,7 @@ def validate_subject(e, prior):
         require(isinstance(e["prediction_sha"], str) and SHA256.fullmatch(e["prediction_sha"]), "prediction_sha")
     elif kind == "resolved":
         require(isinstance(e["outcome"], str) and e["outcome"] in OUTCOMES, "outcome")
+        require("approved_by" not in e or e["approved_by"] == "owner", "approved_by")
         require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")
     elif kind == "superseded":
         require(not any(a["event"] in {"resolved", "superseded"} for a in active), "already decided or replaced")

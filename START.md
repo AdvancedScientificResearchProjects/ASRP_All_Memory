@@ -28,7 +28,7 @@ number or statement (`[f:<id>]` on pages, the linked fact id in generated views)
 | How was one study done: design, sample, registration, raw data, repeats? | [`pages/projects/`](pages/projects/README.md) (section "Study card" on study pages) | the fact in the card row |
 | What does published research outside ASRP report on the topic? | [`pages/context/`](pages/context/README.md) ([RU](pages/context/README.ru.md)) | the DOI in the row; the ASRP side has its `[f:<id>]` |
 | When did it happen, and what is the documentary record of a statement? | [`pages/chronology.md`](pages/chronology.md) · [`views/evolution.md`](views/evolution.md) | the fact in the event row |
-| What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) | the registration draft it links |
+| What is planned, and what result would count? | [`pages/research-agenda.md`](pages/research-agenda.md) ([RU](pages/research-agenda.ru.md)) · [`views/hypotheses.md`](views/hypotheses.md) | the registration draft it links |
 | What is open or refuted? | [`views/open-questions.md`](views/open-questions.md) (open) · [`views/claims.md`](views/claims.md) (rows with status `refuted`) · [`views/corrections.md`](views/corrections.md) (per release) | open: the fact link in the row; refuted: the row gives source path:line — find the fact in `brain/facts/` |
 
 A fact link opens `docs/facts/<neuron>.md#<id>` (generated card: status, source, date, wording allowed outside); the record
