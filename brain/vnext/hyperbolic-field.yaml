@@ -53,7 +53,7 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -155,21 +155,21 @@ statements:
     source:
       source_id: s-04197a6ba31e0ed9bd2d30434781cac57bc16c1987a664c2cf9680280bb43349
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-70a0aa28fc0e6cd49eea2a049879092e66156b92aadbd6c4f2f5fb8603e82965
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-93c51296e38d06d35e0fc39fee2d2a70ea8edb66336fc5e69a7d80944a8ec52a
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -222,21 +222,21 @@ statements:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-23e0473fb19ab475f57b02b864e0ab931df13ea603d56c1fd5cf8b48db45fa66
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -244,4 +244,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 16e45a70e335d2b9c2b2ef804e9c1c2e7c1d20551c8992ae0ce5f5a198581695
+checksum: ba67ce95768e76b546ef541570f36610e1c50609cf339479aeb32d736bea4151

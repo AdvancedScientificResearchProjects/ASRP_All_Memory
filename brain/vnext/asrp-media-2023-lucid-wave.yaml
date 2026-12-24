@@ -67,15 +67,15 @@ statements:
     source:
       source_id: s-42b0ec8b024b7d9af9622bfb56f804d749e0541c840abc68b963e6d5f7ec23bd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -177,8 +177,8 @@ statements:
     source:
       source_id: s-06353426311410c8f29369cbb1c5acf6feddad1bbea2a1bb2070f10712f8944c
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -229,8 +229,8 @@ statements:
     source:
       source_id: s-db0375aa9b3024397697c26a6521a79cc1469abe24c5e09c37e48eb0426d2114
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -281,15 +281,15 @@ statements:
     source:
       source_id: s-c4a7946ed2341c36df4008ac7e66d0355dc653317c116f87c34b18ebdce3ac69
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-438a3d5c689cdc637ef31e6b4cffe5e9c67033c6a6c794ace9e8d235ae09f5a2
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -506,8 +506,8 @@ statements:
     source:
       source_id: s-d94c17f1dcc524c2794f78b623b7f50cf5e26c3edbe2a3ea30f50950848df42e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -771,4 +771,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
       dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: ea69f08b26e5c4b5d19d90ab4f029b0fc73c375b6c41eb0927aeee8c425dda0a
+checksum: d3d64b6960f068447310432f5c1ff52f3b3e8d45fa69a08d7ad68a097164113b

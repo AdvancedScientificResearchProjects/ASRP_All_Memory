@@ -54,7 +54,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -107,7 +107,7 @@ statements:
     - source_id: s-3a689edae54a6bf4fbef336a2296593df6fc825aaadfd8437367e8003a4484f2
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -165,4 +165,4 @@ statements:
       publisher: Public Library of Science (PLoS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: d68963be8a45cedd2f39c24f4505e5db8059d02d81156500861a5e72c3d3215a
+checksum: 48c32d0fcf49c3348994748a4e98071676e9a1f0cf9bd35dbffd687e7f024599

@@ -223,7 +223,7 @@ ASRP_All_Memory/
 ├── README.md, README.ru.md   эта страница (генерируется)
 ├── START.md, AGENTS.md       вход для агентов; контракт
 ├── brain/                    нейроны, факты, связи, журнал использования (источник истины)
-│   └── vnext/                сгенерированная копия фактов v-next (ADR-0014); не править
+│   └── vnext/                сгенерированная копия фактов v-next с вердиктами связей из vnext-edge-events.jsonl (ADR-0014); не править
 ├── pages/                    страницы-рассказы (EN) + генерируемые оглавления
 ├── publications/             работы с DOI и патентные заявки (генерируется)
 ├── views/                    генерируемые представления EN + views/ru/
@@ -257,7 +257,7 @@ ASRP_All_Memory/
 
 <details><summary>Генератор и его проверки</summary>
 
-Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`), генерирует [`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). `python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` (шапку — `tools/brain_header.py`) на движке хаба (`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).
+Всё, кроме `brain/`, `rules/`, `decisions/` и текста `pages/` (и, внутри `brain/`, копии `brain/vnext/`, вердикты связей в которой берутся из журнала `brain/vnext-edge-events.jsonl`), генерирует [`tools/build_public.py`](tools/build_public.py) только из публичного дерева (он вызывает `tools/gen_views.py`). `python3 tools/build_public.py --check` падает на любом устаревшем или лишнем файле, проверяет, что два запуска дают одинаковые байты, и разбирает JSON-LD. Рисунки рисует `tools/public_figures.py` (шапку — `tools/brain_header.py`) на движке хаба (`tools/svg_engine.py`, тема `tools/theme/`); сборка прерывается, если текст не помещается или меньше нижней границы размера. Шаги CI: `tools/ci/`. Решение: [ADR-0011](decisions/ADR-0011-generated-public-presentation.md) (accepted).
 
 </details>
 

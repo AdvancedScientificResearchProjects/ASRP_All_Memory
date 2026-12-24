@@ -45,7 +45,7 @@ statements:
       source_id: s-1b14ecb1e7edb5fc9014aa2c68c05261be926f591a2ba900f98cca038dc3bef6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -91,14 +91,14 @@ statements:
       source_id: s-1b14ecb1e7edb5fc9014aa2c68c05261be926f591a2ba900f98cca038dc3bef6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -142,7 +142,7 @@ statements:
       source_id: s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -154,4 +154,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: agent:memory-verify-2026-11-21
-checksum: 3a14ec4436d455d21a6c505c50f75cebced39e5dc8ada191f81569ff902ecdc5
+checksum: dcc691544fde64e4208b2b37193a7a7bb2ceb11b59bea59f1ffd2867b450b5d2
