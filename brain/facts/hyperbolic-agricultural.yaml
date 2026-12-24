@@ -92,11 +92,15 @@ facts:
     greenness on 02.07 not reproduced.'
   status: proven
   source: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
-  as_of: 2026-11-19
+  as_of: '2026-12-24'
   checked: '2026-12-24'
   external: ok
-  say_en: "On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment effect."
-  say_ru: "На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить об эффекте."
+  say_en: On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy
+    0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment
+    effect. The greenness difference seen in the 2 July set was not reproduced.
+  say_ru: На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную
+    точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить
+    об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
   ledger: S-AGR-3
   supersedes: hyperbolic-agricultural.s-agr-3@2026-11-19
 - id: hyperbolic-agricultural.s-agr-4
