@@ -29,7 +29,7 @@ Everything here is `stated` and `external: no`: an agent wrote it and another ag
 ## The corpus in numbers
 - Document records, findings (core and raw), record status, basis, sources and runs: [f:arcanum12th-documents.k-corpus](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus).
 - Evidence levels of findings and of the core: [f:arcanum12th-documents.k-evidence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence). No finding of this corpus is
-  above E1, and every teaching is E0 by rule: `proven` on the school's own text means only "the document really says
+  above E1, and every teaching is E0 by rule: *documented* on the school's own text means only "the document really says
   this", never "this is true".
 - Newer counts (2026-12-12, after the corner grew): [f:arcanum12th-documents.k-corpus-2026-12-12](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-corpus-2026-12-12), evidence levels
   [f:arcanum12th-documents.k-evidence-2026-12-12](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.k-evidence-2026-12-12). Counts after the last partly source checks were recorded

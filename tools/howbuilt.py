@@ -18,6 +18,8 @@ from collections import Counter
 from html import escape
 from pathlib import Path
 
+import fact_support
+
 THEME_PATH = Path(__file__).resolve().parent / "theme" / "asrp-dark.json"
 
 # ------------------------------------------------------------------ text metrics (port of hub build_hub_figures.py)
@@ -221,7 +223,7 @@ def words(lang: str, s: dict) -> dict:
                 dict(name="Facts", path="brain/facts/<id>.yaml", unit="facts",
                      rules=["One home per fact: claim, status, source path:line, as_of, checked, external, "
                             "say_en / say_ru.",
-                            "proven means a document says so, not that the claim is true.",
+                            "documented means a document says so, not that the claim is true.",
                             "A change is a new version with supersedes; history is kept."]),
                 dict(name="Links", path="brain/links/strong.yaml · weak.yaml", unit="links",
                      rules=["Curated links use a closed list of types (schema §3); each has a source and a status.",
@@ -252,7 +254,7 @@ def words(lang: str, s: dict) -> dict:
             l_strong=f"{s['l']} curated links", l_hyp=f"{s['h']} suggested links",
             l_types="types: " + " · ".join(f"{k} {v}" for k, v in s["ltypes"][:5])
                     + f" · {len(s['ltypes']) - 5} more types",
-            l_stat="status: " + " · ".join(f"{k} {s['lstatus'][k]}" for k in ("proven", "stated", "open")
+            l_stat="status: " + " · ".join(f"{fact_support.label(k, 'en')} {s['lstatus'][k]}" for k in ("proven", "stated", "open")
                                            if s["lstatus"].get(k)),
             h_kinds="kinds: " + " · ".join(f"{k} {v}" for k, v in s["hkinds"]),
             src_lbl=dict(sources="sources/ (submodules)", web="web address", v1="v1 snapshot in git history",
@@ -300,7 +302,7 @@ def words(lang: str, s: dict) -> dict:
                  unit=plural_ru(s["f"], "факт", "факта", "фактов"),
                  rules=["У факта один дом: claim, status, источник путь:строка, as_of, checked, external, "
                         "say_en / say_ru.",
-                        "proven значит «так написано в документе», а не «это правда».",
+                        "задокументировано значит «так написано в документе», а не «это правда».",
                         "Изменение — новая версия с supersedes; история сохраняется."]),
             dict(name="Связи", path="brain/links/strong.yaml · weak.yaml",
                  unit=plural_ru(s["l"], "связь", "связи", "связей"),
@@ -334,7 +336,7 @@ def words(lang: str, s: dict) -> dict:
         l_hyp=f"{s['h']} {plural_ru(s['h'], 'слабая', 'слабые', 'слабых')}",
         l_types="типы: " + " · ".join(f"{k} {v}" for k, v in s["ltypes"][:5])
                 + f" · ещё {len(s['ltypes']) - 5} {plural_ru(len(s['ltypes']) - 5, 'тип', 'типа', 'типов')}",
-        l_stat="статус: " + " · ".join(f"{k} {s['lstatus'][k]}" for k in ("proven", "stated", "open")
+        l_stat="статус: " + " · ".join(f"{fact_support.label(k, 'ru')} {s['lstatus'][k]}" for k in ("proven", "stated", "open")
                                        if s["lstatus"].get(k)),
         h_kinds="виды: " + " · ".join(f"{k} {v}" for k, v in s["hkinds"]),
         src_lbl=dict(sources="sources/ (сабмодули)", web="веб-адрес", v1="снимок v1 в истории git",

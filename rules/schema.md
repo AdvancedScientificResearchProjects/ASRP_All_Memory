@@ -71,7 +71,7 @@ Optional provenance fields ([ADR-0015](../decisions/ADR-0015-evidence-provenance
 A document alone adds zero series. Absence means unassessed. External replication requires separate review.
 `tools/gen_views.py` checks the graph against `brain/evidence.yaml` and generates the bilingual map and brief.
 
-Rules: `proven` requires `source` with path:line of a primary document; `stated` names who states it;
+Rules: `proven` is stored as a synonym of *documented* and is never shown to a reader as a status (`tools/fact_support.py`; export: `status_label`, `source_support`); it requires `source` with path:line of a primary document; `stated` names who states it;
 `refuted` keeps the false wording in `claim` and the correction in `say_*`. In machine exports, `memory.json` `claim` and JSON-LD `text` carry the verdict and the correction for refuted facts, and a restriction for `external: no`. The original wording remains in YAML.
 Students' data, biodata, counterparty
 personal data — never (rules/memory-policy.md).

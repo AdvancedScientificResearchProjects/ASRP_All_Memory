@@ -435,6 +435,12 @@ def vnext_events_check(warn=None):
     return [f"vnext-events: {m}" for m in errs + more]
 
 
+def status_words_check():
+    """ADR-0010 P4: the stored word `proven` is not shown to readers as a status (tools/fact_support.py)."""
+    import fact_support
+    return [f"status words: {m}" for m in fact_support.check(ROOT)]
+
+
 def vnext_support_check(warn):
     """ADR-0014: per-edge verdict sidecars brain/vnext-support/ (tools/vnext_support.py); warnings go to `warn`."""
     import vnext_support
@@ -654,6 +660,7 @@ def schema():
     err.extend(vnext_theses_check(warn))
     err.extend(vnext_support_check(warn))
     err.extend(vnext_events_check(warn))
+    err.extend(status_words_check())
     import archive_sources  # ADR-0020 D4: records of outside sources, offline
     serr, swarn = archive_sources.check(ROOT)
     err.extend(f"sources: {m}" for m in serr)

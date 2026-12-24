@@ -15,7 +15,7 @@
 
 ## Schema
 
-[rules/schema.md](../../rules/schema.md) — neurons, facts (status proven / stated / open / refuted; external ok / caveat / no), links, visibility.
+[rules/schema.md](../../rules/schema.md) — neurons, facts (status documented, stored as `proven` / stated / open / refuted; external ok / caveat / no), links, visibility.
 
 ## Licence
 

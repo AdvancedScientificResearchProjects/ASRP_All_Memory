@@ -32,7 +32,7 @@ Co-founder and CTO of ASRP [f:mykhailo-kapustin.role-cto](../../docs/facts/mykha
 - `pages/directions/consciousness-dreams.md` (GFS, dream matching).
 
 ## Honest status
-- Proven: ORCID record [f:mykhailo-kapustin.orcid](../../docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.orcid).
+- Documented: ORCID record [f:mykhailo-kapustin.orcid](../../docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.orcid).
 - Stated: the algorithm attribution and the title from the team page [f:asrp.team-roles-stated](../../docs/facts/asrp.md#asrp.team-roles-stated).
 - Open: whether the same algorithm runs in GFS.
 

@@ -40,7 +40,7 @@ DOI articles are from 2026 [f:asrp-science.three-doi-articles](../../docs/facts/
   interview preceded the journal's article on the same field by about a year [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12) [f:pub-chrono-regulatory.published-2026-07-19](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.published-2026-07-19).
 
 ## Honest status
-Proven: papers cite media interviews [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). Open: media articles cite no journal DOI; one interview links the ASRP.science site [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The earlier statement of "no media-to-journal link" holds only for that direction. The citing papers appeared in other journals, not in ASRP.science.
+Documented: papers cite media interviews [f:asrp-media.journal-cites-media](../../docs/facts/asrp-media.md#asrp-media.journal-cites-media). Open: media articles cite no journal DOI; one interview links the ASRP.science site [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links). The earlier statement of "no media-to-journal link" holds only for that direction. The citing papers appeared in other journals, not in ASRP.science.
 
 ## How to say it outside
 "ASRP.science is ASRP's own journal; ASRP.media covers related topics." Do not call the

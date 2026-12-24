@@ -42,7 +42,7 @@ The series never mentions ASRP, the school, dreaming or DAAT; its link to the la
 - Weak link (hypothesis, weight 0.5): the 2020 dreaming course is the practice behind the 2023 algorithm paper.
 
 ## Honest status
-- Proven: ORCID record [f:denis-banchenko.orcid](../../docs/facts/denis-banchenko.md#denis-banchenko.orcid).
+- Documented: ORCID record [f:denis-banchenko.orcid](../../docs/facts/denis-banchenko.md#denis-banchenko.orcid).
 - Stated: title "CEO, founder" from the team page [f:asrp.team-roles-stated](../../docs/facts/asrp.md#asrp.team-roles-stated).
 
 ## How to say it outside

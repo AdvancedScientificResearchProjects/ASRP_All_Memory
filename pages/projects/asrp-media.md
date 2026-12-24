@@ -83,8 +83,8 @@ the 16 medical claims is supported. See the public claims register ([`views/clai
 - The public claims register [[public-claims]]: what the media said, checked against ASRP's own evidence.
 
 ## Honest status
-- **Proven:** article call-to-action [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
-- **Proven:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
+- **Documented:** article call-to-action [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles).
+- **Documented:** the outside researchers interviewed speak about their own fields; none of the texts is an endorsement of ASRP's methods, and the outside voice is more cautious than the framing around it [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
 - **Stated:** interview claims, notably the UAP lineage [f:asrp-media.uap-lineage-claims](../../docs/facts/asrp-media.md#asrp-media.uap-lineage-claims); asrpart's stale patent status
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18).
 - **Open:** exact publication dates [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern); journal DOI citation from media [f:asrp-media.no-journal-links](../../docs/facts/asrp-media.md#asrp-media.no-journal-links).

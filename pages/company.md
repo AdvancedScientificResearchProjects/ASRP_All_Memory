@@ -48,8 +48,8 @@ Holder wording for the Kazakh LLP is refuted: the patent applications are filed 
 
 ## Eras 2017→2026
 
-### Eras at a glance (proven = a document shows the date; stated = someone says so or the date is metadata only)
-| Era | Anchor dates | Documented events | Proven | Stated / open |
+### Eras at a glance (documented = a document shows the date; stated = someone says so or the date is metadata only)
+| Era | Anchor dates | Recorded events | Documented | Stated / open |
 |---|---|---|---|---|
 | **2017–2019 founding** | 2019-03-26 [f:asrp-ecosystem-map.uk-reinstatement-claim](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.uk-reinstatement-claim) | ASRP exists since 2017 by its owner's statement [f:era-2017-founding.founded-2017-owner-statement](../docs/facts/era-2017-founding.md#era-2017-founding.founded-2017-owner-statement); UK company dissolved | UK dissolution date | No registration or founding document for 2017 is cited in this memory; the year rests on the owner's statement alone. |
 | **2020–2022 school and first press** | 2020-06-27 to 2020-08-08 [f:era-2020-school.first-gates-course-2020](../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020); 2020-10-09 [f:era-2020-school.covid-article-published-2020-10-09](../docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09); June 2021 [f:way-home-series.publication](../docs/facts/way-home-series.md#way-home-series.publication); 2021-08-10 [f:era-2020-school.press-mentions-2021-2024](../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024); 2022-01-25 [f:banchenko-market.first-appearance](../docs/facts/banchenko-market.md#banchenko-market.first-appearance) | Personal online courses; first third-party press mentions from 2021-08-10 (the press archive now lists 61 entries to 2026-09-10, 36 of them third-party [f:asrp-media.press-archive-61-entries-2026-12-14](../docs/facts/asrp-media.md#asrp-media.press-archive-61-entries-2026-12-14)); an 11-part article series in June 2021; first column on funding dream research in 2022 | Course dates, press archive dates, series dates (metadata) | The "Daat" artifact auction [f:era-2020-school.daat-artifact-auction-2020](../docs/facts/era-2020-school.md#era-2020-school.daat-artifact-auction-2020). |
@@ -107,7 +107,7 @@ The company's own map (self-portrait: 121 evidence rows are unverified [f:asrp-e
 - Name DAAT: 2020 auction to the 2026 crystal study (hypothesis, weight 0.4).
 
 ## Honest status
-- Proven: the UK dissolution and trademark dates above; patent applications exist; no grant funding is documented.
+- Documented: the UK dissolution and trademark dates above; patent applications exist; no grant funding is documented.
 - Stated: the three cores as a unity; patrons; DAAT sales; partners on the site [f:asrp-tech.public-partner-count](../docs/facts/asrp-tech.md#asrp-tech.public-partner-count).
 - Open: the Kazakh LLP's live status.
 - Refuted: LLP-as-holder wording [f:asrp-science.003-patent-holder-wording](../docs/facts/asrp-science.md#asrp-science.003-patent-holder-wording). Not documented: peer review of the journal [f:asrp-science.self-published-journal](../docs/facts/asrp-science.md#asrp-science.self-published-journal); a working GFS API.

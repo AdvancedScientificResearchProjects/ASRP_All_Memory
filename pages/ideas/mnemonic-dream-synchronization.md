@@ -34,7 +34,7 @@ paper [f:pub-dream-synchronisation.published-2024](../../docs/facts/pub-dream-sy
   group "neuro-synchronisation" language in [[gms]] (hypothesis).
 
 ## Honest status
-- Proven: the numbers exist as reported, the group was small [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).
+- Documented: the numbers exist as reported, the group was small [f:banchenko-dream-research.s-drm-1](../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-1).
 - Stated: that the method caused dream change [f:pub-dream-synchronisation.mechanism-is-hypothesis-only](../../docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.mechanism-is-hypothesis-only).
 
 ## How to say it outside
