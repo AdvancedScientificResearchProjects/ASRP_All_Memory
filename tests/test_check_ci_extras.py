@@ -1,4 +1,6 @@
 import io
+import re
+import os
 import sys
 import unittest
 from contextlib import redirect_stdout
@@ -64,6 +66,23 @@ class CiExtrasTest(unittest.TestCase):
         self.assertIn("page_drift skipped: no base history (shallow checkout)", out)
         self.assertIn("conflicts_index skipped: no base history (shallow checkout)", out)
         self.assertEqual(sp.call_args.kwargs["env"]["ASRP_CHECK_IN_PYTEST"], "1")
+
+    def test_the_full_suite_does_not_repeat_its_own_modules(self):
+        _, _, _, sp = self.run_extras({"GITHUB_ACTIONS": "true"})
+        self.assertEqual(sp.call_args.kwargs["env"][check.IN_SUITE], "1")
+        for value, runs in (("1", 0), ("0", 1), (None, 1)):  # a plain `check.py --schema` runs them, and a failure counts
+            env = {k: v for k, v in os.environ.items() if k != check.IN_SUITE} | ({check.IN_SUITE: value} if value else {})
+            with mock.patch.dict(check.os.environ, env, clear=True), \
+                    mock.patch.object(check.subprocess, "run", return_value=mock.Mock(returncode=1)) as sp:
+                self.assertEqual(check.nested_tests("test_evolution.py"), runs)
+                self.assertEqual(sp.call_count, runs)
+
+    def test_nested_modules_belong_to_the_full_suite(self):
+        src = (check.ROOT / "tools/check.py").read_text(encoding="utf-8")
+        patterns = re.findall(r'nested_tests\("([^"]+)"\)', src)
+        self.assertEqual(len(patterns), 4)
+        for pat in patterns:
+            self.assertTrue(list((check.ROOT / "tests").glob(pat)), pat)
 
     def test_push_event_has_its_own_page_drift_message(self):
         _, out, _, _ = self.run_extras({"GITHUB_ACTIONS": "true"})
