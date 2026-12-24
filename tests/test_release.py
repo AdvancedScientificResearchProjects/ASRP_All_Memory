@@ -138,6 +138,21 @@ class Refusals(Repo):
         self.refused("has no tag", R.check_start, {"previous": V, "from": "2" * 40}, V, None)
 
 
+    def test_newest_release_is_the_previous_one(self):
+        R.check_newest([], "2026.12")
+        R.check_newest(["memory-2026.12.9", "memory-2026.12.10", "memory-x"], "2026.12.10")
+        self.refused("newest release is memory-2026.12.10", R.check_newest, ["memory-2026.12.9", "memory-2026.12.10"], "2026.12.9")
+
+    def test_origin(self):
+        for url, ok in ((f"https://github.com/{R.REPO}.git", True), (f"git@github.com:{R.REPO}.git", True), (f"https://github.com/{R.REPO}_x", False),
+                        (f"https://example.org/github.com/{R.REPO}", False)):
+            git(self.root, "config", "remote.origin.url", url)
+            if ok:
+                R.check_origin(self.root)
+            else:
+                self.refused("is not", R.check_origin, self.root)
+
+
 class Build(Repo):
     """The clean copy, and what a refusal leaves behind."""
 

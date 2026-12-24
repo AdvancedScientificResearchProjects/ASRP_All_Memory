@@ -145,11 +145,19 @@ def check_version(tree, version):
     return log[1]
 
 
+def check_newest(tags, prev):
+    """No release was made after the one that changelog.yaml names as the previous one."""
+    key = lambda t: [int(n) for n in re.findall(r"\d+", t)]
+    newest = max((t for t in tags if VERSION.fullmatch(t.removeprefix("memory-"))), key=key, default=None)
+    if newest and newest != tag_of(prev):
+        raise Refused(f"the newest release is {newest}, changelog.yaml names {prev} as the previous one")
+
+
 def check_start(doc, prev, tag_commit):
     """The list of changes starts at the previous release, not somewhere later: nothing can be left out of it. `tag_commit`: of its tag."""
     start = tag_commit or FIRST_COMMIT.get(prev)
     if not start:
-        raise Refused(f"the previous release {prev} has no tag {tag_of(prev)}")
+        raise Refused(f"the previous release {prev} has no tag {tag_of(prev)}. If it was withdrawn (ADR-0020 D9), changelog.yaml must not name it")
     if (str((doc or {}).get("previous")), str((doc or {}).get("from"))) != (prev, start):
         raise Refused(f"the list of changes must start at release {prev}, commit {start[:12]}; it names {(doc or {}).get('previous')}, {str((doc or {}).get('from'))[:12]}")
     return {"version": prev, "tag": tag_of(prev) if tag_commit else None, "commit": start}
@@ -244,6 +252,12 @@ def clean_copy(repo, d):
     return tree
 
 
+def check_origin(repo):
+    url = git("remote", "get-url", "origin", cwd=repo).strip()
+    if not re.fullmatch(r"(https://github\.com/|git@github\.com:|ssh://git@github\.com/)" + re.escape(REPO) + r"(\.git)?/?", url):
+        raise Refused(f"origin of this clone is not {REPO} on GitHub")
+
+
 def commit_of(tree, ref):
     r = subprocess.run(["git", "rev-parse", "--verify", "--quiet", ref + "^{commit}"], cwd=tree, capture_output=True, text=True)
     return r.stdout.strip() or None
@@ -260,6 +274,7 @@ def build(version, out, repo):
             raise Refused(f"tag {tag_of(version)} exists already")
         git("checkout", "-q", "--detach", commit, cwd=tree)
         prev = check_version(tree, version)
+        check_newest(git("tag", "--list", "memory-*", cwd=tree).split(), prev)
         result = check_result(tree, tree, version, commit)
         doc = load(tree / f"brain/changes/{version}.yaml")
         previous = check_start(doc, prev, commit_of(tree, f"refs/tags/{tag_of(prev)}"))
@@ -371,6 +386,7 @@ def main(argv):
             for b in bad:
                 print("  ERROR", b)
             return 1 if bad else 0
+        check_origin(ROOT)
         if a.cmd == "draft":
             draft(a.version, a.out)
         else:

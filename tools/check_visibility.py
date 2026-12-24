@@ -223,8 +223,36 @@ def data_strings(root):
             yield from file_strings(f, name)
 
 
-def scan_strings(pairs, closed):
-    """V4 and V7 errors of (where, text) pairs."""
+def _amounts(text):
+    return {" ".join(hit.split()).strip(" .,") for kind, hit in leaks_in(text) if kind == "amount"}
+
+
+def published_amounts(root):
+    """-> (amounts already published with a fact that has amount_public, errors). Lists of changes and release files repeat them.
+    An entry of a list of changes about any other fact may hold no amount, even one that is public elsewhere."""
+    root = Path(root)
+    facts = [x for f in sorted((root / "brain/facts").glob("*.yaml")) for x in (ld(f) or {}).get("facts") or []]
+    open_ids = {x.get("id") for x in facts if x.get("amount_public") is True}
+    out, err = set(), []
+    for x in facts:
+        if x.get("id") in open_ids:
+            out |= _amounts(" ".join(walk_strings({k: v for k, v in x.items() if k not in ("source", "also")})))
+    for f in sorted((root / "brain/changes").glob("*.yaml")):
+        try:
+            entries = [e for e in ld(f)["entries"] if isinstance(e, dict)]
+        except Exception:  # not a list of changes: nothing is allowed, and file_strings reports what cannot be read
+            continue
+        for e in entries:
+            found = set().union(*map(_amounts, walk_strings(e)))
+            if e.get("id") in open_ids:
+                out |= found
+            else:
+                err += [f"V4 {f.relative_to(root).as_posix()}: amount {mask(a)} in an entry whose fact has no amount_public" for a in sorted(found)]
+    return out, err
+
+
+def scan_strings(pairs, closed, amounts=frozenset()):
+    """V4 and V7 errors of (where, text) pairs. `amounts`: published ones, allowed in lists of changes and release files."""
     err = []
     for where, s in pairs:
         if s is None:
@@ -232,7 +260,8 @@ def scan_strings(pairs, closed):
             continue
         if CLOSED_SRC.search(s):
             err.append(f"V4 {where}: cites a closed source tree")
-        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s)]
+        ok = amounts if not where.startswith("brain/") or where.startswith("brain/changes/") else ()
+        err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s) if not (kind == "amount" and _amounts(hit) and _amounts(hit) <= set(ok))]
         if closed.configured:
             err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
     return list(dict.fromkeys(err))
@@ -242,11 +271,13 @@ def check_files(paths, root=ROOT):
     """V4 and V7 on files that are not in the tree: the files attached to a release (ADR-0020 D5, D8)."""
     closed = Closed(root)
     err = [] if closed.configured else ["V7 rules/public-sources.yaml missing: closed references cannot be checked"]
+    amounts, bad = published_amounts(root)
+    err += bad
     for p in paths:
         if not Path(p).is_file():
             err.append(f"V4 {Path(p).name}: no such file")
             continue
-        err += scan_strings(file_strings(p, Path(p).name), closed)
+        err += scan_strings(file_strings(p, Path(p).name), closed, amounts)
     return err
 
 
@@ -414,7 +445,8 @@ def check(root, deny=None, key=None):
                 for r in cl.refs(s):
                     err.append(f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)")
     data = list(data_strings(t.root))
-    err += scan_strings(data, cl)
+    amounts, bad = published_amounts(t.root)
+    err += bad + scan_strings(data, cl, amounts)
     texts += [(w, sv, False) for w, sv in data if sv is not None]  # V5 below
     # V5 deny-list (HMAC of closed names/terms)
     if key and not deny:

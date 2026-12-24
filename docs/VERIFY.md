@@ -5,7 +5,7 @@
 # How to verify a release
 
 From release `2026.12.1` on, every release of this memory has a list of hashes, and GitHub locks its tag and files
-(ADR-0020). You can check a whole release or one file.
+([ADR-0020](../decisions/ADR-0020-source-archive-releases.md)). You can check a whole release or one file.
 
 **"Verified" means unchanged since the release. It does not mean true.** Whether a claim holds is a question for its
 source and status, not for a hash.

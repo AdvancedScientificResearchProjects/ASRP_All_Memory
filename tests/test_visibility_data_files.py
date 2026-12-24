@@ -27,7 +27,7 @@ def write(path, value):
                     .get(path.suffix, f"0123  {value}\n"))
 
 
-class T(unittest.TestCase):
+class Base(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
@@ -41,6 +41,8 @@ class T(unittest.TestCase):
     def errs(self):
         return cv.check(self.root)[0]
 
+
+class T(Base):
     def test_clean_files_pass(self):
         for f in FILES:
             write(self.root / f, "https://example.org/article")
@@ -132,6 +134,40 @@ class T(unittest.TestCase):
                 write(p, MAIL)
                 self.assertTrue(any("email" in e for e in cv.check_files([p], self.root)))
         self.assertTrue(cv.check_files([self.root / "absent"], self.root))
+
+
+class Amounts(Base):
+    """Amounts of facts with amount_public may be repeated in lists of changes and release files, and nowhere else."""
+    PUB, OTHER, OLD = "$" + "1,234", "$" + "9,876", "$" + "1,111"
+
+    def setUp(self):
+        super().setUp()
+        (self.root / "brain/facts").mkdir()
+        (self.root / "brain/changes").mkdir()
+        facts = [{"id": "a.open", "claim": f"Sold for {self.PUB}.", "amount_public": True}, {"id": "a.shut", "claim": "Sold."}]
+        (self.root / "brain/facts/a.yaml").write_text(yaml.safe_dump({"visibility": "public", "facts": facts}))
+
+    def amounts(self, *entries, comment=""):
+        (self.root / "brain/changes/2026.12.1.yaml").write_text(yaml.safe_dump({"entries": list(entries)}, width=60) + comment)
+        return [e for e in self.errs() if "amount" in e]
+
+    def test_list_of_changes(self):
+        ok = {"id": "a.open", "old_en": f"Sold for {self.OLD}.", "new_en": f"Sold for {self.PUB}."}
+        self.assertEqual(self.amounts(ok), [])
+        self.assertTrue(self.amounts(ok, {"id": "a.shut", "old_en": f"Sold for {self.PUB}."}))
+        self.assertTrue(self.amounts(ok, {"id": "a.gone", "old_en": f"Sold for {self.OTHER}."}))
+        self.assertTrue(self.amounts(ok, comment=f"# {self.OTHER}\n"))
+
+    def test_other_data_files(self):
+        (self.root / "brain/other.yaml").write_text(yaml.safe_dump([f"Sold for {self.PUB}."]))
+        self.assertTrue([e for e in self.errs() if "amount" in e])
+
+    def test_release_files(self):
+        self.amounts({"id": "a.open", "old_en": f"Sold for {self.OLD}."})
+        notes = self.root / "NOTES.md"
+        for text, ok in ((f"- Refuted: Sold for {self.OLD}. Now {self.PUB}, more.", True), (f"Sold for {self.OTHER}.", False)):
+            notes.write_text(text)
+            self.assertEqual([e for e in cv.check_files([notes], self.root) if "amount" in e] == [], ok, text)
 
 
 if __name__ == "__main__":
