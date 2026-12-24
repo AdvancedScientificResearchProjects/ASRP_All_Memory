@@ -32,6 +32,8 @@ VERSION = re.compile(r"\d{4}\.\d{2}\.[1-9]\d*")
 ATTACHED = ("SHA256SUMS", "RELEASE.json", "fact-versions.jsonl")
 UPLOADED = (*ATTACHED, "NOTES.md")
 FIRST_COMMIT = {"2026.12": "a032b19a7af5fde62f09e7c7c6559fc18f974ac3"}  # published before releases had tags
+# generated files that carry the sentence "the reader test did not pass": they change together with a result that has an exception
+NOTICE = ("docs/data/feed.json", "views/corrections.md", "views/ru/corrections.md")
 LOUD = ("refuted", "value_fixed", "weakened")  # the owner reads these in full
 
 
@@ -124,8 +126,9 @@ def check_result(tree, repo, version, commit):
     if subprocess.run(["git", "merge-base", "--is-ancestor", cand, commit], cwd=repo, capture_output=True).returncode:
         raise Refused(f"{path}: the tested commit {cand[:12]} is not part of this release")
     changed = [p for p in git("diff", "--name-only", "--no-renames", "-z", cand, commit, cwd=repo).split("\0") if p]
-    if changed != [path]:
-        raise Refused(f"files changed after the reader test: {[p for p in changed if p != path][:5] or 'none, but the result is not new'}")
+    extra = [p for p in changed if p != path and not (doc.get("exception") and p in NOTICE)]
+    if extra or path not in changed:
+        raise Refused(f"files changed after the reader test: {extra[:5] or 'none, but the result is not new'}")
     if doc.get("verdict") != "passed" and not doc.get("exception"):
         raise Refused("the reader test failed and there is no exception approved by the owner")
     return doc
@@ -260,9 +263,10 @@ def build(version, out, repo):
         result = check_result(tree, tree, version, commit)
         doc = load(tree / f"brain/changes/{version}.yaml")
         previous = check_start(doc, prev, commit_of(tree, f"refs/tags/{tag_of(prev)}"))
-        closed_module(repo, tree, commit)
         py = sys.executable
-        for cmd in (["tools/release_gate.py"], ["tools/release_diff.py", "--verify", version], ["tools/check_visibility.py", "--enforce"],
+        run([py, "tools/release_gate.py", "--head", commit, "--version", version], tree)  # needs a clean tree: before the closed module
+        closed_module(repo, tree, commit)
+        for cmd in (["tools/release_diff.py", "--verify", version], ["tools/check_visibility.py", "--enforce"],
                     ["tools/check.py", "--schema"], ["tools/build_public.py", "--check"]):
             run([py, *cmd], tree)
         run([py, "tools/fact_versions.py", "--ref", commit, "--out", out / "fact-versions.jsonl"], tree)

@@ -101,6 +101,16 @@ class Refusals(Repo):
         self.refused("failed", self.check, self.result(verdict="failed"))
         self.assertTrue(self.check(self.result(verdict="failed", exception={"reason": "x"})))
 
+    def test_notice_files_only_with_an_exception(self):
+        for kw, ok in (({"verdict": "failed", "exception": {"reason": "x"}}, True), ({}, False)):
+            self.first = git(self.root, "rev-parse", "HEAD")
+            self.put("docs/data/feed.json", json.dumps(kw))
+            commit = self.result(**kw)
+            if ok:
+                self.check(commit)
+            else:
+                self.refused("changed after the reader test", self.check, commit)
+
     def test_foreign_candidate(self):
         self.refused("not part of this release", self.check, self.result(candidate="1" * 40))
 
