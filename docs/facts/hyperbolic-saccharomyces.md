@@ -98,8 +98,8 @@ Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupan
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183
-- **Say (EN):** In cycle 1 CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3.
-- **Говорить (RU):** В цикле 1 по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3.
+- **Say (EN):** In cycle 1 of the yeast study CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral medium. This reverses the order of cycles 2 and 3.
+- **Говорить (RU):** В цикле 1 опыта с дрожжами по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3.
 - **Replaces:** `hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -360,8 +360,8 @@ Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-06-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L123
-- **Say (EN):** At 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias.
-- **Говорить (RU):** При 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки.
+- **Say (EN):** In the yeast study at 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging bias.
+- **Говорить (RU):** В опыте с дрожжами при 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния условий съёмки.
 - **Replaces:** `hyperbolic-saccharomyces.llm-median-crosscheck@2026-06-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -414,12 +414,12 @@ Not for outside use (status: open): The yeast preregistration file already conta
 
 ### `hyperbolic-saccharomyces.oq-sac-2`
 
-Not for outside use (status: open): The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
-- **Say (EN):** Not for outside use (status: open): The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): README по дрожжам пишет «reproducible», а отчёт — «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
+- **Say (EN):** Not for outside use (status: open): The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-saccharomyces.oq-sac-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -651,8 +651,8 @@ Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No 
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md
-- **Say (EN):** The repository contains no fermentation, gas, OD600 or kinetics data. LME was not run.
-- **Говорить (RU):** В репозитории нет данных о ферментации, газе, OD600 и кинетике. LME не запускали.
+- **Say (EN):** The yeast study repository contains no fermentation, gas, OD600 or kinetics data. LME was not run.
+- **Говорить (RU):** В репозитории исследования дрожжей нет данных о ферментации, газе, OD600 и кинетике. LME не запускали.
 - **Replaces:** `hyperbolic-saccharomyces.s-sac-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

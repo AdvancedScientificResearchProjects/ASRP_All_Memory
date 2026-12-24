@@ -118,7 +118,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: asrp-media.articles-2023-cluster
-  revision: 78365070aabf9cd4e1a3618cdd1708c2f761e913601ba73003f1e2c269e10778
+  revision: 0aa22ba3728bbb2dc4d40297566524c23190038d59942db50295de0a9fb8861a
   order:
   - id
   - claim
@@ -134,12 +134,12 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: 20 of 29 article folders carry publication_date in 2023 (mostly on sleep and lucid dreams); 3 are dated 2024 and
-      6 in 2025.
+    claim: 20 of the 29 article folders that carry a publication_date are dated 2023 (mostly on sleep and lucid dreams); 3
+      are dated 2024 and 6 in 2025.
     status: stated
     external: caveat
-    say_en: Of 29 ASRP.media folders, 20 carry publication dates in 2023, three in 2024 and six in 2025.
-    say_ru: Из 29 папок статей ASRP.media у 20 дата публикации в 2023 году, у трёх в 2024-м, у шести в 2025-м.
+    say_en: Of the 29 ASRP.media article folders with a publication date, 20 are dated 2023, three 2024 and six 2025.
+    say_ru: Из 29 папок статей ASRP.media с указанной датой публикации 20 датированы 2023 годом, три — 2024-м, шесть — 2025-м.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -1241,7 +1241,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.asrpart-three-paintings
-  revision: 0b09ba33573cc8f3f742b92818bf207e3f1ab95791e5fea5788589d12fada6d0
+  revision: c56f6f0b69eef88c4a8ef1c78dbab46fc9cdf2c577f31767fa7e40b5fc1966a2
   order:
   - id
   - claim
@@ -1264,8 +1264,9 @@ statements:
       that remained in memory".'
     status: stated
     external: caveat
-    say_en: The interview presents three paintings based on the artist's dreams with descriptions of the states she experienced.
-    say_ru: В интервью представлены три картины художницы по её снам с описаниями пережитых состояний.
+    say_en: The December 2024 ASRPART interview presents three paintings based on the artist's dreams with descriptions of
+      the states she experienced.
+    say_ru: В интервью ASRPART (декабрь 2024) представлены три картины художницы по её снам с описаниями пережитых состояний.
   qualifiers:
     as_of: '2024-12-18'
     checked: '2026-12-24'
@@ -2466,4 +2467,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: 50532a81dbcc166576a5b8e40e3138a2658f6a04a633c3e4a4b2526e071245ee
+checksum: f46b7fcd52ea04233ccda5094dfa3f75fffd4081c57824b8d75dd97d3f62bdbf

@@ -14,8 +14,8 @@ As described by the first author: 80 volunteers per study held a crystal for fiv
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **State of the source** https://www.skeptic.org.uk/?p=40532: moved to https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (checked 2026-12-24)
-- **Say (EN):** According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
-- **Говорить (RU):** По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
+- **Say (EN):** According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind), sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
+- **Говорить (RU):** По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года — двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
 - **Replaces:** `ref-french-2001-crystal-power.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

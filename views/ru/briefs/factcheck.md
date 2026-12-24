@@ -170,13 +170,13 @@
 <details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
 
 - В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной точкой восприятия. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой, в четыре цикла. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
 
 </details>
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
 
-- По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью. (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года — двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью. (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 
 </details>
 

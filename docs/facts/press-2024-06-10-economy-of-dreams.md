@@ -130,8 +130,8 @@ The interview cites an essay by sleep scientists from MIT, Harvard and McGill on
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43
-- **Say (EN):** The interview cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
-- **Говорить (RU):** В интервью приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
+- **Say (EN):** The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no source for the test.
+- **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

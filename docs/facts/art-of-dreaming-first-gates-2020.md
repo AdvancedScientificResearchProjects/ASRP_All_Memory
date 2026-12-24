@@ -22,15 +22,15 @@ Not for outside use (status: documented): One 2020 lecture on the school hub rep
 
 ### `art-of-dreaming-first-gates-2020.adrenochrome-lecture`
 
-Not for outside use (status: stated): The lecture names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
+Not for outside use (status: stated): The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
 
 - **Status:** stated · **source support:** supports in part · **as of** 2020-09-25 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md#L107
-- **Say (EN):** Not for outside use (status: stated): The lecture names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять.
+- **Say (EN):** Not for outside use (status: stated): The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять.
 - **Replaces:** `art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -187,8 +187,8 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 
 - **Status:** documented · **source support:** not checked · **as of** 2020-11-14 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135
-- **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice, in four cycles.
-- **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой, в четыре цикла.
+- **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles.
+- **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре.
 - **Replaces:** `art-of-dreaming-first-gates-2020.course-shape@2020-11-14`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -279,8 +279,8 @@ The lecture gives a long textbook-style account of the pineal gland: size not ab
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L375
-- **Say (EN):** The lecture says a brief light pulse is enough to interrupt melatonin production.
-- **Говорить (RU):** Лекция утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина.
+- **Say (EN):** A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production.
+- **Говорить (RU):** Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина.
 - **Replaces:** `art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

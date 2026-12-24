@@ -59,7 +59,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
-  revision: fe1d021866fe637afe13cc3ce9706e1d98d2c05c8dea67c26ff3faf33877c93d
+  revision: 464607d72bfdc8497399668bc4d16dc628ed21de5af20c112d3292a97eddd112
   order:
   - id
   - claim
@@ -84,7 +84,7 @@ statements:
     status: stated
     external: 'no'
     say_en: An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and
-      that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
+      that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match.
     say_ru: В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном
       эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение.
   qualifiers:
@@ -126,4 +126,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13 New version 2026-12-21 (round
       4 narrowing): say marked as the item''s own statement.'
-checksum: 4ab9f9c6254357e650851f6421f53333c948b21848560bfe99e13f4207f35cf3
+checksum: b3f63fa1f949c7609324ef5b9872fc56eb207459d79bac45fc9b3288999ffc05

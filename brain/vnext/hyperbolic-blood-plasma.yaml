@@ -446,7 +446,7 @@ statements:
   extensions:
     ledger: S-BLP-1
 - id: hyperbolic-blood-plasma.s-blp-2
-  revision: 70750265bf17110be4f85eb79e5a6c1f228cd808710031c5a41578c6332b0e50
+  revision: 308eea16028a77e9514a8ff74de844b480daf50104ddf5f13ec3a894637bcca6
   order:
   - id
   - claim
@@ -464,8 +464,10 @@ statements:
       because labels are fixed order A control / B ch19 / C ch21 with no shuffle.
     status: proven
     external: ok
-    say_en: In one blind run Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded.
-    say_ru: В одном слепом прогоне Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено.
+    say_en: In one blind run on blood-plasma photos Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position
+      bias cannot be excluded.
+    say_ru: В одном слепом прогоне по фото плазмы крови Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым,
+      влияние позиции не исключено.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -486,7 +488,7 @@ statements:
   extensions:
     ledger: S-BLP-2
 - id: hyperbolic-blood-plasma.s-blp-3
-  revision: 6d6d0ec3bc35f6e42d5047e23963706f693b075af147d6191aa454cd3bee67c9
+  revision: 5d2e0b2f1ce2d186ab44e39f07e962c06f20847bea5923b1feafa04581c3cc5b
   order:
   - id
   - claim
@@ -504,10 +506,10 @@ statements:
       %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
     status: proven
     external: ok
-    say_en: No CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'.
-      The DINOv2 signal disappeared on plasma-only crops.
-    say_ru: На 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive
-      but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез.
+    say_en: In the blood-plasma study no CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462)
+      'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops.
+    say_ru: В исследовании плазмы крови на 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462)
+      авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -2270,4 +2272,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: diagnostics.tsv:2
       metric: P.max
-checksum: 15b38d81de4b3570eb9ca904dfab812ec11e80cfcda858f24ac7911b96f88c41
+checksum: 83bca199a15a4659929c9565e6c3486bd3fcab1ea993ac559f1c0305775290fb

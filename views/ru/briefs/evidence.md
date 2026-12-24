@@ -504,7 +504,7 @@
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
 - Число из Aspy всегда приводить вместе с условием будильника. (с оговоркой) <sub>[ref-aspy-2020-ildis.asrp-use](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
-- В работе с 355 добровольцами в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Самоотчёты, группы без вмешательства не было. (с оговоркой) <sub>[ref-aspy-2020-ildis.finding](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
+- В работе с 355 добровольцами (Aspy, 2020) в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Данные — самоотчёты, группы без вмешательства не было. (с оговоркой) <sub>[ref-aspy-2020-ildis.finding](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
 - Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746. (с оговоркой) <sub>[ref-aspy-2020-ildis.record](../../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.record)</sub>
 
 </details>
@@ -546,7 +546,7 @@
 
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
-- В лаборатории сна после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
+- В лабораторном исследовании сна (Erlacher & Stumbrys, 2020) после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
 - Erlacher, Stumbrys (2020): преимущественно студенты; в группах MILD (11, 15 и 14 участников) была одна ночь, в контрольной (11) — две ночи с перерывом; цифры приводить с этой оговоркой. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - Внешняя работа: Erlacher & Stumbrys, 2020, Front. Psychol. 11:1383. (с оговоркой) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
@@ -563,7 +563,7 @@
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (2)</summary>
 
-- По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью. (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года — двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью. (с оговоркой) <sub>[ref-french-2001-crystal-power.finding](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 - Работа French и коллег доложена на конференции Британского психологического общества в 2001 году; журнальной статьи нет. (с оговоркой) <sub>[ref-french-2001-crystal-power.record](../../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.record)</sub>
 
 </details>
@@ -598,7 +598,7 @@
 
 <details><summary><b>Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010</b> (3)</summary>
 
-- По аннотации исследования 80 пациентов с синдромом раздражённого кишечника, на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
+- По аннотации Kaptchuk и др. (2010), в трёхнедельном рандомизированном исследовании 80 пациентов с синдромом раздражённого кишечника на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
 - Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание для обещаний здоровья. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.reading](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.reading)</sub>
 - Внешняя работа: Kaptchuk и др., 2010, PLoS ONE. (с оговоркой) <sub>[ref-kaptchuk-2010-open-label-placebo.record](../../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.record)</sub>
 
@@ -607,7 +607,7 @@
 <details><summary><b>Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021</b> (3)</summary>
 
 - Показана связь спящего с экспериментатором, а не двух спящих между собой. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.asrp-use](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.asrp-use)</sub>
-- По аннотации, в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
+- По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
 - Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417. (с оговоркой) <sub>[ref-konkoly-2021-dream-dialogue.record](../../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.record)</sub>
 
 </details>
@@ -647,7 +647,7 @@
 
 <details><summary><b>Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125</b> (3)</summary>
 
-- Авторы называют результаты опытов на Терек-2 предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21» в этом обзоре независимо не проверяли. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
+- Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» называют результаты предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21», которые она воспроизводит, в этом обзоре независимо не проверяли. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
 - Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.reading](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.reading)</sub>
 - Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125. (с оговоркой) <sub>[ref-pavlov-2020-vacuum-diode.record](../../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.record)</sub>
 
@@ -670,7 +670,7 @@
 
 <details><summary><b>Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016</b> (3)</summary>
 
-- По метаанализу, хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны. (с оговоркой) <sub>[ref-saunders-2016-incidence.finding](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
+- По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны. (с оговоркой) <sub>[ref-saunders-2016-incidence.finding](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
 - Около половины опрошенных сообщают хотя бы об одном осознанном сне (Saunders и др., 2016). (с оговоркой) <sub>[ref-saunders-2016-incidence.reading](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.reading)</sub>
 - Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197. (с оговоркой) <sub>[ref-saunders-2016-incidence.record](../../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.record)</sub>
 

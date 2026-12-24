@@ -29,8 +29,8 @@ The abstract reports two-way communication during polysomnographically verified 
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
-- **Say (EN):** The abstract reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked.
-- **Говорить (RU):** По аннотации, в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
+- **Say (EN):** The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked.
+- **Говорить (RU):** По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
 - **Replaces:** `ref-konkoly-2021-dream-dialogue.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

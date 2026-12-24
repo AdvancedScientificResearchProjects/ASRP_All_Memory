@@ -13,8 +13,8 @@ Table 2 compares thirteen lucid-dream induction devices by signal, stimulus, REM
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.55186/2413046X_2023_8_8_414
-- **Say (EN):** Table 2 compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000.
-- **Говорить (RU):** Таблица 2 сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов.
+- **Say (EN):** Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over USD 1,000.
+- **Говорить (RU):** Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов и свыше 1000 долларов.
 - **Replaces:** `pub-banchenko-market.device-comparison-table@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

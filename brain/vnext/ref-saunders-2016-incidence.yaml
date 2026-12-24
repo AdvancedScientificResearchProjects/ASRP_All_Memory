@@ -53,7 +53,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-saunders-2016-incidence.finding
-  revision: d17418cd7273c783543a22dbe5f079a6283bdf8411b0ef7d504d232145701e70
+  revision: 312b6c4d95ae0386592388b04d22a32ea5e9d9d1b17081ce44a2a3b5b28c14ea
   order:
   - id
   - claim
@@ -74,10 +74,10 @@ statements:
       20-25 %) having one or more a month. Both data sets are described as heterogeneous.'
     status: proven
     external: caveat
-    say_en: The meta-analysis estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming
-      at 23% across 25 studies. Both sets were heterogeneous.
-    say_ru: По метаанализу, хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34 исследования), об одном
-      в месяц и чаще — 23% (25 исследований). Оба набора неоднородны.
+    say_en: A meta-analysis (Saunders et al., 2016) estimated lifetime lucid dreaming at 55% across 34 studies and at least
+      monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous.
+    say_ru: По метаанализу Saunders и др. (2016), хотя бы об одном осознанном сне за жизнь сообщают в среднем 55% людей (34
+      исследования), об одном в месяц и чаще — 23% (25 исследований). Оба набора неоднородны.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -152,4 +152,4 @@ statements:
       publisher: Elsevier BV
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: a03f3d113b0d22247e3ab97bb260d4c2f97778fcf577f95c4fd5bbee1ec105be
+checksum: c847145ab8637890d86f62a00b9c2c159c5334d5014c83138a0efa28cd4cc11e

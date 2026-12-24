@@ -510,8 +510,8 @@ One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
-- **Say (EN):** In one blind run Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded.
-- **Говорить (RU):** В одном слепом прогоне Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено.
+- **Say (EN):** In one blind run on blood-plasma photos Gemini chose CH19 in 11 of 19 triplets. CH19 was always second, so position bias cannot be excluded.
+- **Говорить (RU):** В одном слепом прогоне по фото плазмы крови Gemini выбрал CH19 в 11 из 19 триплетов. CH19 всегда стоял вторым, влияние позиции не исключено.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-2@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -524,8 +524,8 @@ CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when 
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
-- **Say (EN):** No CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops.
-- **Говорить (RU):** На 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез.
+- **Say (EN):** In the blood-plasma study no CV model reached p<0.05 on 19 triplets. The authors call the best result (p=0.1462) 'suggestive but inconclusive'. The DINOv2 signal disappeared on plasma-only crops.
+- **Говорить (RU):** В исследовании плазмы крови на 19 триплетах ни одна CV-модель не достигла p<0,05. Лучший результат (p=0,1462) авторы называют «suggestive but inconclusive». При обрезке до плазмы сигнал DINOv2 исчез.
 - **Replaces:** `hyperbolic-blood-plasma.s-blp-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

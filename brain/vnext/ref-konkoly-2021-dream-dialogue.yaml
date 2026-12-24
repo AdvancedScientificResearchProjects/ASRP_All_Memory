@@ -54,7 +54,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-konkoly-2021-dream-dialogue.finding
-  revision: 9c2bb0b974c3b8e3d7486f42c8d1f3d2b53a4d9b88f9979e6f191760d633547e
+  revision: 8c4c2e29f00821262cfec918c67eab2587f3387b1c499ae1371ad594be8cf718
   order:
   - id
   - claim
@@ -75,10 +75,10 @@ statements:
       rates are in the full text, which was not opened in this check.'
     status: proven
     external: caveat
-    say_en: The abstract reports that in a study of 36 people lucid dreamers answered questions with electrophysiological
-      signals during verified REM sleep. The full text was not checked.
-    say_ru: По аннотации, в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие
-      отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
+    say_en: The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with
+      electrophysiological signals during verified REM sleep. The full text was not checked.
+    say_ru: По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна
+      осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -154,4 +154,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: agent:memory-verify-2026-11-21
-checksum: 1813224ea3d938bb5449afc9f0c591a06e91a81cd70c1186b25209f42282dba4
+checksum: bb8217ad1ce4f7fec89b33f0888399eccd7963bef236f0f4bcf7790d0c23b959

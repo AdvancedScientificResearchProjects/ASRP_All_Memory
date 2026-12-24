@@ -13,8 +13,8 @@ The abstract reports a sleep-laboratory experiment: participants were woken afte
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01383
-- **Say (EN):** In a sleep laboratory, after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified.
-- **Говорить (RU):** В лаборатории сна после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил.
+- **Say (EN):** In a sleep-laboratory study (Erlacher & Stumbrys, 2020), after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified.
+- **Говорить (RU):** В лабораторном исследовании сна (Erlacher & Stumbrys, 2020) после пробуждения через 6 часов и 30 или 60 минут практики об осознанном сне сообщили 54%, 53% и 36% в трёх группах MILD, сигналом глазами подтвердили 27%, 27% и 14%. После чтения сообщил 1 из 11, сигналом никто не подтвердил.
 - **Replaces:** `ref-erlacher-stumbrys-2020-wbtb-mild.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

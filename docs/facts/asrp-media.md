@@ -42,15 +42,15 @@ Agent count over the press archive (29 items) and the media archive (29 document
 
 ### `asrp-media.articles-2023-cluster`
 
-20 of 29 article folders carry publication_date in 2023 (mostly on sleep and lucid dreams); 3 are dated 2024 and 6 in 2025.
+20 of the 29 article folders that carry a publication_date are dated 2023 (mostly on sleep and lucid dreams); 3 are dated 2024 and 6 in 2025.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
-- **Say (EN):** Of 29 ASRP.media folders, 20 carry publication dates in 2023, three in 2024 and six in 2025.
-- **Говорить (RU):** Из 29 папок статей ASRP.media у 20 дата публикации в 2023 году, у трёх в 2024-м, у шести в 2025-м.
+- **Say (EN):** Of the 29 ASRP.media article folders with a publication date, 20 are dated 2023, three 2024 and six 2025.
+- **Говорить (RU):** Из 29 папок статей ASRP.media с указанной датой публикации 20 датированы 2023 годом, три — 2024-м, шесть — 2025-м.
 - **Replaces:** `asrp-media.articles-2023-cluster@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -159,8 +159,8 @@ The interview presents three paintings made by the project's artist from her own
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L65-L111
-- **Say (EN):** The interview presents three paintings based on the artist's dreams with descriptions of the states she experienced.
-- **Говорить (RU):** В интервью представлены три картины художницы по её снам с описаниями пережитых состояний.
+- **Say (EN):** The December 2024 ASRPART interview presents three paintings based on the artist's dreams with descriptions of the states she experienced.
+- **Говорить (RU):** В интервью ASRPART (декабрь 2024) представлены три картины художницы по её снам с описаниями пережитых состояний.
 - **Replaces:** `asrp-media.asrpart-three-paintings@2024-12-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

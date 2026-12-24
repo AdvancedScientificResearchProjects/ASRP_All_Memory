@@ -504,7 +504,7 @@ Studies by others that the memory records; not rated on the ladder.
 <details><summary><b>Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020</b> (3)</summary>
 
 - Always give the Aspy figure together with the alarm condition. (caveat) <sub>[ref-aspy-2020-ildis.asrp-use](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.asrp-use)</sub>
-- In a study of 355 volunteers, the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control. (caveat) <sub>[ref-aspy-2020-ildis.finding](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
+- In a study of 355 volunteers (Aspy, 2020), the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control. (caveat) <sub>[ref-aspy-2020-ildis.finding](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.finding)</sub>
 - External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746. (caveat) <sub>[ref-aspy-2020-ildis.record](../../docs/facts/ref-aspy-2020-ildis.md#ref-aspy-2020-ildis.record)</sub>
 
 </details>
@@ -546,7 +546,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020</b> (3)</summary>
 
-- In a sleep laboratory, after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
+- In a sleep-laboratory study (Erlacher & Stumbrys, 2020), after waking at 6 hours and 30 or 60 minutes of practice, the three MILD groups reported lucid dreams at 54%, 53% and 36%, with eye signals at 27%, 27% and 14%. After reading, 1 of 11 reported one and none was verified. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.finding](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.finding)</sub>
 - Erlacher and Stumbrys (2020): mainly students; the MILD groups (11, 15 and 14 participants) had one night each, the control group (11) two nights with a break; quote rates with that caveat. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.reading](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.reading)</sub>
 - External reference: Erlacher & Stumbrys 2020, Front. Psychol. 11:1383, DOI 10.3389/fpsyg.2020.01383. (caveat) <sub>[ref-erlacher-stumbrys-2020-wbtb-mild.record](../../docs/facts/ref-erlacher-stumbrys-2020-wbtb-mild.md#ref-erlacher-stumbrys-2020-wbtb-mild.record)</sub>
 
@@ -563,7 +563,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (2)</summary>
 
-- According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility. (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind), sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility. (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 - French and colleagues presented the study at the British Psychological Society conference in 2001; it was never published as a journal paper. (caveat) <sub>[ref-french-2001-crystal-power.record](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.record)</sub>
 
 </details>
@@ -598,7 +598,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010</b> (3)</summary>
 
-- The abstract reports that among 80 patients with irritable bowel syndrome, mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
+- The abstract of Kaptchuk et al. (2010) reports a three-week randomised trial of 80 patients with irritable bowel syndrome: mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.finding](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.finding)</sub>
 - Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis for health promises. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.reading](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.reading)</sub>
 - External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591. (caveat) <sub>[ref-kaptchuk-2010-open-label-placebo.record](../../docs/facts/ref-kaptchuk-2010-open-label-placebo.md#ref-kaptchuk-2010-open-label-placebo.record)</sub>
 
@@ -607,7 +607,7 @@ Studies by others that the memory records; not rated on the ladder.
 <details><summary><b>Konkoly et al., "Real-time dialogue between experimenters and dreamers during REM sleep", Curr. Biol. 31(7):1417-1427, 2021</b> (3)</summary>
 
 - It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.asrp-use](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.asrp-use)</sub>
-- The abstract reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
+- The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.finding](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.finding)</sub>
 - External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026. (caveat) <sub>[ref-konkoly-2021-dream-dialogue.record](../../docs/facts/ref-konkoly-2021-dream-dialogue.md#ref-konkoly-2021-dream-dialogue.record)</sub>
 
 </details>
@@ -647,7 +647,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125</b> (3)</summary>
 
-- The authors call the Terek-2 results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results were not independently checked in this review. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
+- The authors of a 2020 paper on experiments at the Terek-2 electron accelerator call the results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results it reproduces were not independently checked in this review. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.finding](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.finding)</sub>
 - Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.reading](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.reading)</sub>
 - External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125. (caveat) <sub>[ref-pavlov-2020-vacuum-diode.record](../../docs/facts/ref-pavlov-2020-vacuum-diode.md#ref-pavlov-2020-vacuum-diode.record)</sub>
 
@@ -670,7 +670,7 @@ Studies by others that the memory records; not rated on the ladder.
 
 <details><summary><b>Saunders, Roe, Smith & Clegg, "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research", Conscious. Cogn. 43:197-215, 2016</b> (3)</summary>
 
-- The meta-analysis estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous. (caveat) <sub>[ref-saunders-2016-incidence.finding](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
+- A meta-analysis (Saunders et al., 2016) estimated lifetime lucid dreaming at 55% across 34 studies and at least monthly lucid dreaming at 23% across 25 studies. Both sets were heterogeneous. (caveat) <sub>[ref-saunders-2016-incidence.finding](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.finding)</sub>
 - About half of those surveyed report at least one lucid dream (Saunders et al., 2016). (caveat) <sub>[ref-saunders-2016-incidence.reading](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.reading)</sub>
 - External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002. (caveat) <sub>[ref-saunders-2016-incidence.record](../../docs/facts/ref-saunders-2016-incidence.md#ref-saunders-2016-incidence.record)</sub>
 

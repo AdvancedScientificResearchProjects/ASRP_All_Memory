@@ -64,7 +64,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-pavlov-2020-vacuum-diode.finding
-  revision: b70f3d974b349bf468b156ee5625c96977b106a759964f06c020170b0b4d179c
+  revision: dd55dd6d8c21c81c0577e72bad8e7495548748b19097e7798dbf1e11d12ed97a
   order:
   - id
   - claim
@@ -87,10 +87,12 @@ statements:
       report a detected hyperbolic field. The standing of the Proton-21 results it reproduces was not checked in this pass.
     status: proven
     external: caveat
-    say_en: The authors call the Terek-2 results preliminary. The mechanism remains open and no detection of a hyperbolic
-      field is reported. The Proton-21 results were not independently checked in this review.
-    say_ru: Авторы называют результаты опытов на Терек-2 предварительными. Механизм открыт, об обнаружении гиперболического
-      поля не сообщается. Результаты «Протон-21» в этом обзоре независимо не проверяли.
+    say_en: The authors of a 2020 paper on experiments at the Terek-2 electron accelerator call the results preliminary. The
+      mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results it reproduces were
+      not independently checked in this review.
+    say_ru: Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» называют результаты предварительными. Механизм
+      открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21», которые она воспроизводит, в этом
+      обзоре независимо не проверяли.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -165,4 +167,4 @@ statements:
       publisher: Peoples' Friendship University of Russia
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 5b5de02935db8d35135c0edec5262e69982a7244e96fbd0b838162675ae279bb
+checksum: 5130e880c99f55c60f79df47be26665eb250a907c009f31ea94ebc04f2c7c28b

@@ -93,7 +93,7 @@ sources:
   s-5e17b077f3815f381f161a39512ae72211253de386b5b9a339f0a580d9bc3cf2: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
 statements:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  revision: d36132950bb5cc7d0696fff6e95e518dfb8a14e92002dde8c06cbeef96959738
+  revision: 29ffdcf07d6acab9f8ea4c3f7932d3e45debeb8567b2a49e30a9f6f01b42d4ca
   order:
   - id
   - claim
@@ -116,10 +116,10 @@ statements:
       cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
     status: proven
     external: caveat
-    say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice, in four
-      cycles.
-    say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой, в
-      четыре цикла.
+    say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture
+      numbering suggests four cycles.
+    say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по
+      нумерации лекций циклов было четыре.
   qualifiers:
     as_of: '2020-11-14'
     checked: '2026-12-24'
@@ -1098,7 +1098,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  revision: 26ae2cf47cd30eabc9dd3c29433b53a87d98758d8a85e88c488b5d7dabec0c93
+  revision: 5e60ac26f1b8c3c9ff28b5edf8b619b37462d9e1f491986f51fde2e99fcc296d
   order:
   - id
   - claim
@@ -1121,8 +1121,9 @@ statements:
       pages.'
     status: stated
     external: caveat
-    say_en: The lecture says a brief light pulse is enough to interrupt melatonin production.
-    say_ru: Лекция утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина.
+    say_en: A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production.
+    say_ru: Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать
+      выработку мелатонина.
   qualifiers:
     as_of: '2020-09-28'
     checked: '2026-12-24'
@@ -1327,7 +1328,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.adrenochrome-lecture
-  revision: 60f33cc5db4cc75b126fb75524c82de4b340847295c93e26cf29302c24f9fb0b
+  revision: 213952b3a458ceffd3e53d3e99cc7583fa3427411ff9a07e137a5cf629355cdc
   order:
   - id
   - claim
@@ -1350,10 +1351,10 @@ statements:
       four states studied in the course: wakefulness, sleep, lucid dreams, magical states.'
     status: stated
     external: 'no'
-    say_en: 'The lecture names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry
-      is unsupported; do not repeat it.'
-    say_ru: 'Лекция называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома
-      не подтверждена, не повторять.'
+    say_en: 'The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome
+      biochemistry is unsupported; do not repeat it.'
+    say_ru: 'Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое».
+      Её биохимия адренохрома не подтверждена, не повторять.'
   qualifiers:
     as_of: '2020-09-25'
     checked: '2026-12-24'
@@ -1526,4 +1527,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 82b337511603ce72f02f2b8a11311743f5802e9f80f36f4451389ce2e485431e
+checksum: 37e29f1287aeaae1d244fa22f2cdcd330bc2e7aaa3f7bec48c7e88ffe79592df

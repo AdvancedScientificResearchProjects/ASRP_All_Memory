@@ -347,7 +347,7 @@ statements:
   extensions:
     ledger: S-AGR-2
 - id: hyperbolic-agricultural.s-agr-3
-  revision: b68cc4a397765f9b358e56edd3275449e7bd12ab11bd4636689b054b49c2aa5c
+  revision: a2bf1b3e44c642e267eeb3811873bc88834e5a2ce45b1469d0f7bdffa513391e
   order:
   - id
   - claim
@@ -366,10 +366,12 @@ statements:
       (pseudoreplication); greenness on 02.07 not reproduced.'
     status: proven
     external: ok
-    say_en: On 52 frames balanced accuracy was 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication
-      prevents inferring a treatment effect.
-    say_ru: На 52 кадрах сбалансированная точность составила 0,921 при утечке данных, слепая панель ИИ-моделей дала 51% (уровень
-      случайности). Псевдорепликация мешает судить об эффекте.
+    say_en: On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced
+      accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring
+      a treatment effect.
+    say_ru: На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную
+      точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить
+      об эффекте.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -645,7 +647,7 @@ statements:
   extensions:
     ledger: AGR-1
 - id: hyperbolic-agricultural.oq-agr-2
-  revision: 4e1f297f3c247eced397b9bc43454d179b0c01c4fada4c23eb5463ceb6760ee3
+  revision: e8a3c2c05b0223267bcfe33b53200dd09a516590ef02534eff5bb3d1993f6107
   order:
   - id
   - claim
@@ -665,12 +667,12 @@ statements:
       of the main experiment; hot-linked diagrams from the old repo name.'
     status: open
     external: 'no'
-    say_en: The agricultural README (July 2026) says 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy
-      and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these
-      data only with this caveat.
-    say_ru: README аграрного исследования (июль 2026) пишет «Protocol Complete, Equipment Setup Pending», хотя опыт 29, микроскопия
-      и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено; эти данные приводить только
-      с оговоркой.
+    say_en: The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup
+      Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is
+      recorded as absent. Unresolved; cite these data only with this caveat.
+    say_ru: README аграрного исследования сохраняет статус прежней версии (июль 2026) «Protocol Complete, Equipment Setup
+      Pending», хотя опыт 29, микроскопия и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено;
+      эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -704,7 +706,7 @@ statements:
   extensions:
     ledger: AGR-2
 - id: hyperbolic-agricultural.oq-agr-3
-  revision: 7947c5916c0c10acb28e9e845f17ab2201f7b992f79a9f68153f497ff84a3765
+  revision: 3ac354055c30874a3c5c65704d39012dab70578f4a43b2539c34050e186b9d46
   order:
   - id
   - claim
@@ -723,12 +725,12 @@ statements:
       an ''experiment 17'' without protocol and three group-code systems.'
     status: open
     external: 'no'
-    say_en: The agricultural README says 'no quantitative results' while three reports have numbers (pilot, not RCT); microscopy
-      frames are 8 in the report and 9 in the key; experiment 29 mixes in an 'experiment 17' without protocol. Unresolved;
-      cite these data only with this caveat.
-    say_ru: README аграрного исследования пишет «no quantitative results», а в трёх отчётах числа есть (пилотные, не RCT);
-      кадров микроскопии 8 в отчёте и 9 в ключе; в опыт 29 примешан «experiment 17» без протокола. Не устранено; эти данные
-      приводить только с оговоркой.
+    say_en: The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'),
+      while three reports have numbers (pilot, not RCT); microscopy frames are 8 in the report and 9 in the key; experiment
+      29 mixes in an 'experiment 17' without protocol. Unresolved; cite these data only with this caveat.
+    say_ru: В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»),
+      а в трёх отчётах числа есть (пилотные, не RCT); кадров микроскопии 8 в отчёте и 9 в ключе; в опыт 29 примешан «experiment
+      17» без протокола. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -989,7 +991,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-agricultural.exp29-design
-  revision: b5d4ce4d5a44af27f1bf6ac745854325f42fd6f6b106f3345f7cd6aecc83ecb6
+  revision: 174cfd98f97d5dc68341e7d54bee8ae89d9c1c7483515e9e56cfbd751fce1899
   order:
   - id
   - claim
@@ -1009,8 +1011,8 @@ statements:
       photo; no outcome.'
     status: proven
     external: caveat
-    say_en: The repository describes a 2×2 design for experiment 29 and contains no outcome.
-    say_ru: Для опыта 29 в репозитории описана схема 2×2, результата там нет.
+    say_en: The agricultural study repository describes a 2×2 design for experiment 29 and contains no outcome.
+    say_ru: Для опыта 29 в репозитории аграрного исследования описана схема 2×2, результата там нет.
   qualifiers:
     as_of: '2026-06-29'
     checked: '2026-12-24'
@@ -1372,7 +1374,7 @@ statements:
     note: Count of 20 by the writer over findings.yaml (evidence source study-channel17-article-review) at research-hub 6a51575.
       Deep study 2026-12-12, chains group, verified.
 - id: hyperbolic-agricultural.report-own-limits-and-fix
-  revision: 75f7fc6b8476b0fbbeeff30bb6228cb049f0826b1e280b8d49473738c9dd22f4
+  revision: b0781d93505c5103affb931d455dafc9d75e17dfb1f56fc8d8b92526ba437d81
   order:
   - id
   - claim
@@ -1394,10 +1396,10 @@ statements:
       and treated in one session.'
     status: proven
     external: 'no'
-    say_en: The 3 July 2026 report identifies counting frames instead of plants or leaves as the main limitation and proposes
-      changing the test.
-    say_ru: Отчёт от 03.07.2026 называет основной проблемой подсчёт кадров вместо растений или листьев и предлагает изменить
-      проверку.
+    say_en: The agricultural study's report of 3 July 2026 identifies counting frames instead of plants or leaves as the main
+      limitation and proposes changing the test.
+    say_ru: Отчёт аграрного исследования от 03.07.2026 называет основной проблемой подсчёт кадров вместо растений или листьев
+      и предлагает изменить проверку.
   qualifiers:
     as_of: '2026-07-03'
     checked: '2026-12-24'
@@ -2087,4 +2089,4 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:41
       metric: logreg.BA
-checksum: bf45f0a71f6e6f56c2a6492e658053c596848c74c0bd3c6a5c0e2dbf79fe02f0
+checksum: 6d854c6d2b7c20dbf6e62226bc5031a52935d570f2538b1f527c332748e58f02

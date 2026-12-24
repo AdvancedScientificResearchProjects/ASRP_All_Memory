@@ -207,12 +207,12 @@ Not for outside use (status: documented): The 20 Nov 2026 update of the UAP stud
 
 ### `uap-reverse-engineering.oq-uap-1`
 
-Not for outside use (status: open): The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the previous README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat.
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L57
-- **Say (EN):** Not for outside use (status: open): The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой.
+- **Say (EN):** Not for outside use (status: open): The UAP study's counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has 164 cards in the previous README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with this caveat.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в прежнем README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `uap-reverse-engineering.oq-uap-1@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

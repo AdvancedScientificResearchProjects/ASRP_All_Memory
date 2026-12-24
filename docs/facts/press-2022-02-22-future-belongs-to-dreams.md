@@ -9,14 +9,14 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18`
 
-Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
+Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match.
 
 - **Status:** stated · **source support:** supports in part · **as of** 2022-01-18 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
-- **Say (EN):** Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko will fund it. The outcome is not documented; the original URL is only a probable match.
+- **Say (EN):** Not for outside use (status: stated): An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение.
 - **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

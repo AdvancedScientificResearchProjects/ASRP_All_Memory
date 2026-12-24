@@ -520,7 +520,7 @@ statements:
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru was only the last sentence of the claim; both languages now
       state the same two parts.'
 - id: uap-reverse-engineering.oq-uap-1
-  revision: 188b2dcbac51ee14edc07307e9fe653d2fd16f20572c4b1590f31313a37048db
+  revision: d9581812276116bbfd681708c598ee18a4206ffcd83f2f8e9d870d6679508268
   order:
   - id
   - claim
@@ -541,10 +541,10 @@ statements:
     status: open
     external: 'no'
     say_en: 'The UAP study''s counters disagree: the graph has 275 entities in the README and 499 in the JSON; PURSUE has
-      164 cards in the README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data only with
-      this caveat.'
-    say_ru: 'Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в README
-      и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой.'
+      164 cards in the previous README and 222 on disk; Lazar has 24 talks and 26 transcripts. Unresolved; cite these data
+      only with this caveat.'
+    say_ru: 'Счётчики исследования UAP расходятся: граф — 275 сущностей в README и 499 в JSON; PURSUE — 164 карточки в прежнем
+      README и 222 на диске; выступлений Лазара 24, транскриптов 26. Не устранено; эти данные приводить только с оговоркой.'
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -2282,4 +2282,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
-checksum: 97b098412d3141e786c535e34609787eadad1d066e2d3723dc9515dfc16094c8
+checksum: d1ec2415dd7c795f3d292d0885b99e603a0401ba87e2b7e72019a56f1626ba61

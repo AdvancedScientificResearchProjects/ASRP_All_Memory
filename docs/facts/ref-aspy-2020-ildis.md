@@ -26,8 +26,8 @@ The paper reports 355 participants with an interest in lucid dreaming who kept a
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.3389/fpsyg.2020.01746
-- **Say (EN):** In a study of 355 volunteers, the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control.
-- **Говорить (RU):** В работе с 355 добровольцами в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Самоотчёты, группы без вмешательства не было.
+- **Say (EN):** In a study of 355 volunteers (Aspy, 2020), the four MILD groups using a five-hour alarm reported lucid dreams on 16.5% of nights in the practice week. Data were self-reported, with no untreated control.
+- **Говорить (RU):** В работе с 355 добровольцами (Aspy, 2020) в четырёх группах MILD при будильнике через пять часов осознанные сны отмечали в 16,5% ночей недели практики. Данные — самоотчёты, группы без вмешательства не было.
 - **Replaces:** `ref-aspy-2020-ildis.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

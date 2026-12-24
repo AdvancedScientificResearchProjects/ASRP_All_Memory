@@ -13,6 +13,7 @@ sources:
   s-c5918fdf08e6fe84e709092c090780f962dd0fe35f677cfe0fe9fb1408c1bf35: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25-26
   s-14ac57fec5dddb2814220203d2e3d4f924a2bc5dcf1ea3a19a0ed5cc3f1ac76d: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
   s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
+  s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:15
   s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:11-13
   s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
@@ -300,7 +301,7 @@ statements:
     refs:
     - press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
 - id: public-claims.pineal-calcification-insomnia-2024
-  revision: 82d3e71206ce3a4d65dfd9a158b9f011cf912a3823e9014b85b3ae048da2c7b3
+  revision: bb1e7b66b0db1ec6bacf82290b1a05b6dcb3247e0325438de2a3c5fb43a46c4d
   order:
   - id
   - claim
@@ -324,10 +325,12 @@ statements:
       sleep-deprivation findings attributed to "a study conducted recently by our team". Not supported by clinical evidence.'
     status: open
     external: 'no'
-    say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no
-      ASRP sleep-deprivation or pineal study exists in memory.'
-    say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований
-      ASRP о недосыпе или шишковидной железе в памяти нет.'
+    say_en: 'ASRP materials state that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly
+      people; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or
+      pineal study exists in memory.'
+    say_ru: 'Материалы ASRP утверждают, что кальцификация шишковидной железы — главная причина нарушений сна у относительно
+      здоровых пожилых людей; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP
+      о недосыпе или шишковидной железе в памяти нет.'
   qualifiers:
     as_of: '2024-01-10'
     checked: '2026-12-24'
@@ -344,6 +347,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5
       relation: cited
       support: partial
@@ -2398,7 +2407,7 @@ statements:
     refs:
     - asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
 - id: public-claims.named-companies-uap-2025
-  revision: 2a84611f9b389dfcd25f021eea4069f515e033472042d4a8ae651e780237c2a8
+  revision: 372f8afa85d54e6a3ce20f21bd24e56805bab3e0d34adfa81fb412c254cd54c5
   order:
   - id
   - claim
@@ -2416,8 +2425,8 @@ statements:
   - area
   - refs
   assertion:
-    claim: 'Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) "continue
-      reverse engineering UAP technologies".'
+    claim: 'Public claim (ASRP.media founder interview, 2025-08-10): named living companies (successors of EG&G) are said
+      to continue reverse engineering UAP technologies.'
     status: open
     external: 'no'
     say_en: A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate
@@ -2435,8 +2444,8 @@ statements:
     source:
       source_id: s-612226e4e9cd48e35df99f5c0694f1f6e0014cfd704b094fcb8b4926b1241302
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2499,7 +2508,7 @@ statements:
     refs:
     - asrp-media-dubna-interview-2025.intro-errors
 - id: public-claims.dubna-psycholinguistic-note-2025
-  revision: d88b3816a898de633d1e46aff7ec93aebf32b4a5757a4d7ff5064f0a38eb520e
+  revision: cc5b8ac90a6a79c0196793bc023cab9caa1ccb6ce9f53e54e00033bd2891e85f
   order:
   - id
   - claim
@@ -2521,10 +2530,10 @@ statements:
       the audio recording" reads the interviewee''s pause as non-verbal confirmation of secret work.'
     status: open
     external: 'no'
-    say_en: The editorial note interprets an interview pause as confirmation of secret work. No examination report was found.
-      Editorial review is recommended.
-    say_ru: Редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется
-      редакционная проверка.
+    say_en: The editorial note to the December 2025 ASRP.media Dubna article interprets an interview pause as confirmation
+      of secret work. No examination report was found. Editorial review is recommended.
+    say_ru: В примечании к статье ASRP.media о Дубне (декабрь 2025) редакция истолковала паузу в интервью как подтверждение
+      секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
   qualifiers:
     as_of: '2025-12-09'
     checked: '2026-12-24'
@@ -3009,4 +3018,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 3dc160d1e9b4ce7355bf226ecea536518ab4cf4d25b2f836c1f5838d492e4129
+checksum: b2dfe11a0ceaed26cb33dc657b95d01c2bef3dd139ab41c03a1962f5fb44d367

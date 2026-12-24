@@ -192,7 +192,7 @@ statements:
       4 narrowing): "says cocoa induces lucid dreams" narrowed to the interview''s "confirmation of our hypothesis about the
       influence of cacao on induction".'
 - id: press-2024-06-10-economy-of-dreams.tdi-advertising
-  revision: 7f94bbf24e9c2f6b32e287911b073dad9337ebca1f2081b62a7c779ad7259cec
+  revision: 681060a133c180ac1c607e9f14bc90f66cf157472d83b7a027ac04f4e7d2216d
   order:
   - id
   - claim
@@ -214,9 +214,10 @@ statements:
       product".
     status: stated
     external: caveat
-    say_en: The interview cites a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives
-      no source for the test.
-    say_ru: В интервью приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
+    say_en: The AiF Samara interview of 10 June 2024 cites a company test in which 5 of 18 test subjects dreamed of the advertised
+      product; it gives no source for the test.
+    say_ru: В интервью «АиФ-Самара» от 10.06.2024 приведён тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых;
+      источник теста не указан.
   qualifiers:
     as_of: '2024-06-10'
     checked: '2026-12-24'
@@ -493,4 +494,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 6f425bfbde5c461b5542ff83b1920e90ebae879e26195acaf100eea7cf5514f0
+checksum: 8c6c1d4421ee9da97e65924fc5ea6da95e1f13ac831c81860d2aef5732858922

@@ -284,7 +284,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:565 -> 577'
 - id: pub-banchenko-market.device-comparison-table
-  revision: 71cf54188a2edf22e7c3d49013827c85a5112a432992868c37a39559cee7eef5
+  revision: 2fd8d847e2aebf35db75fad80fb9388250f21b8d2ac3af2c5543e44b58f4223c
   order:
   - id
   - claim
@@ -308,10 +308,10 @@ statements:
       reported' and undated.
     status: proven
     external: caveat
-    say_en: Table 2 compares 13 lucid-dream induction devices. Their undated last-reported prices include USD 95 and over
-      USD 1,000.
-    say_ru: Таблица 2 сравнивает 13 устройств для индукции осознанных снов. Среди последних известных цен (без дат) — 95 долларов
-      и свыше 1000 долларов.
+    say_en: Table 2 of the 2023 Banchenko-Market article compares 13 lucid-dream induction devices. Their undated last-reported
+      prices include USD 95 and over USD 1,000.
+    say_ru: Таблица 2 статьи Banchenko-Market (2023) сравнивает 13 устройств для индукции осознанных снов. Среди последних
+      известных цен (без дат) — 95 долларов и свыше 1000 долларов.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -731,4 +731,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 496f3d4f84448c873aa0476126cd1147d1bc6d4f2291125c057832ae73684f5b
+checksum: dd56b36d87524e9d62a91bef46bd9450f5cbc3f34bcaf9296acf3abfb080373e

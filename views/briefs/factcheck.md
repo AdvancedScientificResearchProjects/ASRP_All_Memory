@@ -176,13 +176,13 @@ Facts whose text says that sources differ, contradict or are not reconciled (pic
 <details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
 
 - In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object by having a movable point of perception. (caveat) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice, in four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles. (caveat) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
 
 </details>
 
 <details><summary><b>French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001</b> (1)</summary>
 
-- According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility. (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
+- According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind), sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility. (caveat) <sub>[ref-french-2001-crystal-power.finding](../../docs/facts/ref-french-2001-crystal-power.md#ref-french-2001-crystal-power.finding)</sub>
 
 </details>
 

@@ -13,8 +13,8 @@ The abstract reports a two-group, three-week randomised trial at one centre with
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
-- **Say (EN):** The abstract reports that among 80 patients with irritable bowel syndrome, mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment.
-- **Говорить (RU):** По аннотации исследования 80 пациентов с синдромом раздражённого кишечника, на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения.
+- **Say (EN):** The abstract of Kaptchuk et al. (2010) reports a three-week randomised trial of 80 patients with irritable bowel syndrome: mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment.
+- **Говорить (RU):** По аннотации Kaptchuk и др. (2010), в трёхнедельном рандомизированном исследовании 80 пациентов с синдромом раздражённого кишечника на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения.
 - **Replaces:** `ref-kaptchuk-2010-open-label-placebo.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

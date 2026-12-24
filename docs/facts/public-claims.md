@@ -197,12 +197,12 @@ Original claim refuted. Correction — Contradicted by the public record: first 
 
 ### `public-claims.dubna-psycholinguistic-note-2025`
 
-Not for outside use (status: open): The editorial note interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
+Not for outside use (status: open): The editorial note to the December 2025 ASRP.media Dubna article interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
 
 - **Status:** open · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L99-L109
-- **Say (EN):** Not for outside use (status: open): The editorial note interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
+- **Say (EN):** Not for outside use (status: open): The editorial note to the December 2025 ASRP.media Dubna article interprets an interview pause as confirmation of secret work. No examination report was found. Editorial review is recommended.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В примечании к статье ASRP.media о Дубне (декабрь 2025) редакция истолковала паузу в интервью как подтверждение секретных работ. Экспертное заключение не найдено. Рекомендуется редакционная проверка.
 - **Replaces:** `public-claims.dubna-psycholinguistic-note-2025@2025-12-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -512,7 +512,7 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
 
-- **Status:** open · **source support:** supports in part · **as of** 2025-08-10 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2025-08-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
 - **Say (EN):** Not for outside use (status: open): A 2025 ASRP.media interview says named companies continue reverse engineering UAP technologies. Only the corporate lineage is public record; no support for that activity was found. Editorial review is recommended.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В интервью ASRP.media 2025 года сказано, что названные компании продолжают обратную разработку технологий UAP. Публична только корпоративная история; подтверждения этой деятельности не найдено. Рекомендуется редакционная проверка.
@@ -581,12 +581,12 @@ Not for outside use (status: open): Only ASRP reports a conference with Universi
 
 ### `public-claims.pineal-calcification-insomnia-2024`
 
-Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
+Not for outside use (status: open): ASRP materials state that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly people; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
 
 - **Status:** open · **source support:** supports in part, not checked in full · **as of** 2024-01-10 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L31
-- **Say (EN):** Not for outside use (status: open): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет.
+- **Say (EN):** Not for outside use (status: open): ASRP materials state that pineal calcification is the main cause of sleep disturbance in relatively healthy elderly people; this is not supported by clinical evidence and is not medical advice. NOT FOUND: no ASRP sleep-deprivation or pineal study exists in memory.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Материалы ASRP утверждают, что кальцификация шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых людей; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: исследований ASRP о недосыпе или шишковидной железе в памяти нет.
 - **Replaces:** `public-claims.pineal-calcification-insomnia-2024@2024-01-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

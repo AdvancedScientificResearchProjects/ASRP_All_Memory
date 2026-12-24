@@ -330,7 +330,7 @@ Reading all 28 opened items of the press archive (the 29th was not opened): eigh
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
-- **Say (EN):** Of 29 items in ASRP's press archive, 28 were read. ASRP contributors wrote or co-wrote eight; interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
-- **Говорить (RU):** Из 29 материалов пресс-архива ASRP прочитали 28, в восьми авторы или соавторы связаны с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».
+- **Say (EN):** Of the 29 items ASRP's press archive held on 10 July 2026, 28 were read. ASRP contributors wrote or co-wrote eight; interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
+- **Говорить (RU):** Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, прочитали 28; в восьми авторы или соавторы связаны с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».
 - **Replaces:** `press-mentions-archive-2021-2024.typology@2026-07-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

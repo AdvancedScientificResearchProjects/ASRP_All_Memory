@@ -27,8 +27,8 @@ The Docling article says the tool was explored while "automating academic submis
 
 - **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
-- **Say (EN):** The article says Docling was explored while automating manuscript submissions for ASRP.science.
-- **Говорить (RU):** По статье, Docling изучали при автоматизации подачи рукописей в ASRP.science.
+- **Say (EN):** A school article says Docling was explored while automating manuscript submissions for ASRP.science.
+- **Говорить (RU):** По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -115,8 +115,8 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
-- **Say (EN):** The review proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment.
-- **Говорить (RU):** Обзор предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет.
+- **Say (EN):** A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment.
+- **Говорить (RU):** Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

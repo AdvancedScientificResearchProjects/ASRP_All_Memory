@@ -420,7 +420,7 @@ statements:
   extensions:
     ledger: S-SAC-2
 - id: hyperbolic-saccharomyces.s-sac-3
-  revision: 71cfabb68d3fb065fdfbe149edaa2328b06b521994a0696e6431103de61aae87
+  revision: 09eafc497951fd8dd33c7e5ef51ec6e20982afa551a0fb9c9fa37d26e561517d
   order:
   - id
   - claim
@@ -439,8 +439,8 @@ statements:
       are in the repo; LME was not run.'
     status: stated
     external: caveat
-    say_en: The repository contains no fermentation, gas, OD600 or kinetics data. LME was not run.
-    say_ru: В репозитории нет данных о ферментации, газе, OD600 и кинетике. LME не запускали.
+    say_en: The yeast study repository contains no fermentation, gas, OD600 or kinetics data. LME was not run.
+    say_ru: В репозитории исследования дрожжей нет данных о ферментации, газе, OD600 и кинетике. LME не запускали.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -695,7 +695,7 @@ statements:
   extensions:
     ledger: SAC-1
 - id: hyperbolic-saccharomyces.oq-sac-2
-  revision: d380a47e954e9e3dd740c205573396105eccde3abf6d6fac2ca856259829baf1
+  revision: 3ca8e9a5d92721d938819d18de9a28707a330b82fe6eee150abb8269fcc2c041
   order:
   - id
   - claim
@@ -709,15 +709,17 @@ statements:
   - ledger
   - supersedes
   assertion:
-    claim: README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength '0.1 %
-      MB + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel numbers
-      are software IDs, not frequencies'.
+    claim: earlier README 'reproducible' vs report 'not yet a reproducible effect' (report is stricter); staining strength
+      '0.1 % MB + 0.01 % citrate' vs '0.1 mg/ml in 2 % citrate'; journal 'acceleration of the 19th frequency' vs 'channel
+      numbers are software IDs, not frequencies'.
     status: open
     external: 'no'
-    say_en: The yeast README says 'reproducible' while the report says 'not yet a reproducible effect'; the staining strength
-      and the meaning of channel numbers also differ between documents. Unresolved; cite these data only with this caveat.
-    say_ru: README по дрожжам пишет «reproducible», а отчёт — «not yet a reproducible effect»; крепость окраски и смысл номеров
-      каналов в документах тоже расходятся. Не устранено; эти данные приводить только с оговоркой.
+    say_en: The earlier yeast README (kept in the archive) called the effect 'reproducible', while the report says 'not yet
+      a reproducible effect'; the staining strength and the meaning of channel numbers also differ between documents. Unresolved;
+      cite these data only with this caveat.
+    say_ru: Прежний README по дрожжам (хранится в архиве) называл эффект «reproducible», а отчёт пишет «not yet a reproducible
+      effect»; крепость окраски и смысл номеров каналов в документах тоже расходятся. Не устранено; эти данные приводить только
+      с оговоркой.
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -1315,7 +1317,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-saccharomyces.llm-median-crosscheck
-  revision: d2a112ca65551d8653e528597831effbd2914303b4461bfd05575670f765b4bd
+  revision: e6d529dedf17b1a08857e05e26b0814e95301c8f4256345ac3528a87feea99e0
   order:
   - id
   - claim
@@ -1337,10 +1339,10 @@ statements:
       confound.'
     status: proven
     external: caveat
-    say_en: At 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images leave possible imaging
-      bias.
-    say_ru: При 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки не исключают влияния
-      условий съёмки.
+    say_en: In the yeast study at 100× counts and blind model estimates had a Spearman correlation of 0.81. Shared images
+      leave possible imaging bias.
+    say_ru: В опыте с дрожжами при 100× корреляция Спирмена между подсчётом и слепой оценкой модели равна 0,81. Общие снимки
+      не исключают влияния условий съёмки.
   qualifiers:
     as_of: '2026-06-09'
     checked: '2026-12-24'
@@ -1585,7 +1587,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
 - id: hyperbolic-saccharomyces.cycle1-occupancy-recomputed
-  revision: 0a9c7425f370c268e2f877875dadb2954275876dd092bb5dc0cfc0b5f4d55516
+  revision: 98653df72600b41f0f64ca4a2ec6ef67cf7c258b3a7126d9cc151c8b2a700d1b
   order:
   - id
   - claim
@@ -1610,10 +1612,10 @@ statements:
       values. By medium: neutral CH0 0.085, CH17 0.196, CH21 0.187; nutrient CH0 0.198, CH17 0.184, CH21 0.305.'
     status: stated
     external: caveat
-    say_en: In cycle 1 CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded CH21 in neutral
-      medium. This reverses the order of cycles 2 and 3.
-    say_ru: В цикле 1 по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной среде CH17
-      опережал CH21. Это порядок, обратный циклам 2 и 3.
+    say_en: In cycle 1 of the yeast study CH21 led on overall mean occupancy (0.246 versus 0.141 for control), but CH17 exceeded
+      CH21 in neutral medium. This reverses the order of cycles 2 and 3.
+    say_ru: В цикле 1 опыта с дрожжами по средней заполненности лидировал CH21 (0,246 против 0,141 у контроля), но в нейтральной
+      среде CH17 опережал CH21. Это порядок, обратный циклам 2 и 3.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -2483,4 +2485,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 9c01ff005b4eae4902bd1470ca31b7e7d8435ebb5aa036dbbd5823e0a45f7525
+checksum: c104e4ed2bb74d3f3ebd3c69e5e76f48b12e6b766cbde1b29b8883acbcef9adb

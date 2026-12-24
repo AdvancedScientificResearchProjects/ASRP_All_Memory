@@ -66,7 +66,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-french-2001-crystal-power.finding
-  revision: 4e75e51431523a0d97da21dfd4b2c5a209016cb9d1338e6187283f3385900c82
+  revision: fd469bb11274bb21fc49ca65081f36d8959fd5ab290c1ff05eb669319956e487
   order:
   - id
   - claim
@@ -90,10 +90,10 @@ statements:
       given in the account.'
     status: proven
     external: caveat
-    say_en: According to the author, in tests with 80 volunteers per study (the 2001 one double-blind) sensation scores did
-      not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
-    say_ru: По рассказу автора, в опытах с 80 добровольцами в каждом (в 2001 году — двойном слепом) оценки ощущений от кварца
-      и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
+    say_en: According to Christopher French, first author of the crystal tests (80 volunteers per study, the 2001 one double-blind),
+      sensation scores did not differ between quartz and glass crystals and correlated with paranormal belief and suggestibility.
+    say_ru: По рассказу Кристофера Френча, первого автора опытов с кристаллами (80 добровольцев в каждом, опыт 2001 года —
+      двойной слепой), оценки ощущений от кварца и стекла не различались и коррелировали с верой в паранормальное и внушаемостью.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-24'
@@ -121,4 +121,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 247e4a02eb1753d57971555e79f77ce29db5a9500b73f910511ee99df59252f9
+checksum: 02a5f4ce29a5a4b050bc8fdffb7642bf0c21f8b98238c15be5aa9ba30dc26ea4

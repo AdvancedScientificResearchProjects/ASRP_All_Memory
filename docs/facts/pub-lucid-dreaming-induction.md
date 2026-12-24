@@ -114,12 +114,12 @@ No EEG or other sleep recording was used. Lucidity was judged by self-report aga
 
 ### `pub-lucid-dreaming-induction.participant-table-names`
 
-Not for outside use (status: documented): Tables 1 and 2 print participant names alongside data. Do not reproduce the names or Tables 1-3.
+Not for outside use (status: documented): Tables 1 and 2 of the lucid-dreaming induction paper print participant names alongside data. Do not reproduce the names or Tables 1-3.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** Not for outside use (status: documented): Tables 1 and 2 print participant names alongside data. Do not reproduce the names or Tables 1-3.
-- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В таблицах 1 и 2 напечатаны имена участников рядом с данными. Имена и таблицы 1–3 не воспроизводить.
+- **Say (EN):** Not for outside use (status: documented): Tables 1 and 2 of the lucid-dreaming induction paper print participant names alongside data. Do not reproduce the names or Tables 1-3.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В таблицах 1 и 2 статьи об индукции осознанных снов напечатаны имена участников рядом с данными. Имена и таблицы 1–3 не воспроизводить.
 - **Replaces:** `pub-lucid-dreaming-induction.participant-table-names@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 
