@@ -341,10 +341,6 @@ class Closed(Base):
         self.assertNotIn("hidden", out)
 
 
-def setUpModule():
-    X.setUpModule()
-
-
 class Accepted(Runs, X.Case):
     """With an accepted state in memory."""
 
