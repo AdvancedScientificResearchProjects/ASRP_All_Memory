@@ -27995,7 +27995,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: not found in the part that was read",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -29615,7 +29615,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports",
     "external use: ok"
    ]
   },
@@ -43007,7 +43007,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: supports",
     "external use: caveat"
    ]
   },
