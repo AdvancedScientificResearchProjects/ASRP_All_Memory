@@ -30,7 +30,7 @@ class RealTree(unittest.TestCase):
         n = len(list((REAL / "brain/facts").glob("*.yaml")))
         self.assertEqual(metrics["documents"] + metrics["excluded"], n)
         self.assertEqual(metrics["h_equal"], metrics["documents"])
-        self.assertEqual((metrics["emit_mismatch"], metrics["canonical"]), (0, "v2"))
+        self.assertEqual((metrics["emit_mismatch"], metrics["canonical"]), (0, "vnext"))
         self.assertLessEqual(metrics["byte_equal"], metrics["documents"])
 
 
@@ -261,8 +261,8 @@ class Switch(unittest.TestCase):
         (self.root / "rules/vnext-switch.yaml").write_text(text, encoding="utf-8")
         return vc.switch(self.root)
 
-    def test_real_flag_is_v2(self):
-        self.assertEqual(vc.switch(REAL), ("v2", []))
+    def test_real_flag_is_vnext(self):
+        self.assertEqual(vc.switch(REAL), ("vnext", []))
 
     def test_valid_values(self):
         self.assertEqual(self.put("canonical: vnext\n"), ("vnext", []))
