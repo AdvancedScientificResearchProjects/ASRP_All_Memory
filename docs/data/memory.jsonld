@@ -16263,7 +16263,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.hub-lessons"
    },
    "identifier": "artifacts.hub-lessons",
-   "text": "Four lessons on the school hub carry the Artifacts course id c5273db3-...: \"Artifacts | Amulets - technologies of making and use\" (2020-09-30, RU only), \"Closed market of artifacts\" (2020-10-21, EN+RU), \"The society of magi\" (2024-03-03 hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.",
+   "text": "6 lessons on the school hub carry the Artifacts course id c5273db3-...: \"Artifacts | Amulets - technologies of making and use\" (2020-09-30, RU only), \"Closed market of artifacts\" (2020-10-21, EN+RU), \"Totem or 'Magical Animal of Power'\" (2021-03-13, EN+RU), \"Magical technologies - part one\" (2021-09-16, RU only), \"The society of magi\" (2024-03-03 hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras article. The 2020 fragments name the author as Lord Denis Banchenko.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-artifacts"
    },
@@ -25313,7 +25313,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39",
-   "dateCreated": "2020-10-09",
+   "dateCreated": "2021-03-15",
    "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/era-2020-school.system-channels-are-arcana",
    "sameAs": [],
@@ -28116,7 +28116,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8"
    },
    "identifier": "hyperbolic-blood-plasma.s-blp-8",
-   "text": "Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only.",
+   "text": "Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-blood-plasma"
    },
@@ -28130,7 +28130,7 @@
    },
    "keywords": [
     "status: open",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -39429,7 +39429,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/ref-jain-mills-2010-biofield.md#ref-jain-mills-2010-biofield.finding"
    },
    "identifier": "ref-jain-mills-2010-biofield.finding",
-   "text": "Not for outside use (status: documented): See the correction in the linked record.",
+   "text": "Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-ref-jain-mills-2010-biofield"
    },
@@ -43155,7 +43155,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.definition"
    },
    "identifier": "three-dimensional-time.definition",
-   "text": "3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the external paper is not a source for it.",
+   "text": "3DT - Three-Dimensional Time: an EXTERNAL theory (Kletetschka, World Scientific 2025, DOI 10.1142/S2424942425500045, Crossref verified) - not ASRP work. ASRP separately uses a T+/T0/T- notation in its own texts; the abstract of the external paper does not use it.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-three-dimensional-time"
    },
@@ -44748,7 +44748,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/vidrush.md#vidrush.derivative-fanout"
    },
    "identifier": "vidrush.derivative-fanout",
-   "text": "Not for outside use (status: stated): ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a target, not a running system.",
+   "text": "Not for outside use (status: stated): ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target, not a running system.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-vidrush"
    },

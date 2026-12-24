@@ -121,7 +121,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only. - Open: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them, and the A/B/C order is fixed. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Claim: Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only. - Open: Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them, and the A/B/C order is fixed. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 

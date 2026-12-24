@@ -108,7 +108,7 @@ The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (
 
 Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 
-- **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** not checked · **as of** 2021-03-15 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.

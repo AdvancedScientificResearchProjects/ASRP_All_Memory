@@ -9,14 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `vidrush.derivative-fanout`
 
-Not for outside use (status: stated): ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a target, not a running system.
+Not for outside use (status: stated): ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target, not a running system.
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L51
-- **Say (EN):** Not for outside use (status: stated): ASRP's plan is to produce most social posts automatically from a few primary materials; the public map shows a target, not a running system.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): По плану ASRP большинство соцпостов должно автоматически производиться из нескольких первичных материалов; открытая карта показывает цель, а не работающую систему.
+- **Say (EN):** Not for outside use (status: stated): ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target, not a running system.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): По плану ASRP каждый исходный материал автоматически превращается примерно в 11 публикаций; открытая карта показывает цель, а не работающую систему.
 - **Replaces:** `vidrush.derivative-fanout@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

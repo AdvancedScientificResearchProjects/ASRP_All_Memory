@@ -593,9 +593,9 @@ Claim: 'reproducible signal across different models', 'time-lapse 1 frame/5 min'
 
 ### `hyperbolic-blood-plasma.s-blp-8`
 
-Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data, fixed A/B/C order, plans only.
+Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/scripts/llm_analysis/data.py
 - **Say (EN):** Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them, and the A/B/C order is fixed.
 - **Говорить (RU):** Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет, порядок A/B/C зафиксирован.

@@ -9,10 +9,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-jain-mills-2010-biofield.finding`
 
-Not for outside use (status: documented): See the correction in the linked record.
+Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
+- **Say (EN):** Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.
+- **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Систематический обзор 2010 года (66 клинических исследований биополевых методик) нашёл данные от сильных до неоднозначных в зависимости от исхода и призвал к новым качественным исследованиям.
 - **Replaces:** `ref-jain-mills-2010-biofield.finding@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
 

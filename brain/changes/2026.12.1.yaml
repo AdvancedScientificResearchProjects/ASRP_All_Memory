@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: a9fcc64cfa35b3d6908abda4418afeedd4683e16
+to: 7f6c59c083bc2fbe048c56feb2ac1d5401ff14f6
 scope: full
 counted:
   source_changed: 237
@@ -263,7 +263,7 @@ entries:
   status:
   - proven
   - proven
-  key: d178a49a056abcde9fc35b70a47eebadcdec13aa901a0a69b355b38a479771d1
+  key: f796b0a392af2aa27d8cea46351ed2fee3f25f66b2294cf846c59429d626ed94
   old_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
   old_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
   new_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
@@ -1973,8 +1973,8 @@ entries:
   new_ru: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет,
     порядок A/B/C зафиксирован.
   source: sources/research-hub/studies/hyperbolic-blood-plasma/original_research/scripts/llm_analysis/data.py
-  reason_en: "Data are missing for the listed items, not for the whole study, which has photographs."
-  reason_ru: "Данных нет по перечисленным пунктам, а не по всему исследованию: фотографии в нём есть."
+  reason_en: Data are missing for the listed items, not for the whole study, which has photographs.
+  reason_ru: 'Данных нет по перечисленным пунктам, а не по всему исследованию: фотографии в нём есть.'
 - id: hyperbolic-daat-crystal.osf-m9h6g
   class: refuted
   by: script
@@ -2502,8 +2502,8 @@ entries:
   new_en: ASRP has a LinkedIn company page with 50+ followers.
   new_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:156
-  reason_en: "The public source gives only \"50+ followers\"."
-  reason_ru: "Открытый источник называет только «50+ подписчиков»."
+  reason_en: The public source gives only "50+ followers".
+  reason_ru: Открытый источник называет только «50+ подписчиков».
 - id: lucid-dreams.public-catalog-entry-2026-12-21
   class: added
   by: script
@@ -4181,8 +4181,8 @@ entries:
   new_en: Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
   new_ru: Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
   source: https://doi.org/10.1142/S2424942425500045
-  reason_en: "The T+/T0/T- notation is ASRP's own; the abstract of the external paper does not use it."
-  reason_ru: "Обозначения T+/T0/T- принадлежат ASRP; в аннотации внешней статьи их нет."
+  reason_en: The T+/T0/T- notation is ASRP's own; the abstract of the external paper does not use it.
+  reason_ru: Обозначения T+/T0/T- принадлежат ASRP; в аннотации внешней статьи их нет.
 - id: tiktok-asrp-tech.main-reach
   class: weakened
   by: editor

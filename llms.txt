@@ -557,7 +557,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | era-2020-school.first-gates-course-2020 | 2020-08-08 | 2026-11-20 | — | current |
 | era-2020-school.first-published-on-medium-facebook | 2020-11-14 | 2026-11-21 | — | current |
 | era-2020-school.press-mentions-2021-2024 | 2024-06-10 | 2026-11-20 | — | current |
-| era-2020-school.system-channels-are-arcana | 2020-10-09 | 2026-12-24 | — | current |
+| era-2020-school.system-channels-are-arcana | 2021-03-15 | 2026-12-24 | — | current |
 | era-2020-school.thread-2020-to-2026 | 2026-01-11 | 2026-11-21 | — | current |
 | era-2023-dream-publications.media-chronology | 2026-11-20 | 2026-11-20 | — | current |
 | era-2023-dream-publications.media-wave-2023 | 2026-11-20 | 2026-11-20 | — | current |
