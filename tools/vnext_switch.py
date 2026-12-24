@@ -15,9 +15,9 @@ The occurrence of the row's source_id in its slot and claim_sha are computed on 
 revision (current copy first, then git history of brain/vnext/<entity>.yaml, then brain/facts/<entity>.yaml
 projected with migrate_vnext.forward). A row whose revision cannot be found is reported, never invented.
 Rows with a thesis (format vnext-support-2) become events with thesis and thesis_sha = H(text_en); text_en is taken from
-brain/vnext-theses/<e>.yaml (current file, then its git history): the entry's revision equals the row's, or the copy statement at the
-entry's revision has the same claim_sha as at the row's; the text of the id must not differ between versions. Otherwise the row
-is reported as a failure, never invented. --to-sidecars writes format -2 for an entity that has
+brain/vnext-theses/<e>.yaml at the commit that set the row (git blame of the row's sidecar lines, newest commit): the entry's
+revision equals the row's, or the copy statement at the entry's revision has the same claim_sha as at the row's; the current file
+must hold the same text for the id. Otherwise the row is reported as a failure, never invented. --to-sidecars writes format -2 for an entity that has
 thesis rows and format -1 otherwise.
 Reads only the public tree; private/ is never opened. Imports vnext_events and vnext_support, edits neither.
 """
@@ -157,31 +157,98 @@ class History:
                             out.append((e.get("revision"), t["text_en"], where))
         return out
 
-    def thesis_text(self, entity, statement, revision, thesis, claim_sha):
-        """text_en of a thesis id for a row judged at `revision` (copy claim hash `claim_sha`). -> (text, how) or (None, reason).
-        The id is looked up at any entry revision (current file, then git history). The entry is accepted when its revision equals
-        the row's, or when the copy statement at the entry's revision has the same claim_sha (the split is still valid for an
-        unchanged claim). The text of an id must not differ between the scanned versions."""
-        key = ("thesis", entity, statement, revision, thesis, claim_sha)
+    def blame(self, path):
+        """{final line: (commit, committer time)} from `git blame --porcelain` of the working file; one call per file, cached."""
+        key = ("blame", path)
+        if key not in self.cache:
+            out = self._git("blame", "--porcelain", "--", path)
+            res, times, cur = {}, {}, None
+            for ln in (out.decode("utf-8", "replace").split("\n") if out else []):
+                parts = ln.split(" ")
+                if len(parts) >= 3 and re.fullmatch(r"[0-9a-f]{40}", parts[0]) and parts[1].isdigit() and parts[2].isdigit():
+                    cur = (parts[0], int(parts[2]))
+                    res[cur[1]] = parts[0]
+                elif ln.startswith("committer-time ") and cur:
+                    times[cur[0]] = int(ln.split(" ")[1])
+            self.cache[key] = {n: (c, times.get(c, 0)) for n, c in res.items()}
+        return self.cache[key]
+
+    def row_commit(self, path, start, end):
+        """Newest commit (topological order) among the lines start..end of the sidecar (the commit that set the row's current content), or None."""
+        bl = self.blame(path)
+        hits = [bl[n] for n in range(start, end + 1) if n in bl]
+        if not hits or any(set(c) == {"0"} for c, _ in hits):
+            return None
+        rank = self._rank()
+        return min(hits, key=lambda t: (rank.get(t[0], len(rank)), -t[1]))[0]
+
+    def _rank(self):
+        """{commit: position in `git rev-list --topo-order HEAD`}: 0 is the newest, so same-second commits are still ordered."""
+        if "rank" not in self.cache:
+            out = self._git("rev-list", "--topo-order", "HEAD")
+            self.cache["rank"] = {c: i for i, c in enumerate(out.decode().split())} if out else {}
+        return self.cache["rank"]
+
+    def _theses_at(self, sha, entity, statement, thesis):
+        """[(entry revision, text_en)] of the thesis id in brain/vnext-theses/<entity>.yaml at commit `sha`."""
+        path = f"{ve.THESES}/{entity}.yaml"
+        raw = self._blob(sha, path)
+        if raw is None:
+            return []
+        data = self._theses_doc(("doc", sha, path), raw)
+        out = []
+        for e in (data.get("statements") if isinstance(data, dict) else None) or []:
+            if isinstance(e, dict) and e.get("statement") == statement:
+                for t in e.get("theses") or []:
+                    if isinstance(t, dict) and t.get("id") == thesis and isinstance(t.get("text_en"), str):
+                        out.append((e.get("revision"), t["text_en"]))
+        return out
+
+    def thesis_text(self, entity, statement, revision, thesis, claim_sha, commit):
+        """text_en of a thesis id for a row whose current content was set at `commit` (revision `revision`, claim hash `claim_sha`).
+        -> (text, how) or (None, reason). The text is the one in brain/vnext-theses at that commit. The entry is accepted when its
+        revision equals the row's, or when the copy statement at the entry's revision has the same claim_sha. The current file must
+        still hold the same text for the id, otherwise the verdict is stale."""
+        key = ("thesis", entity, statement, revision, thesis, claim_sha, commit)
         if key in self.cache:
             return self.cache[key]
-        vers = self._thesis_versions(entity, statement, thesis)
-        if not vers:
-            res = (None, "thesis id not found in brain/vnext-theses")
-        elif len({t for _, t, _ in vers}) > 1:
-            res = (None, "thesis text changed under the same id")
+        res = None
+        if commit is None:
+            res = (None, "row not committed (no blame commit)")
         else:
-            res = (None, "split made for a different claim text")
-            for rev, text, where in vers:
-                if rev == revision:
-                    res = (text, "revision")
-                    break
-                st, _ = self.lookup(entity, statement, rev) if isinstance(rev, str) else (None, "")
-                if st is not None and st["sha"] == claim_sha:
-                    res = (text, "claim_sha")
-                    break
+            at = self._theses_at(commit, entity, statement, thesis)
+            if not at:
+                res = (None, "thesis not in theses file at verdict commit")
+            else:
+                res = (None, "split made for a different claim text")
+                for rev, text in at:
+                    ok = rev == revision
+                    if not ok and isinstance(rev, str):
+                        st, _ = self.lookup(entity, statement, rev)
+                        ok = st is not None and st["sha"] == claim_sha
+                    if ok:
+                        now = self._current_text(entity, statement, thesis)
+                        res = (text, "revision" if rev == revision else "claim_sha") if now == text else \
+                            (None, "thesis text changed after the verdict (re-judge)")
+                        break
         self.cache[key] = res
         return res
+
+    def _current_text(self, entity, statement, thesis):
+        p = self.root / ve.THESES / f"{entity}.yaml"
+        if not p.is_file():
+            return None
+        data = self._theses_doc(("cur", str(p)), p.read_bytes())
+        for e in (data.get("statements") if isinstance(data, dict) else None) or []:
+            if isinstance(e, dict) and e.get("statement") == statement:
+                for t in e.get("theses") or []:
+                    if isinstance(t, dict) and t.get("id") == thesis:
+                        return t.get("text_en")
+        return None
+
+    def thesis_changed_before(self, entity, statement, thesis):
+        """True when the text of the id differs between versions (corrected before the verdict was given)."""
+        return len({t for _, t, _ in self._thesis_versions(entity, statement, thesis)}) > 1
 
 
 def row_lines(text):
@@ -202,13 +269,14 @@ def convert(root, link_sha, recorded, today=None):
     """-> {'rows', 'events': [event], 'failures': [(entity, statement, slot, position, thesis, reason)]}."""
     root = Path(root)
     hist = History(root)
-    out = {"rows": 0, "events": [], "failures": [], "thesis_rows": 0, "thesis_by_claim_sha": 0, "where": collections.Counter()}
+    out = {"rows": 0, "events": [], "failures": [], "thesis_rows": 0, "thesis_by_claim_sha": 0, "thesis_text_corrected_before": 0, "where": collections.Counter()}
     d = root / vs.DIR
     for f in sorted(d.glob("*.yaml")) if d.is_dir() else []:
         entity = f.stem
         text = f.read_text(encoding="utf-8")
         data = yaml.safe_load(text)
         lines = row_lines(text)
+        text_lines = len(text.split("\n")) - (1 if text.endswith("\n") else 0)
         rows = data.get("rows") or []
         rel = f"{vs.DIR}/{f.name}"
         for n, r in enumerate(rows):
@@ -234,13 +302,16 @@ def convert(root, link_sha, recorded, today=None):
                 total = sum(1 for p, s in st["edges"]["also"] if s == sid)
             tsha = None
             if th is not None:
-                text, twhere = hist.thesis_text(entity, r["statement"], r["revision"], th, st["sha"])
+                end = lines[n + 1] - 1 if n + 1 < len(lines) else text_lines
+                commit = hist.row_commit(rel, lines[n], end)
+                text, twhere = hist.thesis_text(entity, r["statement"], r["revision"], th, st["sha"], commit)
                 if text is None:
                     out["failures"].append(tag + (twhere,))
                     continue
                 tsha = m.digest(text)
                 out["thesis_rows"] += 1
                 out["thesis_by_claim_sha"] += twhere == "claim_sha"
+                out["thesis_text_corrected_before"] += hist.thesis_changed_before(entity, r["statement"], th)
             line = lines[n]
             e = {"id": event_id(r["statement"], slot, pos, th), "claim": r["statement"], "event": "reviewed",
                  "slot": slot, "position": pos, "occurrence": occ, "occurrences": total, "source_id": sid,
@@ -349,8 +420,10 @@ def report(root, conv, recorded, today, verbose=False):
     lines = [f"rows {conv['rows']}", f"events {len(conv['events'])}",
              f"applicable {len(conv['events']) - len(orphans)}", f"edges with a verdict {len(state)}",
              f"orphans {len(orphans)} " + json.dumps(dict(why), sort_keys=True),
-             f"history-lookup failures {len(conv['failures'])}", f"thesis rows converted {conv['thesis_rows']} (through the claim_sha branch {conv['thesis_by_claim_sha']})",
+             f"history-lookup failures {len(conv['failures'])}", f"thesis rows converted {conv['thesis_rows']} (claim_sha branch {conv['thesis_by_claim_sha']}, text corrected before the verdict {conv['thesis_text_corrected_before']})",
              "revision found in " + json.dumps(dict(conv["where"]), sort_keys=True), f"recorded {recorded}"]
+    for reason, n in sorted(collections.Counter(f[-1] for f in conv["failures"]).items()):
+        lines.append(f"failures by reason: {reason} = {n}")
     for tag, items in (("FAILURE", conv["failures"]),):
         for it in items if verbose else items[:20]:
             lines.append(f"{tag} " + " ".join(map(str, it)))
