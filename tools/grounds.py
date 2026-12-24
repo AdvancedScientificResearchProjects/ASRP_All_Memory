@@ -11,7 +11,8 @@ Options:  --base DIR    folder with clones of the ASRP repositories; a missing o
           --memory DIR  memory clone (default: the clone this script lies in, else a fresh read-only clone)
           --cache DIR   where missing clones go (default: a temporary folder, removed at the end)
           --offline     clone nothing; what is not in --base is reported as "not checked"
-          --closed      the repository under check is closed; keep the report closed too
+          --closed      the repository under check is closed: facts of the closed module (private/) are read too, and
+                        a pin on such a fact names a commit of that module; keep the report closed
           --worktree    check the files on disk instead of the last commit (while editing; not for the merge decision)
 
 Exit code: 0 no errors; 1 errors; 2 the check could not run. An input that cannot be read is "not checked", never "ok".
@@ -797,18 +798,20 @@ def _field(tree, p, s, say):
     return en, ru
 
 
-def add_memory(g, tree, only=None):
-    """Public facts and theses. `only`: names of fact files (an older commit needs just the cited ones)."""
+def add_memory(g, tree, only=None, closed=False):
+    """Public facts and theses. `only`: names of fact files (an older commit needs just the cited ones).
+    `closed`: the tree is the closed module; it is read only while a closed repository is checked (--closed)."""
+    home = "private/" if closed else ""
     cfg = g.cfg
     tree.prefetch([p for p in tree.under("brain/facts/", "brain/vnext-theses/") if only is None or Path(p).stem in only])
     for p in tree.under("brain/facts/"):
         if only is not None and Path(p).stem not in only:
             continue
         d = load_yaml(tree.read(p))
-        if d.get("visibility", "public") != "public":
+        if not closed and d.get("visibility", "public") != "public":
             continue
         for f in d.get("facts") or []:
-            if f.get("visibility", "public") != "public":
+            if not closed and f.get("visibility", "public") != "public":
                 continue
             refs = [str(r) for r in [f.get("source"), *(f.get("also") or [])] if r]
             par = [str(x) for x in f.get("derived_from") or []]
@@ -818,7 +821,7 @@ def add_memory(g, tree, only=None):
             st = str(f.get("status"))
             g.add(Node("memory:" + f["id"], f.get("claim"), None, "fact", "weak" if st in WEAK else "unsettled" if st == "open" else "sound",
                        places=frozenset(places), outside=frozenset(outside),
-                       parents=tuple("memory:" + x for x in par if ":" not in x), at=f"{p}:{f['id']}"), "memory")
+                       parents=tuple("memory:" + x for x in par if ":" not in x), at=f"{home}{p}:{f['id']}"), "memory")
     for p in tree.under("brain/vnext-theses/"):
         if only is not None and Path(p).stem not in only:
             continue
@@ -827,7 +830,7 @@ def add_memory(g, tree, only=None):
             for t in s.get("theses") or [] if parent else []:
                 g.add(Node("memory:" + t["id"], t.get("text_en"), None, "fact", parent.own, places=parent.places,
                            outside=parent.outside, parents=parent.parents, at=f"{p}:{t['id']}"), "memory")
-    g.read["memory"] = tree.commit
+    g.read["private" if closed else "memory"] = tree.commit
 
 
 def add_registry(g, entries):
@@ -908,6 +911,13 @@ def build(cfg, inputs, under_check=None, worktree=False, corners=None):
         add_registry(g, load_yaml(mem.read("brain/conflicts.yaml")).get("entries"))
     except (NotChecked, OSError, yaml.YAMLError):
         g.unread["memory"] = "cannot be read"
+    if cfg.closed:
+        try:
+            if not (cfg.memory / "private/.git").exists():      # an empty folder would answer for the repository around it
+                raise NotChecked("closed module is not checked out")
+            add_memory(g, Tree(cfg.memory / "private", "HEAD", worktree=True), closed=True)
+        except (NotChecked, OSError, yaml.YAMLError):
+            g.unread["memory"] = "the closed module cannot be read"
     for k, t in trees.items():
         try:
             if not isinstance(t, Tree):
@@ -1063,8 +1073,8 @@ def check(cfg, inputs, hub, worktree=False):
 
 def _at_commit(g, inputs, corner, commit, files=None):
     """Nodes of one corner (or of the cited fact files) at an older commit."""
-    if corner == "memory":
-        d = g.cfg.memory
+    if corner in ("memory", "private"):
+        d = g.cfg.memory / ("private" if corner == "private" else "")
     else:
         t = g.trees.get(corner)
         if t is None:
@@ -1073,14 +1083,14 @@ def _at_commit(g, inputs, corner, commit, files=None):
     try:
         tree = Tree(d, commit)
     except NotChecked:
-        if inputs.offline:
+        if inputs.offline or corner == "private":
             raise
         _git(d, "fetch", "-q", "--filter=blob:none", f"https://github.com/{ORG}/" +
              ("ASRP_All_Memory" if corner == "memory" else g.cfg.corners[corner]["repo"]), commit)
         tree = Tree(d, commit)
     h = Graph(g.cfg)
-    if corner == "memory":
-        add_memory(h, tree, files)
+    if corner in ("memory", "private"):
+        add_memory(h, tree, files, closed=corner == "private")
     else:
         add_corner(h, corner, tree)
     return h
@@ -1090,10 +1100,12 @@ def _pin_true(g, inputs, e, cache):
     """'' when the pinned commit contained the pinned text, else what is wrong."""
     corner, commit = e.dst.split(":", 1)[0], e.pin["commit"]
     n = g.nodes[e.dst]
+    if n.at.startswith("private/"):             # a fact of the closed module is pinned to a commit of that module
+        corner = "private"
     if commit == g.read.get(corner):
         now = n.sha
     else:
-        stem = Path(n.at.split(":", 1)[0]).stem if corner == "memory" else ""
+        stem = Path(n.at.split(":", 1)[0]).stem if corner in ("memory", "private") else ""
         k = (corner, commit, stem)
         if k not in cache:
             try:
@@ -1219,7 +1231,8 @@ def main(argv=None):
                 err, warn = memory_part(memory)
                 print(*(f"ERROR {e}" for e in err), *(f"warn  {w}" for w in warn), f"grounds memory: {len(err)} errors", sep="\n")
                 return bool(err)
-            cfg = Config(memory, (corner_of(a.args[0], None) or "", Path(a.args[0]).resolve()) if a.closed and a.args else None)
+            cfg = Config(memory, None if not a.closed or not a.args else
+                         ("closed", Path(".")) if a.command == "pin" else (corner_of(a.args[0], None) or "", Path(a.args[0]).resolve()))
             if not cfg.corners:
                 raise NotChecked("memory has no rules/repos.yaml")
             if a.command == "pin":
@@ -1254,7 +1267,7 @@ def _pin(cfg, inputs, targets):
             print(f"{t}: not found")
             rc = 1
             continue
-        commit = g.read[k.split(":", 1)[0]]
+        commit = g.read["private" if n.at.startswith("private/") else k.split(":", 1)[0]]
         s = {x: (f"'{v}'" if v else "null") for x, v in n.sha.items()}
         print(f"{t}  # {n.at} · {g.standing(k)}\n    pin: {{commit: {commit}, sha: {{en: {s['en']}, ru: {s['ru']}}}}}")
     return rc

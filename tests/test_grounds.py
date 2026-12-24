@@ -481,6 +481,35 @@ class Closed(Case):
         self.assertEqual((e, [x for x in w if "K31" in x]), ([], []))
 
 
+    def test_closed_module_facts_only_with_closed(self):
+        fact = {"id": "h.one", "claim": "Hidden text.", "status": "stated", "source": "sources/study/data/t.csv:1"}
+        self.w.commit("ASRP_All_Memory")
+        d = self.w.t / "ASRP_All_Memory/private"
+        (d / "brain/facts").mkdir(parents=True)
+        (d / "brain/facts/h.yaml").write_text(yaml.safe_dump({"entity": "h", "visibility": "internal", "facts": [fact]}))
+        git(d, "init", "-q")
+        git(d, "add", "-A")
+        git(d, "commit", "-q", "-m", "c")
+        pin = lambda text: {"commit": git(d, "rev-parse", "HEAD"), "sha": {"en": G.h1(text), "ru": None}}
+        cfg = lambda: G.Config(self.w.t / "ASRP_All_Memory", ("hub", self.w.t / "Hub"))
+        run = lambda c: G.check(c, self.w.inputs(), self.w.t / "Hub")
+        link = self.w.rel("memory:a.data", "cites")
+        self.w.grounds("Hub", "hub", statements=[self.w.field({**link, "rel": "relies_on", "target": "memory:h.one", "pin": pin("Hidden text.")})])
+        e, _, finds, skipped, n, _ = run(cfg())
+        self.assertEqual((e, finds, skipped, n.get("verified")), ([], [], [], 1))
+        out = json.dumps(run(self.w.cfg())[:4])                 # an ordinary check never opens the closed module
+        self.assertIn("broken", out)
+        self.assertNotIn("h.one", out)
+        self.assertNotIn("Hidden", out)
+        self.assertNotIn("memory:h.one", self.w.graph().nodes)
+        self.w.grounds("Hub", "hub", statements=[self.w.field({**link, "target": "memory:h.one", "pin": pin("Other.")}, basis="missing")])
+        self.has(run(cfg())[0], "K29", "not the text of the target")
+        shutil.rmtree(d)
+        e, _, _, skipped, *_ = run(cfg())
+        self.assertFalse([x for x in e if "K29" in x], e)
+        self.assertTrue(skipped)
+
+
 class Impact(Case):
     def test_change_of_a_cited_record_is_reported(self):
         f = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
