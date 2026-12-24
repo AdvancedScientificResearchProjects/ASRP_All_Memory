@@ -1728,7 +1728,7 @@ rows:
   judged_by: fable:sonnet-judge-x3
   judged_at: '2026-12-22'
   thesis: crystals-chakras-article-2025.outside-sources#t3
-  note: lines 5 and 7
+  note: line 5; also line 7
 - statement: crystals-chakras-article-2025.outside-sources
   slot: also
   position: 1
