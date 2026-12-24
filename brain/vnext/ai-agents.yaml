@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-ca449c7e8d47113894998eacd5f83c4964c64444d1250ae6c427064d9ca1a738: https://arcanum12th.education/en/courses/8ca42d7c-962e-40bb-98ae-00bc8cb34ea1
   s-aba927bfa74aa771399a30cf19e205ecbcee1924fb6d35c6833d55edae21c03a: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:6
   s-225846f559afbaf3ec5385af7b53b5aac230ee45ed9ecf7b23f489f0acea4d4a: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:10
   s-5b8f1145762066b4440ec00fbe99003dff9e3b6456f12c743e5f675f65c4ae79: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:46
@@ -18,7 +19,7 @@ sources:
   s-7fcd5a4fabf396d96d3a3ab56f57ff4ce38e66c5ea83a64b5841ee90aeaafce2: ext/ASRP_Courses_Catalog/data/courses/ai-agents.yaml:173
 statements:
 - id: ai-agents.catalogue-card-2026-07-09
-  revision: 76c004db08d82bb74fafd9584aeb0257db05d6d38e6e928d2852a6e8b7d4d261
+  revision: c11a05de08f898f5ff2631ef5697eb826f8f8ef3edaba467914bffbd74dd8062
   order:
   - id
   - claim
@@ -57,10 +58,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-ca449c7e8d47113894998eacd5f83c4964c64444d1250ae6c427064d9ca1a738
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -152,4 +153,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: c8c639e010b27640733fad81f9edced87a727a628825aad4fac401230a002c7a
+checksum: b985e79e0123cd6650661eb5c99e0ce955c7575a0d8f4849f0874a9a252fdc9b

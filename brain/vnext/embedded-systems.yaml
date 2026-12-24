@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-139caea8c47e773e0b800957c3d7efe21e70bdc621342d317fad80edf6bf4368: https://arcanum12th.education/en/courses/17e056bb-420e-48f0-8163-1d6f0ad31a7e
   s-8078ea0af865e46b7d034d30d6536b8a4a3d1f1746076373522e3f62e3cf2b98: ext/ASRP_Courses_Catalog/data/courses/embedded-systems.yaml:6
   s-3b37753c87f9f8e257c9bcaca4536be2430780fc9681a7d0617e72c62aff139c: ext/ASRP_Courses_Catalog/data/courses/embedded-systems.yaml:10
   s-c38f5f24d6f3c39b0094c98393103c790b8c3c65e060a296cfa1fbe7e3ff7c16: ext/ASRP_Courses_Catalog/data/courses/embedded-systems.yaml:76
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: embedded-systems.catalogue-card-2026-07-09
-  revision: 0d5030aefb065dcb9c2898bcad6f89579343234ea00d2424f6b34bae540b6a6d
+  revision: ed2553a6a3d307d934fe966fc57a857096f4d0e89e72898693d56f6f964dc767
   order:
   - id
   - claim
@@ -55,10 +56,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-139caea8c47e773e0b800957c3d7efe21e70bdc621342d317fad80edf6bf4368
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -142,4 +143,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: eb96ec8d3844de9c26efd9de740a2482266f9c3ed20458ab9dfd82498340e6f5
+checksum: 0aad43f12e02cfc46d319caac0423b0b14b6e065f7c36fdf66bcb534548fd670

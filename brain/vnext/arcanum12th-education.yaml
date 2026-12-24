@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1: https://arcanum12th.education/en
   s-24ee07b5c4236417b66007fada4e0c3c955fd4afe7fe2d343660afaeec43681d: sources/knowledge/arcanum12th-documents/metadata.yaml:31-34
   s-1ed1289b17e2749bf96026068fe39587b78e7c8028fa44ce478288fb8d127027: sources/knowledge/arcanum12th-documents/metadata.yaml:98
   s-20c5cd5318efca335bea8565a9e14c076bd2031f72a5f2db5f1ff1c74d3bb4ba: sources/knowledge/arcanum12th-documents/documents/README.md:19-22
@@ -19,6 +20,10 @@ sources:
   s-1949737a164107ccd192f7f3b36d02549128e1c3ea23ee7f2ec3146ee867bfd7: sources/knowledge/arcanum12th-documents/topics/README.md:7
   s-31e7c3a7121d264d635466144d9734698b861171154ef286d2db908151949514: sources/knowledge/arcanum12th-documents/topics/README.md:11
   s-c87e25677939f5a02c1f2dc4504698025d84d883f0dce5136c818f0e4342fd98: sources/knowledge/arcanum12th-documents/topics/README.md:13
+  s-9ec716b029d5f1da46fb6d1c47bc25c843a88268de410bd7bcc54cd306ae1210: https://arcanum12th.education/en/courses/aac1c47f-fa92-4661-9a78-009bde2cb3ba
+  s-8cb453a1654de18ec45c4fdece2b8c7ba757d0cd321267b04692b56bb8570818: https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba
+  s-742e10b4804b801c71ce639fc96723a7b90b6b99f87afabc93da5d8ba57d4697: https://arcanum12th.education/en/courses/c5273db3-e078-4485-8e0d-6795bf8dab1f
+  s-9fcfe230f17ee9d72213dbea0b74ef47c39150fcc4461501229b2952af237464: https://arcanum12th.education/en/about
   s-ac0ebb226f51d8170df6fc020d407e7e2c67b0f9fe0227098a4a38670deca68c: ext/ASRP_Courses_Catalog/metadata.yaml:11
   s-d7452d384941c313ff57db5a7ecb35c75faab4ad3f25f87c182bd1aef9b64453: ext/ASRP_Courses_Catalog/metadata.yaml:6
   s-7baee6af422f23673a5586a84e48faf9f84032a2cdd0a276a348b515c9cfeae5: ext/ASRP_Courses_Catalog/metadata.yaml:12
@@ -154,12 +159,13 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: arcanum12th-education.landing-cross-promotes-media
-  revision: dc4ddc00c9bd673a6ac0d1d16a77bc0fe1047a6701970a2c8b1e5a4d0a61be3d
+  revision: 828f36b9f63aa9baae2a4013e65105a2e6c7fc3be81348a4465cbe7411eddd50
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -187,6 +193,13 @@ statements:
       relation: cited
       support: unknown
       availability: pointer_off
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -343,7 +356,7 @@ statements:
     note: 'Verifier 2026-11-21: the writer''s layer counts (14+21+11+2+21) summed to 69, not 68; approximate counts marked
       "about"; the topic index rows sum to 65.'
 - id: arcanum12th-education.site-course-cards-dream-tarot-artifacts
-  revision: 85b2e309a371f70d3db0f6ef5ed78efb214b6dc82c2d6cd0e9591169b83a331f
+  revision: d28c3c4e166b421422f97f17aad9a394d15c1337d6711dd3d786d00b5d56c3e4
   order:
   - id
   - claim
@@ -384,10 +397,22 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-9ec716b029d5f1da46fb6d1c47bc25c843a88268de410bd7bcc54cd306ae1210
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-8cb453a1654de18ec45c4fdece2b8c7ba757d0cd321267b04692b56bb8570818
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-742e10b4804b801c71ce639fc96723a7b90b6b99f87afabc93da5d8ba57d4697
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -396,7 +421,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: arcanum12th-education.about-page-self-description
-  revision: 18008506cbefb00ae68f9fa232466aab89b4d7ddf1663083bde829e8769f0cde
+  revision: fc1956512ff775fedf63eee0ac92e02537c8579edaf3793ec2ebdfad8dcf3554
   order:
   - id
   - claim
@@ -435,10 +460,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-9fcfe230f17ee9d72213dbea0b74ef47c39150fcc4461501229b2952af237464
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-bd9c9aea2dc87c56517caee6eece711d58830bf479ae95c185cfdb874cc854a1
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1159,4 +1190,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 593453349e3da4b8130442518e5df5e6b367b3d484a19b900d885d4a1245e58e
+checksum: c7b39141682ef10b2928321df79b8433b0ae84b472f0f3afe78e4530cff99c7f

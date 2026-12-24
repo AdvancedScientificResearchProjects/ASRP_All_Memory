@@ -8,10 +8,10 @@ metadata:
   entity: uap-proof-of-concept-berlin-2026
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
 statements:
 - id: uap-proof-of-concept-berlin-2026.site-listing
-  revision: 51763616b0e3f837bab35ecd0525e0a337db4d6e8271ff57afd70cce4138964c
+  revision: 5b1bb8924295ae1b91d6fc036ca35b6ac5a787b20e771364e1af203bbc3253c3
   order:
   - id
   - claim
@@ -19,7 +19,6 @@ statements:
   - provenance
   - basis
   - source
-  - also
   - as_of
   - checked
   - external
@@ -44,17 +43,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -66,4 +58,4 @@ statements:
       publisher: unknown
       archive: unknown
     basis: ASRP document (website)
-checksum: f4c4c7afe3ac09897b944405695616d61a19c74f5e04d9a976e33231eb0fc9bf
+checksum: c21cc0aa7950d131a9e5daef50bdc0ae007807ce648999eaa8fcce142e9525bc

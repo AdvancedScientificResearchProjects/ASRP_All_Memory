@@ -52,6 +52,8 @@ sources:
   s-0bfa46c9ffad6f42c4a6167e202ac713cb542c9a566f17c936f412226b8ebef1: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37-53
   s-bae887c853ab991ec6ef7dde9c996cc45617aaef15f3e5fa4734c39ad12564b5: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-67
   s-763cdee2b044a21a047e33bb8d9728067af256a46b3741048d044b3aaa278e07: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-161
+  s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc: https://asrp.media/en
+  s-b35d4e379cc466603440dbbfe055f210c91548c3b8c984b158b836f7f80ada8b: https://asrp.media/en/about
   s-356153f57849a4805c3f972bc8ad806f4d44f132514f8c88a790000ce1b6d33a: sources/knowledge/media-documents/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23-24
   s-a23d0187bf9b8acdc0a00ab645a37c6244469ce5d23001162ec97716f614c0d6: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
   s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
@@ -1767,12 +1769,13 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-landing-medical-title
-  revision: 4943095ed9420cc1396d3703c11a4d5e400cceca5dd6012801c911d7fecad42c
+  revision: a9f76070bd546beeb69085a7b344fb9799859082aabe5a236fc88a2284b8cb94
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -1806,18 +1809,26 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-about-scope
-  revision: 9d06afe1cf318c0d1a5b82593fc5c01b8cddbeb026ab92ece00e53efb76f39a7
+  revision: 15ca2470e11605a18f2f056ca01faa3d53d2702eb25b8d87dbdf47d1f1c9895c
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -1851,18 +1862,26 @@ statements:
       availability: pointer_off
       inferred: null
       level: LEVEL_U
+    also:
+    - source_id: s-b35d4e379cc466603440dbbfe055f210c91548c3b8c984b158b836f7f80ada8b
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-support-block
-  revision: b2c1f5a05aaaf7557b5d4ddcb59cfb56db5a730b68bce4c6acc305df3a7f8b99
+  revision: 4c69431f37a95b4a515164bba376474c7a9c6bdb7cec1ccd73e10bd82fc00962
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -1892,6 +1911,13 @@ statements:
       relation: cited
       support: unknown
       availability: pointer_off
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a16729680beb15989c079f786845b6183db5d7a6359f3ef49388c665befad5bc
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2407,4 +2433,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: 2ff1d72e241334d93b19baad3cfcd361f7f521b2f9204ef167916ae9fb940124
+checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd

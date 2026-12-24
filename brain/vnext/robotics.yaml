@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-dc95f7ab35860f3fc0f145dc5ffc5cb6b0f28ba477c9a0d265f024b8b41ec88c: https://arcanum12th.education/en/courses/ec80c44e-93cc-482c-963e-48497f9c5418
   s-ef0d81784d9558515454c6dcf2de7b100163fe2dd8d6f41f6e292d6ae8826e72: ext/ASRP_Courses_Catalog/data/courses/robotics.yaml:6
   s-515bf1bf89f2422997a9aa8bfa7dea56ddeceec3192757e2748b87e378da6697: ext/ASRP_Courses_Catalog/data/courses/robotics.yaml:10
   s-2b55682cef0a704e282675b5f8c9083896d5b1d20ba4c7c895bbe873f8465651: ext/ASRP_Courses_Catalog/data/courses/robotics.yaml:45
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: robotics.catalogue-card-2026-07-09
-  revision: be48eb654853d20f979a38b8d07d1226a841a304fe469bda3b68ec1b0d61be52
+  revision: 87242057049dc360ba99f2f94612d6a47c9e875c9f0876445c867dfc527607e4
   order:
   - id
   - claim
@@ -56,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-dc95f7ab35860f3fc0f145dc5ffc5cb6b0f28ba477c9a0d265f024b8b41ec88c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,4 +145,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: ac199e56f5cf2d4824feea4a68d1154c179d1b35f8a7e165031c196f0e2bffdb
+checksum: 0f2e90e479059d8d1b314addf0d43203f8d2915ec1c339b8de70078bc345f243

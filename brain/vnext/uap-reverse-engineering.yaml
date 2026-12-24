@@ -73,6 +73,8 @@ sources:
   s-26d2b7bcb62f21c35c2441c14493a0bda1c6f791789220fe8b3b9fe78b54e2fc: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:218
   s-1f71a3772a5eba5269e4862252aff777d0e0f876c12abf5c054361adbe94f78c: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:32
   s-123396b3ada28c676aa4978c9173f68c39749c43483f97ea87fde425c6192e4e: ext/ASRP_UAP_Reverse_Engineering_Study/README.md:229
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
+  s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
   s-33fabfa5073e79820dc1551c651316e8bd9ee9dfa8c499fd82d63708c3e1e6da: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:4
   s-a5ede04223e0c02e0d1b87bf80ac8d53e87ced0f4e8d53c87f423eb78e5d235e: sources/research-hub/studies/uap-reverse-engineering/knowledge/findings.yaml:3-27661
   s-f8752dc5c03b477a931741550b480287a6b1b647b91a10bfc9ad87e6e963a68e: sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:85-210
@@ -1513,7 +1515,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     basis: ASRP document
 - id: uap-reverse-engineering.site-listing
-  revision: 1138dc7d1094e64c7859783f0c3f1e2814a584f37b1263e5596cea4403084566
+  revision: 72db77efd57fa47026a6bcb266c40b6b948215377977e3ec5b7d148e98194f41
   order:
   - id
   - claim
@@ -1552,10 +1554,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2232,4 +2240,4 @@ statements:
       code: tools/reproductions/aggregate/reproduce.py
       result: results.tsv:39
       metric: U10
-checksum: 8aabc3f84b3fe73f75ab66f052697612d01d9d9895e348f50e343806cd21d4be
+checksum: 84fbe3916bc03cc12e51f467fed98a6b8663779e38654a721257e5a2b6483adc

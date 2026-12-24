@@ -8,10 +8,10 @@ metadata:
   entity: waverox
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: waverox.partner-collaborations-page
-  revision: 363b2a12fbe3209442165a3056c1fc42c3b2996dd2fa847cdfa733665dc17abc
+  revision: 8c9f2f08858877765a037841e8e48c0869302cd86f5aa359205a686873f3890c
   order:
   - id
   - claim
@@ -40,10 +40,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -55,4 +55,4 @@ statements:
       publisher: unknown
       archive: unknown
     verified_by: provenance-auditor
-checksum: 8cc8cf8da16692fb41ef0c12704b0fe48c449847191487ec88ae88c7be31b8df
+checksum: b2ca466fd7efcd88e53fb671155f83b598226f92791c0914b588acc4110290ea

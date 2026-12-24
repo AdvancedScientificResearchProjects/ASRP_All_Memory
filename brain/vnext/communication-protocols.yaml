@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-90d833fa23e03f0abaf29ea20701b11b77b475c5838d9e8268d841436f18726d: https://arcanum12th.education/en/courses/c16f6ce7-17d8-4c93-a5df-3ea2f2d0d6b6
   s-b366e716b996cd1984efea31c7bc955563fec74dc2e39a695b3726be3ad25277: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:6
   s-e05147a7420cf0a2628777c835c9e805f94e5b73ba8859fe92343f7210392d9a: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:10
   s-915997b18f0a986c53a482fb3bc12a4108d11872fada6b66798c401f9e85908e: ext/ASRP_Courses_Catalog/data/courses/communication-protocols.yaml:45
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: communication-protocols.catalogue-card-2026-07-09
-  revision: 0acec18ed56f7dee8bc9c9ceac4f7a64e15ce7d9bc6cffa9d4651e67e0f8b8eb
+  revision: dbeccd15f6852334deb26bed6186dbeb3b1621b15b8e05c7290d916e967befbb
   order:
   - id
   - claim
@@ -56,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-90d833fa23e03f0abaf29ea20701b11b77b475c5838d9e8268d841436f18726d
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,4 +145,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 88bd63809eb38cb13a9d64f0ef4c1040002e697a3cce88008652e03e25363090
+checksum: 0d4ca135a200d1144a431eb5c64f9217b398a090097f8bf0da1d8d6efa350a0b

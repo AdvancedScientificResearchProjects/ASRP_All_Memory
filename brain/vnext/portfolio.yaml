@@ -9,6 +9,8 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
+  s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
   s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59: sources/ecosystem-map/docs/ECOSYSTEM.md:115
   s-bb3a8d32aefa34c4f2502bc0d9287e60ecd47a4f91866b8438c1e1030b266413: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:108
   s-239f25fcb769f0c768a72e13fcd0622e29434a3b18ad99280d31a4b4f2f23d12: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:190
@@ -210,7 +212,7 @@ statements:
     note: 'derived: items of the projects list (lines 7-24) minus the nine entries of the research page (lines 7-15); GFS,
       GMS, drift, ASRP.art and the five studies are labelled'
 - id: portfolio.site-gfs-described-as-energy-flows
-  revision: 4a07db80e4bdf82e4377508d6445e5f664a03bb8f7d5a31a02f3e865baf963a4
+  revision: 0ce122b74f38cf4538dac1171c106ca84d4934f8328d8b8449ec34f931c912a7
   order:
   - id
   - claim
@@ -247,10 +249,16 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -258,7 +266,7 @@ statements:
   disputes: []
   extensions: {}
 - id: portfolio.daat-product-not-a-row
-  revision: 8e6f2a44aff37354196a9f57b23038045e09607d9e015800dd7383b5e28ed452
+  revision: 945918d6a51492aec88dafb128a4c8fe13cf14321617cdc2343e7d4b86aa6739
   order:
   - id
   - claim
@@ -295,10 +303,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -413,4 +421,4 @@ statements:
     verified_by: agent:memory-verify-2026-11-21
     note: stated by the project; absence of an experiment or prototype in the memory sources is derived from a search of sources/
       for asrp.fashion (platform family docs and the map only)
-checksum: 0b4fcd5019d42441f218edfa6c68d80503c5cde85a93b129157b3d5aaca89ad4
+checksum: 5c5b371f4fc310f22a26e79f0ed8f5a4c8c83eab9a4deb659a0cb7b5fdd54cdc

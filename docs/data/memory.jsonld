@@ -27720,7 +27720,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-field"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137",
    "dateCreated": "2026-11-19",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/hyperbolic-field.no-independent-replication",
@@ -30866,7 +30866,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-neurosputnik"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2026-11-19",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/neurosputnik.partner-collaborations-page",
@@ -36040,7 +36040,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2026-07-09",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.darpa-tesla-accreditations",
@@ -36326,7 +36326,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/events",
    "dateCreated": "2025-09",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.gfs-hackathon-win",
@@ -36508,7 +36508,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/inspira-x/content.en.md#L27",
    "dateCreated": "2026-04-11",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.inspira-x-clinical-validation-2026",
@@ -36612,7 +36612,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/projects",
    "dateCreated": "2026-07-09",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.journal-peer-reviewed",
@@ -36716,7 +36716,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://arcanum12th.education/en",
    "dateCreated": "2026-11-21",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.media-13-languages-100-articles",
@@ -36742,7 +36742,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.media/en",
    "dateCreated": "2026-11-21",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/public-claims.media-medical-title",
@@ -37808,7 +37808,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-rebis"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2026-11-19",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/rebis.partner-collaborations-page",
@@ -41968,7 +41968,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-tesla-business-program"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2025-08-22",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/tesla-business-program.accreditation",
@@ -42540,7 +42540,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-uap-proof-of-concept-berlin-2026"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/events",
    "dateCreated": "2026-07-09",
    "dateModified": "2026-11-21",
    "alternateName": "asrp:fact/uap-proof-of-concept-berlin-2026.site-listing",
@@ -43632,7 +43632,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-waverox"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2026-11-19",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/waverox.partner-collaborations-page",
@@ -43996,7 +43996,7 @@
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-woolf-university"
    },
-   "citation": "source held in a closed ASRP repository",
+   "citation": "https://asrp.tech/en/collaborations",
    "dateCreated": "2026-11-19",
    "dateModified": "2026-11-20",
    "alternateName": "asrp:fact/woolf-university.partner-collaborations-page",

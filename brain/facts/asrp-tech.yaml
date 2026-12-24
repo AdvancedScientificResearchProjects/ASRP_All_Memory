@@ -6,6 +6,8 @@ facts:
     were on the site but missing in the registry).
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.tech/en/collaborations
   as_of: '2026-07-14'
   checked: 2026-11-20
   verified_by: provenance-auditor
@@ -18,6 +20,8 @@ facts:
     the Hackathon') with six participants and no award listed.
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.tech/en/events
   as_of: '2026-07-09'
   checked: '2026-11-20'
   external: ok
@@ -30,6 +34,8 @@ facts:
     platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.tech/en/projects
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -45,7 +51,8 @@ facts:
   status: proven
   source: closed ASRP materials
   also:
-  - closed ASRP materials
+  - https://asrp.tech/en/projects
+  - https://asrp.tech/en/patents
   as_of: '2026-07-09'
   checked: '2026-11-21'
   verified_by: agent:memory-verify-2026-11-21
@@ -72,8 +79,6 @@ facts:
     документа или его согласия.
   supersedes: null
   origin: agent:2026-11-20
-  also:
-  - closed ASRP materials
 - id: asrp-tech.site-about-scope
   claim: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions" and
     lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric
@@ -99,6 +104,8 @@ facts:
     2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.'
   status: proven
   source: closed ASRP materials
+  also:
+  - https://asrp.tech/en/events
   as_of: '2026-07-09'
   checked: '2026-11-21'
   external: caveat

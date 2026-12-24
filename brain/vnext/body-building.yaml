@@ -9,6 +9,7 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-f25f364e867e19829421d58227d95a2b0eaa12664df4013b0c3f44e3cf67fe34: https://arcanum12th.education/en/courses/5d4b7b47-7d8f-49b5-ae99-cac0de3596e2
   s-c4fb25deb84bba02b2e8adc433b20f4dee2784c2a431067984ed97e33346b9db: ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:6
   s-154ce1ba0f1f0dda4bbca8d9bc4f98dd0f22bf69a6022e0243cd001d085a9650: ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:10
   s-e4d9845326cf2019232aa3713b3803c8845661decb75a198bcb403f98a4752cb: ext/ASRP_Courses_Catalog/data/courses/body-building.yaml:51
@@ -17,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: body-building.catalogue-card-2026-07-09
-  revision: 5ce562329f04ef6798570c6fb17183219b67a1f21229495e6aeaea9ec217eca9
+  revision: 2036d0b58bd554b5f3015599288de33edbc66b890384860c3400d5943d4f1c2e
   order:
   - id
   - claim
@@ -56,10 +57,10 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-f25f364e867e19829421d58227d95a2b0eaa12664df4013b0c3f44e3cf67fe34
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -145,4 +146,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 5774a9025bfeb259ed77a801ee6ab7b1661102509c5b716a1899aaaf80b8adc8
+checksum: 71203b1f44533a88a4f404915d6ea17e412117c9a2e924e413cf207aa30de68c
