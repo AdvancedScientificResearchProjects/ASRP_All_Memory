@@ -130,7 +130,7 @@ Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application.
+- **Say (EN):** Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024) does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted. The yeast data on OSF are unavailable (HTTP 401).
 - **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024) не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)
 - **Replaces:** `asrp-science.s-jrn-4@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22

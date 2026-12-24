@@ -455,7 +455,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>"My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin", Habr, 2025-09-17 (ASRP CTO)</b> (1)</summary>
 
-- ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation, not a win). (caveat) <sub>[press-2025-09-17-habr-gfs-hackathon.what](../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)</sub>
+- ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the article does not mention an award. (caveat) <sub>[press-2025-09-17-habr-gfs-hackathon.what](../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)</sub>
 
 </details>
 
@@ -802,7 +802,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>ASRP.media</b> (35)</summary>
 
-- Describe the block as press items archived in the press repo, some of them written by ASRP people; it is not a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
+- Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count of outlets. (caveat) <sub>[asrp-media.about-us-seven-topics-stated](../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - ASRP's outside media activity peaked in 2023 and has been almost silent since 2025. (caveat) <sub>[asrp-media.activity-by-year-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
 - ASRP.media lists 15 September 2023 as the publication date of its article on the Banchenko Algorithm. (caveat) <sub>[asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)</sub>
 - Interview-stage statements; the study is documented separately. (caveat) <sub>[asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18)</sub>
@@ -1013,7 +1013,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - The authors state the result does not survive multiplicity correction. <sub>[hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity)</sub>
 - The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
 - Blind LLM comparison (March 2026): 11 of 19 triplets chose channel 19; no CV/ML model reached p<0.05. Exploratory, not confirmatory. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12)</sub>
-- The reports print p = 0.027 for 11 of 19. The one-sided binomial test they name gives 0.024. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
+- The 2026-03-14 report and article 003 print p = 0.027 for 11 of 19. The one-sided binomial test they name gives 0.024. (caveat) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
 - The plasma study collected data between 24 January and 7 February 2026 (7 participants, 101 photos); the OSF registration is dated one day after the first session. (caveat) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
 - Donor-level files of the plasma study are under review; use aggregates only. (caveat) <sub>[hyperbolic-blood-plasma.donor-files-under-review](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.donor-files-under-review)</sub>
 - The plasma pilot left 101 photographs, 11 scanned protocols and four analysis reports. (caveat) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
@@ -1177,7 +1177,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 - ASRP's papers are published, with DOIs, in open-access journals that are not indexed in PubMed or DOAJ; say 'published', never 'peer-reviewed in a leading journal'. (caveat) <sub>[asrp-science.external-venues-summary-2026-11-20](../../docs/facts/asrp-science.md#asrp-science.external-venues-summary-2026-11-20)</sub>
 - The article header carries the date 13 Sept 2025; the journal record was created in April 2026. (caveat) <sub>[asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13)</sub>
 - Article 001 claims a significant effect. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data. Five of its 12 percentages do not recompute. (caveat) <sub>[asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3)</sub>
-- Article 003 itself says its result is preliminary and does not survive multiplicity correction; the patent is only an application. (caveat) <sub>[asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
+- Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024) does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted. The yeast data on OSF are unavailable (HTTP 401). (caveat) <sub>[asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4)</sub>
 - Article 002 on reincarnation admits there is no unambiguous empirical proof; its authors call its fifth aspect speculative. (caveat) <sub>[asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5)</sub>
 - ASRP's journal is self-published; do not call it peer-reviewed. <sub>[asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal)</sub>
 - The journal site shows no editorial board or issue archive. (caveat) <sub>[asrp-science.site-no-editorial-pages](../../docs/facts/asrp-science.md#asrp-science.site-no-editorial-pages)</sub>

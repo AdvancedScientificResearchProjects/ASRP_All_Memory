@@ -144,7 +144,7 @@
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (7)</summary>
 
-- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён). (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
 - Только заявлено автором; код не перечитывался. (с оговоркой) <sub>[public-claims.dream-matching-stack-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>

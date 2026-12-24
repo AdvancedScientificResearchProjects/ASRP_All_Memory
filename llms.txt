@@ -370,7 +370,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media-you-have-match-interview-2024.rng-ions | 2024-10-06 | 2026-11-21 | — | unverifiable |
 | asrp-media-you-have-match-interview-2024.science-repeatable-quote | 2024-10-06 | 2026-11-21 | — | unverifiable |
 | asrp-media-you-have-match-interview-2024.what | 2024-10-06 | 2026-11-21 | — | unverifiable |
-| asrp-media.about-us-seven-topics-stated | 2026-11-17 | 2026-12-21 | — | unverifiable |
+| asrp-media.about-us-seven-topics-stated | 2026-11-17 | 2026-12-24 | — | unverifiable |
 | asrp-media.activity-by-year-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.articles-2023-cluster | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.asrpart-2024-12-18 | 2024-12-18 | 2026-11-20 | — | unverifiable |
@@ -838,7 +838,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | press-2024-12-05-tproger-hr-neurointerfaces.claims | 2024-12-05 | 2026-11-21 | — | unverifiable |
 | press-2024-12-05-tproger-hr-neurointerfaces.what | 2024-12-05 | 2026-11-21 | — | unverifiable |
 | press-2024-12-09-tproger-vr-lucid-athletes.what | 2024-12-09 | 2026-11-21 | — | unverifiable |
-| press-2025-09-17-habr-gfs-hackathon.what | 2025-09-17 | 2026-11-21 | — | unverifiable |
+| press-2025-09-17-habr-gfs-hackathon.what | 2025-09-17 | 2026-12-24 | — | unverifiable |
 | press-mentions-archive-2021-2024.2021-09-21-aif-yenisei | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2021-10-02-digital-report-havana | 2026-07-10 | 2026-11-21 | — | unverifiable |
 | press-mentions-archive-2021-2024.2021-10-14-kp-ritual | 2026-07-10 | 2026-12-24 | — | unverifiable |

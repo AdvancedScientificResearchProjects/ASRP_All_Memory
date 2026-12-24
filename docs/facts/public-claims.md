@@ -86,7 +86,7 @@ Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated as 0.024, that does not survive multiplicity; plant RCT not run).
-- **Говорить (RU):** Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.
+- **Говорить (RU):** Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён).
 - **Replaces:** `public-claims.chrono-reproducible-signal-2026@2026-07-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -155,13 +155,13 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 ### `public-claims.dream-sync-confirmed-2023`
 
-Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance test for the AI model.
+Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
 
 - **Status:** open · **source support:** not checked · **as of** 2023-09-05 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)
-- **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance test for the AI model.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза, показателя точности и проверки значимости для ИИ-модели в статье нет.
+- **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.
 - **Replaces:** `public-claims.dream-sync-confirmed-2023@2023-09-05`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
@@ -261,12 +261,12 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page announces three winners but names none. Do not state a win, and do not state that there was none.
+Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none.
 
 - **Status:** open · **source support:** not checked · **as of** 2025-09 · checked 2026-12-24 · external: no
 - **Source:** https://asrp.tech/en/events
-- **Say (EN):** Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page announces three winners but names none. Do not state a win, and do not state that there was none.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление; страница организатора сообщает о трёх победителях, но не называет их. Не утверждать ни победу, ни её отсутствие.
+- **Say (EN):** Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление; на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие.
 - **Replaces:** `public-claims.gfs-hackathon-win@2025-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 

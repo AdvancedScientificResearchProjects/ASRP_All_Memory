@@ -646,7 +646,7 @@
 
 <details><summary><b>«Мой первый AI & Blockchain хакатон: создание Global Forecasting System на Theta EuroCon в Берлине», Habr, 2025-09-17</b> (1)</summary>
 
-- CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не победа). (с оговоркой) <sub>[press-2025-09-17-habr-gfs-hackathon.what](../../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)</sub>
+- CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье не сказано. (с оговоркой) <sub>[press-2025-09-17-habr-gfs-hackathon.what](../../../docs/facts/press-2025-09-17-habr-gfs-hackathon.md#press-2025-09-17-habr-gfs-hackathon.what)</sub>
 
 </details>
 
@@ -957,7 +957,7 @@
 - Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года. (с оговоркой) <sub>[era-2020-school.covid-article-published-2020-10-09](../../../docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09)</sub>
 - Банченко провёл первый курс по сновидениям летом 2020 года. (с оговоркой) <sub>[era-2020-school.first-gates-course-2020](../../../docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020)</sub>
 - Фрагменты курсов 2020 года сначала вышли на Medium и в Facebook, а позже были перенесены на сайт школы. (с оговоркой) <sub>[era-2020-school.first-published-on-medium-facebook](../../../docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook)</sub>
-- В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из 28 открытых написаны людьми ASRP или при их участии. (с оговоркой) <sub>[era-2020-school.press-mentions-2021-2024](../../../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)</sub>
+- В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из 28 прочитанных написаны людьми ASRP или при их участии. (с оговоркой) <sub>[era-2020-school.press-mentions-2021-2024](../../../docs/facts/era-2020-school.md#era-2020-school.press-mentions-2021-2024)</sub>
 - Исследование кристаллов ASRP возникло не на пустом месте: его идеи преподавались как доктрина в 2020 году и были переписаны как проверяемые гипотезы в 2025-2026 годах. (с оговоркой) <sub>[era-2020-school.thread-2020-to-2026](../../../docs/facts/era-2020-school.md#era-2020-school.thread-2020-to-2026)</sub>
 
 </details>
@@ -1000,7 +1000,7 @@
 
 <details><summary><b>ASRP.media — официальное СМИ</b> (35)</summary>
 
-- Описывать блок как материалы из архива прессы, часть которых написана людьми ASRP; это не число изданий. (с оговоркой) <sub>[asrp-media.about-us-seven-topics-stated](../../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
+- Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий. (с оговоркой) <sub>[asrp-media.about-us-seven-topics-stated](../../../docs/facts/asrp-media.md#asrp-media.about-us-seven-topics-stated)</sub>
 - Внешняя медиаактивность ASRP была максимальной в 2023 году и почти прекратилась с 2025. (с оговоркой) <sub>[asrp-media.activity-by-year-2026-11-21](../../../docs/facts/asrp-media.md#asrp-media.activity-by-year-2026-11-21)</sub>
 - В метаданных ASRP.media указана дата публикации статьи об алгоритме Банченко — 15 сентября 2023 года. (с оговоркой) <sub>[asrp-media.articles-2023-cluster](../../../docs/facts/asrp-media.md#asrp-media.articles-2023-cluster)</sub>
 - Интервью: заявления о подготовке исследования; детали — в досье исследований. (с оговоркой) <sub>[asrp-media.asrpart-2024-12-18](../../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18)</sub>
@@ -1165,7 +1165,7 @@
 - Авторы сами пишут, что значимость не выдерживает поправки на множественность. <sub>[hyperbolic-blood-plasma.c19-multiplicity](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity)</sub>
 - p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024. <sub>[hyperbolic-blood-plasma.c19-pvalue](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue)</sub>
 - Слепое LLM-сравнение (март 2026 г.): 11 из 19 триплетов выбрали канал 19; ни одна CV/ML-модель не достигла p<0,05. Разведочный результат. (с оговоркой) <sub>[hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12)</sub>
-- В отчётах для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный тест даёт 0,024. (с оговоркой) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
+- В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный тест даёт 0,024. (с оговоркой) <sub>[hyperbolic-blood-plasma.comparative-llm-p-exact](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-p-exact)</sub>
 - Исследование плазмы: данные собраны 24 января - 7 февраля 2026 (7 участников, 101 фото); регистрация OSF датирована днём позже первой сессии. (с оговоркой) <sub>[hyperbolic-blood-plasma.data-collection-2026-01-24](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24)</sub>
 - Файлы по отдельным донорам исследования плазмы на проверке; использовать только агрегаты. (с оговоркой) <sub>[hyperbolic-blood-plasma.donor-files-under-review](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.donor-files-under-review)</sub>
 - От пилота с плазмой остались 101 фотография, 11 сканов протоколов и четыре аналитических отчёта. (с оговоркой) <sub>[hyperbolic-blood-plasma.file-inventory-2026-11-19](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.file-inventory-2026-11-19)</sub>
@@ -1416,7 +1416,7 @@
 
 <details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (7)</summary>
 
-- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан. (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён). (с оговоркой) <sub>[public-claims.chrono-reproducible-signal-2026](../../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
 - Только заявлено автором; код не перечитывался. (с оговоркой) <sub>[public-claims.dream-matching-stack-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Подтверждено: интервью опубликованы; это не одобрение методов ASRP. (с оговоркой) <sub>[public-claims.first-media-interviews-2023](../../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - По сообщению ASRP, 11 сентября 2025 года команда показала деморолик GFS на хакатоне Theta EuroCon в Берлине. В отчёте нет сведений о победе. (с оговоркой) <sub>[public-claims.gfs-presented-hackathon-2025](../../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
