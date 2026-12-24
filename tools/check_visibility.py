@@ -27,8 +27,8 @@ LEAKS = [
     # phone forms without brackets: 8 + spaced groups, local dashed groups, dotted international
     ("phone-spaced", re.compile(r"(?<![\w/.-])(?:8[ -]\d{3}[ -]\d{3}[ -]?\d{2}[ -]?\d{2}|\d{3}-\d{3}-\d{2}-\d{2}|\+\d{1,3}\.\d{2,4}\.\d{3,4}\.\d{3,4})(?![\w-])")),
     ("email", re.compile(r"[\w.+-]+[@＠][\w-]+(?:\.[\w-]+)*\.[a-z]{2,}", re.I)),
-    # obfuscated address: bracketed at/dot words, or plain at + dot words
-    ("email-obf", re.compile(r"(?i)[\w.+-]+(?:\s?[\[({]\s?at\s?[\])}]\s?[\w-]+(?:(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+)*|\s+at\s+[\w-]+(?:\s+dot\s+[\w-]+)+)")),
+    # obfuscated address: bracketed at word and a dotted host, or plain at + dot words
+    ("email-obf", re.compile(r"(?i)[\w.+-]+(?:\s?[\[({]\s?at\s?[\])}]\s?[\w-]+(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+(?:(?:\.|\s?[\[({]\s?dot\s?[\])}]\s?)[\w-]+)*|\s+at\s+[\w-]+(?:\s+dot\s+[\w-]+)+)")),
     ("messenger", re.compile(r"(?i)(?<![\w.-])(?:t\.me|telegram\.me|wa\.me|api\.whatsapp\.com)/[\w+@./?=&%-]+")),
     # a bare IIN: YYMMDD + century/sex digit 1-6 + 5 digits, not inside a longer token, number or DOI
     ("iin-bare", re.compile(r"(?<![\w.:/#+-])\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\d|3[01])[1-6]\d{5}(?![\w-]|[.,]\d)")),
