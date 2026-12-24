@@ -1,5 +1,8 @@
 """Sidecar -> edge journal converter (tools/vnext_switch.py). Isolated temp git repo; the memory files are not opened."""
+import contextlib
 import datetime
+import io
+import json
 import subprocess
 import sys
 import tempfile
@@ -438,9 +441,123 @@ class RoundTrip(Base):
     def test_write_refused_inside_brain_and_switch(self):
         self.assertTrue(sw.inside_brain(self.root, self.root / "brain" / "x.jsonl"))
         self.assertFalse(sw.inside_brain(self.root, self.root / "out.jsonl"))
-        self.assertEqual(sw.main(["--root", str(self.root), "--switch"]), 2)
-        self.assertEqual(sw.main(["--root", str(self.root), "--link-sha", SHA, "--write",
-                                  str(self.root / "brain/vnext-edge-events.jsonl")]), 2)
+        self.assertEqual(sw.main(["--root", str(self.root), "--link-sha", SHA, "--recorded", REC, "--write",
+                                  str(self.root / "brain/other.jsonl")]), 2)
+
+
+class WriteJournal(Base):
+    def _repo(self):
+        put(self.root, "e", [stmt()], [row()])
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "update-ref", "refs/remotes/origin/main", sha)
+        return sha
+
+    def test_write_without_path_creates_the_journal_once(self):
+        sha = self._repo()
+        a = ["--root", str(self.root), "--write", "--recorded", REC, "--link-sha", sha]
+        self.assertEqual(sw.main(a), 0)
+        j = self.root / ve.JOURNAL
+        self.assertEqual(len(j.read_text().splitlines()), 1)
+        before = j.read_bytes()
+        self.assertEqual(sw.main(a), 2)  # append-only: never rewritten
+        self.assertEqual(j.read_bytes(), before)
+
+
+class ImportSidecar(Base):
+    def _repo(self, flag="vnext", late_rows=None, journal=True):
+        put(self.root, "e", [stmt(also=(SB,))], [row()])
+        (self.root / "brain/vnext/e.yaml").write_text(yaml.safe_dump({"metadata": {"entity": "e"}, "statements": [stmt(also=(SB,))]}))
+        (self.root / "rules").mkdir()
+        (self.root / "rules/vnext-switch.yaml").write_text(f"canonical: {flag}\n")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "v")
+        c = self.conv()
+        if journal:
+            (self.root / ve.JOURNAL).write_text("".join(json.dumps(e) + "\n" for e in c["events"]))
+        git(self.root, "rm", "-rq", "brain/vnext-support")
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "switch")
+        late = self.root.parent / (self.root.name + "-late")
+        late.mkdir(exist_ok=True)
+        f = late / "e.yaml"
+        f.write_text(sw.dump_sidecar("e", late_rows or [row(slot="also", pos=0, sid=SB, support="partial")]), encoding="utf-8")
+        (self.root / "brain/vnext-support").mkdir()
+        (self.root / "brain/vnext-support/e.yaml").write_bytes(f.read_bytes())
+        git(self.root, "add", "-A")
+        git(self.root, "commit", "-q", "-m", "late sidecar")
+        sha = subprocess.run(["git", "-C", str(self.root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        git(self.root, "rm", "-rq", "brain/vnext-support")
+        git(self.root, "commit", "-q", "-m", "drop")
+        return f, sha
+
+    def run_import(self, f, sha, rebuilt):
+        old = sw.__dict__.get("vc")
+        import vnext_corpus as vc
+        orig = vc.write
+        vc.write = lambda root: rebuilt.append(root) or []
+        try:
+            with contextlib.redirect_stdout(io.StringIO()) as out:
+                rc = sw.main(["--root", str(self.root), "--import-sidecar", str(f), "--link-sha", sha, "--recorded", REC])
+        finally:
+            vc.write = orig
+        return rc, out.getvalue()
+
+    def test_appends_events_and_rebuilds_copy(self):
+        f, sha = self._repo()
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, len(rebuilt)), (0, 1), out)
+        after = j.read_bytes()
+        self.assertTrue(after.startswith(before))
+        new = [json.loads(x) for x in after[len(before):].decode().splitlines()]
+        self.assertEqual(len(new), 1)
+        e = new[0]
+        self.assertEqual((e["slot"], e["position"], e["support"], e["recorded"]), ("also", 0, "partial", REC))
+        self.assertEqual(e["source"], "brain/vnext-support/e.yaml:4")
+        self.assertTrue(e["link"].endswith(f"/blob/{sha}/brain/vnext-support/e.yaml#L4"))
+        rows, errs = ve.parse(after)
+        self.assertEqual(errs + ve.validate(rows, TODAY), [])
+
+    def test_taken_id_gets_a_suffix(self):
+        f, sha = self._repo(late_rows=[row(support="partial")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 0, out)
+        ids = [json.loads(x)["id"] for x in (self.root / ve.JOURNAL).read_text().splitlines()]
+        self.assertEqual(ids, ["vs.e.one.source0", "vs.e.one.source0.2"])
+
+    def test_refused_failures_write_nothing(self):
+        f, sha = self._repo(late_rows=[row(slot="also", pos=0, sid=SB), row(rev="r-nowhere")])
+        j = self.root / ve.JOURNAL
+        before = j.read_bytes()
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt, j.read_bytes()), (1, [], before), out)
+        self.assertIn("row failed", out)
+
+    def test_refused_when_file_differs_from_the_pinned_commit(self):
+        f, sha = self._repo()
+        f.write_text(f.read_text() + "# edited\n")
+        rebuilt = []
+        rc, out = self.run_import(f, sha, rebuilt)
+        self.assertEqual((rc, rebuilt), (1, []), out)
+        self.assertIn("must equal brain/vnext-support/e.yaml", out)
+
+    def test_refused_before_the_switch(self):
+        f, sha = self._repo(flag="v2")
+        before = (self.root / ve.JOURNAL).read_bytes()
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual((rc, (self.root / ve.JOURNAL).read_bytes()), (1, before), out)
+        self.assertIn("canonical: v2", out)
+
+    def test_refused_invalid_sidecar(self):
+        f, sha = self._repo(late_rows=[row(support="bogus")])
+        rc, out = self.run_import(f, sha, [])
+        self.assertEqual(rc, 1, out)
+        self.assertIn("ERROR", out)
 
 
 if __name__ == "__main__":
