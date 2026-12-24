@@ -109,7 +109,7 @@ Not for outside use (status: stated): The agricultural study record outlines the
 
 Not for outside use (status: stated): Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises, 2 of them rest only on E0–E1; core 35 (7 on the source's own text); 5 failed the strict check.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-21 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -159,7 +159,7 @@ Not for outside use (status: stated): The agricultural study record treats the p
 
 Not for outside use (status: stated): Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP's own; appraised 15 (read: full-text 15; source level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-07 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
