@@ -12,10 +12,11 @@ Enforcement: `rules/visibility.yaml: enforce: true` (set by the migration PR, AD
 check only reports. V5 needs the secret MEMORY_DENY_KEY; without it V5 is skipped with a warning (owner decision 2026-12-21: no key will
 exist). VIS_REQUIRE_KEY=1 turns a missing key into an error; no CI template sets it.
 """
-import hashlib, hmac, json, os, re, subprocess, sys, unicodedata
+import functools, hashlib, hmac, json, os, re, subprocess, sys, unicodedata
 from pathlib import Path
 import yaml
 
+Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the same safe loader, in C where it is built in
 ROOT = Path(__file__).resolve().parent.parent
 CLASSES = ("public", "internal", "closed")
 
@@ -60,12 +61,12 @@ from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
 
 
 def ld(p):
-    return yaml.safe_load(p.read_text()) if p.exists() else None
+    return yaml.load(p.read_text(), Loader) if p.exists() else None
 
 
 def front(t):
     m = re.match(r"---\n(.*?)\n---\n", t, re.S)
-    return (yaml.safe_load(m.group(1)) or {}) if m else {}
+    return (yaml.load(m.group(1), Loader) or {}) if m else {}
 
 
 def norm(s):
@@ -150,7 +151,7 @@ def copy_strings(root):
     for f in sorted(base.glob("*.yaml")):
         rel = str(f.relative_to(root))
         try:
-            d = yaml.safe_load(f.read_text())
+            d = yaml.load(f.read_text(), Loader)
         except (ValueError, yaml.YAMLError, UnicodeDecodeError):
             yield rel, None, "unparseable sidecar (cannot be scanned)", False, False
             continue
@@ -197,7 +198,7 @@ def sidecar_strings(root):
                         except ValueError:
                             yield f"{rel}:{n}", None, "unparseable sidecar line (cannot be scanned)"
                 else:
-                    d = yaml.safe_load(f.read_text()) or {}
+                    d = yaml.load(f.read_text(), Loader) or {}
                     if not isinstance(d, dict):
                         d = {"value": d}
                     recs = [("header", {k: v for k, v in d.items() if k not in ("rows", "theses")})]
@@ -238,7 +239,7 @@ def _all_strings(o):
 
 def _node_strings(text):
     """Every scalar of a YAML text as written, unescaped: also under a key that a later duplicate or an override replaces."""
-    seen, todo = set(), list(yaml.compose_all(text, Loader=yaml.SafeLoader))
+    seen, todo = set(), list(yaml.compose_all(text, Loader=Loader))
     while todo:
         n = todo.pop()
         if n is None or id(n) in seen:
@@ -258,7 +259,7 @@ def file_strings(path, name):
         text = path.read_text(encoding="utf-8")
         lines = [(f"{name}:{n}", line) for n, line in enumerate(text.splitlines(), 1)]
         if path.suffix in (".yaml", ".yml"):
-            parsed = [(name, s) for x in yaml.safe_load_all(text) for s in _all_strings(x)]
+            parsed = [(name, s) for x in yaml.load_all(text, Loader) for s in _all_strings(x)]
             parsed += [(name, s) for s in _node_strings(text)]
         elif path.suffix == ".json":
             parsed = [(name, s) for s in _all_strings(json.loads(text, object_pairs_hook=list))]
@@ -312,7 +313,7 @@ def _facts_at(root, commit):
     out = []
     for name in git("ls-tree", "--name-only", commit, "brain/facts/").stdout.split("\n"):
         if name.endswith(".yaml"):
-            out += (yaml.safe_load(git("show", f"{commit}:{name}").stdout) or {}).get("facts") or []
+            out += (yaml.load(git("show", f"{commit}:{name}").stdout, Loader) or {}).get("facts") or []
     return out
 
 
@@ -385,6 +386,11 @@ def mask(s):
 
 
 def leaks_in(text, allowed_amount=False):
+    return [(name, s) for name, s in _leaks(text) if not (allowed_amount and name.startswith("amount"))]
+
+
+@functools.lru_cache(maxsize=1 << 18)  # the same lines stand in several generated files, and tests check many copies of the tree
+def _leaks(text):
     out = []
     for name, rx in LEAKS:
         for m in rx.finditer(text):
@@ -395,10 +401,8 @@ def leaks_in(text, allowed_amount=False):
                 continue
             if name == "card" and re.fullmatch(r"000\d-\d{4}-\d{4}-\d{3}[\dX]", s):  # ORCID iD (0000-000x-…), not a card
                 continue
-            if name.startswith("amount") and allowed_amount:
-                continue
             out.append((name, s))
-    return out
+    return tuple(out)
 
 
 class Tree:
@@ -503,16 +507,17 @@ def check(root, deny=None, key=None):
     extra += sorted((t.root / "graph").glob("*")) if (t.root / "graph").exists() else []
     amounts = Amounts(t.root)
     for p in list(t.pages()) + [p for p in extra if p.is_file()]:
+        name = rel(p)
         entry = None  # views/corrections.md: the fact id of the entry a line belongs to
         for n, line in enumerate(p.read_text(errors="ignore").splitlines(), 1):
             ok = VIS_OK.search(line)
             # docs/data, docs/graph and docs/facts are serialisations of public facts, whose amounts are gated at fact level (amount_public)
-            export = rel(p).startswith(("docs/data/", "docs/graph/", "docs/facts/"))
-            if rel(p) in ("views/corrections.md", "views/ru/corrections.md"):
+            export = name.startswith(("docs/data/", "docs/graph/", "docs/facts/"))
+            if name in ("views/corrections.md", "views/ru/corrections.md"):
                 if line.startswith("#"):
                     entry = (re.match(r"### `([^`]+)` ", line) or [None, None])[1]
                 export = _amounts(line) <= amounts.ids.get(entry, set())
-            texts.append((f"{rel(p)}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
+            texts.append((f"{name}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
     for where, k, sv, amount_ok, closed in scanned:
         if k is None:
