@@ -1000,7 +1000,9 @@ def index_page(D: dict, key: str, lang: str) -> str:
             e = E[p["id"]]
             cav = T(" — title of the work, not a clinical validation", " — название работы, а не клиническая валидация") \
                 if re.search(r"clinical|validat|валидац", e["name"], re.I) else ""
-            meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{fref(p['yfact'], frm)}" if p["year"] else "",
+            # a year whose fact is `open` is disputed between sources: never print it as settled
+            unsettled = T(" (year not settled)", " (год не согласован)") if p["yfact"] and p["yfact"].get("status") == "open" else ""
+            meta = " · ".join(x for x in (gw[p['glyph']], f"{p['year']}{unsettled}{fref(p['yfact'], frm)}" if p["year"] else "",
                                           f"[{doi_t(p['doi'])}](https://doi.org/{p['doi']}){fref(p['dfact'], frm)}") if x)
             meta += related_osf_record(p['dfact'], lang)
             work = page_link(frm, e, lang, full=bool(e.get("_venue")))
