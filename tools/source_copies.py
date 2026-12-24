@@ -36,7 +36,7 @@ REDACTION = "r1"  # version of redact(); named in the index
 TAKE_OUT = [(n, re.compile(rx, re.I)) for n, rx in (
     ("email", r"[\w.+-]+\s?(?:@|\[at\]|\(at\))\s?[\w-]+(?:(?:\.|\s?\[dot\]\s?|\s?\(dot\)\s?|\sdot\s)[\w-]+)+|[\w.+-]+\sat\s[\w-]+(?:\s(?:dot|\[dot\]|\(dot\))\s[\w-]+)+"),
     ("messenger", r"(?:https?://)?(?:www\.)?(?:t\.me|wa\.me|telegram\.me|vk\.com|instagram\.com|facebook\.com|discord\.gg)/\S+"
-                  r"|\b(?:whatsapp|telegram|viber|skype|instagram)\b(?:\s*:\s*@?[\w.+()-]{4,}|\s+(?=[@+\d])@?[+\w()][\w ()-]{5,}\d|\s+@\w[\w.]+)|\bsignal\s*:?\s+\+\d[\d ()-]{7,}\d"),
+                  r"|\b(?:whatsapp|telegram|viber|skype|instagram)\b(?:\s*:\s*(?=[@+\d]|\w*_)@?[\w.+()-]{4,}|\s+(?!\d{1,3}(?: \d{3})+\b)\+?\d(?:[ ()-]*\d){8,}|\s+@\w[\w.]+)|\bsignal\s*:?\s+\+\d[\d ()-]{7,}\d"),
     ("handle", r"(?<![\w/.])@[a-z_][\w.]{2,}"),
     ("address query", r"(?<=\w)\?[\w.%-]+=[^\s)\]]*"),
     ("birth date", r"\b(?:born|date of birth|dob|дата рождения|родил(?:ся|ась))\b(?!\W*(?:between|before|after))\W{0,3}(?:on\s|in\s)?[\w ,./-]{0,20}?\d{4}|\b\d{1,2}\.\d{1,2}\.\d{4}\s?г\.\s?р\."),

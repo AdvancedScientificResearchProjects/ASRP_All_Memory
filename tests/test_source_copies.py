@@ -107,7 +107,7 @@ class Redaction(unittest.TestCase):
     def test_evidence_stays(self):
         for s in ("EEG signal processing was used", "signal-to-noise ratio", "signal amplitude 2020", "Signal analysis", "Telegram channels", "a skype-based protocol",
                   "peaked at 9.5 Hz", "at p.001", "at 0.05 level", "at 10.5 kHz", "shown at Fig.2", "published at doi.org", "born between 2001 and 2003",
-                  "signal 12 dB at 40 Hz", "the Instagram study"):
+                  "signal 12 dB at 40 Hz", "the Instagram study", "Telegram: channels spread the news", "Viber 5 000 000 users"):
             self.assertEqual(C.take_out(s, {}), s)
         s = "n = 355, 2020-07-17, 10.3389/fpsyg.2020.01746, 0009-0004-6680-7349, 1 234 567, p < 0.001, 16.5 %, looked at the data. In 2020 we"
         self.assertEqual(C.take_out(s, {}), s)
