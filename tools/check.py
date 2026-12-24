@@ -26,6 +26,7 @@ unset)"), conflicts_index prints "conflicts_index skipped: no base history (shal
 (developer speed); `--with-tests` adds (1). Any other flag after `--schema` is an error (exit 2). Recursion guard: the tests
 run with ASRP_CHECK_IN_PYTEST=1; with that value the extras are off, so tests that call check.py do not start the suite again.
 The suite also gets ASRP_FULL_SUITE=1: schema() called by a test then skips the test modules that the suite runs itself.
+When (1) follows, the schema checks do not start those modules either: each of them runs once.
 Timings are printed per step.
 
 Text check prints, per sentence: violated speech rules (rules/speech.yaml) with the honest wording, and for every
@@ -479,7 +480,8 @@ def nested_tests(pattern):
     return subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-p", pattern], cwd=ROOT).returncode
 
 
-def schema():
+def schema(nested=True):
+    """`nested=False`: the caller runs the full suite right after, so the test modules of nested_tests() are not started twice."""
     import check_quotations
     import source_links
     citations = {}
@@ -675,7 +677,7 @@ def schema():
     cerr, ncon = conflicts(fids, fext, fvis)
     err.extend(cerr)
     if not err:
-        if nested_tests("test_fact_metadata.py"):
+        if nested and nested_tests("test_fact_metadata.py"):
             err.append("ADR-0010 fact metadata checks failed")
         # ADR-0014 whole-corpus round trip: vnext_corpus.check below (tests/test_migrate_vnext_corpus.py shares its file set)
         import check_constraints
@@ -708,16 +710,16 @@ def schema():
     gerr, gwarn = grounds_state.verify(ROOT)
     err.extend(gerr)
     warn.extend(gwarn)
-    if nested_tests("test_grounds*.py"):
+    if nested and nested_tests("test_grounds*.py"):
         err.append("grounds graph checks failed")
     import check_properties  # ADR-0017: typed properties of applications, courses, studies
     err.extend(f"properties: {msg}" for msg in check_properties.check(ROOT))
     agenda_tests = ROOT / "tests/test_research_agenda.py"
     if subprocess.run([sys.executable, "-IBS", str(agenda_tests)], cwd=ROOT).returncode:
         err.append("research agenda checks failed")
-    if nested_tests("test_history_routes.py"):
+    if nested and nested_tests("test_history_routes.py"):
         err.append("study and hypothesis history checks failed")
-    if nested_tests("test_evolution.py"):
+    if nested and nested_tests("test_evolution.py"):
         err.append("evidence replay checks failed")
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
@@ -878,7 +880,7 @@ def main(a):
         if set(a) - {"--schema", "--with-tests"}:
             print("usage: check.py --schema [--with-tests] | --cites | FILE... | -", file=sys.stderr)
             return 2
-        rc = schema()
+        rc = schema(nested="tests" not in ci_plan(a, os.environ))
         sys.stdout.flush()
         extra = ci_extras(a)
         for e in extra:

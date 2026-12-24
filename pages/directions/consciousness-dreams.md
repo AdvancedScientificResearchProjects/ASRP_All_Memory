@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Directions](README.md) › **Consciousness and dreams**
 
-> Neuron `consciousness-dreams` · kind `direction` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted) (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `consciousness-dreams` · kind `direction` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-24, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#consciousness-and-dreams-direction--consciousness-dreams) · [research context](#research-context)
 

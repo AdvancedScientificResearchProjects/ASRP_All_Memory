@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Ideas](README.md) › **Dream synchronisation (Banchenko mnemonics)**
 
-> Neuron `mnemonic-dream-synchronization` · kind `idea` · 1 public facts (0 documented, 1 stated, 0 open, 0 refuted) in [`brain/facts/mnemonic-dream-synchronization.yaml`](../../brain/facts/mnemonic-dream-synchronization.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `mnemonic-dream-synchronization` · kind `idea` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/mnemonic-dream-synchronization.yaml`](../../brain/facts/mnemonic-dream-synchronization.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

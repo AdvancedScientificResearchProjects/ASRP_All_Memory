@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.media documents - articles and interviews as a knowledge corner**
 
-> Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted) in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-documents` · kind `work` · 33 public facts (0 documented, 33 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/media-documents.yaml`](../../brain/facts/media-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpmedia-documents--media-documents)
 

@@ -7,7 +7,7 @@
 
 # Patent specialist brief
 
-These records are marked external ok or caveat. Keep the caveats when quoting them.
+These records are marked external ok or caveat: ok = may be said outside as written; caveat = may be said only with its caveat. Keep the caveats when quoting them.
 
 Numbers, stages and dates below come only from facts sourced to the Patents Hub (`sources/legal/patents-hub`).
 
