@@ -67,11 +67,12 @@ def validate_subject(e, prior):
     require(pattern.fullmatch(e["claim"]) and kind in allowed, "event does not fit the subject")
     needs_target = {"target"} if kind in {"revised", "corrected", "superseded"} else set()
     require(set(e) <= SUBJECT_FIELDS | own | needs_target, "field does not belong to this subject")
-    require(all(a["date"] <= e["date"] for a in prior), "event before its predecessor")
     require(SHA256.fullmatch(e["revision"]), "revision must be a sha256 of the definition")
     require(prior or kind in {"rated", "predicted"}, "history must start with rated or predicted")
     cancelled = {a["target"] for a in prior if a["event"] == "corrected"}
     active = [a for a in prior if a["id"] not in cancelled]
+    # A cancelled event and its correction set no floor: the right outcome keeps its real date.
+    require(all(a["date"] <= e["date"] for a in active if a["event"] != "corrected"), "event before its predecessor")
     if kind == "rated":
         raters = e["raters"]
         require(isinstance(raters, list) and len(raters) >= 2 and all(

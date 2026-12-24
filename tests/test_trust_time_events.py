@@ -128,6 +128,8 @@ class Subjects(unittest.TestCase):
         validate([PREDICTED, done])
         validate([PREDICTED, done, hyp(3, "corrected", target="2"), hyp(4, "resolved", outcome="undetermined")])
         validate([PREDICTED, hyp(2, "superseded", target="1")])
+        early = hyp(4, "resolved", outcome="came_true") | {"date": "2026-01-02"}
+        validate([PREDICTED, done, hyp(3, "corrected", target="2"), early])  # the right outcome keeps its real date
         self.bad(done, reason="start with")
         self.bad(PREDICTED, hyp(2, "predicted", prediction_sha=V2), reason="new hypothesis")
         self.bad(PREDICTED, hyp(2, "resolved", outcome="maybe"), reason="outcome")
