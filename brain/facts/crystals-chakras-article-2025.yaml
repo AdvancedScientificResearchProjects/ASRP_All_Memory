@@ -19,20 +19,22 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.en-file-is-russian
-  claim: The file content.en.md of this article holds the Russian text (same 139 lines as content.ru.md, only link formatting
-    differs); no English translation of the article body exists in the hub, only the English title and description in metadata.
+  claim: 'The file content.en.md of this article holds the Russian text (141 lines: a two-line notice that the translation
+    is pending, then the text of content.ru.md, 139 lines, with different link formatting); no English translation of the
+    article body exists in the hub, only the English title and description in metadata.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:1
   also:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:1
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
   say_en: The 2025 crystals article exists only in Russian; an English version would have to be translated.
   say_ru: Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
-  supersedes: null
+  supersedes: crystals-chakras-article-2025.en-file-is-russian@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: recounted; the notice was missing.'
 - id: crystals-chakras-article-2025.thesis
   claim: The article says chakras should be read not as mystical vortices but as neuro-endocrine nodes (nerve plexuses plus
     endocrine glands), "energy" as measurable quantities (local electromagnetic fields, ultra-weak photon emission, resonant

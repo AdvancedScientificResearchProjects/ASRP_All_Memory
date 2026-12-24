@@ -2,19 +2,20 @@ entity: hyperbolic-field
 visibility: public
 facts:
 - id: hyperbolic-field.no-independent-replication
-  claim: The only publication on the field is the self-published article with DOI 10.66082/asrp-2026-003; its authors call
-    the conclusions preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter
-    is proprietary so external replication is not possible.
+  claim: The field results are published in a self-published article, DOI 10.66082/asrp-2026-003; its authors call the conclusions
+    preliminary, name small samples and the sign-flipped yeast cycle as fundamental limits, and the emitter is proprietary
+    so external replication is not possible.
   status: proven
   source: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: ok
   say_en: Results so far are preliminary, self-published, and not independently replicated.
   say_ru: Результаты предварительные, самоопубликованные и независимо не воспроизведены.
-  supersedes: null
+  supersedes: hyperbolic-field.no-independent-replication@2026-11-19
   origin: fill:G2
-  verified_by: provenance-auditor
+  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: "the only publication" goes beyond what was checked.'
 - id: hyperbolic-field.plasma-yeast-dependency
   claim: 'Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma
     README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import).'

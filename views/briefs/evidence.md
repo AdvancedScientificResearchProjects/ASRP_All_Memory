@@ -375,7 +375,7 @@ No fact documents independent replication.
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study</b> (1)</summary>
 
-- Clotting-time measurement, the biochemical panel and randomized blinding are not done; the A/B/C order is fixed and there are no data yet. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Clotting-time measurement, the biochemical panel and randomized blinding are not done; there are no data for them, and the A/B/C order is fixed. (caveat) <sub>[hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
@@ -503,7 +503,7 @@ No fact documents independent replication.
 
 <details><summary><b>Banchenko Algorithm</b> (1)</summary>
 
-- The Banchenko Algorithm was published in March 2023. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
+- The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022. (caveat) <sub>[banchenko-algorithm.first-appearance](../../docs/facts/banchenko-algorithm.md#banchenko-algorithm.first-appearance)</sub>
 
 </details>
 
@@ -810,7 +810,7 @@ Arithmetic checks on published numbers. Agreement is not independent replication
 - **[depends on the analysis](../../tools/reproductions/aggregate/diagnostics.tsv#L2)** · For 19 independent uniform choices among three labels, 11 or more votes for a fixed label give p = 0.024072. Selecting the most frequent label gives p = 0.072215. These are conditional checks, not evidence of a physiological effect. [`hyperbolic-blood-plasma.reanalysis-selection`](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-selection) · [code](../../tools/reproductions/aggregate/reproduce.py)
 - **[no](../../tools/reproductions/aggregate/results.tsv#L8)** · The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072). The cause of the difference is unknown. These are model choices on images, not direct coagulation measurements. [`hyperbolic-blood-plasma.reanalysis-tail`](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.reanalysis-tail) · [code](../../tools/reproductions/aggregate/reproduce.py)
 - **[yes](../../tools/reproductions/yeast/dependence.tsv#L3)** · The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all 398 rows, so their agreement is not independent confirmation. [`hyperbolic-saccharomyces.reanalysis-correlation`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-correlation) · [code](../../tools/reproductions/yeast/reproduce.py)
-- **[depends on the analysis](../../tools/reproductions/yeast/results.tsv#L19)** · The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label assignments give +82.81%. This is not a rate measurement. [`hyperbolic-saccharomyces.reanalysis-count`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [code](../../tools/reproductions/yeast/reproduce.py)
+- **[depends on the analysis](../../tools/reproductions/yeast/results.tsv#L19)** · The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give +82.81%; the 377 fields that also have a record in the blind AI scoring file give +84.04%. This is not a rate measurement. [`hyperbolic-saccharomyces.reanalysis-count`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-count) · [code](../../tools/reproductions/yeast/reproduce.py)
 - **[depends on the analysis](../../tools/reproductions/yeast/mix.tsv#L2-L4)** · The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under common class weights. Both use the same observations. The direction depends on composition. [`hyperbolic-saccharomyces.reanalysis-mix`](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.reanalysis-mix) · [code](../../tools/reproductions/yeast/reproduce.py)
 - **[insufficient data](../../tools/reproductions/qtdsa/results.tsv#L20)** · The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings. [`qtdsa.reanalysis-readout`](../../docs/facts/qtdsa.md#qtdsa.reanalysis-readout) · [code](../../tools/reproductions/qtdsa/reproduce.py)
 - **[yes](../../tools/reproductions/aggregate/results.tsv#L34)** · The control report publishes z = 0.916. Recalculation from the reported score, mean and SD gives z = 0.915995. The image score falls within the control range and cannot establish origin. [`uap-reverse-engineering.reanalysis-score`](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-score) · [code](../../tools/reproductions/aggregate/reproduce.py)

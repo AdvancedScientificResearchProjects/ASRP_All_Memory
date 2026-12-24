@@ -306,20 +306,27 @@ facts:
   claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
     consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
     are not recorded.'
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  source: sources/knowledge/arcanum12th-documents/knowledge/hub.md:267
   say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
     consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
     are not recorded.'
   say_ru: 'arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: partly
     143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
-  note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
+  note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13). New version
+    2026-12-24: pointer: the first line of the README holds no count.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.k-checks@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:37
+  verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.k-claims
   claim: 'Hub claim registry of arcanum12th-documents: 48 claims; 20 passed the semantic check by a second agent, 28 failed
     and stay open; memory holds 19 passing claims as facts and routes 1 to the owner (commerce, money, IP, legal, people).'
@@ -594,15 +601,20 @@ facts:
     gland is tied to Ajna and 'true vision' in the 2020 teaching.
   say_ru: Карта «чакра — сплетение — железа» дана в статье о кристаллах как гипотеза собственным голосом, а эпифиз связан
     с Аджной и «истинным видением» в учении 2020 года.
-  note: Hub claim arcanum12th-documents:c-chakra-gland-map (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  note: 'Hub claim arcanum12th-documents:c-chakra-gland-map (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the hub registry marks this
+    narrowed claim as needing re-verification.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-chakra-gland-map@2026-12-09
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.kc-asrp-self-description-varies
   claim: 'When ASRP is named, it is described differently from text to text: a transatlantic research infrastructure for AI,
     blockchain and consciousness research, a transatlantic holding of companies, a company developing educational projects,
@@ -642,24 +654,29 @@ facts:
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-lm-studio-guide-twice
   claim: The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing
-    claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself
-    a draft.
+    claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves
+    drafts.
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2492
   say_en: The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing
-    claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; the Russian text labels itself
-    a draft.
+    claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves
+    drafts.
   say_ru: Руководство по LM Studio существует как два документа (английский и русский) с одной миссией, одним утверждением
-    по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; русский текст
-    называет себя черновиком.
-  note: Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+    по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; оба текста называют
+    себя черновиками.
+  note: 'Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the English text is marked
+    Draft too; the hub claim still names only the Russian one.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: arcanum12th-documents.kc-electronics-lessons-unsourced
   claim: The five electronics lessons state standard textbook facts (bit and byte, protocols, I2C, flip-flops and the RS latch)
     against unidentified sources — numbered markers with no reference list, one video file, or nothing — and the RS-latch

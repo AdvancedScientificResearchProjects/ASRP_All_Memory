@@ -25,13 +25,14 @@ The channel publishes: its newest video at the check was dated 2026-06-07.
 
 ### `youtube-asrptech.main-reach`
 
-YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked); unique long-form content (lectures, collabs such as Enigma) that lives nowhere else.
+YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 videos, 27K views (stated, 2026-Q2, not re-measured, start date not checked).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-06-30 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L174
 - **Say (EN):** ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
+- **Replaces:** `youtube-asrptech.main-reach@2026-06-30`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

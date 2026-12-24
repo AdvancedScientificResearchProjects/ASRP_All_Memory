@@ -25,15 +25,16 @@ A public site is online with a catalogue of three works and no creation records;
 
 ### `asrp-art.printed-mention-2024`
 
-First print mention of ASRP.art: article 'Awakening of art: creativity through lucid dreams...' in the magazine 'Russkaya Galereya XXI' no. 6/2024, pp. 67-69 (panor.ru).
+The article 'Awakening of art: creativity through lucid dreams...' appeared in the magazine 'Russkaya Galereya XXI' no. 6/2024, pp. 66-69 (panor.ru). The published annotation names ASRP; whether the text names ASRP.art was not checked.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2024 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP.art was first mentioned in print in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 67-69).
-- **Говорить (RU):** Первое печатное упоминание ASRP.art — журнал «Русская галерея XXI» №6/2024, стр. 67-69.
+- **Say (EN):** An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 66-69).
+- **Говорить (RU):** Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» №6/2024, стр. 66–69.
+- **Replaces:** `asrp-art.printed-mention-2024@2024`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-art.prototype-and-podcast-stated-2026-11-17"></a>

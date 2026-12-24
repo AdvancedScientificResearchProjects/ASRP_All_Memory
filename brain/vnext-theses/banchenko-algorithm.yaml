@@ -2,12 +2,12 @@ format: asrp.memory/vnext-theses-1
 entity: banchenko-algorithm
 statements:
 - statement: banchenko-algorithm.first-appearance
-  revision: e3075dfc52c9e2c21ad50ccae12ebb62f33f32ff8fef6f693a48cbbdba20029b
+  revision: 88cb3d449f7ace52631faec533937966b4bb803c64ed00f12b2bb64ad8dbdfd4
   theses:
   - id: banchenko-algorithm.first-appearance#t1
-    text_en: The Banchenko Algorithm is first documented in the paper in Brain and Nerves of 2023-03-24.
+    text_en: The Banchenko Algorithm is first documented in the paper in Brain and Nerves, which the publisher dates 2023-03-24 and Crossref lists under issue year 2022 (open conflict).
   - id: banchenko-algorithm.first-appearance#t2
-    text_en: The paper had 18 participants, and 7 reached lucid dreams per the 2023 market article.
+    text_en: The paper had 18 participants, and 7 reached lucid dreams, two of them shortly after the course.
   - id: banchenko-algorithm.first-appearance#t3
     text_en: The ASRP.media article about the algorithm is dated 2023-09-15.
   - id: banchenko-algorithm.first-appearance#t4

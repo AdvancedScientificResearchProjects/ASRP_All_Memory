@@ -105,38 +105,46 @@ facts:
     and says the method needs no prior training and can be combined with everyday duties; it ends with "benefits for your
     physical and psychological well-being" and the title says "positive impact on health".'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
   source: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1-17
   as_of: '2023-09-15'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
-  say_en: The induction method is described publicly as seven daily components (routine, diet, breathing, movement, hand and
+  say_en: The induction method is described publicly as seven components (daily routine, diet, breathing, movement, hand and
     visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
-  say_ru: Метод индукции публично описан как семь ежедневных компонентов (режим, питание, дыхание, движение, упражнения для
-    рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
-  supersedes: null
+  say_ru: Метод индукции публично описан как семь компонентов (режим дня, питание, дыхание, движение, упражнения для рук и
+    зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
+  supersedes: asrp-media-2023-lucid-wave.algorithm-explainer@2023-09-15
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: only the routine is called daily.'
 - id: asrp-media-2023-lucid-wave.prestigious-journal-wording
   claim: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British scientific
     journal 'Brain and Nerves'"; tproger texts say "an article from a British journal". The paper is in the journal Brain
     and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access publisher's
     journal; "prestigious" is the article's own adjective.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
   also:
-  - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:29
+  - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:33
   as_of: '2023-09-11'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
   say_en: Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British
     journal".
   say_ru: Говорить «опубликовано в журнале Brain and Nerves (OAText; год выпуска по Crossref — 2022)»; не говорить «престижный
     британский журнал».
-  supersedes: null
+  supersedes: asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: pointer :29 -> :33.'
 - id: asrp-media-2023-lucid-wave.dream-dictionary-bot
   claim: The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary that stores dreams,
     keeps statistics, compares a user's dreams with those of other users and shows shared symbols; it says the bot "can also

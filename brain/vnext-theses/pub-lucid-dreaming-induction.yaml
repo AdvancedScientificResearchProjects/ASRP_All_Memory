@@ -134,14 +134,14 @@ statements:
   - id: pub-lucid-dreaming-induction.ninety-ten-base-unstated#t5
     text_en: The participant shares reported in connection with Figure 4 cannot be recomputed from the lucid-dreaming induction paper.
 - statement: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured
-  revision: 7fd5d7d9063244ab464cb33b23f4405dc88ce261a7226986be353d1e7e93a3e6
+  revision: e3a3d3b61df8e90d2489180f27699d4a94ebfc70620b6a594affdbbdc16698cf
   theses:
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t1
     text_en: The paper states twelve hypotheses.
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t2
     text_en: The paper's hypotheses include pineal calcification, endogenous DMT and melatonin, visual after-image work, interhemispheric finger exercises, and a low-sugar diet.
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t3
-    text_en: The paper's hypotheses include chlorella/spirulina and methylmercury, daylight plus red light, and reality checks.
+    text_en: "The paper's hypotheses include the vascular pattern of brain blood supply (squeezing the left hand to recall dreams), chlorella/spirulina and methylmercury, daylight plus red light, and reality checks."
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t4
     text_en: The paper presents 10,000 steps forward as a hypothesis topic.
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t5
@@ -157,10 +157,10 @@ statements:
   - id: pub-lucid-dreaming-induction.twelve-hypotheses-none-measured#t10
     text_en: The paper's discussion says 'Blood tests for hormone levels and general analysis did not reflect subsequent research results'.
 - statement: pub-lucid-dreaming-induction.routine-components
-  revision: 43ac32ecbd7ebdf2e8af8b9b1d86f1d7f02204d588c135950194d309d565c813
+  revision: 0436b7d3fc530abb670bf303f5f4583309f01fecbd0c769cee89289db8149d55
   theses:
   - id: pub-lucid-dreaming-induction.routine-components#t1
-    text_en: The paper lists breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, and a handwritten dream journal with markers, mandalas and text as parts of the routine.
+    text_en: "The paper lists breathing practices (hyperventilation followed by deep breaths), hand exercises, a diet without sugar with raw chocolate, spirulina and chlorella, a daily schedule, and a dream journal with markers, mandalas and text as parts of the routine."
   - id: pub-lucid-dreaming-induction.routine-components#t2
     text_en: The paper lists 10,000 steps forward as part of the routine.
   - id: pub-lucid-dreaming-induction.routine-components#t3
@@ -168,7 +168,7 @@ statements:
   - id: pub-lucid-dreaming-induction.routine-components#t4
     text_en: The paper lists red light before sleep, shared viewing of media with discussion, and visual exercises with negative after-images as parts of the routine.
   - id: pub-lucid-dreaming-induction.routine-components#t5
-    text_en: The paper lists an hourly ten-action reality check as part of the routine.
+    text_en: "The paper lists a ten-action reality check as part of the routine, hourly on the first two days, then every two and every three hours."
   - id: pub-lucid-dreaming-induction.routine-components#t6
     text_en: The paper lists daily self-measurements of 'subjective minute', 'subjective decimetre' and heart-rate to breathing-rate ratio as parts of the routine.
 - statement: pub-lucid-dreaming-induction.pwb-five-of-seven

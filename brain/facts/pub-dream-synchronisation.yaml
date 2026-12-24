@@ -75,20 +75,24 @@ facts:
   origin: agent:2026-11-20
 - id: pub-dream-synchronisation.train-example
   claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
-    dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member had described
-    a vivid train experience, and the paper concludes that the train 'also became a form of tag-meme'.
+    dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member "had a vivid
+    experience related to a train", and the paper concludes that the train 'also became a form of tag-meme'.
   status: proven
   source: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
-  say_en: One member told the group about a train journey; in the following month four of the eight dreamed of trains, seven
-    dreams in all, against one dream before.
-  say_ru: Один участник рассказал группе о поездке на поезде; в следующий месяц поезда приснились четверым из восьми, всего
-    семь снов против одного раньше.
-  supersedes: null
+  say_en: Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the eight
+    participants dreamed of trains, seven dreams in all, against one dream before.
+  say_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
+    четверым из восьми, всего семь снов против одного раньше.
+  supersedes: pub-dream-synchronisation.train-example@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: wording follows p. 11 ("had a vivid experience related to a train"); the table on p. 10 calls
+    it an "active discussed experience of one member". The paper does not call it a journey.'
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
 - id: pub-dream-synchronisation.own-alternative-explanation
   claim: 'The Results section names the alternative itself: ''the potential impact of dream recall training and an increase
     in discipline towards dream journaling over time should not be ruled out'', and the abstract says ''The systematic keeping

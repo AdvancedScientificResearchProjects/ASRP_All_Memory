@@ -17,7 +17,7 @@ statements:
   - id: asrp-media-2023-lucid-wave.nelin-interview#t6
     text_en: The attribution of the answers in "Exiting the sandbox" (2023-05-18) to another article's interviewee is identified as an editing or migration error.
 - statement: asrp-media-2023-lucid-wave.algorithm-explainer
-  revision: 779b0e13e61ae4785f79a5c07788398eadc2b2b14d2417d484b49e3276174ee8
+  revision: 13e1247ca4106cbcf42bac22d1f15def562ea1d1924c50c9c7095e0de8ad49bf
   theses:
   - id: asrp-media-2023-lucid-wave.algorithm-explainer#t1
     text_en: The explainer "The Banchenko Algorithm..." (2023-09-15) lists seven components of the method.
@@ -36,7 +36,7 @@ statements:
   - id: asrp-media-2023-lucid-wave.algorithm-explainer#t8
     text_en: The title of the explainer "The Banchenko Algorithm..." (2023-09-15) says "positive impact on health".
 - statement: asrp-media-2023-lucid-wave.prestigious-journal-wording
-  revision: 0a1f4e6f69c3af23c95ae291be51eb4e9801cc13b4072f2ecfe296c18f985861
+  revision: c5ddf393afab5b83dfbce69c147634f68f6cd07c2ab8fa6b2f3d41d2a6733d3e
   theses:
   - id: asrp-media-2023-lucid-wave.prestigious-journal-wording#t1
     text_en: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British scientific journal 'Brain and Nerves'".

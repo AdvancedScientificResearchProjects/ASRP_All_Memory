@@ -4,16 +4,21 @@ facts:
 - id: body-food-system.first-appearance
   claim: Body Food System is first documented by the US copyright TXu002116250 (2018-09-08); the first public text is the
     press item "Nutrition Based on Genetic Code" (dated 2021-10-07) which states that in 2018 ASRP developed the concept BFS
-    and links the copyright record; the term then appears in the titles of the lucid-dreams and extrasensory courses (2026).
+    and links the copyright record; the term is in a course title quoted in the ASRP.media interview of 2024-12-18 and in
+    the titles of the lucid-dreams and extrasensory courses (2026).
   status: proven
-  source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
+  source: sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
   as_of: '2021-10-07'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: Body Food System dates from 2018 and was publicly described in 2021.
   say_ru: Body Food System датируется 2018 годом, публично описана в 2021.
-  supersedes: null
+  supersedes: body-food-system.first-appearance@2021-10-07
   origin: sleep:B1
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+  note: 'New version 2026-12-24: pointer :21 -> :25; the course title is older than 2026.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: body-food-system.origin-answers-open-question
   claim: The study repo asked where the term "Body Food System" originates and found no source outside the course card; the
     origin is the 2018 copyright and the 2021-10-07 press item, so the term is an ASRP own concept (nutrigenetics-based nutrition),
@@ -21,14 +26,16 @@ facts:
   status: proven
   source: closed ASRP materials
   also:
-  - sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:21
+  - sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
   as_of: '2018-09-08'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: caveat
   say_en: Body Food System is an ASRP nutrition concept from 2018, separate from GFS.
   say_ru: Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.
-  supersedes: null
+  supersedes: body-food-system.origin-answers-open-question@2018-09-08
   origin: sleep:B1
+  note: 'New version 2026-12-24: pointer :21 -> :25.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: body-food-system.current-status
   claim: 'A nutrition concept: the ecosystem map lists it under active development and its roadmap puts a first version in
     a later phase; no product, service or data set is documented.'

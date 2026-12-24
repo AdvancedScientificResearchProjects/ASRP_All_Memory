@@ -290,7 +290,7 @@ statements:
   - id: asrp-press.kc-lucid-dream-body-health-claims#t6
     text_en: Banchenko's 2021 and 2024 interviews name no source for the claims about what lucid dreams can do for the body and health or for the expectation of treatment without drugs through sleep correction and lucid dreams.
 - statement: asrp-press.kc-dreams-carry-hidden-information
-  revision: b5dab48ea1cd84d4284ef8ca9f199df3bd71077f246183c6f1dafb7834f1697a
+  revision: 9a41b7b08df2648c4a29d806c9fc7c29c99f0ac21f043708a19b6ac8021085f4
   theses:
   - id: asrp-press.kc-dreams-carry-hidden-information#t1
     text_en: The idea that dreams carry information that can be decoded recurs in the corpus.
@@ -337,7 +337,7 @@ statements:
   - id: asrp-press.kc-finland-diet-story-unreferenced#t6
     text_en: The corpus gives no reference for the evidence on diet involving Finland.
 - statement: asrp-press.kc-dream-sync-lucid-result-diverges
-  revision: 17dcbe524cde5af757860e45a560851141e2e3638ababc42748997489df08e0b
+  revision: 47aede9ab702f29abc0b67a7d64da430a3b461fce5fff3cf2b9bafab19dc31b3
   theses:
   - id: asrp-press.kc-dream-sync-lucid-result-diverges#t1
     text_en: The 2023 column says dreams synchronised 'including lucid dreams'.
@@ -348,7 +348,7 @@ statements:
   - id: asrp-press.kc-dream-sync-lucid-result-diverges#t4
     text_en: The corpus characterises the 2023 column and the 2024 news item on lucid dreams as differing in emphasis and says both accounts can hold without contradiction.
 - statement: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
-  revision: 128a5f2c2aa806778fb4c3aab8073df952069a65386705a589006730862a988e
+  revision: 3a281a8c3f645a6f5932474b962cd5d63f774f30489c7ddd1da2c3ca18e66e2c
   theses:
   - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t1
     text_en: By number of citing documents, ASRP's Banchenko Algorithm study is the most-used source in the corpus.
@@ -371,10 +371,10 @@ statements:
   - id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things#t10
     text_en: The research hub records the Banchenko Algorithm study as using self-report.
 - statement: asrp-press.kc-implicit-science-catch-all
-  revision: b66c8889722dca8aee989809a52cb9a00b673443f4c164d3170c6ad29f4be54f
+  revision: 2d19d243ab8f51b56397d739361ab210ed49860b48b90f3cb7a402479538901a
   theses:
   - id: asrp-press.kc-implicit-science-catch-all#t1
-    text_en: '''Scientists say'' is the corpus''s most common basis beyond the texts'' own voice.'
+    text_en: "As of 9 December 2026 'Scientists say' is the corpus's most common basis beyond the texts' own voice."
   - id: asrp-press.kc-implicit-science-catch-all#t2
     text_en: In the corpus, 75 findings rest only on implicit sources such as unnamed 'latest scientific data', 'research shows' and 'American scientists'.
   - id: asrp-press.kc-implicit-science-catch-all#t3

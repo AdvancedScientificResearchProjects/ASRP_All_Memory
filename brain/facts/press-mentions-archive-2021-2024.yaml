@@ -375,17 +375,22 @@ facts:
     Lucid Dreaming" 2022-01-24; BTC/NFT 2022-09-23; shared-dream digest 2024-01-18; the Moscow Economic Journal page itself,
     replaced by a phasetoday.com mirror). Liveness was not re-checked on 2026-11-20.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/README.md:5
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/archive/README_pre-showcase_52b5a7a.md:87
   as_of: '2026-07-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
   say_ru: Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку
     проверить заново.
-  supersedes: null
+  supersedes: press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: pointer moved: the old line is a navigation bar. The archive counts 24 of 29 live, this fact
+    23 of the 28 opened.'
 - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found
   claim: 'Press (archive metadata). "Insomnia is not a sentence. What to do if you can''t fall asleep?", dated 2023-02-28:
     outlet not found (self-hosted copy only); the only lead is a secondary bibliography.'

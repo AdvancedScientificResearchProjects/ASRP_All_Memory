@@ -491,23 +491,27 @@ facts:
   origin: agent:2026-11-20
 - id: asrp-media.giza-what
   claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
-    topic "UAP and Cosmology") is a 14-question conversation with Dmitry Pavlov, introduced as Candidate of Technical Sciences,
-    director of the Research Institute of Hypercomplex Systems in Geometry and Physics, "the only private research institute
-    in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree metric, pyramids, brain and
-    dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
+    topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov, introduced
+    as Candidate of Technical Sciences, director of the Research Institute of Hypercomplex Systems in Geometry and Physics,
+    "the only private research institute in Russia studying the physics of space-time". Topics: Finsler geometry with fourth-degree
+    metric, pyramids, brain and dreams, UFO reports, the Big Bang, dark matter, tests, interstellar travel.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
   source: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
   as_of: '2025-03-12'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: In March 2025 ASRP.media published a long interview with Dmitry Pavlov, head of a private institute working on Finsler-geometry
     models of space-time.
   say_ru: В марте 2025 года ASRP.media опубликовало большое интервью с Дмитрием Павловым, руководителем частного института,
     работающего над финслеровыми моделями пространства-времени.
-  note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines.'
-  supersedes: null
+  note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines. New version 2026-12-24: the introductory question is
+    counted separately.'
+  supersedes: asrp-media.giza-what@2025-03-12
   origin: agent:2026-11-20
 - id: asrp-media.giza-theory-unfinished
   claim: 'Pavlov states the limits himself: "Our theory, which we have not yet fully created (this process will take a long

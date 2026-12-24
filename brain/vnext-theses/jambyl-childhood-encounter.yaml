@@ -16,12 +16,12 @@ statements:
   - id: jambyl-childhood-encounter.life-divider#t2
     text_en: The author says the Jambyl childhood encounter divided his life into before and after.
 - statement: jambyl-childhood-encounter.object-description
-  revision: d263fd8850c5d2820722125af03e9bc8252d96020ea96aeb9ed4544e556ed220
+  revision: 6dba1e0f9f18e3dab72c856163e1c077a826316ee9eb0581d7f6ff6f3a160963
   theses:
   - id: jambyl-childhood-encounter.object-description#t1
     text_en: The witness describes a silent, silvery object made up of a few stepped discs.
   - id: jambyl-childhood-encounter.object-description#t2
-    text_en: The witness describes the object as about four metres across.
+    text_en: "The witness describes the object as about three to four metres across."
   - id: jambyl-childhood-encounter.object-description#t3
     text_en: The witness describes the object as about one metre high.
   - id: jambyl-childhood-encounter.object-description#t4
@@ -38,7 +38,7 @@ statements:
   - id: jambyl-childhood-encounter.aftermath#t3
     text_en: The author says he later regretted not observing and sketching the object calmly.
 - statement: jambyl-childhood-encounter.rational-explanation-search
-  revision: b791f579b89d0bee68913a4e79052a37a1073b4767edff4c5538a9cb8b2b3908
+  revision: 69c9c52bff635d34f199c6c72f4527edeb618ff4e9098a634a537fa872e8563b
   theses:
   - id: jambyl-childhood-encounter.rational-explanation-search#t1
     text_en: The author of the Jambyl childhood encounter account says that while writing he tried to find the most rational earthly origin of the object from the encounter.

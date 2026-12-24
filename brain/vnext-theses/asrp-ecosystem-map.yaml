@@ -2,16 +2,16 @@ format: asrp.memory/vnext-theses-1
 entity: asrp-ecosystem-map
 statements:
 - statement: asrp-ecosystem-map.claims-vs-evidence-count
-  revision: f39520ad0871dec8967c23c6d21e1a5207c59e34c0f81688d07ad8ac990ea0a7
+  revision: 9f10587e4cb6da1786728e335bddf99eb708c5716b1d02bd32b771dffb3dcfc2
   theses:
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t1
     text_en: Thirteen detail pages each end with an evidence-status table.
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t2
-    text_en: 121 rows are marked NOT VERIFIED across these tables.
+    text_en: "107 rows are marked NOT VERIFIED across these tables."
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t3
-    text_en: The largest NOT VERIFIED counts are TRACK_RECORD 15, OUTREACH 14, PATHS_TO_MONEY_RESEARCH 13, ECOSYSTEM 12, PATHS_TO_MONEY_PRODUCTS 12, LEGAL_ENTITIES 10.
+    text_en: "The largest NOT VERIFIED row counts are TRACK_RECORD 14, OUTREACH 12, PATHS_TO_MONEY_RESEARCH 12, ECOSYSTEM 11, PATHS_TO_MONEY_PRODUCTS 11, LEGAL_ENTITIES 9."
   - id: asrp-ecosystem-map.claims-vs-evidence-count#t4
-    text_en: The pages carry the note 'as of 2026-Q2, stated by the project'.
+    text_en: "A fourteenth page, VALUATION, has one more NOT VERIFIED row and one marked STATED / NOT VERIFIED."
 - statement: asrp-ecosystem-map.uk-reinstatement-claim
   revision: ae98e8a38831e178c6b00f6d499dff49c1b234ecfa9e32330676c44dddcfa0f9
   theses:
@@ -210,7 +210,7 @@ statements:
   - id: asrp-ecosystem-map.k-checks#t3
     text_en: Money and legal-entity statements of the repository are not recorded in these checks.
 - statement: asrp-ecosystem-map.k-claims
-  revision: 3ed7f5406cb83c0985885570aafa4cf84d1cd374fbbe5628593a47ce5c5c7e84
+  revision: 38f0505ff7588c57b1c481a28c71b6da312308c1f1bb2449a9dc985d802904aa
   theses:
   - id: asrp-ecosystem-map.k-claims#t1
     text_en: Hub claim registry of ecosystem-map has 28 claims.
@@ -219,7 +219,7 @@ statements:
   - id: asrp-ecosystem-map.k-claims#t3
     text_en: 8 claims failed and stay open.
   - id: asrp-ecosystem-map.k-claims#t4
-    text_en: Memory holds the 20 passing claims as facts.
+    text_en: "Memory holds 19 of the 20 passing claims as facts."
   - id: asrp-ecosystem-map.k-claims#t5
     text_en: Memory routes 0 claims to the owner (commerce, money, IP, legal, people).
 - statement: asrp-ecosystem-map.kc-three-grade-evidence-scale

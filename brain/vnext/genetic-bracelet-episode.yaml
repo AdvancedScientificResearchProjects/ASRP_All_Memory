@@ -17,7 +17,7 @@ sources:
   s-6756df8b827636ce71489860f1be4fc86d7b5c1845d9743f525720e649d67c4e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
 statements:
 - id: genetic-bracelet-episode.origin-circumstances
-  revision: febf2c292c585f5f3c0498859522795f6c0d0b37134026e82d6241b22222bb5a
+  revision: 5dbcea9d5eae719bcc7ba2fca8015f9c135809c2d5fabde1dad4e88c0b9e3b91
   order:
   - id
   - claim
@@ -31,26 +31,29 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
+  - verified_by
   assertion:
-    claim: The author says that during his 'scientific research' period at a closed educational institution called 'the Tradition',
-      after returning from London to Russia and meeting a mentor, he was given a 'Genetic Bracelet'; no date is given.
+    claim: The author says that during his 'scientific research' period at a 'relatively closed' educational institution called
+      'the Tradition', after returning from London to Russia and meeting a mentor, he was given a 'Genetic Bracelet'; no date
+      is given.
     status: stated
     external: 'no'
     say_en: He says he was given a device called a genetic bracelet.
     say_ru: Он говорит, что получил устройство под названием «генетический браслет».
   qualifiers:
     as_of: '2021-06-23'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: genetic-bracelet-episode.origin-circumstances@2021-06-23
   measurement: {}
   evidence:
     source:
       source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -61,6 +64,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    note: 'New version 2026-12-24: the text says ''relatively closed''.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: genetic-bracelet-episode.device-description
   revision: 069b39cc2ddfae2e25b7f3d56380b8ba09512e788f3b507bbc02ee2800d2cb05
   order:
@@ -361,4 +366,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 024678f19629426aac2606fc1d910e406d4c24703c26bba87b7f009897146985
+checksum: 679402f568d39b94e6c591c3d254050476af66282ef97364ecaf0e45318818e4

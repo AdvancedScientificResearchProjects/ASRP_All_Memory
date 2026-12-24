@@ -9,7 +9,7 @@ metadata:
   visibility: public
 sources:
   s-83caa10a5d005a5bc97fcb3d1638011dcafa05bc0a06d2e7874616446384822d: https://www.researchgate.net/publication/396126506
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-6c19df6b87c263e917c818470f2df8529f6d3450c753e91cfce0d40fdcf14bce: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:10
   s-ce5f48c961b4f519b22f309d722744dfe6d06d8ffbf3458d94af691ea769c59b: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1
   s-a8534bb85392951af1676426a23bc9b3bb3317b2c00bc5bebf6bd1ad47270026: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p15
   s-311fc5e4069ec921cd58c678cf9cfb0e0f6e1035f20f2e615d8a50a567b0ee14: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p35
@@ -60,7 +60,7 @@ statements:
       publisher: www.researchgate.net
       archive: unknown
 - id: pub-bci-neural-review.dated-2025-10
-  revision: 90391f000ecae7962079361a0340c243b26553388e1fe5a8de32352546bb6918
+  revision: 92cab97bb3d7d8fc6152777821a430e37c1c1347f594d84be71fe51687c4155a
   order:
   - id
   - claim
@@ -73,24 +73,26 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
+  - verified_by
   assertion:
-    claim: BCI report is dated 2025-10 (see maps/publication-lineage.md).
+    claim: BCI report is dated 2025-10 in the hub record of the report.
     status: stated
     external: caveat
     say_en: The BCI neural review is dated October 2025.
     say_ru: Обзор по BCI датирован октябрём 2025 г.
   qualifiers:
     as_of: 2025-10
-    checked: '2026-11-19'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-bci-neural-review.dated-2025-10@2025-10
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-6c19df6b87c263e917c818470f2df8529f6d3450c753e91cfce0d40fdcf14bce
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -101,6 +103,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    note: 'New version 2026-12-24: source moved to the public report record; the old reference named a file that no longer
+      exists.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: pub-bci-neural-review.what-it-is
   revision: 24168dfd2a8e86c88818266e87109adb9ed75e41522e4b7246eaeccc73c6a04d
   order:
@@ -216,4 +221,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 197e2ec63a1845ce7022d81c21dee49777b326be6c953a0dc2e65d388aad07b4
+checksum: 6d34cd381a795dff1ba4c399eddcde9d69a64d026c1bbb6ef47ae9eedaf960b3

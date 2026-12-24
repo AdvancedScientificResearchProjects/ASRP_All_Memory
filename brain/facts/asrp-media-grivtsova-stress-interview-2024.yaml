@@ -4,21 +4,22 @@ facts:
 - id: asrp-media-grivtsova-stress-interview-2024.what
   claim: 'Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with
     alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: two ASRP.media authors, translation and
-    editing Mykhailo Kapustin. It is the media companion of the journal paper on the stress method.'
+    editing Mykhailo Kapustin.'
   status: proven
   source: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:308-312
   also:
   - sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/metadata.yaml:11
   as_of: '2024-12-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside
     the lucid-dream induction programme.
   say_ru: В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах,
     который применяется вместе с программой индукции осознанных снов.
-  supersedes: null
+  supersedes: asrp-media-grivtsova-stress-interview-2024.what@2024-12-26
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the interview does not call itself a companion of the journal paper.'
 - id: asrp-media-grivtsova-stress-interview-2024.method-described
   claim: 'Method as described: EEG diagnostics to find individual frequency characteristics; manual selection of sinusoidal
     binaural rhythms to raise alpha power (8-13 Hz) in occipital leads; sessions of 30 minutes, "30 to 60 or more" sessions;

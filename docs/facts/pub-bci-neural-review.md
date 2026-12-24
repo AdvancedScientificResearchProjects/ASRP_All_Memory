@@ -9,15 +9,16 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · r
 
 ### `pub-bci-neural-review.dated-2025-10`
 
-BCI report is dated 2025-10 (see maps/publication-lineage.md).
+BCI report is dated 2025-10 in the hub record of the report.
 
-- **Status:** stated · **source support:** not checked · **as of** 2025-10 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2025-10 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/bci-systems-and-neural-interfaces-review/metadata.yaml#L10
 - **Say (EN):** The BCI neural review is dated October 2025.
 - **Говорить (RU):** Обзор по BCI датирован октябрём 2025 г.
+- **Replaces:** `pub-bci-neural-review.dated-2025-10@2025-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.no-doi"></a>

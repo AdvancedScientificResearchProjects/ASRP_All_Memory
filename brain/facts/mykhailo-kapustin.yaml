@@ -28,14 +28,19 @@ facts:
   origin: fill:G1
   verified_by: provenance-auditor
 - id: mykhailo-kapustin.press-titles
-  claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); some PRIME item dates differ between index.json
-    and metadata.
+  claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); for some PRIME items the recorded date
+    differs from the date on the live page (status_note).
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: unknown
   source: closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
   say_en: Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
   say_ru: Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
-  supersedes: null
+  supersedes: mykhailo-kapustin.press-titles@2026-11-20
+  note: 'New version 2026-12-24: index.json and meta.yaml agree; the difference is with the live page.'
+  verified_by: agent:fullcheck-2026-12-24
