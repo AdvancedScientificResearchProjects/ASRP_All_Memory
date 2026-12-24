@@ -423,12 +423,12 @@ class Graph:
             return "recheck"
         return "ok" if was.get("ru") == now["ru"] else "translation"
 
-    # origin: roots reachable from the target without passing the subject or its own files (ADR-0018 D15)
     def unreadable(self, key):
         """The corner of a target, or its grounds.yaml, could not be read."""
         c = key.split(":", 1)[0]
         return c in self.unread or key not in self.nodes and f"{c} grounds.yaml" in self.unread
 
+    # origin: roots reachable from the target without passing the subject or its own files (ADR-0018 D15)
     def roots(self, subject, target):
         own, found, seen, todo = self.nodes[subject].places, set(), {subject}, [target]
         while todo:
@@ -1096,7 +1096,7 @@ def check(cfg, inputs, hub, worktree=False):
         if n.basis == "grounded" and not any(roots.values()):
             if unknown:
                 skipped.append(f"K30 {at}: a ground could not be read")
-            elif any(e.dst in g.retired and e.dst not in g.nodes for e in sup):
+            elif all(g.retired.get(e.dst) and e.dst not in g.nodes and not e.dst.startswith(corner + ":") for e in sup) and sup:
                 warn.append(f"K30 {at}: a ground was retired; it does not count until it is checked again")
             elif not sup:
                 err.append(f"K30 {at}: basis is grounded, but no link supports it")
@@ -1171,7 +1171,8 @@ def check(cfg, inputs, hub, worktree=False):
 def _copy(source, text):
     """`text` is the source sentence; a template's {{NAME}} stands for any value."""
     parts = re.split(r"\{\{[^{}]*\}\}", norm(source))
-    return bool(re.fullmatch("[^.!?]{1,60}?".join(map(re.escape, parts)), norm(text)))      # a value, not a sentence
+    value = r"(?:[^\s.!?]|[.!?](?=\S))+(?: (?:[^\s.!?]|[.!?](?=\S))+){0,3}?"      # one to four words, `0.05` too; not a sentence
+    return bool(re.fullmatch(value.join(map(re.escape, parts)), norm(text)))
 
 
 def _at_commit(g, inputs, corner, commit, files=None):

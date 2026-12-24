@@ -217,6 +217,9 @@ class Marks(Case):
         self.assertTrue(G._copy("{{N}} studies in **{{F}}** families", "14 studies in 8 families"))
         self.assertFalse(G._copy("{{N}} studies in {{F}} families", "14 studies in no family"))
         self.assertFalse(G._copy("We have {{N}} items.", "We have refuted it. There are no items."))
+        self.assertFalse(G._copy("We have {{N}} items.", "We have refuted all of it and there are no items."))
+        for v in ("0.05", "7.3%", "1.4.0", "asrp.science", "24 December 2026"):
+            self.assertTrue(G._copy("Value {{N}} here.", f"Value {v} here."), v)
         self.w.files["Journal"]["README.md"] = "x\n\nThe order is robust.<!-- /claim:f-robust -->\n"
         self.w.commit("Journal")
         self.clean("Journal")
@@ -688,6 +691,9 @@ class Impact(Case):
         e, warn, *_ = self.w.check("Hub")
         self.assertEqual(e, [], "a rename elsewhere does not block")
         self.has(warn, "K30", "retired")
+        gone = self.w.files["Study"]["knowledge/grounds.yaml"]["retired"][0]
+        self.w.grounds("Study", "study", retired=[{k: v for k, v in gone.items() if k != "replaced_by"}])
+        self.has(self.w.check("Hub")[0], "K30", "s-n")
 
     def test_malformed_grounds_of_another_corner(self):
         self.w.grounds("Study", "study", marks={"a": 1})
