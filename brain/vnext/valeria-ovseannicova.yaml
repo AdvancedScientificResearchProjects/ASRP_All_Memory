@@ -48,21 +48,21 @@ statements:
     source:
       source_id: s-e6b7a9ad5665d61d5de919413f666a2c8623cdb7ddbc2ff48ae6a91c05516b0e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -74,4 +74,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
     note: 'New version: owner ruling 2026-12-21 - "Founder", not "co-founder" (old: co-founder alongside Denis Banchenko).'
-checksum: 923abac0f3edec60c2a52085632a82f8e086965b84792a628b7744aa79fbf370
+checksum: 0969f9f80aed5608bbfbb37c8f506322e2a91e513f482d80d45c5dbe388d254c

@@ -49,8 +49,8 @@ statements:
     source:
       source_id: s-00f5c9a20182690c4f561e05f51b0685a9fafb92260aed203e6ef1890b2ccd69
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -193,15 +193,15 @@ statements:
     source:
       source_id: s-6e20a5ae03094b3add31d2e7694641e3b8ebbe3d271939822ed341047a8057be
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-119094d31af01cbd2e3592760c6ea387ec1f676bbcff4bdf78ade9f817ec6193
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -290,8 +290,8 @@ statements:
     source:
       source_id: s-119094d31af01cbd2e3592760c6ea387ec1f676bbcff4bdf78ade9f817ec6193
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -336,21 +336,21 @@ statements:
     source:
       source_id: s-b1a758fa82eee67f1d3e1a62dddd55a7793f3732c6655672c04c53868e48a64a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-7d4cf040a97538c28fec61b3506061a08d31b8cc9e3c7e6edabfc6f510f328ab
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-6756df8b827636ce71489860f1be4fc86d7b5c1845d9743f525720e649d67c4e
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -361,4 +361,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: 159a94d5710af5621462d22dc898baf65e4dd5011c552ae1313a9acc844c0ad3
+checksum: 024678f19629426aac2606fc1d910e406d4c24703c26bba87b7f009897146985

@@ -55,13 +55,13 @@ statements:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -127,4 +127,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     verified_by: agent:memory-verify-2026-11-21
-checksum: 03d2af77a475d2c81dd8435c336fb6a3b14887aec9629b5c7397e26e07ff6d72
+checksum: 7721ad2b7f4e696ac917545706c2c23ba9defccd813117dc7c62002086344659

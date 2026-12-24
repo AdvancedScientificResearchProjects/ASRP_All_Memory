@@ -46,14 +46,14 @@ statements:
       source_id: s-6bc5c432548bcfb7192c0f32f038a3ff110ec05e84aed284beb51e83b43f6a21
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -61,4 +61,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: cccba8aaa590b61cf3f17ea845b7423c0d11a06166ed0d51832c8b4ab36a9462
+checksum: ec3087a8497cd2e5d009ad6f06dcd8af7a4ea9ba773cf7f21c292eb3632dcc25

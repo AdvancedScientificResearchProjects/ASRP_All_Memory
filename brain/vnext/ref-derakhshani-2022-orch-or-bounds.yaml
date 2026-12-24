@@ -47,14 +47,14 @@ statements:
       source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -100,14 +100,14 @@ statements:
       source_id: s-c8e8e70e746e54f191276ce766a3d3499df06d8463aed47e6f14294bb4a19373
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9d347b9089701d7cc96eae8e83453660604196693368aa54d7a92038f6759f5f
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -115,4 +115,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 225c3c6ee95af404977850baa1c8627ad75b307f608bc4839f857c5250f2904a
+checksum: 6041eebc625b19693df2cce38f0b1daf7a58c54787582b631f341b88d2459579

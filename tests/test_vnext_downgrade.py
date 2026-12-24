@@ -36,7 +36,13 @@ class Corpus(unittest.TestCase):
         self.assertTrue(files)
         for path in files:
             g = m.load(path.read_bytes())
-            self.assertEqual(m.downgrade(g), m.reverse(g), path.name)
+            bare = deepcopy(g)  # the same copy without edge verdicts (canonical: vnext carries them)
+            for s in bare["statements"]:
+                edges = [s["evidence"]["source"]] + (s["evidence"].get("also") or [])
+                for e in edges:
+                    if isinstance(e, dict):
+                        e.update(support="unknown", availability="unknown", inferred=None)
+            self.assertEqual(m.downgrade(g), m.reverse(seal(bare)), path.name)
 
 
 class Downgrade(unittest.TestCase):

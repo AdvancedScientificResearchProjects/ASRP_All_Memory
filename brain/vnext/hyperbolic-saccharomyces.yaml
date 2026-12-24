@@ -141,7 +141,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -182,15 +182,15 @@ statements:
     source:
       source_id: s-4a07dead94376a6ea9c386719482b841c7ee07c0b82a1af2dbc793f8a3dda849
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-af3bd4bf4a71802988564b5e7a1bf1cfd22d2d952c3f4b12d7610e94ec8d33fa
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -854,7 +854,7 @@ statements:
       source_id: s-86c93f014fabe2b7a777311980e42dfe4a5d510227848fdc97bff29220a9a955
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1041,7 +1041,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1794,7 +1794,7 @@ statements:
       source_id: s-64e643e6e9882372df74a922e59f3e52ec6eed530dbc5a0b08b8c89521848fdd
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -2125,8 +2125,8 @@ statements:
     source:
       source_id: s-16ac1c244847c3a53ed68825a4806ffff7358f1bdee256d18436fcb6843b9f35
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2466,4 +2466,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 3ea26aca5c2678d8b21f6953ca70e7b7dd208d759b162fba5f3ad29c43a97e7b
+checksum: 08a5fb89adab14c8e8bd02348b919ceae8c6b6a5ff5f6da869a133d9a266f4eb
