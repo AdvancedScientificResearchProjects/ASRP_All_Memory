@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.science journal (self-published)**
 
-> Neuron `asrp-science` · kind `project` · 14 public facts (5 documented, 6 stated, 3 open, 0 refuted) in [`brain/facts/asrp-science.yaml`](../../brain/facts/asrp-science.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-science` · kind `project` · 14 public facts (5 documented, 6 stated, 3 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-science.yaml`](../../brain/facts/asrp-science.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpscience--asrp-science) · [chronology](../chronology.md) (2 dated events)
 

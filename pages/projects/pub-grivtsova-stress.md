@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Grivtsova stress diagnostics and management (article)**
 
-> Neuron `pub-grivtsova-stress` · kind `work` · 7 public facts (4 documented, 2 stated, 0 open, 1 refuted) in [`brain/facts/pub-grivtsova-stress.yaml`](../../brain/facts/pub-grivtsova-stress.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-grivtsova-stress` · kind `work` · 7 public facts (4 documented, 2 stated, 0 open, 1 refuted), as of 2026-12-24, in [`brain/facts/pub-grivtsova-stress.yaml`](../../brain/facts/pub-grivtsova-stress.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#stress-diagnostics-paper-grivtsova-method--pub-grivtsova-stress) · [chronology](../chronology.md) (1 dated event)
 

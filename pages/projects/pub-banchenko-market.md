@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Banchenko-Market (funding fundamental science via blockchain)**
 
-> Neuron `pub-banchenko-market` · kind `work` · 13 public facts (11 documented, 2 stated, 0 open, 0 refuted) in [`brain/facts/pub-banchenko-market.yaml`](../../brain/facts/pub-banchenko-market.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-banchenko-market` · kind `work` · 13 public facts (11 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/pub-banchenko-market.yaml`](../../brain/facts/pub-banchenko-market.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#paper-banchenko-market--pub-banchenko-market) · [chronology](../chronology.md) (1 dated event)
 

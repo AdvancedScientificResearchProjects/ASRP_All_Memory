@@ -104,6 +104,68 @@ class Pages(Base):
             self.assertIn(part, ru)
         self.assertNotIn("f-not-there", en + ru)
 
+    def test_whose_document_a_grounded_statement_reaches(self):
+        rel, ev = self.w.rel, self.w.files["ASRP_All_Memory"]["brain/evidence.yaml"]
+        own, ours, out = "ASRP's own data or document", "article by ASRP authors in an outside journal", "external document or registry record"
+        for targets, declared, label, count in (
+                (["study:f-data"], [], own, own),
+                (["study:f-out"], [], out, out),
+                (["study:f-out"], [{"root": "doi:10.1000/x", "doi": "10.1000/x"}], ours, ours),
+                (["study:f-out"], [{"root": "doi:10.1000/x", "corner": "study", "path": "guide/G.md"}], ours, ours),
+                (["study:f-out"], [{"root": "doc:osf-y", "doi": "10.1000/x"}], own, own),      # a deposit of ours is no journal article
+                (["study:f-out", "study:f-data"], [], f"{own}; {out}", own)):                  # all are shown, the closest to ASRP is counted
+            with self.subTest(targets=targets, declared=declared):
+                ev["roots"][:] = ev["roots"][:2] + declared
+                self.w.commit("ASRP_All_Memory")
+                self.w.grounds("Hub", "hub", statements=[self.w.field(*map(rel, targets))])
+                en, ru = self.written("Hub")
+                self.assertRegex(en, rf"\*\* — \[`s-n`\]\([^)]*\) · grounded in: {label}\n")
+                self.assertIn(f"Grounded statements: 1, including those with links only inside this repository. Each is counted once, by the root closest to ASRP: {count} — 1.\n", en)
+                self.assertIn("Обоснованных утверждений: 1, ", ru)
+                self.assertIn(" · обосновано: ", ru)
+
+    def test_outside_sources_without_a_doi_are_external(self):
+        for extra, root in (({"ids": {"url": "https://www.example.org/report"}}, "url:"), ({}, "src:")):
+            with self.subTest(root=root):
+                src = self.w.files["Study"]["knowledge/sources.yaml"]["sources"][1]
+                src.pop("ids", None)
+                src.update(extra)
+                self.w.commit("Study")
+                g = self.w.graph()
+                self.assertTrue(any(r.startswith(root) for r in g.roots("hub:c-main", "study:f-out")), g.roots("hub:c-main", "study:f-out"))
+                self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("study:f-out"))])
+                self.assertIn("grounded in: external document or registry record\n", self.written("Hub")[0])
+
+    def test_a_mention_is_no_ground(self):
+        rel = self.w.rel
+        self.w.grounds("Hub", "hub", statements=[self.w.field(rel("study:f-data"), rel("study:f-out", "cites"))])
+        self.assertIn("grounded in: ASRP's own data or document\n", self.written("Hub")[0])
+
+    def test_the_count_covers_every_grounded_statement(self):
+        rel = self.w.rel
+        two = [{**self.w.field(rel(t)), "id": i, "field": f} for i, t, f in (("s-1", "study:f-data", "n"), ("s-2", "study:f-out", "caveat_en"))]
+        self.w.grounds("Hub", "hub", statements=two)
+        self.assertIn("Grounded statements: 2, including", self.written("Hub")[0])
+        self.assertIn("ASRP's own data or document — 1; external document or registry record — 1.\n", self.written("Hub")[0])
+
+    def test_grounded_without_a_primary_document(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("press:f-news"))])       # its source is not known to be independent
+        self.assertIn("grounded in: no public primary document\n", self.written("Hub")[0])
+
+    def test_a_statement_that_is_not_grounded_gets_no_label(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("study:f-data"), basis="missing")])
+        en, ru = self.written("Hub")
+        self.assertNotIn("grounded in", en)
+        self.assertNotIn("Grounded statements", en)
+        self.assertNotIn("Обоснованных утверждений", ru)
+
+    def test_grounded_on_closed_material_only(self):
+        self.w.grounds("Hub", "hub", statements=[self.w.field({"rel": "relies_on", "target": "closed", "key": KEY})])
+        en, ru = self.written("Hub")
+        self.assertIn("grounded in: no public primary document\n", en)
+        self.assertIn("no public primary document — 1.", en)
+        self.assertIn("обосновано: публичного первичного документа нет\n", ru)
+
     def test_open_dispute_marks_nothing_here(self):
         self.w.files["ASRP_All_Memory"]["brain/conflicts.yaml"] = {"entries": [
             {"id": "P1", "status": "open", "sides": [{"label": "A", "statement": "study:f-data"}]}]}
@@ -251,6 +313,25 @@ class Closed(Base):
         self.assertIn("закрытые материалы ASRP", self.page("Hub", "ru"))
         self.assertIn("**broken**: target not shown", self.page("Hub"))
 
+    def test_the_name_of_a_public_neuron_is_not_closed(self):
+        m = self.w.files["ASRP_All_Memory"]
+        m["brain/facts/open-neuron.yaml"] = {"entity": "open-neuron", "visibility": "public", "facts": [
+            {"id": "open-neuron.one", "claim": "Open.", "status": "stated", "source": "sources/study/data/t.csv:1"}]}
+        m["brain/facts/shut-neuron.yaml"] = {"entity": "shut-neuron", "visibility": "internal", "facts": [
+            {"id": "shut-neuron.one", "claim": "Shut.", "status": "stated", "source": "https://example.org/h"}]}
+        for address, rc in (("open-neuron", 0), ("findings.yaml", 2)):        # the second is no neuron and stands in the links of the page
+            with self.subTest(address=address):
+                m["private/brain/closed-grounds.yaml"] = {"keys": {KEY: {"corner": "hub", "subject": "x", "address": address}}}
+                self.w.commit("ASRP_All_Memory")
+                self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("memory:open-neuron.one"))])
+                self.assertEqual(self.pages("Hub")[0], rc)
+        self.assertIn("brain/facts/open-neuron.yaml", self.page("Hub"))
+        cfg = self.w.cfg()
+        m["private/brain/closed-grounds.yaml"]["keys"][KEY]["address"] = ["shut-neuron", "open-neuron#f-hidden-id"]
+        self.w.commit("ASRP_All_Memory")
+        deny = B.Mask(cfg, self.w.graph()).deny
+        self.assertEqual(set(deny), {KEY, "shut-neuron", "open-neuron#f-hidden-id", "f-hidden-id"})
+
     def test_an_error_message_is_not_printed(self):
         p = self.w.t / "ASRP_All_Memory/private/brain/closed-grounds.yaml"
         p.parent.mkdir(parents=True)
@@ -258,10 +339,6 @@ class Closed(Base):
         rc, out = self.pages("Hub")
         self.assertEqual((rc, (self.w.t / "Hub/GROUNDS.md").exists()), (2, False), out)
         self.assertNotIn("hidden", out)
-
-
-def setUpModule():
-    X.setUpModule()
 
 
 class Accepted(Runs, X.Case):

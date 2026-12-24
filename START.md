@@ -9,9 +9,9 @@ updated: 2026-12-21
 
 # START — the ASRP company brain
 
-This repo is the memory of **ASRP (Advanced Scientific Research Projects)**: research, school,
+This repo is the memory of **ASRP (Advanced Scientific Research Projects)** (shown publicly as the [ASRP memory map](README.md)): research, school,
 media, journal, patents and business, as **neurons** (things), **facts** (checkable statements with sources) and
-**synapses** (links), from 2017 (the LLC filing, see `pages/company.md`) to 2026. Read this page, then answer in ≤ 3–4 reads.
+**synapses** (links), from 2017 (by the owner's statement; no registration document for that year is cited, see `pages/company.md`) to 2026. Read this page, then answer in ≤ 3–4 reads.
 
 <a id="route"></a>
 ## How to answer a question (do this)

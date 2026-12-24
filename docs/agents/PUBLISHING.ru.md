@@ -51,7 +51,8 @@
 | Генерируемые файлы (README, views, docs/, publications) | только через `tools/build_public.py`; руками не править |
 
 **Проверки перед пулл-реквестом:** `python3 tools/check_visibility.py` (V0–V5, V7; 0 ошибок) ·
-`python3 tools/check.py --schema` · `python3 tools/check.py --cites` · `python3 tools/build_public.py --check`.
+`python3 tools/check.py --schema` · `python3 tools/check.py --cites` · `python3 tools/build_public.py --check` ·
+`python3 tools/commit_identity.py` ([подписи коммитов](COMMIT-IDENTITY.ru.md)).
 
 ## Правила
 

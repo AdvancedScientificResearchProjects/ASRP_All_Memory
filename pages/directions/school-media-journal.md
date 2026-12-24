@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Directions](README.md) › **School, media and journal**
 
-> Neuron `school-media-journal` · kind `direction` · 1 public facts (0 documented, 0 stated, 1 open, 0 refuted) in [`brain/facts/school-media-journal.yaml`](../../brain/facts/school-media-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `school-media-journal` · kind `direction` · 1 public fact (0 documented, 0 stated, 1 open, 0 refuted), as of 2026-12-24, in [`brain/facts/school-media-journal.yaml`](../../brain/facts/school-media-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#school-media-and-journal-direction--school-media-journal) · [research context](#research-context)
 

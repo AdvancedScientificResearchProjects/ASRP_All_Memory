@@ -1,5 +1,6 @@
 import csv, shutil, sys, tempfile, unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -7,15 +8,23 @@ import check_properties  # noqa: E402
 
 
 class PropertiesCheck(unittest.TestCase):
-    def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp())
+    """One copy of the tree for the class. Tests change only the two tables: each case starts from the committed ones, and the facts
+    are parsed once."""
+
+    @classmethod
+    def setUpClass(cls):
+        t = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(t.cleanup)
+        cls.tmp = Path(t.name)
         for d in ("brain", "rules"):
-            shutil.copytree(ROOT / d, self.tmp / d, ignore=shutil.ignore_patterns("evidence-events.jsonl", "usage"))
+            shutil.copytree(ROOT / d, cls.tmp / d, ignore=shutil.ignore_patterns("evidence-events.jsonl", "usage"))
+        cls.enterClassContext(mock.patch.object(check_properties, "load_facts", return_value=check_properties.load_facts(cls.tmp)))
+
+    def setUp(self):
+        for name in ("properties.tsv", "completeness.tsv"):
+            shutil.copyfile(ROOT / "brain" / name, self.tmp / "brain" / name)
         self.rows = list(csv.reader(open(self.tmp / "brain/properties.tsv"), delimiter="\t"))
         self.H = self.rows[0]
-
-    def tearDown(self):
-        shutil.rmtree(self.tmp, ignore_errors=True)
 
     def write(self):
         with open(self.tmp / "brain/properties.tsv", "w", newline="") as fh:
@@ -34,7 +43,6 @@ class PropertiesCheck(unittest.TestCase):
                          ("visibility", "memory_only"), ("fact_id", "no.such.fact"), ("value_state", "maybe"),
                          ("source", "closed ASRP materials"), ("role", "inventor"), ("value", "$" + "5,000")):
             with self.subTest(col=col, val=val):
-                self.tearDown()
                 self.setUp()
                 self.assertTrue(self.bad(col, val), (col, val))
 
@@ -65,7 +73,6 @@ class PropertiesCheck(unittest.TestCase):
         ]
         for name, col, val, sel in cases:
             with self.subTest(name):
-                self.tearDown()
                 self.setUp()
                 self.rows[self.row_of(**sel)][self.H.index(col)] = val
                 self.write()
@@ -102,7 +109,6 @@ class PropertiesCheck(unittest.TestCase):
             return rows + [list(find(rows, "tarot", "course_stage"))]
         for name, fn in (("ghost", ghost), ("wrong type", wrong), ("dropped", dropped), ("duplicate", dup)):
             with self.subTest(name):
-                self.tearDown()
                 self.setUp()
                 self.assertTrue(self.comp(fn), name)
 
