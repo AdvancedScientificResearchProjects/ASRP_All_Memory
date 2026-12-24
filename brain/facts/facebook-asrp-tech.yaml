@@ -13,7 +13,7 @@ facts:
   as_of: '2026-11-19'
   checked: '2026-12-24'
   verified_by: agent:fullcheck-2026-12-24
-  note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. Self-description.'
+  note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. self-description'
   external: ok
   say_en: ASRP has a Facebook page, described as a cross-industry AI solutions page.
   say_ru: У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.

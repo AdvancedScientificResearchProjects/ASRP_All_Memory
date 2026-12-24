@@ -164,7 +164,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
-  revision: e0f011c44f3fb09c30ce9163f073d04fc79db79c4e06cdde0203d05882a110bd
+  revision: facf01c8375003b2d6545f9e55bd33eeca403f44ad1a30105f34f5f1f68d4a76
   order:
   - id
   - claim
@@ -179,21 +179,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly
       point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness",
       "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the
-      body". Dates are hub publish dates; the texts say they were first published on Medium.'
+      body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.'
     status: proven
     external: caveat
     say_en: Six lecture fragments of the 2020 dreaming course are published on the school site.
     say_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
   qualifiers:
     as_of: '2021-03-15'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.fragments-on-hub@2021-03-15
   measurement: {}
   evidence:
     source:
@@ -226,7 +227,8 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: only one of the six texts states a first publication.'
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
   revision: 02531b89d97121a1ed8cbc0794f4e8e6a71ebbc44c51ab2be65a3e7f96b2c27d
   order:
@@ -1525,4 +1527,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: dfd986fc491cf10b7acb70d3b68386cb7af939126924e827372e1315f20fead5
+checksum: 0da143e69170fabe1a44db3b32d52b3387be97550ca7ad0b9d35608056cde8ff

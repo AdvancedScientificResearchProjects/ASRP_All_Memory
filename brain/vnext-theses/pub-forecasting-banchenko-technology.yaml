@@ -61,7 +61,7 @@ statements:
   - id: pub-forecasting-banchenko-technology.four-hypotheses#t7
     text_en: The Banchenko Technology forecasting paper says of the proposed mechanisms that 'this concept requires further research and verification'.
 - statement: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
-  revision: 8b14e641d8cb96fc92be11bff4654633c5a401fc26b2ef29095b5ba5f1cbf8d8
+  revision: 18f6c15d60fa16d6702bfd42195e9fdb6d78cb521f1c0bfc584ab314d221fc49
   theses:
   - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t1
     text_en: For 'event predictability', the paper leans on three outside reviews.
@@ -80,6 +80,6 @@ statements:
   - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t8
     text_en: The Bem, Tressoldi, Rabeyron and Duggan 2015 review reports Hedges g = 0.09.
   - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t9
-    text_en: The paper's in-text numbers are shifted by one against the reference list, with the Bem passage correctly marked [36].
+    text_en: "The paper's in-text numbers [34], [35] and [36] match its reference list."
   - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited#t10
     text_en: The paper marks the Mossbridge passage [35].

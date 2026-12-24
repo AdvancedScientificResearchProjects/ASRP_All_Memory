@@ -3,21 +3,24 @@ visibility: public
 facts:
 - id: linkedin-asrp-llc.company-page
   claim: 'LinkedIn company page ''ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC'' (plus a second company page and project groups
-    ASRP.art / ASRP.science): 50-65 followers, 8 employees, St. Petersburg FL; LinkedIn is the highest-yield B2B channel.
-    Reach is stated, not verified.'
+    ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not
+    verified.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:156
   also:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:217
   - closed ASRP materials
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:182
   as_of: '2026-11-19'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   say_en: ASRP has a LinkedIn company page with about 50+ followers.
   say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
-  supersedes: null
-  note: Source (l.111, l.174) gives highest-yield claim and "50+ followers", marked NOT VERIFIED; "8 employees", "St. Petersburg
-    FL" and "50-65" not found in this file.
-  verified_by: provenance-auditor
+  supersedes: linkedin-asrp-llc.company-page@2026-11-19
+  note: 'New version 2026-12-24: "50-65 followers", "8 employees" and "St. Petersburg FL" removed; the public source gives
+    only "50+ followers" (line 182), marked NOT VERIFIED.'
+  verified_by: agent:fullcheck-2026-12-24

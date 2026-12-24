@@ -10,6 +10,8 @@ metadata:
 sources:
   s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43: https://doi.org/10.33425/2690-8077.1119
   s-be98424c9b50b26d44654b44fe4a133d7434a2c8ab91ff0b1bdbcd1b436473ef: sources/research-hub/metadata.yaml:553-554
+  s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a: sources/research-hub/metadata.yaml:565
   s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a: sources/research-hub/metadata.yaml:553
   s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   s-238adb9e98d8f9e4d70815553911066b07f883d50fcce69b021a70c45ab6503e: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
@@ -20,7 +22,6 @@ sources:
   s-d1558d5204b5c5dffecd57c8541354e1e81901016d2815ee48a14656f7693f86: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13
   s-b9e1bc8fb6d2ea60a83b9f943de9bb76344fe4557dd277a3a21c7723dbacf97d: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11
   s-493f6c50eec047055423e42269857b7a050574db034b57eebaf4e33aeaf80d06: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
-  s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   s-ae4cbd1551b212fe30a2ca683e924a391a0cfcade328b966da2414dc0e2b11f5: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:4
@@ -92,7 +93,7 @@ statements:
       the copy is private (ADR-0009 D4, A14); pointer fixed 2026-12-21 (round 3 verify): source unchanged; also metadata.yaml:541
       -> metadata.yaml:541-542 pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541-542 -> 553-554'
 - id: pub-forecasting-banchenko-technology.bkfhx-citation-error
-  revision: 15b3ae2feccffe2d58f635952c0d2d4fdc835c1e3d41636c9f6351d802d22a48
+  revision: febcfb1f602aab669d5c8133a74a88183735b01a358e404bbd63787fa255bd14
   order:
   - id
   - claim
@@ -117,23 +118,29 @@ statements:
     say_ru: DOI работы о синхронизации сновидений — 10.33140/IIMJ.02.01.06.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: pub-forecasting-banchenko-technology.bkfhx-citation-error@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
+      source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
+    - source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -144,11 +151,9 @@ statements:
       author: unknown
       publisher: SciVision Publishers LLC
       archive: unknown
-    note: 'STUDIES.md:21 shows article 002 (reincarnation) citing OSF BKFHX for dream synchronization; that the forecasting
-      article itself does so is not confirmed by a primary source. Re-sourced 2026-12-19 to the public record (DOI / hub registry);
-      the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541
-      -> 553'
-    verified_by: provenance-auditor
+    note: 'New version 2026-12-24: confirmed in the article itself, reference 31 (PDF p. 14) gives 10.17605/OSF.IO/BKFHX;
+      the earlier note said a primary source was missing.'
+    verified_by: agent:fullcheck-2026-12-24
 - id: pub-forecasting-banchenko-technology.published-2024
   revision: cf192aa7f9a89d4cc662fd47efc7ae157c55d363cc8e4e9b021cf662603ba15b
   order:
@@ -657,7 +662,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
-  revision: 8b14e641d8cb96fc92be11bff4654633c5a401fc26b2ef29095b5ba5f1cbf8d8
+  revision: 18f6c15d60fa16d6702bfd42195e9fdb6d78cb521f1c0bfc584ab314d221fc49
   order:
   - id
   - claim
@@ -672,12 +677,12 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'For ''event predictability'' the paper leans on three outside reviews, paraphrasing their abstracts at length:
       Cardeña 2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93)
       and Bem, Tressoldi, Rabeyron and Duggan 2015 (F1000Research 4:1188; 90 experiments, z = 6.40, Hedges g = 0.09). In-text
-      numbers are shifted by one against the reference list (the Bem passage is marked [36] correctly, the Mossbridge passage
-      is marked [35]).'
+      numbers [34], [35] and [36] match the reference list.'
     status: proven
     external: caveat
     say_en: The paper's case that precognition is worth testing rests on three published reviews by other authors, with a
@@ -686,37 +691,38 @@ statements:
       малым суммарным эффектом (g = 0,09).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-forecasting-banchenko-technology.psi-meta-analyses-cited@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-3f1c79fea91ef51c1f27b8fc3e38f3d7c7a2e805f13677faeb65ba305b20caab
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-12bb33a9edc3558f48218dfaa7a018b49706583b8be5b0f2aa3311f0dca62368
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: the numbers are not shifted: 34 Cardeña, 35 Mossbridge, 36 Bem in the text and in the list.'
 - id: pub-forecasting-banchenko-technology.licence-cc-by-4
   revision: 6314d7d94a7b4b422e903e3edac3c3083c091e663badb46a94622f475b5a04a0
   order:
@@ -887,4 +893,4 @@ statements:
       the ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
       to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
       moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: ebfaf078f07a827388ea1179ee6673a0cad63b6772c773087d86cc71c51713e9
+checksum: d3e8cf9e051199ad397904b216e4bdde2987313ea82475c6701183f8e850b2fb

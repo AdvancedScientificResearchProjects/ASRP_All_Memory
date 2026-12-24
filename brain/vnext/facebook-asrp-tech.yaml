@@ -11,7 +11,7 @@ sources:
   s-0dc39367231f14741ab3f8dab7c8aa43f21b8a30454ec440242c441f21fa8633: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183
 statements:
 - id: facebook-asrp-tech.crosspost
-  revision: 488b89d43176bf8270711c13a5e3ca1f61795343e6ffbd8cade140e4064e83b6
+  revision: 134d7b172b8327d38ee1fda98f4cd411d5344fc3f93b0d4180b6bf550bb192d7
   order:
   - id
   - claim
@@ -56,5 +56,5 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. Self-description.'
-checksum: 5809d77dee1f5ce0b97fa007e5c4e1eee1a9655d408b5c9aafc0b9cf519924a8
+    note: 'New version 2026-12-24: "cross-post, no unique content" removed; the map page does not say it. self-description'
+checksum: e5e47a15810046b4e2c859bac3947f11b8fb37e6f04454e14e0704ca111d61f6
