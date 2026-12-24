@@ -40,7 +40,7 @@ A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 
 
 Crossref and PubMed (PMID 11088215): Physical Review E 61(4):4194-4206, April 2000; 502 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1103/PhysRevE.61.4194
 - **Say (EN):** External reference: Tegmark 2000, Phys. Rev. E 61:4194.
 - **Говорить (RU):** Внешняя работа: Tegmark, 2000, Phys. Rev. E.

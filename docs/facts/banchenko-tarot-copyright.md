@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 US Copyright Office public record TXu002122428 registers 'The short divination tarot couse for beginners' (official typo 'couse'), dated 2018-10-23.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/you-have-the-right/index.md#L39
 - **Say (EN):** A beginners' tarot course text is registered with the US Copyright Office (TXu002122428, 2018-10-23); a copyright, not a patent.
 - **Говорить (RU):** Текст курса таро для начинающих зарегистрирован в US Copyright Office (TXu002122428, 2018-10-23); это авторское право, не патент.

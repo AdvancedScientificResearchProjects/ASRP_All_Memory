@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#forecasting-paper-ba
 
 Not for outside use (status: stated): The dream-synchronisation DOI is 10.33140/IIMJ.02.01.06.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -69,7 +69,7 @@ Methods, as stated: a multilingual 'Dream Diary' web application; a contract wit
 
 Forecasting (Banchenko-Technology) DOI is 10.33425/2690-8077.1119 (Japan Journal of Research); ResearchGate 381995064.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -195,7 +195,7 @@ The regression tables are extractable text. Table 1 has ten rows dated 21.12.202
 
 Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
@@ -211,7 +211,7 @@ Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, pub
 
 Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC ('Japan Journal of Research', ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9 days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher is a US company.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.33425/2690-8077.1119
 - **Say (EN):** Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом в PubMed и DOAJ.

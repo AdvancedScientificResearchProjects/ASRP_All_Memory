@@ -173,7 +173,7 @@ Not for outside use (status: documented): A "temporal medicine" text on plasma w
 
 Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24) are one day apart; it is not a pre-registration of the results reported later.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-21 · checked 2026-12-21 · external: no
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.17605/OSF.IO/GWA9E
 - **Say (EN):** Not for outside use (status: documented): The plasma OSF framework registration (2026-01-25) and the start of the data period in the study README (2026-01-24) are one day apart; it is not a pre-registration of the results reported later.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Рамочная регистрация OSF по плазме (2026-01-25) и начало периода сбора данных по README исследования (2026-01-24) разнесены на один день; это не предрегистрация позднее описанных результатов.
@@ -336,7 +336,7 @@ Not for outside use (status: stated): An exploratory pilot (7 donors, 101 smartp
 
 On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (e6a8e69): pull request 13 changed wording on the README and three guide pages, two diagrams and the build tools; no data file or report changed.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
@@ -405,7 +405,7 @@ Not for outside use (status: open): Unresolved inside the study repo; do not cit
 
 Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 
-- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports
 - **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Внутри отчётов: 02-25 говорит ch19 высший лизис, таблица даёт ch21 выше (0.626 vs 0.595); 03-12 ставит ch19 > ch21 > контроль, при том что в строке Gemini контроль 26.3 % выше ch21 15.8 %; issue 5: фибриноген «In Progress», но r=0.72; PT/APTT «Complete» при папках «planned»; «8 LLM+CV моделей» против 4 семейств провайдеров

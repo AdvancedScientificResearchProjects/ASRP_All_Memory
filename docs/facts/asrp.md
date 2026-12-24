@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/company.md) · [definition](../../p
 
 ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** ROR
 - **Archive:** unknown

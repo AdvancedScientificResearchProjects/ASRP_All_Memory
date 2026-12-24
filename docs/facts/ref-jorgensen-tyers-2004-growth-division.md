@@ -24,7 +24,7 @@ The density-analysis report of the yeast study cites these two papers (Di Talia 
 
 Crossref: Current Biology 14(23):R1014-R1027, Dec 2004, a review; 522 citing works in Crossref on 2026-11-20. Its companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072, "The effects of molecular noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2004.11.027
 - **Say (EN):** External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.
 - **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.

@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#dream-synchronisatio
 
 Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10.31219/osf.io/mgpxn are listed under the same topic. Crossref links the preprint to 10.17605/OSF.IO/BKFHX via is-preprint-of. This relation does not identify the journal article as the published version. ResearchGate 378492219.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified.
 - **Говорить (RU):** Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF 10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.
@@ -131,7 +131,7 @@ Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experi
 
 Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; International Internal Medicine Journal (Opast) vol. 2 issue 1, pp. 1-18.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
@@ -173,7 +173,7 @@ The paper notes that trains were neither in the series nor in the participants' 
 
 Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('International Internal Medicine Journal', ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). The fee charged was not found on the publisher's site. A dream study in an internal-medicine journal is out of the journal's stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.33140/IIMJ.02.01.06
 - **Say (EN):** Published in 2024 in the 'International Internal Medicine Journal' (Opast), an open-access journal not indexed in PubMed or DOAJ; a preprint is on OSF.
 - **Говорить (RU):** Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast) — журнале открытого доступа, не индексируемом в PubMed и DOAJ; препринт размещён на OSF.

@@ -37,7 +37,7 @@ The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dr
 
 'Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications...' is a theoretical article by 7 authors dated 2026-05-17 with self-published DOI 10.66082/asrp-2026-002.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-05-17 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-05-17 · checked 2026-11-20 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau
 - **Publisher:** ASRP.science
 - **Archive:** unknown

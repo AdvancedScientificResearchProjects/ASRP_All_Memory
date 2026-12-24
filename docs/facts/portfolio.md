@@ -11,7 +11,7 @@ Around these facts: cited on: [Global Forecasting System study](../../pages/proj
 
 The projects list has no separate row for the DAAT Crystal product (only the DAAT Crystal Study, item 14), while the ecosystem map lists DAAT Crystal as its own product component.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ECOSYSTEM.md#L115
 - **Say (EN):** On the site DAAT Crystal appears only as a study.
 - **Говорить (RU):** На сайте DAAT Crystal представлен только исследованием.

@@ -24,7 +24,7 @@ The only publication on the field is the self-published article with DOI 10.6608
 
 Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
 
-- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: no
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **Say (EN):** Not for outside use (status: open): JGT3H is an OSF project. The identifier m9h6g is a user account. Which hyperbolic-field studies have a publicly readable OSF registration is not confirmed.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): JGT3H — проект OSF. Идентификатор m9h6g принадлежит учётной записи пользователя. Какие исследования гиперболического поля имеют публично читаемую регистрацию OSF, не подтверждено.
@@ -51,7 +51,7 @@ Wording differs: yeast README says it depends on the plasma study for the meanin
 
 DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion Materials for Cancer Detection', Biosensors 13(6), 2023) is NOT an ASRP work; Crossref 2026-12-21: title and authors match, both authors are affiliated with Adam Mickiewicz University, Poznan.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Author:** Syed Muhammad Sohaib Zafar; Igor Iatsunskyi
 - **Publisher:** MDPI AG
 - **Archive:** unknown

@@ -50,7 +50,7 @@ Not for outside use (status: documented): Never present prescription drugs as pa
 
 The full text of the article (27 pages, English body with Russian abstract, 48 references, six authors) is in the memory sources as a PDF in the axionetic-art study's docs folder; the reports folder holds only a README and two figures for it.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** The 2023 Moscow Economic Journal article is a 27-page text with 48 references.
 - **Говорить (RU):** Статья 2023 года в «Московском экономическом журнале» — текст на 27 страницах с 48 ссылками.

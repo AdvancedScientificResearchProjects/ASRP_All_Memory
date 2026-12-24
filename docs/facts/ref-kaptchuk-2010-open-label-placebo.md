@@ -40,7 +40,7 @@ The trial was run at one centre with 80 patients with irritable bowel syndrome o
 
 Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registered trial NCT01010191; 720 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1371/journal.pone.0015591
 - **Say (EN):** External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.
 - **Говорить (RU):** Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.

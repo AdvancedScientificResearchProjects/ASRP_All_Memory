@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · r
 
 Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks, recruitment outside a clinic; control, randomisation, blinding and statistical tests are not described; 'statistically significant' with no p-value; no ethics or conflict-of-interest sections; self-published under ASRP's own prefix.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) reports a four-week before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test.
 - **Говорить (RU):** В статье об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) приведены результаты до и после четырёхнедельного пилотного исследования с 77 участниками. Группа сравнения и статистический тест не описаны.
@@ -37,7 +37,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 
-- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Original claim refuted. Correction — The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства.
@@ -51,7 +51,7 @@ Original claim refuted. Correction — The cited article describes a before-and-
 
 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback' has self-published DOI 10.66082/asrp-2026-001 (article header 'Sept. 13, 2025', journal DB record 2026-04-11; title checked against Crossref).
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-04-11 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-04-11 · checked 2026-11-20 · external: caveat
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown

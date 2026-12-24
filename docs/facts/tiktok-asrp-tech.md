@@ -27,7 +27,7 @@ TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (sta
 
 Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under different handles is ONE entity (identity = concept, not handle).
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L152
 - **Say (EN):** The same brand uses different handles on different platforms.
 - **Говорить (RU):** Один бренд использует разные хэндлы на разных платформах.

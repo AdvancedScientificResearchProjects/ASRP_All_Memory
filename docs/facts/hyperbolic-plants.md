@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-plants.md) · [
 
 Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented.
 
-- **Status:** refuted · **source support:** supports in part, the rest not checked · **as of** 2026-04-22 · checked 2026-12-21 · external: caveat
+- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-04-22 · checked 2026-12-21 · external: caveat
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study; no registration identifier for the plants study is documented.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован.

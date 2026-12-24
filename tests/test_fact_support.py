@@ -38,9 +38,11 @@ class Fold(unittest.TestCase):
         t = {"f#t1": "", "f#t2": ""}
         part = fs.fold({A: {"f#t1": "supports"}}, t)
         self.assertEqual(part, ("partial", False))
-        self.assertEqual(fs.words(part), "supports in part, the rest not checked")
+        self.assertEqual(fs.words(part), "supports in part, not checked in full")
         self.assertEqual(fs.fold({A: {"f#t1": "supports", "f#t2": "not_supported"}}, t), ("partial", True))
         self.assertEqual(fs.fold({A: {None: "partial"}, B: {None: "unknown"}}, {}), ("partial", False))
+        cells = {A: {"f#t1": "supports", "f#t2": "not_supported"}, B: {"f#t1": "partial", "f#t2": "unknown"}}
+        self.assertEqual(fs.fold(cells, t), ("partial", False))
 
     def test_no_verdict(self):
         self.assertEqual(fs.fold({}, {}), fs.NOT_CHECKED)

@@ -37,7 +37,7 @@ Full-text reading (2026-11-20): the article does not call itself blinded. Design
 
 Crossref and PubMed (PMID 40855750) show the paper: Escolà-Gascón, Dagnall, Drinkwater, Denovan, Benito-León; CNS Spectrums 30(1):e70, published 26 Aug 2025. No retraction or correction notice in the Crossref record on 2026-11-20. An outside work, not ASRP.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1017/S1092852925100515
 - **Say (EN):** External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.
 - **Говорить (RU):** Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70.

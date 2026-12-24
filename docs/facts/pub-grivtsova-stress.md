@@ -68,7 +68,7 @@ Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10
 
 Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2024 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024 · checked 2026-12-21 · external: caveat
 - **Author:** Denis Yurievich Banchenko, Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
@@ -98,7 +98,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher ('American Journal of Medical and Clinical Research & Reviews', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed); its site names no separate publisher. The fee charged was not found.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.58372/2835-6276.1206
 - **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews', an open-access journal not indexed in PubMed or DOAJ.
 - **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews» — журнале открытого доступа, не индексируемом в PubMed и DOAJ.

@@ -24,7 +24,7 @@ The paper's 'control group' is the participants who dropped out: 'those who comp
 
 For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year.
 
-- **Status:** open · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The publisher gives 2023-03-24 as the publication date. Crossref lists 2022. The discrepancy remains unresolved.
 - **Говорить (RU):** Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено.
@@ -237,7 +237,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by Open Access Text Pvt 
 
 Not for outside use (status: documented): The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-12 · checked 2026-12-12 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The paper prints volume 8 and 2023; the DOI registry lists volume 6, issue 2, 2022. Cite the DOI and say the records differ.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В самой статье указаны том 8 и 2023 год; реестр DOI даёт том 6, выпуск 2, 2022 год. Ссылаться на DOI и оговаривать расхождение.

@@ -27,7 +27,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 
 In the study's summary of the 2024 forecasting paper the Kapustin Markers Algorithm is stage 4 of the method: it matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index and notifies on a match.
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2024-07-04 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024-07-04 · checked 2026-11-21 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown

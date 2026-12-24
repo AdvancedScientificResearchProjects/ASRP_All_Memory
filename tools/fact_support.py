@@ -11,7 +11,7 @@ a document says so, not that the claim is true. Nothing here changes a stored st
 support() folds the existing verdicts of the edge journal (brain/vnext-edge-events.jsonl), whole-edge and per-thesis
 (the copy brain/vnext holds whole-edge verdicts only, so it cannot be used for this). It never makes a verdict:
   supports        every thesis of the fact (or the whole claim) has a source that supports it
-  partial         only some theses are supported, or support is partial; shown with "the rest not checked" when a cited
+  partial         only some theses are supported, or support is partial; shown with "not checked in full" when a cited
                   source or a thesis was not read
   not_supported   judged for every thesis on every cited source, support not found. Most such verdicts read an excerpt
                   ("not in excerpt"), so a reader sees "not found in the part that was read", not "does not support"
@@ -52,7 +52,7 @@ QUOTES = {"views/conflicts.md", "views/ru/conflicts.md"}
 def words(result, lang="en") -> str:
     """Text for (support, checked in full)."""
     support, full = result
-    rest = {"en": ", the rest not checked", "ru": ", остальное не проверено"}[lang]
+    rest = {"en": ", not checked in full", "ru": ", проверено не полностью"}[lang]
     return SUPPORT[lang][support] + (rest if support == "partial" and not full else "")
 
 
@@ -72,7 +72,7 @@ def fold(rows, theses) -> tuple:
     by = {t: s for t, s in by.items() if s != {"not_applicable"}}  # an editorial rule has no source to read
     if by and all("supports" in s for s in by.values()):
         return "supports", True
-    every_edge_read = all(set(v.values()) & READ for v in edges)
+    every_edge_read = all(set(v.values()) <= READ for v in edges)
     if "partial" in whole or any(s & {"supports", "partial"} for s in by.values()):
         return "partial", every_edge_read and all(s & READ for s in by.values())
     seen = set(whole) | {x for v in split for x in v.values()}

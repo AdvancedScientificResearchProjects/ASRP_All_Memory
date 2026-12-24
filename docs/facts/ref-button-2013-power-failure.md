@@ -27,7 +27,7 @@ The review shows that low statistical power in small neuroscience studies inflat
 
 Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://doi.org/10.1038/nrn3475
 - **Say (EN):** External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365.
 - **Говорить (RU):** Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.

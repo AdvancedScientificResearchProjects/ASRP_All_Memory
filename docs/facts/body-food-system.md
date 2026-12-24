@@ -24,7 +24,7 @@ Body Food System is first documented by the US copyright TXu002116250 (2018-09-0
 
 The study repo asked where the term "Body Food System" originates and found no source outside the course card; the origin is the 2018 copyright and the 2021-10-07 press item, so the term is an ASRP own concept (nutrigenetics-based nutrition), not a GFS-side concept.
 
-- **Status:** documented · **source support:** supports in part, the rest not checked · **as of** 2018-09-08 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2018-09-08 · checked 2026-11-20 · external: caveat
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Body Food System is an ASRP nutrition concept from 2018, separate from GFS.
 - **Говорить (RU):** Body Food System - концепция питания ASRP 2018 года, отдельная от GFS.

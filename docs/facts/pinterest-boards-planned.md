@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion, kapusta.money, body_food_system, inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status planned).
 
-- **Status:** stated · **source support:** supports in part, the rest not checked · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
