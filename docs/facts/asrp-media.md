@@ -11,13 +11,14 @@ Around these facts: [story page](../../pages/projects/asrp-media.md) · [definit
 
 The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles served from the press archive.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-17 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-17 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/MEDIA_AND_CHANNELS.md#L223
-- **Say (EN):** Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
-- **Говорить (RU):** Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
+- **Say (EN):** Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count of outlets.
+- **Говорить (RU):** Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий.
+- **Replaces:** `asrp-media.about-us-seven-topics-stated@2026-11-17`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media.activity-by-year-2026-11-21"></a>

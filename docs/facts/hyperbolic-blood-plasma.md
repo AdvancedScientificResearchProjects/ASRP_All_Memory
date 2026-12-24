@@ -77,12 +77,13 @@ In the article the authors themselves state that significance does not survive c
 
 ### `hyperbolic-blood-plasma.c19-pvalue`
 
-p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15/30 = 50 %; the exact one-sided binomial for 11/19 at 1/3 is 0.024; the method for 0.027 is not given and no stats script exists; blinding labels are fixed order (A control / B ch19 / C ch21), no shuffle.
+p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15/30 = 50 %; the exact one-sided binomial for 11/19 at 1/3 is 0.024; the test named for 0.027 is that same one, so 0.027 does not reproduce, and no script that produces it exists; blinding labels are fixed order (A control / B ch19 / C ch21), no shuffle.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233
 - **Say (EN):** The p=0.027 rests on one model run with fixed-order labels; the exact binomial gives 0.024.
 - **Говорить (RU):** p=0.027 основан на одном прогоне одной модели с фиксированным порядком меток; точный биномиальный тест даёт 0.024.
+- **Replaces:** `hyperbolic-blood-plasma.c19-pvalue@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.comparative-llm-2026-03-12"></a>
@@ -103,12 +104,13 @@ p=0.027 is one run of one model (11 of 19); other models are at chance, batch 15
 
 ### `hyperbolic-blood-plasma.comparative-llm-p-exact`
 
-The exact one-sided binomial for 11 of 19 at 1/3 is 0.024; the 0.027 quoted in reports has no stated method and no statistics script exists.
+The exact one-sided binomial for 11 of 19 at 1/3 is 0.024. The 2026-03-14 report names this test and prints 0.027 for 11 of 19; its four other p-values reproduce exactly. No script in the study repository produces 0.027.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30
-- **Say (EN):** The quoted p=0.027 has no documented method; the exact binomial for 11/19 is 0.024.
-- **Говорить (RU):** Приведённое p=0,027 не имеет описанного метода; точный биномиальный тест для 11/19 даёт 0,024.
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222
+- **Say (EN):** The 2026-03-14 report and article 003 print p = 0.027 for 11 of 19. The one-sided binomial test they name gives 0.024.
+- **Говорить (RU):** В отчёте 2026-03-14 и в статье 003 для 11 из 19 напечатано p = 0,027. Названный в них односторонний биномиальный тест даёт 0,024.
+- **Replaces:** `hyperbolic-blood-plasma.comparative-llm-p-exact@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.current-status"></a>
@@ -403,12 +405,13 @@ Not for outside use (status: open): Clocks: photo EXIF times and protocol times 
 
 ### `hyperbolic-blood-plasma.oq-blp-3`
 
-Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
+Not for outside use (status: open): Counting units: 7 donors, 101 photos, 40 single-channel, 33 "samples", 19 triplets from 5 donors, "41 unique comparison sets"; 24 against 34 multichannel photos (24+10 reconciles, an inference); p 0.027 against the exact 0.024 by the same named test, the cause of the difference is unknown.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
-- **Say (EN):** Not for outside use (status: open): Unresolved inside the study repo; do not cite the affected number or status without this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Счётные единицы: 7 доноров, 101 фото, 40 одноканальных, 33 «образца», 19 триплетов от 5 доноров, «41 unique comparison sets»; 24 против 34 мультиканальных фото (сходятся арифметикой 24+10, это вывод); p 0.027 против точного 0.024; метод 0.027 не указан
+- **Say (EN):** Not for outside use (status: open): Counting units: 7 donors, 101 photos, 40 single-channel, 33 "samples", 19 triplets from 5 donors, "41 unique comparison sets"; 24 against 34 multichannel photos (24+10 reconciles, an inference); p 0.027 against the exact 0.024 by the same named test, the cause of the difference is unknown.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Счётные единицы: 7 доноров, 101 фото, 40 одноканальных, 33 «образца», 19 триплетов от 5 доноров, «41 unique comparison sets»; 24 против 34 мультиканальных фото (сходятся арифметикой 24+10, это вывод); p 0.027 против точного 0.024 по тому же названному тесту, причина расхождения неизвестна
+- **Replaces:** `hyperbolic-blood-plasma.oq-blp-3@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.oq-blp-4"></a>
@@ -485,16 +488,17 @@ For 19 independent uniform choices among three labels, 11 or more votes for a fi
 
 ### `hyperbolic-blood-plasma.reanalysis-tail`
 
-The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
+The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072). The cause of the difference is unknown. These are model choices on images, not direct coagulation measurements.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
 - **Calculation reproduced?** no · [code](../../tools/reproductions/aggregate/reproduce.py) · [result](../../tools/reproductions/aggregate/results.tsv#L8)
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/guide/OPEN.md#L30
-- **Say (EN):** The quoted 0.027 does not match an exact one-sided binomial test for 11 of 19 at 1/3 (0.024072). The published method is unclear. These are model choices on images, not direct coagulation measurements.
-- **Говорить (RU):** Для 11 из 19 при вероятности 1/3 точный односторонний биномиальный тест даёт 0,024072 вместо 0,027. Исходный метод неясен. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L222
+- **Say (EN):** The published 0.027 does not match the test the authors name, a one-sided binomial test for 11 of 19 at 1/3 (0.024072). The cause of the difference is unknown. These are model choices on images, not direct coagulation measurements.
+- **Говорить (RU):** Опубликовано p = 0,027. Названный авторами односторонний биномиальный тест для 11 из 19 при вероятности 1/3 даёт 0,024072. Причина расхождения неизвестна. Речь о выборе модели по изображениям, свёртываемость напрямую не измерялась.
+- **Replaces:** `hyperbolic-blood-plasma.reanalysis-tail@2026-12-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.s-blp-1"></a>
@@ -555,15 +559,16 @@ The study's own CV clot detector is rejected by the repo (false positives >95 %)
 
 ### `hyperbolic-blood-plasma.s-blp-5`
 
-Claim: Issue 1 'Hypothesis Supported'; README p=0.027 'Significant'; Issue 8 'statistically significant findings ready for publication'. Behind them is unblinded CV/LLM with no inferential test; exact one-sided binomial for 11/19 at 1/3 is 0.024 (method for 0.027 not stated, no stats script); -37 %/-42 % have no test.
+Claim: Issue 1 'Hypothesis Supported'; README p=0.027 'Significant'; Issue 8 'statistically significant findings ready for publication'. Behind p=0.027 is one blinded run; the one-sided binomial test named in the 2026-03-14 report gives 0.024 for 11/19 at 1/3 (no script produces 0.027); -37 %/-42 % have no test.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md#L233
 - **Say (EN):** The claimed significance (p=0.027) is not reproducible from the repo; the exact binomial gives 0.024 and the -37%/-42% have no test.
-- **Говорить (RU):** За ними — неслепой CV/LLM без inferential-теста; точный односторонний биномиальный тест для 11/19 при 1/3 = 0.024 (метод 0.027 не указан, скрипта статистики нет); −37 %/−42 % без теста
+- **Говорить (RU):** Заявленная значимость (p=0,027) из репозитория не воспроизводится; точный односторонний биномиальный тест даёт 0,024, а для −37 %/−42 % теста нет.
+- **Replaces:** `hyperbolic-blood-plasma.s-blp-5@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-blood-plasma.s-blp-6"></a>

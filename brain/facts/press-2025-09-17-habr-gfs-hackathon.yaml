@@ -14,15 +14,16 @@ facts:
   independent_sources: 0
   source: https://habr.com/ru/articles/947040/
   as_of: '2025-09-17'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025 (a presentation,
-    not a win).
-  say_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025 (выступление, не
-    победа).
-  supersedes: null
+  say_en: ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the article
+    does not mention an award.
+  say_ru: CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье
+    не сказано.
+  supersedes: press-2025-09-17-habr-gfs-hackathon.what@2025-09-17
   origin: agent:2026-11-21
   basis: press (fetched 2026-11-21)
   format: article
   language: ru
   paid: no label
+  note: 'New version 2026-12-24: "not a win" replaced; an article that is silent about an award does not show that there was none.'

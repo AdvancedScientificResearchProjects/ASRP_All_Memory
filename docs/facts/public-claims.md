@@ -80,13 +80,14 @@ Not for outside use (status: open): NOT FOUND.
 
 Public claim (ASRP.science combined report on plasma, yeast and plants, 2026-07-19 on the site): "a reproducible but preliminary cross-system signal, not proof".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-07-19 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run).
-- **Говорить (RU):** Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.
+- **Say (EN):** Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated as 0.024, that does not survive multiplicity; plant RCT not run).
+- **Говорить (RU):** Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на растениях не проведён).
+- **Replaces:** `public-claims.chrono-reproducible-signal-2026@2026-07-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.cocoa-shares-90-2024"></a>
@@ -154,13 +155,14 @@ Public claim (tproger.ru, 2023-06-16): the dream-matching stack uses Elasticsear
 
 ### `public-claims.dream-sync-confirmed-2023`
 
-Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
+Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2023-09-05 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2023-09-05 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41
 - **State of the source** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: not checked automatically (last visit 2026-12-24)
-- **Say (EN):** Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.
+- **Say (EN):** Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy figure or significance test for it.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не приводит ни показателя точности, ни проверки значимости.
+- **Replaces:** `public-claims.dream-sync-confirmed-2023@2023-09-05`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.drug-free-treatment-2024"></a>
@@ -259,12 +261,13 @@ Not for outside use (status: open): Unsupported: ASRP's own 2024 paper (ten rows
 
 ### `public-claims.gfs-hackathon-win`
 
-Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
+Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2025-09 · checked 2026-11-21 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2025-09 · checked 2026-12-24 · external: no
 - **Source:** https://asrp.tech/en/events
-- **Say (EN):** Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
+- **Say (EN):** Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление; на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие.
+- **Replaces:** `public-claims.gfs-hackathon-win@2025-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.gfs-presented-hackathon-2025"></a>
@@ -463,12 +466,13 @@ Not for outside use (status: open): ASRP materials state this; it is not support
 
 ### `public-claims.media-13-languages-100-articles`
 
-Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
+Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://arcanum12th.education/en
-- **Say (EN):** Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное наблюдение одного сайта; текущие числа и языки не перепроверялись.
+- **Say (EN):** Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Неверны числа статей и авторов: 2026-12-24 счётчик самого сайта показывал 31 статью и 12 авторов, как и 2026-11-21. Число языков не опровергнуто: 2026-12-24 сайт открывался в 14 языковых версиях. Сколько статей переведено на каждый язык, не подсчитано.
+- **Replaces:** `public-claims.media-13-languages-100-articles@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-public-claims.media-medical-title"></a>

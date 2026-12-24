@@ -138,7 +138,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (7)</summary>
 
-- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive multiplicity; plant RCT not run). (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated as 0.024, that does not survive multiplicity; plant RCT not run). (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
 - Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>[public-claims.dream-matching-stack-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
 - Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>

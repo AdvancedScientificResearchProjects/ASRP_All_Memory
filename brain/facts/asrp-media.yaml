@@ -363,12 +363,15 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-17'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: Describe the block as third-party mentions archived in the press repo, not as a count of outlets.
-  say_ru: Описывать блок как архивные упоминания третьих сторон в репозитории прессы, а не как число изданий.
-  supersedes: null
+  say_en: Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not a count
+    of outlets.
+  say_ru: Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий.
+  supersedes: asrp-media.about-us-seven-topics-stated@2026-11-17
   origin: agent:whole-2026-11-20
+  note: 'New version 2026-12-24: "third-party mentions" removed from the wording. The share of ASRP authors is counted for the
+    archive (press-mentions-archive-2021-2024.typology), not for this block.'
 - id: asrp-media.asrpart-what
   claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation
     and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the project''s
@@ -676,6 +679,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+  note: 'Added 2026-12-24: "language selector shows English only" describes the label of the current language. The page header
+    lists 14 language versions, and each opened on 2026-12-24; the counter still showed 31 articles and 12 writers.'
 - id: asrp-media.activity-by-year-2026-11-21
   claim: 'Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the
     web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated):

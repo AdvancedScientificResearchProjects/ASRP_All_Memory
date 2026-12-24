@@ -261,29 +261,31 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.lai-2012-checked-against-primary
-  claim: The article says that in Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha
-    waves after touching the crystal. The primary paper (W.-D. Lai and B.-Y. Liao, "EEG power spectrum analysis to the human
-    impact of energy crystal", 2012 International Conference on Systems and Informatics, IEEE; PDF at www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf,
-    opened 2026-11-20) reports that energy became larger in 11 subjects, smaller in 7 and did not change in 2; it is a conference
-    paper with no control object, sham or blinding.
+  claim: 'In Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha waves after touching
+    the crystal.'
   status: refuted
-  source: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:123
+  source: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
   also:
+  - https://doi.org/10.1109/ICSAI.2012.6223314
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:123
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:119
-  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:125
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  verified_by: agent:facts-2026-12-24
   external: caveat
-  say_en: 'The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or
-    blinding: of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that a careful controlled test
-    is still missing.'
-  say_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контрольного
-    предмета, имитации и ослепления: из 20 мужчин энергия волн после касания кристалла стала больше у 11, меньше у 7 и не изменилась у 2. Оно показывает, что аккуратной
-    контролируемой проверки до сих пор нет.'
+  say_en: 'The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144) reports
+    energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in
+    either direction. It is a conference paper that compares with a recording without touch and describes no control object,
+    sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this design does not
+    show that.'
+  say_ru: 'Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144)
+    после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения
+    в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и статистический
+    тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает.'
   supersedes: crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20
-  note: 'New version 2026-12-24: say_en and say_ru no longer say "without a control"; the paper compares with a recording
-    without touch (p. 144). The claim already had the exact wording.'
+  note: 'New version 2026-12-24: the claim keeps only the false wording, as status refuted requires. Refuted is the increase
+    in 18 of 20, not the figure 18: page 144 gives 11 larger, 7 smaller, 2 unchanged and calls 18 of 20 people affected. The
+    paper itself says that delta and alpha waves were enhanced; it shows this with spectra and gives no per-subject table.'
   origin: agent:2026-11-20
 - id: crystals-chakras-article-2025.pmc8981232-identified
   claim: 'The damaged line 105 embeds the abstract of Rowold and Hewson, "Biofield frequency bands: definitions and group

@@ -85,7 +85,7 @@ statements:
   - id: asrp-media.press-archive-24-live-5-not-found#t6
     text_en: The archive states that outlet names and dates come from the original articles.
 - statement: asrp-media.about-us-seven-topics-stated
-  revision: 9e779231c43549a56f918859fb78256c2ca75b69f25efc2c1bb98ea3332851ed
+  revision: f85fb43868a864bb01bd813e16777224532f056850bb2230591c7b5c7b8bd01b
   theses:
   - id: asrp-media.about-us-seven-topics-stated#t1
     text_en: The map says seven topics under the asrp.tech 'They talk about us' block were featured in external media.

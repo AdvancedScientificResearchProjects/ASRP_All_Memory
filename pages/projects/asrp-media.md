@@ -29,7 +29,7 @@ Arcanum12th bot [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.m
   [f:asrp-media.asrpart-2024-12-18](../../docs/facts/asrp-media.md#asrp-media.asrpart-2024-12-18); hyperbolic fields [f:asrp-media.hyperbolic-fields-2025-03-12](../../docs/facts/asrp-media.md#asrp-media.hyperbolic-fields-2025-03-12); UAP interview
   [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10); BlockJam [f:asrp-media.blockjam-2025-09-10](../../docs/facts/asrp-media.md#asrp-media.blockjam-2025-09-10); Dubna [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.md#asrp-media.dubna-2025-12-09).
 - Dates are metadata; 24 of 29 share a time pattern, so months are approximate [f:asrp-media.media-dates-pattern](../../docs/facts/asrp-media.md#asrp-media.media-dates-pattern).
-- **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, English only in the selector, the newest item dated
+- **Live site, 2026-11-21:** the counter shows 31 articles by 12 writers, the newest item dated
   2025-12-09, and the title still promises "medical" brain research [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 ## External media activity, 2021-2026 (the whole picture)
@@ -56,7 +56,7 @@ tproger articles of December 2024 [f:press-2024-12-05-tproger-hr-neurointerfaces
 and two Astana Hub posts that could not be opened [f:astanahub-asrp-blog-posts.what](../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what).
 
 **Languages.** Outside items are all in Russian-language outlets; ASRP.media is EN and RU in the archive
-[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], English only on the live selector [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
+[f:asrp-media.repo-migrated-documents-29-en-ru-only-v2], 14 language versions listed on the live site (checked 2026-12-24) [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.site-live-2026-11-21).
 
 **Tone.** The founder's voice grows more assertive over time while the outside experts quoted stay cautious
 [f:asrp-media.tone-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.tone-2026-11-21) [f:asrp-media.outside-voices-register](../../docs/facts/asrp-media.md#asrp-media.outside-voices-register).
@@ -68,8 +68,8 @@ two ASRP.media interviews, the insomnia explainer runs twice [f:asrp-media.repet
 coverage; much coverage (lamps, melatonin, crypto, lunar programme, Atlantis, extraterrestrials) has no ASRP research behind
 it [f:asrp-media.coverage-gaps-2026-11-21](../../docs/facts/asrp-media.md#asrp-media.coverage-gaps-2026-11-21).
 
-**Public claims.** 58 claims from these items are registered with their support status; 13 are contradicted and none of
-the 16 medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))
+**Public claims.** The claims from these items are registered with their support status; none of the
+medical claims is supported. See the public claims register ([`views/claims.md`](../../views/claims.md))
 [f:public-claims.inspira-x-clinical-validation-2026](../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026) [f:public-claims.dream-sync-confirmed-2023](../../docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023).
 
 ## Built on

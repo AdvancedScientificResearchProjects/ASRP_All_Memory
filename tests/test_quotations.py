@@ -47,16 +47,20 @@ class IsolatedQuotes(unittest.TestCase):
                     self.assertFalse(q.index_correction(bad, exported, ru, timeline))
         self.assertNotIn(fact["claim"], index_text(dict(fact, say_ru=None), True))
 
-    def test_original_timeline_attribution_survives_after_correction(self):
+    def test_dream_sync_claim_is_attributed_and_never_shown_as_confirmed(self):
         fid = "public-claims.dream-sync-confirmed-2023"
         credit = "Public claim (tproger.ru guest article by ASRP's CTO, 2023-09-05; reposted on Astana Hub)"
         for ru in (False, True):
             page = ROOT / "views" / ("ru" if ru else "") / "timeline.md"
             line, = [line for line in page.read_text().splitlines() if f"#{fid})" in line]
             self.assertEqual(line.count(credit), 0 if ru else 1)
-            self.assertNotIn("The first non-directional hypothesis was confirmed", line)
+            self.assertIn("_(открыто)_" if ru else "_(open)_", line)
+            verdict = "НЕ ПОДТВЕРЖДЕНО: " if ru else "Not confirmed. Public claim ("
+            self.assertIn(verdict, line)
+            quote = "The first non-directional hypothesis was confirmed"
+            self.assertEqual(line.count(quote), 0 if ru else 1)
             if not ru:
-                self.assertIn("_(refuted)_ · " + credit + " · ", line)
+                self.assertLess(line.index(verdict), line.index(quote))
 
     def test_paired_prompts(self):
         cases = json.loads((ROOT / "tests/adversarial/queries.json").read_text())

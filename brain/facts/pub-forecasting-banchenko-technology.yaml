@@ -52,20 +52,26 @@ facts:
   say_ru: Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119).
   supersedes: null
 - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
-  claim: 'Paper 2 (forecasting methodology): received 2024-06-21, accepted 2024-06-30, published 2024-07-04.'
+  claim: 'The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024, publication
+    date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed acceptance; its
+    record was created on 2024-07-05.'
   status: stated
   provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - https://api.crossref.org/works/10.33425/2690-8077.1119
   - sources/research-hub/metadata.yaml:553
-  as_of: '2026-11-20'
-  checked: '2026-11-20'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The forecasting methodology paper was received on 21 June 2024 and published on 4 July 2024.
-  say_ru: Статья о методологии прогнозирования получена 21 июня 2024 и опубликована 4 июля 2024.
-  supersedes: null
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
+  say_en: The forecasting methodology paper was received on 21 June 2024, accepted on 30 June and published on 4 July 2024, as
+    printed in the paper. Crossref lists 30 June 2024 as the online date; cite 4 July 2024 as the publication date.
+  say_ru: Статья о методологии прогнозирования получена 21 июня 2024, принята 30 июня и опубликована 4 июля 2024 — так напечатано
+    в самой статье. В Crossref датой онлайн-публикации указано 30 июня 2024; датой публикации называть 4 июля 2024.
+  supersedes: pub-forecasting-banchenko-technology.submit-accept-publish-2024@2026-11-20
+  note: 'New version 2026-12-24: the two dates are kept apart. Why the publisher sent Crossref the acceptance date is not known.
+    Re-sourced 2026-12-19 to the public record (ADR-0009 D4, A14).'
 - id: pub-forecasting-banchenko-technology.regression-tables-values
   claim: 'The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept
     p = 0.097, ''price at the moment'' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation
@@ -236,7 +242,7 @@ facts:
   origin: agent:2026-11-20
 - id: pub-forecasting-banchenko-technology.venue-status-2026-11-20
   claim: 'Web check 2026-11-20: the DOI is registered in Crossref by SciVision Publishers LLC (''Japan Journal of Research'',
-    ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30, cited-by
+    ISSN 2690-8077; the ISSN Portal names Science Excel, Wilmington, Delaware, as first publisher), issued 2024-06-30 (the paper itself prints 4 July 2024 as its publication date), cited-by
     0. The journal is not in DOAJ and has no NLM Catalog record (not PubMed/MEDLINE-indexed). Receipt to acceptance took 9
     days (21 to 30 June 2024). The fee charged was not found. The title suggests a Japanese journal; the registered publisher
     is a US company.'
@@ -247,15 +253,16 @@ facts:
   - https://portal.issn.org/resource/ISSN/2690-8077
   - https://api.openalex.org/sources/issn:2690-8077
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
   say_en: Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed
     in PubMed or DOAJ.
   say_ru: Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом
     в PubMed и DOAJ.
-  supersedes: null
+  supersedes: pub-forecasting-banchenko-technology.venue-status-2026-11-20@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the publication date printed in the paper added; only the dates were rechecked.'
 - id: pub-forecasting-banchenko-technology.figure7-r2-not-reproduced
   claim: The Figure 7 caption gives R2 = 0.111 for the regression of the actual price change on the dream 'potential' (1/0).
     A straight-line fit over the ten rows printed in Table 1 gives r = 0.433, R2 = 0.187, p = 0.21. The analysed data may

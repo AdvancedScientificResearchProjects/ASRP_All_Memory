@@ -326,29 +326,41 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
+  claim: 'Not confirmed. Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
     hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
-    AI model "demonstrated a statistically significant increase in accuracy".'
-  status: refuted
+    AI model "demonstrated a statistically significant increase in accuracy". ASRP''s own paper reports no increase
+    in lucid dreams, has no comparison group and gives no significance test for the model.'
+  status: open
   source: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
   also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   - https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   as_of: '2023-09-05'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: 'Contradicted by ASRP''s own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared
-    daytime topics showed up more often in the dream reports of seven people.'
-  say_ru: 'Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.'
-  supersedes: null
+  say_en: 'NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group) reports that shared daytime topics showed
+    up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase
+    (62 before, 48 after), the mechanism is a hypothesis, and the paper calls the AI model effective but gives no accuracy
+    figure or significance test for it.'
+  say_ru: 'НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные темы
+    чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника. Осознанных
+    снов больше не стало (62 до, 48 после), механизм — гипотеза. Статья называет ИИ-модель эффективной, но не приводит ни показателя
+    точности, ни проверки значимости.'
+  supersedes: public-claims.dream-sync-confirmed-2023@2023-09-05
   origin: agent:2026-11-21
   basis: press vs ASRP paper (full text)
-  support: contradicted
+  support: NOT FOUND
   area: science
   refs:
   - press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
   - pub-dream-synchronisation.lucid-dreams-did-not-rise
   - pub-dream-synchronisation.mechanism-is-hypothesis-only
+  note: 'Status changed from refuted to open 2026-12-24 after reading the paper: it does not contradict the synchronisation
+    claim (the abstract says the data "confirm the influence of synchronization during wakefulness on dreams"), but it does
+    not establish it either, and the significance claim about the model is not found in it. The number of participants in
+    say_en is corrected from seven to eight.'
 - id: public-claims.seven-person-sync-2024
   claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): "We have already learned to partially synchronize dreams ...
     We managed to combine dream elements in a group of seven people."'
@@ -528,24 +540,30 @@ facts:
   refs:
   - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
-  status: refuted
+  claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon. Not confirmed: no
+    document in memory shows an award.'
+  status: open
   source: https://asrp.tech/en/events
   also:
   - https://habr.com/ru/articles/947040/
+  - https://theta-euro.com/block-jam/
   as_of: 2025-09
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: "The available report describes a presentation; this source contains no information about an award."
-  say_ru: "В доступном отчёте описано выступление; сведений о награде этот источник не содержит."
-  supersedes: null
+  say_en: "NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation;
+    the organiser's page lists prizes but names no winners. Do not state a win, and do not state that there was none."
+  say_ru: "НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление;
+    на странице организатора перечислены призы, но победители не названы. Не утверждать ни победу, ни её отсутствие."
+  supersedes: public-claims.gfs-hackathon-win@2025-09
   origin: agent:2026-11-21
   basis: web record
-  support: contradicted
+  support: NOT FOUND
   area: status
   refs:
   - theta-hackathon-berlin.c12-win
   - asrp-tech.events-page-gfs-hackathon-demonstration
+  note: 'Status changed from refuted to open 2026-12-24: the sources are silent about an award, and silence is not a refutation.
+    A list of results from the organiser would settle it.'
 - id: public-claims.hyperbolic-no-dark-matter-2025
   claim: 'Public claim (ASRP.media interview with the hyperbolic-field theorist, 2025-03-12): "There is no dark matter; there
     is a new fundamental interaction, which we have named hyperbolic"; pyramids as field "lenses"; thrust without useful mass.'
@@ -578,12 +596,14 @@ facts:
   also:
   - sources/research-hub/metadata.yaml:615
   as_of: '2026-07-19'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (single p = 0.027 that does not survive
-    multiplicity; plant RCT not run).'
-  say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан.'
-  supersedes: null
+  say_en: 'Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027,
+    recalculated as 0.024, that does not survive multiplicity; plant RCT not run).'
+  say_ru: 'Только заявлено: «предварительно, не доказательство» — честно; «воспроизводимый» не показан (одно
+    опубликованное p = 0,027, пересчёт даёт 0,024, поправку на множественность не выдерживает; рандомизированный опыт на
+    растениях не проведён).'
+  supersedes: public-claims.chrono-reproducible-signal-2026@2026-07-19
   origin: agent:2026-11-21
   basis: ASRP document (full text)
   support: stated only
@@ -639,20 +659,24 @@ facts:
   source: https://arcanum12th.education/en
   also:
   - https://asrp.media/
-  as_of: '2026-11-21'
-  checked: '2026-11-21'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: "The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language
-    selector. This is a dated observation of one site; current numbers and languages were not re-checked."
-  say_ru: "Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это
-    датированное наблюдение одного сайта; текущие числа и языки не перепроверялись."
-  supersedes: null
+  say_en: "The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers,
+    as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many
+    articles are translated into each language was not counted."
+  say_ru: "Неверны числа статей и авторов: 2026-12-24 счётчик самого сайта показывал 31 статью и 12 авторов, как и 2026-11-21.
+    Число языков не опровергнуто: 2026-12-24 сайт открывался в 14 языковых версиях. Сколько статей переведено на каждый язык,
+    не подсчитано."
+  supersedes: public-claims.media-13-languages-100-articles@2026-11-21
   origin: agent:2026-11-21
   basis: web page vs live site
   support: contradicted
   area: status
   refs:
   - asrp-media.site-live-2026-11-21
+  note: 'New version 2026-12-24: the earlier wording said that the language selector offered English only. The selector shows
+    the current language; the page header lists 14 language versions and each of them opened.'
 - id: public-claims.press-third-party-mentions
   claim: The archived press index describes the original set of 29 mentions from 2021–2024 as third-party coverage.
   status: stated

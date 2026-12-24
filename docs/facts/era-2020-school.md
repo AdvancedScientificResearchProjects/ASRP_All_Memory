@@ -109,12 +109,13 @@ The 2020 lessons state that they were first published on Medium or in the author
 
 ### `era-2020-school.press-mentions-2021-2024`
 
-The press archive holds 29 third-party mentions dated 2021-08-10 to 2024-06-10 (dates in each mention meta.yaml, line 5).
+The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. Its index called them third-party coverage, but eight of the 28 items that were read are written or co-written by ASRP people.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-06-10 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L5
-- **Say (EN):** Press mentions of ASRP and its founders span 2021 to mid-2024.
-- **Говорить (RU):** Упоминания в прессе охватывают период с 2021 до середины 2024 года.
+- **Status:** documented · **source support:** not checked · **as of** 2024-06-10 · checked 2026-12-24 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
+- **Say (EN):** ASRP's original press archive lists 29 items from 2021 to mid-2024. They are not 29 independent reports; eight of the 28 read were written or co-written by ASRP people.
+- **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с 2021 до середины 2024 года. Это не 29 независимых публикаций; восемь из 28 прочитанных написаны людьми ASRP или при их участии.
+- **Replaces:** `era-2020-school.press-mentions-2021-2024@2024-06-10`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.system-channels-are-arcana"></a>

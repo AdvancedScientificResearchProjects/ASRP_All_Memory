@@ -22,7 +22,7 @@ The upper tail is 0.024072. Label order was fixed. The report says the result fa
 
 Only past, anonymous group totals are eligible for human research. Biological questions are restricted to independent statistical audit of already published final tables. No new observations, interventions, image processing or individual records. No clinical inference.
 
-Sum Bin(19,1/3) from 11 through 19. Outside [0.0265,0.0275) contradicts this reconstruction only. The original method is unspecified. Position bias and dependence defeat a biological interpretation. A separate image analysis reported p = 0.1462. Request the complete final comparison family and adjustment rule.
+Sum Bin(19,1/3) from 11 through 19. Outside [0.0265,0.0275) contradicts this reconstruction only. The report names a one-sided binomial test at 33.3%; why it prints 0.027 is unknown. Position bias and dependence defeat a biological interpretation. A separate image analysis reported p = 0.1462. Request the complete final comparison family and adjustment rule.
 
 ## Sampling plan and blinding
 

@@ -161,19 +161,6 @@ statements:
     text_en: The article has no conclusions section.
   - id: crystals-chakras-article-2025.no-conclusion-no-product#t3
     text_en: The article never names DAAT, a product, a growth method or any ASRP experiment of its own.
-- statement: crystals-chakras-article-2025.lai-2012-checked-against-primary
-  revision: c5ae7c395c992dfd2269fdd04ebf4c64d25338285a13f22e02ad57f46427cb7d
-  theses:
-  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t1
-    text_en: The article says that in Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha waves after touching the crystal.
-  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t2
-    text_en: The primary paper is W.-D. Lai and B.-Y. Liao, "EEG power spectrum analysis to the human impact of energy crystal", 2012 International Conference on Systems and Informatics, IEEE.
-  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t3
-    text_en: The primary paper's PDF was opened 2026-11-20 at www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf.
-  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t4
-    text_en: The primary paper reports that energy became larger in 11 subjects, smaller in 7 and did not change in 2.
-  - id: crystals-chakras-article-2025.lai-2012-checked-against-primary#t5
-    text_en: The primary paper is a conference paper with no control object, sham or blinding.
 - statement: crystals-chakras-article-2025.pmc8981232-identified
   revision: 01052b71d341c5d1d8d6e868a392a4d88a70407249e58c263ca24cb51c10a1ac
   theses:
