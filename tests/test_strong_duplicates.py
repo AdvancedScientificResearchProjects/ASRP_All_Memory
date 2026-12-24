@@ -1,32 +1,22 @@
-import io
 import sys
 import unittest
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check as C  # noqa: E402
+import schema_fixture  # noqa: E402
 
 
 def run_schema(strong, weak=None, open_dups=None):
-    real_ld, real_open = C.ld, C.OPEN_STRONG_DUPS
-
-    def ld(p):
-        s = str(p)
-        if s.endswith("brain/links/strong.yaml"):
+    def swap(p):
+        if p.endswith("brain/links/strong.yaml"):
             return strong
-        if weak is not None and s.endswith("brain/links/weak.yaml"):
-            return weak
-        return real_ld(p)
+        return weak if p.endswith("brain/links/weak.yaml") else None
 
-    C.ld = ld
-    C.OPEN_STRONG_DUPS = set(open_dups or ())
-    try:
-        with mock.patch("sys.stdout", new_callable=io.StringIO) as out:
-            C.schema()
-        return out.getvalue()
-    finally:
-        C.ld, C.OPEN_STRONG_DUPS = real_ld, real_open
+    with mock.patch.object(C, "OPEN_STRONG_DUPS", set(open_dups or ())):
+        return schema_fixture.schema(swap)[1]
 
 
 L = {"from": "gms", "type": "part_of", "to": "consciousness-dreams", "source": "closed ASRP materials", "status": "stated"}

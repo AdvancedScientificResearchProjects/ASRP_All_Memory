@@ -995,7 +995,11 @@ def snapshot(cfg, inputs, out, force=False):
 
 def refresh(cfg, inputs, out, only=None, removed=()):
     old, rows = load_state(out), load_journal(out)
+    if only and not old:                        # the other corners are taken from the last state: without it they would vanish
+        raise Stop("--only needs the accepted state, and brain/grounds-snapshot.json is not here: merge main into the branch first (with --out: run a full refresh there first)")
     frags, state_inputs, g, fresh, notes = read_all(cfg, inputs, old, only, removed)
+    if not old and not any(i.get("read") for c, i in state_inputs.items() if c != "memory"):
+        raise Stop("no repository could be read and there is no accepted state: an empty state is never written")
     events, moved = [], set()
     if old:
         cited = {e["target"] for f in frags.values() for e in f["edges"].values()} | {e["target"] for e in old["edges"]}

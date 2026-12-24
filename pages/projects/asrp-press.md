@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Press corpus about ASRP - outside press pieces as a knowledge corner**
 
-> Neuron `asrp-press` · kind `work` · 41 public facts (2 documented, 39 stated, 0 open, 0 refuted) in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-press` · kind `work` · 41 public facts (2 documented, 39 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#press-corpus-about-asrp--asrp-press)
 
@@ -23,6 +23,8 @@ visibility: public
 **What it is.** Pieces in outside outlets about ASRP or quoting its people, kept in the `asrp.press` repository, with
 a machine-readable layer under knowledge standard 1.2 (content hub, ADR-0008). Memory holds only the top layer:
 counts, the hub claims that passed a second agent's check, and links. Everything here is `stated` and `external: no`.
+In plain words: `stated` = someone says so; `external: no` = do not repeat it outside;
+a hub claim = a statement recorded in the content hub's knowledge corner (a repository that keeps its own knowledge).
 Some press items have no text of record and were not extracted (listed in the corner's manifest).
 
 ## The corpus in numbers

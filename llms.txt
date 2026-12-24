@@ -55,7 +55,7 @@
 - [Projects](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/projects/README.md): projects, products, studies, channels
 - [Ideas](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/ideas/README.md): ideas, concepts, methods
 - [People in public roles](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/people/README.md): people in public roles (name and role only)
-- [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md): works with a DOI, patent applications (not granted), cited works
+- [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/publications/README.md): works with a DOI, patent applications (not granted), works by others that this memory cites
 - [Link map](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/graph/README.md): the public graph as SVG and an offline viewer
 - [Flows](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/flows/README.md): flows between directions
 - [Research context](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/pages/context/README.md): per topic: what ASRP states, what published research with a DOI reports, the gap (EN + RU)

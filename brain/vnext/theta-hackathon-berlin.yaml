@@ -17,7 +17,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: theta-hackathon-berlin.linkedin-post-third-place-wording
-  revision: 070316efd0f39f62f9fadb72834d92d474cebe59a088a97eb37da3c1a43053b4
+  revision: 0836af36de1adb2258090b6df02690c53c83918f302784c20e1ce9789dbce55a
   order:
   - id
   - claim
@@ -60,12 +60,6 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-f50f31b2ebd966ae3db228716b281d98bf6e0d6d21ed6206098e802765d5ca3c
       relation: cited
       support: unknown
@@ -191,4 +185,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: 21a95d13b0ccdf294980b8b17c859a232eeac7c1d5e9cc1c1b0944fd5483618f
+checksum: 86821663b156f553640867bbed59354f99db5cdd83f885644b10633d927702a5

@@ -15,6 +15,7 @@ sources:
   s-c01dc343ddc285a27314453ef6b79e9e23f92c15cf21b9b7cc8ee428f4a89bbb: sources/science-documents/metadata.yaml:43
   s-abf42ff62d66a3814a715c9dab0ebe7299a0619b610d9e1a396e72e50d9eeedd: sources/science-documents/metadata.yaml:115
   s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618: sources/science-documents/metadata.yaml:116
+  s-9a7fabc7cc29618473bd1d38dc2acd25da81ac128074d20f366eb72a6f4873c5: sources/science-documents/NOTICE:8
   s-83b26c3368c53db9608af7485b950fe3ed07857d6d52afe2e96f125ac61a18b9: sources/science-documents/NOTICE:9
   s-98f7e609ea8d36b63a077dc824997dd1631374ceb5175764f1625368cebeeddd: sources/science-documents/metadata.yaml:7
   s-87c26f22e16c1b4b4da371bc17ad044e2ba0aef7441ad022b5947d532d2b3dcf: sources/science-documents/metadata.yaml:98
@@ -31,7 +32,7 @@ sources:
   s-a177547a6aabeb95506b23cbd4915b855cbe44827d7fb4accd525f0a038969b7: sources/science-documents/knowledge/claims.yaml:369
 statements:
 - id: science-documents.files-held-per-article-2026-12-22
-  revision: f0ebfb5724f0887bbed5fae01cf96d068faf7e4bf9a73a5fa5b4fb6dd9d51ba6
+  revision: ab489cad3d1a364f5f55c6b085fef73b8c7316bd56f03252807f0c2c8e169bd7
   order:
   - id
   - claim
@@ -104,6 +105,12 @@ statements:
       inferred: null
       level: LEVEL_U
     - source_id: s-69010fef9a2be44419c4a46cfc4c7c8689839a13b2224636561e7feccedb6618
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-9a7fabc7cc29618473bd1d38dc2acd25da81ac128074d20f366eb72a6f4873c5
       relation: cited
       support: unknown
       availability: unknown
@@ -795,4 +802,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
-checksum: f2983e788b03a63e55dec4cd0832a44c3873edbe594978418bab3f8be981c4b7
+checksum: 0cce2dc64b38b12aa3ba7164b6b18145df5f2746669170d676511313fbd9f579

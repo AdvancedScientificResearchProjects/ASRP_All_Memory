@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC
 """tools/grounds_state.py on the small made-up repositories of test_grounds.py (ADR-0018 D5, D7–D11, D13). Offline; `gh` is a fake."""
+import atexit
 import contextlib
 import copy
+import functools
 import io
 import json
 import os
@@ -22,7 +24,7 @@ import grounds_state as S  # noqa: E402
 import test_grounds as T  # noqa: E402
 
 MEM = "ASRP_All_Memory"
-FAKE_GH = """#!{python}
+FAKE_GH = """#!{python} -IS
 import json, os, sys
 from pathlib import Path
 d, a = Path(os.environ["FAKE_GH"]), sys.argv[1:]
@@ -110,17 +112,21 @@ class World(T.World):
         return self.events()[n:]
 
 
-def setUpModule():
-    """One template for all tests; each test gets its own copy."""
+@functools.lru_cache(maxsize=None)
+def template():
+    """One accepted state for all tests of the process, never changed: each test works in its own copy."""
     t = tempfile.TemporaryDirectory()
-    unittest.addModuleCleanup(t.cleanup)
-    Case.template = World(Path(t.name) / "w")
-    Case.template.run("refresh")
-    for r in Case.template.files:               # sample hooks: many files to copy for every test
-        shutil.rmtree(Case.template.t / r / ".git/hooks", ignore_errors=True)
+    atexit.register(t.cleanup)
+    w = World(Path(t.name) / "w")
+    w.run("refresh")
+    return w
 
 
 class Case(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.template = template()
+
     def setUp(self):
         t = tempfile.TemporaryDirectory()
         self.addCleanup(t.cleanup)
@@ -409,6 +415,19 @@ class Refresh(Case):
         self.assertEqual(self.kinds(self.w.refresh("--only", "memory")), [("weakened", "memory:a.data")])
         self.assertEqual(self.w.edge("hub:c-main")["state"], "unpinned", "the others stay as they were read last")
         self.verified()
+
+    def test_first_refresh_that_reads_nothing_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as out, tempfile.TemporaryDirectory() as empty, contextlib.redirect_stdout(io.StringIO()) as o, contextlib.redirect_stderr(o):
+            rc = S.main(["refresh", "--base", empty, "--cache", empty, "--memory", str(self.w.t / MEM), "--out", out, "--offline"])
+            self.assertEqual((rc, list(Path(out).iterdir())), (2, []), o.getvalue())
+        self.assertIn("an empty state is never written", o.getvalue())
+
+    def test_only_without_a_state_writes_nothing(self):
+        files = (S.SNAPSHOT, S.EVENTS, S.PUBLIC)
+        for p in files:
+            (self.w.t / MEM / p).unlink(missing_ok=True)
+        self.assertIn("merge main into the branch first", self.w.run("refresh", "--only", "memory", rc=2))
+        self.assertEqual([p for p in files if (self.w.t / MEM / p).exists()], [])
 
     def test_retired_with_a_replacement(self):
         fs = self.w.files["Study"]["knowledge/findings.yaml"]["findings"]
