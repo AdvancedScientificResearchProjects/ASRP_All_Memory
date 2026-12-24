@@ -9,12 +9,13 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 
 ### `theta-hackathon-berlin.c12-win`
 
-Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
+Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither a win nor its absence.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-08-11 · checked 2026-08-11 · external: no
+- **Status:** open · **source support:** not checked · **as of** 2026-08-11 · checked 2026-12-24 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+- **Say (EN):** Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither a win nor its absence.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни победу, ни её отсутствие.
+- **Replaces:** `theta-hackathon-berlin.c12-win@2026-08-11`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-theta-hackathon-berlin.gfs-presented-2025-09-11"></a>

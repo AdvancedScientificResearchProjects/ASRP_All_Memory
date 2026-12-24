@@ -7185,7 +7185,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-pub-grivtsova-stress.osf-trbq5-dead"
      },
-     "value": "2027-12-21"
+     "value": "2027-12-24"
     },
     {
      "@type": "PropertyValue",
@@ -24039,13 +24039,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary"
    },
    "identifier": "crystals-chakras-article-2025.lai-2012-checked-against-primary",
-   "text": "Original claim refuted. Correction — The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding: of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that a careful controlled test is still missing.",
+   "text": "Original claim refuted. Correction — The article turns \"18 of 20 affected\" into \"18 of 20 increased\". The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without touch and describes no control object, sham, blinding or statistical test.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-crystals-chakras-article-2025"
    },
-   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123",
-   "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "citation": "https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/crystals-chakras-article-2025.lai-2012-checked-against-primary",
    "sameAs": [],
    "isPartOf": {
@@ -24053,7 +24053,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -35595,13 +35595,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.osf-trbq5-dead"
    },
    "identifier": "pub-grivtsova-stress.osf-trbq5-dead",
-   "text": "Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.",
+   "text": "Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered: doi.org answered HTTP 404 on 2026-12-24.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-pub-grivtsova-stress"
    },
-   "citation": "https://doi.org/10.31219/osf.io/trbq5",
-   "dateCreated": "2026-12-21",
-   "dateModified": "2026-12-21",
+   "citation": "https://api.crossref.org/works/10.31219/osf.io/trbq5_v1",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/pub-grivtsova-stress.osf-trbq5-dead",
    "sameAs": [],
    "isPartOf": {
@@ -36972,21 +36972,21 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023"
    },
    "identifier": "public-claims.dream-sync-confirmed-2023",
-   "text": "Original claim refuted. Correction — Contradicted by ASRP's own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say: shared daytime topics showed up more often in the dream reports of seven people.",
+   "text": "Not for outside use (status: open): NOT CONFIRMED: ASRP's own paper (eight participants, no comparison group) reports that shared daytime topics showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance test for the AI model.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/1b5ad715a00fe15c7a8d3777b4e1b9999de2a5b6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L39-L41",
    "dateCreated": "2023-09-05",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/public-claims.dream-sync-confirmed-2023",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: refuted",
-    "source support: supports in part, not checked in full",
+    "status: open",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -37188,21 +37188,21 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.gfs-hackathon-win"
    },
    "identifier": "public-claims.gfs-hackathon-win",
-   "text": "Original claim refuted. Correction — The available report describes a presentation; this source contains no information about an award.",
+   "text": "Not for outside use (status: open): NOT FOUND: no document in memory shows an award. ASRP's events page and the team's own report describe a presentation; the organiser's page announces three winners but names none. Do not state a win, and do not state that there was none.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
    "citation": "https://asrp.tech/en/events",
    "dateCreated": "2025-09",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/public-claims.gfs-hackathon-win",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: refuted",
-    "source support: supports in part, not checked in full",
+    "status: open",
+    "source support: not checked",
     "external use: no"
    ]
   },
@@ -37593,13 +37593,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.media-13-languages-100-articles"
    },
    "identifier": "public-claims.media-13-languages-100-articles",
-   "text": "Original claim refuted. Correction — The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector. This is a dated observation of one site; current numbers and languages were not re-checked.",
+   "text": "Original claim refuted. Correction — The counts of articles and authors are wrong: on 2026-12-24 the site's own counter showed 31 articles and 12 writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24. How many articles are translated into each language was not counted.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-public-claims"
    },
    "citation": "https://arcanum12th.education/en",
-   "dateCreated": "2026-11-21",
-   "dateModified": "2026-11-21",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/public-claims.media-13-languages-100-articles",
    "sameAs": [],
    "isPartOf": {
@@ -43101,20 +43101,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win"
    },
    "identifier": "theta-hackathon-berlin.c12-win",
-   "text": "Original claim refuted. Correction — GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.",
+   "text": "Not for outside use (status: open): No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither a win nor its absence.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-theta-hackathon-berlin"
    },
    "citation": "source held in a closed ASRP repository",
    "dateCreated": "2026-08-11",
-   "dateModified": "2026-08-11",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/theta-hackathon-berlin.c12-win",
    "sameAs": [],
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
-    "status: refuted",
+    "status: open",
     "source support: not checked",
     "external use: no"
    ]

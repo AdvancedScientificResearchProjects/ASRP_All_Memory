@@ -2,7 +2,7 @@ format: asrp.memory/vnext-theses-1
 entity: theta-hackathon-berlin
 statements:
 - statement: theta-hackathon-berlin.c12-win
-  revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
+  revision: 1889708f9c1128ed9cf5c56e0fb356e67721846fc235be68a8f8a132f0465a7d
   theses:
   - id: theta-hackathon-berlin.c12-win#t1
     text_en: It is claimed that GFS won the Theta EuroCon 2025 hackathon.

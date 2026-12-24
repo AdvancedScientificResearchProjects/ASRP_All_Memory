@@ -5,16 +5,19 @@ facts:
   claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
     shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
     was 7-11 September); the GFS study never claimed a win.'
-  status: refuted
+  status: open
   source: closed ASRP materials
   as_of: 2026-08-11
-  checked: 2026-08-11
+  checked: '2026-12-24'
   external: 'no'
-  say_en: GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
-  say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+  say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
+    a win nor its absence.
+  say_ru: В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни победу,
+    ни её отсутствие.
   ledger: C12
-  supersedes: null
-  note: no primary source found
+  supersedes: theta-hackathon-berlin.c12-win@2026-08-11
+  note: 'Status changed from refuted to open 2026-12-24: a Devpost page without an award does not show that there was none.
+    The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.'
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   claim: ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025.
   status: stated

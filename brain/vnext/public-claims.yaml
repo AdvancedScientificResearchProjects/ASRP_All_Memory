@@ -33,6 +33,7 @@ sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
   s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
   s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:39-41
+  s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7: https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
   s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
@@ -51,6 +52,7 @@ sources:
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
+  s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34: https://theta-euro.com/block-jam/
   s-555cf9a50a873bcc395ee9b1a04f8cdd6d763396dc707c9d97936d2bde0748c8: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:127
   s-e22cb7f875482a7b9e093f80c03968558b4d9a2f1582713eb3275e5835874b77: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
   s-9535cc30bff9bc3ee9abec887b50f19b2d1fcde7698751cb6449608f8d9e0e37: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:33
@@ -969,7 +971,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: public-claims.dream-sync-confirmed-2023
-  revision: b2dba7797e3061898786e83739cb3a2e1f212253292fd6fd420be589757d5bc3
+  revision: 5acbf0929b107aee6a963aec42c939c1e76bb6db993d5b273f71add8d2bafe02
   order:
   - id
   - claim
@@ -987,41 +989,54 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
     claim: 'Public claim (tproger.ru guest article by ASRP''s CTO, 2023-09-05; reposted on Astana Hub): "The first non-directional
       hypothesis was confirmed - dreams were indeed synchronized between participants, including cases of lucid dreams"; the
-      AI model "demonstrated a statistically significant increase in accuracy".'
-    status: refuted
+      AI model "demonstrated a statistically significant increase in accuracy". Not confirmed: ASRP''s own paper reports no
+      increase in lucid dreams, has no comparison group and gives no significance test for the model.'
+    status: open
     external: 'no'
-    say_en: 'Contradicted by ASRP''s own paper: lucid dreams did not increase and the mechanism is a hypothesis only. Say:
-      shared daytime topics showed up more often in the dream reports of seven people.'
-    say_ru: 'Опровергнуто собственной статьёй ASRP: осознанных снов больше не стало, механизм — гипотеза.'
+    say_en: 'NOT CONFIRMED: ASRP''s own paper (eight participants, no comparison group) reports that shared daytime topics
+      showed up more often in dream reports and allows that longer journaling may explain part of it. Lucid dreams did not
+      increase (62 before, 48 after), the mechanism is a hypothesis, and the paper gives no accuracy figure or significance
+      test for the AI model.'
+    say_ru: 'НЕ ПОДТВЕРЖДЕНО: собственная статья ASRP (восемь участников, без группы сравнения) сообщает, что общие дневные
+      темы чаще встречались в отчётах о снах, и допускает, что часть изменений объясняется более долгим ведением дневника.
+      Осознанных снов больше не стало (62 до, 48 после), механизм — гипотеза, показателя точности и проверки значимости для
+      ИИ-модели в статье нет.'
   qualifiers:
     as_of: '2023-09-05'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.dream-sync-confirmed-2023@2023-09-05
   measurement: {}
   evidence:
     source:
       source_id: s-b3a00afdcfb4387c124e1bc98e869c5e83301a4d24d315a1ceac3adf1308db40
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-d6fce53df344d987a210fdee57baacb070cb4a88f4531770392beb99a5749aa7
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1029,12 +1044,16 @@ statements:
   disputes: []
   extensions:
     basis: press vs ASRP paper (full text)
-    support: contradicted
+    support: NOT FOUND
     area: science
     refs:
     - press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
     - pub-dream-synchronisation.lucid-dreams-did-not-rise
     - pub-dream-synchronisation.mechanism-is-hypothesis-only
+    note: 'Status changed from refuted to open 2026-12-24 after reading the paper: it does not contradict the synchronisation
+      claim (the abstract says the data "confirm the influence of synchronization during wakefulness on dreams"), but it does
+      not establish it either, and the significance claim about the model is not found in it. The number of participants in
+      say_en is corrected from seven to eight.'
 - id: public-claims.seven-person-sync-2024
   revision: 8ec737c47ba13af68e40baea6624a3b04ae347897eb6b877868681b95cf5e62e
   order:
@@ -1540,7 +1559,7 @@ statements:
     refs:
     - press-2024-12-05-tproger-hr-neurointerfaces.what
 - id: public-claims.gfs-hackathon-win
-  revision: bccdbc732c43b6f1fe9ec2bed611602018627485937c61aa9ea757a47f0e5655
+  revision: 976cfe99bf55d3ace0d7a51d4cc0b28ca2f6e0794138de1a7a28b5e2adb8dd17
   order:
   - id
   - claim
@@ -1558,18 +1577,22 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
-    claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon.'
-    status: refuted
+    claim: 'Public claim (GitHub organisation profile badge, 2025): GFS won the Theta EuroCon 2025 hackathon. Not confirmed:
+      no document in memory shows an award.'
+    status: open
     external: 'no'
-    say_en: The available report describes a presentation; this source contains no information about an award.
-    say_ru: В доступном отчёте описано выступление; сведений о награде этот источник не содержит.
+    say_en: 'NOT FOUND: no document in memory shows an award. ASRP''s events page and the team''s own report describe a presentation;
+      the organiser''s page announces three winners but names none. Do not state a win, and do not state that there was none.'
+    say_ru: 'НЕ НАЙДЕНО: документа о награде в памяти нет. Страница событий ASRP и отчёт самой команды описывают выступление;
+      страница организатора сообщает о трёх победителях, но не называет их. Не утверждать ни победу, ни её отсутствие.'
   qualifiers:
     as_of: 2025-09
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.gfs-hackathon-win@2025-09
   measurement: {}
   evidence:
     source:
@@ -1582,8 +1605,14 @@ statements:
     also:
     - source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3e2f735d0261fd54e56d0eb69c9c56d55d160250a034a8ca0bb3cda62da9ce34
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1591,11 +1620,13 @@ statements:
   disputes: []
   extensions:
     basis: web record
-    support: contradicted
+    support: NOT FOUND
     area: status
     refs:
     - theta-hackathon-berlin.c12-win
     - asrp-tech.events-page-gfs-hackathon-demonstration
+    note: 'Status changed from refuted to open 2026-12-24: the sources are silent about an award, and silence is not a refutation.
+      A list of results from the organiser would settle it.'
 - id: public-claims.hyperbolic-no-dark-matter-2025
   revision: 962abc2406068aa113d60220b40c89a67e8baa06ca000b2b520faec831af5fa7
   order:
@@ -1847,7 +1878,7 @@ statements:
     - asrp-media.site-landing-medical-title
     - asrp-media.site-live-2026-11-21
 - id: public-claims.media-13-languages-100-articles
-  revision: 65936df7680f760bef50905472508ce099579ff02aa4f123a4f41f9779cbc4af
+  revision: 8eef2735d6eb8a5ec09b88341398283f5127d336044e5ef2b03aafa11807cc88
   order:
   - id
   - claim
@@ -1865,20 +1896,23 @@ statements:
   - support
   - area
   - refs
+  - note
   assertion:
     claim: 'Public claim (school landing cross-promotion block): ASRP.media has "13 languages, 100+ articles, 23+ authors".'
     status: refuted
     external: 'no'
-    say_en: The catalogue observed on 2026-11-21 showed 31 articles and 12 writers, with English only in the language selector.
-      This is a dated observation of one site; current numbers and languages were not re-checked.
-    say_ru: Каталог, наблюдавшийся 2026-11-21, показывал 31 статью и 12 авторов, в выборе языка - только английский. Это датированное
-      наблюдение одного сайта; текущие числа и языки не перепроверялись.
+    say_en: 'The counts of articles and authors are wrong: on 2026-12-24 the site''s own counter showed 31 articles and 12
+      writers, as on 2026-11-21. The number of languages is not refuted: the site opened in 14 language versions on 2026-12-24.
+      How many articles are translated into each language was not counted.'
+    say_ru: 'Неверны числа статей и авторов: 2026-12-24 счётчик самого сайта показывал 31 статью и 12 авторов, как и 2026-11-21.
+      Число языков не опровергнуто: 2026-12-24 сайт открывался в 14 языковых версиях. Сколько статей переведено на каждый
+      язык, не подсчитано.'
   qualifiers:
-    as_of: '2026-11-21'
-    checked: '2026-11-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: public-claims.media-13-languages-100-articles@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -1904,6 +1938,8 @@ statements:
     area: status
     refs:
     - asrp-media.site-live-2026-11-21
+    note: 'New version 2026-12-24: the earlier wording said that the language selector offered English only. The selector
+      shows the current language; the page header lists 14 language versions and each of them opened.'
 - id: public-claims.press-third-party-mentions
   revision: f6d2fea978377d19bed79e27429006b9a01d45d7a7e82677808bc5a176688f00
   order:
@@ -2992,4 +3028,4 @@ statements:
     - press-2025-09-17-habr-gfs-hackathon.what
     - theta-hackathon-berlin.gfs-presented-2025-09-11
     - asrp-tech.events-page-gfs-hackathon-demonstration
-checksum: 8fb32ae0de77a4a01b7ad4900f1e45897cb29adef133a3edc595343461bdf567
+checksum: 5ad971881f68081ddaa8a4e8eb58b7181842d6169b40454541571b375851296e

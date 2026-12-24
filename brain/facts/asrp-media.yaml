@@ -630,6 +630,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+  note: 'Added 2026-12-24: "language selector shows English only" describes the label of the current language. The page header
+    lists 14 language versions, and each opened on 2026-12-24; the counter still showed 31 articles and 12 writers.'
 - id: asrp-media.activity-by-year-2026-11-21
   claim: 'Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the
     web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated):

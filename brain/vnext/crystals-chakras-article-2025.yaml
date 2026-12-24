@@ -41,7 +41,8 @@ sources:
   s-9bd17a78233a5adb28ac6d82f3357d3ea40ff2e0bfdceee9164ca5301de78e91: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:77
   s-01fbe11aee9b2e713e01e66798708bc112d7c08a2a88d6a2fc94ce538ef69c6e: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:81
   s-06b8d97ee0381a33f024702b02a588fd874275a0e51943edc672cd20f71e4d15: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:17
-  s-bdc083e87108a04f036b3edf6aaf2959f761a847acab720c61cdabbf6a47ba31: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:125
+  s-03771427e19d47881c3a8114d9e70981c4bb711151f87ef08af6cfa6d5935149: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+  s-6bc5c432548bcfb7192c0f32f038a3ff110ec05e84aed284beb51e83b43f6a21: https://doi.org/10.1109/ICSAI.2012.6223314
   s-15f7094e817f5a8e40b954f98b5f2cdc1ccf5aa50717d5d39c208c948ac4e6c9: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:51
 statements:
 - id: crystals-chakras-article-2025.what-it-is
@@ -886,7 +887,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.lai-2012-checked-against-primary
-  revision: 7f510ca575d18fb0055b894cbc6c0c4190a4d5ceeb3f926135eba854f6cd6baf
+  revision: a88dede7ca9b23a929ea683565e88d1ec2307d26b056eb82a39d16b03d10f846
   order:
   - id
   - claim
@@ -903,42 +904,47 @@ statements:
   - note
   - origin
   assertion:
-    claim: The article says that in Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha
-      waves after touching the crystal. The primary paper (W.-D. Lai and B.-Y. Liao, "EEG power spectrum analysis to the human
-      impact of energy crystal", 2012 International Conference on Systems and Informatics, IEEE; PDF at www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf,
-      opened 2026-11-20) reports that energy became larger in 11 subjects, smaller in 7 and did not change in 2; it is a conference
-      paper with no control object, sham or blinding.
+    claim: In Lai et al. (2012) 18 of 20 subjects (90%) showed a significant increase of delta and alpha waves after touching
+      the crystal.
     status: refuted
     external: caveat
-    say_en: 'The one EEG study the article leans on is a small 2012 conference paper with no control object, sham or blinding:
-      of 20 men, brain-wave energy was larger in 11, smaller in 7 and unchanged in 2 after touching a crystal. It shows that
-      a careful controlled test is still missing.'
-    say_ru: 'Единственное ЭЭГ-исследование, на которое опирается статья, - небольшой доклад конференции 2012 года без контрольного
-      предмета, имитации и ослепления: из 20 мужчин энергия волн после касания кристалла стала больше у 11, меньше у 7 и не
-      изменилась у 2. Оно показывает, что аккуратной контролируемой проверки до сих пор нет.'
+    say_en: The article turns "18 of 20 affected" into "18 of 20 increased". The paper (Lai et al. 2012, pp. 143-144) reports
+      energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes
+      in either direction. It is a conference paper that compares with a recording without touch and describes no control
+      object, sham, blinding or statistical test.
+    say_ru: 'Статья превратила «18 из 20 с изменением» в «18 из 20 с ростом». В самой работе (Lai и др., 2012, с. 143-144)
+      после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения
+      в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и
+      статистический тест не описаны.'
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-21'
+    as_of: '2026-12-24'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
     supersedes: crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-78546b410b7ab9f609e5805431d4e4ecf1f955e8cc517e80f19653a766e56009
+      source_id: s-03771427e19d47881c3a8114d9e70981c4bb711151f87ef08af6cfa6d5935149
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-c98c4e92131b42c4eb2c0da3662e1ea2e9d03cff9d409835652914b6015db43c
+    - source_id: s-6bc5c432548bcfb7192c0f32f038a3ff110ec05e84aed284beb51e83b43f6a21
       relation: cited
       support: unknown
       availability: unknown
       inferred: null
       level: LEVEL_U
-    - source_id: s-bdc083e87108a04f036b3edf6aaf2959f761a847acab720c61cdabbf6a47ba31
+    - source_id: s-78546b410b7ab9f609e5805431d4e4ecf1f955e8cc517e80f19653a766e56009
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c98c4e92131b42c4eb2c0da3662e1ea2e9d03cff9d409835652914b6015db43c
       relation: cited
       support: unknown
       availability: unknown
@@ -948,9 +954,11 @@ statements:
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'New version 2026-12-24: say_en and say_ru no longer say "without a control"; the paper compares with a recording
-      without touch (p. 144). The claim already had the exact wording.'
+    verified_by: agent:facts-2026-12-24
+    note: 'New version 2026-12-24: the claim keeps only the false wording, as status refuted requires. Refuted is the increase
+      in 18 of 20, not the figure 18: page 144 gives 11 larger, 7 smaller, 2 unchanged and calls 18 of 20 people affected.
+      The paper itself says that delta and alpha waves were enhanced; it shows this with spectra and gives no per-subject
+      table.'
 - id: crystals-chakras-article-2025.pmc8981232-identified
   revision: 01052b71d341c5d1d8d6e868a392a4d88a70407249e58c263ca24cb51c10a1ac
   order:
@@ -1050,4 +1058,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 229e7fe7a13caafe95b2a82e36f5c525667fdaa2ae113e9383a41728e1376b81
+checksum: 3178e5571d2089b0ae7500c7e52f35c9a8c413def06d8b647221f657abe70008

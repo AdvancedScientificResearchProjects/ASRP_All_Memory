@@ -13,7 +13,7 @@ sources:
   s-80ea57f72da711d0a7516cd60110d113e4573ac4c800997b9274ca1ab8a01ffe: https://asrp.tech/en/chronology
 statements:
 - id: theta-hackathon-berlin.c12-win
-  revision: 4f335df21006ecba383a7559d04d6f6995d0f03fb540968f70b76b4334975976
+  revision: 1889708f9c1128ed9cf5c56e0fb356e67721846fc235be68a8f8a132f0465a7d
   order:
   - id
   - claim
@@ -31,15 +31,17 @@ statements:
     claim: 'Claim: GFS won the Theta EuroCon 2025 hackathon (org-profile badge links to Devpost as proof). The Devpost page
       shows no award, its tag is ''Build Resilient Apps with Polkadot Cloud'' and the submission is dated 2025-10-19 (EuroCon
       was 7-11 September); the GFS study never claimed a win.'
-    status: refuted
+    status: open
     external: 'no'
-    say_en: GFS did not win the Theta EuroCon 2025 hackathon according to the cited evidence; do not state a win.
-    say_ru: По приведённому доказательству GFS не побеждал на хакатоне Theta EuroCon 2025; победу не заявлять.
+    say_en: No document in memory shows that GFS won the Theta EuroCon 2025 hackathon, and none lists the winners; state neither
+      a win nor its absence.
+    say_ru: В памяти нет документа о победе GFS на хакатоне Theta EuroCon 2025 и нет списка победителей; не утверждать ни
+      победу, ни её отсутствие.
   qualifiers:
     as_of: 2026-08-11
-    checked: 2026-08-11
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: theta-hackathon-berlin.c12-win@2026-08-11
   measurement: {}
   evidence:
     source:
@@ -54,7 +56,8 @@ statements:
   disputes: []
   extensions:
     ledger: C12
-    note: no primary source found
+    note: 'Status changed from refuted to open 2026-12-24: a Devpost page without an award does not show that there was none.
+      The Devpost page refused automated access on 2026-12-24 and was not re-read; the details in the claim are from 2026-08-11.'
 - id: theta-hackathon-berlin.gfs-presented-2025-09-11
   revision: f1c3f5d40445e269e56f2b68cdcd59311735afc905344ab8bb793611e7d1876a
   order:
@@ -111,4 +114,4 @@ statements:
       publisher: habr.com
       archive: unknown
     note: Both presentation records cite the same first-person account. The ASRP chronology is not independent corroboration.
-checksum: d59b768ccd2adb80f0143d28e205da55b1f1659d58a8987ea498accf217aa6e6
+checksum: 895ba6793f81d882fe8ec6f255e74eb8557b3baabb6a2fb7fdc26ca0373d1282

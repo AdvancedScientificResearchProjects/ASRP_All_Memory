@@ -25,26 +25,23 @@ facts:
     The suggested citation lists only the first author. The Research Hub summary at
     docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
 - id: pub-grivtsova-stress.osf-trbq5-dead
-  claim: 'OSF DOI 10.31219/osf.io/trbq5 resolves for the Grivtsova paper (false: it returned HTTP 404 on doi.org and DataCite
-    on 2026-12-21).'
+  claim: 'The DOI of the OSF preprint of the Grivtsova paper is 10.31219/osf.io/trbq5, without a version number.'
   status: refuted
-  source: https://doi.org/10.31219/osf.io/trbq5
-  as_of: '2026-12-21'
-  checked: '2026-12-21'
+  source: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: "On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and
-    DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not
-    show that the DOI was wrong at all times."
-  say_ru: "2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite).
-    Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает,
-    что DOI был ошибочным во все даты."
-  supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-20
-  note: 'no primary source found. New version 2026-12-21 (round 4 not_supported recheck): removed the undocumented check date
-    2026-07-14; doi.org and DataCite return HTTP 404 for 10.31219/osf.io/trbq5 on 2026-12-21; JGUBD is a separate live registration
-    (OSF API).'
+  say_en: "The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted
+    2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered: doi.org answered HTTP 404 on 2026-12-24."
+  say_ru: "Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref,
+    размещён 2024-07-27). Не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5: 2026-12-24 doi.org ответил HTTP 404."
+  supersedes: pub-grivtsova-stress.osf-trbq5-dead@2026-12-21
+  note: 'New version 2026-12-24: narrowed from "the DOI does not resolve" to the form without a version. The word "dead" in
+    the ID is historical: neither the preprint nor its page is dead. 10.17605/OSF.IO/JGUBD is a separate OSF registration.'
   also:
-  - https://api.datacite.org/dois/10.31219/osf.io/trbq5
-  - https://api.osf.io/v2/registrations/jgubd/
+  - https://api.osf.io/v2/preprints/trbq5/
+  - https://doi.org/10.31219/osf.io/trbq5_v1
+  - https://doi.org/10.31219/osf.io/trbq5
 - id: pub-grivtsova-stress.published-2024
   claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
   status: stated

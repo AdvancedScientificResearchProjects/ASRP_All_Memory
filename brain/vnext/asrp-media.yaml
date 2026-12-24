@@ -1999,7 +1999,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-live-2026-11-21
-  revision: a361acd8748a60abdd8edc7319738192b4db8a2c47ee5526d9be459d266f8a41
+  revision: f6aea4383b8d72fe12565aeda99191ba95ac932bc15c421971b51df9449fbb71
   order:
   - id
   - claim
@@ -2015,6 +2015,7 @@ statements:
   - supersedes
   - origin
   - basis
+  - note
   assertion:
     claim: 'Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Latest Medical Brain Research"; header
       counter "All time: 31 articles, 12 writers" (the migrated archive holds 29); language selector shows English only; contributors
@@ -2057,6 +2058,8 @@ statements:
       publisher: asrp.media
       archive: unknown
     basis: web page (fetched 2026-11-21)
+    note: 'Added 2026-12-24: "language selector shows English only" describes the label of the current language. The page
+      header lists 14 language versions, and each opened on 2026-12-24; the counter still showed 31 articles and 12 writers.'
 - id: asrp-media.activity-by-year-2026-11-21
   revision: e7fb99d359ac6b2d6562d209f35181ec49f9334d05133f5d805b7cd36e360473
   order:
@@ -2433,4 +2436,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd
+checksum: 30fc07d3c95e0f107a7b9153c6261d31e4fc517d646e50cdc77a95772031fa2f
