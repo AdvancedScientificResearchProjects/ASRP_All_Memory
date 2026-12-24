@@ -1,4 +1,6 @@
 #!/bin/sh
 # Example of a local pre-push hook: stops a push whose new commits carry an address outside the allowed list.
+# Runs the check as it is in origin/main, so it does not depend on the branch checked out.
 # Install and limits: docs/agents/COMMIT-IDENTITY.md
-exec python3 "$(git rev-parse --show-toplevel)/tools/commit_identity.py" --pre-push
+tool=$(git show refs/remotes/origin/main:tools/commit_identity.py) || { echo "pre-push: run git fetch origin" >&2; exit 1; }
+exec python3 -c "$tool" --pre-push

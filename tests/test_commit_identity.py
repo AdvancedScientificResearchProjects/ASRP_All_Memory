@@ -61,7 +61,9 @@ class CommitIdentityTest(unittest.TestCase):
 
     def test_planted_author_and_committer_are_found(self):
         for author, committer, fields in ((BAD, GOOD, ["author"]), (GOOD, BAD, ["committer"]),
-                                          (GOOD, "noreply@github.com", ["committer"]), (GOOD + ".example.org", GOOD, ["author"])):
+                                          (GOOD, "noreply@github.com", ["committer"]), (GOOD + ".example.org", GOOD, ["author"]),
+                                          ("x" + "@asrp.tech", GOOD, ["author"]),
+                                          (GOOD, "x@users.noreply.github.com", ["committer"])):
             with self.subTest(author=author, committer=committer):
                 self.git("reset", "-q", "--hard", "main")
                 sha = self.commit(author, committer)
@@ -80,6 +82,21 @@ class CommitIdentityTest(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn(sha[:12], r.stdout)
 
+    def test_bad_merge_commit_is_found(self):
+        self.git("checkout", "-q", "-b", "side")
+        self.commit(GOOD, GOOD)
+        self.git("checkout", "-q", "topic")
+        self.git("merge", "-q", "--no-ff", "-m", "m", "side", env=self.identity(GOOD, BAD))
+        self.assertEqual(self.check().returncode, 1)
+
+    def test_replaced_commit_and_branch_named_like_the_base_do_not_hide_it(self):
+        good = self.commit(GOOD, GOOD)
+        self.git("reset", "-q", "--hard", "main")
+        bad = self.commit(BAD, GOOD)
+        self.git("replace", bad, good)
+        self.git("branch", "origin/main")
+        self.assertEqual(self.check().returncode, 1)
+
     def test_mailmap_does_not_hide_the_stored_address(self):
         (self.repo / ".mailmap").write_text(f"ASRP <{GOOD}> <{BAD}>\n")
         self.commit(BAD, BAD)
@@ -96,22 +113,28 @@ class CommitIdentityTest(unittest.TestCase):
         self.assertEqual(self.check("--pre-push", stdin=f"(delete) {zero} refs/heads/a {good}\n").returncode, 0)
         lines = f"refs/heads/a {good} refs/heads/a {zero}\nrefs/heads/b {bad} refs/heads/b {zero}\n"
         self.assertEqual(self.check("--pre-push", stdin=lines).returncode, 1)
+        self.assertEqual(self.check("--pre-push", stdin=f"refs/heads/a {'1' * 40} refs/heads/a {zero}\n").returncode, 2)
 
     @unittest.skipIf(os.name == "nt", "the example hook is a POSIX shell script")
     def test_example_hook_stops_the_push(self):
+        self.git("checkout", "-q", "main")
         (self.repo / "tools").mkdir()
         shutil.copy(TOOL, self.repo / "tools")
+        self.git("add", "tools")
+        self.commit(GOOD, GOOD)
+        self.git("push", "-q", "origin", "main")
         hooks = self.repo / ".git/hooks"
         hooks.mkdir(exist_ok=True)
         shutil.copy(ROOT / "docs/agents/hooks/pre-push", hooks / "pre-push")  # keeps the executable bit
-        self.commit(GOOD, GOOD)
+        self.git("checkout", "-q", "topic")  # forked before the tool: the hook must not need it in the work tree
+        good = self.commit(GOOD, GOOD)
         self.git("push", "-q", "origin", "topic")
         self.commit(BAD, GOOD)
+        self.git("checkout", "-q", "main")  # the pushed branch is not HEAD
         r = self.run_in("git", "push", "-q", "origin", "topic")
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("author address is not in the allowed list", r.stdout + r.stderr)
-        remote = self.git("ls-remote", "origin", "refs/heads/topic").split()[0]
-        self.assertEqual(remote, self.git("rev-parse", "HEAD~1"))
+        self.assertEqual(self.git("ls-remote", "origin", "refs/heads/topic").split()[0], good)
 
 
 if __name__ == "__main__":

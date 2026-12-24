@@ -29,7 +29,7 @@ class GitError(Exception):
 
 
 def git(*args: str) -> str:
-    r = subprocess.run(["git", *args], capture_output=True, encoding="utf-8", errors="replace")
+    r = subprocess.run(["git", "--no-replace-objects", *args], capture_output=True, encoding="utf-8", errors="replace")
     if r.returncode:
         raise GitError(f"git {args[0]}: {r.stderr.strip()}")
     return r.stdout
@@ -56,7 +56,7 @@ def pushed(lines) -> list:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("rev", nargs="?", default="HEAD")
-    ap.add_argument("--base", default="origin/main")
+    ap.add_argument("--base", default="refs/remotes/origin/main")
     ap.add_argument("--pre-push", action="store_true", help="check the refs listed on stdin instead of <rev>")
     a = ap.parse_args(argv)
     try:

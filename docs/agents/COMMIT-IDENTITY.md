@@ -15,14 +15,31 @@ git fetch origin && python3 tools/commit_identity.py
 ```
 
 **Hook.** [`hooks/pre-push`](hooks/pre-push) runs the same check on what is being pushed. Git does not install hooks from
-a repository, so each clone needs it once. If the clone already has a `pre-push` hook, add the command to it instead.
+a repository, so each clone needs it once.
 
 ```sh
-cp -n docs/agents/hooks/pre-push "$(git rev-parse --git-path hooks)/pre-push"
+h="$(git rev-parse --git-path hooks)/pre-push"
+if [ -e "$h" ]; then echo "a pre-push hook exists: see below"; else cp docs/agents/hooks/pre-push "$h"; fi
 ```
 
-**If it stops a push.** Set the name and address as above, then redo the commits of your own branch that are not pushed yet:
-`git rebase -r origin/main --exec "git commit --amend --no-edit --reset-author"`. If they are already pushed, tell the owner.
+If the clone already has a `pre-push` hook (Git LFS installs one), copy the example next to it as `pre-push-identity` and put
+these lines at the top of the existing hook, after `#!`. Both hooks need the same input, and a failed check must stop the push:
+
+```sh
+refs=$(mktemp); cat > "$refs"
+"$(git rev-parse --git-path hooks)/pre-push-identity" < "$refs" || exit 1
+exec < "$refs"; rm "$refs"
+```
+
+**If it stops a push.** Set the name and address as above, then redo the commits that are not pushed yet:
+
+```sh
+git rebase -r <base> --exec "git commit --amend --no-edit --allow-empty --reset-author"
+```
+
+`<base>` is `origin/<branch>` if the branch is already pushed, otherwise `origin/main`. Every commit after `<base>` gets your
+name as author, so use it only when all of them are yours. Conflicts resolved in merges may have to be resolved again.
+If the commit is already pushed, or is not yours, do not rewrite it: tell the owner.
 
 **Limits**
 - A merge made on GitHub (button, API, `gh pr merge`) never passes through the hook and is signed with the account's
