@@ -272,7 +272,7 @@ SCALE = re.compile(r"(?i)[\s-]{0,2}(?:thousand|million|billion|trillion|mln|bln|
 def _amounts(text):
     """Amounts of a text with their scale, so that the same number in millions and in billions is two amounts."""
     out = set()
-    for m in dict(LEAKS)["amount"].finditer(text):
+    for m in (m for name, rx in LEAKS if name.startswith("amount") for m in rx.finditer(text)):
         scale = SCALE.match(text, m.end()) or SCALE.match(text, m.start() + len(m.group(0).rstrip()))
         out.add(" ".join(text[m.start():scale.end() if scale else m.end()].lower().replace("-", " ").split()).strip(" .,"))
     return out

@@ -1,10 +1,12 @@
 """check_visibility scans every data file under brain/ and the files attached to a release (ADR-0020 D5)."""
 import json
+import re
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
@@ -216,6 +218,12 @@ class Amounts(Base):
                 p.write_text(text)
                 self.assertEqual([e for e in self.errs() if "amount" in e] == [], ok, text)
             p.unlink()
+
+    def test_every_amount_pattern_is_compared(self):
+        extra = [("amount-other", re.compile(r"\bUSD \d[\d,]*"))]
+        with mock.patch.object(cv, "LEAKS", cv.LEAKS + ([] if any(n != "amount" and n.startswith("amount") for n, _ in cv.LEAKS) else extra)):
+            self.assertTrue(cv._amounts("USD " + "5,000"))
+            self.assertFalse(cv._amounts("USD " + "5,000") <= cv.Amounts(self.root).all)
 
     def test_other_data_files(self):
         (self.root / "brain/other.yaml").write_text(yaml.safe_dump([f"Sold for {self.PUB}."]))
