@@ -53,15 +53,15 @@ statements:
     source:
       source_id: s-279f09c7b7f0baba56106f3293c1b4ec9bf01862fa4df875e0dc18cf05e52ffe
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-f07824dac1aa263b98377121a31786ec6019667cb5bd5e971c6182e61aa17135
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -156,8 +156,8 @@ statements:
     source:
       source_id: s-9e9fc30fc4dad55b6755bc498d4445cc50cf06c6b662a386dc6e42ea0e05ac28
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -238,4 +238,4 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21 New version 2026-12-21 (round
       4 narrowing): caveat restored: the three statements are at :21, :198, :204; the corrections need primary neurophysiology
       sources.'
-checksum: b826ca27c41b3da5a6d2c58c22519e081f3d4be190a0072bd24bbeb2a0c547c8
+checksum: e1fd5a84bdb4c627b5278634937ed69a563f8fa4a6bdd2bba884118d7270df44

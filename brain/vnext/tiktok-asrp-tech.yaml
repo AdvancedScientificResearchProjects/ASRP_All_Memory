@@ -98,15 +98,15 @@ statements:
     source:
       source_id: s-5c4671d9b83e699696d7c8ba2be9bb6176002a413f647b487b13a2cc60394e31
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -114,4 +114,4 @@ statements:
   disputes: []
   extensions:
     verified_by: provenance-auditor
-checksum: 4ac6981a0dc68fc1a06bf8d1cc5b5388120ccedbd06f57954c0b0e9b2ef40746
+checksum: 2b5853cb10416d90180c9e00aad0bdb6b604c113df779d1928a51d56d15303bc

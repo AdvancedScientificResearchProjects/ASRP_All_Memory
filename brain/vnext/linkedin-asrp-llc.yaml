@@ -48,27 +48,27 @@ statements:
     source:
       source_id: s-fd6344dcd4aa904b1f0d4ef5ca399f024f9df9313f4f305c787c8593a80167a6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-4079788d6b4d567378532ef44254cb979ecd393410b50c42d7beaeeaa846d8e2
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     - source_id: s-12fd18323dd92b2ab694dd30b89ea7fa525cfb079af5cb54f201aecc3b2181f6
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -82,4 +82,4 @@ statements:
     note: Source (l.111, l.174) gives highest-yield claim and "50+ followers", marked NOT VERIFIED; "8 employees", "St. Petersburg
       FL" and "50-65" not found in this file.
     verified_by: provenance-auditor
-checksum: 8c1f3cb567bb80ad122b57190f1240e33f245e3f88ae91e1134d15baacd2d3f4
+checksum: 00e75aa4c0336d7dff5e4f84c15e97d9d1e2fba4ab4f1901204ad8367f5790c6

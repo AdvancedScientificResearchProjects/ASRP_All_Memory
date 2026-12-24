@@ -49,14 +49,14 @@ statements:
       source_id: s-93847d94cc63898f94d134ebbcf6bab44864a12337aafd74ab20cb1f8f77ec43
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-9c9fb9b88345e4887db07f14f7985d1b83e5cddc43b69ce6a71d991fea68513a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: not_applicable
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -71,4 +71,4 @@ statements:
       Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical
       premise" template. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-checksum: 05076c576881f59ce348b3d92b69578672c832eb1a07c2a828c1900161807a4c
+checksum: 1dc921418b5eaab40e8e8b6e39d4fb541a426c9e0c921a83ebd1edf44f30a462

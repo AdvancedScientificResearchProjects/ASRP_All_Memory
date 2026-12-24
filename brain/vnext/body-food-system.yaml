@@ -45,8 +45,8 @@ statements:
     source:
       source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -88,18 +88,18 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-179839cfdfcb4a72df2b91ae0cb3d30eb8a22875c51066492b6dad2c7cbdf507
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e3b25e729f20f34feb1197c72f5a90c85a3b988c3e616d1fdc97eda7de880efa
+checksum: 0e0f182142fd9bac57540682c3ad8535fd0b80496349f14014e5bdb45656e7b4

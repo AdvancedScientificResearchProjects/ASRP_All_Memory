@@ -70,7 +70,7 @@ statements:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -135,7 +135,7 @@ statements:
       source_id: s-b6f175e46e435374b60a0e0ccbf2df69ee36ea9522c5983c56ca3cef355dc19c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -180,7 +180,7 @@ statements:
       source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -244,20 +244,20 @@ statements:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -302,7 +302,7 @@ statements:
       source_id: s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -353,14 +353,14 @@ statements:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -410,14 +410,14 @@ statements:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -468,14 +468,14 @@ statements:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-ba83e574fdf64ec52ca0a531563c4ef35251288d31d22ece5a793734463530a6
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -520,20 +520,20 @@ statements:
       source_id: s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-88c5bbac710b8e9b5559359d6519272c6a2b1d3e2451a1ec281cac23e42d80bd
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -577,14 +577,14 @@ statements:
       source_id: s-4a2dbca25888e74898a4e2fcbf7738e379c51434eeae3bc2df986b348204380b
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
     - source_id: s-41a7e9d93b8efc17070286f898a7cc1c9554a026e55bf54e258253c85ad8c3d0
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -627,7 +627,7 @@ statements:
       source_id: s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -670,7 +670,7 @@ statements:
       source_id: s-41a7e9d93b8efc17070286f898a7cc1c9554a026e55bf54e258253c85ad8c3d0
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -720,7 +720,7 @@ statements:
       source_id: s-0fb0306a94dcadf40e455ff16de529f1fcf480d7d903a5607879e54ae8613989
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -768,7 +768,7 @@ statements:
       source_id: s-651ce97dd96166e1df4fa2ec35d53989f20a8d788792439333890541e24adf0a
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
@@ -795,4 +795,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: 1918fa4534e8502a402919628b8478d6e538aa4453e7252da8adf48b2923710e
+checksum: 9c3ba0f13ca9d846ad52d41265b79478ff9d0e7e4c7b37d2db19a2b86e78e5ff
