@@ -180,8 +180,8 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
-  claim: 'References 20-29 are ten ASRP.media interviews of 2023 (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik,
-    Fan and Tan, LaBerge, Erlacher); reference 56 is a 2020 fragment of the school course ''The Art of Lucid Dreaming - The
+  claim: 'References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik,
+    Fan and Tan, Erlacher) and a biographical article on Stephen LaBerge (reference 28); reference 56 is a 2020 fragment of the school course ''The Art of Lucid Dreaming - The
     First Gate'' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: ''the mass media
     outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams''.'
   status: proven
@@ -191,14 +191,14 @@ facts:
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:4
   as_of: '2026-11-20'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   verified_by: agent:memory-verify-2026-11-21
   external: caveat
-  say_en: The 2024 paper cites ten interviews that ASRP's own media outlet recorded with sleep researchers in 2023.
-  say_ru: Статья 2024 года ссылается на десять интервью, которые собственное медиа ASRP записало с исследователями сна в 2023
-    году.
-  supersedes: null
+  say_en: 'The 2024 paper cites ten 2023 pieces of ASRP''s own media outlet: nine interviews on sleep and dreams and one biographical article.'
+  say_ru: 'Статья 2024 года ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и сновидениях и одну биографическую статью.'
+  supersedes: pub-forecasting-banchenko-technology.cites-own-media-and-school@2026-11-20
   origin: agent:2026-11-20
 - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
   claim: 'For ''event predictability'' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña

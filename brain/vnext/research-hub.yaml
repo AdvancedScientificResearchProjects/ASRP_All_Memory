@@ -16,6 +16,7 @@ sources:
   s-a2bb141ab482c5609d0573b43dce47b2388e145a3ca157e6613ea28bc83d5f64: sources/research-hub/knowledge/argument.yaml:211
   s-b430ff214264b6f67b10b8b1bcff566cea1cd506ba923c68c9131dd500ccff11: sources/research-hub/knowledge/sources.yaml:4-3553
   s-1f456e00c466547ff56a4fb9f0d3f29533c53816207a358ab63ec5e6efec6c32: sources/research-hub/knowledge/findings.yaml:955-14571
+  s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27: sources/research-hub/knowledge/argument.yaml:71
   s-0c7036d6ea5c6297b9659be742405f1f3363e70a485f94876d00b141358d9745: sources/research-hub/knowledge/claims.yaml:6
   s-028f28d52cfba710d4d3da9e32621b26c355889e44d57162480f8cafc078b088: sources/research-hub/knowledge/claims.yaml:35
   s-21cb65bc8975de3b72556bb501c867b1f90ea8e4ab7de3845eb21b6b08e7a569: sources/research-hub/knowledge/claims.yaml:70
@@ -24,8 +25,9 @@ sources:
   s-b3a7d860420833cd7fc2758dcc99f55cf07e1ec24d438f4fd5ac14a14b5cc7f6: sources/research-hub/knowledge/claims.yaml:143
   s-71132ec98190e6f5efd0ce4a5137c39d0cf21083c88587c048cbe2cf2a8b3723: sources/research-hub/knowledge/claims.yaml:164
   s-2af6cbeebd367d6e56283bfc799e4ec0306701e1b2fa7a9c0b3ba96afffcd256: sources/research-hub/knowledge/claims.yaml:190
+  s-4937b00ac55cb1bb19b490c6f3300286e751493e694a8a83028611e57afe961a: sources/research-hub/metadata.yaml:192-483
+  s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf: sources/research-hub/metadata.yaml:96-191
   s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a: sources/research-hub/metadata.yaml:192
-  s-0d4627e9b144fe27023f7b71e2fa2f42fc373f6d7ad4f63e4074c4cb85acca68: sources/research-hub/metadata.yaml:96
   s-92265d1859bcd87200fbcbd866822ef8722cb1d62e9c6eb5d5dde095456344c6: sources/research-hub/metadata.yaml:484
 statements:
 - id: research-hub.k-thesis
@@ -416,7 +418,7 @@ statements:
       4): sources/research-hub/knowledge/sources.yaml:1 -> sources/research-hub/knowledge/sources.yaml:4-3553 [also sources/research-hub/knowledge/findings.yaml:955-14571].
       Recount 2026-12-07/2026-12-21 matches when sources are selected by the core findings'' references.'
 - id: research-hub.k-context
-  revision: cd54e7d1db030e9e0a01f737142bf4db9b8d62c93b9c97bd07d41ff0cab7bed9
+  revision: bf2ad6e74d18a9820a60711362612a98a842cd6d12ec0229fcf043795234d077
   order:
   - id
   - claim
@@ -462,10 +464,10 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-6cb7f0b92b0c34481d047e74db1887a5abfb46737bc8594ee93c194f19ce8693
+      source_id: s-ce016151a96bed70dde84560585afe0e91dcbe501c571ede5658cd09e52dfc27
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -897,7 +899,7 @@ statements:
     note: Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
       the study corners, by global id.
 - id: research-hub.registry-14-studies
-  revision: f161f151442c61b8c36d770c754852149b1b2e6e805011f50b35a2b1a4bf7c27
+  revision: 0463c90c0a8ed7b42f578bffb6f775f0ba6b0422778c711782c566d3e4abf3e0
   order:
   - id
   - claim
@@ -921,7 +923,7 @@ statements:
     say_ru: В научном хабе ASRP перечислено 14 исследований.
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
     supersedes: null
@@ -930,10 +932,10 @@ statements:
     unit: count
   evidence:
     source:
-      source_id: s-89e4e1ab6926752d2b25f28614b2696f744ca6d0ed9b619cf1f158a3e0326e0a
+      source_id: s-4937b00ac55cb1bb19b490c6f3300286e751493e694a8a83028611e57afe961a
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -942,7 +944,7 @@ statements:
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:180 -> 192'
 - id: research-hub.registry-8-families
-  revision: cf238c79f9dfec3dc1af3f671bbd1f45fc447d2f299bf66d3a53bf4368f76c42
+  revision: 058f3e7b094fc1df618b066accaed4f4609b6fefef41ce590ffaccc3a552d4c3
   order:
   - id
   - claim
@@ -967,7 +969,7 @@ statements:
     say_ru: Исследования сгруппированы в 8 семейств.
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-12-21
     supersedes: null
@@ -976,10 +978,10 @@ statements:
     unit: families
   evidence:
     source:
-      source_id: s-0d4627e9b144fe27023f7b71e2fa2f42fc373f6d7ad4f63e4074c4cb85acca68
+      source_id: s-f1ffea2a37c50c9fee520fddc4264cb66da9e7c737f032d8d1d7bcb009989ddf
       relation: cited
-      support: partial
-      availability: available
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1080,4 +1082,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
-checksum: cd5d42afb3ec0f0bd3e53ec9988dabf30f09fae7213320f4adc022b8f307b0c6
+checksum: 4fb023afe85a0c784484e728245d69e06c221e85e45db1a544bc714db39d8b5f

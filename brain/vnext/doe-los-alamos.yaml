@@ -9,15 +9,17 @@ metadata:
   visibility: public
 sources:
   s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb: sources/research-hub/studies/uap-reverse-engineering/README.md:112
+  s-09582ba7782275339ae79d87a6b805ae61c96d5eb4b13ceb61ed71717780face: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:361
 statements:
 - id: doe-los-alamos.c22-first-reader
-  revision: e17b77f8dea563a70e707111c2e9dd621a1a65f7e7fa768db90001f2d3402fd1
+  revision: ce73c1a37211a65b6ca7d03a486ec9641c5e89518ca41467524ecd7d4df3a8fa
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - verified_by
@@ -28,22 +30,29 @@ statements:
   - ledger
   - supersedes
   assertion:
-    claim: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication. The UAP corpus has no letters,
-      replies or dates; DoE/LANL appears only as PURSUE records; ''first reader'' is not found anywhere; absence is not refutation
-      (LinkedIn correspondence possible).'
+    claim: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication. The UAP corpus has no letters
+      or replies; DoE/LANL appears as an issuer of PURSUE records and as an outreach node of the graph, whose description
+      asserts a ''first-reader event'' without a source or a date; absence is not refutation (LinkedIn correspondence possible).'
     status: stated
     external: 'no'
     say_en: No evidence supports the claim that DoE/LANL was a first reader of the repo.
     say_ru: Подтверждений того, что DoE/LANL был первым читателем репо, нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-20
+    checked: '2026-12-24'
   provenance:
-    supersedes: null
+    supersedes: doe-los-alamos.c22-first-reader@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-09582ba7782275339ae79d87a6b805ae61c96d5eb4b13ceb61ed71717780face
       relation: cited
       support: unknown
       availability: unknown
@@ -58,7 +67,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     verified_by: provenance-auditor
-    note: 'Re-pointed: graph/README:81 was unrelated; README:112 lists DOE among PURSUE declassified record issuers. Absence
-      claim ("first reader" not found) cannot be proven by a single line.'
+    note: 'Re-pointed: README:112 lists DOE among PURSUE declassified record issuers. Corrected 2026-12-24: the graph node
+      does name a first-reader event.'
     ledger: C22
-checksum: 8106472e1c40786d49e6eeb3cbb11ef3a707c22a1b9ac93d59971c35eab1b32b
+checksum: d920d775dbef446762d7de6d2d6a484198ee444b6d6e706558b281ebdef9b484

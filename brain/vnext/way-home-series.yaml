@@ -34,7 +34,17 @@ sources:
   s-fd53d141ffc5a233ed3ade5cbe71f8927bbf8ecbe89f217d8be523b1613a9886: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
   s-8106cea0308f77c2d36385dddb6b0872d0d8b573b73f91e64d00b3eff17639b0: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
   s-b671b9ecad03cac56392032e248ff7a5040446205af95db556e1ba6d9d429d5b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:65
-  s-fafdd6299430fdd5be1c38db621d6660c4fbe593a6211041e9b1e144f2583c44: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:1
+  s-7abbca8f7ad5f75357945c9f012b1f0a85f32e2a3975f373a9277e2a9137ffb2: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:1-97
+  s-0ae20b7caa4ba0a1f9edd4b086e59493fca51ab33eb22ecfa46dfc086156322a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:1-74
+  s-50000aed0e22e67e74a309ba7d5ecc3648bd1b62306db39c8f0a2a33af670a08: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:1-48
+  s-c2862d1a72a524394b6fbad68da9bd08a881e6a23355adc5bfe5c098fcb1e0c8: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:1-99
+  s-3bc0719703ee8cd69e101c9b5101004ad5b75eb0da0d49f7bde9d4f57bd9da90: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:1-58
+  s-31ade8fb2d0a9c8798952c8521297ea3143282a24f37cf1b2e223acaa6c53839: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:1-102
+  s-cd2a09154830fe8573f02e575037308a4bf6a5fc6e857dea6442b03bcd14c3a3: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:1-81
+  s-d0781a5dca68be45915db5ea7eed82a138bb365df7f941eacb5da00f854a0714: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:1-80
+  s-fa462bcf50139157024a0b31e74091ced85d2c5ad49642239497e21fe844716f: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:1-66
+  s-3e40e8837bce01944bb7ef41b1dd5a7be3d4c53fbed312f720fc761d9aa847ae: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:1-65
+  s-abf32c9699d2a549ecafc64ff8ff4668a430af2812035966b49b7ea527d74e5c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1-71
   s-de4cb562f217482584b0831cfa7d16abb2bf2442ef2b9547503f142cb2fb2828: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   s-14947ccba4590419a2f0c793004053b99a40ada007d820459cdf8504de6c211b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
   s-cf531844c6491caf33e14c668d68fe4d964e813d5ca8c4d04f4a9effb21cde1a: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
@@ -358,12 +368,13 @@ statements:
   disputes: []
   extensions: {}
 - id: way-home-series.title-meaning-open
-  revision: 1adafff414e49437b34ab7404557fc1407daf6e5e82e97eaa622d09e2dcf21ed
+  revision: 0410b84e4fef6a0f2d5028922ab4163f6562ff72def3b6ec9f54e94778027d85
   order:
   - id
   - claim
   - status
   - source
+  - also
   - as_of
   - checked
   - external
@@ -380,14 +391,75 @@ statements:
     say_ru: В тексте не объясняется, что именно значит «дорога домой» в названии.
   qualifiers:
     as_of: '2021-06-09'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: agent:bio-2026-11-20
     supersedes: null
   measurement: {}
   evidence:
     source:
-      source_id: s-fafdd6299430fdd5be1c38db621d6660c4fbe593a6211041e9b1e144f2583c44
+      source_id: s-7abbca8f7ad5f75357945c9f012b1f0a85f32e2a3975f373a9277e2a9137ffb2
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-0ae20b7caa4ba0a1f9edd4b086e59493fca51ab33eb22ecfa46dfc086156322a
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-50000aed0e22e67e74a309ba7d5ecc3648bd1b62306db39c8f0a2a33af670a08
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c2862d1a72a524394b6fbad68da9bd08a881e6a23355adc5bfe5c098fcb1e0c8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3bc0719703ee8cd69e101c9b5101004ad5b75eb0da0d49f7bde9d4f57bd9da90
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-31ade8fb2d0a9c8798952c8521297ea3143282a24f37cf1b2e223acaa6c53839
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-cd2a09154830fe8573f02e575037308a4bf6a5fc6e857dea6442b03bcd14c3a3
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-d0781a5dca68be45915db5ea7eed82a138bb365df7f941eacb5da00f854a0714
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fa462bcf50139157024a0b31e74091ced85d2c5ad49642239497e21fe844716f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-3e40e8837bce01944bb7ef41b1dd5a7be3d4c53fbed312f720fc761d9aa847ae
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-abf32c9699d2a549ecafc64ff8ff4668a430af2812035966b49b7ea527d74e5c
       relation: cited
       support: unknown
       availability: unknown
@@ -829,4 +901,4 @@ statements:
     note: HTTP status of all four URLs re-run by the writer on 2026-12-12 (404 each). Russian-page wording checked in the
       deep study (verify/src-19.yaml; planes3 attack-supported N5). The psychokinesis article is not part of this series but
       cites one of the four pages.
-checksum: 208d38133b1b0083cdf185b9206303f41c09f5458a5826ed158ad3aaaf1f3aa1
+checksum: 74d3c6b54f01b1a99a664d36b63f55ffca574fcf4c544aa273a73fe0d26c6aee

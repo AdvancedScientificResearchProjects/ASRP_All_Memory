@@ -6881,6 +6881,21 @@
     - title
     - type
   wayback: null
+- url: https://find-and-update.company-information.service.gov.uk/company/11022831
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-24'
+  checks:
+  - taken: '2026-12-24T16:26:00Z'
+    final_url: https://find-and-update.company-information.service.gov.uk/company/11022831
+    http: 200
+    media_type: text/html
+    bytes: 34519
+    text_sha256: cd4052501dbd19657e691395cad350cb686dc37c0e087175f6b0a33d9b86d8f1
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://habr.com/ru/articles/947040/
   class: page
   state: live

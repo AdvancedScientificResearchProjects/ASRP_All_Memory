@@ -12,13 +12,6 @@ statements:
     text_en: Crossref links OSF preprint 10.31219/osf.io/yq5wt to 10.17605/OSF.IO/P9KHU via is-preprint-of.
   - id: pub-gms-gfs-whitepaper.doi#t4
     text_en: A version link to the GMS/GFS whitepaper journal article remains unverified.
-- statement: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  revision: 80f7d3f37edae977a6262e5b356f0efcb363d80cbd115fd78c2116ed1cc0821a
-  theses:
-  - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t1
-    text_en: The attribution of 10.17605/OSF.IO/P9KHU to the journal article is incorrect.
-  - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi#t2
-    text_en: OSF identifies P9KHU as a registration.
 - statement: pub-gms-gfs-whitepaper.submit-accept-2024-12
   revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
   theses:

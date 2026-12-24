@@ -40,7 +40,7 @@ statements:
   - id: public-claims.induction-leading-method-2024#t3
     text_en: The public claims cited for the Banchenko Algorithm (ASRP.media ASRPART interview, 2024-12-18; tproger.ru, 2024-12-09) describe its early results as promising.
 - statement: public-claims.hyperbolic-no-dark-matter-2025
-  revision: 87b0050cd9eaf5fa4ef6b89a510e363d67f375bcaa731d8d175f3af87b20d5fc
+  revision: 962abc2406068aa113d60220b40c89a67e8baa06ca000b2b520faec831af5fa7
   theses:
   - id: public-claims.hyperbolic-no-dark-matter-2025#t1
     text_en: In the 2025-03-12 ASRP.media interview, the hyperbolic-field theorist states, "There is no dark matter".

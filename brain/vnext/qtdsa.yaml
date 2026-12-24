@@ -46,6 +46,7 @@ sources:
   s-5cb02880e4e012139e9f416d9d5c5979c709206d1d5ef3817ef4ee5b2b6b4f4e: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
   s-38bd44196a11acdfff87c258a45b81d93329ee1a022752144a0dfffd04b204e3: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
   s-b3a492308905de49df99d408d770553bc457c09bfc8f7a71426e5c878d008438: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
+  s-f13cae9236251f0da3584cd75222ceeb140d6a3ac3318881d0c8254f7eb1c439: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:19
   s-8f8e68020ff562f037c6f9eb6f090c267bd60b6db29862b098f26bbae5aca2d6: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
 statements:
 - id: qtdsa.c24-biochronal
@@ -1300,7 +1301,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
 - id: qtdsa.k-context
-  revision: dc067a8c377037dbc845b1669536cc42b48a9b1848b5ca81dde765dec717522e
+  revision: d4aa1befb7e2328114aa30d0e1cdf19160fefd148c2f8075a2db91554d060347
   order:
   - id
   - claim
@@ -1348,7 +1349,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-9482e42c875bb3e251a1a998c2da73866b395a300e5402fb055f8be3275dcdbd
+      source_id: s-f13cae9236251f0da3584cd75222ceeb140d6a3ac3318881d0c8254f7eb1c439
       relation: cited
       support: unknown
       availability: unknown
@@ -1416,4 +1417,4 @@ statements:
       code: tools/reproductions/qtdsa/reproduce.py
       result: results.tsv:20
       metric: resolution_observed
-checksum: 704158e9f8a1eb23953f0d13ecf65765b8cac4324ee048037a0c6fe9b29e364b
+checksum: 369f8264f5e7f88a4d63e5449491729e23bf0691a1f91c430091cda83dcc6117

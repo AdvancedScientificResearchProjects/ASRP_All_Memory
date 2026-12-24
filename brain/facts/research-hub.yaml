@@ -184,7 +184,7 @@ facts:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/argument.yaml:4
+  source: sources/research-hub/knowledge/argument.yaml:71
   as_of: '2026-12-07'
   checked: '2026-12-07'
   external: 'no'
@@ -385,9 +385,9 @@ facts:
 - id: research-hub.registry-14-studies
   claim: The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
   status: proven
-  source: sources/research-hub/metadata.yaml:192
+  source: sources/research-hub/metadata.yaml:192-483
   as_of: '2026-12-19'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   value: 14
   unit: count
@@ -400,9 +400,9 @@ facts:
   claim: The ASRP Research Hub groups its studies into 8 families (hyperbolic field, UAP / cybernetics, quantum sensors, art
     and consciousness, GMS / GFS, respiratory analysis, dream research, neurointegration).
   status: proven
-  source: sources/research-hub/metadata.yaml:96
+  source: sources/research-hub/metadata.yaml:96-191
   as_of: '2026-12-19'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   value: 8
   unit: families

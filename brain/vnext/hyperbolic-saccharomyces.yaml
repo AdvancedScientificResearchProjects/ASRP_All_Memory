@@ -56,7 +56,7 @@ sources:
   s-16ac1c244847c3a53ed68825a4806ffff7358f1bdee256d18436fcb6843b9f35: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:193
   s-62dcf606c88b3469ddd47331e18a741fd5137abdc66ea74ea6c1d48d4e6601b4: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:233
   s-f12b3ee96cba71c18185747dd7038976ccce4930170542faf4c6798cba52be43: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/sources.yaml:1
-  s-0973ff6379eab4dcc5e1113e066ed36503fffbcd562942966141968b66658393: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:4
+  s-29a7f3d7b4c8218e40bbe5543431af7591e497e4962a254fe092a22d5cd0428e: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:77
   s-d8d478582ba50c11d8893ba8f1f43f49c41d9237428066eacfdae89ab03455f0: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L125
   s-7dcc869285b702f03f764ef6c7b50539ffe470a7ad1e5d67545e4bed513865a6: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
   s-7c221e86d82f2d4dd6a203dc72acb5b52ae9d76cba0eb342ec5ab058a083a30a: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
@@ -1449,7 +1449,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
 - id: hyperbolic-saccharomyces.medium-split-recomputed
-  revision: 38b2c554b73cc1ab90cf7d57c957c78bd8036eef6cbe9ecec2a8cae6ac0003d0
+  revision: f615ab2d5d6ef24ff8f596319d8cd864fbb9d3aa5ba30842302d100b5be1a840
   order:
   - id
   - claim
@@ -1476,15 +1476,17 @@ statements:
     status: stated
     external: 'no'
     say_en: At 100x in cycles 2-3 the mean per field of channel 17 is above control in both media (neutral +124.71 %, nutrient
-      +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report).
+      +10.94 %); channel 21 in the neutral medium is −8.48 % (agent recount from frames, not in the study report). These are
+      counts on images; they do not establish an effect.
     say_ru: При 100× в циклах 2–3 среднее по полям у канала 17 выше контроля в обеих средах (нейтральная +124,71 %, питательная
-      +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет).
+      +10,94 %); у канала 21 в нейтральной среде −8,48 % (пересчёт агента по кадрам, в отчёте исследования этого нет). Это
+      счёт по снимкам; эффект он не устанавливает.
   qualifiers:
     as_of: '2026-11-20'
     checked: '2026-12-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-21
+    supersedes: hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -1516,9 +1518,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     verified_by: agent:memory-verify-2026-11-21
-    note: 'New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control in the nutrient
-      medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral; CH21 -8.48 % in
-      neutral); marked as a per-frame recount; pointer ranges added.'
+    note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say that the counts do not
+      establish an effect. New version 2026-12-21 (round 4 not_supported recheck): the claim that channel 17 is close to control
+      in the nutrient medium is replaced by the recount (CH17 +10.94 % over CH0 in nutrient medium, +124.71 % in neutral;
+      CH21 -8.48 % in neutral); marked as a per-frame recount; pointer ranges added.'
 - id: hyperbolic-saccharomyces.focus-covaries-recomputed
   revision: 920c8af329c2b8add68d27a4145e66f4116b2370a53be6b3287a2370180cbb9b
   order:
@@ -2249,7 +2252,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
 - id: hyperbolic-saccharomyces.k-context
-  revision: d9799bc8970461a95dcfe1755638254ff6de52da44be28ce4cc63295e80ea4be
+  revision: 14142de367a1c0e5fa2b4e4e7e9ef299562378630c64ebd2914572e9f9b21162
   order:
   - id
   - claim
@@ -2291,7 +2294,7 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-0973ff6379eab4dcc5e1113e066ed36503fffbcd562942966141968b66658393
+      source_id: s-29a7f3d7b4c8218e40bbe5543431af7591e497e4962a254fe092a22d5cd0428e
       relation: cited
       support: unknown
       availability: unknown
@@ -2466,4 +2469,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 08a5fb89adab14c8e8bd02348b919ceae8c6b6a5ff5f6da869a133d9a266f4eb
+checksum: bb8ec3445b631ec3467c46fed61e36a66467ca6469a8989930f9da89f5f3fc9b

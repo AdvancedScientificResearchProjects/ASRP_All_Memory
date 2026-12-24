@@ -14,6 +14,7 @@ sources:
   s-4c12080eb4b636d797e02773e5390decb70c03f7dd03809de0a7c7f4efeec19f: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md
   s-8a830dc4c734ab529d64938a45d28df16a44d8020483a9334f9365f5df386de6: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:17
   s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c: sources/ecosystem-map/docs/LEGAL_ENTITIES.md:94
+  s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed: https://find-and-update.company-information.service.gov.uk/company/11022831
   s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129: sources/ecosystem-map/docs/FUNDING.md:21
   s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484: sources/ecosystem-map/docs/FUNDING.md:95
   s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9: sources/ecosystem-map/docs/FUNDING.md:96
@@ -143,7 +144,7 @@ statements:
       MEDIA_AND_CHANNELS 7, OUTREACH 14, PARTNERSHIPS_AND_TERMS 7, PATHS_TO_MONEY_PRODUCTS 12, PATHS_TO_MONEY_RESEARCH 13,
       ROADMAP 4, RESEARCH_AND_IP 6, TEAM 4, TARGET_MARKETS 9, TRACK_RECORD 15 = 121 lines)
 - id: asrp-ecosystem-map.uk-reinstatement-claim
-  revision: 4d85c3b813597ecd6b0f5591d96e4e4ac1084e270caa33beffdf7d75b3360d77
+  revision: ae98e8a38831e178c6b00f6d499dff49c1b234ecfa9e32330676c44dddcfa0f9
   order:
   - id
   - claim
@@ -167,7 +168,7 @@ statements:
     say_ru: Британское юрлицо ликвидировано; восстановление не документировано.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G5
     supersedes: null
@@ -182,6 +183,12 @@ statements:
       level: LEVEL_U
     also:
     - source_id: s-ec957a22ff47502005c98ba50e18d86a85dafa58f99e2a04deec9beffce0af8c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-5435b4827f41c38d738bd472f2ba33f0e26dc4b90beff27f46f58548e9adaeed
       relation: cited
       support: unknown
       availability: unknown
@@ -2771,4 +2778,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     amount_public: true
-checksum: 476caea992fb2332555e94b42e24c192e81081cf31562694fdddba868f03f09b
+checksum: b58a87f765a9db04f18373be755b35fe0bc70142f1950278f9f8823742e85496

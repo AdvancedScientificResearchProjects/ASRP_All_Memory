@@ -6,10 +6,12 @@ facts:
     and the reinstatement claim was refuted on 2026-07-14.
   status: refuted
   source: sources/ecosystem-map/graph/MONEY_FLOW.md:23
+  also:
+  - https://find-and-update.company-information.service.gov.uk/company/11022831
   as_of: 2026-07-14
-  checked: 2026-11-20
+  checked: '2026-12-24'
   verified_by: provenance-auditor
-  note: Line fixed 15->23.
+  note: 'Line fixed 15->23. Companies House, company 11022831: dissolved on 26 March 2019 (read 2026-12-24).'
   external: 'no'
   say_en: The UK entity was dissolved in 2019; it is not being reinstated.
   say_ru: Британская компания ликвидирована в 2019 году; восстановление не идёт.

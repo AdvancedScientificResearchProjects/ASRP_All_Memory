@@ -10,3 +10,5 @@
 {"id":"ge-000010","event":"weakened","date":"2026-12-24","commit":"05cf2b37cc34b640cc6b6ea6de05c6b310442fbd","target":"memory:uap-literature-base.iupac-credit-sentence","reason":"refuted"}
 {"id":"ge-000011","event":"weakened","date":"2026-12-24","commit":"05cf2b37cc34b640cc6b6ea6de05c6b310442fbd","target":"memory:uap-literature-base.half-life-range-sentence","reason":"refuted"}
 {"id":"ge-000012","event":"weakened","date":"2026-12-24","commit":"05cf2b37cc34b640cc6b6ea6de05c6b310442fbd","target":"memory:uap-literature-base.non-trivial-prediction-sentence","reason":"refuted"}
+{"id":"ge-000013","event":"changed","date":"2026-12-24","commit":"a0d2924e13c8bb043cea041d39bb3ba6223837df","target":"memory:pub-gms-gfs-whitepaper.p9khu-not-article-doi","what":["text"]}
+{"id":"ge-000014","event":"changed","date":"2026-12-24","commit":"29ff661231737f21395cc63d725cc0134db4912f","target":"memory:doe-los-alamos.c22-first-reader","what":["text"]}
