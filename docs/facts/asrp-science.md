@@ -123,15 +123,15 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; 'prac
 
 ### `asrp-science.s-jrn-4`
 
-Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).
+Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is not public (HTTP 401).
 
 - **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024) does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted. The yeast data on OSF are unavailable (HTTP 401).
-- **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024) не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast недоступен (HTTP 401)
+- **Say (EN):** Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024) does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted. The yeast registration on OSF is not public (HTTP 401).
+- **Говорить (RU):** Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024) не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; регистрация дрожжевого опыта на OSF не публична (HTTP 401)
 - **Replaces:** `asrp-science.s-jrn-4@2026-11-19`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
 

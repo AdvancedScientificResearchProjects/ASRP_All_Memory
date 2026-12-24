@@ -30,7 +30,7 @@ statements:
   - id: asrp-science.s-jrn-3#t5
     text_en: 5 of 12 percentages in article 001 do not recompute from their own before/after.
 - statement: asrp-science.s-jrn-4
-  revision: 5baf754764754d61c91b7a8a2bccb916dc29ef56743d3ab95c1e533dffbf2a73
+  revision: 5b7f689fdfc2ce0d9858e149e5344e503a771d4b4c43864e59a66ec9ae32a808
   theses:
   - id: asrp-science.s-jrn-4#t1
     text_en: 'The claim for article 003 (hyperbolic field) reads: ''confirmed, though preliminary, empirical line''; patent.'
@@ -45,7 +45,7 @@ statements:
   - id: asrp-science.s-jrn-4#t6
     text_en: The patent is an application not granted.
   - id: asrp-science.s-jrn-4#t7
-    text_en: OSF yeast is unavailable (HTTP 401).
+    text_en: The yeast registration on OSF is not public (HTTP 401).
 - statement: asrp-science.s-jrn-5
   revision: a03566b0ab50217df43dd8ee6e96ad28463864100b5ce061b937648d3ae3ee2b
   theses:

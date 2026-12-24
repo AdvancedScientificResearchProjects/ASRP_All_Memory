@@ -22473,7 +22473,7 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-science.md#asrp-science.s-jrn-4"
    },
    "identifier": "asrp-science.s-jrn-4",
-   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).",
+   "text": "Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni; external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is not public (HTTP 401).",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-science"
    },

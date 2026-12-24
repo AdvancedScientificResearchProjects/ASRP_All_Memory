@@ -169,7 +169,7 @@ statements:
     ledger: S-JRN-3
     note: 'New version 2026-12-21 (round 4 narrowing): say_ru rewritten to the content of say_en.'
 - id: asrp-science.s-jrn-4
-  revision: 5baf754764754d61c91b7a8a2bccb916dc29ef56743d3ab95c1e533dffbf2a73
+  revision: 5b7f689fdfc2ce0d9858e149e5344e503a771d4b4c43864e59a66ec9ae32a808
   order:
   - id
   - claim
@@ -189,17 +189,18 @@ statements:
     claim: 'Claim: article 003 (hyperbolic field): ''confirmed, though preliminary, empirical line''; patent. The text itself
       says not proof; the only significant blind detector (p = 0.027 as published; recalculated 0.024) does not survive Bonferroni;
       external replication excluded; the article says in its section 10 that no ethics-committee approval or documented donor
-      consent is on record for the plasma line; the patent is an application not granted; OSF yeast unavailable (HTTP 401).'
+      consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is
+      not public (HTTP 401).'
     status: stated
     external: caveat
     say_en: 'Article 003 itself says: not proof. Its only significant blind detector (published p = 0.027, recalculated 0.024)
       does not survive Bonferroni correction, and external replication is excluded. Section 10 says that no ethics-committee
       approval or documented donor consent is on record for the plasma experiment. The patent is an application, not granted.
-      The yeast data on OSF are unavailable (HTTP 401).'
+      The yeast registration on OSF is not public (HTTP 401).'
     say_ru: 'Сам текст: не доказательство; единственный значимый слепой детектор (опубликовано p = 0,027; пересчёт даёт 0,024)
       не выдерживает поправки Bonferroni; внешняя репликация исключена; в разделе 10 статьи сказано, что одобрения этического
-      комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; OSF yeast
-      недоступен (HTTP 401)'
+      комитета и документированного согласия доноров для опыта с плазмой в записях нет; патент — заявка, не выдан; регистрация
+      дрожжевого опыта на OSF не публична (HTTP 401)'
   qualifiers:
     as_of: 2026-11-19
     checked: '2026-12-24'
@@ -840,4 +841,4 @@ statements:
     basis: web page (fetched 2026-11-21)
     note: near-identical counters of about 70 thousand on three texts with zero likes and comments; seeded or real is not
       known
-checksum: bb0334dad0f1bc5c1425403a1353a41243f038d4f0f495fcae4bc159cabc054b
+checksum: 76b9ad44caabaf09825b3e50a8a004525ab75d3cbf017fdc61228fc0f8426d3c
