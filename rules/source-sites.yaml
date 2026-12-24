@@ -1,0 +1,16 @@
+# How the source archive treats sites (ADR-0020 D1, D2). A rule covers the domain and its subdomains.
+own:            # ASRP's own sites: not outside sources
+- asrp.tech
+- asrp.science
+- asrp.media
+- asrp.press
+- asrp.school
+- arcanum12th.education
+no_fetch:       # the site's terms forbid programs: the tool never opens it; the address only, state `not_checked`
+- researchgate.net
+- medium.com
+- udemy.com
+- orcid.org     # loading data from ORCID is postponed (ADR-0020 Q8)
+open_only:      # only whether the page opens: no hash, no copy, never sent to the Wayback Machine. Value: seconds between requests
+  habr.com: 10
+  tproger.ru: 10

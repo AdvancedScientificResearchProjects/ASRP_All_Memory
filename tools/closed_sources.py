@@ -19,14 +19,15 @@ MASK = "closed ASRP materials"
 MAP = ROOT / "private/brain/closed-sources.yaml"
 ORG = "AdvancedScientificResearchProjects"
 
-SRC_RE = re.compile(r"(?<![\w/.-])(?:sources|private)/[^\s'\"`)\]>|,;]+")
+SRC_RE = re.compile(r"(?<![\w/.-])sources/[^\s'\"`)\]>|,;]+|(?<![\w-])private/[^\s'\"`)\]>|,;]+")   # private/ also after `./` and `/` (CLOSED_SRC prefix set)
 EXT_RE = re.compile(r"(?<![\w/.-])ext/([A-Za-z0-9._-]+)/[^\s'\"`)\]>|,;]*")
 V1_RE = re.compile(r"(?<![\w/.-])v1:[^\s'\"`)\]>|,;]+")   # memory v1: old history only (not public)
 HUB_RE = re.compile(r"(?<![\w/:.-])(?:asrp\.)?research-hub:(c-[a-z0-9-]*[a-z0-9])")
 HUB_LIST_RE = re.compile(r"(?<!passing )\bhub claim\(s\): ((?:(?:c-[a-z0-9-]*[a-z0-9]|closed ASRP materials)(?:,\s*)?)+)")   # note of a generated hub-claims link
 CORNER_RE = re.compile(r"(?<![\w/:.-])([a-z0-9][a-z0-9-]*):[a-z]{1,3}-[a-z0-9…-]*[a-z0-9]")   # `…`: a shortened id still tells the finding
 CLOSED_ID_RE = re.compile(r"([a-z0-9][a-z0-9.-]*):[a-z]{1,3}-[a-z0-9…-]+")   # `<corner>:<id>`; masked as `<corner>:(closed …)`
-GH_RE = re.compile(r"(?<![\w.-])(?:https?://)?(?:www\.)?(?:github\.com|raw\.githubusercontent\.com)/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
+GH_RE = re.compile(r"(?<![\w.-])(?:https?://)?(?:www\.)?(?:github\.com|raw\.githubusercontent\.com|codeload\.github\.com|api\.github\.com/repos)/" + ORG + r"/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)
+GHIO_RE = re.compile(r"(?<![\w.-])(?:https?://)?" + ORG + r"\.github\.io/([A-Za-z0-9._-]+)[^\s'\"`)\]>|,;]*", re.I)   # GitHub Pages of a repository
 
 
 def _ld(p):
@@ -67,7 +68,7 @@ class Closed:
         out = [m.group(0) for m in SRC_RE.finditer(s) if not self.path_is_public(m.group(0))]
         out += [m.group(0) for m in EXT_RE.finditer(s) if m.group(1).lower() not in self.repos]
         out += [m.group(0) for m in V1_RE.finditer(s)]
-        out += [m.group(0) for m in GH_RE.finditer(s) if re.sub(r"\.git$", "", m.group(1)).lower() not in self.repos]
+        out += [m.group(0) for m in list(GH_RE.finditer(s)) + list(GHIO_RE.finditer(s)) if re.sub(r"\.git$", "", m.group(1)).lower() not in self.repos]
         out += [m.group(0) for m in CORNER_RE.finditer(s) if m.group(1) in self.corners]
         if self.hub_claims is not None:
             out += [m.group(0) for m in HUB_RE.finditer(s) if m.group(1) not in self.hub_claims]

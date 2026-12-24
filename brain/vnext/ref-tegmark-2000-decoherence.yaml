@@ -55,7 +55,7 @@ statements:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
+      availability: pointer_off
       inferred: null
       level: LEVEL_U
   rank: null
@@ -108,7 +108,7 @@ statements:
     - source_id: s-a7c6c8924222a88fc8407086eb6e93b911944824d35d5bdaf93438d9d14ea721
       relation: cited
       support: unknown
-      availability: unknown
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
@@ -172,4 +172,4 @@ statements:
       publisher: American Physical Society (APS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: ae06fdffb0ddf982ddfb5e0b33de1b05228baad3287d52f0be56eba9a69333c1
+checksum: 3d1b841e1c630e34a69293564309e50d7a95f1aa4a007efe90c3b843746cd065

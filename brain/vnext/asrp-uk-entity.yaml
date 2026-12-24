@@ -43,8 +43,8 @@ statements:
     source:
       source_id: s-6503663a2ae468d6e2224cd3f771093edd0b94bc637d549a9a1305ea93341f6f
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -54,4 +54,4 @@ statements:
     verified_by: provenance-auditor
     note: Line fixed 15->23.
     ledger: MF-stale
-checksum: c00534f76cd768510c3ebb2537807fbffd587f87c202ef472e294baefb0ace1e
+checksum: 5eefd813f922171bcfacb189a754db8a1a528f952246ebbeba443969e43e78c5
