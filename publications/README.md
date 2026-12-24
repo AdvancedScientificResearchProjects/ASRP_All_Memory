@@ -8,7 +8,7 @@
 
 # Publications
 
-Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 cited works with a DOI, 2 patent applications. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
+Built from the neurons that carry a DOI or a patent application number (`ids` in brain/entities.yaml); a `[f:…]` marks a row whose DOI or year is also stated in a fact. 10 ASRP works with a DOI, 32 works by others with a DOI that this memory cites, 2 patent applications. ◆ ASRP's own imprint · ◉ journal DOI · ○ preprint · ▲ patent application.
 
 ## ASRP works with a DOI
 
