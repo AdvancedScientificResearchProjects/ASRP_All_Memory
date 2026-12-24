@@ -11,7 +11,7 @@ active: 13 · planned: 23 · dormant: 8 · not established: 10
 
 How to read a state:
 
-- **active**: a service that is online or listed as live, a channel or media outlet that published within a year, or a study whose repository calls itself under way and has work dated within a year. It does not mean that an effect or a benefit is shown.
+- **active**: a service whose page opened at the check, a channel or media outlet that published within a year, or a study whose repository calls itself under way and has work dated within a year. It does not mean that an effect or a benefit is shown.
 - **planned**: a plan, a concept or an empty account; the launch or the main study has not started, though pilot material may exist.
 - **dormant**: exists, but published nothing for more than a year.
 - **not established**: the sources do not document a state, or only a label says so.
