@@ -467,6 +467,7 @@ Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
 - **Publisher:** osf.io
 - **Archive:** unknown
 - **Source:** https://osf.io/vxkum
+- **State of the source** https://osf.io/vxkum: not checked automatically (last visit 2026-12-24)
 - **Say (EN):** The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
 - **Говорить (RU):** Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
