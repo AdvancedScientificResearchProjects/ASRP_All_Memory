@@ -222,6 +222,11 @@ def _prefix_errors(root, old, label):
     return [f"{JOURNAL}: the journal at {label} is not a prefix of this journal (history edited, only appends are allowed)"]
 
 
+def _names(line, claim):
+    m = re.fullmatch(r"\s*-\s+statement:\s*(['\"]?)(.+?)\1\s*", line)
+    return bool(m) and m[2] == claim
+
+
 def _pinned_lines(root, old, ci):
     """New rows (after the bytes `old`): the pinned line must exist and name the judged source. -> (errors, note)."""
     p = Path(root) / JOURNAL
@@ -241,8 +246,12 @@ def _pinned_lines(root, old, ci):
         known, lines = files[sha, path]
         if not known:
             unread += 1
-        elif line > len(lines) or str(r.get("source_id")) not in lines[line - 1]:
-            errs.append(f"{JOURNAL}: new line {n}: the pinned line does not name the judged source_id")
+            continue
+        at = lines[line - 1] if line <= len(lines) else ""
+        # an imported sidecar row is pinned by its first line, `- statement: <claim>` (vnext_switch.row_lines)
+        good = _names(at, r.get("claim")) if path.startswith("brain/vnext-support/") else str(r.get("source_id")) in at
+        if not good:
+            errs.append(f"{JOURNAL}: new line {n}: the pinned line does not name the judged source_id (or, in a sidecar, the statement)")
     if unread and ci:
         errs.append(f"{JOURNAL}: {unread} new events pin a commit that origin does not give; if the commit is right, rerun the job")
     return errs, f"vnext-edge-events: the pinned lines of {unread} new events not checked (commit not in this clone)" if unread and not ci else None

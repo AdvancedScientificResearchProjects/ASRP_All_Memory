@@ -214,7 +214,8 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
   otherwise `internal`; money, contracts, company identifiers, grants, private persons → `closed`, written in `private/` only.
 - A public record never names a closed source (ADR-0009 D9): a path or link outside `rules/public-sources.yaml` /
   `rules/public-repos.yaml` is written `closed ASRP materials`; the exact one is in `private/brain/closed-sources.yaml`
-  (`tools/mask_closed_sources.py`). If the claim itself reveals closed material, the fact moves to `private/`.
+  (`tools/mask_closed_sources.py`). V7 reads record files as written, and also pages, views, docs, graph, decisions and README; there
+  only prose may name the folders `sources/` and `private/`. If the claim itself reveals closed material, the fact moves to `private/`.
 - Facts other repos cite (ADR-0012): each public fact has a stable page anchor
   `docs/facts/<neuron>.md#<fact-id>` and the same record in `docs/data/memory.json` (fields in its `meta.fact_fields`).
   The id never changes; a new version names the old one in `supersedes`.
@@ -468,8 +469,10 @@ statements:
 
 После переключения вердикты по рёбрам хранит `brain/vnext-edge-events.jsonl` (ADR-0014, шаги 3–6).
 Это отдельный журнал: `brain/evidence-events.jsonl` не меняется, `tools/evolution.py` новый файл
-не читает. Отсутствующий или пустой файл допустим. Проверяет `tools/vnext_events.py`
-(вызывается из `check.py --schema`, пока только проверка формата).
+не читает. Отсутствующий или пустой файл допустим, только пока в `CHECKPOINTS` нет вех. Проверяет `tools/vnext_events.py`
+(вызывается из `check.py --schema`): формат, вехи, только добавление. У новой строки закреплённая строка файла должна
+существовать и называть `source_id` связи (в `brain/vnext-support/` — утверждение, первая строка записи). В CI недостающий
+коммит загружается из origin; в локальном клоне без него — «не проверено».
 
 Формат — по правилам § 11: одна строка JSON на событие, `id` уникален, новые строки только в конце,
 `recorded` не убывает, `date` не позже `recorded`, даты не в будущем. Сейчас допустим один тип

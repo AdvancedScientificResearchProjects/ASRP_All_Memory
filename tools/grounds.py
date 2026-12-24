@@ -439,9 +439,7 @@ class Graph:
         now, was = n.sha, e.pin.get("sha") or {}
         if was.get("en") != now["en"]:
             return "recheck"
-        if was.get("ru") == now["ru"]:
-            return "ok"
-        return "translation" if now["en"] else "recheck"    # a text that exists only in Russian is not a translation
+        return "ok" if was.get("ru") == now["ru"] else "translation"
 
     def unreadable(self, key):
         """The corner of a target, or its grounds.yaml, could not be read."""

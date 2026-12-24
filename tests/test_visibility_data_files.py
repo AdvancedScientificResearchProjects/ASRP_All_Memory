@@ -175,6 +175,13 @@ class Records(Base):
             self.hit("V7", **{f: body.replace("{{", "{").replace("}}", "}").replace("{}", CLOSED)})
         self.hit("V4", **{"brain/vnext-edge-events.jsonl": '{"note": "a", "note": "b"}\n'})
 
+    def test_amount_in_a_comment_or_under_a_repeated_key(self):
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT + "# paid USD 9,000,000\n"})
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT.replace("claim: x", "claim: 'USD 9,000,000', claim: x")})
+
+    def test_file_name_is_masked(self):
+        self.hit("V4", **{f"brain/facts/{MAIL}.yaml": self.FACT})
+
     def test_two_records_with_one_id(self):
         self.hit("V1", **{"brain/facts/a.yaml": self.FACT, "brain/facts/b.yaml": self.FACT})
         self.hit("V1", **{"brain/facts/a.yaml": self.FACT.replace("id: e.a, ", "")})
@@ -182,7 +189,8 @@ class Records(Base):
     def test_pages_texts_and_tables(self):
         for f in ("README.md", "docs/a.md", "views/a.md", "decisions/a.md", "llms.txt"):
             self.hit("V7", **{f: CLOSED + "\n"})
-        self.hit("V7", **{"views/a.md": "sources/closed/x.md\n"})
+        for f in ("views/a.md", "docs/facts/e.md", "docs/data/a.json", "graph/g.json"):
+            self.hit("V7", **{f: "sources/closed/x.md\n"})
         for f in ("docs/a.tsv", "docs/a.csv", "tools/a.tsv", "docs/a.py"):
             self.hit("V4", **{f: MAIL + "\n"})
 

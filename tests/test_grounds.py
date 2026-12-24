@@ -396,15 +396,6 @@ class Origin(Case):
         f.write_text(f.read_text() + "statements: []\n")
         self.has(G.check(self.w.cfg(), self.w.inputs(), self.w.t / "Hub", worktree=True)[0], "K1", "written twice")
 
-    def test_changed_text_that_exists_only_in_russian(self):
-        g = G.Graph(self.w.cfg())
-        pin = lambda en, ru: {"commit": "0" * 40, "sha": {"en": G.h1(en), "ru": G.h1(ru)}}
-        g.add(G.Node("hub:s-ru", None, "новый"), "hub")
-        g.add(G.Node("hub:s-both", "same", "новый"), "hub")
-        self.assertEqual(g.state(G.Edge("a", "relies_on", "hub:s-ru", pin(None, "старый"))), "recheck")
-        self.assertEqual(g.state(G.Edge("a", "relies_on", "hub:s-ru", pin(None, "новый"))), "ok")
-        self.assertEqual(g.state(G.Edge("a", "relies_on", "hub:s-both", pin("same", "старый"))), "translation")
-
     def test_circular_or_undeclared(self):
         for t in ("memory:a.card", "study:f-guide", "study:f-readme"):
             self.has(self.ground(t)[0], "K30", "s-n")

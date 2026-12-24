@@ -237,6 +237,18 @@ class PinnedLines(unittest.TestCase):
         for line in (1, 9):
             self.assertTrue(any("pinned line" in m for m in self.base(self.head, line)[0]), line)
 
+    def test_imported_sidecar_row_is_pinned_by_its_first_line(self):
+        p = self.root / "brain/vnext-support/e.yaml"
+        p.parent.mkdir()
+        p.write_text(f"rows:\n- statement: e.one\n  source_id: {SA}\n- statement: e.one.b\n  source_id: {SA}\n")
+        self.git("add", "-A")
+        self.git("-c", "user.name=t", "-c", "user.email=info@asrp.tech", "commit", "-qm", "y")
+        sha = self.git("rev-parse", "HEAD")
+        for line, good in ((2, True), (3, False), (4, False)):
+            link = f"https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/{sha}/brain/vnext-support/e.yaml#L{line}"
+            (self.root / ve.JOURNAL).write_text(json.dumps(ev(source=f"brain/vnext-support/e.yaml:{line}", link=link)) + "\n")
+            self.assertEqual(ve.check_base(self.root, env={})[0] == [], good, line)
+
     def test_unknown_commit(self):
         errs_, note = self.base("0" * 40, 2)
         self.assertEqual(errs_, [])

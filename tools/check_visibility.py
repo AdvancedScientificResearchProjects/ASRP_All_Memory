@@ -58,6 +58,7 @@ TEXT_FIELDS = ("claim", "say_en", "say_ru", "note")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from closed_sources import MASK as CLOSED_MASK, Closed  # noqa: E402
+from grounds import repeated_keys  # noqa: E402
 
 
 def ld(p):
@@ -230,6 +231,7 @@ CLOSED_SRC = re.compile(r"(^|[\s'\"(\[=`,;:/.])(sources/legal/(contracts|corpora
 # V7 also reads these texts; not rules/, tools/ and tests/, which hold the patterns themselves and invented names
 PUBLIC_TEXT = ("pages/", "views/", "docs/", "graph/", "decisions/", "README", "START.md", "AGENTS.md", "CLAUDE.md", "CHANGELOG.md", "CITATION.cff",
                "llms.txt", "log.md")
+RECORD_PAGES = ("pages/", "views/", "docs/facts/", "docs/data/", "docs/graph/", "graph/")   # made of records, no prose about folders
 LINE_SUFFIXES = (".md", ".txt", ".tsv", ".csv")
 
 
@@ -292,17 +294,25 @@ AS_WRITTEN = re.compile(r"brain/(facts/[^/]+\.yaml|links/(strong|weak)\.yaml|usa
 
 def as_written(root, closed):
     """V4 and V7 errors of whole record files: comments, fields outside the records, a value under a key that is written twice.
-    Amounts are judged per record (amount_public), so they are not judged here."""
+    Amounts of a record are judged with its amount_public in check(); here only those in comments."""
     err, base = [], Path(root) / "brain"
     for f in sorted(base.rglob("*")) if base.is_dir() else []:
         name = f.relative_to(root).as_posix()
         if not f.is_file() or not AS_WRITTEN.fullmatch(name):
             continue
+        name = "/".join(mask(x) if leaks_in(x) else x for x in name.split("/"))
+        try:
+            twice = repeated_keys(f.read_text(encoding="utf-8")) if f.suffix == ".yaml" else []
+        except Exception:                       # file_strings reports it
+            twice = []
+        err += [f"V4 {name}:{n}: a key is written twice in one record; the first value is not checked" for n in twice]
+        if name != f.relative_to(root).as_posix():
+            err.append(f"V4 {name}: the file name holds a contact or a number that may not be public")
         for where, s in dict.fromkeys(file_strings(f, name)):
             if s is None:
                 err.append(f"V4 {where}: cannot be scanned (unparseable)")
                 continue
-            err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s, True)]
+            err += [f"V4 {where}: {kind} {mask(hit)}" for kind, hit in leaks_in(s, not s.lstrip().startswith("#"))]
             if closed.configured:
                 err += [f"V7 {where}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in closed.refs(s)]
     return list(dict.fromkeys(err))
@@ -562,7 +572,7 @@ def check(root, deny=None, key=None):
             if cl.configured and name.startswith(PUBLIC_TEXT):
                 # prose may explain the folders `sources/` and `private/`; a page of records may not name them
                 err += [f"V7 {name}:{n}: closed source reference {mask(r)} (use `{CLOSED_MASK}`)" for r in cl.refs(line)
-                        if name.startswith(("pages/", "views/")) or not r.startswith(("sources/", "private/"))]
+                        if name.startswith(RECORD_PAGES) or not r.startswith(("sources/", "private/"))]
             texts.append((f"{name}:{n}", line, export or bool(ok and ok.group(1) in t.facts and t.facts[ok.group(1)][0].get("amount_public"))))
     scanned = [(w, k, sv, False, True) for w, k, sv in sidecar_strings(t.root)] + list(copy_strings(t.root))
     for where, k, sv, amount_ok, closed in scanned:
