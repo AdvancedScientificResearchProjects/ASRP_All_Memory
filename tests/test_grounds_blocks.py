@@ -313,6 +313,25 @@ class Closed(Base):
         self.assertIn("закрытые материалы ASRP", self.page("Hub", "ru"))
         self.assertIn("**broken**: target not shown", self.page("Hub"))
 
+    def test_the_name_of_a_public_neuron_is_not_closed(self):
+        m = self.w.files["ASRP_All_Memory"]
+        m["brain/facts/open-neuron.yaml"] = {"entity": "open-neuron", "visibility": "public", "facts": [
+            {"id": "open-neuron.one", "claim": "Open.", "status": "stated", "source": "sources/study/data/t.csv:1"}]}
+        m["brain/facts/shut-neuron.yaml"] = {"entity": "shut-neuron", "visibility": "internal", "facts": [
+            {"id": "shut-neuron.one", "claim": "Shut.", "status": "stated", "source": "https://example.org/h"}]}
+        for address, rc in (("open-neuron", 0), ("findings.yaml", 2)):        # the second is no neuron and stands in the links of the page
+            with self.subTest(address=address):
+                m["private/brain/closed-grounds.yaml"] = {"keys": {KEY: {"corner": "hub", "subject": "x", "address": address}}}
+                self.w.commit("ASRP_All_Memory")
+                self.w.grounds("Hub", "hub", statements=[self.w.field(self.w.rel("memory:open-neuron.one"))])
+                self.assertEqual(self.pages("Hub")[0], rc)
+        self.assertIn("brain/facts/open-neuron.yaml", self.page("Hub"))
+        cfg = self.w.cfg()
+        m["private/brain/closed-grounds.yaml"]["keys"][KEY]["address"] = ["shut-neuron", "open-neuron#f-hidden-id"]
+        self.w.commit("ASRP_All_Memory")
+        deny = B.Mask(cfg, self.w.graph()).deny
+        self.assertEqual(set(deny), {KEY, "shut-neuron", "open-neuron#f-hidden-id", "f-hidden-id"})
+
     def test_an_error_message_is_not_printed(self):
         p = self.w.t / "ASRP_All_Memory/private/brain/closed-grounds.yaml"
         p.parent.mkdir(parents=True)

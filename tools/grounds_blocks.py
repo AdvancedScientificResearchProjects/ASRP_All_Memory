@@ -143,6 +143,8 @@ class Mask:
                     if isinstance(x, str) and x.strip():
                         tail = re.split(r"[:#]", x.strip())[-1]
                         deny |= {x.strip(), *([tail] if len(tail) > 7 and "-" in tail else [])}
+        # the name of a public neuron is not a closed address (as in `gate` of grounds_state); an address with an id stays denied
+        deny -= {Path(n.at.split(":", 1)[0]).stem for k, n in g.nodes.items() if k.startswith("memory:")}
         self.deny = sorted(deny, key=len, reverse=True)
 
     def ident(self, s):
