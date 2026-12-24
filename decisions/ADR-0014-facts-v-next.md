@@ -1,6 +1,6 @@
 ---
 title: "ADR-0014 — Reversible fact projection v-next"
-title_ru: "ADR-0014 — Модель фактов v-next"
+title_ru: "ADR-0014 — Обратимая проекция фактов v-next"
 type: moc
 lang: ru
 status: accepted
@@ -8,7 +8,7 @@ related: ["[[ADR-0009-visibility-public-memory]]", "[[ADR-0013-owner-hub-of-a-pr
 updated: 2026-12-21
 ---
 
-# ADR-0014 — Модель фактов v-next
+# ADR-0014 — Обратимая проекция фактов v-next
 
 Принято 2026-12-21. Канонические документы v2 сохраняются. Массовый переход потребует отдельного решения.
 

@@ -13,6 +13,7 @@ Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapus
 
 - **Status:** proven · **as of** 2026-07-14 · checked 2026-11-20 · external: ok
 - **Source:** https://pub.orcid.org/v3.0/0009-0004-6680-7349
+- **State of the source** https://pub.orcid.org/v3.0/0009-0004-6680-7349: not checked automatically
 - **Say (EN):** ORCID iD: 0009-0004-6680-7349.
 - **Говорить (RU):** ORCID: 0009-0004-6680-7349.
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

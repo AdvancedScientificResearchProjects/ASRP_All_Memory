@@ -56,6 +56,8 @@ Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10
 
 - **Status:** refuted · **as of** 2026-12-21 · checked 2026-12-21 · external: no
 - **Source:** https://doi.org/10.31219/osf.io/trbq5
+- **State of the source** https://doi.org/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
+- **State of the source** https://api.datacite.org/dois/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
 - **Say (EN):** Original claim refuted. Correction — On 2026-12-21 the link https://doi.org/10.31219/osf.io/trbq5 did not resolve (HTTP 404 on doi.org and DataCite). Separately, OSF lists a registration under 10.17605/OSF.IO/JGUBD. A failed resolution on one date does not show that the DOI was wrong at all times.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — 2026-12-21 ссылка https://doi.org/10.31219/osf.io/trbq5 не открылась (HTTP 404 на doi.org и в DataCite). Отдельно: в OSF есть регистрация с DOI 10.17605/OSF.IO/JGUBD. Неуспешное открытие ссылки в одну дату не доказывает, что DOI был ошибочным во все даты.
 - **Replaces:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-20`
