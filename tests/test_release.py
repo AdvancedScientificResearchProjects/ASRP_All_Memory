@@ -144,7 +144,7 @@ class Refusals(Repo):
         self.refused("newest release is memory-2026.12.10", R.check_newest, ["memory-2026.12.9", "memory-2026.12.10"], "2026.12.9")
 
     def test_origin(self):
-        for url, ok in ((f"https://github.com/{R.REPO}.git", True), (f"git@github.com:{R.REPO}.git", True), (f"https://github.com/{R.REPO}_x", False),
+        for url, ok in ((f"https://github.com/{R.REPO}.git", True), ("git@" + f"github.com:{R.REPO}.git", True), (f"https://github.com/{R.REPO}_x", False),
                         (f"https://example.org/github.com/{R.REPO}", False)):
             git(self.root, "config", "remote.origin.url", url)
             if ok:
