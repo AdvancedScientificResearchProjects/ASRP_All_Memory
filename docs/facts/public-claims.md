@@ -478,7 +478,7 @@ Original claim refuted. Correction — The catalogue observed on 2026-11-21 show
 
 Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 
-- **Status:** refuted · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-11-21 · external: no
+- **Status:** refuted · **source support:** not checked · **as of** 2026-11-21 · checked 2026-11-21 · external: no
 - **Source:** https://asrp.media/en
 - **Say (EN):** Original claim refuted. Correction — The catalogue reviewed contains interviews and popular texts; this description does not confirm the presence of original clinical research.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В рассмотренном каталоге представлены интервью и популярные тексты; это описание не подтверждает наличие оригинальных клинических исследований.

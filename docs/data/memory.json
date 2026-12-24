@@ -27132,7 +27132,7 @@
    "short_id": "asrp:fact/public-claims.media-medical-title",
    "source": "https://asrp.media/en",
    "source_check_complete": false,
-   "source_support": "partial",
+   "source_support": "unknown",
    "source_url": "https://asrp.media/en",
    "status": "refuted",
    "status_label": "refuted",
