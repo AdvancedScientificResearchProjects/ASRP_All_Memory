@@ -15,6 +15,7 @@ import check_visibility as cv
 
 CLOSED = "https://github.com/AdvancedScientificResearchProjects/" + "Some_Closed_Repo/blob/main/x.md"
 MAIL = "jane.doe" + "@" + "example.com"
+SUM = "USD " + "9,000,000"
 # one per file named in ADR-0020 D5, plus a name nobody has thought of yet
 FILES = ["brain/source-archive.yaml", "brain/changes/2026.12.1.yaml", "brain/eval/questions.yaml", "brain/hypotheses.yaml",
          "brain/evidence.yaml", "brain/evidence-events.jsonl", "brain/some-new-file.yaml", "brain/eval/results/run.json",
@@ -176,8 +177,8 @@ class Records(Base):
         self.hit("V4", **{"brain/vnext-edge-events.jsonl": '{"note": "a", "note": "b"}\n'})
 
     def test_amount_in_a_comment_or_under_a_repeated_key(self):
-        self.hit("V4", **{"brain/facts/e.yaml": self.FACT + "# paid USD 9,000,000\n"})
-        self.hit("V4", **{"brain/facts/e.yaml": self.FACT.replace("claim: x", "claim: 'USD 9,000,000', claim: x")})
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT + f"# paid {SUM}\n"})
+        self.hit("V4", **{"brain/facts/e.yaml": self.FACT.replace("claim: x", f"claim: '{SUM}', claim: x")})
 
     def test_file_name_is_masked(self):
         self.hit("V4", **{f"brain/facts/{MAIL}.yaml": self.FACT})
