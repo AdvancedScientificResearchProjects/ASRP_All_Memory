@@ -38,7 +38,7 @@ Checks (rule ids are quoted in every message):
                       `<path>:<line>` inside this or the linked document
   K19 links-research  links_research targets (and claims same_as) are global ids of another corner, resolved with
                       --corners; strength: direct names a local finding; a private study is linked as
-                      `<study>:(private finding)` with strength unknown or none and no note (ADR-0008 A14)
+                      `<study>:(closed ASRP materials)` with strength unknown or none and no note (ADR-0008 A14)
   K20 own-text        basis own-text rests on `self` (or a personal-experience source) with independent_sources 0;
                       `self` only with own-text / own-data, or beside a recorded source in a study-text finding;
                       proven needs mechanical + semantic pass by a verifier who is not the writer
@@ -74,7 +74,7 @@ KEBAB = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 LEVEL = {"E0": 0, "E1": 1, "E2": 2, "E3": 3, "E4": 4}
 STATUS_RANK = {"open": 0, "refuted": 0, "stated": 1, "proven": 2}
 GID = re.compile(r"^[a-z0-9][a-z0-9.-]*:[a-z0-9][a-z0-9-]*$")
-PRIVATE_LINK = re.compile(r"^([a-z0-9][a-z0-9.-]*):\(private finding\)$")   # ADR-0008 A14: link to a private study
+PRIVATE_LINK = re.compile(r"^([a-z0-9][a-z0-9.-]*):\((?:closed ASRP materials|private finding)\)$")   # ADR-0008 A14: link to a closed study or claim; `private finding` = form before 2026-12-24
 E0_TYPES = {"teaching", "opinion", "hypothesis"}            # ADR-0008 D4: no empirical claim → E0
 NON_EMPIRICAL_KINDS = {"tradition", "personal-experience", "oral-teaching", "unspecified"}
 SUPPORT_RELATIONS = {"supports", "replicates", "same"}
@@ -482,7 +482,7 @@ def check(corner_dir: Path, corners: dict[str, Path] | None = None) -> dict:
                     err("K22", f"{where}: {fid} retells ASRP research — link to {tgt} is explains, not {lr.get('relation')}")
                 continue
             if lr.get("strength") == "unknown":
-                err("K19", f"{where}: strength unknown is only for a private-study target (<study>:(private finding)), not {tgt}")
+                err("K19", f"{where}: strength unknown is only for a private-study target (<study>:(closed ASRP materials)), not {tgt}")
             if not GID.match(tgt) or tgt.split(":", 1)[0] == corner:
                 err("K19", f"{where}: links_research target {tgt!r} must be a global id of another corner")
                 continue

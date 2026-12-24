@@ -18,7 +18,7 @@ sources:
   s-979d81835c2b80ce25075e4f106a779990a53277f04d61dde69fad836dc7be65: sources/research-hub/metadata.yaml:667
 statements:
 - id: inspira-x.k-2
-  revision: a99932c6b22e167e668bb3a8dc7cd51cdcdeac90ac0998dd207a27405f574a54
+  revision: 26d8c5bccbb12ac007ad8524fdfa0c6424c7057ebe9e1dce951d7e81c8fa4132
   order:
   - id
   - claim
@@ -74,17 +74,16 @@ statements:
       author: Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
       publisher: ASRP.science
       archive: unknown
-    note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
-      inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI /
-      hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round
-      4 not_supported recheck): say_en/say_ru state who published the article and that the hub found no independent review
-      (instead of the ''Critical premise'' template); external ''no'' kept explicit (astra). Evidence review 2026-12-21: say
-      names ASRP''s own imprint and the claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence dropped;
-      also metadata.yaml:478 -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x in the publications list
-      at hub revision 733df40. The count covers only that list. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472-625
-      -> 484-637'
+    note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19
+      to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New
+      version 2026-12-21 (round 4 not_supported recheck): say_en/say_ru state who published the article and that the hub found
+      no independent review (instead of the ''Critical premise'' template); external ''no'' kept explicit (astra). Evidence
+      review 2026-12-21: say names ASRP''s own imprint and the claim''s ''only paper'' point; the unsourced ''uniqueness not
+      proven'' sentence dropped; also metadata.yaml:478 -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x
+      in the publications list at hub revision 733df40. The count covers only that list. pointer moved with repin 2026-12-21:
+      sources/research-hub/metadata.yaml:472-625 -> 484-637'
 - id: inspira-x.k-3
-  revision: cd902153e834d9ff8fed37caba31edc339b684dca4f0eddf15104084057b9ac3
+  revision: 7c8fdb0b1c534ec752a9d48b20726e6308e5009389d33945a88cd48db08957a5
   order:
   - id
   - claim
@@ -138,12 +137,10 @@ statements:
       author: Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
       publisher: ASRP.science
       archive: unknown
-    note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
-      inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups,
-      inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated Re-sourced 2026-12-19 to the public record
-      (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21
-      (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. pointer moved with repin
-      2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+    note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19
+      to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New
+      version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. pointer
+      moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: inspira-x.kz-2025-0914-1-filing-open
   revision: 0434d2a149b03db66d80952db067f1196f7aeccbbef5c8f483adc6c32961abaf
   order:
@@ -215,4 +212,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:655 -> 667'
-checksum: 63be10aaf63aa55beae41e2c1a66345f73a3bf32b2351840c916faebbd26c6f0
+checksum: 40e9f7e284bf8efab99333187b3ab2ffe9683cde2f21891989eae4f002e631d9

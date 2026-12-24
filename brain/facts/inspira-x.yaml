@@ -21,14 +21,14 @@ facts:
   say_ru: Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе
     это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP
     наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
-  note: 'Global id inspira-x:p-2; supports: inspira-x:f-p1-clinical-article-identifiers-self-published, inspira-x:f-p3-ecosystem-guide-doi-single-external-validation,
-    inspira-x:f-p1-clinical-hub-claims-paper-validates-device-and-daat Re-sourced 2026-12-19 to the public record (DOI / hub
-    registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported
-    recheck): say_en/say_ru state who published the article and that the hub found no independent review (instead of the ''Critical
-    premise'' template); external ''no'' kept explicit (astra). Evidence review 2026-12-21: say names ASRP''s own imprint
-    and the claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence dropped; also metadata.yaml:478
-    -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x in the publications list at hub revision 733df40.
-    The count covers only that list. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472-625 -> 484-637'
+  note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19 to
+    the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version
+    2026-12-21 (round 4 not_supported recheck): say_en/say_ru state who published the article and that the hub found no independent
+    review (instead of the ''Critical premise'' template); external ''no'' kept explicit (astra). Evidence review 2026-12-21:
+    say names ASRP''s own imprint and the claim''s ''only paper'' point; the unsourced ''uniqueness not proven'' sentence
+    dropped; also metadata.yaml:478 -> 473-490. Scope correction 2026-12-21: one entry tagged inspira-x in the publications
+    list at hub revision 733df40. The count covers only that list. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472-625
+    -> 484-637'
   supersedes: inspira-x.k-2@2026-12-07
   origin: corner:inspira-x:p-2
 - id: inspira-x.k-3
@@ -47,11 +47,10 @@ facts:
   external: 'no'
   say_en: The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
   say_ru: Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
-  note: 'Global id inspira-x:p-3; supports: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding, inspira-x:f-p1-clinical-no-device-output-reported,
-    inspira-x:f-p1-clinical-no-statistical-test-yet-significance-claimed, inspira-x:f-p1-clinical-sample-77-age-groups, inspira-x:f-p4-overview-references-verdict-article-validates-device-overstated
-    Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
-    D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
-    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+  note: 'Global id inspira-x:(closed ASRP materials); supports: inspira-x:(closed ASRP materials) Re-sourced 2026-12-19 to
+    the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). New version
+    2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. pointer moved
+    with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
   supersedes: inspira-x.k-3@2026-12-07
   origin: corner:inspira-x:p-3
 # --- end of generated block ---

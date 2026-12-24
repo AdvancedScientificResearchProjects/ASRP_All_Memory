@@ -212,3 +212,6 @@ contradicted · not-in-text-read · not-checkable. Для `partly` в `check.res
   связь — в закрытом модуле. Проверка: схема (K1) и K19; selftest: `content-good`/`content-bad`. Старые записи проходят
   без изменений; возвращать связи из `links_other_hubs` в `links_research` — по желанию уголка. Текст стандарта —
   `rules/knowledge-standard.md` §13.3.
+  Поправка 2026-12-24 (владелец): форма пишется `<слаг>:(closed ASRP materials)`, как в ADR-0009 D9; прежняя
+  `(private finding)` принимается. Та же форма — для утверждения хаба, которое есть только в закрытом реестре. Названия
+  закрытых исследований остаются публичными.
