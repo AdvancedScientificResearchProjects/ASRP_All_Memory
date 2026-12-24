@@ -84,8 +84,9 @@ The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 to
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L121
-- **Say (EN):** The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow and alpha activity; no control condition is described.
-- **Говорить (RU):** Статья ссылается на одно небольшое стороннее ЭЭГ-исследование (20 человек, 2012), где касание кристалла сопровождалось ростом медленных и альфа-волн; контрольное условие не описано.
+- **Say (EN):** The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports a rise in 11, a fall in 7 and no change in 2, without a control.
+- **Говорить (RU):** По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось ростом медленных и альфа-волн у 18 из 20; в самой работе рост у 11, снижение у 7, без изменений у 2, контроля нет.
+- **Replaces:** `crystals-chakras-article-2025.lai-2012-eeg-as-reported@2026-11-21`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-crystals-chakras-article-2025.no-conclusion-no-product"></a>

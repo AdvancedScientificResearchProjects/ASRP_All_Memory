@@ -821,7 +821,7 @@ statements:
   extensions:
     ledger: SAC-5
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
-  revision: 59e293a45f6be14a8996192bb783cb997e0b092c14787c8d6c7ec2a090f0e3f8
+  revision: a2b473e65b51469ed76af863c638d15baf7918631eee1676769d8e15d910681b
   order:
   - id
   - claim
@@ -834,17 +834,20 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   assertion:
     claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
     status: stated
     external: caveat
-    say_en: The yeast study has an OSF registration filed 4 April 2026, but it was posted after data collection.
-    say_ru: Для исследования дрожжей есть регистрация OSF от 4 апреля 2026 г., но она сделана после сбора данных.
+    say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does
+      not show that the study was preregistered before all data were collected.
+    say_ru: Для исследования дрожжей записана регистрация OSF, поданная 4 апреля 2026 г. Запись не публична, поэтому она не
+      доказывает, что исследование зарегистрировали до сбора всех данных.
   qualifiers:
     as_of: '2026-04-04'
     checked: '2026-12-20'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-12-20
   measurement: {}
   evidence:
     source:
@@ -862,6 +865,8 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
+    note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection;
+      the claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3).'
 - id: hyperbolic-saccharomyces.imaging-2026-04-19
   revision: e127d7d3854e34f6cfc2384e809660febffb2bf1cf7db51514fb18051336949c
   order:
@@ -2461,4 +2466,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: 28ec422ec134eca5852994eec5d2305402b898e39847d785b54e9b8d3ad0495e
+checksum: bc9f7c9505153f2735fe6ce5f2e4abafddd431bfbbef688f4881ef1195a7370b

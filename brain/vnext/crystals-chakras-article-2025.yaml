@@ -521,7 +521,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: crystals-chakras-article-2025.lai-2012-eeg-as-reported
-  revision: 4175a796b6b91b1f0c512e59e33d990bc00db72d90c10d6d7ad0079b967138f6
+  revision: c5ecdff24f04134a19fe99187f2fabb1402daec415c858417dc74e3c9f57ea66
   order:
   - id
   - claim
@@ -536,6 +536,7 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   - origin
   assertion:
     claim: 'The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 touched an "energy crystal" for
@@ -543,16 +544,16 @@ statements:
       This is the article''s account of an outside study; the article does not mention a control object or blinding.'
     status: stated
     external: caveat
-    say_en: The article cites one small outside EEG study (20 people, 2012) in which touching a crystal went with more slow
-      and alpha activity; no control condition is described.
-    say_ru: Статья ссылается на одно небольшое стороннее ЭЭГ-исследование (20 человек, 2012), где касание кристалла сопровождалось
-      ростом медленных и альфа-волн; контрольное условие не описано.
+    say_en: The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow
+      and alpha activity in 18 of 20; the original paper reports a rise in 11, a fall in 7 and no change in 2, without a control.
+    say_ru: По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось
+      ростом медленных и альфа-волн у 18 из 20; в самой работе рост у 11, снижение у 7, без изменений у 2, контроля нет.
   qualifiers:
     as_of: '2025-09-29'
     checked: '2026-11-21'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: crystals-chakras-article-2025.lai-2012-eeg-as-reported@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -584,6 +585,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
+    note: 'New version 2026-12-24: say_en and say_ru carry the numbers of the primary paper from crystals-chakras-article-2025.lai-2012-checked-against-primary.'
 - id: crystals-chakras-article-2025.vukovic-2023-as-reported
   revision: 2e49d97d348361f67b81931a02c3ed5da6f1f618ebb976a9288ee64673bbeec8
   order:
@@ -1043,4 +1045,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: fadc1f04d2139c64be4ce509b0d99b081ca4c7b1973effc12fcebebf1dde3e76
+checksum: ce4307c60359b482998e29c0e9ff3f71689397e8b8bd90015bf811df53adc129
