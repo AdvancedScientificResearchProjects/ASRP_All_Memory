@@ -517,7 +517,7 @@ One blind Gemini run chose channel 19 in 11 of 19 triplets (B=11, A=5, C=3); not
 
 CV models do not reach p<0.05 on 19 triplets; the DINOv2 signal disappears when cropped to plasma (47.8 % to 34.3 %), so it is tube context; best CV verdict by the authors is 'suggestive but inconclusive' (p=0.1462).
 
-- **Status:** documented · **source support:** not found in the part that was read · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/original_research/reports/2026-03-14_cv-ml-analysis/report_en.md
 - **Say (EN):** Computer-vision analysis is suggestive but inconclusive (p=0.1462) by the authors' own verdict.
 - **Говорить (RU):** CV-модели не достигают p<0.05 на 19 триплетах; сигнал DINOv2 исчезает при кропе до плазмы (47.8 % → 34.3 %) - Сигнал — контекст пробирки; авторский вердикт лучшего CV — «suggestive but inconclusive» (p=0.1462)

@@ -623,7 +623,7 @@ Cell density at 100x field, cycles 2-3: CH0 112, CH17 205 (+83 %), CH19 118, CH2
 
 Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report records the flip; at least 5 cycles in one imaging protocol are needed.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md
 - **Say (EN):** Cycle 1 contradicts the ranking of cycles 2-3, so the yeast effect is not established.
 - **Говорить (RU):** Цикл 1 переворачивает порядок: на occupancy CH21 0.246 против контроля 0.141 - Отчёт сам фиксирует флип; нужно ≥5 циклов в одном протоколе съёмки
