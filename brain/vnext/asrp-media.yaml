@@ -28,8 +28,10 @@ sources:
   s-8d5dc95870c9bf63560c84373819fbf4c9824e256f237fe4366aec007dbe18f4: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:145
   s-d8b1c2dce3cd7c85e171bb802194a78bffa49ecd746b967b1e07596b51a56abb: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-264
   s-411cc2ddb5c9839b430f6db5920c698b4aaf443629fd420fc6b35a82635e9271: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
+  s-8fc030bab67aeee58f5fb17da04c18a7defa917fa6693601f9a528565a2cdb50: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   s-e75e7208199613822cf7815f898a9b020464b77bd6f9467404cdeda078a28e68: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/README.md#L7-L35
   s-a80dd223ff13a266fd99077b7af09de5a1520ad77320e93554402983e2cce45f: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   s-063f8f605c8f906ece555e959f16e5eb48674f7aac2ba75863144623f86972d2: sources/press/archive/README_pre-showcase_52b5a7a.md:80-88
@@ -337,13 +339,14 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.ot-temnoj-2025-08-10
-  revision: 3d993c29b48e217a56800b02b422c0cee10478135fa82608db6fd4538cf1e260
+  revision: b503204ea506fb3b685c9fb5442f4e5b0377c12f0608eee72f2c021bda5105bb
   order:
   - id
   - claim
   - status
   - provenance
   - source
+  - also
   - as_of
   - checked
   - external
@@ -353,24 +356,34 @@ statements:
   - origin
   - verified_by
   assertion:
-    claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).
+    claim: Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label
+      'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports.
     status: stated
     external: caveat
-    say_en: UAP appears in media in 2025-08 as an interview.
-    say_ru: UAP появляется в медиа в 2025-08 как интервью.
+    say_en: The Banchenko interview about UAP on ASRP.media is dated 10 August 2025. The topic label "UAP and Cosmology" appears
+      earlier, on the Pavlov interview of 12 March 2025.
+    say_ru: Интервью Банченко об UAP на ASRP.media датировано 10 августа 2025 года. Рубрика «UAP and Cosmology» появилась
+      раньше — у интервью с Павловым от 12 марта 2025 года.
   qualifiers:
     as_of: '2025-08-10'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.ot-temnoj-2025-08-10@2025-08-10
   measurement: {}
   evidence:
     source:
       source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
       relation: cited
-      support: supports
-      availability: available
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+      relation: cited
+      support: unknown
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -729,7 +742,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.first-articles-2023-03-10
-  revision: b4aae06e200b05509446c25d349e1c8f2075aab37da1c9df1ea574354530b9fb
+  revision: 75cbd9cacf27422699950c8026ee620c806571bf48706df847571bc2272222bf
   order:
   - id
   - claim
@@ -744,19 +757,19 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview
-      is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting
-      paper (refs 20-27).
+    claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with
+      Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August
+      2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews.
     status: proven
     external: caveat
     say_en: ASRP.media began on 10 March 2023; its early articles are cited in later papers.
     say_ru: ASRP.media начало с 10 марта 2023; ранние статьи цитируются в более поздних работах.
   qualifiers:
     as_of: '2023-03-10'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: asrp-media.first-articles-2023-03-10@2023-03-10
   measurement: {}
   evidence:
     source:
@@ -767,16 +780,22 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-8fc030bab67aeee58f5fb17da04c18a7defa917fa6693601f9a528565a2cdb50
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
     - source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -784,7 +803,7 @@ statements:
   disputes: []
   extensions: {}
 - id: asrp-media.journal-cites-media
-  revision: ddeddeadfe226ace6e1eaae55c09d51758e449b60aae4186302eababfaba5d48
+  revision: 8794babb6ec375656460a8586089e99eb18341cab8689cc2419d406d1ea4d5e6
   order:
   - id
   - claim
@@ -799,33 +818,39 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references
-      20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note "no media-to-journal
-      link" concerns links in the other direction.'
+    claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites ten 2023 pieces as references 20-29
+      (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites the Schredl
+      interview; the existing flow note "no media-to-journal link" concerns links in the other direction.'
     status: proven
     external: caveat
     say_en: Some ASRP papers cite ASRP.media interviews as sources.
     say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: asrp-media.journal-cites-media@2024-07-04
   measurement: {}
   evidence:
     source:
       source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
       support: unknown
-      availability: unavailable
+      availability: unknown
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unknown
       inferred: null
       level: LEVEL_U
   rank: null
@@ -2433,4 +2458,4 @@ statements:
       (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
       fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
       citation texts.'
-checksum: ff8d53efc6bada07e386254f04fc9b70ac98454e99248089645358d385d327bd
+checksum: 1a3049f7bb838996e8d133c41eb8d83b1b635d2995743accc5197eb4d4b6cffb

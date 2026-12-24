@@ -13,7 +13,7 @@ sources:
   s-83f28c836acb4a906869a6a8e57552d85e0308d88e4edf4ad910162c6565c908: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
 statements:
 - id: hyperbolic-daat-crystal.osf-m9h6g
-  revision: dfb482811462d6816f9bf1173e8546516610bf280ea69deab4908dde96a765ad
+  revision: 305cf979c6ff9eb4dfe113e8ac726a6e525043fe1bb2541261d5d131e56c641e
   order:
   - id
   - claim
@@ -27,7 +27,8 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026); not live-checked in memory.
+    claim: 'Claim: ''osf.io/m9h6g is the DAAT Crystal protocol v1.3 (March 2026)''. The OSF API returns a user account for
+      m9h6g, not a protocol or a registration.'
     status: refuted
     external: caveat
     say_en: osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration,
@@ -36,7 +37,7 @@ statements:
       версию или дату протокола.
   qualifiers:
     as_of: 2026-03
-    checked: '2026-12-21'
+    checked: '2026-12-24'
   provenance:
     supersedes: hyperbolic-daat-crystal.osf-m9h6g@2026-12-20
   measurement: {}
@@ -110,4 +111,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: e0be4eac9f29fc6603a8e5285d74abf475029f29cff9162d839c421877e4b8cc
+checksum: e3e26e9250bc6f93e7874e213f7c489bc90178ddb50ce3237b5c05d431168a1a

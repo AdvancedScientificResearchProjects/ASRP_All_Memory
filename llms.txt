@@ -204,7 +204,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | art-of-dreaming-first-gates-2020.cocoon-seven-bodies | 2021-03-15 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.cocoon-thesis | 2021-03-15 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.consciousness-ans-lecture | 2020-12-06 | 2026-11-21 | — | unverifiable |
-| art-of-dreaming-first-gates-2020.course-shape | 2020-11-14 | 2026-11-21 | — | unverifiable |
+| art-of-dreaming-first-gates-2020.course-shape | 2020-11-14 | 2026-12-24 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.dreams-lecture-network-claim | 2020-11-14 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits | 2020-11-14 | 2026-11-21 | — | unverifiable |
 | art-of-dreaming-first-gates-2020.dreams-lecture-sources | 2020-11-14 | 2026-11-21 | — | unverifiable |
@@ -216,7 +216,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | artifacts.artifact-definition-2020 | 2020-09-30 | 2026-11-21 | — | unverifiable |
 | artifacts.assembly-point-fixed-by-artifacts | 2020-10-21 | 2026-12-21 | — | unverifiable |
 | artifacts.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
-| artifacts.channels-as-data-lines | 2020-09-30 | 2026-11-21 | — | unverifiable |
+| artifacts.channels-as-data-lines | 2020-09-30 | 2026-12-24 | — | unverifiable |
 | artifacts.charon-coin-example | 2020-09-30 | 2026-11-21 | — | unverifiable |
 | artifacts.copper-nmr-claim | 2020-09-30 | 2026-11-21 | — | unverifiable |
 | artifacts.course-shape | 2020-09-30 | 2026-11-21 | — | unverifiable |
@@ -386,7 +386,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.coverage-gaps-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.cross-promo-banners-claimed | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | asrp-media.dubna-2025-12-09 | 2025-12-09 | 2026-11-20 | — | unverifiable |
-| asrp-media.first-articles-2023-03-10 | 2023-03-10 | 2026-11-20 | — | unverifiable |
+| asrp-media.first-articles-2023-03-10 | 2023-03-10 | 2026-12-24 | — | unverifiable |
 | asrp-media.frequency-ladder | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.giza-brain-sand-declined | 2025-03-12 | 2026-11-21 | — | unverifiable |
 | asrp-media.giza-risky | 2025-03-12 | 2026-11-21 | — | unverifiable |
@@ -394,14 +394,14 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | asrp-media.giza-ufo-skeptic | 2025-03-12 | 2026-11-21 | — | unverifiable |
 | asrp-media.giza-what | 2025-03-12 | 2026-11-21 | — | unverifiable |
 | asrp-media.hyperbolic-fields-2025-03-12 | 2025-03-12 | 2026-11-20 | — | unverifiable |
-| asrp-media.journal-cites-media | 2024-07-04 | 2026-11-20 | — | unverifiable |
+| asrp-media.journal-cites-media | 2024-07-04 | 2026-12-24 | — | unverifiable |
 | asrp-media.journal-creator-line | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.journal-listed-as-channel | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | asrp-media.landing-shell-no-100-articles-claim | 2026-07-09 | 2026-11-20 | — | unverifiable |
 | asrp-media.media-dates-pattern | 2026-11-20 | 2026-11-20 | — | unverifiable |
 | asrp-media.no-independent-coverage-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.no-journal-links | 2026-12-21 | 2026-12-21 | — | unverifiable |
-| asrp-media.ot-temnoj-2025-08-10 | 2025-08-10 | 2026-11-20 | — | unverifiable |
+| asrp-media.ot-temnoj-2025-08-10 | 2025-08-10 | 2026-12-24 | — | unverifiable |
 | asrp-media.outlets-tally-2026-11-21 | 2026-11-21 | 2026-11-21 | — | unverifiable |
 | asrp-media.outside-voices-register | 2025-12-09 | 2026-11-21 | — | unverifiable |
 | asrp-media.press-archive-24-live-5-not-found | 2026-07-10 | 2026-12-21 | — | unverifiable |
@@ -494,7 +494,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | bob-lazar.author-confirmation-argument | 2021-06-21 | 2026-11-20 | — | unverifiable |
 | bob-lazar.author-turning-point | 2021-06-20 | 2026-11-20 | — | unverifiable |
 | bob-lazar.series-account | 2021-06-21 | 2026-11-20 | — | unverifiable |
-| bob-lazar.stable-115-claim | 2026-11-20 | 2026-11-21 | — | unverifiable |
+| bob-lazar.stable-115-claim | 2026-11-20 | 2026-12-24 | — | unverifiable |
 | body-building.catalogue-card-2026-07-09 | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | body-building.public-catalog-entry-2026-12-21 | 2026-12-21 | 2026-12-21 | — | unverifiable |
 | body-food-system.first-appearance | 2021-10-07 | 2026-11-20 | — | unverifiable |
@@ -552,7 +552,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | era-2017-founding.founded-2017-owner-statement | 2026-12-22 | 2026-12-22 | — | current |
 | era-2020-school.channels-17-15-daat-artifact | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.course-format-and-price | 2020-10-09 | 2026-12-21 | — | current |
-| era-2020-school.covid-article-published-2020-10-09 | 2020-10-09 | 2026-11-20 | — | current |
+| era-2020-school.covid-article-published-2020-10-09 | 2020-10-09 | 2026-12-24 | — | current |
 | era-2020-school.daat-artifact-auction-2020 | 2020-10-09 | 2026-12-21 | — | current |
 | era-2020-school.first-gates-course-2020 | 2020-08-08 | 2026-11-20 | — | current |
 | era-2020-school.first-published-on-medium-facebook | 2020-11-14 | 2026-11-21 | — | current |
@@ -663,7 +663,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-blood-plasma.s-blp-7 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | hyperbolic-blood-plasma.s-blp-8 | 2026-11-19 | 2026-12-21 | — | unverifiable |
 | hyperbolic-daat-crystal.first-appearance-crystal-chakras | 2025-09-29 | 2026-11-20 | — | unverifiable |
-| hyperbolic-daat-crystal.osf-m9h6g | 2026-03 | 2026-12-21 | — | unverifiable |
+| hyperbolic-daat-crystal.osf-m9h6g | 2026-03 | 2026-12-24 | — | unverifiable |
 | hyperbolic-field-theory.definition | 2026-11-19 | 2026-11-19 | — | unverifiable |
 | hyperbolic-field-theory.first-appearance-asrp-text | 2024-07-04 | 2026-11-20 | — | unverifiable |
 | hyperbolic-field.no-independent-replication | 2026-11-19 | 2026-11-20 | — | unverifiable |
@@ -686,7 +686,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-saccharomyces.field-counts-by-measure | 2026-06-09 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.focus-covaries-recomputed | 2026-11-20 | 2026-11-21 | — | unverifiable |
 | hyperbolic-saccharomyces.group2-correction | 2026-11-19 | 2026-11-20 | — | unverifiable |
-| hyperbolic-saccharomyces.imaging-2026-04-19 | 2026-04-19 | 2026-11-20 | — | unverifiable |
+| hyperbolic-saccharomyces.imaging-2026-04-19 | 2026-04-19 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.k-ch19-division-not-supported | 2026-12-07 | 2026-12-21 | — | unverifiable |
 | hyperbolic-saccharomyces.k-context | 2026-12-07 | 2026-12-07 | — | unverifiable |
 | hyperbolic-saccharomyces.k-density-order | 2026-12-07 | 2026-12-21 | — | unverifiable |
@@ -707,7 +707,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10 | 2026-06-10 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.osf-registration-2026-04-04 | 2026-04-04 | 2026-12-20 | — | unverifiable |
 | hyperbolic-saccharomyces.osf-vxkum | 2026-04-07 | 2026-11-20 | — | unverifiable |
-| hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e | 2026-11-21 | 2026-12-21 | — | unverifiable |
+| hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e | 2026-11-21 | 2026-12-24 | — | unverifiable |
 | hyperbolic-saccharomyces.protocol-emitter-observable | 2026-06-09 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.protocol-exposure-conditions | 2026-06-09 | 2026-11-20 | — | unverifiable |
 | hyperbolic-saccharomyces.protocol-organism-batch | 2026-06-09 | 2026-11-20 | — | unverifiable |
@@ -1164,7 +1164,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact | 2020-11-03 | 2026-11-21 | — | unverifiable |
 | school-essays-magic-worldview-2020-2023.totem-2021 | 2021-03-13 | 2026-12-21 | — | unverifiable |
 | school-essays-magic-worldview-2020-2023.what-it-is | 2023-06-30 | 2026-11-21 | — | unverifiable |
-| school-hub-tech-and-research-articles-2025-2026.adk-agent-course | 2026-07-09 | 2026-11-21 | — | unverifiable |
+| school-hub-tech-and-research-articles-2025-2026.adk-agent-course | 2026-07-09 | 2026-12-24 | — | unverifiable |
 | school-hub-tech-and-research-articles-2025-2026.docling-asrp-science | 2026-07-09 | 2026-11-21 | — | unverifiable |
 | school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph | 2026-12-12 | 2026-12-12 | — | unverifiable |
 | school-hub-tech-and-research-articles-2025-2026.electronics-lessons | 2025-08-10 | 2026-11-21 | — | unverifiable |
@@ -1177,7 +1177,7 @@ For a dated answer cite each fact’s As of value, retaining its original precis
 | school-media-journal.flows-evidence | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | school-to-research-participants.biodata-claim-not-verified | 2026-11-20 | 2026-12-21 | — | unverifiable |
 | school-to-research-participants.user-funnel-claim | 2026-11-20 | 2026-11-20 | — | unverifiable |
-| school-to-research-participants.yeast-cohort-at-school | 2026-11-20 | 2026-11-20 | — | unverifiable |
+| school-to-research-participants.yeast-cohort-at-school | 2026-11-20 | 2026-12-24 | — | unverifiable |
 | science-documents.k-bridges | 2026-12-22 | 2026-12-22 | — | unverifiable |
 | science-documents.k-claims | 2026-12-22 | 2026-12-22 | — | unverifiable |
 | science-documents.k-corpus | 2026-12-22 | 2026-12-22 | — | unverifiable |

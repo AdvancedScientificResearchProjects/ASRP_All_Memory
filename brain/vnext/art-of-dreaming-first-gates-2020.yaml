@@ -93,7 +93,7 @@ sources:
   s-5e17b077f3815f381f161a39512ae72211253de386b5b9a339f0a580d9bc3cf2: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
 statements:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  revision: d6d71ab146ec88aa65549a3ca2a529ca34d65a44c38a5862a456c64a60243180
+  revision: 437b00e05f94da9cf3e57859a3fb5d9f355d30519938d84940e475b129c6f06a
   order:
   - id
   - claim
@@ -111,19 +111,19 @@ statements:
   assertion:
     claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group
       classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures
-      are numbered by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon"
-      and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ
-      (1.00 and 2.00 XAU) and are not a memory fact.
+      are numbered by cycle, four cycles in all (first lecture of the first cycle "What are dreams", second lecture of the
+      second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). Prices quoted
+      in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
     status: proven
     external: caveat
     say_en: The 2020 dreaming course ran six weeks of weekend classes with lectures and practice, organised in four cycles.
     say_ru: Курс по сновидениям 2020 года шёл шесть недель по выходным, с лекциями и практикой, в четыре цикла.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
   measurement: {}
   evidence:
     source:
@@ -1525,4 +1525,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: dfd986fc491cf10b7acb70d3b68386cb7af939126924e827372e1315f20fead5
+checksum: 35e23668ce7ea9368380e25b9c0de3b876592000353692c51375c1ac8329fc68

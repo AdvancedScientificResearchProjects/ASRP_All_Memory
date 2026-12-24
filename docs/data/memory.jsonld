@@ -15777,13 +15777,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape"
    },
    "identifier": "art-of-dreaming-first-gates-2020.course-shape",
-   "text": "The course \"The Art of Dreaming - The First Gates\" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle (first lecture of the first cycle \"What are dreams\", second lecture of the second cycle \"Cocoon\" and \"Assembly point\", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.",
+   "text": "The course \"The Art of Dreaming - The First Gates\" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles in all (first lecture of the first cycle \"What are dreams\", second lecture of the second cycle \"Cocoon\" and \"Assembly point\", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-art-of-dreaming-first-gates-2020"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L135",
    "dateCreated": "2020-11-14",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/art-of-dreaming-first-gates-2020.course-shape",
    "sameAs": [],
    "isPartOf": {
@@ -15791,7 +15791,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -16107,7 +16107,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L163",
    "dateCreated": "2020-09-30",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/artifacts.channels-as-data-lines",
    "sameAs": [],
    "isPartOf": {
@@ -20691,13 +20691,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.first-articles-2023-03-10"
    },
    "identifier": "asrp-media.first-articles-2023-03-10",
-   "text": "The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the Schredl interview is cited in the Moscow Economic Journal article of August 2023 and eight 2023 interviews are cited in the forecasting paper (refs 20-27).",
+   "text": "The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August 2023; the forecasting paper cites ten ASRP.media pieces of 2023 (refs 20-29), nine of them interviews.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml#L11",
    "dateCreated": "2023-03-10",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-media.first-articles-2023-03-10",
    "sameAs": [],
    "isPartOf": {
@@ -20705,7 +20705,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part, not checked in full",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -20907,13 +20907,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.journal-cites-media"
    },
    "identifier": "asrp-media.journal-cites-media",
-   "text": "Journal papers cite ASRP.media articles: the forecasting paper (2024) cites eight 2023 media interviews as references 20-27, and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note \"no media-to-journal link\" concerns links in the other direction.",
+   "text": "Journal papers cite ASRP.media articles: the forecasting paper (2024) cites ten 2023 pieces as references 20-29 (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites the Schredl interview; the existing flow note \"no media-to-journal link\" concerns links in the other direction.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/174f337b6d0cfb4dafca005b93bde502bccb320c/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf",
    "dateCreated": "2024-07-04",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-media.journal-cites-media",
    "sameAs": [],
    "isPartOf": {
@@ -21096,13 +21096,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.ot-temnoj-2025-08-10"
    },
    "identifier": "asrp-media.ot-temnoj-2025-08-10",
-   "text": "Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10).",
+   "text": "Banchenko UAP interview 'From the dark side of force to the light' (publication_date 2025-08-10). The topic label 'UAP and Cosmology' is already on the Pavlov interview of 2025-03-12, which mentions UFO reports.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-media"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/e59f927820b3037526659583775ead92d11a0933/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11",
    "dateCreated": "2025-08-10",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/asrp-media.ot-temnoj-2025-08-10",
    "sameAs": [],
    "isPartOf": {
@@ -21110,7 +21110,7 @@
    },
    "keywords": [
     "status: stated",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -23613,7 +23613,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/bob-lazar-archive/analysis/MASTER_technical_claims.md#L144",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/bob-lazar.stable-115-claim",
    "sameAs": [],
    "isPartOf": {
@@ -23621,7 +23621,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -25173,13 +25173,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.covid-article-published-2020-10-09"
    },
    "identifier": "era-2020-school.covid-article-published-2020-10-09",
-   "text": "The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the media archive metadata.",
+   "text": "The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the archive metadata. It is not the earliest school text on the hub: \"Why am I so complicated\" is dated 2020-09-18.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-era-2020-school"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8",
    "dateCreated": "2020-10-09",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/era-2020-school.covid-article-published-2020-10-09",
    "sameAs": [],
    "isPartOf": {
@@ -25187,7 +25187,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -28176,7 +28176,7 @@
    },
    "citation": "https://api.osf.io/v2/guids/m9h6g/",
    "dateCreated": "2026-03",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-daat-crystal.osf-m9h6g",
    "sameAs": [],
    "isPartOf": {
@@ -28184,7 +28184,7 @@
    },
    "keywords": [
     "status: refuted",
-    "source support: not found in the part that was read",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -28797,7 +28797,7 @@
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L159",
    "dateCreated": "2026-04-19",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.imaging-2026-04-19",
    "sameAs": [],
    "isPartOf": {
@@ -29364,7 +29364,7 @@
    },
    "citation": "https://doi.org/10.17605/OSF.IO/GWA9E",
    "dateCreated": "2026-11-21",
-   "dateModified": "2026-12-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e",
    "sameAs": [],
    "isPartOf": {
@@ -41697,13 +41697,13 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/school-hub-tech-and-research-articles-2025-2026.md#school-hub-tech-and-research-articles-2025-2026.adk-agent-course"
    },
    "identifier": "school-hub-tech-and-research-articles-2025-2026.adk-agent-course",
-   "text": "\"My personal exam: how I built an MVP LLM agent on Google ADK\" describes ASRP as developing educational projects and testing LLM agents in EdTech, and invites readers to the author's course on building agents.",
+   "text": "\"My personal exam: how I built an MVP LLM agent on Google ADK\" describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-school-hub-tech-and-research-articles-2025-2026"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1",
    "dateCreated": "2026-07-09",
-   "dateModified": "2026-11-21",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/school-hub-tech-and-research-articles-2025-2026.adk-agent-course",
    "sameAs": [],
    "isPartOf": {
@@ -41711,7 +41711,7 @@
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -42054,7 +42054,7 @@
    },
    "citation": "https://doi.org/10.66082/asrp-2026-003",
    "dateCreated": "2026-11-20",
-   "dateModified": "2026-11-20",
+   "dateModified": "2026-12-24",
    "alternateName": "asrp:fact/school-to-research-participants.yeast-cohort-at-school",
    "sameAs": [],
    "isPartOf": {

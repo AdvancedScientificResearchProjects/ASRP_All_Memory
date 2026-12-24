@@ -40,11 +40,12 @@ Not for outside use (status: stated): Statement of the funnel design; the code i
 
 Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026 cohort).
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
-- **Say (EN):** The only documented school-to-study flow is one small April 2026 yeast cohort.
-- **Говорить (RU):** Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).
+- **Say (EN):** Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
+- **Говорить (RU):** Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года.
+- **Replaces:** `school-to-research-participants.yeast-cohort-at-school@2026-11-20`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —

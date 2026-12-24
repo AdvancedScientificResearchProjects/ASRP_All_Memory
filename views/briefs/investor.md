@@ -156,7 +156,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Flow: school to research participants and data</b> (1)</summary>
 
-- The only documented school-to-study flow is one small April 2026 yeast cohort. (caveat) <sub>[school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
+- Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort. (caveat) <sub>[school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school)</sub>
 
 </details>
 

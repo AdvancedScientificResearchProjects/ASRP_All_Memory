@@ -357,7 +357,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: artifacts.channels-as-data-lines
-  revision: 1e16bb4fc8d3900feddbc36492739b8cafc6761a1deb3eba6119652d716e92ad
+  revision: a11ab85a0a6c12b0540a6f005c5df0f915e113e3292555a341d50cf594a48b1e
   order:
   - id
   - claim
@@ -379,15 +379,16 @@ statements:
       at death.
     status: proven
     external: caveat
-    say_en: 'The school explained its numbered channels with engineering metaphors: data lines, a data centre, a backup server.'
-    say_ru: 'Школа объясняла свои нумерованные каналы инженерными метафорами: линии передачи данных, дата-центр, резервный
-      сервер.'
+    say_en: The school compared its numbered channels to data lines and, as a first approximation, a radio channel. The data
+      centre and the backup server in the lecture are comparisons for sephiroth, not for channels.
+    say_ru: Школа сравнивала свои нумерованные каналы с линиями передачи данных и, в первом приближении, с радиоканалом. Дата-центр
+      и резервный сервер в лекции — сравнения для сефир, а не для каналов.
   qualifiers:
     as_of: '2020-09-30'
-    checked: '2026-11-21'
+    checked: '2026-12-24'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: artifacts.channels-as-data-lines@2020-09-30
   measurement: {}
   evidence:
     source:
@@ -1265,4 +1266,4 @@ statements:
   disputes: []
   extensions:
     note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 21874968f37208b3d125215d7d8d149bb99de5ec98dd888499312e198ea48628
+checksum: 4ce22af7c8af895665949ddf8fa50e45da25456d8af95acbe15690556144e7f1

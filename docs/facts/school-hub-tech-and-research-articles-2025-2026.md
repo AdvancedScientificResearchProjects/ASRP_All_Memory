@@ -9,12 +9,13 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 ### `school-hub-tech-and-research-articles-2025-2026.adk-agent-course`
 
-"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects and testing LLM agents in EdTech, and invites readers to the author's course on building agents.
+"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
-- **Say (EN):** ASRP tested LLM agents inside its own school platform.
-- **Говорить (RU):** ASRP испытывала LLM-агентов на собственной школьной платформе.
+- **Say (EN):** ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform.
+- **Говорить (RU):** ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам.
+- **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.docling-asrp-science"></a>

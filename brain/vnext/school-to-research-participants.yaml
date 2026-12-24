@@ -11,6 +11,7 @@ sources:
   s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb: sources/ecosystem-map/docs/ECOSYSTEM.md:164
   s-8188fe717d3d19191e3818aa71eea45169e54ae59cc3e1b0cd48c9e41e49f0f8: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:112
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
+  s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
 statements:
 - id: school-to-research-participants.biodata-claim-not-verified
@@ -102,7 +103,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
 - id: school-to-research-participants.yeast-cohort-at-school
-  revision: b70ffbdc392a5f3cc336effe6351c7cc133bb90b7548eec1ac379f63f782eeb8
+  revision: fb4df27ddcda8612e36c3394cc484a7fcb5548d4017011bf8b1c1eee6ffe9794
   order:
   - id
   - claim
@@ -124,14 +125,15 @@ statements:
       cohort).
     status: stated
     external: caveat
-    say_en: The only documented school-to-study flow is one small April 2026 yeast cohort.
-    say_ru: 'Единственный документированный поток школа—исследование: одна небольшая дрожжевая когорта (апрель 2026).'
+    say_en: Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
+    say_ru: Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026
+      года.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-24'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: school-to-research-participants.yeast-cohort-at-school@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -142,6 +144,12 @@ statements:
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
       support: partial
@@ -159,4 +167,4 @@ statements:
     verified_by: provenance-auditor
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
-checksum: 2aecfa30b0d797f4d8c69398dd8e31227b2d423f267d8af6b489250900822e3b
+checksum: 0d917163d135421b02cf714e8c9f15d65d1ae4bdf40eb7a88588ac637659bae2

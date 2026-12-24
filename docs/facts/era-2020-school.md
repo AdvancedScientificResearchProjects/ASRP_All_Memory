@@ -37,12 +37,13 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 
 ### `era-2020-school.covid-article-published-2020-10-09`
 
-The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the media archive metadata.
+The article describing the 2020 school and artifact auction (Covid-19 and creating courses) is dated 2020-10-09 in the archive metadata. It is not the earliest school text on the hub: "Why am I so complicated" is dated 2020-09-18.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2020-10-09 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2020-10-09 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
-- **Say (EN):** The earliest school-era article in the archive is dated October 2020.
-- **Говорить (RU):** Самая ранняя статья школьной эпохи в архиве датирована октябрём 2020 года.
+- **Say (EN):** The article about Covid-19 and the 2020 school courses is dated 9 October 2020. The earliest date of a school text on the hub is 18 September 2020; dates of that layer are approximate.
+- **Говорить (RU):** Статья о Covid-19 и курсах школы 2020 года датирована 9 октября 2020 года. Самая ранняя дата школьного текста на хабе — 18 сентября 2020 года; даты этого слоя приблизительны.
+- **Replaces:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
 - **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.daat-artifact-auction-2020"></a>
