@@ -255,9 +255,9 @@ facts:
   external: caveat
   say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does not
     show that the study was preregistered before all data were collected.
-  say_ru: Для исследования дрожжей записана регистрация OSF, поданная 4 апреля 2026 г. Запись не публична, поэтому она не
-    доказывает, что исследование зарегистрировали до сбора всех данных.
-  supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-12-20
+  say_ru: По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает,
+    что исследование зарегистрировали до сбора всех данных.
+  supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04
   note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection; the
     claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3).'
 - id: hyperbolic-saccharomyces.imaging-2026-04-19

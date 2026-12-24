@@ -821,7 +821,7 @@ statements:
   extensions:
     ledger: SAC-5
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
-  revision: a2b473e65b51469ed76af863c638d15baf7918631eee1676769d8e15d910681b
+  revision: 62009eb833df05398ad7c164a549f2a7b0aa9e4d3726c139a068b4c8e4ea82d1
   order:
   - id
   - claim
@@ -841,13 +841,13 @@ statements:
     external: caveat
     say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does
       not show that the study was preregistered before all data were collected.
-    say_ru: Для исследования дрожжей записана регистрация OSF, поданная 4 апреля 2026 г. Запись не публична, поэтому она не
-      доказывает, что исследование зарегистрировали до сбора всех данных.
+    say_ru: По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает,
+      что исследование зарегистрировали до сбора всех данных.
   qualifiers:
     as_of: '2026-04-04'
     checked: '2026-12-20'
   provenance:
-    supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-12-20
+    supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04
   measurement: {}
   evidence:
     source:
@@ -2466,4 +2466,4 @@ statements:
       code: tools/reproductions/yeast/reproduce.py
       result: dependence.tsv:3
       metric: WO/all
-checksum: bc9f7c9505153f2735fe6ce5f2e4abafddd431bfbbef688f4881ef1195a7370b
+checksum: 3ea26aca5c2678d8b21f6953ca70e7b7dd208d759b162fba5f3ad29c43a97e7b
