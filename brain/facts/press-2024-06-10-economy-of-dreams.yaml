@@ -99,35 +99,46 @@ facts:
     synchronization", cites the 2019 "Army Collection" article on combat parapsychology, and says he personally experienced
     such a method. Blokhin himself had answered "More likely no than yes" on dual use in 2023.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:111
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
   also:
   - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
   as_of: '2024-06-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
-  say_en: Dual-use and "combat parapsychology" framing contradicts the outside researcher's own 2023 answer and should stay
-    out of campaigns.
-  say_ru: Рамка «двойного назначения» и «боевой парапсихологии» противоречит ответу самого стороннего исследователя (2023)
-    и в кампании не идёт.
-  supersedes: null
+  say_en: Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology"
+    framing should stay out of campaigns.
+  say_ru: Рамка «двойного назначения» противоречит ответу самого Блохина 2023 года («скорее нет, чем да»); её и рамку «боевой
+    парапсихологии» в кампаниях не используем.
+  supersedes: press-2024-06-10-economy-of-dreams.dual-use-and-personal@2024-06-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: pointer :111 -> :115; the interview calls the work with Blokhin joint, so he is not an outside
+    researcher here.'
 - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
   claim: Banchenko announces a study that "will overturn the understanding of the value of dreams" and says "an entire new
     generation of dream books will appear with very high accuracy and value"; he also forecasts "new treatment methods ...
     for diseases without medication through sleep correction".
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
   as_of: '2024-06-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
   say_en: Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
   say_ru: Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
-  supersedes: null
+  supersedes: press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10
   origin: agent:2026-11-20
+  also:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
+  note: 'New version 2026-12-24: pointer added for the dream-book quote.'
 - id: press-2024-06-10-economy-of-dreams.padova-contact
   claim: Banchenko says the group "recently had a large conference with our colleagues from University of Padova" led by Patrizio
     Tressoldi and that both sides are "looking for ways to combine our research".
@@ -146,13 +157,17 @@ facts:
   claim: Banchenko says joint work with a Tomsk neuropsychologist showed "a complete restructuring of dream content when working
     with stress" and that "Our joint work is coming out soon".
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
   as_of: '2024-06-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
   say_en: Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
   say_ru: Результат о стрессе и снах в интервью лишь анонсирован; при необходимости ссылаться на опубликованную работу.
-  supersedes: null
+  supersedes: press-2024-06-10-economy-of-dreams.stress-collab@2024-06-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: pointer :43 -> :47.'

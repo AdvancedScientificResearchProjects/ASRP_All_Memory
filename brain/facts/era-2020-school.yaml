@@ -101,22 +101,25 @@ facts:
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:136 -> content.en.md:135 New version 2026-12-21 (round 4
     narrowing): "later added" replaced by the author''s own wording (initially not planned); say attributed to the author.'
 - id: era-2020-school.system-channels-are-arcana
-  claim: 2020-era school articles describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum of
-    the tarot (the 15th and 17th named explicitly); the publish date of these documents is a bulk import time, so only 'after
-    2020-08' (the First Gates course is cited as past) is safe.
+  claim: School articles of 2020-2021 describe 22 numbered 'system channels' of the Earth, each shown by one Major Arcanum
+    of the tarot (the 15th and 17th named explicitly); the hub dates them 2020-10-21 (Market) and 2021-03-15 (Cocoon).
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:207
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:243
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
   as_of: '2020-10-09'
-  checked: '2026-11-20'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.'
   say_ru: 'Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.'
-  supersedes: null
+  supersedes: era-2020-school.system-channels-are-arcana@2020-10-09
   origin: sleep:B2
+  note: 'New version 2026-12-24: the two texts carry different hub dates, so they are not one bulk import.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: era-2020-school.first-published-on-medium-facebook
   claim: The 2020 lessons state that they were first published on Medium or in the author's Facebook profiles (for example
     "first publication of this material was on Medium on 14 November 2020"); the hub publish dates of that layer share an

@@ -19,18 +19,22 @@ facts:
 - id: ref-jain-mills-2010-biofield.finding
   claim: 'The abstract reports a systematic review of 66 clinical studies of biofield therapies (Reiki, therapeutic touch,
     healing touch): studies "overall are of medium quality"; strong evidence for reduced pain intensity in pain populations,
-    moderate evidence for pain in hospitalised and cancer populations and for anxiety in hospitalised patients, equivocal
-    evidence elsewhere; conclusion: more high-quality studies are needed.'
+    moderate evidence for pain in hospitalised and cancer populations for decreasing negative behavioural symptoms in dementia
+    and for anxiety in hospitalised patients; equivocal evidence for fatigue and quality of life in cancer patients, for comprehensive
+    pain outcomes and affect in pain patients, and for anxiety in cardiovascular patients; conclusion: more high-quality studies
+    are needed.'
   status: proven
   source: https://doi.org/10.1007/s12529-009-9062-4
   also:
   - https://pubmed.ncbi.nlm.nih.gov/19856109/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
-  supersedes: null
+  supersedes: ref-jain-mills-2010-biofield.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the abstract also gives moderate evidence for dementia symptoms; the equivocal outcomes are
+    now named.'
 - id: ref-jain-mills-2010-biofield.reading
   claim: The review covers practitioner-delivered biofield therapies (Reiki, therapeutic touch, healing touch). It gives no
     evidence about crystals or devices and should not be cited for a crystal claim in either direction.

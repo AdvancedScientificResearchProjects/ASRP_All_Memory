@@ -2,17 +2,24 @@ entity: gms
 visibility: public
 facts:
 - id: gms.definition
-  claim: 'GMS - Global Mental System: synchronisation of cognitive processes; analytical meta-cluster of the consciousness
-    economy (inputs: dreams plus biosensors from arcanum12th).'
+  claim: 'GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map).
+    Dream and biosensor input is listed there for GFS, not for GMS.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: unknown
   source: closed ASRP materials
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-24'
   external: caveat
   say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
   say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
-  supersedes: null
+  supersedes: gms.definition@2026-11-19
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:109-110
+  note: 'New version 2026-12-24: the dream and biosensor input belongs to GFS on the public map.'
+  verified_by: agent:fullcheck-2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: gms.k-3-whitepaper-mechanism
   claim: The whitepaper describes a lifecycle for a Mental Object (ingest, identifier, user decision to store or sell, sale

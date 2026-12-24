@@ -6,12 +6,17 @@ facts:
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:12
   as_of: '2026-04-07'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: A yeast OSF registration exists but is not public.
   say_ru: Регистрация исследования дрожжей на OSF существует, но не публична.
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.osf-vxkum@2026-04-07
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:13
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:112
+  - sources/research-hub/studies/hyperbolic-saccharomyces/references/notes/asrp2026yeast_osf.md:6
+  note: 'New version 2026-12-24: pointers added for the dates, the DOI placeholder and the 401 answer.'
 - id: hyperbolic-saccharomyces.group2-correction
   claim: 'Regen-protection: ''stat. group-2 superiority'' was replaced by ''CH17 +83% cell count superiority (cycles 2-3,
     preliminary)''; the failed sample was a single spilled sample 2-0-P1, not the whole group 2 (bilateral-verify 2026-07-13,
@@ -20,13 +25,18 @@ facts:
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:106
   also:
   - closed ASRP materials
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:79
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:113
   as_of: '2026-11-19'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
-  say_en: The reported +83% is a preliminary count contrast in images from cycles 2–3. It depends on label matching.
-  say_ru: Заявленные +83 % — предварительная разность счёта на снимках циклов 2–3. Она зависит от сопоставления меток.
-  supersedes: null
+  say_en: The reported +83% is a preliminary difference in cell counts on images from cycles 2–3; cycle 1 has no counts, and
+    its occupancy measure gives a different order.
+  say_ru: Заявленные +83 % — предварительная разность счёта клеток на снимках циклов 2–3; в цикле 1 счёта нет, а по занятости
+    порядок там другой.
+  supersedes: hyperbolic-saccharomyces.group2-correction@2026-11-19
+  note: 'New version 2026-12-24: label matching is not the limit; the missing cycle is.'
 - id: hyperbolic-saccharomyces.c20-claim
   claim: 'Claim: yeast ''CH17 +83 %'' is an effect on fermentation kinetics.'
   status: refuted
@@ -48,17 +58,19 @@ facts:
   claim: '+83 % is a cell count at static 100x fields (Cellpose) in cycles 2-3: ''the count effect is N=2 cycles''; CH21 -21
     %; the CH19 hypothesis is not confirmed.'
   status: proven
-  derived_from: [series:yeast]
+  derived_from:
+  - series:yeast
   independent_sources: 1
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:111
   as_of: 2026-11-19
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: ok
-  say_en: The reported +83% is a two-cycle image count contrast sensitive to label matching.
-  say_ru: Заявленные +83 % по счёту на снимках двух циклов зависят от сопоставления меток.
+  say_en: The reported +83% is a difference in image cell counts from two cycles only.
+  say_ru: Заявленные +83 % — разность счёта клеток на снимках только двух циклов.
   ledger: C20
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.c20-n2@2026-11-19
+  note: 'New version 2026-12-24: the journal mapping labels every counted field, so the figure does not hang on label matching.'
 - id: hyperbolic-saccharomyces.c20-flip
   claim: 'Cycle 1 flips the order (CH21 densest, +74 %): ''2 of 3 cycles support... 1 of 3 contradicts it (sign-flipped)''.'
   status: proven
@@ -246,20 +258,28 @@ facts:
   ledger: SAC-5
   supersedes: null
 - id: hyperbolic-saccharomyces.osf-registration-2026-04-04
-  claim: Yeast OSF registration osf.io/vxkum filed 2026-04-04 (accepted 2026-04-07).
+  claim: By the study's own protocol, the yeast OSF registration osf.io/vxkum was filed 2026-04-04 and accepted 2026-04-07;
+    the OSF record is not public.
   status: stated
-  provenance: {"author": "unknown", "publisher": "osf.io", "archive": "unknown"}
+  provenance:
+    author: unknown
+    publisher: osf.io
+    archive: unknown
   source: https://osf.io/vxkum
   as_of: '2026-04-04'
-  checked: '2026-12-20'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does not
-    show that the study was preregistered before all data were collected.
+  say_en: The yeast study has an OSF registration recorded as filed on 4 April 2026. The record is not public, so it does
+    not show that the study was preregistered before all data were collected.
   say_ru: По записи, регистрация OSF исследования дрожжей подана 4 апреля 2026 г. Она не публична и поэтому не показывает,
     что исследование зарегистрировали до сбора всех данных.
   supersedes: hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04
-  note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection; the
-    claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3).'
+  note: 'New version 2026-12-24: say_en and say_ru no longer state that the registration was posted after data collection;
+    the claim does not say so, and the dated images begin on 2026-04-19. The order of events stays open (conflict W3). New
+    version 2026-12-24: the dates are attributed to the study protocol; OSF itself does not show them.'
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/experiment_protocol_en.md:112
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-saccharomyces.imaging-2026-04-19
   claim: Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).
   status: proven
@@ -522,20 +542,25 @@ facts:
   claim: 'Visual files in the repository snapshot of 2026-11-19: 972 eyepiece photos as JPG (data/photos/jpg) and 990 originals
     (972 HEIC + 18 PNG); 3 equipment photos (a yeast sachet, a second sachet view, a hand sketch of a dish with sensor layout);
     3 microscope photos and 3 photos named ''stained'' in data/microscopy/staining although the analysed batch was unstained;
-    5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM). No chart shows
-    cycle 1, no photo shows the emitter, a dish in place, or a person.'
+    5 report charts (counts at 100x, counts by cycle, relative effect, occupancy by magnification, CV vs LLM). None of these
+    report charts shows cycle 1 (the guide diagram density-results does), no photo shows the emitter, a dish in place, or
+    a person.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:83
   as_of: '2026-11-19'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
-  say_en: The repository holds 972 microscope photos and five result charts; there is no photo of the emitter or of the dishes
+  say_en: The repository holds 972 microscope photos and five report charts; there is no photo of the emitter or of the dishes
     during exposure.
-  say_ru: В репозитории 972 снимка под микроскопом и пять графиков; фото излучателя или чашек во время облучения нет.
-  supersedes: null
+  say_ru: В репозитории 972 снимка под микроскопом и пять графиков отчёта; фото излучателя или чашек во время облучения нет.
+  supersedes: hyperbolic-saccharomyces.asset-inventory-2026-11-20@2026-11-19
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: the guide diagram shows cycle 1 occupancy.'
 - id: hyperbolic-saccharomyces.live-repo-2026-11-20
   claim: 'At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead of the memory snapshot (8230757):
     the pull request changed only tools/verify_no_loss.py and tools/waivers.json; no data, report or guide text changed. The
@@ -649,7 +674,7 @@ facts:
   origin: corner:hyperbolic-saccharomyces
 - id: hyperbolic-saccharomyces.k-density-order
   claim: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per 100x field than control
-    (+83%) and CH21 fewer (-21%), and this order is the same in every analysis method.
+    (+83%) and CH21 fewer (-21%), and CH17 ranks first and CH21 last in every analysis method.
   status: stated
   provenance:
     author: unknown
@@ -657,19 +682,21 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:92
   as_of: '2026-12-07'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: 'no'
-  say_en: The yeast study record reports that across the two cycles with cell counts, one exposure group had more cells than
-    the control and the other had fewer. The ordering was the same across the analysis methods used.
-  say_ru: По записи исследования дрожжей, по двум циклам с подсчётом клеток в одной группе воздействия клеток было больше,
-    чем в контроле, а в другой меньше. Порядок групп совпадал при всех использованных методах анализа.
+  say_en: The yeast study record reports that across the two cycles with cell counts, channel 17 had more cells than the control
+    and channel 21 fewer. Channel 17 ranked first and channel 21 last in every analysis method.
+  say_ru: По записи исследования дрожжей, по двум циклам с подсчётом клеток при канале 17 клеток было больше, чем в контроле,
+    а при канале 21 меньше. Канал 17 был первым, а канал 21 последним во всех методах анализа.
   note: 'Global id hyperbolic-saccharomyces:p-density-order; supports: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83,
     hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21, hyperbolic-saccharomyces:f-p2-density-results-count-order,
     hyperbolic-saccharomyces:f-p2-density-results-percycle-rank, hyperbolic-saccharomyces:f-p2-density-results-order-all-methods,
     hyperbolic-saccharomyces:f-p2-density-results-llm-order, hyperbolic-saccharomyces:f-p2-density-results-agreement-100x.
-    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
+    version 2026-12-24: channel 19 and the control swap places between methods (report_en.md:173-178).'
   supersedes: hyperbolic-saccharomyces.k-density-order@2026-12-07
   origin: corner:hyperbolic-saccharomyces:p-density-order
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-saccharomyces.k-order-reflects-channel
   claim: The density difference between channels is caused by the emitter channel and not by cycle, dish, imaging session
     or analysis artefact.
@@ -770,7 +797,7 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:77
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no outside study tests
     the thesis directly, and no review or meta-analysis of field effects on yeast growth was found. Related work on other
@@ -779,12 +806,14 @@ facts:
     for this emitter, and the studies differ in field type, dose and endpoint.'
   say_ru: 'Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому ни одно внешнее исследование
     не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост дрожжей тоже не найдено. Работы по другим
-    полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста, жизнеспособности или
-    выхода этанола у дрожжей, а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не
-    опровергает тезис для данного излучателя, а работы различаются типом поля, дозой и исходом.'
-  note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review).'
-  supersedes: null
+    полям неоднозначны: сильные статические, 50 Гц и гипомагнитные воздействия дают изменения роста или жизнеспособности дрожжей,
+    а статические 1,5 Тл и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не опровергает тезис для данного
+    излучателя, а работы различаются типом поля, дозой и исходом.'
+  note: 'Independent literature for the thesis: 4 for, 3 against (ADR-0007 D8; a sample, not a full review). New version 2026-12-24:
+    the ethanol study listed found no effect; the slip is in the Russian summary of the study file.'
+  supersedes: hyperbolic-saccharomyces.k-context@2026-12-07
   origin: corner:hyperbolic-saccharomyces:t-main
+  verified_by: agent:fullcheck-2026-12-24
 # --- end of generated block ---
 - id: hyperbolic-saccharomyces.reanalysis-mix
   claim: The median image score for group 19 versus 0 shifts from −6.45% (290 vs 310) to +20% (300 vs 250) under
@@ -808,25 +837,35 @@ facts:
     metric: ABC/19
     comparison_metric: ABC/0
 - id: hyperbolic-saccharomyces.reanalysis-count
-  claim: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
-    assignments give +82.81%. This is not a rate measurement.
+  claim: 'The reported +83% image count contrast reproduces: with the channel labels of the lab-journal mapping, all 398 counted
+    fields give +82.81%. The reproduction package takes labels from the blind-scoring file; the 377 fields that have them
+    give +84.04%. This is not a rate measurement.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
-  say_en: The reported +83% image count contrast depends on matching. Exact keys give +84.04%. Two alternative label
-    assignments give +82.81%. This is not a rate measurement.
-  say_ru: Заявленные +83 % по счёту на изображениях зависят от сопоставления. Точные ключи дают +84,04 %, два варианта
-    восстановления меток дают +82,81 %. Скорость не измерялась.
+  say_en: 'The reported +83% image count contrast reproduces: all 398 counted fields joined to the lab-journal mapping give
+    +82.81%; the 377 fields that also have a blind AI score give +84.04%. This is not a rate measurement.'
+  say_ru: 'Заявленные +83 % по счёту на изображениях воспроизводятся: все 398 полей с метками из журнала съёмки дают +82,81
+    %, а 377 полей, для которых есть и слепая оценка ИИ, — +84,04 %. Скорость не измерялась.'
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: hyperbolic-saccharomyces.reanalysis-count@2026-12-21
   reproduction:
     verdict: depends_on_choice
     code: tools/reproductions/yeast/reproduce.py
     result: results.tsv:19
     metric: W.pct/17
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/data/photos/journal-mapping.csv:1
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:219
+  note: 'New version 2026-12-24: recounted with the journal mapping, which labels every counted field once; the package verdict
+    depends_on_choice describes its own inputs, where 21 fields have no label.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: hyperbolic-saccharomyces.reanalysis-correlation
   claim: The reported rank correlation of 0.88 reproduces (0.883345, 398 pairs). Two count columns agree in all
     398 rows, so their agreement is not independent confirmation.

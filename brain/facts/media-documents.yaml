@@ -88,41 +88,53 @@ facts:
   supersedes: null
   origin: agent:2026-12-13
 - id: media-documents.k-corpus
-  claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable
+  claim: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw
+    1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable
     50, unresolved 91; 237 before merging duplicates), 30 run records.'
   source: sources/knowledge/media-documents/knowledge/manifest.yaml:4
-  say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw
-    1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 94, probable
+  say_en: 'Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw
+    1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable
     50, unresolved 91; 237 before merging duplicates), 30 run records.'
-  say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1280 (ядро 239, сырьё
-    1041; статус записи proven 688, stated 492, open 100; основа own-text 753, study-text 527), источников 235 (опознано 94,
+  say_ru: 'Уголок знаний media-documents (стандарт 1.2, контент-хаб): записей документов 31, выводов 1271 (ядро 237, сырьё
+    1034; статус записи proven 679, stated 492, open 100; основа own-text 744, study-text 527), источников 235 (опознано 94,
     вероятно 50, не опознано 91; до слияния дублей 237), записей прогонов 30.'
-  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
-    and agent-verified (ADR-0006 D8).
+  note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8). New version 2026-12-24: recounted from the files; the manifest still says 1280 because
+    a privacy sweep later removed findings.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: media-documents.k-corpus@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/media-documents/knowledge/README.md:36
+  verified_by: agent:fullcheck-2026-12-24
 - id: media-documents.k-evidence
-  claim: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-    154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
+  claim: 'Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text
+    152, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
   source: sources/knowledge/media-documents/knowledge/README.md:1
-  say_en: 'Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text
-    154, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы media-documents по уровню опоры: E0 1000, E1 280; ядро 239 по уровню E0 174, E1 65, по основе own-text 154,
+  say_en: 'Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text
+    152, study-text 85. In a content hub `proven` on own-text means only that the document says it.'
+  say_ru: 'Выводы media-documents по уровню опоры: E0 997, E1 274; ядро 237 по уровню E0 174, E1 63, по основе own-text 152,
     study-text 85. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
-  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-24: recounted from
+    the files after the privacy sweep.'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   external: 'no'
-  supersedes: null
+  supersedes: media-documents.k-evidence@2026-12-09
   origin: agent:2026-12-09
+  verified_by: agent:fullcheck-2026-12-24
 - id: media-documents.k-bridges
   claim: 'Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 45, qualifies
     12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art

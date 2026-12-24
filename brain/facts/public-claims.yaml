@@ -65,21 +65,23 @@ facts:
     the synthesis of endogenous melatonin. And this is very dangerous because it can lead to cancer". Not supported by clinical
     evidence.'
   status: open
-  source: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:11
+  source: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:15
   as_of: '2023-04-27'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'ASRP materials state this; it is not supported by clinical evidence and is not medical advice. NOT FOUND: no source
     given and no ASRP study; a cancer-risk statement about a medicine. Never repeat.'
   say_ru: 'Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. НЕ НАЙДЕНО: источника
     нет, исследования ASRP нет; утверждение о риске рака от лекарства. Не повторять.'
-  supersedes: null
+  supersedes: public-claims.melatonin-pills-cancer-2023@2023-04-27
   origin: agent:2026-11-21
   basis: press
   support: NOT FOUND
   area: medical
   refs:
   - press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin
+  note: 'New version 2026-12-24: pointer :11 -> :15.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.pineal-calcification-insomnia-2024
   claim: 'Public claim (postnews.ru expert comment, archive date 2024-01-10, ASRP founder): pineal calcification is "the main
     cause of sleep disturbance in relatively healthy elderly people", presented as a discovery of the research team; sleep-deprivation
@@ -157,18 +159,21 @@ facts:
   claim: 'Public claim (AiF Samara interview, 2024-06-10, ASRP founder): joint work with a Tomsk neuropsychologist showed
     "a complete restructuring of dream content when working with stress".'
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
   also:
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p11
   as_of: '2024-06-10'
-  checked: '2026-11-21'
+  checked: '2026-12-24'
   external: 'no'
   say_en: 'Stated only (overstated): the published paper notes, without numbers, that some clients'' dreams turned negative
     and then neutral.'
   say_ru: 'Только заявлено (преувеличено): статья без чисел отмечает, что сны некоторых клиентов стали негативными, затем
     нейтральными.'
-  supersedes: null
+  supersedes: public-claims.stress-dream-restructuring-2024@2024-06-10
   origin: agent:2026-11-21
   basis: press
   support: stated only
@@ -176,6 +181,8 @@ facts:
   refs:
   - press-2024-06-10-economy-of-dreams.stress-collab
   - pub-grivtsova-stress.dream-content-observation
+  note: 'New version 2026-12-24: pointer :43 -> :47.'
+  verified_by: agent:fullcheck-2026-12-24
 - id: public-claims.drug-free-treatment-2024
   claim: 'Public claim (AiF Samara, 2024-06-10, ASRP founder): forecasts "new treatment methods ... for diseases without medication
     through sleep correction" and dream books "with very high accuracy". Not supported by clinical evidence.'

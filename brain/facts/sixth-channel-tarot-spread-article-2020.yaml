@@ -2,8 +2,8 @@ entity: sixth-channel-tarot-spread-article-2020
 visibility: public
 facts:
 - id: sixth-channel-tarot-spread-article-2020.what-it-is
-  claim: A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN and RU, 293 lines, signed
-    "Lord Banchenko Denis"; it is the only text on the hub that gives a complete tarot spread with its rule of reading.
+  claim: A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09-23, EN (290 lines) and RU (295 lines),
+    signed "Lord Banchenko Denis"; it is the only text on the hub that gives a complete tarot spread with its rule of reading.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/metadata.yaml:8
   also:
@@ -11,13 +11,14 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:242-248
   - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:290
   as_of: '2020-09-23'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: The school published its method for one tarot spread, the spread of the 6th Major Arcanum, in 2020.
   say_ru: Школа опубликовала свой метод одного расклада таро - расклада 6-го Старшего аркана - в 2020 году.
-  supersedes: null
+  supersedes: sixth-channel-tarot-spread-article-2020.what-it-is@2020-09-23
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: recounted.'
 - id: sixth-channel-tarot-spread-article-2020.thesis
   claim: The article says emotional attachment or attraction "is nothing but the action of gravitational forces between subtle
     bodies of individuals having mass", that the strength of such a state decreases "proportionally to the square of the distance",

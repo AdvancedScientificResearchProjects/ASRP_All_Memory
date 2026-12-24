@@ -352,19 +352,23 @@ facts:
   origin: agent:2026-11-20
 - id: hyperbolic-agricultural.no-backer-object
   claim: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest; the
-    crops photographed are pea, chickpea, radish and broccoli microgreens grown in shop trays, and no seed variety, supplier
-    or batch is recorded.
+    crops photographed are pea, chickpea, radish and broccoli microgreens grown in trays, and no seed variety, supplier or
+    batch is recorded.
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
   source: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:21
   as_of: '2026-11-19'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: 'no'
   say_en: Nothing in the plant study is packaged for people outside the lab yet.
   say_ru: В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
-  supersedes: null
+  supersedes: hyperbolic-agricultural.no-backer-object@2026-11-19
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: "shop" is not in the source.'
 - id: hyperbolic-agricultural.live-repo-2026-11-20
   claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot
     (895b26d): pull request 32 changed wording on the README and two guide pages (protocol v8.3 ''complete as the previous

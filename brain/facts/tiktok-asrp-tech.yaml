@@ -2,20 +2,23 @@ entity: tiktok-asrp-tech
 visibility: public
 facts:
 - id: tiktok-asrp-tech.main-reach
-  claim: TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (stated, as of 2026-Q2, not re-measured);
-    content is mostly derivative.
+  claim: TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (stated, as of 2026-Q2, not re-measured).
   status: stated
-  provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
+  provenance:
+    author: unknown
+    publisher: unknown
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:168
   also:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:214
   as_of: '2026-06-30'
-  checked: '2026-12-21'
+  checked: '2026-12-24'
   external: caveat
   say_en: ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).
   say_ru: Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).
-  supersedes: null
-  verified_by: provenance-auditor
+  supersedes: tiktok-asrp-tech.main-reach@2026-06-30
+  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: "mostly derivative" is not in the source.'
 - id: tiktok-asrp-tech.same-brand-as-asrptech
   claim: 'Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under different handles is ONE entity (identity
     = concept, not handle).'

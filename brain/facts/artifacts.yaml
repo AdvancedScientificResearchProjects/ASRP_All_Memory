@@ -4,8 +4,8 @@ facts:
 - id: artifacts.hub-lessons
   claim: 'Four lessons on the school hub carry the Artifacts course id c5273db3-...: "Artifacts | Amulets - technologies of
     making and use" (2020-09-30, RU only), "Closed market of artifacts" (2020-10-21, EN+RU), "The society of magi" (2024-03-03
-    hub date; EN file holds 50 of the 116 RU lines) and the 2025 crystals-and-chakras article. The 2020 fragments name the
-    author as Lord Denis Banchenko.'
+    hub date; the EN file has 49 lines against 116 in RU and says its translation is incomplete) and the 2025 crystals-and-chakras
+    article. The 2020 fragments name the author as Lord Denis Banchenko.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
   also:
@@ -14,13 +14,14 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229
   as_of: '2025-09-29'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-24'
+  verified_by: agent:fullcheck-2026-12-24
   external: caveat
   say_en: The Artifacts course has four published fragments on the school site, from 2020 to 2025.
   say_ru: У курса «Артефакты» на сайте школы четыре опубликованных фрагмента, с 2020 по 2025 год.
-  supersedes: null
+  supersedes: artifacts.hub-lessons@2025-09-29
   origin: agent:2026-11-20
+  note: 'New version 2026-12-24: recounted.'
 - id: artifacts.artifact-definition-2020
   claim: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a
     magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of
