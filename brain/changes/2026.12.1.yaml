@@ -1,7 +1,7 @@
 version: 2026.12.1
 previous: '2026.12'
 from: a032b19a7af5fde62f09e7c7c6559fc18f974ac3
-to: cb657d34a1293fb8736dab6c03ca1f43e9e7ed7b
+to: f2096963839b17ce7a348cc43fa4be86d85f01fa
 scope: full
 counted:
   source_changed: 229
@@ -1668,11 +1668,11 @@ entries:
     плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость
     по концепции, а не импорт кода.'
   source: sources/research-hub/studies/hyperbolic-saccharomyces/README.md:235
+  withheld: true
   reason_en: The wording now reports what the two README files say about the dependency; it does not mean that the plasma
     study is evidence for the yeast hypotheses.
   reason_ru: Теперь передано, что говорят о зависимости два файла README; это не значит, что исследование плазмы доказывает
     гипотезы о дрожжах.
-  withheld: true
 - id: hyperbolic-field.zafar-doi-not-asrp
   class: clarified
   by: editor
